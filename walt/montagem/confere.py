@@ -15,7 +15,7 @@ ec = EncoderClassifier.from_hparams(source="speechbrain/spkrec-ecapa-voxceleb", 
 def emb(y):
     with torch.no_grad(): v = ec.encode_batch(torch.tensor(y)[None]).squeeze().numpy()
     return v / np.linalg.norm(v)
-ref = emb(librosa.load(str(W.parent / "vozes/walt-aprovada-longa.wav"), sr=16000)[0])
+ref = emb(librosa.load(os.environ.get("REF", "/mnt/project-files/canal-walt/producao/vozes/walt-aprovada-longa.wav"), sr=16000)[0])
 norm = lambda t: re.sub(r"[^a-z0-9 ]", "", t.lower().replace("-", " ")).split()
 saida = PJ / f"narracao/v{V}/confere.json"
 res = json.loads(saida.read_text()) if saida.exists() else {}
