@@ -12,7 +12,7 @@
 
 Got a new iPhone for Christmas and nobody explained anything? This is the complete beginner's class, slowly, one step at a time: the buttons and finger moves, bigger letters, Wi-Fi, the battery, phone calls, texting, talking instead of typing, FaceTime, the camera, apps, Siri, the internet, updates and backup, and the settings that keep thieves out. Do each step with me. You can't break anything.
 
-📘 Every lesson, with a box to check next to each step, is in my printable workbook, The Phone Security Guide: https://phonesecurityguide.gumroad.com/l/phone-security-guide
+📘 The Phone Security Guide, my printable workbook with 45 methods for your phone (saving money, scam calls, privacy, bigger text, emergencies), with boxes to tick: https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ## Chapters
 
@@ -37,6 +37,8 @@ Got a new iPhone for Christmas and nobody explained anything? This is the comple
 25:47 Lesson 18: The Action button
 27:07 Lesson 19: When something goes wrong
 28:35 Recap: the whole class on one screen
+
+Walt's stories are told by the channel's presenter character.
 
 ## 📚 Sources
 

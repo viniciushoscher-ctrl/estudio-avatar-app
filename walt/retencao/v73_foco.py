@@ -26,13 +26,13 @@ k = ix("[a: hl Airplane Mode] And a little secret.");
 sub("Here we are. Settings, the gray icon", "Here we are.", "So, here we are.")
 dep("And one trick before we start",
  "[sfx: tick] [virada: placar | dez marcas de Set it até o fim] [a: card labels] Now, keep score with me. Every time you hear me say, set it, hold up a finger. If you run out of fingers, you've done the ones that matter. At the end, they all fit on one screen you can take a picture of.",
- "[a: card labels] And if you'd rather not write any of this down, the whole tour is on paper too.",
+ "[a: card labels] And if you like having things on paper, I made a printable workbook. Forty-five methods for your phone, with boxes to tick.",
  CL("v08/fala-097", "Point your camera at the code, and you'll get the link. Take your time.", "[qr] "),
  "[sfx: hit] [virada: contraintuitivo | desligar tudo não deixa o celular mais seguro] [a: root] One warning before we touch anything. You'd think the safest phone is the one with everything turned off. It's the other way around. Some of these switches are quietly protecting you right now. That's why, leave it, is a real answer.")
 del L[ix("[w: fala-7305]")]
 # falas de câmera restantes
-k = ix("[w: fala-7306]"); L[k:k + 2] = [CL("v08/fala-105", "Every switch from today is in there, with the full path, and a little box to tick."), CL("v08/fala-106", "So in a few months, you take it out, grab a pen, and check that nothing came back on.")]
-L.insert(k, "[a: root] We're halfway down the list. This is a good spot to pause, and get a glass of water. And if you'd like to follow along on paper, this tour is in my workbook, The Phone Security Guide. You print it at home, in big letters, and the link is at the top of the description.")
+k = ix("[w: fala-7306]"); L[k:k + 2] = [CL("v08/fala-104", "That's why I made The Phone Security Guide. It's a workbook you print at home, for iPhone and for Android."), CL("v08/fala-106", "So in a few months, you take it out, grab a pen, and check that nothing came back on.")]
+L.insert(k, "[a: root] We're halfway down the list. This is a good spot to pause, and get a glass of water. And while you're up, grab a pen. I'm a paper person myself.")
 # miolo novo: 65+
 dep("If you sometimes don't hear the phone", "[a: off Change with Buttons] And here's one that fixes a mystery for a lot of people. Change with Buttons. When it's on, squeezing the volume button in your pocket can turn your ringer all the way down, and you'd never know. Turn it off, and the ringer stays exactly as loud as you set it. Label: set it.")
 dep("Look down the list. Does a game", "[a: back] [a: hl AutoFill & Passwords] AutoFill and Passwords is the one that types your passwords for you, so you don't have to remember them all. Leave it on. It has a hidden benefit, too. If you land on a fake bank website, your phone won't fill in the password, because it knows the address is wrong. When that happens, stop, and take it as a warning.")
@@ -57,6 +57,7 @@ for i, l in enumerate(L):
 for s in ("So that's the screen I was afraid of", "And that's it. The whole Settings app", "My suggestion. Don't do it all", "Let me put the ones that matter"):
     k = ix(s)
     if "[a:" not in L[k]: L[k] = "[a: root] " + L[k]
+sub("If you'd like this whole tour on paper", "If you'd like this whole tour on paper, every setting with a box to check, it's in my printable workbook. The link is at the top of the description.", "[a: card summary] If you like having things on paper, my printable workbook has forty-five methods for your phone, with boxes to tick. The link is at the top of the description.")
 P.write_text("\n".join(L) + "\n")
 (W / "video73/montagem.json").write_text(json.dumps({"_doc": "Vídeo 73: clipes genéricos do Walt no lugar da linha; o resto é narração sobre a tela.",
  "no_lugar": {str(i): [re.search(r"\[w: (v\d+/fala-\d+)\]", l).group(1)] for i, l in enumerate(L, 1) if "[w: v" in l},

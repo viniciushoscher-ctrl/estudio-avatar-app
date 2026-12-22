@@ -12,7 +12,7 @@
 
 The Settings app is a long list, and most people never touch 90% of it. In this video we go through the whole thing, top to bottom, and for each one I tell you what it is in plain English, and whether to set it, check it, or leave it alone. At the end, the 10 settings that really matter, on one screen.
 
-📘 The whole tour, with a box to check next to each setting, is in my printable workbook, The Phone Security Guide: https://phonesecurityguide.gumroad.com/l/phone-security-guide
+📘 The Phone Security Guide, my printable workbook with 45 methods for your phone (saving money, scam calls, privacy, bigger text, emergencies), with boxes to tick: https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ## Chapters
 
@@ -42,6 +42,8 @@ The Settings app is a long list, and most people never touch 90% of it. In this 
 23:32 22. Your name (Set it)
 25:18 23. Apps (One to set)
 28:49 The 10 settings that matter
+
+Walt's stories are told by the channel's presenter character.
 
 ## 📚 Sources
 

@@ -11,7 +11,7 @@ If You Fell Right Now, Would Your iPhone Get You Help in Time?
 ## Descrição
 Get your iPhone ready to call for help if you fall, then spot a fake bank website before it gets your password, add up what your iPhone really costs each month, and use the hidden Back Tap button. For iPhone users over 60.
 
-📘 The Phone Security Guide, my printable workbook (big letters, a box to check for every step):
+📘 The Phone Security Guide, my printable workbook with 45 methods for your phone (saving money, scam calls, privacy, bigger text, emergencies), with boxes to tick:
 https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ⏱️ Chapters
@@ -44,6 +44,8 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 29:48 PART 4: Knock twice on the back of your iPhone
 37:11 Extra The space bar trick
 38:00 Extra AssistiveTouch
+
+Walt's stories are told by the channel's presenter character.
 
 📚 Sources
 - Use Emergency SOS on your iPhone (Hold and Release, 5 presses, emergency contacts): https://support.apple.com/en-us/104992
