@@ -7,5 +7,5 @@ for r in (AQUI / f"v{V}/plano.txt").read_text().splitlines():
     if int(n) in LUGAR: print(n, "é clipe do Walt")
     if a and not ok(a): print(n, "âncora", a, "::", f[:170])
     if t and "@" in t[0] and not ok(t[0].rsplit("@", 1)[1]): print(n, "texto", t[0], "::", f[:170])
-    if k[0] not in "@#" and k not in P: print(n, "sem prompt:", k)
+    if k[0] not in "@#" and k not in P and not (D / f"img/{k}.png").exists(): print(n, "sem prompt:", k)
 print("prompts sem uso:", [k for k in P if k not in uso])

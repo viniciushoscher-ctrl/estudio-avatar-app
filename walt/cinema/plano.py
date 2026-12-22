@@ -68,6 +68,7 @@ for i, it in enumerate(IT):
                 s = cena(t1, tipo="graf", bg=LST["bg"][0], graf=dict(k="lista", tit=neg(LST["tit"]), itens=LST["itens"]), n0=0, passos=at); feito = len(q)
             elif tp == "placar": N, f, tit = G["placar"][str(n)]; s = cena(t1, tipo="graf", bg=bgs[(fundo + 1) % len(bgs)], graf=dict(k="placar", N=N, tit=neg(tit)), n0=max(0, f - 1) if f else 0, passos=[.7] if f else [])
             elif tp == "mosaico": ms = G["mosaico"][str(n)]; s = cena(t1, tipo="graf", bg=ms[0][0], graf=dict(k="mosaico", itens=[m[:2] for m in ms]), n0=0, passos=[max(.05, round(quando(it, m[2]) - t1 - .1, 2)) for m in ms])
+            elif tp == "t": s = cena(t1, tipo="graf", bg=bgs[fundo % len(bgs)], graf=dict(k="grande", html=neg(ar)), n0=0, passos=[.25])
             else: s = cena(t1, tipo="graf", bg=bgs[fundo % len(bgs)], graf=dict(k=tp, v=ar), n0=0, passos=[.9 if tp != "aviso" else .05])
             s["n"] = n
         else:

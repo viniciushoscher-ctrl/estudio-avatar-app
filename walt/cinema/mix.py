@@ -65,6 +65,7 @@ for i, s in enumerate(S):
                 if 0 < j < len(s["passos"]) - 1: toque(t + at, -27)
                 elif j: sino(t + at, -24, ((880, 1, 0),))
             elif k == "mosaico": whoosh(t + at, -23)
+            elif k == "grande": grave(t + at, -15)
             elif k == "seta": sino(t + at, -23)
             elif k == "lista": toque(t + at, -21)
             elif k == "caminho": toque(t + at, -26)

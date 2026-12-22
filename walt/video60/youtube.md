@@ -1,4 +1,4 @@
-# Vídeo 60 (longo, 34:13) — YouTube
+# Vídeo 60 (longo, 33:12) — YouTube
 
 Partes: 49, 57, 56, 26. Montado por walt/longos/montar_longo.py (L01.json).
 
@@ -16,33 +16,34 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ⏱️ Chapters
 0:00 Your iPhone's diary
-1:02 PART 1: 7 settings to turn off now
-2:46 #2 Personalized Ads
-3:38 #3 Allow Apps to Request to Track
-5:04 #4 Significant Locations & Routes
-6:32 #5 Show Previews
-7:28 #6 Precise Location
-8:36 #7 Siri When Locked
-9:28 Recap 7 settings to turn off
-10:03 PART 2: Who can see your photos and contacts
-10:33 #1 Apps that see all your photos
-12:10 #2 Apps that copied your address book
-13:10 #3 Apps that read what you copy
-14:13 #4 Apps that map your house
-15:04 #5 Discoverable by Others
-16:06 #6 See what apps really do
-17:15 Recap 6 scary privacy settings
-17:42 PART 3: System Services, the hidden screen
-19:35 Pile 1 Safe to turn off
-20:54 Pile 2 Leave these ON
-22:38 Pile 3 It depends
-23:47 Bonus Status Bar Icon
-24:44 Recap System Services
-25:23 PART 4: Emails that spy on you
-27:00 Fix 1 Protect Mail Activity - ON
-27:59 Fix 2 Block All Remote Content
-29:03 Fix 3 Hide My Email
-30:38 Fix 4 Read the real address
+1:01 PART 1: 7 settings to turn off now
+2:40 #2 Personalized Ads
+3:29 #3 Allow Apps to Request to Track
+4:50 #4 Significant Locations & Routes
+6:30 #5 Show Previews
+7:24 #6 Precise Location
+8:28 #7 Siri When Locked
+9:17 Recap 7 settings to turn off
+9:51 PART 2: Who can see your photos and contacts
+10:19 #1 Apps that see all your photos
+11:51 #2 Apps that copied your address book
+12:48 #3 Apps that read what you copy
+13:48 #4 Apps that map your house
+14:41 #5 Discoverable by Others
+15:40 #6 See what apps really do
+16:45 Recap 6 scary privacy settings
+17:16 PART 3: System Services, the hidden screen
+17:35 Getting there
+19:07 Pile 1 Safe to turn off
+20:20 Pile 2 Leave these ON
+22:03 Pile 3 It depends
+23:06 Bonus Status Bar Icon
+24:02 Recap System Services
+24:40 PART 4: Emails that spy on you
+26:12 Fix 1 Protect Mail Activity - ON
+27:09 Fix 2 Block All Remote Content
+28:08 Fix 3 Hide My Email
+29:46 Fix 4 Read the real address
 
 📚 Sources
 - Analytics & Privacy: https://www.apple.com/legal/privacy/data/en/device-analytics/
@@ -65,4 +66,4 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 Walt's stories are told by the channel's presenter character.
 
-🎞️ Vintage footage: Prelinger Archives, archive.org (public domain): American Thrift, Part II (1962); Century 21 Calling (1964); How to Go Places (1954); I Am a Doctor (1960s); Office Etiquette (1950); Photography (1946); The Nation at Your Fingertips (1951); The Relaxed Wife (1957); This Is Coffee (1961); Your Permit to Drive (1951).
+🎵 Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, http://creativecommons.org/licenses/by/4.0/ : Deliberate Thought; Wholesome; Investigations; Clean Soul; Thinking Music; Backbay Lounge; Long Road Ahead; Dreamy Flashback.

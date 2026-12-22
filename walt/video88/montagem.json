@@ -1,8 +1,56 @@
 {
- "_doc": "Gerado por walt/roteiros/fechar.py a partir das marcas [walt: ...] do roteiro. antes = toca antes da linha; no_lugar = substitui a narração da linha.",
+ "_doc": "antes = clipe do Walt antes da linha (colchetes = só essas palavras); no_lugar = substitui a narração; corta_inicio = palavras que o clipe já disse.",
  "antes": {
+  "7": [
+   "v08/fala-113[13:15]"
+  ],
+  "12": [
+   "v08/fala-101[0:7]"
+  ],
+  "20": [
+   "v07/fala-080"
+  ],
+  "29": [
+   "v06/fala-059"
+  ],
+  "36": [
+   "v07/fala-070"
+  ],
+  "47": [
+   "v04/fala-012"
+  ],
+  "54": [
+   "v07/fala-081"
+  ],
+  "62": [
+   "v05/fala-034"
+  ],
+  "68": [
+   "v05/fala-044"
+  ],
+  "78": [
+   "v06/fala-057[0:5]"
+  ],
+  "89": [
+   "v05/fala-030[0:4]"
+  ],
+  "94": [
+   "v05/fala-033"
+  ],
+  "100": [
+   "v05/fala-043"
+  ],
+  "112": [
+   "v08/fala-103[0:4]"
+  ],
+  "118": [
+   "v04/fala-013"
+  ],
   "128": [
    "v07/fala-089"
+  ],
+  "129": [
+   "v08/fala-113[0:4]"
   ]
  },
  "no_lugar": {
@@ -15,5 +63,8 @@
  ],
  "fundo_painel": "#3a1238",
  "cenas_busca": {},
- "cenas_extra": {}
+ "cenas_extra": {},
+ "corta_inicio": {
+  "7": 2
+ }
 }
