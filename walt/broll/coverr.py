@@ -8,6 +8,7 @@ Usa o mapa do site (a busca ?q= é vedada no robots.txt) e uma página a cada PA
 a biblioteca em massa e repassar os arquivos: baixe só o que o vídeo usa. Os clipes ficam em CENAS e não vão para o repo."""
 import html, json, os, re, subprocess, sys, time
 from pathlib import Path
+sys.exit("NÃO USAR: os termos da Coverr (coverr.co/terms, item 3) proíbem acesso automático ao site.")
 W = Path(__file__).resolve().parent.parent
 CENAS = Path(os.environ.get("CENAS", "/mnt/project-files/canal-walt/producao/cenas"))
 CACHE = Path("/tmp/coverr"); CACHE.mkdir(exist_ok=True); PAUSA = float(os.environ.get("PAUSA", "4"))

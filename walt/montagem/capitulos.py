@@ -14,5 +14,5 @@ for n, l in enumerate(L, 1):
     if m: cap.append(f"{fmt(ini[n])} {m.group(1).replace('PART', 'Part')}: {m.group(2).strip()}")
 y = re.sub(r"(?ms)(^## Chapters\n\n).*?(?=\n\n)", lambda m: m.group(1) + "\n".join(cap), y)
 y = re.sub(r"\*\*Duração[^\n]*", f"**Duração:** {fmt(P['duracao'])}", y)
-y = re.sub(r"Stock footage: [^.\n]*\.", "Stock footage: Coverr (free license).", y)
+y = re.sub(r"(Stock|Archival) footage: [^\n]*?\)\.", "Archival footage: Prelinger Archives, archive.org (public domain).", y)
 (R / "youtube.md").write_text(y, encoding="utf-8"); print("\n".join(cap))

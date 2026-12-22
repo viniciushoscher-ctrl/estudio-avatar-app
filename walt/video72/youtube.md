@@ -50,4 +50,4 @@ This video is general information, not legal advice. Talk to your lawyer about y
 • California Attorney General, identity theft and the deceased (credit bureaus): https://www.oag.ca.gov/idtheft/facts/deceased
 • University of Manitoba Digital Death Directory (Google): https://digitaldeathdirectory.cs.umanitoba.ca/platforms/google
 
-Stock footage: Mixkit (free license). Walt's stories are told by the channel's presenter character.
+Archival footage: Prelinger Archives, archive.org (public domain). Walt's stories are told by the channel's presenter character.

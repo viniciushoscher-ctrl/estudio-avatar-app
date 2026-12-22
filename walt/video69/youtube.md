@@ -50,4 +50,4 @@ Free help if it happens to you:
 • Apple, screen unknown callers and Live Voicemail: https://support.apple.com/guide/iphone/iph3c99490c5/ios
 • FTC, younger adults report losing money more often, older adults lose more: https://consumer.ftc.gov/consumer-alerts/2026/11/new-report-ftcs-work-protect-older-adults
 
-Stock footage: Mixkit (free license).
+Archival footage: Prelinger Archives, archive.org (public domain).

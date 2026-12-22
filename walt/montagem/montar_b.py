@@ -123,8 +123,43 @@ def fundo_oficina():
         ff("-i", str(o), "-vf", "crop=1920:2160:960:0", "-q:v", "2", str(TMP / "fundo-centro.jpg"))
     return o
 
+sys.path.insert(0, str(W / "broll")); import arquivo
+FILMES, LETRAS = arquivo.ler(R)      # filmes.txt e letreiros.txt: cenas de domínio público e frases ao lado
+
+def cena_filme(n, nf, titulo, seg):
+    """Linha com filme antigo: moldura clara sobre a oficina desfocada; com letreiro, o filme vai para a esquerda e a frase entra grande à direita."""
+    letra = LETRAS.get(n); w, h = (2200, 1650) if letra else (2520, 1890); x0 = 150 if letra else (3840 - w) // 2; y0 = (2160 - h) // 2
+    base = seg.with_name(seg.stem + "-base.png")      # tudo o que não se mexe é desenhado uma vez só
+    from PIL import Image, ImageDraw, ImageFont
+    im = Image.open(fundo_oficina()).convert("RGB"); dr = ImageDraw.Draw(im); dr.rectangle((x0 - 24, y0 - 24, x0 + w + 23, y0 + h + 23), fill="#f3ead8")
+    if letra:
+        larg = lambda tam: max(ImageFont.truetype(str(FONTE), tam).getlength(t) for t in letra)
+        tam = min(190, int(100 * 1240 / larg(100))); F = ImageFont.truetype(str(FONTE), tam); alt = int(tam * 1.3); y = 1080 - alt * len(letra) // 2
+        for k, t in enumerate(letra):
+            dr.text((2486, y + k * alt + 6), t, font=F, fill="#000000"); dr.text((2480, y + k * alt), t, font=F, fill="#ffd34d" if k == 0 and len(letra) > 1 else "#ffffff")
+    im.save(base, compress_level=1)
+    tom = FILMES[n]; livre = sum(t[2] for t in tom); alvo, partes, ins = nf / FPS, [], ["-i", str(base)]
+    resto_q, resto = nf, list(tom)
+    for j, (arq, ini, util) in enumerate(tom):
+        # tempo dividido por igual, mas quem é curto cede a sobra aos outros; se ainda faltar, a cena fica até 1,8x mais lenta
+        cota = resto_q / len(resto); outros = sum(t[2] for t in resto[1:]) * FPS
+        nq = resto_q if len(resto) == 1 else round(max(min(cota, util * FPS), resto_q - outros) if livre >= alvo else resto_q * util / sum(t[2] for t in resto))
+        lento = min(1.8, max(1.0, nq / FPS / util)); resto_q -= nq; resto.pop(0)
+        ins += ["-ss", f"{ini:.3f}", "-t", f"{nq / FPS / lento + 0.1:.3f}", "-i", str(arq)]
+        cor = "hue=s=0.12," if "PlaneTal" in str(arq) else ""     # cópia avermelhada pelo tempo
+        partes.append(f"[{j + 1}]setpts=(PTS-STARTPTS)*{lento:.4f},fps={FPS},crop=iw*0.95:ih*0.93,{cor}eq=gamma=1.06:contrast=1.03,scale={w}:{h}:flags=bicubic,setsar=1,"
+                      f"tpad=stop_mode=clone:stop_duration=9,trim=end_frame={nq},setpts=PTS-STARTPTS[f{j}]")
+    fc = ";".join(partes) + ";" + "".join(f"[f{j}]" for j in range(len(tom))) + f"concat=n={len(tom)}:v=1[f];"
+    fc += f"[0]format=yuv420p,setsar=1,loop=-1:1,setpts=N/{FPS}/TB[b];[b][f]overlay={x0}:{y0}"
+    if titulo:
+        tf = seg.with_name(seg.stem + "-t.txt"); tf.write_text(titulo.upper(), encoding="utf-8")
+        fc += (f",drawbox=x=0:y=1720:w=iw:h=280:color=black@0.72:t=fill:enable='lt(t,4)',drawtext=fontfile={FONTE}:textfile={tf}:expansion=none:"
+               f"fontcolor=white:fontsize=110:x=160:y=1800:enable='lt(t,4)'")
+    return [*ins, "-filter_complex", fc]
+
 def visual_de(n, eventos_palco):
     l = L[n - 1]
+    if n in FILMES: return "filme"
     if re.search(r"\[b:", l): return "broll"
     if n in PLANO.get("cenas_extra", {}): return "extra"
     a, b = eventos_palco
@@ -152,7 +187,7 @@ def painel():
 def video():
     tl = json.loads((TMP / "linha_do_tempo.json").read_text()); pl = palco_linhas()
     trechos = json.loads((TMP / "painel.json").read_text()) if (TMP / "painel.json").exists() else []
-    broll = {c["linha"]: c for c in json.loads((R / "broll.json").read_text())}
+    broll = {c["linha"]: c for c in json.loads((R / "broll.json").read_text())} if (R / "broll.json").exists() else {}
     extra = {int(k): v for k, v in PLANO.get("cenas_extra", {}).items()}
     seg_dir = TMP / "seg"; seg_dir.mkdir(exist_ok=True); lista = []
     ENC = ["-c:v", "libx264", "-preset", os.environ.get("PRESET", "veryfast"), "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(FPS), "-an"]
@@ -177,6 +212,9 @@ def video():
         n = p["linha"]; l = L[n - 1]; tipo = visual_de(n, pl)
         m = re.search(r"\[p:\s*(PART[^\]]*)\]", l)
         if m: titulo = re.sub(r"\s{2,}", " · ", m.group(1).strip())
+        if tipo == "filme":
+            if not feito: grava(*cena_filme(n, nf, titulo, s))
+            continue
         if tipo in ("broll", "extra"):
             cand = (broll.get(n, {}).get("clipes", []) if tipo == "broll" else []) + [dict(arquivo=a) for a in extra.get(n, [])]
             cand = [c for c in cand if c.get("arquivo") and (R / c["arquivo"]).exists()]
@@ -207,8 +245,8 @@ def video():
             if feito: continue
             k = next(j for j, (a, b) in enumerate(trechos) if a - 0.01 <= p["ini"] <= b)
             off = p["ini"] - (trechos[k][0] - 0.2)
-            grava("-loop", "1", "-r", str(FPS), "-i", str(fundo_oficina()), "-ss", f"{off:.3f}", "-i", str(TMP / f"painel-{k:02d}.mp4"),
-                  "-filter_complex", "[0][1]overlay=(W-w)/2:0:eof_action=repeat,setsar=1")
+            grava("-i", str(fundo_oficina()), "-ss", f"{off:.3f}", "-i", str(TMP / f"painel-{k:02d}.mp4"),
+                  "-filter_complex", f"[0]format=yuv420p,setsar=1,loop=-1:1,setpts=N/{FPS}/TB[b];[1]setpts=PTS-STARTPTS[p];[b][p]overlay=(W-w)/2:0:eof_action=repeat,setsar=1")
     (TMP / "lista.txt").write_text("".join(f"file '{x}'\n" for x in lista))
     final = OUT / f"walt-v{V}-4k.mp4"
     ff("-f", "concat", "-safe", "0", "-i", str(TMP / "lista.txt"), "-i", str(OUT / f"trilha-v{V}.wav"),
