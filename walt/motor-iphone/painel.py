@@ -319,7 +319,7 @@ def main():
                 ic = r.get("ic")
                 if ic and not ic.startswith("L:") and not (M / "icones" / f"{ic}.png").exists() and not (M / "apps" / f"{ic}.png").exists() \
                         and ic not in DESENHADOS: G.avisos.append(f"tela {k}: ícone '{ic}' não existe")
-    dados = dict(eventos=ev, telas=telas, cartoes=cartoes, resumo=resumo, fundo=extra.get("fundo"), card=extra.get("card"),
+    dados = dict(eventos=ev, telas=telas, cartoes=cartoes, resumo=resumo, fundo=extra.get("fundo"), liso=extra.get("liso") or bool(os.environ.get("LISO")), card=extra.get("card"),
                  icones=sorted(p.stem for p in (M / "icones").glob("*.png")), apps=sorted(p.stem for p in (M / "apps").glob("*.png")),
                  palco_ini=round(G.ini, 3), palco_fim=round(G.fim, 3), tempos="pecas.json" if pecas else "estimados")
     if os.environ.get("FUNDO_IMG"):     # fundo = miolo da oficina desfocada; cartões translúcidos que somem nas bordas

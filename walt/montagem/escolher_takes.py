@@ -42,5 +42,7 @@ for f in sorted(LIN.glob("fala-*.wav")):
     if melhor != k: shutil.copy2(TK / f"fala-{n:03d}-{melhor}.wav", f)
     arq.write_text(json.dumps(res, ensure_ascii=False, indent=1)); m = feitos[k]
     print(n, k, "ok" if ok(m) else "RUIM", m["texto"], m["voz"], m["tom"], m["buraco"], flush=True)
+esc = {n: min(t.values(), key=nota) for n, t in res.items()}
+(BASE / "tons.json").write_text(json.dumps({n: m["tom"] for n, m in esc.items()}))
 ruins = sorted(int(n) for n, t in res.items() if not ok(min(t.values(), key=nota)))
 print("refazer:", *ruins)

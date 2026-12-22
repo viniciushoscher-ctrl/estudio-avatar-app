@@ -37,5 +37,6 @@
  ],
  "cenas_busca": {},
  "cenas_extra": {},
- "fundo_tom": "eq=brightness=-0.15:saturation=1.05,colorbalance=rs=0.05:gs=0.03:bs=-0.03:rm=0.03"
+ "fundo_tom": "colorlevels=romax=0.42:gomax=0.38:bomax=0.32,eq=brightness=-0.05:saturation=1.05",
+ "laterais": {}
 }
