@@ -22,7 +22,12 @@ res = json.loads(saida.read_text()) if saida.exists() else {}
 for n in so:
     f = LIN / f"fala-{n:03d}.wav"
     if not f.exists(): continue
-    y = librosa.load(str(f), sr=16000)[0]
+    # mede DEPOIS do pós-processo do canal (tom -0,7, ritmo 0,88): na voz crua a ECAPA dá ~0,15 a menos
+    tmp = "/tmp/confere-pos.wav"
+    import subprocess
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(f), "-af", f"rubberband=pitch={2 ** (-0.7 / 12)}:tempo=0.88:formant=preserved",
+                    "-ar", "16000", "-ac", "1", tmp], check=True)
+    y = librosa.load(tmp, sr=16000)[0]
     txt = " ".join(s.text for s in wm.transcribe(y, beam_size=1, language="en")[0])
     alvo = re.sub(r"\[[^\]]*\]", "", L[n - 1]).strip()
     ac = difflib.SequenceMatcher(None, norm(alvo), norm(txt)).ratio()

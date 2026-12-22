@@ -134,7 +134,7 @@ def clareia(arq):
 def visual_de(n, eventos_palco):
     l = L[n - 1]
     if str(n) in PLANO.get("filmes", {}): return "filme"
-    if re.search(r"\[b:", l): return "broll"
+    if re.search(r"\[b:", l) and _b.exists(): return "broll"   # sem broll.json (Mixkit fora), a linha vai para as telas
     if n in COM_CENA: return "extra"
     a, b = eventos_palco
     return "painel" if a <= n <= b else "extra"
@@ -217,12 +217,16 @@ def video():
                     cur += w + " "
                 linhas_txt.append(cur.strip())
                 tf = seg_dir / f"{i:04d}-cartao.txt"; tf.write_text("\n".join(linhas_txt[:5]), encoding="utf-8")
-                vf = f"drawtext=fontfile={FONTE}:textfile={tf}:fontcolor=white:fontsize=150:line_spacing=40:x=(w-text_w)/2:y=(h-text_h)/2"
+                # 1080p com zoom lento (1,00 -> ~1,05) e depois 4K: barato e não fica parado
+                vf = (f"drawtext=fontfile={FONTE}:textfile={tf}:fontcolor=white:fontsize=78:line_spacing=22:x=(w-text_w)/2:y=(h-text_h)/2")
                 if titulo:
                     tt = seg_dir / f"{i:04d}.txt"; tt.write_text(titulo.upper(), encoding="utf-8")
-                    vf += (f",drawbox=x=0:y=1720:w=iw:h=280:color=black@0.6:t=fill:enable='lt(t,4)',"
-                           f"drawtext=fontfile={FONTE}:textfile={tt}:fontcolor=white:fontsize=110:x=160:y=1800:enable='lt(t,4)'")
-                ff("-f", "lavfi", "-i", f"color=c={fundo}:s=3840x2160:r={FPS}", "-vf", vf, *ENC, "-frames:v", str(nf), str(s))
+                    vf += (f",drawbox=x=0:y=860:w=iw:h=140:color=black@0.6:t=fill:enable='lt(t,4)',"
+                           f"drawtext=fontfile={FONTE}:textfile={tt}:fontcolor=white:fontsize=55:x=80:y=900:enable='lt(t,4)'")
+                vf += f",zoompan=z='1+0.05*on/{max(nf, 1)}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1920x1080:fps={FPS},scale=3840:2160:flags=lanczos"
+                fundo_c = PLANO.get("fundo_cartao", fundo)
+                ff("-f", "lavfi", "-i", f"gradients=s=1920x1080:c0={fundo_c}:c1=#000000:x0=0:y0=0:x1=1920:y1=1080:r={FPS}:speed=0.002",
+                   "-vf", vf, *ENC, "-frames:v", str(nf), str(s))
                 continue
             src = [str(R / c["arquivo"]) for c in cand[:4]]
             for x in src: usados[os.path.relpath(x, R)] = usados.get(os.path.relpath(x, R), 0) + 1
@@ -241,7 +245,7 @@ def video():
                 vf += (f",drawbox=x=0:y=1660:w=iw:h=340:color=black@0.7:t=fill,drawtext=fontfile={FONTE}:textfile={tl_}:"
                        f"fontcolor=white:fontsize=130:line_spacing=24:x=(w-text_w)/2:y=1660+(340-text_h)/2")
             claro = [clareia(x) for x in src]
-            fc = "".join(f"[{j}:v]fps={FPS},{FULL}{claro[j]},trim=end_frame={cortes[j + 1] - cortes[j]},setpts=PTS-STARTPTS[c{j}];" for j in range(k))
+            fc = "".join(f"[{j}:v]setpts=PTS-STARTPTS,fps={FPS},{FULL}{claro[j]},trim=end_frame={cortes[j + 1] - cortes[j]},setpts=PTS-STARTPTS[c{j}];" for j in range(k))
             fc += "".join(f"[c{j}]" for j in range(k)) + f"concat=n={k}:v=1,{vf}[v]"
             ff(*ins, "-filter_complex", fc, "-map", "[v]", *ENC, "-frames:v", str(nf), str(s))
         else:   # painel 1920x2160 no meio, fundo da cor do vídeo
