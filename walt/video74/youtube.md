@@ -6,33 +6,33 @@
 
 **Thumb:** Walt à direita, olhar de alerta; à esquerda, foto de bar com um homem desfocado olhando por cima do ombro para um iPhone; seta vermelha no código. Texto: "HE SAW YOUR CODE".
 
-**Duração estimada:** 30:52
+**Duração:** 30:03
 
 ## Descrição
 
 Thieves watch people type their iPhone passcode in bars and restaurants, then steal the phone and empty bank accounts. In this video I show you how phone theft really works in 2026, from the bar stool to the pawn shop: the passcode watchers, the grab-and-run, the fake "your iPhone was found" text, SIM swapping, and where stolen phones end up. And the settings that make your iPhone worthless to them: Stolen Device Protection, Find My and Activation Lock, a locked Control Center, app locks, a carrier number lock, and a first-hour plan.
 
-📘 Every step, plus the first-hour checklist for the fridge, is in my printable workbook, The Phone Security Guide: https://phonesecurityguide.gumroad.com/l/phone-security-guide
+📘 My printable workbook, The Phone Security Guide, has 45 methods for your phone, in big letters, with boxes to tick: https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ## Chapters
 
 0:00 The man two stools down
 1:18 Part 1: The watcher
-5:12 Part 2: Stolen Device Protection
-6:49 Step 2: A better passcode
-7:33 Step 3: Lock the remote control
-8:26 Part 3: The grab
-10:51 Part 4: Find My and Activation Lock
-13:24 Part 5: The text that follows
-15:44 Part 6: Traveling with your phone
-17:04 Part 7: Stealing your number
-20:18 Step 4: A recovery contact
-20:36 Part 8: Lock your money apps
-22:18 Part 9: The first hour
-24:19 Part 10: Protect the whole family
-25:38 Part 11: Myths about phone theft
-27:22 Part 12: Where stolen phones go
-29:08 Recap on one screen
+4:52 Part 2: Stolen Device Protection
+6:34 Step 2: A better passcode
+7:12 Step 3: Lock the remote control
+8:19 Part 3: The grab
+10:32 Part 4: Find My and Activation Lock
+12:58 Part 5: The text that follows
+15:12 Part 6: Traveling with your phone
+16:33 Part 7: Stealing your number
+19:23 Step 4: A recovery contact
+19:48 Part 8: Lock your money apps
+21:30 Part 9: The first hour
+23:33 Part 10: Protect the whole family
+24:52 Part 11: Myths about phone theft
+26:39 Part 12: Where stolen phones go
+28:20 Recap: Make your iPhone worthless to thieves
 
 ## 📚 Sources
 
@@ -47,4 +47,4 @@ Thieves watch people type their iPhone passcode in bars and restaurants, then st
 • TechRadar, fake "iPhone found" texts: https://www.techradar.com/pro/lost-your-iphone-make-sure-you-dont-make-things-worse-by-falling-for-this-phishing-text-which-gives-you-hope
 • FCC, SIM swapping and port-out fraud: https://www.fcc.gov/sim-swap-and-port-out-fraud
 
-Stock footage: Mixkit (free license). Walt's stories are told by the channel's presenter character.
+Archival footage: Prelinger Archives, archive.org (public domain). Walt's stories are told by the channel's presenter character.

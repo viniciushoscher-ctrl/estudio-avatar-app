@@ -352,7 +352,7 @@
    "tipo": "lista",
    "titulo": "Make your iPhone worthless to thieves",
    "num": true,
-   "revelar": 0,
+   "revelar": 1,
    "itens": [
     [
      "Hide your passcode",
@@ -385,6 +385,624 @@
    ],
    "rod": "Walter Harper Tips",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3d1414,#120303)"
+  },
+  "cold": {
+   "tipo": "lista",
+   "titulo": "Phone thieves in 2026",
+   "num": false,
+   "revelar": 1,
+   "itens": [
+    [
+     "They want six numbers",
+     "your passcode",
+     "🔢"
+    ],
+    [
+     "He watches your thumb",
+     "from two stools away",
+     "👀"
+    ],
+    [
+     "Apple never texts",
+     "“your phone was found”",
+     "🚫"
+    ],
+    [
+     "Old iPhones get stolen too",
+     "sold for parts",
+     "📱"
+    ],
+    [
+     "One switch",
+     "turns it into a brick",
+     "🧱"
+    ]
+   ]
+  },
+  "bar": {
+   "tipo": "lista",
+   "titulo": "At the restaurant bar",
+   "num": false,
+   "revelar": 1,
+   "itens": [
+    [
+     "A friendly man asks about the game",
+     "you unlock it to show your grandson",
+     "🍺"
+    ],
+    [
+     "By the time you get home",
+     "Apple password changed · bank app open",
+     "🏦"
+    ]
+   ]
+  },
+  "sete": {
+   "emo": "🛡️",
+   "titulo": "7 protections",
+   "corpo": "one step at a time · big and clear"
+  },
+  "watcher": {
+   "tipo": "lista",
+   "titulo": "Part 1 · The watcher",
+   "num": false,
+   "revelar": 1,
+   "itens": [
+    [
+     "Grab and run",
+     "wipe it and sell it",
+     "🏃"
+    ],
+    [
+     "They watch you type the code",
+     "reported in many US cities",
+     "👀"
+    ],
+    [
+     "With your code they can…",
+     "lock you out · turn off Find My · open your bank",
+     "🔓"
+    ],
+    [
+     "Thousands lost in one night",
+     "and years of photos",
+     "💸"
+    ],
+    [
+     "The passcode was the master key",
+     "Apple set out to close that hole",
+     "🔑"
+    ]
+   ]
+  },
+  "placar": {
+   "emo": "7️⃣",
+   "titulo": "Keep count with me",
+   "corpo": "7 protections · all on one screen at the end"
+  },
+  "contra": {
+   "emo": "🤔",
+   "titulo": "A long code keeps you safe?",
+   "corpo": "No. Not if someone watched you type it."
+  },
+  "truques": {
+   "tipo": "lista",
+   "titulo": "Their tricks",
+   "num": false,
+   "revelar": 1,
+   "itens": [
+    [
+     "“Can I borrow your phone?”",
+     "“let me add my number”",
+     "🙋"
+    ],
+    [
+     "Late at night",
+     "everybody is a little careless",
+     "🌙"
+    ]
+   ]
+  },
+  "p1": {
+   "tipo": "lista",
+   "titulo": "Protection 1 · Hide your passcode",
+   "num": false,
+   "revelar": 1,
+   "itens": [
+    [
+     "Like your ATM PIN",
+     "nobody looks over your shoulder",
+     "🏧"
+    ],
+    [
+     "Use your face in public",
+     "or cup your hand",
+     "🙈"
+    ],
+    [
+     "Never hand it over unlocked",
+     "they can say their number",
+     "✋"
+    ],
+    [
+     "Guard it like your bank card",
+     "it holds more than your card",
+     "💳"
+    ],
+    [
+     "Pocket or bag",
+     "not face up on the table",
+     "👜"
+    ]
+   ]
+  },
+  "tres": {
+   "emo": "✅",
+   "titulo": "3 of 7 done",
+   "corpo": "next: the grab-and-run thief"
+  },
+  "grab": {
+   "tipo": "lista",
+   "titulo": "Part 3 · The grab",
+   "num": false,
+   "revelar": 1,
+   "itens": [
+    [
+     "Café table, near the edge",
+     "a scooter, a hand, gone",
+     "🛵"
+    ],
+    [
+     "Two seconds",
+     "he sells the phone itself",
+     "⏱️"
+    ],
+    [
+     "Front pocket or zipped bag",
+     "not the table, not the back pocket",
+     "👖"
+    ],
+    [
+     "Bag across your body",
+     "zipper toward you",
+     "🎒"
+    ],
+    [
+     "A phone strap",
+     "old-fashioned works",
+     "🔗"
+    ],
+    [
+     "Near the curb",
+     "two hands, or put it away",
+     "🚶"
+    ],
+    [
+     "Car seat or cup holder",
+     "an invitation",
+     "🚗"
+    ],
+    [
+     "Hide it before you arrive",
+     "not after you park",
+     "🅿️"
+    ],
+    [
+     "Ray, at the hardware store",
+     "the window cost more than the phone",
+     "🔨"
+    ]
+   ]
+  },
+  "tijolo": {
+   "emo": "🧱",
+   "titulo": "A stolen iPhone can be worth very little",
+   "corpo": "next: Find My and Activation Lock"
+  },
+  "perdido": {
+   "tipo": "lista",
+   "titulo": "If it is ever stolen",
+   "num": false,
+   "revelar": 1,
+   "itens": [
+    [
+     "icloud.com/find",
+     "or a family member’s iPhone",
+     "🗺️"
+    ],
+    [
+     "Mark As Lost",
+     "locks it · stops Apple Pay · shows a number",
+     "🔒"
+    ],
+    [
+     "Call your phone company",
+     "then the police · don’t chase the dot",
+     "📞"
+    ],
+    [
+     "Know your serial number",
+     "Settings › General › About",
+     "🔢"
+    ],
+    [
+     "Share location with family",
+     "in the Find My app",
+     "👨‍👩‍👧"
+    ]
+   ]
+  },
+  "depois": {
+   "emo": "📩",
+   "titulo": "The trick that comes after",
+   "corpo": "he comes after the one person who can unlock it: you"
+  },
+  "falsa": {
+   "tipo": "msgs",
+   "titulo": "Part 5 · The text that follows",
+   "tag": "FAKE",
+   "msgs": [
+    {
+     "de": "Unknown number",
+     "txt": "Apple: Your lost iPhone has been found. View its location here: apple-find.example"
+    }
+   ],
+   "rod": "Apple never sends this"
+  },
+  "pagina": {
+   "tipo": "lista",
+   "titulo": "The fake Apple page",
+   "num": false,
+   "revelar": 1,
+   "itens": [
+    [
+     "Looks exactly like Apple",
+     "asks for your password",
+     "🎣"
+    ],
+    [
+     "Apple never texts",
+     "“your phone was found”",
+     "🚫"
+    ],
+    [
+     "“Apple Support” calling",
+     "no one real asks for your password",
+     "☎️"
+    ],
+    [
+     "“Remove it from your account”",
+     "never",
+     "⛔"
+    ],
+    [
+     "Your number on the lock screen",
+     "still a good idea",
+     "📱"
+    ],
+    [
+     "My friend from church",
+     "he called me first",
+     "⛪"
+    ]
+   ]
+  },
+  "guia": {
+   "emo": "📘",
+   "titulo": "The Phone Security Guide",
+   "corpo": "45 methods · big letters · boxes to tick"
+  },
+  "viagem": {
+   "tipo": "lista",
+   "titulo": "Part 6 · Traveling",
+   "num": false,
+   "revelar": 1,
+   "itens": [
+    [
+     "Airports, stations, tourist spots",
+     "lost more often than stolen",
+     "✈️"
+    ],
+    [
+     "The security tray",
+     "the number one place",
+     "🧺"
+    ],
+    [
+     "Charging stations",
+     "stay right next to it",
+     "🔌"
+    ],
+    [
+     "Hotel: same spot every night",
+     "check before you leave",
+     "🛏️"
+    ],
+    [
+     "Phoenix: the seat pocket",
+     "Find My showed it at the gate",
+     "📍"
+    ]
+   ]
+  },
+  "chip": {
+   "tipo": "lista",
+   "titulo": "Part 7 · Stealing your number",
+   "num": false,
+   "revelar": 1,
+   "itens": [
+    [
+     "He wants your number",
+     "not your phone",
+     "☎️"
+    ],
+    [
+     "He calls your phone company",
+     "“move my number to a new SIM”",
+     "🎭"
+    ],
+    [
+     "Your phone: No Service or SOS",
+     "your bank codes go to him",
+     "📵"
+    ],
+    [
+     "Warning sign",
+     "no signal at home? call them now",
+     "⚠️"
+    ]
+   ]
+  },
+  "pin": {
+   "tipo": "lista",
+   "titulo": "Protection 6 · Number lock",
+   "num": false,
+   "revelar": 1,
+   "itens": [
+    [
+     "Ask for a number lock",
+     "port-out PIN · account PIN",
+     "🔐"
+    ],
+    [
+     "Or go to the store",
+     "bring your ID",
+     "🏪"
+    ],
+    [
+     "Write the PIN down",
+     "keep it with your papers",
+     "📝"
+    ],
+    [
+     "SIM PIN on the iPhone",
+     "Settings › Cellular",
+     "📶"
+    ],
+    [
+     "Careful",
+     "3 wrong tries locks the SIM",
+     "⚠️"
+    ],
+    [
+     "Watch your mail",
+     "“your SIM was changed”?",
+     "✉️"
+    ],
+    [
+     "“Oh yes, we can add that”",
+     "nobody had told me",
+     "👍"
+    ],
+    [
+     "Someone to help you back in",
+     "a recovery contact, next",
+     "🤝"
+    ]
+   ]
+  },
+  "apps": {
+   "tipo": "lista",
+   "titulo": "Part 8 · Lock your money apps",
+   "num": false,
+   "revelar": 1,
+   "itens": [
+    [
+     "Unlocked phone in his hand",
+     "he can open any app",
+     "📲"
+    ],
+    [
+     "Your bank app",
+     "Require Face ID",
+     "🏦"
+    ],
+    [
+     "Any app",
+     "press and hold › Require Face ID",
+     "👆"
+    ],
+    [
+     "Money · email · photos",
+     "lock those",
+     "🗂️"
+    ],
+    [
+     "Four apps, two minutes",
+     "even the grandson can’t peek",
+     "⏲️"
+    ],
+    [
+     "Apple Pay",
+     "needs your face every time",
+     "💳"
+    ]
+   ]
+  },
+  "hora": {
+   "tipo": "lista",
+   "titulo": "Part 9 · The first hour",
+   "num": true,
+   "revelar": 1,
+   "itens": [
+    [
+     "Mark As Lost",
+     "icloud.com/find"
+    ],
+    [
+     "Call your phone company",
+     "suspend the line"
+    ],
+    [
+     "Call your bank",
+     "number on the back of your card"
+    ],
+    [
+     "Change your Apple password",
+     "and your email password"
+    ],
+    [
+     "File a police report",
+     "give them the Find My location"
+    ],
+    [
+     "Don’t remove or erase it",
+     "it stays locked to you"
+    ]
+   ],
+   "sub": "make the plan now, while you’re calm"
+  },
+  "novo": {
+   "tipo": "lista",
+   "titulo": "Your new phone",
+   "num": false,
+   "revelar": 1,
+   "itens": [
+    [
+     "Restore from iCloud Backup",
+     "photos and contacts come back",
+     "☁️"
+    ],
+    [
+     "Remove the old phone last",
+     "only when it’s gone for good",
+     "🗑️"
+    ]
+   ]
+  },
+  "familia": {
+   "tipo": "lista",
+   "titulo": "Part 10 · The whole family",
+   "num": false,
+   "revelar": 1,
+   "itens": [
+    [
+     "Teens, college kids, parents",
+     "anyone can be a target",
+     "👨‍👩‍👧‍👦"
+    ],
+    [
+     "Family dinner check",
+     "Stolen Device Protection · Find My · passcode",
+     "🍽️"
+    ],
+    [
+     "“What’s that?”",
+     "I’ll bet you a cup of coffee",
+     "☕"
+    ],
+    [
+     "Do it as a team",
+     "one reads, one taps",
+     "🤝"
+    ],
+    [
+     "First-hour card on the fridge",
+     "six steps",
+     "🧲"
+    ]
+   ]
+  },
+  "mitos": {
+   "tipo": "lista",
+   "titulo": "Part 11 · Myths",
+   "num": false,
+   "revelar": 1,
+   "itens": [
+    [
+     "Turn off Find My to save battery",
+     "no: it uses almost none",
+     "❌"
+    ],
+    [
+     "Airplane Mode hides it",
+     "newer iPhones can still be found",
+     "❌"
+    ],
+    [
+     "My phone is too old",
+     "it sells for parts",
+     "❌"
+    ],
+    [
+     "Locked means safe",
+     "only if no one saw your code",
+     "❌"
+    ],
+    [
+     "Insurance covers everything",
+     "not your bank, not your photos",
+     "❌"
+    ],
+    [
+     "Only young people",
+     "anyone who looks distracted",
+     "❌"
+    ]
+   ]
+  },
+  "destino": {
+   "tipo": "lista",
+   "titulo": "Part 12 · Where stolen phones go",
+   "num": false,
+   "revelar": 1,
+   "itens": [
+    [
+     "Sold for parts",
+     "screen, camera, battery",
+     "🔧"
+    ],
+    [
+     "Shipped overseas",
+     "boxes of locked iPhones",
+     "📦"
+    ],
+    [
+     "Your settings make it worthless",
+     "word gets around",
+     "🛡️"
+    ],
+    [
+     "Buying a used iPhone?",
+     "it must be fully erased",
+     "🛒"
+    ],
+    [
+     "The Hello test",
+     "Hello screen means OK",
+     "👋"
+    ]
+   ]
+  },
+  "gentil": {
+   "emo": "😊",
+   "titulo": "Most people are kind",
+   "corpo": "these settings are for the one bad day"
+  },
+  "noite": {
+   "emo": "🌙",
+   "titulo": "Twenty minutes tonight",
+   "corpo": "make it not worth stealing"
   }
  },
  "fundo": "radial-gradient(110% 90% at 50% 25%,#3d1414,#120303)"

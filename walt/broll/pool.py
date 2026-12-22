@@ -1,4 +1,5 @@
 """Cenas em vídeo com MENOS pedidos à Mixkit (que bloqueia quem pede muito): busca ~30 temas amplos,
+# NÃO USAR (22/12/2026): os termos da Mixkit (item 9.10) proíbem baixar em massa por script. Mantido só como registro.
 escolhe para cada linha [b:] o clipe cujo nome mais combina com a cena (sem repetir), confere a licença
 (videoFree) só dos escolhidos e baixa. Escreve walt/videoNN/broll.json no mesmo formato do broll.py.
   PAUSA=15 python pool.py 74"""
