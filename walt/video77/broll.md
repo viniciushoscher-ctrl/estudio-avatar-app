@@ -4,7 +4,7 @@ Só fontes livres: filme antigo em domínio público (archive.org) ou licença l
 
 | Linha | Começa em | Dura | Cena | Busca |
 |---|---|---|---|---|
-| 9 | 0:59 | 10 s | telephone ringing and a woman answering, vintage film | phone, grandmother, home |
-| 20 | 3:03 | 11 s | bank teller window with a customer, vintage film | bank, money |
-| 40 | 6:59 | 14 s | neighbors talking over a fence, vintage film | street, senior |
-| 99 | 18:37 | 14 s | rain on a window or a rainy street, vintage film | home, street |
+| 9 | 1:10 | 11 s | telephone ringing and a woman answering, vintage film | phone, grandmother, home |
+| 20 | 3:38 | 14 s | bank teller window with a customer, vintage film | bank, money |
+| 40 | 8:18 | 17 s | neighbors talking over a fence, vintage film | street, senior |
+| 99 | 22:01 | 17 s | rain on a window or a rainy street, vintage film | home, street |

@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, apontando para a tela com cara séria; à esquerda, iPhone grande com um balão de mensagem de número desconhecido "Hi Linda! Golf Saturday?" circulado em vermelho com seta. Texto: "NOT A MISTAKE!".
 
-**Duração estimada:** 30:12 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 35:41 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -21,18 +21,18 @@ The conversation is a dramatization, put together from what the FBI and the FTC 
 ## Chapters
 
 0:00 The text that wasn't a mistake
-0:51 Day 1: Hi Linda
-3:08 Day 4: Good morning, Frank
-5:31 Day 9: Let's use another app
-7:34 Day 16: I don't like to talk about money
-8:51 Day 21: Only five hundred dollars
-10:01 Day 24: Take some out
-11:08 Day 38: If the bank asks
-12:33 Day 52: The first fee
-14:13 Day 58: The second fee
-14:54 Day 63: Not delivered
-16:29 What's new: The courier
-19:50 Practice: Is this a mistake?
+1:01 Day 1: Hi Linda
+3:43 Day 4: Good morning, Frank
+6:33 Day 9: Let's use another app
+8:58 Day 16: I don't like to talk about money
+10:28 Day 21: Only five hundred dollars
+11:51 Day 24: Take some out
+13:09 Day 38: If the bank asks
+14:51 Day 52: The first fee
+16:49 Day 58: The second fee
+17:38 Day 63: Not delivered
+19:29 What's new: The courier
+23:28 Practice: Is this a mistake?
 
 ## 📚 Sources
 

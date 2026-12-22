@@ -26,9 +26,9 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent; W = AQUI.parent; M = W / "motor-iphone"
 sys.path.insert(0, str(M))
 import painel as P
-# ritmo REAL da voz, medido em 245 falas gravadas dos vídeos 61 e 74 (22/12): cada fala dura 1,25 s + 0,263 s por palavra
-# (linha longa sai mais rápida por palavra que linha curta), mais 0,45 s entre falas. O viradas.py usa 0,384 e exagera.
-RITMO, FIXO, GAP, MINIMO = 0.263, 1.25, 0.45, 1810
+# ritmo REAL da voz já com o pós-processo (tom -0,7 st, ritmo 0,88): 1,64 s por fala + 0,31 s por palavra (vídeo 64, 22/12;
+# o 74 pronto dá 1,90 + 0,30), mais 0,45 s entre falas. Não medir os wav crus da narração: eles são 12% mais curtos.
+RITMO, FIXO, GAP, MINIMO = 0.31, 1.64, 0.45, 1810
 CLIPE = 5.8                       # duração média de um clipe pronto do Walt
 LIVRO = "https://phonesecurityguide.gumroad.com/l/phone-security-guide"
 fala = lambda l: re.sub(r"\[[^\]]*\]", "", l).strip()

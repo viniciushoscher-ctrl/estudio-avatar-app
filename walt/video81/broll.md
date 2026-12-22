@@ -4,6 +4,6 @@ Só fontes livres: filme antigo em domínio público (archive.org) ou licença l
 
 | Linha | Começa em | Dura | Cena | Busca |
 |---|---|---|---|---|
-| 30 | 5:47 | 14 s | car ride on a country road, vintage film | car, travel, family |
-| 111 | 24:37 | 11 s | eggs and breakfast in a kitchen, vintage film | kitchen, home |
-| 112 | 24:48 | 12 s | downtown street with shops, vintage film | street, car, shopping |
+| 30 | 6:51 | 17 s | car ride on a country road, vintage film | car, travel, family |
+| 111 | 29:05 | 13 s | eggs and breakfast in a kitchen, vintage film | kitchen, home |
+| 112 | 29:18 | 14 s | downtown street with shops, vintage film | street, car, shopping |

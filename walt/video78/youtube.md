@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, sobrancelha erguida, dedo na boca pedindo silêncio; à esquerda, iPhone grande na tela Recents com uma chamada perdida "1 ring" circulada em vermelho com seta. Texto: "DON'T CALL BACK!".
 
-**Duração estimada:** 30:51 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 36:28 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -19,16 +19,16 @@ We say clearly what is confirmed by the FCC and the FTC, and what is only the mo
 ## Chapters
 
 0:00 The ring that wants you to call back
-0:48 #1: One ring, then nothing
-3:32 #2: You say hello, and nobody's there
-5:03 #3: A number that looks just like yours
-6:04 #4: Your own number is calling you
-7:25 #5: Press one to stop these calls
-8:53 #6: The sheriff on your screen
-10:12 #7: Two calls in a row
-11:19 #8: Half a voicemail
-13:24 #9: Can you hear me?
-14:39 Your turn: What did they want?
+0:57 #1: One ring, then nothing
+4:11 #2: You say hello, and nobody's there
+5:59 #3: A number that looks just like yours
+7:12 #4: Your own number is calling you
+8:46 #5: Press one to stop these calls
+10:29 #6: The sheriff on your screen
+12:03 #7: Two calls in a row
+13:23 #8: Half a voicemail
+15:51 #9: Can you hear me?
+17:20 Your turn: What did they want?
 
 ## 📚 Sources
 

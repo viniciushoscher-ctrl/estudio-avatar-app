@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, dedo nos lábios pedindo silêncio; à esquerda, iPhone bloqueado na mesa de um restaurante com avisos à vista (banco, farmácia, código). Texto: "IT'S TALKING!".
 
-**Duração estimada:** 30:27 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 35:59 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -19,16 +19,16 @@ The ten strangers, the messages and the names on the phone screens are made up f
 ## Chapters
 
 0:00 Ten strangers, one phone
-2:11 Stranger 1: The waiter
-4:01 Stranger 2: Seat 14B
-5:37 Stranger 3: The line at the pharmacy
-7:05 Stranger 4: The waiting room
-9:44 Stranger 5: The one who reads codes
-11:29 Stranger 6: The one who swipes
-13:21 Stranger 7: The one who talks to it
-14:49 Stranger 8: The repairman
-16:34 Stranger 9: The one with all night
-18:45 Stranger 10: The paramedic
+2:36 Stranger 1: The waiter
+4:46 Stranger 2: Seat 14B
+6:39 Stranger 3: The line at the pharmacy
+8:23 Stranger 4: The waiting room
+11:30 Stranger 5: The one who reads codes
+13:34 Stranger 6: The one who swipes
+15:47 Stranger 7: The one who talks to it
+17:31 Stranger 8: The repairman
+19:35 Stranger 9: The one with all night
+22:10 Stranger 10: The paramedic
 
 ## 📚 Sources
 
