@@ -558,357 +558,407 @@
  },
  "cartoes": {
   "n1": {
-   "titulo": "#1 · The grandchild in trouble",
+   "titulo": "<style>#card-n1 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-n1 .corpo b{font-weight:800}#card-n1 .rod{bottom:100px;font-size:50px}</style>#1 · The grandchild in trouble",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "👦",
    "corpo": "“Grandpa, it’s me. Please don’t tell Mom.”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "s1": {
-   "titulo": "Say this",
+   "titulo": "<style>#card-s1 .corpo{font-size:104px;line-height:1.28;left:110px;right:110px}#card-s1 .corpo b{font-weight:800}#card-s1 .rod{bottom:100px;font-size:50px}</style>Say this",
    "rod": "#1 · The grandchild in trouble",
+   "tipo": "texto",
    "emo": "🗣️",
    "corpo": "<b>“Let me call you right back, on your usual number.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "n2": {
-   "titulo": "#2 · The call from your bank",
+   "titulo": "<style>#card-n2 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-n2 .corpo b{font-weight:800}#card-n2 .rod{bottom:100px;font-size:50px}</style>#2 · The call from your bank",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "🏦",
    "corpo": "“Read me the code we just sent you.”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "s2": {
-   "titulo": "Say this",
+   "titulo": "<style>#card-s2 .corpo{font-size:104px;line-height:1.28;left:110px;right:110px}#card-s2 .corpo b{font-weight:800}#card-s2 .rod{bottom:100px;font-size:50px}</style>Say this",
    "rod": "#2 · The call from your bank",
+   "tipo": "texto",
    "emo": "🗣️",
    "corpo": "<b>“I’ll call you back on the number on my card.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "n3": {
-   "titulo": "#3 · The toll you didn’t pay",
+   "titulo": "<style>#card-n3 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-n3 .corpo b{font-weight:800}#card-n3 .rod{bottom:100px;font-size:50px}</style>#3 · The toll you didn’t pay",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "🛣️",
    "corpo": "“Pay today or a late fee applies.”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "s3": {
-   "titulo": "Say this",
+   "titulo": "<style>#card-s3 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s3 .corpo b{font-weight:800}#card-s3 .rod{bottom:100px;font-size:50px}</style>Say this",
    "rod": "#3 · The toll you didn’t pay",
+   "tipo": "texto",
    "emo": "🗣️",
    "corpo": "<b>“I don’t pay anything from a text link.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "n4": {
-   "titulo": "#4 · The package that couldn’t be delivered",
+   "titulo": "<style>#card-n4 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-n4 .corpo b{font-weight:800}#card-n4 .rod{bottom:100px;font-size:50px}</style>#4 · The package that couldn’t be delivered",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "📦",
    "corpo": "“Confirm your address and pay a small fee.”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "s4": {
-   "titulo": "Say this",
+   "titulo": "<style>#card-s4 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s4 .corpo b{font-weight:800}#card-s4 .rod{bottom:100px;font-size:50px}</style>Say this",
    "rod": "#4 · The package that couldn’t be delivered",
+   "tipo": "texto",
    "emo": "🗣️",
    "corpo": "<b>“I’ll check it in the store’s app.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "n5": {
-   "titulo": "#5 · The frozen screen",
+   "titulo": "<style>#card-n5 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-n5 .corpo b{font-weight:800}#card-n5 .rod{bottom:100px;font-size:50px}</style>#5 · The frozen screen",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "🖥️",
    "corpo": "“Your computer is infected. Call now.”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "s5": {
-   "titulo": "Say this",
+   "titulo": "<style>#card-s5 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s5 .corpo b{font-weight:800}#card-s5 .rod{bottom:100px;font-size:50px}</style>Say this",
    "rod": "#5 · The frozen screen",
+   "tipo": "texto",
    "emo": "🗣️",
    "corpo": "<b>“I’m closing this now.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "n6": {
-   "titulo": "#6 · The Medicare call",
+   "titulo": "<style>#card-n6 .corpo{font-size:104px;line-height:1.28;left:110px;right:110px}#card-n6 .corpo b{font-weight:800}#card-n6 .rod{bottom:100px;font-size:50px}</style>#6 · The Medicare call",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "🩺",
    "corpo": "“We’re sending your new card. Your number, please?”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "s6": {
-   "titulo": "Say this",
+   "titulo": "<style>#card-s6 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s6 .corpo b{font-weight:800}#card-s6 .rod{bottom:100px;font-size:50px}</style>Say this",
    "rod": "#6 · The Medicare call",
+   "tipo": "texto",
    "emo": "🗣️",
    "corpo": "<b>“I’ll talk to my doctor about it.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "n7": {
-   "titulo": "#7 · The suspended Social Security number",
+   "titulo": "<style>#card-n7 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-n7 .corpo b{font-weight:800}#card-n7 .rod{bottom:100px;font-size:50px}</style>#7 · The suspended Social Security number",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "🪪",
    "corpo": "“Press one, or face arrest.”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "s7": {
-   "titulo": "Say this",
+   "titulo": "<style>#card-s7 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s7 .corpo b{font-weight:800}#card-s7 .rod{bottom:100px;font-size:50px}</style>Say this",
    "rod": "#7 · The suspended Social Security number",
+   "tipo": "texto",
    "emo": "🗣️",
    "corpo": "<b>“Social Security can send me a letter.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "n8": {
-   "titulo": "#8 · The IRS wants money today",
+   "titulo": "<style>#card-n8 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-n8 .corpo b{font-weight:800}#card-n8 .rod{bottom:100px;font-size:50px}</style>#8 · The IRS wants money today",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "🧾",
    "corpo": "“An officer is on his way.”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "s8": {
-   "titulo": "Say this",
+   "titulo": "<style>#card-s8 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s8 .corpo b{font-weight:800}#card-s8 .rod{bottom:100px;font-size:50px}</style>Say this",
    "rod": "#8 · The IRS wants money today",
+   "tipo": "texto",
    "emo": "🗣️",
    "corpo": "<b>“Send it in writing.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "n9": {
-   "titulo": "#9 · The sweetheart you’ve never met",
+   "titulo": "<style>#card-n9 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-n9 .corpo b{font-weight:800}#card-n9 .rod{bottom:100px;font-size:50px}</style>#9 · The sweetheart you’ve never met",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "💌",
    "corpo": "“I just need help with a plane ticket.”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "s9": {
-   "titulo": "Say this",
+   "titulo": "<style>#card-s9 .corpo{font-size:104px;line-height:1.28;left:110px;right:110px}#card-s9 .corpo b{font-weight:800}#card-s9 .rod{bottom:100px;font-size:50px}</style>Say this",
    "rod": "#9 · The sweetheart you’ve never met",
+   "tipo": "texto",
    "emo": "🗣️",
    "corpo": "<b>“If we haven’t met in person, I don’t send money.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "n10": {
-   "titulo": "#10 · The text from a wrong number",
+   "titulo": "<style>#card-n10 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-n10 .corpo b{font-weight:800}#card-n10 .rod{bottom:100px;font-size:50px}</style>#10 · The text from a wrong number",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "💬",
    "corpo": "“Hi, is this Linda?”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "s10": {
-   "titulo": "Say this",
+   "titulo": "<style>#card-s10 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s10 .corpo b{font-weight:800}#card-s10 .rod{bottom:100px;font-size:50px}</style>Say this",
    "rod": "#10 · The text from a wrong number",
+   "tipo": "texto",
    "emo": "🗣️",
    "corpo": "<b>“No answer. Delete it, and report junk.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "n11": {
-   "titulo": "#11 · The can’t-lose investment",
+   "titulo": "<style>#card-n11 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-n11 .corpo b{font-weight:800}#card-n11 .rod{bottom:100px;font-size:50px}</style>#11 · The can’t-lose investment",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "📈",
    "corpo": "“Look how much I made this week.”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "s11": {
-   "titulo": "Say this",
+   "titulo": "<style>#card-s11 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s11 .corpo b{font-weight:800}#card-s11 .rod{bottom:100px;font-size:50px}</style>Say this",
    "rod": "#11 · The can’t-lose investment",
+   "tipo": "texto",
    "emo": "🗣️",
    "corpo": "<b>“I don’t invest with anyone I met online.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "n12": {
-   "titulo": "#12 · Pay me with a gift card",
+   "titulo": "<style>#card-n12 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-n12 .corpo b{font-weight:800}#card-n12 .rod{bottom:100px;font-size:50px}</style>#12 · Pay me with a gift card",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "🎁",
    "corpo": "“Scratch the back and read me the numbers.”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "s12": {
-   "titulo": "Say this",
+   "titulo": "<style>#card-s12 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s12 .corpo b{font-weight:800}#card-s12 .rod{bottom:100px;font-size:50px}</style>Say this",
    "rod": "#12 · Pay me with a gift card",
+   "tipo": "texto",
    "emo": "🗣️",
    "corpo": "<b>“Gift cards are for gifts.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "n13": {
-   "titulo": "#13 · You won a prize",
+   "titulo": "<style>#card-n13 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-n13 .corpo b{font-weight:800}#card-n13 .rod{bottom:100px;font-size:50px}</style>#13 · You won a prize",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "🏆",
    "corpo": "“Just a small fee to claim it.”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "s13": {
-   "titulo": "Say this",
+   "titulo": "<style>#card-s13 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s13 .corpo b{font-weight:800}#card-s13 .rod{bottom:100px;font-size:50px}</style>Say this",
    "rod": "#13 · You won a prize",
+   "tipo": "texto",
    "emo": "🗣️",
    "corpo": "<b>“If I have to pay, I didn’t win.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "n14": {
-   "titulo": "#14 · You missed jury duty",
+   "titulo": "<style>#card-n14 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-n14 .corpo b{font-weight:800}#card-n14 .rod{bottom:100px;font-size:50px}</style>#14 · You missed jury duty",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "⚖️",
    "corpo": "“There’s a warrant for your arrest.”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "s14": {
-   "titulo": "Say this",
+   "titulo": "<style>#card-s14 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s14 .corpo b{font-weight:800}#card-s14 .rod{bottom:100px;font-size:50px}</style>Say this",
    "rod": "#14 · You missed jury duty",
+   "tipo": "texto",
    "emo": "🗣️",
    "corpo": "<b>“I’ll call the courthouse myself.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "n15": {
-   "titulo": "#15 · Your power will be shut off",
+   "titulo": "<style>#card-n15 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-n15 .corpo b{font-weight:800}#card-n15 .rod{bottom:100px;font-size:50px}</style>#15 · Your power will be shut off",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "💡",
    "corpo": "“A truck is on its way.”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "s15": {
-   "titulo": "Say this",
+   "titulo": "<style>#card-s15 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s15 .corpo b{font-weight:800}#card-s15 .rod{bottom:100px;font-size:50px}</style>Say this",
    "rod": "#15 · Your power will be shut off",
+   "tipo": "texto",
    "emo": "🗣️",
    "corpo": "<b>“I’ll call the number on my bill.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "n16": {
-   "titulo": "#16 · The order you didn’t place",
+   "titulo": "<style>#card-n16 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-n16 .corpo b{font-weight:800}#card-n16 .rod{bottom:100px;font-size:50px}</style>#16 · The order you didn’t place",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "📺",
    "corpo": "“Press one to cancel the TV.”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "s16": {
-   "titulo": "Say this",
+   "titulo": "<style>#card-s16 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s16 .corpo b{font-weight:800}#card-s16 .rod{bottom:100px;font-size:50px}</style>Say this",
    "rod": "#16 · The order you didn’t place",
+   "tipo": "texto",
    "emo": "🗣️",
    "corpo": "<b>“I’ll check my orders myself.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "n17": {
-   "titulo": "#17 · Your account is locked",
+   "titulo": "<style>#card-n17 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-n17 .corpo b{font-weight:800}#card-n17 .rod{bottom:100px;font-size:50px}</style>#17 · Your account is locked",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "🔒",
    "corpo": "“Sign in here to unlock it.”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "n18": {
-   "titulo": "#18 · The QR code on the parking meter",
+   "titulo": "<style>#card-n18 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-n18 .corpo b{font-weight:800}#card-n18 .rod{bottom:100px;font-size:50px}</style>#18 · The QR code on the parking meter",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "🅿️",
    "corpo": "“Scan to pay.”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "s18": {
-   "titulo": "Say this",
+   "titulo": "<style>#card-s18 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s18 .corpo b{font-weight:800}#card-s18 .rod{bottom:100px;font-size:50px}</style>Say this",
    "rod": "#18 · The QR code on the parking meter",
+   "tipo": "texto",
    "emo": "🗣️",
    "corpo": "<b>“I’ll use the city’s real app.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "n19": {
-   "titulo": "#19 · The charity after a disaster",
+   "titulo": "<style>#card-n19 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-n19 .corpo b{font-weight:800}#card-n19 .rod{bottom:100px;font-size:50px}</style>#19 · The charity after a disaster",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "🌪️",
    "corpo": "“Families need you today.”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "s19": {
-   "titulo": "Say this",
+   "titulo": "<style>#card-s19 .corpo{font-size:104px;line-height:1.28;left:110px;right:110px}#card-s19 .corpo b{font-weight:800}#card-s19 .rod{bottom:100px;font-size:50px}</style>Say this",
    "rod": "#19 · The charity after a disaster",
+   "tipo": "texto",
    "emo": "🗣️",
    "corpo": "<b>“I’ll give through their website, which I’ll type myself.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "n20": {
-   "titulo": "#20 · The man at the door",
+   "titulo": "<style>#card-n20 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-n20 .corpo b{font-weight:800}#card-n20 .rod{bottom:100px;font-size:50px}</style>#20 · The man at the door",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "🚧",
    "corpo": "“I’ve got leftover asphalt. Cash only.”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "s20": {
-   "titulo": "Say this",
+   "titulo": "<style>#card-s20 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s20 .corpo b{font-weight:800}#card-s20 .rod{bottom:100px;font-size:50px}</style>Say this",
    "rod": "#20 · The man at the door",
+   "tipo": "texto",
    "emo": "🗣️",
    "corpo": "<b>“I’ll get three estimates.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "n21": {
-   "titulo": "#21 · The easy job from home",
+   "titulo": "<style>#card-n21 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-n21 .corpo b{font-weight:800}#card-n21 .rod{bottom:100px;font-size:50px}</style>#21 · The easy job from home",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "💼",
    "corpo": "“Deposit a little to unlock bigger tasks.”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "s21": {
-   "titulo": "Say this",
+   "titulo": "<style>#card-s21 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s21 .corpo b{font-weight:800}#card-s21 .rod{bottom:100px;font-size:50px}</style>Say this",
    "rod": "#21 · The easy job from home",
+   "tipo": "texto",
    "emo": "🗣️",
    "corpo": "<b>“Real jobs pay me. I don’t pay them.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "n22": {
-   "titulo": "#22 · We sent you too much",
+   "titulo": "<style>#card-n22 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-n22 .corpo b{font-weight:800}#card-n22 .rod{bottom:100px;font-size:50px}</style>#22 · We sent you too much",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "💸",
    "corpo": "“Could you send back the difference?”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "s22": {
-   "titulo": "Say this",
+   "titulo": "<style>#card-s22 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s22 .corpo b{font-weight:800}#card-s22 .rod{bottom:100px;font-size:50px}</style>Say this",
    "rod": "#22 · We sent you too much",
+   "tipo": "texto",
    "emo": "🗣️",
    "corpo": "<b>“I’ll check my balance with my bank.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "n23": {
-   "titulo": "#23 · Hi Mom, this is my new number",
+   "titulo": "<style>#card-n23 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-n23 .corpo b{font-weight:800}#card-n23 .rod{bottom:100px;font-size:50px}</style>#23 · Hi Mom, this is my new number",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "📱",
    "corpo": "“I dropped my phone. Can you pay this bill?”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "s23": {
-   "titulo": "Say this",
+   "titulo": "<style>#card-s23 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s23 .corpo b{font-weight:800}#card-s23 .rod{bottom:100px;font-size:50px}</style>Say this",
    "rod": "#23 · Hi Mom, this is my new number",
+   "tipo": "texto",
    "emo": "🗣️",
    "corpo": "<b>“Let me call your old number first.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "n24": {
-   "titulo": "#24 · The lost iPhone that was found",
+   "titulo": "<style>#card-n24 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-n24 .corpo b{font-weight:800}#card-n24 .rod{bottom:100px;font-size:50px}</style>#24 · The lost iPhone that was found",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "📍",
    "corpo": "“Sign in to see where it is.”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "s24": {
-   "titulo": "Say this",
+   "titulo": "<style>#card-s24 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s24 .corpo b{font-weight:800}#card-s24 .rod{bottom:100px;font-size:50px}</style>Say this",
    "rod": "#24 · The lost iPhone that was found",
+   "tipo": "texto",
    "emo": "🗣️",
    "corpo": "<b>“I only check Find My myself.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "n25": {
-   "titulo": "#25 · The money-back scammer",
+   "titulo": "<style>#card-n25 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-n25 .corpo b{font-weight:800}#card-n25 .rod{bottom:100px;font-size:50px}</style>#25 · The money-back scammer",
    "rod": "What they say",
+   "tipo": "texto",
    "emo": "🔁",
    "corpo": "“For a fee, we’ll recover it.”",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "s25": {
-   "titulo": "Say this",
+   "titulo": "<style>#card-s25 .corpo{font-size:104px;line-height:1.28;left:110px;right:110px}#card-s25 .corpo b{font-weight:800}#card-s25 .rod{bottom:100px;font-size:50px}</style>Say this",
    "rod": "#25 · The money-back scammer",
+   "tipo": "texto",
    "emo": "🗣️",
    "corpo": "<b>“I’ll report it to the FBI and my bank myself.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "master": {
-   "titulo": "The master sentence",
+   "titulo": "<style>#card-master .corpo{font-size:104px;line-height:1.28;left:110px;right:110px}#card-master .corpo b{font-weight:800}#card-master .rod{bottom:100px;font-size:50px}</style>The master sentence",
    "rod": "Write it on a card by the phone",
+   "tipo": "texto",
    "emo": "☎️",
    "corpo": "<b>“I’ll call you back, on a number I find myself.”</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "three": {
-   "titulo": "Every scam does 3 things",
+   "titulo": "<style>#card-three li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-three li em{font-size:61px;margin-top:6px}#card-three li span{top:90px}#card-three .rod{bottom:100px;font-size:50px}</style>Every scam does 3 things",
    "tipo": "lista",
    "num": true,
    "itens": [
@@ -930,7 +980,7 @@
    "rod": "Walter Harper Tips"
   },
   "hour": {
-   "titulo": "If you already paid",
+   "titulo": "<style>#card-hour li{font-size:59px;padding:30px 40px 30px 150px;margin-bottom:29px;border-radius:34px}#card-hour li em{font-size:47px;margin-top:6px}#card-hour li span{top:58px}#card-hour .rod{bottom:100px;font-size:50px}</style>If you already paid",
    "tipo": "lista",
    "num": true,
    "itens": [
@@ -964,21 +1014,23 @@
    "rod": "Walter Harper Tips"
   },
   "tally": {
-   "titulo": "Keep a tally",
+   "titulo": "<style>#card-tally .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-tally .corpo b{font-weight:800}#card-tally .rod{bottom:100px;font-size:50px}</style>Keep a tally",
    "rod": "We count them at the end",
+   "tipo": "texto",
    "emo": "✏️",
    "corpo": "How many of the 25 have already found <b>you</b>?",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "practice": {
-   "titulo": "Let’s practice",
+   "titulo": "<style>#card-practice .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-practice .corpo b{font-weight:800}#card-practice .rod{bottom:100px;font-size:50px}</style>Let’s practice",
+   "tipo": "texto",
    "emo": "🎭",
    "corpo": "I’ll be the scammer.<br><b>You be you.</b>",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)",
    "rod": "Walter Harper Tips"
   },
   "summary": {
-   "titulo": "25 scams, one sentence each",
+   "titulo": "<style>#card-summary li{font-size:48px;padding:24px 40px 24px 150px;margin-bottom:24px;border-radius:34px}#card-summary li em{font-size:39px;margin-top:6px}#card-summary li span{top:40px}#card-summary .rod{bottom:100px;font-size:50px}</style>25 scams, one sentence each",
    "tipo": "lista",
    "num": true,
    "itens": [

@@ -56,10 +56,26 @@ def cartao(corpo, avisos):
     elif tipo == "compara":
         lado = lambda s, cls: dict(t=s.partition(":")[0].strip(), itens=par(s.partition(":")[2]), cls=cls)
         c.update(tipo="compara", esq=lado(r[0], "bad"), dir=lado(r[1], "good"))
-    elif tipo == "texto": c.update(emo=r[0], corpo=r[1])
+    elif tipo == "texto": c.update(tipo="texto", emo=r[0], corpo=r[1])
     else: avisos.append(f"cartão {cid}: tipo '{tipo}' desconhecido")
     if cid == "summary": c["revelar"] = 0
     return cid, c
+
+def estilo(cid, c):
+    """Letra grande para o público 65+ e listas que cabem na tela (2160 px de altura), sem mexer no palco.html."""
+    q = f"#card-{cid}"
+    if c["tipo"] == "texto":
+        n = len(re.sub(r"<[^>]*>", "", c["corpo"])); f = 124 if n < 45 else 104 if n < 90 else 84
+        css = f"{q} .corpo{{font-size:{f}px;line-height:1.28;left:110px;right:110px}}{q} .corpo b{{font-weight:800}}"
+    elif c["tipo"] == "lista":
+        topo = 560 if c.get("sub") else 430; n = len(c["itens"]); h = min(300, (2160 - topo - 250) / n); vao = h * 0.13; util = h - vao
+        det = any(len(i) > 1 and i[1] for i in c["itens"]); f = min(76, util * (0.30 if det else 0.36)); e = f * 0.80
+        pad = max(8, (util - f * 1.22 - (e * 1.22 + 6 if det else 0)) / 2)
+        css = (f"{q} li{{font-size:{f:.0f}px;padding:{pad:.0f}px 40px {pad:.0f}px 150px;margin-bottom:{vao:.0f}px;border-radius:34px}}"
+               f"{q} li em{{font-size:{e:.0f}px;margin-top:6px}}{q} li span{{top:{(util - 80) / 2:.0f}px}}")
+    elif c["tipo"] == "msgs": css = f"{q} .bx .m{{font-size:66px}}{q} .bx .m small{{font-size:46px}}{q} .bx .tag{{font-size:48px}}"
+    else: css = f"{q} .col p{{font-size:58px}}{q} .col h5{{font-size:66px}}"
+    c["titulo"] = f"<style>{css}{q} .rod{{bottom:100px;font-size:50px}}</style>" + c["titulo"]
 
 def biblioteca(v):
     """id da tela -> [(arquivo, tela)] dos outros vídeos, do mais novo para o mais velho."""
@@ -139,7 +155,9 @@ def fecha(v):
     (R / "montagem.json").write_text(json.dumps(plano, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     T = telas(v, linhas, prop)
     grad = "radial-gradient(110% 90% at 50% 25%,{0},#05070c)".format(H.get("FUNDO", "#0d1a2a"))
-    for c in cards.values(): c.setdefault("fundo", grad); c.setdefault("rod", "Walter Harper Tips")
+    for c in cards.values():
+        c.setdefault("fundo", grad); c.setdefault("rod", "Walter Harper Tips")
+    for k, c in cards.items(): estilo(k, c)
     (M / f"telas/v{v}.json").write_text(json.dumps(dict(telas=T, cartoes=cards, fundo=grad), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     # tempos, capítulos, cenas
     t, cap, cenas, ini = 0.0, [(0, H.get("H", "The hook"))], [], []
