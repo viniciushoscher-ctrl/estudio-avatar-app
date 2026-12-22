@@ -6,13 +6,12 @@
   ],
   "49": [
    "v04/fala-012"
+  ],
+  "28": [
+   "v07/fala-075"
   ]
  },
  "no_lugar": {
-  "27": [
-   "v08/fala-096",
-   "v08/fala-097"
-  ],
   "105": [
    "v07/fala-082"
   ],
@@ -28,9 +27,9 @@
   ]
  },
  "qr_em": [
-  "v08/fala-097"
+  "v07/fala-075"
  ],
- "fundo_painel": "#10243d",
  "cenas_busca": {},
- "cenas_extra": {}
+ "cenas_extra": {},
+ "fundo_tom": "eq=brightness=-0.15:saturation=0.95,colorbalance=bs=0.14:bm=0.08:rm=-0.03"
 }

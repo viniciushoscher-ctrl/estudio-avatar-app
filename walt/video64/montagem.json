@@ -16,21 +16,17 @@
   ],
   "216": [
    "v05/fala-033"
+  ],
+  "21": [
+   "v04/fala-007"
   ]
  },
  "no_lugar": {
-  "20": [
-   "v04/fala-006",
-   "v04/fala-007"
-  ],
   "38": [
    "v05/fala-035"
   ],
   "182": [
    "v08/fala-104"
-  ],
-  "183": [
-   "v08/fala-105"
   ],
   "263": [
    "v04/fala-022"
@@ -39,7 +35,7 @@
  "qr_em": [
   "v04/fala-007"
  ],
- "fundo_painel": "#0d1f2a",
  "cenas_busca": {},
- "cenas_extra": {}
+ "cenas_extra": {},
+ "fundo_tom": "eq=brightness=-0.15:saturation=1.05,colorbalance=rs=0.05:gs=0.03:bs=-0.03:rm=0.03"
 }

@@ -11,7 +11,7 @@ How to Reset iPhone to Factory Settings (Seniors Edition)
 ## Descrição
 How to reset an iPhone to factory settings, the safe way, before you give it away, sell it or trade it in. Then the complete guide to keeping your photos safe: the one-date backup test, locking your phone before the grandkids grab it, and choosing who can open your photos one day. Slowly, one screen at a time, for iPhone users over 60.
 
-📘 The Phone Security Guide, my printable workbook (big letters, a box to check for every step):
+📘 The Phone Security Guide, my printable workbook (45 methods for your phone, big letters, boxes to tick):
 https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ⏱️ Chapters
