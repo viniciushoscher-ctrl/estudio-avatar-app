@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# NÃO USAR (22/12/2026): os termos da Mixkit (item 9.10) proíbem baixar em massa por script. Mantido só como registro.
 """Cenas em vídeo (b-roll) do modelo "Walt ensina".
 
 Lê as linhas [b: descrição | tag1, tag2] de walt/videoNN/roteiro.txt, procura clipes

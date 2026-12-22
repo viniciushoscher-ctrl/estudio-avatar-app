@@ -12,7 +12,7 @@
 
 Thieves watch people type their iPhone passcode in bars and restaurants, then steal the phone and empty bank accounts. In this video I show you how phone theft really works in 2026, from the bar stool to the pawn shop: the passcode watchers, the grab-and-run, the fake "your iPhone was found" text, SIM swapping, and where stolen phones end up. And the settings that make your iPhone worthless to them: Stolen Device Protection, Find My and Activation Lock, a locked Control Center, app locks, a carrier number lock, and a first-hour plan.
 
-📘 Every step, plus the first-hour checklist for the fridge, is in my printable workbook, The Phone Security Guide: https://phonesecurityguide.gumroad.com/l/phone-security-guide
+📘 My printable workbook, The Phone Security Guide, has 45 methods for your phone, in big letters, with boxes to tick: https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ## Chapters
 

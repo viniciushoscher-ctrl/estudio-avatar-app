@@ -1,4 +1,5 @@
 """Cenas extras (Mixkit) para linhas sem [b:] fora das telas: lê cenas_busca de walt/videoNN/montagem.json,
+# NÃO USAR (22/12/2026): os termos da Mixkit (item 9.10) proíbem baixar em massa por script. Mantido só como registro.
 baixa 1 clipe por linha (licença videoFree conferida, sem repetir os do broll.json) e grava em cenas_extra."""
 import json, subprocess, sys
 from pathlib import Path
