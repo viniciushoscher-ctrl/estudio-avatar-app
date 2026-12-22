@@ -1,0 +1,21 @@
+import sys;sys.path.insert(0,'/tmp/imgpkgs2')
+import torch,json,time,os,gc
+from diffusers import Flux2KleinPipeline
+M="black-forest-labs/FLUX.2-klein-4B"
+P=json.load(open(sys.argv[1]));out=sys.argv[2];os.makedirs(out,exist_ok=True)
+W,H=int(sys.argv[3]),int(sys.argv[4]);torch.set_num_threads(4)
+P={k:v for k,v in P.items() if not os.path.exists(f'{out}/{k}.png')}
+emb=f'{out}/emb.pt';E=torch.load(emb) if os.path.exists(emb) else {}
+falta=[k for k in P if P[k] not in E]
+if falta:
+    p=Flux2KleinPipeline.from_pretrained(M,transformer=None,vae=None,torch_dtype=torch.bfloat16)
+    for k in falta:
+        t=time.time()
+        with torch.no_grad(): r=p.encode_prompt(prompt=P[k],max_sequence_length=256)
+        E[P[k]]=r[0].clone(); print('emb',k,round(time.time()-t,1),flush=True)
+    torch.save(E,emb);del p;gc.collect()
+p=Flux2KleinPipeline.from_pretrained(M,text_encoder=None,tokenizer=None,torch_dtype=torch.bfloat16)
+for k,v in P.items():
+    t=time.time()
+    im=p(prompt_embeds=E[v],height=H,width=W,num_inference_steps=4,guidance_scale=1.0,generator=torch.Generator().manual_seed(sum(map(ord,k)))).images[0]
+    im.save(f'{out}/{k}.png');print(k,round(time.time()-t,1),flush=True)

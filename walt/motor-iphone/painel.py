@@ -266,7 +266,7 @@ class Linha:
                     c = cartoes.get(cid, {})
                     self.ev(t - 0.5, "card", c=cid, r=0 if c.get("revelar") else None); self.card = cid
                 elif verbo == "reveal":
-                    m = re.match(r"(\d+)", arg); self.ev(t, "reveal", n=int(m.group(1)) if m else 99)
+                    m = re.match(r"(\d+)", arg); k = int(m.group(1)) if m else 99; self.ev(t, "reveal", n=k, hot=k if k < 99 else 0)
                 elif verbo == "stamp": self.ev(t + 0.4, "stamp", v=arg)
                 elif verbo in ("lockdemo", "unlock", "speakdemo"):
                     nome = f"{verbo}-{arg}" if arg else verbo
@@ -319,20 +319,9 @@ def main():
                  palco_ini=round(G.ini, 3), palco_fim=round(G.fim, 3), tempos="pecas.json" if pecas else "estimados")
     if os.environ.get("FUNDO_IMG"):     # fundo = miolo da oficina desfocada; cartões translúcidos que somem nas bordas
         dados["fundo"] = f"url('file://{os.environ['FUNDO_IMG']}') center/1920px 2160px"
-        vidro = "linear-gradient(90deg,rgba(8,14,28,0) 0%,rgba(8,14,28,0.05) 2%,rgba(8,14,28,0.18) 4%,rgba(8,14,28,0.42) 7%,rgba(8,14,28,0.64) 10%,rgba(8,14,28,0.8) 14%,rgba(8,14,28,0.86) 18%,rgba(8,14,28,0.86) 82%,rgba(8,14,28,0.8) 86%,rgba(8,14,28,0.64) 90%,rgba(8,14,28,0.42) 93%,rgba(8,14,28,0.18) 96%,rgba(8,14,28,0.05) 98%,rgba(8,14,28,0) 100%)"
+        vidro = "linear-gradient(90deg,rgba(8,14,28,0),rgba(8,14,28,.88) 9%,rgba(8,14,28,.88) 91%,rgba(8,14,28,0))"
         dados["card"] = vidro
-        for cid, c in cartoes.items():
-            if c.get("tipo") == "texto" and c.get("emo") and not cid.startswith("il"):      # frase grande no centro da tela; vermelho = o golpista, verde = a resposta
-                if c.get("rod") == "What they say": c["fundo"] = "#4a1410"
-                elif "Say this" in (c.get("titulo") or ""): c["fundo"] = "#0f4024"
-                n = len(re.sub(r"<[^>]*>", "", c.get("corpo") or "")); q = f'[id="card-{cid}"]'
-                c["titulo"] = (f"<style>{q} h3{{font-size:104px}}{q} .emo{{top:520px;width:480px;height:480px;margin-left:-240px;font-size:380px;line-height:480px}}"
-                               f"{q} .corpo{{top:1120px;font-size:{150 if n < 45 else 128 if n < 90 else 104}px!important}}</style>") + (c.get("titulo") or "")
-            m = re.search(r"#([0-9a-fA-F]{6})", c.get("fundo") or "")      # o vidro guarda um pouco da cor do cartão: cada um com seu tom
-            r, g, b = [int(m.group(1)[i:i + 2], 16) for i in (0, 2, 4)] if m else (8, 14, 28)
-            k = min(1.0, 62 / max(r, g, b, 1))
-            c["fundo"] = vidro.replace("8,14,28", f"{int(r * k)},{int(g * k)},{int(b * k)}")
-            if c.get("titulo"): c["titulo"] = c["titulo"].replace("#3a2a12", "#fff").replace("#a3260f", "#FFD60A").replace("#5a4420", "#fff")   # ilustração clara: letra branca sobre o vidro
+        for c in cartoes.values(): c["fundo"] = vidro
     arq = M / f"eventos-v{v}.json"; arq.write_text(json.dumps(dados, ensure_ascii=False), encoding="utf-8")
     print(f"v{v}: {len(ev)} eventos, palco {G.ini:.1f}–{G.fim:.1f} s ({(G.fim - G.ini) / 60:.1f} min), tempos {'do pecas.json' if pecas else 'ESTIMADOS'}")
     for a in G.avisos: print("  AVISO", a)
