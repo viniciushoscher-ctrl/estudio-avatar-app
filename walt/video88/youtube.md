@@ -1,0 +1,40 @@
+# Vídeo 88 · formato "show de mágica" (seis truques: primeiro o truque, depois como ele é feito, depois o que derruba; votação com a mão levantada; ilustrações, cartões e telas; Walt só em clipes prontos)
+
+**Título:** Is This Video Real? The Trick Isn't Where You're Looking
+
+**Título B (teste):** AI Fakes Fooled My Whole Family. Stop Checking the Hands and Do This
+
+**Thumb:** (padrão thumbs-walt-22-12) Walt à direita, uma sobrancelha levantada, apontando; à esquerda, iPhone com um vídeo de um "médico" sorridente e o rosto rachado como máscara. Texto: "REAL?".
+
+**Duração estimada:** 31:16 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+
+## Descrição
+
+A doctor you trust, selling a powder. A famous face, giving money away. A bear on a trampoline. Six videos, and a computer made them. In this one Walt doesn't teach you to count fingers, because that stopped working. He shows how each trick is done, like a magic show, and then the four questions that work even when your eyes can't tell. You'll also see how to use your iPhone to look for the original, where YouTube puts its AI label, what Google's Gemini can check and what it can't, and what to do if you already bought something.
+
+The six videos, the doctor, the product and the people in the stories are made-up examples. About this channel: Walt is a presenter character, and his picture and voice are made with AI tools. The tips and the sources are real, and you can check every one below.
+
+📘 My printable workbook, The Phone Security Guide, has 45 methods for your phone (iPhone and Android), in big letters, with boxes to tick: https://phonesecurityguide.gumroad.com/l/phone-security-guide
+
+## Chapters
+
+0:00 The first trick
+2:51 Trick 1: The kind doctor
+7:24 Trick 2: The generous star
+10:37 Trick 3: The bear on the trampoline
+14:05 Trick 4: The breaking news
+17:36 Trick 5: The face on the call
+20:34 Trick 6: The whale
+
+## 📚 Sources
+
+• FBI Internet Crime Complaint Center, 2025 annual report (AI used in cybercrime): https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf
+• FBI IC3, criminals use generative AI to facilitate financial fraud: https://www.ic3.gov/PSA/2024/PSA241203
+• National Council on Aging, understanding deepfakes: https://ncoa.org/article/understanding-deepfakes-what-older-adults-need-to-know/
+• AARP, identifying disinformation: https://www.aarp.org/personal-technology/identifying-disinformation/
+• Google, verify AI-generated images, videos and audio in Gemini: https://support.google.com/gemini/answer/16722517
+• The Next Web, YouTube automatic AI labels: https://thenextweb.com/news/youtube-will-now-automatically-label-ai-generated-videos-whether-creators-disclose-them-or-not
+• Better Business Bureau warning, via FOX 5 New York: https://www.fox5ny.com/news/lipomax-oprah-pink-salt-trick-bbb-warning-ai-deepfake
+• Federal Trade Commission, what to do if you were scammed: https://consumer.ftc.gov/articles/what-do-if-you-were-scammed
+
+Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
