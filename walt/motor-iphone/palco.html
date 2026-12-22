@@ -162,6 +162,10 @@ html,body{width:1920px;height:2160px;overflow:hidden;background:#000}
 .card li em{font-style:normal;color:#7fe09a;display:block;font-weight:500;font-size:46px;margin-top:10px}
 .card li.hot{background:rgba(245,184,46,.18);box-shadow:0 0 0 6px #F5B82E inset}
 .card li.off{opacity:0}
+.card ol.n5 li{display:flex;justify-content:space-between;align-items:center;gap:30px;padding:34px 44px 34px 150px;margin-bottom:28px;min-height:132px;box-sizing:border-box}
+.card ol.n5 li span{top:50%;margin-top:-40px}.card ol.n5 li em{margin-top:0;text-align:right;flex-shrink:1}
+.card ol.n8{display:grid;grid-auto-flow:column;column-gap:28px}
+.card ol.n8 li{padding:24px 24px 24px 124px;margin-bottom:22px}.card ol.n8 li span{left:26px}.card ol.n8 li em{font-size:42px;margin-top:4px}
 .card .cols{position:absolute;left:90px;right:90px;top:430px;display:grid;grid-template-columns:1fr 1fr;gap:50px}
 .card .col{background:rgba(255,255,255,.07);border-radius:50px;padding:50px 46px;min-height:900px}
 .card .col h5{font:800 54px Inter;margin-bottom:34px;text-align:center}
@@ -340,7 +344,21 @@ function buildCards(){
     else if(c.tipo==='html'){ h+=`<div class="card" id="card-${id}" ${st}>${c.html}</div>`; }
     else { h+=`<div class="card ${c.emo?'comemo':''}" id="card-${id}" ${st}><h3>${c.titulo||''}</h3>${c.emo?`<div class="emo">${c.emo}</div>`:''}<div class="corpo">${c.corpo||''}</div>${c.rod?`<div class="rod">${c.rod}</div>`:''}</div>`; }
   }
-  box.innerHTML=h;
+  box.innerHTML=h; encher(box);
+}
+// Público 65+: cada cartão cresce até encher a tela (a letra maior que couber entre o título e o rodapé).
+function encher(box){
+  box.querySelectorAll('.card').forEach(c=>{ const v=c.style.display; c.style.display='block';
+    const rod=c.querySelector(':scope>.rod'); if(rod) rod.style.fontSize='62px';
+    const fim=(rod?rod.offsetTop:2060)-50;
+    const a=c.querySelector(':scope>ol,:scope>.cols,:scope>.bx');
+    if(a){ const cs=getComputedStyle(a), top=parseFloat(cs.top), l=100; a.style.right='auto'; const N=a.tagName==='OL'?a.children.length:0; if(N>=8){ a.classList.add('n8'); a.style.gridTemplateColumns='1fr 1fr'; a.style.gridTemplateRows=`repeat(${Math.ceil(N/2)},auto)`; } else if(N>=5) a.classList.add('n5'); a.querySelectorAll('.col').forEach(x=>x.style.minHeight='0');
+      for(let z=1.7; z>=0.5; z-=0.05){ a.style.zoom=z; a.style.left=l/z+'px'; a.style.width=(1920-2*l)/z+'px'; a.style.top=top/z+'px';
+        if(a.getBoundingClientRect().bottom<=fim && a.scrollWidth<=a.clientWidth+2) break; } }
+    if(c.classList.contains('comemo')){ const e=c.querySelector('.emo'), k=c.querySelector('.corpo');
+      Object.assign(e.style,{top:'460px',width:'600px',height:'600px',marginLeft:'-300px',fontSize:'460px',lineHeight:'600px'}); k.style.top='1160px'; k.style.left=k.style.right='90px';
+      for(let f=118; f>=60; f-=4){ k.style.fontSize=f+'px'; if(k.getBoundingClientRect().bottom<=fim) break; } }
+    c.style.display=v; });
 }
 
 // ---------- estado e renderização determinística por tempo ----------
