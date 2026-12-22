@@ -26,9 +26,9 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent; W = AQUI.parent; M = W / "motor-iphone"
 sys.path.insert(0, str(M))
 import painel as P
-# ritmo REAL da voz (medido em 98 linhas do vídeo 74, 22/12): 0,354 s por palavra + 0,45 s entre falas.
-# O viradas.py usa 0,384, que dá uns 8% a mais.
-RITMO, GAP, MINIMO = 0.354, 0.45, 1800
+# ritmo REAL da voz, medido em 245 falas gravadas dos vídeos 61 e 74 (22/12): cada fala dura 1,25 s + 0,263 s por palavra
+# (linha longa sai mais rápida por palavra que linha curta), mais 0,45 s entre falas. O viradas.py usa 0,384 e exagera.
+RITMO, FIXO, GAP, MINIMO = 0.263, 1.25, 0.45, 1810
 CLIPE = 5.8                       # duração média de um clipe pronto do Walt
 LIVRO = "https://phonesecurityguide.gumroad.com/l/phone-security-guide"
 fala = lambda l: re.sub(r"\[[^\]]*\]", "", l).strip()
@@ -39,7 +39,7 @@ def dur(l):
     m = re.search(r"\[walt:\s*(lugar|antes)\s+([^\]]+)\]", l)
     c = len(m.group(2).split()) * (CLIPE + 0.25) if m else 0
     if m and m.group(1) == "lugar": return c
-    return c + len(fala(l).split()) * RITMO + GAP + pausa(l)
+    return c + (FIXO + len(fala(l).split()) * RITMO if fala(l) else 0) + GAP + pausa(l)
 
 def cartao(corpo, avisos):
     f = [x.strip() for x in corpo.split("|")]; cid, tipo, tit = f[:3]; r = f[3:]; c = dict(titulo=tit)

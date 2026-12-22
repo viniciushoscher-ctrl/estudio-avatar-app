@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, sobrancelha erguida, dedo na boca pedindo silêncio; à esquerda, iPhone grande na tela Recents com uma chamada perdida "1 ring" circulada em vermelho com seta. Texto: "DON'T CALL BACK!".
 
-**Duração estimada:** 30:32 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 30:51 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -19,19 +19,20 @@ We say clearly what is confirmed by the FCC and the FTC, and what is only the mo
 ## Chapters
 
 0:00 The ring that wants you to call back
-0:52 #1: One ring, then nothing
-4:08 #2: You say hello, and nobody's there
-5:58 #3: A number that looks just like yours
-7:11 #4: Your own number is calling you
-8:45 #5: Press one to stop these calls
-10:30 #6: The sheriff on your screen
-12:06 #7: Two calls in a row
-13:27 #8: Half a voicemail
-15:56 #9: Can you hear me?
-17:27 Your turn: What did they want?
+0:48 #1: One ring, then nothing
+3:32 #2: You say hello, and nobody's there
+5:03 #3: A number that looks just like yours
+6:04 #4: Your own number is calling you
+7:25 #5: Press one to stop these calls
+8:53 #6: The sheriff on your screen
+10:12 #7: Two calls in a row
+11:19 #8: Half a voicemail
+13:24 #9: Can you hear me?
+14:39 Your turn: What did they want?
 
 ## 📚 Sources
 
+• FTC, Google Voice verification code scam: https://consumer.ftc.gov/consumer-alerts/2021/10/google-voice-scam-how-verification-code-scam-works-how-avoid-it
 • FCC warning on one-ring calls (CBS News): https://www.cbsnews.com/pittsburgh/news/one-ring-robocall-scam/
 • FCC, one ring phone scam: https://www.fcc.gov/consumers/guides/one-ring-phone-scam
 • FCC, caller ID spoofing: https://www.fcc.gov/spoofing

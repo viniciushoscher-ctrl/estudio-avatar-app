@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, chocado, apontando; à esquerda, iPhone grande com uma página de busca de pessoas (nome, idade, endereço, parentes) e o endereço circulado em vermelho com seta. Texto: "SOLD!".
 
-**Duração estimada:** 30:26 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 30:15 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -19,19 +19,21 @@ The person in the example is invented. We don't show or recommend any people-sea
 ## Chapters
 
 0:00 What a stranger can find in four minutes
-2:57 Job 1: See what's out there
-7:55 Job 2: Results about you
-9:35 Job 3: Stop the credit offers
-10:59 Job 4: The Do Not Call list
-12:37 Job 5: Stop the apps following you
-13:32 Job 6: Which apps know where you go
-15:56 Job 7: A spare email address
-17:03 Job 8: Clean up your own page
-18:39 Job 9: Freeze your credit
-20:39 Job 10: Ask the sites to remove you
+2:32 Job 1: See what's out there
+6:38 Job 2: Results about you
+8:03 Job 3: Stop the credit offers
+9:12 Job 4: The Do Not Call list
+10:35 Job 5: Stop the apps following you
+11:21 Job 6: Which apps know where you go
+13:24 Job 7: A spare email address
+14:20 Job 8: Clean up your own page
+15:39 Job 9: Freeze your credit
+17:18 Job 10: Ask the sites to remove you
 
 ## 📚 Sources
 
+• FTC, Vizio settlement over TV viewing data: https://www.ftc.gov/legal-library/browse/cases-proceedings/162-3024-vizio-inc-vizio-inscape-services-llc
+• IRS, Get an identity protection PIN: https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin
 • FTC, people-search sites and how to opt out: https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information
 • U.S. Justice Department, Epsilon to pay $150 million for selling data to elder fraud schemes: https://www.justice.gov/opa/pr/marketing-company-agrees-pay-150-million-facilitating-elder-fraud-schemes
 • FTC, 2026 order on selling sensitive location data: https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-ban-kochava-subsidiary-selling-sensitive-location-data-settle-charges-they-sold-location-data

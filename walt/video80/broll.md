@@ -4,6 +4,6 @@ Só fontes livres: filme antigo em domínio público (archive.org) ou licença l
 
 | Linha | Começa em | Dura | Cena | Busca |
 |---|---|---|---|---|
-| 21 | 4:18 | 16 s | clerk with files in an old records office, vintage film | office |
-| 24 | 5:09 | 18 s | grocery store with shoppers, vintage film | shopping |
-| 110 | 28:02 | 19 s | letters and a mailbox, vintage film | street, home, hands |
+| 21 | 3:39 | 13 s | clerk with files in an old records office, vintage film | office |
+| 24 | 4:21 | 15 s | grocery store with shoppers, vintage film | shopping |
+| 126 | 27:33 | 15 s | letters and a mailbox, vintage film | street, home, hands |
