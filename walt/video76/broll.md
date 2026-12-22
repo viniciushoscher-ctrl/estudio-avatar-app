@@ -4,6 +4,6 @@ Só fontes livres: filme antigo em domínio público (archive.org) ou licença l
 
 | Linha | Começa em | Dura | Cena | Busca |
 |---|---|---|---|---|
-| 40 | 7:31 | 18 s | photographer posing a family group, vintage film | family, home |
-| 56 | 11:12 | 13 s | wide landscape or mountains, vintage travel film | travel |
-| 94 | 18:49 | 16 s | old family photographs or home movies | family, home, hands |
+| 40 | 6:29 | 15 s | photographer posing a family group, vintage film | family, home |
+| 56 | 9:37 | 11 s | wide landscape or mountains, vintage travel film | travel |
+| 94 | 16:10 | 13 s | old family photographs or home movies | family, home, hands |

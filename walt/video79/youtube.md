@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, apontando para a tela com cara séria; à esquerda, iPhone grande com um balão de mensagem de número desconhecido "Hi Linda! Golf Saturday?" circulado em vermelho com seta. Texto: "NOT A MISTAKE!".
 
-**Duração estimada:** 30:40 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 30:12 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -21,22 +21,23 @@ The conversation is a dramatization, put together from what the FBI and the FTC 
 ## Chapters
 
 0:00 The text that wasn't a mistake
-0:56 Day 1: Hi Linda
-3:40 Day 4: Good morning, Frank
-6:33 Day 9: Let's use another app
-9:01 Day 16: I don't like to talk about money
-10:32 Day 21: Only five hundred dollars
-11:57 Day 24: Take some out
-13:17 Day 38: If the bank asks
-15:01 Day 52: The first fee
-17:02 Day 58: The second fee
-17:53 Day 63: Not delivered
-19:46 What's new: The courier
-21:21 Practice: Is this a mistake?
+0:51 Day 1: Hi Linda
+3:08 Day 4: Good morning, Frank
+5:31 Day 9: Let's use another app
+7:34 Day 16: I don't like to talk about money
+8:51 Day 21: Only five hundred dollars
+10:01 Day 24: Take some out
+11:08 Day 38: If the bank asks
+12:33 Day 52: The first fee
+14:13 Day 58: The second fee
+14:54 Day 63: Not delivered
+16:29 What's new: The courier
+19:50 Practice: Is this a mistake?
 
 ## 📚 Sources
 
 • FBI, proactive calls to crypto investment fraud victims (Operation Level Up), TribLive: https://triblive.com/local/regional/fbi-tries-new-tack-to-thwart-crypto-crimes-proactively-calling-victims
+• Eldercare Locator, U.S. Administration for Community Living: https://eldercare.acl.gov
 • AARP, FBI and FTC figures on 2025 losses: https://www.aarp.org/money/scams-fraud/fbi-ftc-report-2025-losses.html
 • FTC, what to do if you were scammed: https://consumer.ftc.gov/articles/what-do-if-you-were-scammed
 • United Nations human rights office, people forced to work in online scams: https://www.ohchr.org/en/press-releases/2023/08/hundreds-thousands-trafficked-work-online-scammers-se-asia-says-un-report

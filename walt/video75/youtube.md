@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, sério, mão espalmada de "pare"; à esquerda, iPhone grande com chamada recebida "Grandson" e o botão vermelho circulado com seta. Texto: "HANG UP!".
 
-**Duração estimada:** 30:58 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 30:18 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -19,36 +19,38 @@ Scammers are calling, texting and knocking on doors every day, and most of them 
 ## Chapters
 
 0:00 25 scams, one sentence each
-1:04 #1: The grandchild in trouble
-3:04 #2: The call from your bank
-5:23 #3: The toll you didn't pay
-6:39 #4: The package that couldn't be delivered
-7:32 #5: The frozen screen with a phone number
-8:50 #6: The Medicare call
-9:43 #7: Your Social Security number is suspended
-10:25 #8: The IRS wants money today
-11:12 #9: The sweetheart you've never met
-12:24 #10: The text from a wrong number
-12:59 #11: The can't-lose investment
-14:16 #12: Pay me with a gift card
-17:17 #13: You won a prize
-17:51 #14: You missed jury duty
-18:21 #15: Your power will be shut off
-19:10 #16: The order you didn't place
-19:51 #17: Your account is locked
-20:20 #18: The QR code on the parking meter
-20:44 #19: The charity after a disaster
-21:29 #20: The man at the door with leftover asphalt
-22:13 #21: The easy job from home
-22:46 #22: We sent you too much
-23:12 #23: Hi Mom, this is my new number
-23:35 #24: The lost iPhone that was found
-24:03 #25: The scammer who offers to get your money back
-27:51 The end: The master sentence
-28:42 Recap: 25 scams, one sentence each
+0:57 #1: The grandchild in trouble
+2:40 #2: The call from your bank
+4:41 #3: The toll you didn't pay
+5:44 #4: The package that couldn't be delivered
+6:30 #5: The frozen screen with a phone number
+7:34 #6: The Medicare call
+8:19 #7: Your Social Security number is suspended
+8:56 #8: The IRS wants money today
+9:36 #9: The sweetheart you've never met
+10:36 #10: The text from a wrong number
+11:06 #11: The can't-lose investment
+12:11 #12: Pay me with a gift card
+14:44 #13: You won a prize
+15:14 #14: You missed jury duty
+15:40 #15: Your power will be shut off
+16:21 #16: The order you didn't place
+16:56 #17: Your account is locked
+17:20 #18: The QR code on the parking meter
+17:41 #19: The charity after a disaster
+18:19 #20: The man at the door with leftover asphalt
+18:56 #21: The easy job from home
+19:24 #22: We sent you too much
+19:46 #23: Hi Mom, this is my new number
+20:06 #24: The lost iPhone that was found
+20:29 #25: The scammer who offers to get your money back
+22:50 Scams have: seasons
+27:32 The end: The master sentence
+28:14 Recap: 25 scams, one sentence each
 
 ## 📚 Sources
 
+• Medicare, open enrollment dates: https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan
 • FTC, family emergency scams and cloned voices: https://consumer.ftc.gov/scams/family-emergency-scams
 • FBI IC3, scammers sending couriers to collect cash and gold: https://www.ic3.gov/PSA/2024/PSA240129
 • FBI IC3, Elder Fraud Report 2025: https://www.ic3.gov

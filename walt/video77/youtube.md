@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, preocupado, telefone no ouvido; à esquerda, iPhone grande com chamada recebida "Unknown Caller" e uma onda de som vermelha circulada com seta. Texto: "NOT HIM!".
 
-**Duração estimada:** 30:33 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 30:18 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -21,16 +21,16 @@ The call in this video is a dramatization, put together from what the FTC and th
 ## Chapters
 
 0:00 One call, heard three times
-0:51 First time: The call, from the first ring
-4:48 Second time: Stop the tape
-4:56 Trick 1: You say the name
-5:51 Trick 2: The reason he sounds funny
-7:27 Trick 3: The secret
-8:42 Trick 4: A second voice takes over
-9:38 Trick 5: The clock
-10:36 Trick 6: A script for the bank
-11:39 Trick 7: The hand at the door
-13:20 Third time: You answer it
+0:48 First time: The call, from the first ring
+4:08 Second time: Stop the tape
+4:15 Trick 1: You say the name
+5:02 Trick 2: The reason he sounds funny
+6:22 Trick 3: The secret
+7:26 Trick 4: A second voice takes over
+8:13 Trick 5: The clock
+9:02 Trick 6: A script for the bank
+9:54 Trick 7: The hand at the door
+11:18 Third time: You answer it
 
 ## 📚 Sources
 
