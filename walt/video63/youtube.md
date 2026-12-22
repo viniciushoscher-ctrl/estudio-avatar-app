@@ -9,9 +9,9 @@ iOS 27 Settings You NEED To Turn Off NOW! (Seniors Edition)
 04-video63-ios27.jpg (pasta do projeto canal-walt/videos/thumbs-walt-22-12/; refeitas em 22/12, substituem as p01–p10)
 
 ## Descrição
-The iOS 27 settings to turn off now, then what's worth keeping: one week with Apple Intelligence, 10 iPhone tricks in 10 minutes, silencing your iPhone at night while family calls still ring, and typing made easy in 5 levels. For iPhone users over 60.
+The iOS 27 settings to turn off now, then what's worth keeping: one week with Apple Intelligence, 10 iPhone tricks in 10 minutes, silencing your iPhone at night while family calls still ring, and typing made easy in 5 levels. For iPhone users over 65.
 
-📘 The Phone Security Guide, my printable workbook (big letters, a box to check for every step):
+📘 The Phone Security Guide, my printable workbook for iPhone and Android (38 pages, 45 methods, big letters, boxes to tick):
 https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ⏱️ Chapters
@@ -58,6 +58,9 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 35:18 Level 4 Beat the autocorrect
 36:44 Level 5 Four letters, whole address
 38:05 Recap Five levels
+
+🎞️ Vintage scenes: public-domain films from the Prelinger Archives (archive.org).
+Walt's stories are told by the channel's presenter character.
 
 📚 Sources
 - Change Siri settings on iPhone (iOS 27): https://support.apple.com/guide/iphone/change-siri-settings-iphc28624b81abc/27/ios/27

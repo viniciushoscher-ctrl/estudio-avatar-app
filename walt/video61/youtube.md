@@ -9,9 +9,9 @@ Partes: 50, 22, 34, 47, 39. Montado por walt/longos/montar_longo.py (L02.json).
 02-video61-13-settings.jpg (pasta do projeto canal-walt/videos/thumbs-walt-22-12/; refeitas em 22/12, substituem as p01–p10)
 
 ## Descrição
-The 13 iPhone settings to change now, made for eyes and hands over 60, plus four bonus parts: 7 things your iPhone does for free, 5 Messages tricks, a whole day with the iPhone, and FaceTime with the family. Slowly, one screen at a time.
+The 13 iPhone settings to change now, made for eyes and hands over 65, plus four bonus parts: 7 things your iPhone does for free, 5 Messages tricks, a whole day with the iPhone, and FaceTime with the family. Slowly, one screen at a time.
 
-📘 The Phone Security Guide, my printable workbook (big letters, a box to check for every step):
+📘 The Phone Security Guide, my printable workbook for iPhone and Android (38 pages, 45 methods, big letters, boxes to tick):
 https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ⏱️ Chapters
@@ -60,6 +60,9 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 34:28 Old way vs new way 4. They didn't answer
 35:02 Old way vs new way 5. Making them laugh
 35:56 Recap FaceTime, the new way
+
+🎞️ Vintage scenes: public-domain films from the Prelinger Archives (archive.org).
+Walt's stories are told by the channel's presenter character.
 
 📚 Sources
 - Make text bigger and bolder: https://support.apple.com/en-us/102453
