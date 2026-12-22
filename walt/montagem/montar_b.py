@@ -154,6 +154,8 @@ def laterais(tl):
             if "›" in v and "  " not in v: dirp, novo = [x.strip() for x in v.split("›")], True
             else:
                 a, _, b = v.partition("  "); esq, dirp, novo = (a.strip(), b.strip().lstrip("· ")), None, True
+        for v in re.findall(r"\[t:\s*([^\]]*)\]", l):   # [t: linha 1 | linha 2 | direita]: letreiro lateral que não vira capítulo (abertura)
+            q = [x.strip() for x in v.split("|")] + ["", ""]; esq, dirp = (q[0], q[1]), q[2] or None
         ac = re.findall(r"\[a:\s*(\w+)", l)
         if ac: cartao = ac[-1] in ("card", "reveal")
         if str(n) in PLANO.get("filmes", {}): por_linha[n] = uniq.setdefault("[null]", len(uniq)); continue
@@ -167,14 +169,15 @@ def laterais(tl):
             (a, b), d = e
             m = re.search(r"\d+", a)
             if a: h += f'<div class="e"><div class="a">{esc(a)}</div><div class="b">{esc(b)}</div></div>'
-            if d: h += '<div class="d"><div class="w">Where to tap</div>' + "".join(f'<div class="s{" u" if i == len(d) - 1 else ""}"><i>{i + 1}</i><span>{esc(x)}</span></div>' for i, x in enumerate(d)) + "</div>"
-            elif m and cfg.get("total"): h += f'<div class="d c"><div class="n">{m.group(0)}</div><div class="o">of {cfg["total"]}</div><div class="t"><u style="width:{100 * int(m.group(0)) / cfg["total"]:.1f}%"></u></div></div>'
+            if isinstance(d, str): h += f'<div class="d"><div class="b">{esc(d)}</div></div>'
+            elif d: h += '<div class="d"><div class="w">Where to tap</div>' + "".join(f'<div class="s{" u" if i == len(d) - 1 else ""}"><i>{i + 1}</i><span>{esc(x)}</span></div>' for i, x in enumerate(d)) + "</div>"
+            elif m and a.lower().startswith(("lesson", str(m.group(0)))) and cfg.get("total"): h += f'<div class="d c"><div class="n">{m.group(0)}</div><div class="o">of {cfg["total"]}</div><div class="t"><u style="width:{100 * int(m.group(0)) / cfg["total"]:.1f}%"></u></div></div>'
         pag.append((k, h))
     css = f"""*{{margin:0;box-sizing:border-box}}body{{width:3840px;height:2160px;background:{PLANO["fundo_painel"]};font-family:Inter;color:#fff;overflow:hidden}}
-    .e,.d{{position:absolute;top:0;height:2160px;display:flex;flex-direction:column;justify-content:center}}.e{{left:80px;width:850px}}.d{{left:2940px;width:840px}}
-    .a{{font:800 84px/1.1 Inter;color:#FFD60A}}.b{{font:800 108px/1.14 Inter;margin-top:36px;letter-spacing:-2px}}
-    .w{{font:700 60px Inter;color:#FFD60A;margin-bottom:50px}}.s{{display:flex;gap:34px;align-items:center;margin-bottom:46px;font:700 68px/1.15 Inter}}
-    .s i{{flex:none;width:104px;height:104px;border-radius:52px;background:rgba(255,255,255,.16);font:800 58px/104px Inter;text-align:center}}.s.u i{{background:#FFD60A;color:#111}}
+    .e,.d{{position:absolute;top:0;height:2160px;display:flex;flex-direction:column;justify-content:center}}.e{{left:130px;width:1130px}}.d{{left:2600px;width:1130px}}
+    .a{{font:800 108px/1.1 Inter;color:#FFD60A}}.b{{font:800 148px/1.12 Inter;margin-top:36px;letter-spacing:-2px}}
+    .w{{font:700 78px Inter;color:#FFD60A;margin-bottom:50px}}.s{{display:flex;gap:34px;align-items:center;margin-bottom:54px;font:700 90px/1.12 Inter}}
+    .s i{{flex:none;width:124px;height:124px;border-radius:62px;background:rgba(255,255,255,.16);font:800 68px/124px Inter;text-align:center}}.s.u i{{background:#FFD60A;color:#111}}
     .c{{align-items:center}}.n{{font:800 420px/1 Inter;letter-spacing:-14px}}.o{{font:700 92px Inter;color:rgba(255,255,255,.75)}}.t{{width:640px;height:26px;border-radius:13px;background:rgba(255,255,255,.18);margin-top:60px;overflow:hidden}}.t u{{display:block;height:26px;border-radius:13px;background:#FFD60A}}"""
     (TMP / "lat/p.json").write_text(json.dumps(dict(css=css, pag=pag)))
     (TMP / "lat/r.js").write_text("""const{chromium}=require('playwright');const fs=require('fs');(async()=>{const d=JSON.parse(fs.readFileSync(__dirname+'/p.json'));
@@ -194,6 +197,8 @@ def video():
     ENC = ["-c:v", "libx264", "-preset", os.environ.get("PRESET", "veryfast"), "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(FPS), "-an"]
     FULL = "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1"
     zoom = 0; LAT = laterais(tl)   # PNG decodificado uma vez só (loop) = 3x mais rápido que -loop 1
+    vazio = next((LAT[k].stem for k in LAT if json.loads((TMP / "lat/p.json").read_text())["pag"][int(LAT[k].stem)][1] == ""), None)
+    LARG = 1320   # com letreiro ao lado só o miolo do painel (o celular, mesmo com o zoom do foco) cobre o fundo: a letra pode ser bem maior
     usados = {}
     for i, p in enumerate(tl):
         s = seg_dir / f"{i:04d}.mp4"; lista.append(s); d = p["dur"] if p["tipo"] == "walt" else p["dur"]
@@ -214,7 +219,7 @@ def video():
         if tipo == "filme":   # filme antigo de domínio público numa moldura, com zoom lento, sobre o fundo do vídeo
             arq, de = PLANO["filmes"][str(n)]; c = PLANO.get("filmes_corte", {}).get(arq, "crop=iw*0.92:ih*0.90")
             ff("-framerate", str(FPS), "-i", str(LAT[n]), "-ss", str(de), "-t", f"{d + 1:.3f}", "-i", str(PJ / f"producao/cenas-arquivo/{arq}.mp4"),
-               "-filter_complex", f"[0]format=yuv420p,loop=-1:1:0[b];[1]{c},fps={FPS},setsar=1,scale=2520:1890:flags=lanczos,zoompan=z='1+0.05*on/{nq}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=2520x1890:fps={FPS},"
+               "-filter_complex", f"[0]format=yuv420p,loop=-1:1:0[b];[1]setpts=PTS-STARTPTS,{c},fps={FPS},setsar=1,scale=2520:1890:flags=lanczos,zoompan=z='1+0.05*on/{nq}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=2520x1890:fps={FPS},"
                f"noise=alls=5:allf=t,vignette=PI/5,pad=2580:1950:30:30:0xf3ead8,tpad=stop_mode=clone:stop_duration=2[f];[b][f]overlay=(W-w)/2:(H-h)/2,setsar=1", *ENC, *NQ, str(s)); continue
         if tipo in ("broll", "extra"):
             cand = (broll.get(n, {}).get("clipes", []) if tipo == "broll" else []) + [dict(arquivo=a) for a in extra.get(n, [])]
@@ -238,7 +243,7 @@ def video():
             T = f"(t+{p['ini']:.3f})"   # deriva leve do celular (nunca parado), contínua entre os pedaços
             mov = f"x='(W-w)/2+14*sin({T}*0.449+1.3)':y='10*sin({T}*0.661)'" if LAT else "(W-w)/2:0"
             ff(*base, "-ss", f"{off:.3f}", "-i", str(TMP / f"painel-{k:02d}.mp4"),
-               "-filter_complex", ("[0]format=yuv420p,loop=-1:1:0[b];[b]" if LAT else "[0]") + f"[1]overlay={mov}:eof_action=repeat", *ENC, *NQ, str(s))
+               "-filter_complex", ("[0]format=yuv420p,loop=-1:1:0[b];" + f"[1]setpts=PTS-STARTPTS,crop={LARG if LAT[n].stem != vazio else 1920}:2160[c];[b][c]" if LAT else "[1]setpts=PTS-STARTPTS[c];[0][c]") + f"overlay={mov}:eof_action=repeat", *ENC, *NQ, str(s))
     (TMP / "lista.txt").write_text("".join(f"file '{x}'\n" for x in lista))
     final = OUT / f"walt-v{V}-4k.mp4"
     ff("-f", "concat", "-safe", "0", "-i", str(TMP / "lista.txt"), "-i", str(OUT / f"trilha-v{V}.wav"),

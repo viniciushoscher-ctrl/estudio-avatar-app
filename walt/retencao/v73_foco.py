@@ -57,6 +57,11 @@ for i, l in enumerate(L):
 for s in ("So that's the screen I was afraid of", "And that's it. The whole Settings app", "My suggestion. Don't do it all", "Let me put the ones that matter"):
     k = ix(s)
     if "[a:" not in L[k]: L[k] = "[a: root] " + L[k]
+def letreiro(s, t): k = ix(s); L[k] = re.sub(r"^((?:\[(?:sfx|virada)[^\]]*\] )*)", lambda m: m.group(1) + f"[t: {t}] ", L[k])
+for a, b in [("Every iPhone setting, in plain English", "Every iPhone setting | In plain English | Top to bottom"), ("Your phone suddenly stopped ringing", "Phone stopped ringing? | Look here first"),
+ ("And why would a coupon app", "A coupon app | Why the microphone?"), ("This one erases your whole phone", "Careful | This erases everything"), ("The first time I opened this app", "The first time | I closed it for a year"),
+ ("Only about ten" if any("Only about ten" in l for l in L) else "only about ten need you", "Good news | Only about 10 matter today | Ignore the rest"), ("is the most important switch in the entire phone. Most people", "Coming up | The most important switch | Near the end"),
+ ("We're going from the very top", "The plan | Top to bottom, no rush | 23 stops")]: letreiro(a, b)
 sub("If you'd like this whole tour on paper", "If you'd like this whole tour on paper, every setting with a box to check, it's in my printable workbook. The link is at the top of the description.", "[a: card summary] If you like having things on paper, my printable workbook has forty-five methods for your phone, with boxes to tick. The link is at the top of the description.")
 P.write_text("\n".join(L) + "\n")
 (W / "video73/montagem.json").write_text(json.dumps({"_doc": "Vídeo 73: clipes genéricos do Walt no lugar da linha; o resto é narração sobre a tela.",

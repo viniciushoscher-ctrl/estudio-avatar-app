@@ -61,6 +61,9 @@ FILMES = [("If you fell right now, all alone", "RelaxedW1957", 269.5), ("quiet T
 sub("It doesn't. Your iPhone can't feel", "[pausa: 0.6]", "[pausa: 0.6] [a: go sos] [a: hl Call with Hold and Release]")
 sub("First, we get your phone ready", "I'm Walt.", "[a: home] I'm Walt.")
 sub("Two bank websites. Same logo", "Two bank", "[a: home] Two bank")
+def letreiro(s, t): k = ix(s); L[k] = re.sub(r"^((?:\[(?:sfx|virada)[^\]]*\] )*)", lambda m: m.group(1) + f"[t: {t}] ", L[k])
+for a, b in [("You can call for help without unlocking", "Call for help | Without unlocking | Without dialing"), ("And this phone was charging", "Every month | $21 | For what?"),
+ ("It doesn't. Your iPhone can't feel", "The surprise | An iPhone can't feel a fall | It needs one move"), ("First, we get your phone ready", "Today | Four things to set up | Chapters below")]: letreiro(a, b)
 L = [l for l in L if l.strip()]
 P.write_text("\n".join(L) + "\n")
 fundo = "radial-gradient(60% 85% at 50% 42%,#4a2640,#150a14) center/3840px 2160px"
