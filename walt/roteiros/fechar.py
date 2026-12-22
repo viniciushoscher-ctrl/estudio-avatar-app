@@ -165,6 +165,13 @@ def fecha(v):
             cards[k] = ilustra(int(k[2:]), m.group(1).strip(), m.group(2).strip(), av); return f"[a: card {k}]"
         x = re.sub(r"\[c:\s*([^|\]]+)\|([^\]]+)\]", il, x)
         linhas.append(x)
+    t = ult = 0.0      # modelo Foco: nunca mais de 80 s sem uma virada com efeito (só marca, não muda a voz)
+    for n, l in enumerate(linhas):
+        if "[sfx:" in l: ult = t
+        elif t > 180 and t - ult > 80 and fala(l) and "[walt:" not in l:
+            m = re.search(r"\[p:\s*([^\]]*)\]", l); rot = re.sub(r"\s+", " ", m[1])[:50] if m else "passo novo na tela"
+            linhas[n] = f"[sfx: {'whoosh' if m else 'tick'}] [virada: {'nova parte' if m else 'micro-virada'} | {rot}] " + l; ult = t
+        t += dur(l)
     R = W / f"video{v}"; R.mkdir(exist_ok=True)
     (R / "roteiro.txt").write_text("\n".join(linhas) + "\n", encoding="utf-8")
     # plano dos clipes prontos do Walt
@@ -174,6 +181,9 @@ def fecha(v):
         for modo, cs in re.findall(r"\[walt:\s*(lugar|antes)\s+([^\]]+)\]", l):
             c = cs.split(); plano["no_lugar" if modo == "lugar" else "antes"][str(n)] = [x.rstrip("*") for x in c]
             plano["qr_em"] += [x.rstrip("*") for x in c if x.endswith("*")]
+    velho = json.loads((R / "montagem.json").read_text(encoding="utf-8")) if (R / "montagem.json").exists() else {}
+    for k, x in velho.items():      # guarda o que foi escolhido à mão na montagem (filmes, cortes)
+        if k not in plano: plano[k] = x; av.extend(f"montagem: filme na linha {n}, que não tem [b:]" for n in (x if k == "filmes" else []) if "[b:" not in linhas[int(n) - 1])
     (R / "montagem.json").write_text(json.dumps(plano, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     T = telas(v, linhas, prop)
     grad = "radial-gradient(110% 90% at 50% 25%,{0},#05070c)".format(H.get("FUNDO", "#0d1a2a"))

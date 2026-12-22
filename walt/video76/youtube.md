@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, espantado, segurando a própria foto; à esquerda, iPhone grande com uma foto de família aberta e o mapa embaixo dela, com o pino vermelho numa casa circulado com seta. Texto: "YOUR HOUSE?".
 
-**Duração estimada:** 36:09 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 36:14 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -32,13 +32,13 @@ Settings names were checked for iOS 27. If your iPhone has an older version, a f
 16:35 Lesson 10: Your photo library
 17:44 Lesson 11: Find any picture in seconds
 19:23 Lesson 12: Keep the best ones close
-20:03 Lesson 13: Fix a bad picture
-21:28 Lesson 14: The switch that stops the map
-22:35 Lesson 15: One album for the whole family
-23:36 Lesson 16: Clean up, and never lose a picture
-25:52 Bonus: Your photos can read
-26:59 Bonus: The magnifying glass
-33:04 Recap: Camera and Photos class
+20:08 Lesson 13: Fix a bad picture
+21:33 Lesson 14: The switch that stops the map
+22:41 Lesson 15: One album for the whole family
+23:42 Lesson 16: Clean up, and never lose a picture
+25:58 Bonus: Your photos can read
+27:05 Bonus: The magnifying glass
+33:09 Recap: Camera and Photos class
 
 ## 📚 Sources
 

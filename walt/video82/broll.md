@@ -4,5 +4,5 @@ Só fontes livres: filme antigo em domínio público (archive.org) ou licença l
 
 | Linha | Começa em | Dura | Cena | Busca |
 |---|---|---|---|---|
-| 33 | 7:51 | 19 s | mountain landscape, vintage travel film | travel |
-| 86 | 23:00 | 21 s | clock on a wall or a clockmaker, vintage film | home, hands |
+| 32 | 7:34 | 19 s | mountain landscape, vintage travel film | travel |
+| 85 | 22:46 | 21 s | clock on a wall or a clockmaker, vintage film | home, hands |

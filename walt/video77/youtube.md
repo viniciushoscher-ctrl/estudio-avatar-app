@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, preocupado, telefone no ouvido; à esquerda, iPhone grande com chamada recebida "Unknown Caller" e uma onda de som vermelha circulada com seta. Texto: "NOT HIM!".
 
-**Duração estimada:** 35:50 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 35:56 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 

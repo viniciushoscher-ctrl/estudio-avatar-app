@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, com uma lupa, olhando desconfiado; à esquerda, iPhone com a caixa de entrada aberta e dois olhos espiando atrás das cartas. Texto: "WHO'S READING?".
 
-**Duração estimada:** 35:46 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 35:55 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -19,14 +19,14 @@ The phone screens for Gmail and iCloud.com are simplified drawings, and the word
 ## Chapters
 
 0:00 The checkup
-4:15 Test 1: Who’s signed in
-6:40 Test 2: What happened lately
-8:49 Test 3: The carbon copy
-12:38 Test 4: The hidden rules
-16:19 Test 5: Who has a key
-18:13 Test 6: Apps that can read it
-19:45 Test 7: The way back in
-21:13 Test 8: The second lock
+4:20 Test 1: Who’s signed in
+6:46 Test 2: What happened lately
+8:55 Test 3: The carbon copy
+12:43 Test 4: The hidden rules
+16:24 Test 5: Who has a key
+18:19 Test 6: Apps that can read it
+19:55 Test 7: The way back in
+21:23 Test 8: The second lock
 
 ## 📚 Sources
 

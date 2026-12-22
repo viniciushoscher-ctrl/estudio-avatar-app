@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, segurando a carteira com as duas mãos; à esquerda, iPhone grande com cartão na tela e um selo verde "SAFE", e ao lado um cartão-presente riscado de vermelho. Texto: "NOT THIS ONE!".
 
-**Duração estimada:** 35:41 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 35:51 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -19,14 +19,14 @@ The porch swing, the seller and the amounts are a made-up example. Rules can dif
 ## Chapters
 
 0:00 One porch swing, eight endings
-1:57 Step 1: The phone
-5:22 Step 2: The credit card
-9:35 Step 3: The debit card
-13:22 Step 4: The check
-16:14 Step 5: Cash
-18:22 Step 6: The payment app
-21:41 Step 7: The wire
-23:04 Step 8: The bottom
+2:05 Step 1: The phone
+5:30 Step 2: The credit card
+9:43 Step 3: The debit card
+13:30 Step 4: The check
+16:22 Step 5: Cash
+18:31 Step 6: The payment app
+21:50 Step 7: The wire
+23:13 Step 8: The bottom
 
 ## 📚 Sources
 

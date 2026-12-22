@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, olhos arregalados, apontando para um relógio de cozinha vermelho; à esquerda, iPhone na mão de alguém de luva, tela "Enter Passcode". Texto: "60 SECONDS!".
 
-**Duração estimada:** 36:21 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 36:26 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -27,9 +27,9 @@ Dorothy, her sister and the thief are a dramatization, written to show the steps
 13:23 10:40: Did he see you type?
 16:04 11:05: The bank
 17:53 12:10: Lunch
-18:08 12:45: The report
-20:11 3:00: What it's worth to him
-21:37 9:02 the next day: He writes to you
+18:14 12:45: The report
+20:17 3:00: What it's worth to him
+21:43 9:02 the next day: He writes to you
 
 ## 📚 Sources
 

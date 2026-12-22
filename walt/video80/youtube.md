@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, chocado, apontando; à esquerda, iPhone grande com uma página de busca de pessoas (nome, idade, endereço, parentes) e o endereço circulado em vermelho com seta. Texto: "SOLD!".
 
-**Duração estimada:** 35:45 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 35:49 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -27,8 +27,8 @@ The person in the example is invented. We don't show or recommend any people-sea
 13:25 Job 6: Which apps know where you go
 15:50 Job 7: A spare email address
 16:56 Job 8: Clean up your own page
-18:30 Job 9: Freeze your credit
-20:26 Job 10: Ask the sites to remove you
+18:34 Job 9: Freeze your credit
+20:31 Job 10: Ask the sites to remove you
 
 ## 📚 Sources
 

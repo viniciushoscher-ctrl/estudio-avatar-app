@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, sério, mão espalmada de "pare"; à esquerda, iPhone grande com chamada recebida "Grandson" e o botão vermelho circulado com seta. Texto: "HANG UP!".
 
-**Duração estimada:** 35:50 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 35:58 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -32,21 +32,21 @@ Scammers are calling, texting and knocking on doors every day, and most of them 
 13:08 #11: The can't-lose investment
 14:24 #12: Pay me with a gift card
 17:26 #13: You won a prize
-18:01 #14: You missed jury duty
-18:32 #15: Your power will be shut off
-19:22 #16: The order you didn't place
-20:03 #17: Your account is locked
-20:32 #18: The QR code on the parking meter
-20:56 #19: The charity after a disaster
-21:41 #20: The man at the door with leftover asphalt
-22:24 #21: The easy job from home
-22:58 #22: We sent you too much
-23:25 #23: Hi Mom, this is my new number
-23:48 #24: The lost iPhone that was found
-24:16 #25: The scammer who offers to get your money back
-27:02 Scams have: seasons
-32:37 The end: The master sentence
-33:26 Recap: 25 scams, one sentence each
+18:10 #14: You missed jury duty
+18:41 #15: Your power will be shut off
+19:30 #16: The order you didn't place
+20:11 #17: Your account is locked
+20:40 #18: The QR code on the parking meter
+21:05 #19: The charity after a disaster
+21:49 #20: The man at the door with leftover asphalt
+22:33 #21: The easy job from home
+23:07 #22: We sent you too much
+23:33 #23: Hi Mom, this is my new number
+23:56 #24: The lost iPhone that was found
+24:24 #25: The scammer who offers to get your money back
+27:10 Scams have: seasons
+32:45 The end: The master sentence
+33:35 Recap: 25 scams, one sentence each
 
 ## 📚 Sources
 

@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, sobrancelha erguida, dedo na boca pedindo silêncio; à esquerda, iPhone grande na tela Recents com uma chamada perdida "1 ring" circulada em vermelho com seta. Texto: "DON'T CALL BACK!".
 
-**Duração estimada:** 36:28 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 36:34 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -28,7 +28,7 @@ We say clearly what is confirmed by the FCC and the FTC, and what is only the mo
 12:03 #7: Two calls in a row
 13:23 #8: Half a voicemail
 15:51 #9: Can you hear me?
-17:20 Your turn: What did they want?
+17:26 Your turn: What did they want?
 
 ## 📚 Sources
 

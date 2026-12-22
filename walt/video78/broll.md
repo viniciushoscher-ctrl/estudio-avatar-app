@@ -6,4 +6,4 @@ Só fontes livres: filme antigo em domínio público (archive.org) ou licença l
 |---|---|---|---|---|
 | 27 | 5:44 | 15 s | person answering a telephone politely, vintage film | phone, home, old man |
 | 32 | 6:57 | 15 s | hardware store with a clerk, vintage film | shopping, old man |
-| 123 | 30:20 | 16 s | telephone on a kitchen wall, vintage film | phone, kitchen, home |
+| 123 | 30:26 | 16 s | telephone on a kitchen wall, vintage film | phone, kitchen, home |
