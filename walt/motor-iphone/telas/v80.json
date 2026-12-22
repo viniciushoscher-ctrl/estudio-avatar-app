@@ -1,0 +1,1458 @@
+{
+ "telas": {
+  "find80": {
+   "title": "People Search (example)",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Name",
+       "v": "Margaret T."
+      },
+      {
+       "l": "Age",
+       "v": "74"
+      },
+      {
+       "l": "Lives at",
+       "v": "214 Maple Street"
+      },
+      {
+       "l": "Lived at",
+       "v": "3 older homes"
+      },
+      {
+       "l": "Phone",
+       "v": "(555) 014-2290"
+      },
+      {
+       "l": "Related to",
+       "v": "5 people"
+      },
+      {
+       "l": "Home value",
+       "v": "See report"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Remove my information"
+      }
+     ]
+    }
+   ]
+  },
+  "gsearch80": {
+   "title": "Results about you",
+   "groups": [
+    {
+     "h": "Your info to look for",
+     "rows": [
+      {
+       "l": "Name",
+       "v": "Added"
+      },
+      {
+       "l": "Home address",
+       "v": "Added"
+      },
+      {
+       "l": "Phone number",
+       "v": "Added"
+      },
+      {
+       "l": "Email",
+       "v": "Added"
+      }
+     ]
+    },
+    {
+     "h": "Results found",
+     "rows": [
+      {
+       "l": "People search page 1",
+       "v": "Request removal"
+      },
+      {
+       "l": "People search page 2",
+       "v": "Request removal"
+      },
+      {
+       "l": "Old club newsletter",
+       "v": "Request removal"
+      }
+     ]
+    }
+   ]
+  },
+  "settings": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular"
+      },
+      {
+       "l": "Personal Hotspot",
+       "ic": "hotspot",
+       "v": "Off"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility"
+      },
+      {
+       "l": "Action Button",
+       "ic": "actionbutton"
+      },
+      {
+       "l": "Apple Intelligence & Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera"
+      },
+      {
+       "l": "Control Center",
+       "ic": "controlcenter"
+      },
+      {
+       "l": "Display & Brightness",
+       "ic": "display"
+      },
+      {
+       "l": "Home Screen & App Library",
+       "ic": "homescreen"
+      },
+      {
+       "l": "Search",
+       "ic": "search"
+      },
+      {
+       "l": "StandBy",
+       "ic": "standby"
+      },
+      {
+       "l": "Wallpaper",
+       "ic": "wallpaper"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Notifications",
+       "ic": "notifications"
+      },
+      {
+       "l": "Sounds & Haptics",
+       "ic": "sounds"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus"
+      },
+      {
+       "l": "Screen Time",
+       "ic": "screentime"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Face ID & Passcode",
+       "ic": "faceid"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Game Center",
+       "ic": "gamecenter"
+      },
+      {
+       "l": "iCloud",
+       "ic": "icloud"
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "ic": "wallet"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Apps",
+       "ic": "apps"
+      }
+     ]
+    }
+   ],
+   "app": "Settings"
+  },
+  "tracking": {
+   "title": "Tracking",
+   "de": [
+    "privacy",
+    "Tracking"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Allow Apps to Request to Track",
+       "tog": 1
+      }
+     ],
+     "f": "Allow apps to ask to track your activity across other companies’ apps and websites. When this is off, all new app tracking requests are automatically denied. <a>Learn more…</a>"
+    },
+    {
+     "l": "Apps that have asked",
+     "rows": [
+      {
+       "l": "Coupon Hub",
+       "ic": "L:CH:#E5484D",
+       "tog": 1
+      },
+      {
+       "l": "Word Garden",
+       "ic": "L:WG:#2E9E5B",
+       "tog": 0
+      },
+      {
+       "l": "Daily Puzzles",
+       "ic": "L:DP:#5B6CFF",
+       "tog": 1
+      }
+     ],
+     "f": "Apps that have asked for permission to track your activity will appear here."
+    }
+   ]
+  },
+  "advertising": {
+   "title": "Apple Advertising",
+   "de": [
+    "privacy",
+    "Apple Advertising"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Personalized Ads",
+       "tog": 1
+      }
+     ],
+     "f": "Turning off Personalized Ads will limit Apple’s ability to deliver relevant ads to you. It may not decrease the number of ads you receive. <a>About Apple Advertising &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "View Ad Targeting Information"
+      }
+     ]
+    }
+   ]
+  },
+  "locservices": {
+   "title": "Location Services",
+   "de": [
+    "privacy",
+    "Location Services"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Location Services",
+       "tog": 1
+      }
+     ],
+     "f": "Location Services uses GPS, Bluetooth, and crowd-sourced Wi-Fi hotspot and cell tower locations to determine your approximate location. <a>About Location Services &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Location Alerts"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Share My Location"
+      }
+     ],
+     "f": "This iPhone is being used for location sharing."
+    },
+    {
+     "rows": [
+      {
+       "l": "App Store",
+       "ic": "appstore",
+       "v": "While Using"
+      },
+      {
+       "l": "Calendar",
+       "ic": "calendar",
+       "v": "While Using"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera",
+       "v": "While Using"
+      },
+      {
+       "l": "Find My",
+       "ic": "findmy",
+       "v": "While Using"
+      },
+      {
+       "l": "Maps",
+       "ic": "maps",
+       "v": "While Using"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "v": "While Using"
+      },
+      {
+       "l": "Photos",
+       "ic": "photos",
+       "v": "While Using"
+      },
+      {
+       "l": "Safari Websites",
+       "ic": "safari",
+       "v": "Ask"
+      },
+      {
+       "l": "Siri",
+       "ic": "siri",
+       "v": "While Using"
+      },
+      {
+       "l": "Weather",
+       "ic": "weather",
+       "v": "Always"
+      },
+      {
+       "l": "System Services",
+       "ic": "settings"
+      }
+     ]
+    }
+   ]
+  },
+  "loc-weather": {
+   "title": "Weather",
+   "de": [
+    "locservices",
+    "Weather"
+   ],
+   "groups": [
+    {
+     "h": "Allow Location Access",
+     "rows": [
+      {
+       "l": "Never",
+       "ck": 0
+      },
+      {
+       "l": "Ask Next Time Or When I Share",
+       "ck": 0
+      },
+      {
+       "l": "While Using the App",
+       "ck": 0,
+       "vk_on": {
+        "locservices|Weather": "While Using"
+       }
+      },
+      {
+       "l": "While Using the App or Widgets",
+       "ck": 0
+      },
+      {
+       "l": "Always",
+       "ck": 1
+      }
+     ],
+     "f": "App explanation: “Your location is used to show local weather and send you alerts about severe weather where you are.”"
+    },
+    {
+     "rows": [
+      {
+       "l": "Precise Location",
+       "tog": 1
+      }
+     ],
+     "f": "Allows apps to use your specific location. With this setting off, apps can only determine your approximate location."
+    }
+   ]
+  },
+  "contacts": {
+   "title": "Contacts",
+   "de": [
+    "privacy",
+    "Contacts"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Full Access",
+       "lh": "Coupon Hunter",
+       "ic": "L:CH:#E5484D",
+       "v": "Full Access"
+      },
+      {
+       "l": "FamilyChat",
+       "ic": "L:FC:#30A46C",
+       "v": "Limited Access"
+      },
+      {
+       "l": "Flashlight Pro",
+       "ic": "L:FL:#F5A623",
+       "v": "Full Access"
+      },
+      {
+       "l": "Word Garden",
+       "ic": "L:WG:#7C5CFC",
+       "v": "Full Access"
+      }
+     ],
+     "f": "Apps that have requested access to your contacts will appear here."
+    }
+   ]
+  },
+  "hidemyemail": {
+   "title": "Hide My Email",
+   "de": [
+    "icloud",
+    "Hide My Email"
+   ],
+   "html": "<span data-vk=\"hme|sheet\" style=\"display:none\"></span>",
+   "over": "<style>#s-hidemyemail .sheet{visibility:hidden}#s-hidemyemail:has([data-vk=\"hme|sheet\"]:not(:empty)) .sheet{visibility:visible}</style><div class=\"sheet\" style=\"position:absolute;inset:0;z-index:30;background:rgba(0,0,0,.5)\"><div style=\"position:absolute;left:0;right:0;top:330px;bottom:0;background:#1C1C1E;border-radius:70px 70px 0 0;text-align:center\"><div style=\"position:absolute;left:50%;top:18px;width:110px;height:14px;margin-left:-55px;border-radius:7px;background:#48484A\"></div><div class=\"glass\" style=\"position:absolute;left:44px;top:60px;height:120px;padding:0 40px;font:500 48px Inter;line-height:120px\">Cancel</div><div style=\"margin:250px auto 0;width:190px;height:190px;border-radius:95px;background:#0A84FF;display:flex;align-items:center;justify-content:center\"><svg width=\"110\" height=\"80\" viewBox=\"0 0 44 32\"><rect x=\"2\" y=\"2\" width=\"40\" height=\"28\" rx=\"5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3.5\"/><path d=\"M4 5l18 13L40 5\" stroke=\"#fff\" stroke-width=\"3.5\" fill=\"none\"/></svg></div><div style=\"font:700 72px Inter;margin-top:44px\">Hide My Email</div><div style=\"font:400 44px Inter;color:#8E8E93;line-height:1.35;margin:24px 90px 0\">Keep your personal email address private by creating a unique, random address that forwards to your inbox.</div><div style=\"margin:70px 60px 0;background:#2C2C2E;border-radius:44px;padding:44px;font:600 54px Inter\">tulip_maple.7k@icloud.com</div><div style=\"font:500 46px Inter;color:#0A84FF;margin-top:40px\">Use Different Address</div><div style=\"margin:60px 60px 0;background:#2C2C2E;border-radius:44px;padding:40px 44px;text-align:left;font:400 48px Inter\">Pharmacy coupons</div><div style=\"margin:20px 60px 0;background:#2C2C2E;border-radius:44px;padding:40px 44px;text-align:left;font:400 48px Inter;color:#8E8E93\">Make a note about this address</div><div data-l=\"Continue\" style=\"position:absolute;left:60px;right:60px;bottom:110px;height:150px;border-radius:75px;background:#0A84FF;font:600 54px Inter;line-height:150px\">Continue</div></div></div>",
+   "tapa": {
+    "Create New Address": {
+     "vk": {
+      "hme|sheet": "1"
+     }
+    }
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Create New Address",
+       "lh": "＋  Create New Address",
+       "blue": 1
+      }
+     ],
+     "f": "Keep your personal email address private by creating unique, random addresses that forward to your personal email account."
+    },
+    {
+     "h": "Addresses",
+     "rows": [
+      {
+       "l": "Recipes site",
+       "sub": "quiet.fern_2m@icloud.com"
+      },
+      {
+       "l": "Garden club",
+       "sub": "maple.river_09@icloud.com"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Forward To",
+       "v": "walt@example.com"
+      }
+     ],
+     "f": "Messages sent to your Hide My Email addresses will be forwarded to this email address."
+    },
+    {
+     "rows": [
+      {
+       "l": "Inactive Addresses"
+      }
+     ]
+    }
+   ]
+  },
+  "home": {
+   "tipo": "home",
+   "apps": [
+    [
+     "mail",
+     "Mail"
+    ],
+    [
+     "calendar",
+     "Calendar"
+    ],
+    [
+     "photos",
+     "Photos"
+    ],
+    [
+     "camera",
+     "Camera"
+    ],
+    [
+     "clock",
+     "Clock"
+    ],
+    [
+     "weather",
+     "Weather"
+    ],
+    [
+     "notes",
+     "Notes"
+    ],
+    [
+     "maps",
+     "Maps"
+    ],
+    [
+     "settings",
+     "Settings"
+    ],
+    [
+     "appstore",
+     "App Store"
+    ],
+    [
+     "magnifier",
+     "Magnifier"
+    ],
+    [
+     "translate",
+     "Translate"
+    ],
+    [
+     "health",
+     "Health"
+    ],
+    [
+     "walletapp",
+     "Wallet"
+    ],
+    [
+     "findmy",
+     "Find My"
+    ],
+    [
+     "passwords",
+     "Passwords"
+    ]
+   ],
+   "dock": [
+    [
+     "phone",
+     "Phone"
+    ],
+    [
+     "safari",
+     "Safari"
+    ],
+    [
+     "messages",
+     "Messages"
+    ],
+    [
+     "music",
+     "Music"
+    ]
+   ]
+  },
+  "privacy": {
+   "title": "Privacy & Security",
+   "de": [
+    "settings",
+    "Privacy & Security"
+   ],
+   "hero": {
+    "ic": "privacy",
+    "t": "Privacy & Security",
+    "d": "Control which apps can access your data, location, camera, and microphone, and manage safety protections. <a>Learn more…</a>"
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Location Services",
+       "ic": "location",
+       "sub": "3 always, 12 while using, & more"
+      },
+      {
+       "l": "Tracking",
+       "ic": "tracking",
+       "v": "4"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Calendars",
+       "ic": "calendars",
+       "sub": "2 full access"
+      },
+      {
+       "l": "Contacts",
+       "ic": "contacts",
+       "sub": "3 full access"
+      },
+      {
+       "l": "Files & Folders",
+       "ic": "files",
+       "sub": "6 apps"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus",
+       "sub": "None"
+      },
+      {
+       "l": "Health",
+       "ic": "health",
+       "sub": "1 app"
+      },
+      {
+       "l": "Home",
+       "ic": "homeapp",
+       "sub": "None"
+      },
+      {
+       "l": "Media & Apple Music",
+       "ic": "media",
+       "sub": "1 app"
+      },
+      {
+       "l": "Passkeys Access for Web Browsers",
+       "ic": "passkeys",
+       "sub": "None"
+      },
+      {
+       "l": "Photos",
+       "ic": "photos",
+       "sub": "4 full access"
+      },
+      {
+       "l": "Reminders",
+       "ic": "reminders",
+       "sub": "None"
+      },
+      {
+       "l": "Wallet",
+       "ic": "walletpriv",
+       "sub": "None"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Accessories",
+       "ic": "accessories",
+       "v": "0"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "5"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera",
+       "v": "9"
+      },
+      {
+       "l": "Critical Messages",
+       "ic": "criticalmsg",
+       "v": "0"
+      },
+      {
+       "l": "Local Network",
+       "ic": "localnet",
+       "v": "5"
+      },
+      {
+       "l": "Microphone",
+       "ic": "microphone",
+       "v": "6"
+      },
+      {
+       "l": "Motion & Fitness",
+       "ic": "motion",
+       "v": "2"
+      },
+      {
+       "l": "Nearby Interactions",
+       "ic": "nearby",
+       "v": "0"
+      },
+      {
+       "l": "Paired Devices",
+       "ic": "paired",
+       "v": "0"
+      },
+      {
+       "l": "Research Sensor & Usage Data",
+       "ic": "research",
+       "v": "0"
+      },
+      {
+       "l": "Speech Recognition",
+       "ic": "speech",
+       "v": "2"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Journaling Suggestions",
+       "ic": "journaling"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Blocked Contacts",
+       "ic": "blocked"
+      },
+      {
+       "l": "Safety Check",
+       "ic": "safetycheck"
+      }
+     ],
+     "f": "Protect your personal safety by staying aware of which people, apps, and devices have access to your information."
+    },
+    {
+     "rows": [
+      {
+       "l": "Sensitive Content Warning",
+       "ic": "sensitive",
+       "v": "Off"
+      }
+     ],
+     "f": "Detect nude photos and videos before they are viewed on your iPhone, and receive guidance to help make a safe choice. Apple does not have access to the photos or videos. <a>Learn more…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Analytics & Improvements",
+       "ic": "analytics"
+      },
+      {
+       "l": "Apple Advertising",
+       "ic": "advertising"
+      }
+     ]
+    },
+    {
+     "h": "Transparency Logs",
+     "rows": [
+      {
+       "l": "App Privacy Report",
+       "ic": "appprivacy",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "h": "Security",
+     "rows": [
+      {
+       "l": "Wired Accessories",
+       "ic": "wired",
+       "sub": "Automatically Allow When Unlocked"
+      },
+      {
+       "l": "Background Security Improvements",
+       "ic": "bgsecurity"
+      },
+      {
+       "l": "Stolen Device Protection",
+       "ic": "sdp",
+       "v": "On"
+      },
+      {
+       "l": "Lockdown Mode",
+       "ic": "lockdown",
+       "v": "Off"
+      }
+     ]
+    }
+   ]
+  },
+  "icloud": {
+   "title": "iCloud",
+   "de": [
+    "appleacct",
+    "iCloud"
+   ],
+   "html": "<div class=\"grp\" style=\"padding:44px 52px 46px\"><div style=\"display:flex;justify-content:space-between;align-items:baseline\"><span style=\"font:600 51px Inter\">iCloud+</span><span style=\"font:400 44px Inter;color:#8E8E93\">21.4 GB of 50 GB used</span></div><div style=\"display:flex;height:34px;border-radius:10px;overflow:hidden;background:#38383A;margin-top:30px\"><i style=\"width:24%;background:#FFD60A\"></i><i style=\"width:12%;background:#BF5AF2\"></i><i style=\"width:5%;background:#FF9F0A\"></i><i style=\"width:2%;background:#0A84FF\"></i></div><div style=\"display:flex;gap:34px;font:400 36px Inter;color:#8E8E93;margin-top:22px\"><span><b style=\"color:#FFD60A\">●</b> Photos</span><span><b style=\"color:#BF5AF2\">●</b> Backups</span><span><b style=\"color:#FF9F0A\">●</b> Documents</span><span><b style=\"color:#0A84FF\">●</b> Mail</span></div></div><div class=\"gap\" style=\"height:40px\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Manage Storage",
+       "noic": 1
+      }
+     ]
+    },
+    {
+     "h": "Saved to iCloud",
+     "rows": [
+      {
+       "l": "Photos",
+       "ic": "photos",
+       "v": "Off"
+      },
+      {
+       "l": "iCloud Drive",
+       "ic": "icloud",
+       "v": "On"
+      },
+      {
+       "l": "iCloud Mail",
+       "ic": "mail",
+       "v": "On"
+      },
+      {
+       "l": "Passwords",
+       "ic": "passwords",
+       "v": "On"
+      },
+      {
+       "l": "Notes",
+       "ic": "notes",
+       "v": "On"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "v": "On"
+      },
+      {
+       "l": "See All"
+      }
+     ]
+    },
+    {
+     "h": "Device Backups",
+     "rows": [
+      {
+       "l": "iCloud Backup",
+       "ic": "icloud",
+       "v": "On"
+      }
+     ]
+    },
+    {
+     "h": "iCloud+",
+     "rows": [
+      {
+       "l": "Private Relay",
+       "v": "On"
+      },
+      {
+       "l": "Hide My Email"
+      },
+      {
+       "l": "Custom Email Domain"
+      }
+     ]
+    }
+   ]
+  },
+  "appleacct": {
+   "title": "Apple Account",
+   "acct": true,
+   "de": [
+    "settings",
+    "Walt Harper"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Personal Information",
+       "ic": "person"
+      },
+      {
+       "l": "Sign-In & Security",
+       "ic": "key"
+      },
+      {
+       "l": "Payment & Shipping",
+       "ic": "card",
+       "v": "Visa"
+      },
+      {
+       "l": "Subscriptions",
+       "ic": "subs"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "iCloud",
+       "ic": "icloud",
+       "v": "50 GB",
+       "go": "icloud"
+      },
+      {
+       "l": "Family",
+       "ic": "family",
+       "v": "Set Up"
+      },
+      {
+       "l": "Find My",
+       "ic": "findmy"
+      },
+      {
+       "l": "Media & Purchases",
+       "ic": "media"
+      },
+      {
+       "l": "Sign in with Apple",
+       "ic": "siwa"
+      }
+     ]
+    },
+    {
+     "h": "Devices",
+     "rows": [
+      {
+       "l": "Walt's iPhone",
+       "ic": "iphone",
+       "sub": "This iPhone 17"
+      },
+      {
+       "l": "Walt's Old iPhone",
+       "ic": "iphone",
+       "sub": "iPhone 12"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Sign Out",
+       "red": 1,
+       "noic": 1
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "knows": {
+   "titulo": "<style>#card-knows li{font-size:70px;padding:37px 40px 37px 150px;margin-bottom:35px;border-radius:34px;min-height:235px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-knows li em{font-size:56px;margin-top:6px}#card-knows li span{top:77px}#card-knows .rod{bottom:100px;font-size:50px}</style>What a stranger found in 4 minutes",
+   "rod": "No password. No hacking.",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Her street address",
+     ""
+    ],
+    [
+     "Her age",
+     "74"
+    ],
+    [
+     "Two phone numbers",
+     ""
+    ],
+    [
+     "Her children’s names",
+     ""
+    ],
+    [
+     "What her house is worth",
+     ""
+    ]
+   ],
+   "sub": "About “Margaret,” who is made up",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2b1f3f,#05070c)"
+  },
+  "use": {
+   "titulo": "<style>#card-use .corpo{font-size:104px;line-height:1.28;left:110px;right:110px}#card-use .corpo b{font-weight:800}#card-use .rod{bottom:100px;font-size:50px}</style>One page, one phone call",
+   "rod": "This is what it’s for",
+   "tipo": "texto",
+   "emo": "📞",
+   "corpo": "“Hi Margaret, I’m calling about your son <b>Daniel</b>.”",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2b1f3f,#05070c)"
+  },
+  "where": {
+   "titulo": "<style>#card-where li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-where li em{font-size:61px;margin-top:6px}#card-where li span{top:90px}#card-where .rod{bottom:100px;font-size:50px}</style>Where it comes from",
+   "rod": "Bought, copied and sold again",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Public records",
+     "deeds, voter lists, court papers"
+    ],
+    [
+     "Forms you filled in",
+     "contests, warranties"
+    ],
+    [
+     "Apps",
+     "some share where you go"
+    ],
+    [
+     "Obituaries and posts",
+     "names of the family"
+    ]
+   ],
+   "sub": "Mostly legal",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2b1f3f,#05070c)"
+  },
+  "epsilon": {
+   "titulo": "<style>#card-epsilon li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-epsilon li em{font-size:61px;margin-top:6px}#card-epsilon li span{top:90px}#card-epsilon .rod{bottom:100px;font-size:50px}</style>It really happened",
+   "rod": "Source in the description",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Epsilon",
+     "a marketing company"
+    ],
+    [
+     "Sold data on 30 million people or more",
+     ""
+    ],
+    [
+     "The buyers ran fraud schemes",
+     ""
+    ],
+    [
+     "It agreed to pay $150 million",
+     ""
+    ]
+   ],
+   "sub": "U.S. Justice Department, 2021",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2b1f3f,#05070c)"
+  },
+  "jobs": {
+   "titulo": "<style>#card-jobs li{font-size:70px;padding:37px 40px 37px 150px;margin-bottom:35px;border-radius:34px;min-height:235px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-jobs li em{font-size:56px;margin-top:6px}#card-jobs li span{top:77px}#card-jobs .rod{bottom:100px;font-size:50px}</style>One afternoon, ten jobs",
+   "rod": "All free",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "See what’s out there",
+     "4 min"
+    ],
+    [
+     "Results about you",
+     "5 min"
+    ],
+    [
+     "Stop credit offers",
+     "5 min"
+    ],
+    [
+     "Do Not Call list",
+     "2 min"
+    ],
+    [
+     "App tracking off",
+     "1 min"
+    ]
+   ],
+   "sub": "Part 1 · the quick ones",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2b1f3f,#05070c)"
+  },
+  "jobs2": {
+   "titulo": "<style>#card-jobs2 li{font-size:70px;padding:37px 40px 37px 150px;margin-bottom:35px;border-radius:34px;min-height:235px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-jobs2 li em{font-size:56px;margin-top:6px}#card-jobs2 li span{top:77px}#card-jobs2 .rod{bottom:100px;font-size:50px}</style>One afternoon, ten jobs",
+   "rod": "All free",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "App locations",
+     "5 min"
+    ],
+    [
+     "A spare email address",
+     "3 min"
+    ],
+    [
+     "Clean your own page",
+     "10 min"
+    ],
+    [
+     "Freeze your credit",
+     "20 min"
+    ],
+    [
+     "Ask the sites to remove you",
+     "40 min"
+    ]
+   ],
+   "sub": "Part 2 · with patience",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2b1f3f,#05070c)"
+  },
+  "tally": {
+   "titulo": "<style>#card-tally li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-tally li em{font-size:61px;margin-top:6px}#card-tally li span{top:90px}#card-tally .rod{bottom:100px;font-size:50px}</style>Your score",
+   "rod": "Do the rest another day",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "1 to 3",
+     "a good start"
+    ],
+    [
+     "4 to 7",
+     "much harder to find"
+    ],
+    [
+     "8 to 10",
+     "practically a ghost"
+    ]
+   ],
+   "sub": "One point for each job done today",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2b1f3f,#05070c)"
+  },
+  "look": {
+   "titulo": "<style>#card-look li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-look li em{font-size:61px;margin-top:6px}#card-look li span{top:90px}#card-look .rod{bottom:100px;font-size:50px}</style>Job 1 · Search yourself",
+   "rod": "Look, don’t buy the report",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "“First Last”",
+     "and your town"
+    ],
+    [
+     "Your phone number",
+     ""
+    ],
+    [
+     "Your address",
+     ""
+    ]
+   ],
+   "sub": "In quotation marks",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2b1f3f,#05070c)"
+  },
+  "mail": {
+   "titulo": "<style>#card-mail li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-mail li em{font-size:61px;margin-top:6px}#card-mail li span{top:90px}#card-mail .rod{bottom:100px;font-size:50px}</style>Job 3 · Stop the credit offers",
+   "rod": "Run by the credit bureaus",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "optoutprescreen.com",
+     ""
+    ],
+    [
+     "1-888-5-OPT-OUT",
+     "1-888-567-8688"
+    ],
+    [
+     "5 years",
+     "online or by phone"
+    ],
+    [
+     "For good",
+     "sign a form and mail it"
+    ]
+   ],
+   "sub": "The official place",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2b1f3f,#05070c)"
+  },
+  "nosell": {
+   "titulo": "<style>#card-nosell .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-nosell .corpo b{font-weight:800}#card-nosell .rod{bottom:100px;font-size:50px}</style>Why a stranger’s form wants your phone",
+   "rod": "Paper forms count too",
+   "tipo": "texto",
+   "emo": "✍️",
+   "corpo": "No star? <b>Leave it blank.</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2b1f3f,#05070c)"
+  },
+  "clean": {
+   "titulo": "<style>#card-clean li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-clean li em{font-size:61px;margin-top:6px}#card-clean li span{top:90px}#card-clean .rod{bottom:100px;font-size:50px}</style>Job 8 · Your own page",
+   "rod": "Tell your friends in person",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Full birthday",
+     "keep the day, hide the year"
+    ],
+    [
+     "“Hometown” and “Lives in”",
+     ""
+    ],
+    [
+     "Who your relatives are",
+     ""
+    ],
+    [
+     "The dates you’ll be away",
+     ""
+    ]
+   ],
+   "sub": "Take these off",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2b1f3f,#05070c)"
+  },
+  "freeze": {
+   "titulo": "<style>#card-freeze li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-freeze li em{font-size:61px;margin-top:6px}#card-freeze li span{top:90px}#card-freeze .rod{bottom:100px;font-size:50px}</style>Job 9 · Freeze your credit",
+   "rod": "Free, and you can lift it any time",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Equifax",
+     ""
+    ],
+    [
+     "Experian",
+     ""
+    ],
+    [
+     "TransUnion",
+     ""
+    ]
+   ],
+   "sub": "Three separate freezes",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2b1f3f,#05070c)"
+  },
+  "opt": {
+   "titulo": "<style>#card-opt li{font-size:70px;padding:37px 40px 37px 150px;margin-bottom:35px;border-radius:34px;min-height:235px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-opt li em{font-size:56px;margin-top:6px}#card-opt li span{top:77px}#card-opt .rod{bottom:100px;font-size:50px}</style>Job 10 · Ask the sites to remove you",
+   "rod": "Free. Never pay to be removed",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Find your page",
+     ""
+    ],
+    [
+     "Scroll to the bottom",
+     "“Do Not Sell” or “Opt Out”"
+    ],
+    [
+     "Copy the address of your page",
+     ""
+    ],
+    [
+     "Use your spare email",
+     ""
+    ],
+    [
+     "Write down the date",
+     ""
+    ]
+   ],
+   "sub": "One site at a time",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2b1f3f,#05070c)"
+  },
+  "paper": {
+   "titulo": "<style>#card-paper li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-paper li em{font-size:61px;margin-top:6px}#card-paper li span{top:90px}#card-paper .rod{bottom:100px;font-size:50px}</style>Your little list",
+   "rod": "They sometimes come back",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Site",
+     "the name of the page"
+    ],
+    [
+     "Date you asked",
+     ""
+    ],
+    [
+     "Date it was gone",
+     ""
+    ],
+    [
+     "Check again",
+     "in three months"
+    ]
+   ],
+   "sub": "On paper, by the computer",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2b1f3f,#05070c)"
+  },
+  "cal": {
+   "titulo": "<style>#card-cal .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-cal .corpo b{font-weight:800}#card-cal .rod{bottom:100px;font-size:50px}</style>If you live in California",
+   "rod": "privacy.ca.gov/drop",
+   "tipo": "texto",
+   "emo": "☀️",
+   "corpo": "One request, <b>500 or more</b> data brokers",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2b1f3f,#05070c)"
+  },
+  "honest": {
+   "titulo": "<style>#card-honest .col p{font-size:58px}#card-honest .col h5{font-size:66px}#card-honest .rod{bottom:100px;font-size:50px}</style>What this can do",
+   "rod": "Less is still a lot less",
+   "tipo": "compara",
+   "esq": {
+    "t": "WON’T DO",
+    "itens": [
+     "Erase public records",
+     "Stop every call",
+     "Last forever by itself"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "WILL DO",
+    "itens": [
+     "Fewer strangers with your page",
+     "Fewer convincing calls",
+     "Fewer offers in the mail"
+    ],
+    "cls": "good"
+   },
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2b1f3f,#05070c)"
+  },
+  "answer": {
+   "titulo": "<style>#card-answer .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-answer .corpo b{font-weight:800}#card-answer .rod{bottom:100px;font-size:50px}</style>When they already know your name",
+   "rod": "Knowing isn’t proving",
+   "tipo": "texto",
+   "emo": "🗣️",
+   "corpo": "“Anyone can <b>look that up</b>.” Then hang up.",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2b1f3f,#05070c)"
+  },
+  "quiz": {
+   "titulo": "<style>#card-quiz .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-quiz .corpo b{font-weight:800}#card-quiz .rod{bottom:100px;font-size:50px}</style>Real, or read off a page?",
+   "rod": "Say it out loud",
+   "tipo": "texto",
+   "emo": "🎧",
+   "corpo": "Does knowing it <b>prove</b> anything?",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2b1f3f,#05070c)"
+  },
+  "quarter": {
+   "titulo": "<style>#card-quarter li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-quarter li em{font-size:61px;margin-top:6px}#card-quarter li span{top:90px}#card-quarter .rod{bottom:100px;font-size:50px}</style>Four times a year",
+   "rod": "Search your name again",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "January",
+     ""
+    ],
+    [
+     "April",
+     ""
+    ],
+    [
+     "July",
+     ""
+    ],
+    [
+     "October",
+     ""
+    ]
+   ],
+   "sub": "Ten minutes each",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2b1f3f,#05070c)"
+  },
+  "summary": {
+   "titulo": "<style>#card-summary li{font-size:48px;padding:24px 40px 24px 150px;margin-bottom:24px;border-radius:34px;min-height:161px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-summary li em{font-size:39px;margin-top:6px}#card-summary li span{top:40px}#card-summary .rod{bottom:100px;font-size:50px}</style>The whole afternoon",
+   "rod": "Then again in three months",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Search yourself",
+     "don’t buy the report"
+    ],
+    [
+     "Google",
+     "Results about you"
+    ],
+    [
+     "Mail",
+     "optoutprescreen.com"
+    ],
+    [
+     "Phone",
+     "donotcall.gov"
+    ],
+    [
+     "iPhone",
+     "Tracking and Location"
+    ],
+    [
+     "Your page",
+     "birthday, relatives, trips"
+    ],
+    [
+     "Credit",
+     "three freezes"
+    ],
+    [
+     "People-search sites",
+     "opt out, write the date"
+    ]
+   ],
+   "revelar": 0,
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2b1f3f,#05070c)"
+  }
+ },
+ "fundo": "radial-gradient(110% 90% at 50% 25%,#2b1f3f,#05070c)"
+}
