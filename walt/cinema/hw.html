@@ -1,0 +1,11 @@
+<!doctype html><meta charset=utf-8><style>*{margin:0;padding:0;box-sizing:border-box}html,body{width:1400px;height:2664px;background:transparent;overflow:hidden}
+#c{position:absolute;left:89px;top:40px;width:1222px;height:2584px;border-radius:190px;background:linear-gradient(145deg,#8d8a86,#3a3a3d 30%,#2b2b2e 60%,#a09d98);box-shadow:0 0 0 4px #0c0c0d inset}
+#s{position:absolute;left:26px;top:26px;width:1170px;height:2532px;border-radius:166px;overflow:hidden;background:#000 center/cover}
+.b{position:absolute;width:30px;border-radius:12px;background:linear-gradient(90deg,#55524e,#c0bcb6)}.b.on{background:#FFD21F;box-shadow:0 0 70px 26px rgba(255,210,31,.85)}
+#rd{display:none;position:absolute;left:50%;bottom:60px;width:250px;height:250px;margin-left:-125px;border-radius:125px;border:14px solid #999;background:#111;box-shadow:0 0 70px 22px rgba(255,210,31,.85)}
+</style><div class=b id=acao style="left:66px;top:560px;height:150px"></div><div class=b id=cima style="left:66px;top:790px;height:240px"></div><div class=b id=baixo style="left:66px;top:1080px;height:240px"></div><div class=b id=lado style="left:1304px;top:830px;height:390px"></div>
+<div id=c><div id=s></div><div id=rd></div></div><script>
+const ON={direita:['lado'],apaga:['lado'],cima:['cima'],baixo:['baixo'],esquerda:['cima','baixo'],acao:['acao'],lados:['acao','cima','baixo','lado'],sos:['cima','lado'],frozen:['cima','baixo','lado'],redondo:[]};
+window.H=(e,ap,tela)=>{for(const i of ['acao','cima','baixo','lado']){const x=document.getElementById(i);x.className='b'+(ON[e].includes(i)?' on':'');x.style.transform=ap&&ON[e].includes(i)?`translateX(${i==='lado'?-12:12}px)`:''}
+const s=document.getElementById('s'),c=document.getElementById('c');const ap2=e==='apaga'&&ap;s.style.backgroundImage=ap2?'none':`url(${tela})`;document.getElementById('rd').style.display=e==='redondo'?'block':'none';
+if(e==='redondo'){s.style.top='300px';s.style.height='1890px';s.style.borderRadius='20px';c.style.borderRadius='150px';document.getElementById('acao').style.display='none'}else{s.style.cssText=s.style.cssText.replace(/top:[^;]*;|height:[^;]*;|border-radius:[^;]*;/g,'');c.style.borderRadius='';document.getElementById('acao').style.display=''}}</script>
