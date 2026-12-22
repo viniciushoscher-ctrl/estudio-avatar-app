@@ -1,0 +1,1 @@
+cd /home/user/cine; /tmp/tts/bin/python voz2.py 76 /home/user/c76 v08/fala-101,v06/fala-068,v08/fala-095,v05/fala-033,v05/fala-030,v05/fala-032,v06/fala-059,v08/fala-099,v08/fala-111,v06/fala-057,v08/fala-103,v05/fala-031,v08/fala-112,v07/fala-082,v07/fala-075
