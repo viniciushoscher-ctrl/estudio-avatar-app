@@ -1,13 +1,14 @@
 """cinema_l.py ALTURA saida [id0 id1] (na pasta amNN). QUADROS=x TODOS=1: um jpg a cada x s, para conferir.
 Base: edicao-cinema/cinema.py (padrão aprovado em 22/12). Novo: iPhone com telas reais do motor, câmera que segue o destaque, gestos, passos, placar de N, botões do aparelho."""
-import json,sys,subprocess,numpy as np,cv2,os,glob
+import sys;sys.path.insert(0,"/tmp/imgpkgs2")
+import json,subprocess,numpy as np,cv2,os,glob
 sys.path.insert(0,'.');from clipes import C as WC
 H=int(sys.argv[1]);W=H*16//9;SAI=sys.argv[2];FPS=25;K=H/2160
 L=json.load(open('shots.json'));T=json.load(open('tempos.json'));VI=json.load(open('visual.json'))
 a,b=(int(sys.argv[3]),int(sys.argv[4])) if len(sys.argv)>4 else (0,len(L)-1);SO=os.environ.get('QUADROS')
 CL='/mnt/project-files/canal-walt/walt-clipes-videos-4-a-8/';QR='/mnt/project-files/canal-walt/qr-card-4k.png'
 cv2.setNumThreads(1);ez=lambda x:1-(1-min(1,max(0,x)))**3
-M={};[M.update(json.load(open(f))) for f in glob.glob('fone/m*.json')]
+M={};[M.update(json.load(open(f))) for f in sorted(glob.glob('fone/m*.json'))]
 rng=np.random.default_rng(1);GR=[cv2.resize(rng.normal(0,1,(H//2,W//2)).astype(np.float32),(W,H)) for _ in range(5)]
 GP=[np.clip(g*2.6,0,255).astype(np.uint8)[...,None].repeat(3,2) for g in GR];GN=[np.clip(-g*2.6,0,255).astype(np.uint8)[...,None].repeat(3,2) for g in GR];del GR
 yy,xx=np.mgrid[0:H//4,0:W//4].astype(np.float32);rr=((xx/(W/4)-.5)**2*1.1+(yy/(H/4)-.5)**2*1.3)
@@ -101,7 +102,7 @@ def fone(f,s,i,p,t):
     if hl and s['cam']=='abre': sc*=1.13
     if hl and s['cam']=='zoom': sc*=1.06
     ty=y[min(i,len(y)-1)];hh=1080/sc
-    if s['cam'] in('abre','meio') and not hl: ty=PH/2-(0 if s['cam']=='abre' else 90)
+    if s['cam'] in('abre','meio') and not hl: ty=(PH/2 if s.get('g') else 1100)-(0 if s['cam']=='abre' else 40)
     elif 2*hh<PH: ty=min(max(ty,hh-110),PH-hh+110)
     m=M.get(str(round(s['ini']*FPS)+i)) or next(v for k,v in M.items() if int(k)>=round(s['ini']*FPS));im=tela(m[0])
     if s.get('g'): im=dedo(im,s['g'],t)

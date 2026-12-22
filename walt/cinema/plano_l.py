@@ -35,6 +35,8 @@ for n in range(1,len(L)+1):
     D,P=pal(n);auto=[];tl='[w:' in L[n-1] or D[0]['chave'][0]=='w' and len(D)==1
     st=re.search(r'\[p:\s*[^\]]*›',L[n-1])
     segs=PL.get(n) or (['w'] if tl else ['steps'] if st else ['f'])
+    if len(D)>1 and segs[0][0]!='w' and any(d['chave'][0]=='w' for d in D):   # clipe do Walt antes da fala
+        k=f"@{lim(P[0][0])}+-.1 ";segs=['w',(k+segs[0]) if segs[0][0]!='@' else segs[0]]+segs[1:]
     for s in segs:
         a='';s0=s
         if s[0]=='@': a,s=(s[1:].split(' ',1)+[''])[:2]

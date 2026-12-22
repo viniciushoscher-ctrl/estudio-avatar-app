@@ -1,0 +1,175 @@
+1| i:d11_painel ; @in+-.1 f:abre,up "In <b>plain English</b>"@plain ; @what+-.1 i:d01_corredor "Change it, or<br><b>leave it alone</b>"@leave
+2| i:d02_silencio "Stopped<br><b>ringing?</b>"@ringing ; @it+-.1 f:zoom
+3| i:d03_cupom ; @need+-.1 f:abre "Why the<br><b>microphone?</b>"@microphone
+4| f:zoom ; @never+-.1 i:d04_apaga "<b>Never</b> tap it<br>for a caller"@never
+5| i:d05_assusta ; @i#1+-.1 f:meio,up ; @and#1+-.1 f:abre,up ; @i#4+-.1 i:d05_assusta,dir,1.2 "Closed it for<br><b>a year</b>"@year ; @i#5+-.1 f:meio,up
+6| i:d06_alivio ; @of+-.1 f:abre "Only <b>10</b><br>matter today"@ten ; @the+-.1 i:d01_corredor,dir "Ignore <b>the rest</b>"@ignore ; @i'll+-.1 p:0,"I'll tell you <b>which is which</b>"
+7| i:d07_porta "The most important<br>switch <b>in the phone</b>"@most ; @most#1+-.1 f:meio ; @we'll+-.1 i:d07_porta,in,1.25 "Near <b>the end</b>"@end
+8| w ; @we're+-.05 p:0,"<b>23 stops</b>, top to bottom" ; @if+-.1 f:meio,up ; @apple+-.1 i:d01_corredor,esq,1.1
+9| w
+10| f:meio ; @set+-.1 i:d42_ladrao "<u class=s>SET IT</u><br>Do it <b>today</b>"@set ; @check+-.1 i:d12_lupa "<u class=c>CHECK IT</u><br>Just <b>look</b>"@check ; @and+-.1 i:d44_armario "<u class=l>LEAVE IT</u><br>Forget <b>about it</b>"@leave
+11| f:abre "The <b>control room</b>"@control ; @nothing+-.1 i:d11_painel,dir,1.15 "It can be<br><b>switched back</b>"@switched
+12| f:meio,down ; @type+-.1 f:abre "Type <b>a word</b>"@type ; @i+-.1 i:d12_lupa,dir
+13| i:d13_dedos "Hear “set it”?<br><b>Hold up a finger</b>"@finger ; @at+-.1 R
+14| c "<b>45 methods</b><br>boxes to tick"@methods
+15| q
+16| i:d16_escudo ; @it's+-.1 i:d16_escudo,dir,1.2 "Some switches<br><b>protect you</b>"@protecting ; @that's+-.1 f:meio
+17| L:1,d17_aviao,"Airplane Mode<br><u class=l>LEAVE IT</u>" ; @it+-.1 f
+18| i:d02_silencio,dir,1.1 ; @look+-.1 f:zoom ; @a+-.1 f:abre "Orange plane?<br><b>Tap it off</b>"@tap
+19| f ; @if+-.1 i:d19_pressa "Charges<br><b>faster</b>"+.2 ; @just+-.1 i:d02_silencio,esq,1.2
+20| L:2,d23_aeroporto,"Wi-Fi<br><u class=s>SET IT</u>",1.05 ; @tap+-.1 f ; @and+-.1 f:abre "It <b>remembers</b>"@remembers
+21| f ; @i+-.1 f:abre "I use<br><b>Notify</b>"@notify
+22| f ; @if+-.1 f:abre "Small plan?<br><b>Turn it off</b>"@off
+23| i:d23_aeroporto,dir,1.1 ; @not+-.1 i:d23_aeroporto,in,1.3 "Not for<br><b>banking</b>"@banking
+24| f:meio ; @unplug+-.1 i:d20_caixa "Unplug. Count<br>to <b>thirty</b>"@count
+25| L:3,d25_caminhonete,"Bluetooth<br><u class=c>CHECK IT</u>" ; @hearing+-.1 f
+26| f ; @everything+-.1 f:meio
+27| f ; @tap+-.1 f:abre "<b>Forget</b><br>This Device"@forget ; @you+-.1 f
+28| f ; @phone+-.1 i:d28_ouvido "Calls straight<br><b>into your ears</b>"@ears
+29| L:4,d32_conta,"Cellular<br><u class=c>CHECK IT</u>"
+30| f:abre,up ; @if+-.1 f
+31| f ; @my+-.1 i:d31_neta ; @now+-.1 i:d31_neta,dir,1.2
+32| f ; @if+-.1 i:d32_conta,dir,1.1 "Paying for<br><b>too much?</b>"@paying
+33| L:5,d33_trem,"Personal Hotspot<br><u class=l>LEAVE IT</u>" ; @the+-.1 f
+34| L:6,d37_bateria,"Battery<br><u class=s>SET IT</u>"
+35| f ; @when+-.1 f:topo
+36| f ; @the#1+-.1 f:abre "<b>Yellow</b> battery<br>= saving"@yellow
+37| f ; @if+-.1 f:abre "Below <b>80%</b>:<br>worn out"@80 ; @a#0+-.1 i:d37_bateria,dir
+38| i:d38_painelcarro "<b>Heat</b> kills<br>batteries"@heat ; @cold+-.1 f:meio
+39| f ; @if#1+-.1 f:meio ; @and#1+-.1 i:d07_porta,in,1.1 "Still <b>ahead</b>"@ahead
+40| L:7,d40_gaveta,"General<br><u class=s>SET IT</u>" ; @let's+-.1 f
+41| f ; @you'll+-.1 f:abre "Handy when<br>you <b>call Apple</b>"@apple
+42| f ; @updates+-.1 i:d42_ladrao,dir "Close the doors<br><b>thieves use</b>"@doors ; @with+-.1 f:abre "<u class=s>SET IT</u><br><b>Everything on</b>"+.1
+43| f
+44| i:d44_armario,in,1.1 ; @offload+-.1 f ; @i+-.1 f:abre "Phone full?<br><u class=s>SET IT</u>"@full
+45| f
+46| f ; @then+-.1 f:abre "<b>Contacts Only</b>"+.1 ; @if+-.1 f
+47| i:d47_mesa ; @you+-.1 f:meio ; @forty+-.1 i:d47_mesa,dir,1.2 "<b>40 pictures</b><br>5 seconds"+.2
+48| f
+49| f ; @you+-.1 f:abre "Type a little,<br>get <b>the whole thing</b>"@whole
+50| f ; @in#1+-.1 f:meio ; @now+-.1 i:d50_magica "A little<br><b>magic</b>"@magic
+51| f ; @so+-.1 f:abre "<b>Talk</b>, don't type"@talk
+52| f ; @if+-.1 f:meio
+53| f
+54| f ; @does+-.1 i:d54_sono "Games don't<br>need <b>the night shift</b>"@refresh ; @i+-.1 f:abre "<u class=c>CHECK IT</u><br>Battery <b>dies early?</b>"@battery
+55| f ; @it+-.1 i:d55_falso "Fake bank?<br><b>It won't fill in</b>"@fake ; @when+-.1 f:abre "No password?<br><b>Stop</b>"@stop
+56| f ; @label+-.1 f:abre "<u class=l>LEAVE IT</u>"+.1
+57| f:abre,up
+58| f ; @you+-.1 f:meio ; @label+-.1 i:d04_apaga,dir,1.15 "<u class=l>LEAVE IT</u><br><b>Never</b> for a caller"@never
+59| f ; @but+-.1 f:meio
+60| L:8,d60_olhos,"Accessibility<br><u class=c>CHECK IT</u>" ; @it's+-.1 i:d60_olhos,dir,1.2 "For <b>most of us</b>"@most
+61| f ; @and#1+-.1 f:abre "<b>Bigger</b> still"+.1
+62| f ; @takes+-.1 f:abre "<b>3 fingers</b>"+.1
+63| f ; @great+-.1 i:d60_olhos,esq,1.1 "It <b>reads to you</b>"+.1
+64| i:d64_mao "Shaky fingers?<br><b>Touch</b>"@shaky ; @if+-.1 f ; @spend+-.1 f:meio
+65| f ; @if+-.1 f:abre "Slow down<br><b>the double press</b>"+.1
+66| L:9,d67_chave,"Action Button<br><u class=s>SET IT</u>" ; @it's+-.1 h:acao "<b>15 Pro</b><br>and newer"+.3
+67| f ; @a+-.1 i:d67_chave,dir,1.2 "Long press:<br><b>light</b>"@light ; @if+-.1 f:meio
+68| f ; @to+-.1 i:d68_igreja "Quiet<br><b>at church</b>"@church ; @or+-.1 f
+69| w
+70| L:10,d74_sherry,"Siri<br><u class=s>SET IT</u>" ; @you+-.1 f
+71| f ; @if+-.1 f:abre "Wakes up<br><b>by itself?</b>"@waking ; @you#2+-.1 f
+72| f
+73| f ; @then+-.1 f:abre "“Call <b>my daughter</b>”"@daughter ; @make+-.1 f
+74| f ; @it+-.1 f:meio ; @mine+-.1 i:d74_sherry,in,1.15 "Cousin<br><b>Sherry</b>"@sherry
+75| f:meio ; @that's+-.1 f:abre "<b>Apple Intelligence</b><small>newest iPhones only</small>"+.2 ; @if+-.1 f:meio
+76| i:d76_pisa "Bonus: <b>Camera</b>"@camera ; @but+-.1 f ; @it+-.1 f:abre "<b>Grid</b>: straight<br>pictures"+.2 ; @and#1+-.1 i:d76_pisa,dir,1.15
+77| f ; @turn+-.1 f:abre "<b>Preserve Settings</b><br>off"+.1 ; @and#2+-.1 i:d60_olhos,in,1.15 "Next: <b>your eyes</b>"@eyes
+78| L:11,d11_painel,"Control Center<br><u class=c>CHECK IT</u>",1.2 ; @this+-.1 f
+79| p:11 ; @this+-.1 i:d79_agua "Get a <b>pen</b>"@pen
+80| w
+81| w
+82| L:12,d86_receita,"Display & Brightness<br><u class=s>SET IT</u>"
+83| f ; @then+-.1 f ; @your+-.1 f:abre "Slide it<br><b>right</b>"+.1
+84| f ; @many+-.1 i:d84_noite "Warmer <b>before bed</b>"@bed
+85| f ; @most+-.1 f:meio
+86| f ; @if+-.1 i:d86_receita,dir,1.15 "<b>2 or 3</b> minutes"@minutes
+87| f ; @choose+-.1 f:abre "<b>Larger Text</b>"@larger ; @it's+-.1 f
+88| w
+89| f ; @when+-.1 f:abre "Pick it up,<br><b>it lights up</b>"+.3
+90| L:13,d91_relogio,"Home Screen,<br>StandBy, Wallpaper<br><u class=l>LEAVE IT</u>" ; @these+-.1 f
+91| i:d91_relogio,dir,1.1 "<b>StandBy</b>"@standby ; @label+-.1 f:meio
+92| f ; @when+-.1 f:meio ; @if+-.1 i:d44_armario,esq,1.15 ; @choose+-.1 f:abre "<b>App Library</b><br>Only"@library
+93| f ; @seeing+-.1 i:d145_album "Someone<br><b>you love</b>"+.1 ; @mine+-.1 i:d93_peixe
+94| L:14,d95_mosquito,"Notifications<br><u class=s>SET IT</u>"
+95| f ; @if+-.1 i:d95_mosquito,dir,1.2 ; @tap+-.1 f:abre "Tap it.<br><b>Turn it off</b>"@off ; @games+-.1 f
+96| f ; @instead+-.1 i:d96_jornal "Like the<br><b>morning paper</b>"@paper ; @try+-.1 f:meio
+97| f
+98| f ; @then+-.1 f:abre "Nobody<br><b>reads over it</b>"+.2 ; @and+-.1 i:d13_dedos,dir,1.15 "One row<br><b>at a time</b>"@row
+99| L:15,d100_cozinha,"Sounds & Haptics<br><u class=c>CHECK IT</u>"
+100| f ; @the#2+-.1 i:d100_cozinha,dir,1.15 "Pick a<br><b>sharper</b> one"@pretty
+101| f ; @when+-.1 i:d101_bolso "Your pocket<br><b>turns it down</b>"@down ; @turn+-.1 f:abre "<u class=s>SET IT</u><br><b>Turn it off</b>"+.1
+102| f ; @that's+-.1 i:d02_silencio,in,1.2 "Reason <b>number one</b>"+.2
+103| f ; @and#1+-.1 i:d127_chavecasa ; @when+-.1 i:d02_silencio,esq,1.05
+104| L:16,d105_dorme,"Focus<br><u class=s>SET IT</u>"
+105| f ; @you+-.1 i:d105_dorme,dir,1.15 "Quiet <b>all night</b>"@quiet ; @except+-.1 f ; @do+-.1 f
+106| f ; @on+-.1 i:d106_golfe "Saturday: <b>golf</b>"+.2 ; @my#2+-.1 i:d106_golfe,in,1.25
+107| L:17,d05_assusta,"Screen Time<br><u class=c>CHECK IT</u>",1.1
+108| f ; @no+-.1 f:meio
+109| i:d109_perto "Too <b>close</b>"@close ; @it+-.1 f
+110| f ; @some+-.1 i:d31_neta,esq,1.1
+111| L:18,d116_foge,"Face ID & Passcode<br><u class=s>SET IT</u>" ; @type+-.1 f
+112| f ; @change+-.1 f:abre "<b>6 numbers</b><br>only you know"@numbers
+113| i:d113_casamento "Something<br><b>only you know</b>"@guess ; @and#1+-.1 i:d04_apaga,esq,1.1 "Never <b>tell it</b>"@tell ; @not+-.1 f:meio
+114| w
+115| f
+116| f ; @if+-.1 i:d116_foge,dir,1.15 ; @he+-.1 f:abre "He needs<br><b>your face</b>"@face ; @he#1+-.1 f
+118| L:19,d119_ambul,"Emergency SOS<br><u class=s>SET IT</u>"
+119| h:sos "Hold <b>both</b>"@hold ; @call+-.1 i:d119_ambul,dir,1.15 ; @leave+-.1 f
+120| f ; @fill+-.1 f ; @so+-.1 f:abre "Paramedics<br><b>can see it</b>"@paramedic
+121| i:d121_remedios ; @it+-.1 f:abre "<b>30 seconds</b>"@seconds ; @and+-.1 f
+122| f:abre "<b>I'll wait</b>"@wait
+123| L:20,d131_escuta,"Privacy & Security<br><u class=c>CHECK IT</u>" ; @this+-.1 f
+124| w
+125| f ; @shows+-.1 i:d126_mapa "Who sees<br><b>where you are?</b>"@where
+126| f ; @the#1+-.1 f:meio ; @a+-.1 i:d126_mapa,dir,1.2 ; @label+-.1 f:abre "<u class=c>CHECK IT</u><br>Once <b>a year</b>"@year
+127| f ; @many+-.1 f:meio ; @only+-.1 i:d127_chavecasa,in,1.1 "Like <b>a house key</b>"@house
+128| f
+129| f ; @apps+-.1 i:d129_seguido "They can't<br><b>follow you</b>"@follow ; @and+-.1 f
+130| f ; @they+-.1 f:meio
+131| f ; @it+-.1 i:d131_escuta,dir,1.15 "It <b>doesn't</b>"+.1 ; @turn+-.1 f:abre "No business<br>listening? <b>Off</b>"@listening
+132| f
+133| f ; @if+-.1 i:d129_seguido,esq,1.2 ; @this+-.1 f:abre "Who can see<br><b>what?</b>"@seeing
+134| f ; @i+-.1 f:meio ; @and+-.1 i:d07_porta,dir,1.2 "Under<br><b>your own name</b>"@name
+135| L:21,d135_farmacia,"Wallet & Apple Pay<br><u class=l>LEAVE IT</u>" ; @it's+-.1 f ; @label+-.1 f:meio
+136| f ; @if+-.1 f:meio
+137| i:d135_farmacia,dir,1.15 ; @hold+-.1 f ; @most+-.1 i:d135_farmacia,in,1.25 "That <b>easy</b>"@easy
+138| L:22,d07_porta,"Your name<br><u class=s>SET IT</u>",1.15 ; @i+-.1 f:meio
+139| f ; @go+-.1 i:d139_assina "Something<br><b>you forgot?</b>"@forgot
+140| f ; @and#0+-.1 f:abre "Free trial?<br><b>4 days left</b>"@four ; @tap+-.1 f
+141| f ; @no+-.1 i:d139_assina,dir,1.2 "No more<br><b>surprises</b>"@surprises
+142| f:meio
+145| f ; @every+-.1 i:d145_album,in,1.1 "A copy,<br><b>every night</b>"+.2 ; @if+-.1 f ; @and#1+-.1 i:d07_porta,in,1.3 "<b>This is the one</b>"@one ; @the#2+-.1 f:zoom
+146| f ; @a+-.1 f:abre "About <b>$1</b><br>a month"@dollar ; @for+-.1 i:d145_album,dir,1.2 ; @tap+-.1 f
+148| f
+149| f ; @then+-.1 i:d149_busca "Lost? See it<br><b>on a map</b>"@map
+150| L:23,d01_corredor,"Apps<br><u class=s>SET IT</u>",1.15 ; @most+-.1 f:meio,up
+152| f ; @that+-.1 f:abre "“You won”?<br><b>A scam</b>"@scams
+154| f ; @some+-.1 i:d154_carta "A tiny <b>invisible</b><br>picture"@invisible ; @this+-.1 f
+157| f ; @with+-.1 f:abre "Lost phone,<br><b>not lost pictures</b>"@pictures
+158| f ; @so+-.1 i:d93_peixe,dir,1.1 ; @label+-.1 f:abre "<u class=s>SET IT</u><br><b>Both</b>"@both
+160| f ; @blue+-.1 f:abre "<b>Blue</b> = iPhone<br><small>Green = regular text</small>"+.2 ; @both+-.1 f
+162| f ; @it's+-.1 i:d162_fumaca "A <b>smoke alarm</b><br>for your accounts"@smoke
+164| f ; @unknown#1+-.1 f:meio ; @the+-.1 i:d164_robo "Robots <b>hang up</b>"@hang
+165| f ; @and#1+-.1 f:abre "<b>Read it</b> live"+.2
+166| f ; @if+-.1 f:meio ; @to+-.1 f:abre "Tap the <b>i</b><br><small>then Block Caller</small>"@block#1
+167| f ; @it's+-.1 f:abre "A small way<br>to <b>fight back</b>"@fight
+168| i:d11_painel,esq ; @but+-.1 i:d01_corredor,in,1.05 "A hallway,<br><b>lots of doors</b>"@hallway
+169| p:23,"<b>23</b> stops. You did it!" ; @how+-.1 i:d13_dedos,in,1.15 "How many<br><b>fingers?</b>"@fingers
+170| i:d170_cafe ; @do+-.1 i:d170_cafe,in,1.15 "One or two<br><b>a day</b>"@day ; @the+-.1 i:d06_alivio,dir,1.1
+171| i:d06_alivio,esq
+172| R
+173| r:1,d60_olhos
+174| r:2,d37_bateria
+175| r:3,d42_ladrao
+176| r:4,d47_mesa
+177| r:5,d101_bolso
+178| r:6,d116_foge
+179| r:7,d119_ambul
+180| r:8,d126_mapa
+181| r:9,d145_album
+182| r:10,d164_robo ; @take+-.1 R
+183| c "<b>45 methods</b><br>boxes to tick"@methods
+184| w
+185| f:meio ; @i'd+-.1 i:d50_magica,dir,1.1 "<b>10 years</b><br>of typing"@ten
+186| w

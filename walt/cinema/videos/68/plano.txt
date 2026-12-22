@@ -1,0 +1,242 @@
+1| i:e01_chao ; @would+-.1 i:e06_sozinha "Would it<br><b>call for help?</b>"@help ; @by+-.1 i:e59_abraco
+2| f ; @without+-.1 i:e02_aperta "Without<br><b>unlocking it</b>"@unlocking ; @and+-.1 f:meio
+3| f:pe ; @thieves+-.1 i:e03_ladrao "Thieves have<br><b>one too</b>"@one
+4| i:e04_moedas ; @$21+-.1 f:abre "<b>$21</b><br>a month"+.1
+5| i:e07_sol ; @your+-.1 i:e05_tapete ; @your#1+-.1 i:e06_sozinha,lento,1.2 ; @the#3+-.1 i:e05b_bolso ; @surely+-.1 i:e01_chao,dir,1.2 "Surely it<br><b>knows?</b>"@knows
+6| i:e06_sozinha,in,1.4 "It <b>doesn't</b>"+.1 ; @your+-.1 f:meio ; @it#1+-.1 i:e02_aperta,dir,1.15 "One <b>move</b>"@move
+7| i:e26_central ; @the#1+-.1 i:e28_filha ; @most+-.1 i:e34_vizinha ; @we'll+-.1 i:e59_abraco,dir,1.1
+8| w ; @first+-.05 p:0,"First, <b>five things</b> to set up" ; @then+-.1 i:e61_gemeas "A <b>fake</b> bank"@fake ; @what+-.1 i:e177_pote "The <b>real cost</b>"@costs ; @and+-.1 i:e186_batida "A <b>hidden</b> button"@hidden
+9| i:e02_aperta,in,1.2 "The <b>squeeze</b>"@squeeze ; @open+-.1 f
+10| f
+12| f
+13| i:e01_chao,esq,1.15 ; @you+-.1 h:sos "Side button +<br><b>volume button</b>"@volume ; @both+-.2 h:lados
+14| i:e02_aperta,lento,1.25 ; @the+-.1 f ; @when+-.1 f:abre "<b>Let go</b>,<br>it calls"@go ; @you#2+-.1 f:meio
+15| f ; @then+-.1 h:direita "Side button<br><b>5 times</b>"@five#1
+16| i:e16_treme "Why <b>both?</b>"+.1 ; @on+-.1 i:e14_segura,dir,1.1
+17| f:meio
+18| i:e18_mao ; @hold+-.1 p:2,"<b>2</b> ready, 3 to go"
+19| c "<b>45 methods</b><br>boxes to tick"@methods
+20| q
+21| i:e06_sozinha,dir,1.1 ; @the#1+-.1 f:abre "The next<br><b>10 seconds</b>"@next
+22| i:e22_sirene "Louder is<br><b>safer</b>"@safer ; @during+-.1 f:meio ; @on+-.1 f
+23| f:meio ; @the+-.1 i:e34_vizinha,esq,1.15 "Someone<br><b>can hear</b>"@anyone
+24| i:e24_controle "By <b>mistake?</b>"@mistake ; @let+-.1 f:abre "<b>Let go</b>"+.1 ; @if+-.1 f
+25| i:e01_chao,in,1.35 "“Siri,<br><b>call 911</b>”"@siri#1
+26| i:e26_central,in,1.15 ; @if+-.1 f:abre "<b>Where</b> you are<br><b>What</b> happened"@where ; @if#1+-.1 i:e14_segura "Stay <b>on the line</b>"@stay
+27| f:meio ; @but+-.1 i:e28_filha,in,1.1 "It texts<br><b>your people</b>"@text
+28| i:e28_filha,dir,1.3 ; @it+-.1 f ; @and+-.1 f:abre "And <b>where<br>you are</b>"@where
+29| f:meio ; @you+-.1 i:e14_segura,esq,1.15 ; @but+-.1 f
+30| f
+31| f
+32| f ; @choose+-.1 f:abre "Daughter, son,<br><b>neighbor</b>"@neighbor
+33| p:3,"<b>3</b> ready, 2 to go" ; @add+-.1 f ; @pick+-.1 i:e28_filha,esq,1.15 "Who answers<br>at <b>2 a.m.?</b>"@who
+34| i:e34_vizinha,in,1.05 ; @your+-.1 i:e28_filha,lento,1.2 ; @your#1+-.1 i:e34_vizinha,dir,1.25 "Can <b>knock</b><br>on the door"@knock ; @and+-.1 i:e50_deserto "No <b>signal?</b>"@no
+35| i:e35_socorro ; @they+-.1 f:abre "Your <b>Medical ID</b>"@medical ; @your#1+-.1 f:meio
+36| i:e36_trava ; @in+-.1 f ; @look+-.1 f:abre "<b>Show When<br>Locked</b>"@show
+37| i:e37_caneta "<b>5 minutes</b><br>tonight"@tonight ; @that+-.1 i:e35_socorro,dir,1.15
+38| i:e59_abraco,lento ; @let's+-.1 i:e39_lago,in,1.05
+39| i:e39_lago,dir "Story <b>two</b>"+.1 ; @for+-.1 f
+40| f ; @then+-.1 f
+41| f
+42| i:e42_casa "She's <b>told</b>"@tells ; @if+-.1 i:e39_lago,in,1.3 ; @she#0+-.1 f:meio
+43| f ; @both+-.1 f:meio
+44| i:e39_lago,esq,1.15 ; @and+-.1 f ; @it's+-.1 i:e44_noite
+45| p:4,"<b>4</b> ready, 1 to go" ; @i+-.1 i:e42_casa,dir,1.15 "A <b>quiet<br>promise</b>"@promise ; @the+-.1 i:e46_batida,lento
+46| i:e46_batida "Story <b>three</b>"+.1 ; @back+-.1 f
+47| i:e47_airbag ; @if+-.1 f:abre "iPhone <b>14</b><br>and newer"+.2 ; @if#1+-.1 f
+48| p:5,"All <b>five</b> ready!" ; @it+-.1 i:e44_noite,dir,1.15 ; @if+-.1 f:meio
+49| f ; @a+-.1 i:e22_sirene,dir,1.15 "False alarm<br>beats <b>silence</b>"@silent
+50| i:e50_deserto "Story <b>four</b>"+.1 ; @no+-.1 i:e50_deserto,dir,1.25 "<b>No bars</b>"+.1 ; @on+-.1 i:e51b_satelite "By <b>satellite</b>"@satellite
+51| f ; @you+-.1 f:abre "It shows you<br><b>where to point</b>"@point ; @you#2+-.1 i:e51_ceu "<b>Open sky</b>"@open
+52| i:e51b_satelite,dir,1.15 ; @but+-.1 f:abre "<b>911</b> first"@911
+53| f:meio
+54| i:e54_treino "<b>Practice</b> time"@practice ; @press+-.1 h:sos ; @then+-.1 h:sos "Then <b>let go</b>"@let
+55| f:abre ; @don't+-.1 f:abre "<b>Don't slide</b><br>anything"+.1 ; @just+-.1 f
+56| i:e02_aperta,esq,1.1 ; @a+-.1 i:e54_treino,dir,1.15 "Quick = <b>safe</b>"@safe
+57| i:e26_central,dir,1.2 "<b>Don't</b> hang up"@don't ; @stay+-.1 f:meio
+58| i:e58_calend "Once <b>a month</b>"@month ; @it+-.1 i:e16_treme,dir,1.1
+59| i:e05_tapete,dir,1.1 ; @squeeze+-.1 i:e02_aperta,lento,1.1 "<b>Squeeze</b>"+.02 ; @countdown+-.1 f:abre "<b>Countdown</b>"+.02 ; @call+-.1 i:e26_central,lento,1.3 "<b>Call</b>"+.02 ; @texts+-.1 i:e28_filha,lento,1.1 "<b>Texts</b>"+.02 ; @help+-.1 i:e35_socorro,lento,1.1 "<b>Help</b>"+.02 ; @every+-.1 i:e59_abraco,in,1.15
+60| p:5,"Five fingers. <b>Ready.</b>"
+61| i:e61_gemeas,dir "Real <b>or fake?</b>"@real
+62| i:e62_maos ; @same+-.1 i:e61_gemeas,in,1.15 "Same <b>lock</b>"@lock ; @one+-.1 i:e03_ladrao,dir,1.15 "Empty your<br><b>account</b>"@empty
+63| i:e62_maos,dir,1.2 ; @that's+-.1 i:e87_lobo
+64| i:e64_jogo ; @four+-.1 i:e64_jogo,dir,1.2 "<b>4</b> screens"+.1 ; @you+-.1 f:meio
+65| i:e18_mao,dir,1.15 ; @and+-.1 i:e61_gemeas,esq,1.25 "Number <b>four</b>"@four
+66| i:e66_jornal ; @that's+-.1 f:abre "The <b>blue<br>compass</b>"@blue ; @open#1+-.1 i:e66_jornal,dir,1.15
+67| f ; @that's+-.1 f:pe ; @on+-.1 f
+68| f ; @that+-.1 f:abre "Hard to <b>fake</b>"@hiding
+69| f:abre "<b>Round 1</b>"+.1 ; @let's+-.1 f:topo ; @tidy+-.1 f:meio
+70| f:pe ; @so+-.1 f:abre "Real<br><b>or fake?</b>"@real
+71| f:abre "<u class=s>REAL</u><br>Just <b>the name</b>"+.1 ; @the+-.1 f:pe ; @that's+-.1 i:e61_gemeas,lento,1.1
+72| i:e72_extrato "On <b>paper</b>"@paper
+73| f:pe ; @because+-.1 i:e62_maos,esq,1.1
+74| i:e64_jogo,esq,1.15 ; @round+-.1 i:e87_lobo,dir,1.15 "A <b>sneaky</b> one"@sneaky
+75| f:abre "<b>Round 2</b>"+.1 ; @same+-.1 f:meio ; @you+-.1 i:e79_corre "“Account<br><b>locked!</b>”"@locked
+76| f:pe ; @and+-.1 f ; @real+-.1 f:abre "Real<br><b>or fake?</b>"+.05
+77| f:abre "<u class=f>FAKE</u><br>Extra <b>words</b>"+.1 ; @secure+-.1 f:pe ; @or+-.1 f ; @real+-.1 f:meio
+78| i:e78_cadeado "The lock proves<br><b>nothing</b>"@too ; @it+-.1 i:e03_ladrao,esq,1.2
+79| i:e75_isca "<b>Hurry</b> = hook"@hurry ; @never+-.1 i:e79_corre,dir,1.2 ; @type+-.1 f:abre "Type it <b>yourself</b>"@yourself
+80| w
+81| i:e81_vermelho "<b>Round 3</b>"+.1 ; @your+-.1 f:meio ; @call+-.1 f:zoom ; @real+-.1 f:abre "Real<br><b>or fake?</b>"+.05
+82| f:abre "<u class=f>FAKE</u><br><b>Every time</b>"+.1 ; @apple+-.1 f:meio ; @the+-.1 i:e82_grito "Louder =<br><b>faker</b>"@louder
+83| i:e81_vermelho,dir,1.2 "<b>Don't</b> call"+.1 ; @you+-.1 f:meio
+84| f:abre,up "Swipe up,<br><b>stop</b> halfway"@stop ; @you'll+-.1 f:meio ; @push+-.1 f:meio,up ; @then+-.1 i:e66_jornal,lento,1.1 "<b>Gone</b>"@gone
+85| f:abre "<b>Round 4</b>"+.1 ; @it+-.1 f:zoom ; @real+-.1 f:abre "Real<br><b>or fake?</b>"+.05
+86| f:abre "<u class=s>REAL</u><br>Safari's <b>warning</b>"+.1 ; @it's+-.1 i:e86_cao "<b>Protecting</b> you"@front ; @when+-.1 f
+87| i:e87_lobo,in,1.1 "Round 3:<br><b>the liar</b>"@liar ; @and+-.1 i:e86_cao,dir,1.15 "Round 4:<br><b>your friend</b>"@friend
+88| i:e64_jogo,in,1.25 ; @now+-.1 f:meio
+89| f ; @scroll+-.1 f:abre,up
+90| f
+92| f
+93| i:e86_cao,esq,1.1 "Guard <b>1</b>"@first ; @scroll+-.1 f
+94| f ; @it+-.1 i:e94_muro
+95| f:meio ; @but+-.1 i:e152_neto,esq,1.1 ; @one+-.1 f ; @and+-.1 i:e100_sapatos "Who's<br><b>following you?</b>"@following
+96| i:e81_vermelho,esq,1.1 "Guard <b>2</b>"@second ; @scroll+-.1 f
+97| i:e97_vendedor "<b>Pop-ups</b>"+.1 ; @some#1+-.1 i:e82_grito,dir,1.15 ; @this+-.1 i:e94_muro,dir,1.15
+98| f ; @finish+-.1 f:meio
+99| i:e100_sapatos,dir "Guard <b>3</b>"@third ; @back+-.1 f
+100| i:e100_sapatos,in,1.2 ; @that's+-.1 i:e97_vendedor,dir,1.15 "Hidden <b>trackers</b>"@trackers ; @this+-.1 f
+101| f ; @your+-.1 i:e101_caixa "IP = your<br><b>address online</b>"@address#1
+102| f ; @if+-.1 f:meio ; @just+-.1 f:abre "Just <b>not Off</b>"+.1
+103| i:e141_fotos,dir ; @everything+-.1 f:meio
+104| f ; @then+-.1 f
+105| f ; @choose+-.1 f:abre "<b>All Browsing</b>"@all#1
+106| i:e106_digital "A kind of<br><b>fingerprint</b>"@fingerprint ; @this+-.1 f
+107| w
+108| f:meio ; @and+-.1 i:e94_muro,esq,1.15
+109| c "On <b>paper</b>"+.5
+110| w
+111| w
+112| i:e114_vassoura "The last one:<br><b>a sweep</b>"@sweep ; @on+-.1 f
+113| f ; @if+-.1 f:abre "<b>All History</b>"@all#1
+114| i:e114_vassoura,dir,1.15 ; @including+-.1 f
+115| f:meio "Passwords<br><b>stay</b>"@stay ; @but+-.1 f ; @once+-.1 i:e58_calend,dir,1.15 "Every <b>few months</b>"@few
+116| w
+117| i:e117_cartao "Only <b>this</b> number"@one ; @not+-.1 i:e82_grito,esq,1.2
+118| i:e64_jogo,lento,1.1 "Pop <b>quiz</b>"@quiz ; @which+-.1 f:meio ; @fraudulent+-.1 i:e86_cao,lento,1.1 "<b>Fraudulent</b><br>Website Warning"+.05
+119| i:e97_vendedor,esq,1.1 ; @block+-.1 i:e94_muro,lento "<b>Block Pop-ups</b>"+.05 ; @and+-.1 i:e100_sapatos,esq,1.15 ; @cross+-.1 i:e101_caixa,dir "<b>Cross-Site Tracking</b><br>+ Hide IP Address"+.05
+120| i:e106_digital,dir,1.15 ; @all+-.1 i:e106_digital,in,1.3 "<b>All Browsing</b>"+.05 ; @plus+-.1 i:e114_vassoura,esq,1.1 "Full <b>marks</b>"@full
+121| i:e122_envelope "Grab a <b>pen</b>"@pen ; @we're+-.1 i:e123_conta
+122| i:e122_envelope,dir,1.15 ; @today+-.1 i:e123_conta,dir,1.15 "How much<br><b>every month?</b>"@much
+123| i:e177_pote,dir "A <b>real</b> number"@real ; @most+-.1 i:e04_moedas,dir,1.1 ; @then+-.1 i:e123_conta,esq,1.2
+124| i:e122_envelope,in,1.25 "<b>3 places</b>"@three ; @two+-.1 f:meio ; @the+-.1 i:e161_devolve
+125| i:e122_envelope,esq,1.1 ; @and+-.1 i:e161_devolve,dir,1.15 "Get <b>some back</b>"@back
+126| f:abre "<b>Place 1</b><small>Settings</small>"+.1
+127| f
+128| f ; @give+-.1 f:meio
+130| f
+131| i:e122_envelope,lento,1.1 "Let's <b>add</b>"@math ; @i'll+-.1 f:meio
+132| f ; @$9+-.1 f:abre "<b>$9.99</b>"+.1
+133| i:e133_chuva ; @4+-.1 f ; @that+-.1 f:abre "<b>$14.98</b>"+.6
+134| i:e141_fotos ; @$2+-.1 f ; @add+-.1 f:abre "<b>$17.97</b>"+.7
+135| f ; @when+-.1 f:abre "<b>$39.99</b><br>a year"+.7
+136| i:e04_moedas,in,1.1 ; @so+-.1 i:e123_conta,in,1.15 "<b>$21.30</b><br>every month"+.6
+137| i:e137_poeira "Used it<br><b>last month?</b>"@last ; @the+-.1 i:e133_chuva,dir,1.15 "<b>Not once</b>"@not ; @the#1+-.1 f
+138| f ; @tap#1+-.1 f:meio
+139| f ; @you+-.1 f:abre "Paid until<br><b>that date</b>"@paid
+140| f ; @it+-.1 f:abre "Already<br><b>canceled</b>"@already
+141| i:e141_fotos,in,1.1 "Careful:<br><b>your photos</b>"@photos ; @before+-.1 f
+142| f ; @apple+-.1 f:abre "<b>24 hours</b><br>before"@24
+143| i:e143_despert "My rule:<br><b>2 days early</b>"@two ; @put+-.1 i:e58_calend,esq,1.15
+144| i:e205_lupa "The <b>small print</b>"@small ; @it+-.1 f:meio ; @and#1+-.1 i:e177_pote,in,1.15 "That one<br><b>is free</b>"@free#1
+145| f:abre "<b>Place 2</b><small>App Store</small>"+.1 ; @go+-.1 f
+146| f
+147| f
+149| f ; @apps+-.1 f:meio
+150| f ; @tap+-.1 f:abre "A <b>whole year</b>"@whole
+151| i:e123_conta,lento,1.2 "Same price,<br><b>same day</b>"@same ; @that's+-.1 f
+152| f ; @99+-.1 f:abre "<b>99¢</b><br>four times"+.1 ; @those+-.1 f
+153| i:e04_moedas,esq,1.2 ; @i+-.1 i:e152_neto "A <b>grandchild</b>"@grandchild
+154| f ; @the+-.1 f:abre "Type the<br><b>amount</b>"+.1
+155| i:e59_abraco,esq,1.1 ; @or+-.1 i:e117_cartao,dir ; @and+-.1 i:e161_devolve,in,1.15 "Money <b>back</b>"@back
+156| i:e156_cofre "<b>Lock it</b>"+.2 ; @go+-.1 f
+157| f ; @on+-.1 f:meio
+158| f
+160| f ; @then+-.1 f ; @choose+-.1 f:abre "<b>Always<br>Require</b>"@always
+161| i:e161_devolve,lento "<b>Place 3</b>"+.1 ; @it's+-.1 f:abre "A <b>website</b>"+.1
+162| f ; @tap+-.1 f:pe
+164| f ; @if+-.1 f:meio
+165| f
+166| f ; @for+-.1 i:e152_neto,dir,1.15 ; @or+-.1 f
+167| f ; @tap+-.1 f:abre "That's <b>it</b>"@whole
+168| i:e143_despert,dir,1.1 ; @and+-.1 i:e58_calend,lento,1.1 "Don't <b>wait</b>"@wait
+169| f:meio ; @but+-.1 i:e122_envelope,dir,1.2 "Asking<br><b>costs nothing</b>"@nothing
+170| i:e143_despert,in,1.15 "<b>1 or 2</b> days"+.6 ; @if+-.1 i:e161_devolve,esq,1.2
+171| i:e171_golpe ; @you+-.1 f ; @call+-.1 f:abre "Fake:<br><b>$399</b>"+.1
+172| i:e171_golpe,dir,1.2 "A <b>scam</b>"@scam ; @they+-.1 i:e75_isca,dir,1.15
+173| i:e171_golpe,esq,1.1 "<b>Don't call</b>"@don't ; @go+-.1 f:meio
+174| f ; @and+-.1 i:e117_cartao,esq,1.15
+175| i:e122_envelope,in,1.3 "We started at<br><b>$21.30</b>"@started
+176| i:e137_poeira,dir ; @we#1+-.1 f:meio ; @we#2+-.1 i:e141_fotos,esq "Now:<br><b>$2.99</b>"@that's
+177| i:e177_pote,in "<b>$18</b> a month<br>back"@pocket ; @over+-.1 i:e177_pote,dir,1.2 "<b>$200+</b><br>a year"@200
+178| i:e122_envelope,esq,1.2 ; @but+-.1 f:meio
+179| i:e64_jogo,dir,1.1 "Quick <b>quiz</b>"@quiz ; @where+-.1 i:e123_conta,lento
+180| f:abre "<b>Settings</b><br>your name<br>Subscriptions"+.1
+181| i:e152_neto,in,1.15 ; @the+-.1 f:abre "<b>App Store</b><br>Purchase History"+.2
+182| i:e143_despert,esq,1.1 ; @two+-.1 i:e143_despert,in,1.25 "<b>2 days</b><br>before"+.05
+183| i:e161_devolve,in,1.1 ; @report+-.1 i:e161_devolve,dir,1.25 "<b>reportaproblem</b><br>.apple.com"+.05
+184| i:e156_cofre,dir,1.15 ; @face+-.1 i:e156_cofre,in,1.3 "<b>Face ID</b><br>for purchases"+.05
+185| i:e186_batida,in "Knock <b>twice</b>"@twice
+186| f:meio ; @nothing+-.1 f:meio ; @you+-.1 i:e186_batida,dir,1.2 "Knock.<br><b>Knock.</b>"@twice
+187| i:e187_remedio ; @the+-.1 f ; @the#1+-.1 i:e187_remedio,dir,1.15 ; @is+-.1 f:abre "Big enough<br><b>to read</b>"+.2
+188| f:meio ; @apple+-.1 f:abre "<b>Back Tap</b>"@back#1 ; @hardly+-.1 f:meio
+189| i:e205_lupa,dir,1.1 ; @then+-.1 i:e218_estac "<b>3</b> rescues"@three
+190| f
+191| f
+192| f
+193| f
+194| f
+196| f ; @right+-.1 f:meio
+197| i:e186_batida,in,1.15 "2 knocks:<br><b>one button</b>"+.3 ; @three+-.1 f:abre "3 knocks:<br><b>another</b>"+.3
+198| f:meio
+199| i:e187_remedio,esq,1.1 "<b>Rescue 1</b><small>tiny print</small>"+.1 ; @tap+-.1 f
+200| f ; @don't+-.1 f:meio
+201| f
+202| f ; @now+-.1 i:e186_batida,esq,1.15 "Right below<br><b>the camera</b>"@below
+203| i:e187_remedio,in,1.2 ; @a#1+-.1 i:e203_cardapio ; @slide+-.1 f
+204| f ; @for+-.1 i:e203_cardapio,dir,1.15 ; @to+-.1 f:meio,up
+205| i:e205_lupa,in,1.1 "Already<br><b>in your pocket</b>"@pocket
+206| i:e186_batida,lento,1.1 "Knock <b>firmer</b>"@firmer ; @it+-.1 f:meio ; @and#1+-.1 f:abre "iPhone <b>8</b><br>and newer"@8
+207| i:e207_susto "<b>Rescue 2</b><small>something scary</small>"+.1
+208| f
+209| f
+210| f:meio
+212| i:e186_batida,dir,1.3 "Knock<br><b>3 times</b>"@three ; @you'll+-.1 f:meio
+213| i:e207_susto,dir,1.15 ; @a+-.1 i:e79_corre,lento,1.1 ; @knock+-.1 i:e213_mostra "Show it<br><b>before you tap</b>"@before
+214| f ; @then+-.1 f:meio
+215| i:e215_bolo
+216| i:e171_golpe,lento,1.2 ; @three+-.1 i:e213_mostra,dir,1.15 "A <b>calm minute</b>"@calm
+217| f
+218| i:e218_estac,dir "<b>Rescue 3</b><small>no free hands</small>"+.1 ; @you+-.1 i:e218_estac,in,1.25
+219| h:acao "<b>Action Button</b><small>iPhone 15 Pro and newer</small>"@15
+220| f
+221| f ; @swipe+-.1 f:meio,left
+223| h:acao "<b>Hold</b> it:<br>light on"@hold ; @the+-.1 i:e223_luz ; @press#1+-.1 f:meio
+224| f
+225| i:e225_igreja ; @pick+-.1 f
+226| f ; @pick+-.1 f:meio
+227| h:esquerda "Older iPhone:<br><b>a switch</b>"@switch ; @don't+-.1 f:meio
+228| f:abre,cc "Top right,<br><b>slide down</b>"+.1 ; @now+-.1 f
+229| f ; @the+-.1 i:e229_corredor "<b>Soft</b> light"@soft
+231| i:e229_corredor,dir,1.15 ; @saying+-.1 i:e54_treino,esq,1.1 "Please is<br><b>optional</b>"@optional
+232| i:e218_estac,esq,1.15 ; @one+-.1 i:e223_luz,dir,1.15
+233| i:e234_erro,dir ; @one+-.1 f:meio
+234| i:e234_erro "<b>Typos?</b>"@mistake ; @now+-.1 f
+235| f ; @slide+-.1 f:abre "It's now<br><b>a mouse pad</b>"+.1
+236| f ; @it+-.1 f:meio
+237| i:e234_erro,esq,1.15 ; @it+-.1 f
+238| i:e234_erro,in,1.25 "In the<br><b>space bar</b>"@space
+239| i:e239_dedos "Sore <b>fingers?</b>"@fingers ; @settings+-.1 f
+240| f ; @drag+-.1 f:meio ; @tap+-.1 f
+241| i:e239_dedos,dir,1.15
+242| f
+243| f
+244| i:e64_jogo,esq,1.2 "No <b>peeking</b>"@peeking ; @knock+-.1 i:e186_batida,in,1.3
+245| i:e205_lupa,esq,1.1 "A <b>magnifying glass</b>"+.1 ; @now+-.1 i:e186_batida,esq,1.3
+246| i:e213_mostra,esq,1.1 "A <b>picture</b><br>of your screen"+.1 ; @next+-.1 h:acao
+247| i:e223_luz,in,1.15 "The <b>flashlight</b>"+.1 ; @touch+-.1 f:meio
+248| i:e229_corredor,in,1.15 "A <b>dimmer</b>"+.1 ; @and+-.1 i:e234_erro,dir,1.2
+249| f:abre "A <b>mouse pad</b>"+.1 ; @no+-.1 i:e54_treino,in,1.15
+250| R ; @you+-.1 i:e250_festa "You <b>did it</b>"+.2
+251| c "<b>45 methods</b><br>boxes to tick"@methods
+252| i:e250_festa,dir,1.15 "Tell me <b>below</b>"@below ; @i+-.1 f:meio
