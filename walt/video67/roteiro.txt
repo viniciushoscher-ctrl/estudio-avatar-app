@@ -1,8 +1,8 @@
-[sfx: hit @0:00] [virada: promessa do título | rastreando e ouvindo: o que desligar] Your iPhone is tracking you, and some of your apps can listen. Here's exactly what to turn off.
+[sfx: hit @0:00] [virada: promessa do título | rastreando e ouvindo: o que desligar] [a: cut systemservices] Your iPhone is tracking you, and some of your apps can listen. Here's exactly what to turn off.
 [sfx: whoosh @0:07] [virada: cold open 1 | a lista dos lugares] Your iPhone may be keeping a list of the places you go most. Your home. Your doctor. Your church.
 [sfx: whoosh @0:15] [virada: cold open 2 | falou e virou anúncio] You talked about something out loud, and the next day, there it was in an ad. I know that feeling.
 [sfx: whoosh @0:23] [virada: cold open 3 | foto entrega o endereço] One picture of your front porch can hand a stranger your address.
-[sfx: whoosh @0:28] [virada: cold open 4 | app de receita com localização sempre] And a recipe app that wants to know where you are, day and night.
+[sfx: whoosh @0:28] [virada: cold open 4 | app de receita com localização sempre] [a: cut locservices] And a recipe app that wants to know where you are, day and night.
 [sfx: riser @0:34] [virada: dinheiro | localização é vendida (casos da FTC)] Now here's the part that made me put my coffee down. Some of it gets sold. The Federal Trade Commission has gone after companies for selling location data that could show who visited a doctor's office, or a place of worship.
 [sfx: shutter @0:50] [virada: loop aberto | a número quatro está dentro das fotos] [pausa: 0.5] It's not a spy movie. It's a handful of settings that came turned on, and permissions you tapped yes to years ago. The sneakiest one is number four. It hides inside the pictures you send to other people.
 [sfx: swell @1:05] [virada: quem fala e o que você ganha | seis chaves, um passo por vez] I'm Walt. Today we turn off six of them, four about tracking and two about listening, one step at a time. Then, who can see where you are right now, the bedtime charging mistake that ages your phone, and a tour of your Photos app. About half an hour, chapters in the description.
@@ -235,6 +235,6 @@ A charging port only needs to give you power. It never needs your photos or your
 [a: reveal 5] Room five. Edit and Auto. Revert brings back the original.
 [a: reveal 6] Room six. Recently Deleted. Thirty days to change your mind.
 [w: fala-1850] That's everything. Tracking, listening, who can see you, a healthier battery, and your photos, safe and easy to find.
-[w: fala-1851] My printable workbook has forty-five methods for your phone, in big letters, with boxes to tick. The link is at the top of the description.
+[w: fala-1851] [a: card guide] My printable workbook has forty-five methods for your phone, in big letters, with boxes to tick. The link is at the top of the description.
 [w: fala-1852] Which of these surprised you the most? Let me know below. I read every comment.
 [w: fala-1853] [end] That's it for today. Your phone knows a little less about you now. I'm Walt. Be well.

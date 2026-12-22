@@ -236,7 +236,7 @@ class Linha:
                 self.ev(ini - 0.2, "card", c="qr"); self.ev(ini + 6.8, "card", c=None)
             if n < com_a[0]:
                 continue
-            if n == com_a[0] and not any(k in ("go", "home", "root", "lockdemo") or (k == "a" and v.split()[0] in ("go", "home", "root", "lockdemo")) for k, v in acoes):
+            if n == com_a[0] and not any(k in ("go", "home", "root", "lockdemo") or (k == "a" and v.split()[0] in ("cut", "go", "home", "root", "lockdemo")) for k, v in acoes):
                 self.mostra(ini - 0.4, "settings")
             if n > com_a[-1]: continue
             t = a0
@@ -247,6 +247,8 @@ class Linha:
                 if verbo not in ("card", "reveal", "stamp") and self.card:
                     self.ev(ini - 0.2, "card", c=None); self.card = None
                 if verbo == "go": t = self.vai(t, arg, n)
+                elif verbo == "cut":                    # corte seco para a tela, sem navegar (cold open)
+                    self.mostra(ini - 0.3, arg); t += 0.1
                 elif verbo == "root":
                     if "settings" in self.pilha: self.pop_ate(t, "settings"); self.ev(t + 0.5, "scroll", y=0, d=0.8); t += 1.3
                     else: self.mostra(t, "settings"); t += 0.3
@@ -319,6 +321,7 @@ def main():
                  palco_ini=round(G.ini, 3), palco_fim=round(G.fim, 3), tempos="pecas.json" if pecas else "estimados")
     if os.environ.get("FUNDO_IMG"):     # fundo = miolo da oficina desfocada; cartões translúcidos que somem nas bordas
         dados["fundo"] = f"url('file://{os.environ['FUNDO_IMG']}') center/1920px 2160px"
+    if (dados["fundo"] or "").startswith("url"):
         vidro = "linear-gradient(90deg,rgba(8,14,28,0) 0%,rgba(8,14,28,0.05) 2%,rgba(8,14,28,0.18) 4%,rgba(8,14,28,0.42) 7%,rgba(8,14,28,0.64) 10%,rgba(8,14,28,0.8) 14%,rgba(8,14,28,0.86) 18%,rgba(8,14,28,0.86) 82%,rgba(8,14,28,0.8) 86%,rgba(8,14,28,0.64) 90%,rgba(8,14,28,0.42) 93%,rgba(8,14,28,0.18) 96%,rgba(8,14,28,0.05) 98%,rgba(8,14,28,0) 100%)"
         dados["card"] = vidro
         for c in cartoes.values(): c["fundo"] = vidro

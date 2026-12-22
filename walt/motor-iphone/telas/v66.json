@@ -2136,6 +2136,11 @@
    ],
    "rod": "Drive safe",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#163d2a,#04110a)"
+  },
+  "dotg": {
+   "tipo": "html",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)",
+   "html": "<div style='position:absolute;left:160px;right:160px;top:520px;height:380px;border-radius:190px;background:#000;border:14px solid #2c2c2e'><div style='position:absolute;left:120px;top:110px;font:600 130px Inter;color:#fff'>9:41</div><div style='position:absolute;left:600px;top:100px;width:420px;height:150px;border-radius:75px;background:#111'></div><div style='position:absolute;left:1070px;top:140px;width:70px;height:70px;border-radius:35px;background:#30D158;box-shadow:0 0 0 22px rgba(48,209,88,.25)'></div></div><div style='position:absolute;left:0;right:0;top:1060px;text-align:center;font:800 120px Inter;color:#30D158'>Green dot</div><div style='position:absolute;left:0;right:0;top:1230px;text-align:center;font:500 80px Inter;color:#fff'>= the camera is on</div>"
   }
  },
  "remendos": {

@@ -83,6 +83,9 @@ def audio():
         tl.append(dict(tipo="linha", linha=n, ini=round(t, 3), dur=round(d + GAP, 3), voz=round(d, 3), sfx=efeito))
         frases.append(dict(n=n, ini=round(t, 3), fim=round(t + d, 3))); t += d + GAP
     total = t + 1.0
+    if os.environ.get("ATE"):   # teste curto: o painel exige o roteiro inteiro, o resto entra com tempo de mentira
+        todas = [l for l in (R / "roteiro.txt").read_text(encoding="utf-8").splitlines() if l.strip()]
+        frases += [dict(n=n, ini=total + 5 * (n - len(L)), fim=total + 5 * (n - len(L)) + 4) for n in range(len(L) + 1, len(todas) + 1)]
     (R / "pecas.json").write_text(json.dumps(dict(frases=frases, duracao=round(total, 3)), indent=0))
     (TMP / "linha_do_tempo.json").write_text(json.dumps(tl, indent=0))
     # trilha: voz -16 LUFS aprox. (pico), Walt igualado, efeitos -20 dB
@@ -129,6 +132,7 @@ def clareia(arq):
 
 def visual_de(n, eventos_palco):
     l = L[n - 1]
+    if str(n) in PLANO.get("filmes", {}): return "filme"
     if re.search(r"\[b:", l): return "broll"
     if n in COM_CENA: return "extra"
     a, b = eventos_palco
@@ -158,7 +162,7 @@ def video():
     broll = {c["linha"]: c for c in json.loads((R / "broll.json").read_text())} if (R / "broll.json").exists() else {}
     extra = {int(k): v for k, v in PLANO.get("cenas_extra", {}).items()}
     for n, c in broll.items():       # cenas da Coverr (coverr.py baixa): linhas sem [b:] mas com cena escolhida
-        if "[b:" not in L[n - 1]: extra.setdefault(n, [k["arquivo"] for k in c["clipes"] if k.get("arquivo")])
+        if n <= len(L) and "[b:" not in L[n - 1]: extra.setdefault(n, [k["arquivo"] for k in c["clipes"] if k.get("arquivo")])
     fundo = PLANO.get("fundo_painel", "#2a0d0d")
     seg_dir = TMP / "seg"; seg_dir.mkdir(exist_ok=True); lista = []
     ENC = ["-c:v", "libx264", "-preset", os.environ.get("PRESET", "veryfast"), "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(FPS), "-an"]
@@ -183,6 +187,24 @@ def video():
         n = p["linha"]; l = L[n - 1]; tipo = visual_de(n, pl)
         m = re.search(r"\[p:\s*(PART[^\]]*)\]", l)
         if m: titulo = re.sub(r"\s{2,}", " · ", m.group(1).strip())
+        if tipo == "filme":      # filmes antigos de domínio público (archive.org) numa moldura, com zoom lento, sobre a oficina desfocada
+            fs = PLANO["filmes"][str(n)]; fs = fs if isinstance(fs[0], list) else [fs]
+            cortes = [round(nf * j / len(fs)) for j in range(len(fs) + 1)]; ins, fc = [], ""
+            for j, (arq, de) in enumerate(fs):
+                q = cortes[j + 1] - cortes[j]
+                ins += ["-ss", str(de), "-t", f"{q / FPS + 1:.3f}", "-i", str(PJ / f"producao/cenas-arquivo/{arq}.mp4")]
+                fc += (f"[{j + 1}]setpts=PTS-STARTPTS,crop=iw*0.94:ih*0.92,fps={FPS},setsar=1,scale=2520:1890:flags=lanczos,"
+                       f"zoompan=z='1+0.05*on/{q}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=2520x1890:fps={FPS},"
+                       f"tpad=stop_mode=clone:stop_duration=2,trim=end_frame={q},setpts=PTS-STARTPTS[f{j}];")
+            arq = W / f"motor-iphone/fundo-v{V}.mp4"
+            tras = ["-stream_loop", "-1", "-i", str(arq)] if arq.exists() else ["-f", "lavfi", "-i", f"color=c={fundo}:s=3840x2160:r={FPS}"]
+            fc += "".join(f"[f{j}]" for j in range(len(fs))) + f"concat=n={len(fs)}:v=1,noise=alls=5:allf=t,vignette=PI/5,pad=2580:1950:30:30:0xf3ead8[f];[0][f]overlay=(W-w)/2:(H-h)/2,setsar=1"
+            texto = PLANO.get("letreiro", {}).get(str(n)) or (titulo or "").upper()
+            if texto:
+                tf = seg_dir / f"{i:04d}.txt"; tf.write_text(texto, encoding="utf-8")
+                ate = "" if str(n) in PLANO.get("letreiro", {}) else ":enable='lt(t,4)'"
+                fc += f",drawbox=x=0:y=1660:w=iw:h=340:color=black@0.7:t=fill{ate},drawtext=fontfile={FONTE}:textfile={tf}:fontcolor=white:fontsize=130:line_spacing=24:x=(w-text_w)/2:y=1660+(340-text_h)/2{ate}"
+            ff(*tras, *ins, "-filter_complex", fc + "[v]", "-map", "[v]", *ENC, "-frames:v", str(nf), str(s)); continue
         if tipo in ("broll", "extra"):
             cand = (broll.get(n, {}).get("clipes", []) if tipo == "broll" else []) + [dict(arquivo=a) for a in extra.get(n, [])]
             cand = [c for c in cand if c.get("arquivo") and (R / c["arquivo"]).exists()]
@@ -227,7 +249,8 @@ def video():
             arq = W / f"motor-iphone/fundo-v{V}.mp4"      # fundo_oficina.py: mesma imagem atrás do celular, sem emenda
             tras = ["-stream_loop", "-1", "-i", str(arq)] if arq.exists() else ["-f", "lavfi", "-i", f"color=c={fundo}:s=3840x2160:r={FPS}"]
             ff(*tras, "-ss", f"{off:.3f}", "-i", str(TMP / f"painel-{k:02d}.mp4"),
-               "-filter_complex", "[0][1]overlay=(W-w)/2:0:eof_action=repeat", *ENC, "-frames:v", str(nf), str(s))
+               "-filter_complex", "[0]setpts=PTS-STARTPTS[t];[1]setpts=PTS-STARTPTS[p];[t][p]overlay=(W-w)/2:0:eof_action=repeat"   # sem isso o 1º quadro sai sem o celular
+               , *ENC, "-frames:v", str(nf), str(s))
     (TMP / "lista.txt").write_text("".join(f"file '{x}'\n" for x in lista))
     if os.environ.get("FATIA"): return
     final = OUT / f"walt-v{V}-4k.mp4"
