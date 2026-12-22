@@ -8,7 +8,7 @@
 - linha [b:] sem cena escolhida mostra o iPhone.
 
   python montar_c.py 60 audio | painel | cenas | final
-Cenas: walt/videoNN/cenas.json -> python walt/broll/coverr.py baixa NN -> broll.json (começo da cena, em s: montagem.json "cena_ini")
+Cenas: walt/videoNN/broll.json, trechos (ini, fim em s) de filmes de domínio público do archive.org em producao/cenas-arquivo/
 Saída: producao/videoNN/ (trilha, .srt, MP4). Peças intermediárias em TMP_MONT (pulam se já existem).
 """
 import json, os, re, subprocess, sys
@@ -169,9 +169,9 @@ def painel():
                    check=True, env=dict(os.environ, FPS=str(FPS)))
 
 
-def clarear(arq):
-    """Cenas escuras (muitas da Coverr vêm em tom de cinema) sobem para um brilho médio legível em TV e celular."""
-    r = subprocess.run(["ffmpeg", "-v", "error", "-i", arq, "-vf", "fps=1,scale=320:-1,signalstats,metadata=print:key=lavfi.signalstats.YAVG:file=-", "-f", "null", "-"], capture_output=True, text=True).stdout
+def clarear(arq, i=0, f=None):
+    """Cenas escuras sobem para um brilho médio legível em TV e celular."""
+    r = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(i), *(["-t", str(f - i)] if f else []), "-i", arq, "-vf", "fps=1,scale=320:-1,signalstats,metadata=print:key=lavfi.signalstats.YAVG:file=-", "-f", "null", "-"], capture_output=True, text=True).stdout
     m = np.mean([float(x) for x in re.findall(r"YAVG=([\d.]+)", r)] or [110]); m = min(max((m - 16) / 219, 0.05), 0.9)
     g = float(np.clip(np.log(m) / np.log(0.38), 1.0, 1.8))
     return f",eq=gamma={g:.2f}:contrast={1 + (g - 1) * 0.12:.2f}:saturation={0.94 + (g - 1) * 0.2:.2f}"
@@ -188,8 +188,13 @@ def cenas():
             lado ^= 1; vf = CHEIO if lado else "scale=4300:-2:flags=lanczos,crop=3840:2160:(iw-3840)/2:(ih-2160)/3,setsar=1"
             args = ["-ss", g["corte"], "-i", caminho(g["clipe"]), "-vf", vf + ",tpad=stop_mode=clone:stop_duration=2"]
         else:
-            c = BROLL[g["linha"]]
-            args = ["-stream_loop", -1, "-ss", PLANO.get("cena_ini", {}).get(c["id"], 0), "-i", c["arquivo"], "-vf", f"fps={FPS}," + CHEIO + clarear(c["arquivo"])]
+            c = BROLL[g["linha"]]; i, f = c.get("ini", 0), c.get("fim")
+            if f:                                    # trecho de filme de arquivo (4:3): corta mais embaixo que em cima; plano curto vira câmera lenta
+                lento = max(1.0, (d + 0.1) / (f - i))
+                vf = (f"setpts={lento:.4f}*(PTS-STARTPTS),fps={FPS},hqdn3d=2:1.5:4:4,crop=iw*0.95:iw*0.95*9/16:(iw-ow)/2:(ih-oh)*0.35,"
+                      "scale=3840:2160:flags=lanczos,unsharp=7:7:0.6,setsar=1" + clarear(c["arquivo"], i, f) + ",tpad=stop_mode=clone:stop_duration=2")
+                args = ["-ss", i, "-t", f - i, "-i", c["arquivo"], "-vf", vf]
+            else: args = ["-stream_loop", -1, "-ss", i, "-i", c["arquivo"], "-vf", f"fps={FPS}," + CHEIO + clarear(c["arquivo"])]
         if not o.exists(): fazer.append((args, g["n"], o))
     def um(x):
         args, n, o = x; tmp = o.with_suffix(".parcial.mp4"); ff(*args, *ENC, "-threads", 2, "-frames:v", n, tmp); tmp.rename(o); print(o.name, flush=True)

@@ -62,3 +62,5 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 - If you see "Unable to load remote content privately" at the top of an email: https://support.apple.com/102289
 - How to use Hide My Email with iCloud+ on your iPhone or iPad: https://support.apple.com/102548
 - Use Hide My Email in Mail and Safari (iCloud User Guide): https://support.apple.com/guide/icloud/mm9d9012c9e8/icloud
+
+🎞️ Vintage footage: Prelinger Archives, archive.org (public domain): American Thrift, Part II (1962); Century 21 Calling (1964); How to Go Places (1954); I Am a Doctor (1960s); Office Etiquette (1950); Photography (1946); The Nation at Your Fingertips (1951); The Relaxed Wife (1957); This Is Coffee (1961); Your Permit to Drive (1951).
