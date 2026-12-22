@@ -46,7 +46,7 @@ def cartao(corpo, avisos):
     par = lambda s: [x.strip() for x in s.split(";")]
     if tipo == "lista":
         c.update(tipo="lista", num=not cid.startswith("m-"), itens=[par(x) + ([""] if ";" not in x else []) for x in r[1:]])
-        if r[0]: c["sub"] = r[0]
+        if r[0] and len(c["itens"]) < 7: c["sub"] = r[0]      # 7 ou 8 itens: sem subtítulo, para a letra não encolher
         if len(c["itens"]) > 8: avisos.append(f"cartão {cid}: {len(c['itens'])} itens (máximo 8)")
     elif tipo == "msgs":
         c.update(tipo="msgs", tag=r[0], msgs=[])
