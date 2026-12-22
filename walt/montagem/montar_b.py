@@ -46,6 +46,8 @@ def voz(n):
         P = 2 ** (-0.7 / 12)
         ff("-i", str(LINHAS / f"fala-{n:03d}.wav"), "-af", f"rubberband=pitch={P}:tempo=0.88:formant=preserved:pitchq=quality:window=standard",
            "-ar", str(SR), "-ac", "1", str(o))
+        y, _ = sf.read(o, dtype="float32"); on = np.where(np.abs(y) > 0.012)[0]   # sem o silêncio das pontas: o respiro entre falas é só o GAP
+        if len(on): y = y[max(0, on[0] - int(0.08 * SR)): on[-1] + int(0.18 * SR)]; g = int(0.02 * SR); y[:g] *= np.linspace(0, 1, g); y[-g:] *= np.linspace(1, 0, g); sf.write(o, y, SR)
     return o
 
 def clipe(c):
@@ -72,14 +74,15 @@ def audio():
         ini_linha = t
         for c in antes.get(n, []) + lugar.get(n, []):
             i0, d = aparo(c); tl.append(dict(tipo="walt", clipe=c, ini=round(t, 3), dur=round(d, 3), de=i0, linha=n)); t += d + 0.12
+        gap = PLANO.get("respiro", GAP) if n > PLANO.get("respiro_de", 16) else GAP   # abertura mais ágil; depois, tempo para o público 65+ acompanhar
         pz = sum(float(x) for x in re.findall(r"\[pausa:\s*([\d.]+)\]", l))
         if n in lugar:
             frases.append(dict(n=n, ini=round(ini_linha, 3), fim=round(t, 3))); continue
         d = dur(voz(n))
         s = re.search(r"\[sfx:\s*([\w-]+)", l)
         # [pausa: N] é silêncio ANTES da fala (como no painel.py): "pare e faça agora" está na linha anterior
-        tl.append(dict(tipo="linha", linha=n, ini=round(t, 3), fala=round(t + pz, 3), dur=round(d + GAP + pz, 3), voz=round(d, 3), sfx=s.group(1) if s else None))
-        frases.append(dict(n=n, ini=round(t + pz, 3), fim=round(t + pz + d, 3))); t += d + GAP + pz
+        tl.append(dict(tipo="linha", linha=n, ini=round(t, 3), fala=round(t + pz, 3), dur=round(d + gap + pz, 3), voz=round(d, 3), sfx=s.group(1) if s else None))
+        frases.append(dict(n=n, ini=round(t + pz, 3), fim=round(t + pz + d, 3))); t += d + gap + pz
     total = t + 1.0
     (R / "pecas.json").write_text(json.dumps(dict(frases=frases, duracao=round(total, 3)), indent=0))
     (TMP / "linha_do_tempo.json").write_text(json.dumps(tl, indent=0))
@@ -217,10 +220,16 @@ def video():
         m = re.search(r"\[p:\s*(PART[^\]]*)\]", l)
         if m: titulo = re.sub(r"\s{2,}", " · ", m.group(1).strip())
         if tipo == "filme":   # filme antigo de domínio público numa moldura, com zoom lento, sobre o fundo do vídeo
-            arq, de = PLANO["filmes"][str(n)]; c = PLANO.get("filmes_corte", {}).get(arq, "crop=iw*0.92:ih*0.90")
-            ff("-framerate", str(FPS), "-i", str(LAT[n]), "-ss", str(de), "-t", f"{d + 1:.3f}", "-i", str(PJ / f"producao/cenas-arquivo/{arq}.mp4"),
-               "-filter_complex", f"[0]format=yuv420p,loop=-1:1:0[b];[1]setpts=PTS-STARTPTS,{c},fps={FPS},setsar=1,scale=2520:1890:flags=lanczos,zoompan=z='1+0.05*on/{nq}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=2520x1890:fps={FPS},"
-               f"noise=alls=5:allf=t,vignette=PI/5,pad=2580:1950:30:30:0xf3ead8,tpad=stop_mode=clone:stop_duration=2[f];[b][f]overlay=(W-w)/2:(H-h)/2,setsar=1", *ENC, *NQ, str(s)); continue
+            tr = PLANO["filmes"][str(n)]; tr = tr if isinstance(tr[0], list) else [tr]   # um trecho [arquivo, segundo] ou vários; 3º número = peso da duração
+            pe = [x[2] if len(x) > 2 else 1 for x in tr]; ac = [round(nq * sum(pe[:q]) / sum(pe)) for q in range(len(tr) + 1)]; ent, fx = [], ""
+            for q, (arq, de) in enumerate(x[:2] for x in tr):
+                c = PLANO.get("filmes_corte", {}).get(arq, "crop=iw*0.92:ih*0.90"); a, b = ac[q], ac[q + 1]
+                ent += ["-ss", str(de), "-t", f"{(b - a) / FPS + 0.5:.3f}", "-i", str(PJ / f"producao/cenas-arquivo/{arq}.mp4")]
+                fx += (f"[{q + 1}]setpts=PTS-STARTPTS,{c},fps={FPS},setsar=1,scale=2520:1890:flags=lanczos,tpad=stop_mode=clone:stop_duration=2,"
+                       f"trim=end_frame={b - a},setpts=PTS-STARTPTS,format=yuv420p[t{q}];")
+            ff("-framerate", str(FPS), "-i", str(LAT[n]), *ent, "-filter_complex", "[0]format=yuv420p,loop=-1:1:0[b];" + fx + "".join(f"[t{q}]" for q in range(len(tr)))
+               + f"concat=n={len(tr)}:v=1:a=0,zoompan=z='1+0.05*on/{nq}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=2520x1890:fps={FPS},"
+               "noise=alls=5:allf=t,vignette=PI/5,pad=2580:1950:30:30:0xf3ead8[f];[b][f]overlay=(W-w)/2:(H-h)/2:eof_action=repeat,setsar=1", *ENC, *NQ, str(s)); continue
         if tipo in ("broll", "extra"):
             cand = (broll.get(n, {}).get("clipes", []) if tipo == "broll" else []) + [dict(arquivo=a) for a in extra.get(n, [])]
             cand = [c for c in cand if c.get("arquivo") and (R / c["arquivo"]).exists()]

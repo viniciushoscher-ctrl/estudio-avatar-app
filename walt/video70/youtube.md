@@ -6,7 +6,7 @@
 
 **Thumb:** Walt sorrindo à esquerda segurando um iPhone novo com laço de presente; à direita, tela do iPhone com "LESSON 1" e um check verde. Texto: "YOUR FIRST iPHONE · FULL CLASS".
 
-**Duração estimada:** 30:30
+**Duração:** 29:45
 
 ## Descrição
 
@@ -17,26 +17,26 @@ Got a new iPhone for Christmas and nobody explained anything? This is the comple
 ## Chapters
 
 0:00 Welcome: the class I wish I'd had
-0:57 Lesson 1: The buttons and the moves
-3:59 Lesson 2: Bigger, bolder letters
-5:39 Lesson 3: Wi-Fi at home
-7:05 Lesson 4: The battery
-8:33 Lesson 5: Calls, and the calls you don't want
-10:07 Lesson 6: Notifications
-11:19 Lesson 7: Texting
-13:08 Lesson 8: Talk instead of type
-13:40 Lesson 9: Contacts and FaceTime
-15:14 Lesson 10: Your little remote control
-16:27 Lesson 11: Camera and photos
-17:57 Lesson 12: Apps, safely
-18:56 Lesson 13: Siri, your helper
-19:35 Lesson 14: The internet, with Safari
-20:50 Lesson 15: Updates and backup
-22:40 Lesson 16: Keep thieves out
-24:34 Lesson 17: Emergencies
-25:47 Lesson 18: The Action button
-27:07 Lesson 19: When something goes wrong
-28:35 Recap: the whole class on one screen
+1:19 Lesson 1: The buttons and the moves
+4:33 Lesson 2: Bigger, bolder letters
+6:11 Lesson 3: Wi-Fi at home
+7:27 Lesson 4: The battery
+8:43 Lesson 5: Calls, and the calls you don't want
+10:25 Lesson 6: Notifications
+11:37 Lesson 7: Texting
+13:07 Lesson 8: Talk instead of type
+13:48 Lesson 9: Contacts and FaceTime
+15:18 Lesson 10: Your little remote control
+16:36 Lesson 11: Camera and photos
+17:52 Lesson 12: Apps, safely
+18:43 Lesson 13: Siri, your helper
+19:17 Lesson 14: The internet, with Safari
+20:37 Lesson 15: Updates and backup
+22:18 Lesson 16: Keep thieves out
+24:01 Lesson 17: Emergencies
+25:17 Lesson 18: The Action button
+26:24 Lesson 19: When something goes wrong
+27:45 Recap: Your first iPhone, set up
 
 Walt's stories are told by the channel's presenter character.
 

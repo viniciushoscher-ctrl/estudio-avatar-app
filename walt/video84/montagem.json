@@ -1,0 +1,61 @@
+{
+ "_doc": "Gerado por walt/roteiros/fechar.py a partir das marcas [walt: ...] do roteiro. antes = toca antes da linha; no_lugar = substitui a narração da linha.",
+ "antes": {
+  "138": [
+   "v08/fala-112"
+  ]
+ },
+ "no_lugar": {
+  "35": [
+   "v05/fala-036",
+   "v05/fala-029"
+  ]
+ },
+ "qr_em": [
+  "v05/fala-029"
+ ],
+ "fundo_painel": "radial-gradient(60% 85% at 50% 42%,#22405f,#0a121c) center/3840px 2160px",
+ "cenas_busca": {},
+ "cenas_extra": {},
+ "laterais": {},
+ "filmes": {
+  "2": [
+   "YourPerm1951",
+   444.3
+  ],
+  "8": [
+   "AsOthers1953",
+   165.5
+  ],
+  "40": [
+   [
+    "PlaneTal1965",
+    215
+   ],
+   [
+    "HowtoGoP1954",
+    494.3
+   ]
+  ],
+  "48": [
+   "Townandt1950",
+   202.3
+  ],
+  "73": [
+   "ThisIsYo1951",
+   473
+  ],
+  "75": [
+   "YourPerm1951",
+   535.3
+  ],
+  "79": [
+   "Sleepfor1950",
+   487.3
+  ],
+  "137": [
+   "Nationat1951",
+   88.3
+  ]
+ }
+}
