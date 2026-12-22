@@ -1,0 +1,1508 @@
+{
+ "telas": {
+  "camerasettings": {
+   "title": "Camera",
+   "de": [
+    "settings",
+    "Camera"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Camera Control"
+      },
+      {
+       "l": "Record Video",
+       "v": "4K at 30 fps"
+      },
+      {
+       "l": "Preserve Settings"
+      }
+     ]
+    },
+    {
+     "h": "Composition",
+     "rows": [
+      {
+       "l": "Grid",
+       "tog": 0
+      },
+      {
+       "l": "Level",
+       "tog": 0
+      },
+      {
+       "l": "Mirror Front Camera",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "h": "Photo Capture",
+     "rows": [
+      {
+       "l": "View Outside the Frame",
+       "tog": 1
+      },
+      {
+       "l": "Use Volume Up for Burst",
+       "tog": 0
+      },
+      {
+       "l": "Lens Cleaning Hints",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  },
+  "phototext": {
+   "title": "",
+   "nonav": true,
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:300px;height:1950px;background:linear-gradient(#6b5440,#4a3828)\"></div><div style=\"position:absolute;left:90px;top:520px;width:990px;height:1260px;background:#fbf6e6;border-radius:12px;transform:rotate(1.5deg);box-shadow:0 30px 70px rgba(0,0,0,.6);background-image:repeating-linear-gradient(#fbf6e6 0 118px,#c9d7ee 118px 121px);padding:40px 70px\"><div class=\"rt\" style=\"font-family:'Segoe Print','Bradley Hand','Comic Sans MS',cursive;color:#23324f;font-size:76px;font-weight:700;line-height:121px;display:inline-block\">Mom’s Pound Cake</div><div class=\"rt\" style=\"font-family:'Segoe Print','Bradley Hand','Comic Sans MS',cursive;color:#23324f;font-size:58px;line-height:121px;display:block;width:max-content\">1 cup butter, soft</div><div class=\"rt\" style=\"font-family:'Segoe Print','Bradley Hand','Comic Sans MS',cursive;color:#23324f;font-size:58px;line-height:121px;display:block;width:max-content\">2 cups sugar</div><div class=\"rt\" style=\"font-family:'Segoe Print','Bradley Hand','Comic Sans MS',cursive;color:#23324f;font-size:58px;line-height:121px;display:block;width:max-content\">5 eggs</div><div class=\"rt\" style=\"font-family:'Segoe Print','Bradley Hand','Comic Sans MS',cursive;color:#23324f;font-size:58px;line-height:121px;display:block;width:max-content\">3 cups flour</div><div class=\"rt\" style=\"font-family:'Segoe Print','Bradley Hand','Comic Sans MS',cursive;color:#23324f;font-size:58px;line-height:121px;display:block;width:max-content\">1 cup milk</div><div class=\"rt\" style=\"font-family:'Segoe Print','Bradley Hand','Comic Sans MS',cursive;color:#23324f;font-size:58px;line-height:121px;display:block;width:max-content\">1 tsp vanilla</div><div class=\"rt\" style=\"font-family:'Segoe Print','Bradley Hand','Comic Sans MS',cursive;color:#23324f;font-size:58px;line-height:121px;display:block;width:max-content\">Bake 325° for 75 min</div><div style=\"font-family:'Segoe Print','Bradley Hand','Comic Sans MS',cursive;color:#23324f;font-size:54px;line-height:121px\">Call June <span class=\"rt ph\">555-0142</span></div></div><div style=\"position:absolute;left:44px;top:150px;width:132px;height:132px;border-radius:66.0px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;\"><svg width=\"44\" height=\"56\" viewBox=\"0 0 11 18\"><path d=\"M9 2L2 9l7 7\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:60px;right:60px;top:2290px;height:150px;border-radius:75px;background:rgba(58,58,62,.85);display:flex;justify-content:space-around;align-items:center\"><div  style=\"width:130px;height:130px;border-radius:65px;display:flex;align-items:center;justify-content:center\"><svg width=\"56\" height=\"66\" viewBox=\"0 0 20 24\" style=\"\"><path d=\"M10 15V2M5 6l5-5 5 5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M6 9H3v13h14V9h-3\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\"/></svg></div><div  style=\"width:130px;height:130px;border-radius:65px;display:flex;align-items:center;justify-content:center\"><svg width=\"60\" height=\"56\" viewBox=\"0 0 24 22\" style=\"\"><path d=\"M12 21S2 14.5 2 7.5A5 5 0 0 1 12 5a5 5 0 0 1 10 2.5C22 14.5 12 21 12 21z\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg></div><div  style=\"width:130px;height:130px;border-radius:65px;display:flex;align-items:center;justify-content:center\"><div style=\"position:relative;width:70px;height:70px;border-radius:35px;background:#fff;color:#000;font:700 46px Georgia,serif;font-style:italic;display:flex;align-items:center;justify-content:center\">i<span style=\"position:absolute;right:-6px;top:-10px;font:700 34px Inter;font-style:normal;color:#fff\">✦</span></div></div><div  style=\"width:130px;height:130px;border-radius:65px;display:flex;align-items:center;justify-content:center\"><svg width=\"54\" height=\"62\" viewBox=\"0 0 20 24\" style=\"\"><path d=\"M2 5h16M7 5V2h6v3M4 5l1 17h10l1-17\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\"/></svg></div></div><div style=\"position:absolute;left:0;right:0;top:160px;text-align:center\"><div style=\"font:600 46px Inter\">Today</div><div style=\"font:400 36px Inter;color:#98989F\">10:05 AM</div></div><div data-l=\"Detect Text\" class=\"lt\" style=\"position:absolute;right:60px;top:2110px;width:130px;height:130px;border-radius:65px;background:rgba(40,40,44,.8);color:#fff;display:flex;align-items:center;justify-content:center\"><svg width=\"64\" height=\"64\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M8 9h8M8 12h8M8 15h5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg></div><div class=\"ltm\" style=\"position:absolute;left:150px;top:420px;height:120px;border-radius:30px;background:rgba(44,44,46,.97);display:flex;white-space:nowrap;box-shadow:0 10px 40px rgba(0,0,0,.6);font:500 40px Inter;line-height:120px\"><div data-l=\"Copy\" style=\"padding:0 28px;\">Copy</div><div  style=\"padding:0 28px;border-left:2px solid #48484A\">Select All</div><div  style=\"padding:0 28px;border-left:2px solid #48484A\">Look Up</div><div  style=\"padding:0 28px;border-left:2px solid #48484A\">Translate</div><div  style=\"padding:0 28px;border-left:2px solid #48484A\">Share</div></div><div class=\"ltm\" data-l=\"Phone Number\" style=\"position:absolute;left:60px;top:2110px;height:130px;border-radius:65px;background:rgba(40,40,44,.85);display:flex;align-items:center;gap:20px;padding:0 50px 0 40px;font:600 48px Inter\"><svg width=\"52\" height=\"52\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z\" fill=\"#30D158\"/></svg>555-0142</div><style>#s-photo .ltm{visibility:hidden}#views:has([data-vk=\"v22text\"]:not(:empty)) #s-photo .ltm{visibility:visible}#views:has([data-vk=\"v22text\"]:not(:empty)) #s-photo .rt{background:rgba(255,214,10,.35);border-radius:8px}#views:has([data-vk=\"v22text\"]:not(:empty)) #s-photo .rt.ph{background:rgba(48,209,88,.35)}#views:has([data-vk=\"v22text\"]:not(:empty)) #s-photo .lt{background:#fff!important;color:#000!important}</style>",
+   "tapa": {
+    "Detect Text": {
+     "vk": {
+      "v22text": "1"
+     }
+    }
+   }
+  },
+  "photolookup": {
+   "title": "",
+   "nonav": true,
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:300px;height:1080px;overflow:hidden;background:linear-gradient(#8a6a48 0 8%,#6f5236 8% 9%,#2f5a2a 9%,#24481f 60%,#1b3a18)\"><div style=\"position:absolute;left:0px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:130px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:260px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:390px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:520px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:650px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:780px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:910px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:1040px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:180px;top:300px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(225,215,255,.9) 0 18%,transparent 22%) 0 0/46px 46px,radial-gradient(circle,rgba(150,140,240,.9) 0 20%,transparent 24%) 23px 23px/46px 46px,radial-gradient(circle at 40% 35%,#c9b8ff,#7f8cf0 45%,#5a5fc8 75%,#3b3f8f)\"></div><div style=\"position:absolute;left:560px;top:420px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(225,215,255,.9) 0 18%,transparent 22%) 0 0/46px 46px,radial-gradient(circle,rgba(150,140,240,.9) 0 20%,transparent 24%) 23px 23px/46px 46px,radial-gradient(circle at 40% 35%,#c9b8ff,#7f8cf0 45%,#5a5fc8 75%,#3b3f8f)\"></div><div style=\"position:absolute;left:60px;top:620px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(225,215,255,.9) 0 18%,transparent 22%) 0 0/46px 46px,radial-gradient(circle,rgba(150,140,240,.9) 0 20%,transparent 24%) 23px 23px/46px 46px,radial-gradient(circle at 40% 35%,#c9b8ff,#7f8cf0 45%,#5a5fc8 75%,#3b3f8f)\"></div><div style=\"position:absolute;left:700px;top:160px;width:330px;height:330px;border-radius:50%;background:radial-gradient(circle,rgba(225,215,255,.9) 0 18%,transparent 22%) 0 0/46px 46px,radial-gradient(circle,rgba(150,140,240,.9) 0 20%,transparent 24%) 23px 23px/46px 46px,radial-gradient(circle at 40% 35%,#c9b8ff,#7f8cf0 45%,#5a5fc8 75%,#3b3f8f)\"></div><div style=\"position:absolute;left:40px;top:920px;width:260px;height:150px;border-radius:50%;background:#3d7a35;transform:rotate(-20deg)\"></div><div style=\"position:absolute;left:880px;top:820px;width:260px;height:150px;border-radius:50%;background:#3d7a35;transform:rotate(30deg)\"></div><div style=\"position:absolute;left:480px;top:930px;width:260px;height:150px;border-radius:50%;background:#3d7a35;transform:rotate(10deg)\"></div><div style=\"position:absolute;left:900px;top:560px;width:260px;height:150px;border-radius:50%;background:#3d7a35;transform:rotate(-40deg)\"></div><div style=\"position:absolute;left:470px;top:560px;width:110px;height:110px;border-radius:55px;background:rgba(40,40,44,.75);display:flex;align-items:center;justify-content:center\"><svg width=\"54\" height=\"54\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M20 4C9 4 4 9 4 18c0 1 0 2 .5 2C6 14 11 10 16 9c-4 2-8 6-10 11 9 0 14-5 14-16z\" fill=\"#fff\"/></svg></div></div><div style=\"position:absolute;left:44px;top:150px;width:132px;height:132px;border-radius:66.0px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;\"><svg width=\"44\" height=\"56\" viewBox=\"0 0 11 18\"><path d=\"M9 2L2 9l7 7\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:0;right:0;top:160px;text-align:center\"><div style=\"font:600 46px Inter\">Yesterday</div><div style=\"font:400 36px Inter;color:#98989F\">4:12 PM</div></div><div style=\"position:absolute;left:48px;right:48px;top:1420px;background:#1C1C1E;border-radius:63px;padding:40px 50px\"><div style=\"font:400 48px Inter;color:#636366\">Add a Caption</div><div data-l=\"Look Up\" style=\"position:relative;margin:30px -20px 0;padding:26px 20px;border-radius:30px;display:flex;align-items:center;gap:30px\"><div style=\"width:90px;height:90px;border-radius:45px;background:#3A3A3C;display:flex;align-items:center;justify-content:center\"><svg width=\"54\" height=\"54\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M20 4C9 4 4 9 4 18c0 1 0 2 .5 2C6 14 11 10 16 9c-4 2-8 6-10 11 9 0 14-5 14-16z\" fill=\"#fff\"/></svg></div><div style=\"font:600 50px Inter\">Look Up – <span style=\"font-weight:400\">Plant</span></div><div style=\"position:absolute;right:58px;top:50%;margin-top:-18px;height:36px\"><svg width=\"22\" height=\"36\" viewBox=\"0 0 11 18\"><path d=\"M2 2l7 7-7 7\" stroke=\"#5B5B5F\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div><div style=\"height:2px;background:#38383A;margin:24px 0\"></div><div style=\"font:600 44px Inter\">Yesterday · 4:12 PM</div><div style=\"font:400 40px Inter;color:#98989F;margin-top:12px;line-height:1.4\">iPhone 17 · Main Camera — 26 mm ƒ1.6<br>24 MP · 4284 × 5712 · 3.1 MB</div></div><div style=\"position:absolute;left:60px;right:60px;top:2290px;height:150px;border-radius:75px;background:rgba(58,58,62,.85);display:flex;justify-content:space-around;align-items:center\"><div  style=\"width:130px;height:130px;border-radius:65px;display:flex;align-items:center;justify-content:center\"><svg width=\"56\" height=\"66\" viewBox=\"0 0 20 24\" style=\"\"><path d=\"M10 15V2M5 6l5-5 5 5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M6 9H3v13h14V9h-3\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\"/></svg></div><div  style=\"width:130px;height:130px;border-radius:65px;display:flex;align-items:center;justify-content:center\"><svg width=\"60\" height=\"56\" viewBox=\"0 0 24 22\" style=\"\"><path d=\"M12 21S2 14.5 2 7.5A5 5 0 0 1 12 5a5 5 0 0 1 10 2.5C22 14.5 12 21 12 21z\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg></div><div data-l=\"Info\" style=\"width:130px;height:130px;border-radius:65px;display:flex;align-items:center;justify-content:center\"><div style=\"position:relative;width:70px;height:70px;border-radius:35px;background:#fff;color:#000;font:700 46px Georgia,serif;font-style:italic;display:flex;align-items:center;justify-content:center\">i<span style=\"position:absolute;right:-6px;top:-10px;font:700 34px Inter;font-style:normal;color:#fff\">✦</span></div></div><div  style=\"width:130px;height:130px;border-radius:65px;display:flex;align-items:center;justify-content:center\"><svg width=\"54\" height=\"62\" viewBox=\"0 0 20 24\" style=\"\"><path d=\"M2 5h16M7 5V2h6v3M4 5l1 17h10l1-17\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\"/></svg></div></div>"
+  },
+  "settings": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular"
+      },
+      {
+       "l": "Personal Hotspot",
+       "ic": "hotspot",
+       "v": "Off"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility"
+      },
+      {
+       "l": "Action Button",
+       "ic": "actionbutton"
+      },
+      {
+       "l": "Apple Intelligence & Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera"
+      },
+      {
+       "l": "Control Center",
+       "ic": "controlcenter"
+      },
+      {
+       "l": "Display & Brightness",
+       "ic": "display"
+      },
+      {
+       "l": "Home Screen & App Library",
+       "ic": "homescreen"
+      },
+      {
+       "l": "Search",
+       "ic": "search"
+      },
+      {
+       "l": "StandBy",
+       "ic": "standby"
+      },
+      {
+       "l": "Wallpaper",
+       "ic": "wallpaper"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Notifications",
+       "ic": "notifications"
+      },
+      {
+       "l": "Sounds & Haptics",
+       "ic": "sounds"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus"
+      },
+      {
+       "l": "Screen Time",
+       "ic": "screentime"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Face ID & Passcode",
+       "ic": "faceid"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Game Center",
+       "ic": "gamecenter"
+      },
+      {
+       "l": "iCloud",
+       "ic": "icloud"
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "ic": "wallet"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Apps",
+       "ic": "apps"
+      }
+     ]
+    }
+   ],
+   "app": "Settings"
+  },
+  "photoinfo": {
+   "de": [
+    "photo",
+    "Info"
+   ],
+   "nonav": true,
+   "html": "<div style=\"margin-top:-30px;height:900px;overflow:hidden\"><svg width=\"1170\" height=\"900\" viewBox=\"0 0 1170 1560\" preserveAspectRatio=\"xMidYMid slice\" style=\"display:block\">\n<defs><linearGradient id=\"gsky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7DB9EC\"/><stop offset=\"1\" stop-color=\"#D9EEFB\"/></linearGradient>\n<linearGradient id=\"ggr\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#6DB547\"/><stop offset=\"1\" stop-color=\"#3C8A27\"/></linearGradient>\n<linearGradient id=\"gfe\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C99A6B\"/><stop offset=\"1\" stop-color=\"#9C6E44\"/></linearGradient></defs>\n<rect width=\"1170\" height=\"560\" fill=\"url(#gsky)\"/>\n<circle cx=\"150\" cy=\"420\" r=\"150\" fill=\"#3F7A35\"/><circle cx=\"330\" cy=\"380\" r=\"170\" fill=\"#4C8B3E\"/><circle cx=\"620\" cy=\"430\" r=\"140\" fill=\"#3F7A35\"/><circle cx=\"1050\" cy=\"400\" r=\"190\" fill=\"#467F39\"/>\n<rect y=\"520\" width=\"1170\" height=\"400\" fill=\"url(#gfe)\"/>\n<rect x=\"70\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"148\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"226\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"304\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"382\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"460\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"538\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"616\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"694\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"772\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"850\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"928\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1006\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1084\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1162\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/>\n<rect y=\"560\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/><rect y=\"840\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/>\n<rect x=\"800\" y=\"610\" width=\"200\" height=\"112\" rx=\"12\" fill=\"#262626\"/><text x=\"900\" y=\"694\" font-family=\"Inter\" font-weight=\"700\" font-size=\"78\" fill=\"#F4F4F4\" text-anchor=\"middle\">214</text>\n<rect y=\"900\" width=\"1170\" height=\"660\" fill=\"url(#ggr)\"/>\n<path d=\"M0 1050h1170M0 1250h1170M0 1450h1170\" stroke=\"#5AA43A\" stroke-width=\"40\" opacity=\".35\"/>\n<rect x=\"890\" y=\"800\" width=\"320\" height=\"200\" rx=\"40\" fill=\"#B8322A\"/><rect x=\"930\" y=\"760\" width=\"240\" height=\"110\" rx=\"30\" fill=\"#9E2A23\"/><rect x=\"955\" y=\"780\" width=\"200\" height=\"70\" rx=\"14\" fill=\"#BFD6E6\" opacity=\".8\"/>\n<circle cx=\"960\" cy=\"1010\" r=\"44\" fill=\"#1E1E1E\"/><circle cx=\"960\" cy=\"1010\" r=\"18\" fill=\"#777\"/>\n<rect x=\"990\" y=\"920\" width=\"160\" height=\"56\" rx=\"8\" fill=\"#F5F5F0\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"1070\" y=\"960\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#1B3A8A\" text-anchor=\"middle\">7LMR 482</text>\n<ellipse cx=\"230\" cy=\"1035\" rx=\"180\" ry=\"44\" fill=\"#D8C3A0\"/><rect x=\"215\" y=\"1050\" width=\"30\" height=\"150\" fill=\"#A88B62\"/><rect x=\"100\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/><rect x=\"340\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/>\n<g transform=\"rotate(-8 220 1015)\"><rect x=\"160\" y=\"985\" width=\"130\" height=\"78\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><rect x=\"262\" y=\"992\" width=\"20\" height=\"24\" fill=\"#D9534F\"/><path d=\"M176 1028h70M176 1042h86M176 1052h50\" stroke=\"#555\" stroke-width=\"5\"/></g>\n<ellipse cx=\"575\" cy=\"1395\" rx=\"170\" ry=\"34\" fill=\"#2F6E1F\" opacity=\".55\"/>\n<path d=\"M520 1180l-30 200h56l22-160zM610 1180l38 196h56l-46-200z\" fill=\"#E7B48D\"/>\n<path d=\"M490 1370h62v34h-70zM646 1366h62l10 36h-72z\" fill=\"#F2F2F2\"/>\n<rect x=\"500\" y=\"1120\" width=\"160\" height=\"110\" rx=\"20\" fill=\"#2F5DA8\"/>\n<path d=\"M480 980q100-40 200 0l20 170H460z\" fill=\"#2E9E57\"/><text x=\"580\" y=\"1080\" font-family=\"Inter\" font-weight=\"800\" font-size=\"26\" fill=\"#fff\" text-anchor=\"middle\">SPRINGFIELD</text>\n<path d=\"M470 1000l-80 120 30 22 80-100zM690 1000l90 90-24 26-86-76z\" fill=\"#2E9E57\"/><circle cx=\"398\" cy=\"1130\" r=\"24\" fill=\"#E7B48D\"/><circle cx=\"770\" cy=\"1112\" r=\"24\" fill=\"#E7B48D\"/>\n<circle cx=\"580\" cy=\"900\" r=\"74\" fill=\"#E7B48D\"/><path d=\"M506 890q0-80 74-82q76 2 76 82q-30-40-76-40q-44 0-74 40z\" fill=\"#6B4226\"/>\n<circle cx=\"556\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><circle cx=\"606\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><path d=\"M556 935q24 22 50 0\" stroke=\"#8A3B2A\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/>\n<circle cx=\"800\" cy=\"1330\" r=\"60\" fill=\"#F7F7F7\"/><path d=\"M800 1290l22 16-8 26h-28l-8-26z\" fill=\"#222\"/><path d=\"M752 1310l20 10M848 1310l-20 10M770 1376l14-20M830 1376l-14-20\" stroke=\"#222\" stroke-width=\"7\"/>\n</svg></div><div style=\"padding:44px 60px 0\"><div style=\"font:400 48px Inter;color:#8E8E93\">Add a Caption</div><div style=\"display:flex;justify-content:space-between;align-items:center;margin-top:50px\"><div style=\"font:600 46px Inter\">Sunday · November 30, 2025 · 3:42 PM</div><div style=\"font:500 44px Inter;color:#0A84FF\">Adjust</div></div><div style=\"font:400 40px Inter;color:#8E8E93;margin-top:12px\">IMG_4127</div></div><div class=\"grp\" style=\"margin-top:44px;padding:38px 48px 0\"><div style=\"display:flex;justify-content:space-between\"><div style=\"font:600 46px Inter\">Apple iPhone 17</div><div style=\"font:600 32px Inter;color:#8E8E93;border:2px solid #8E8E93;border-radius:12px;padding:4px 14px\">HEIF</div></div><div style=\"font:400 42px Inter;color:#C7C7CC;margin-top:18px\">Main Camera — 26 mm ƒ1.6</div><div style=\"font:400 42px Inter;color:#C7C7CC;margin-top:8px\">24 MP · 4284 × 5712 · 3.1 MB</div><div style=\"display:flex;justify-content:space-around;border-top:2px solid #38383A;margin-top:36px;padding:28px 0;font:400 38px Inter;color:#C7C7CC\"><span>ISO 50</span><span>26 mm</span><span>0 ev</span><span>ƒ1.6</span><span>1/1250 s</span></div></div><div class=\"grp\" data-l=\"Map\" style=\"margin-top:44px\"><div style=\"height:470px\"><svg width=\"100%\" height=\"100%\" viewBox=\"0 0 1074 470\" preserveAspectRatio=\"xMidYMid slice\"><rect width=\"1074\" height=\"470\" fill=\"#2B3A2E\"/>\n<rect x=\"640\" y=\"40\" width=\"300\" height=\"190\" rx=\"20\" fill=\"#355E3B\"/><path d=\"M0 150h1074M0 330h1074M220 0v470M520 0v470M860 0v470\" stroke=\"#5C6670\" stroke-width=\"22\"/>\n<path d=\"M0 150h1074M0 330h1074M220 0v470M520 0v470M860 0v470\" stroke=\"#7D8791\" stroke-width=\"3\" stroke-dasharray=\"14 12\"/>\n<rect x=\"250\" y=\"180\" width=\"70\" height=\"60\" fill=\"#3A403A\"/><rect x=\"340\" y=\"180\" width=\"70\" height=\"60\" fill=\"#3A403A\"/><rect x=\"430\" y=\"180\" width=\"70\" height=\"60\" fill=\"#3A403A\"/><rect x=\"250\" y=\"260\" width=\"70\" height=\"55\" fill=\"#3A403A\"/><rect x=\"340\" y=\"260\" width=\"70\" height=\"55\" fill=\"#4A4F45\"/><rect x=\"430\" y=\"260\" width=\"70\" height=\"55\" fill=\"#3A403A\"/>\n<text x=\"40\" y=\"135\" font-family=\"Inter\" font-size=\"26\" fill=\"#AEB4BA\">Maple St</text><text x=\"560\" y=\"315\" font-family=\"Inter\" font-size=\"26\" fill=\"#AEB4BA\">Elm Ave</text>\n<circle cx=\"375\" cy=\"270\" r=\"54\" fill=\"#fff\"/><circle cx=\"375\" cy=\"270\" r=\"46\" fill=\"#4C8B3E\"/><circle cx=\"375\" cy=\"262\" r=\"16\" fill=\"#E7B48D\"/><path d=\"M350 300q25-26 50 0z\" fill=\"#2E9E57\"/>\n<path d=\"M360 318l15 22 15-22z\" fill=\"#fff\"/></svg></div><div style=\"display:flex;justify-content:space-between;align-items:center;padding:34px 48px\"><div><div style=\"font:600 46px Inter\">Maple Street</div><div style=\"font:400 40px Inter;color:#8E8E93;margin-top:4px\">Springfield</div></div><div style=\"font:500 44px Inter;color:#0A84FF\">Adjust</div></div></div>",
+   "over": "<div style=\"position:absolute;left:0;right:0;top:0;height:300px;background:linear-gradient(#000 60%,rgba(0,0,0,0));z-index:21\"></div><div style=\"position:absolute;left:44px;top:150px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;z-index:22\"><svg width=\"34\" height=\"56\" viewBox=\"0 0 17 28\"><path d=\"M14 2L3 14l11 12\" stroke=\"#fff\" stroke-width=\"3.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div data-l=\"More\" style=\"position:absolute;right:44px;top:150px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;z-index:22\"><svg width=\"70\" height=\"16\" viewBox=\"0 0 70 16\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"#fff\"/><circle cx=\"35\" cy=\"8\" r=\"7\" fill=\"#fff\"/><circle cx=\"62\" cy=\"8\" r=\"7\" fill=\"#fff\"/></svg></div>",
+   "tapa": {
+    "More": {
+     "menu": [
+      "Copy",
+      "Duplicate",
+      "Hide",
+      "Add to Album",
+      "Adjust Date & Time",
+      "Adjust Location",
+      "Use as Wallpaper",
+      "Save to Files"
+     ],
+     "x": 370,
+     "y": 300
+    }
+   }
+  },
+  "deleted": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:190px\"><div style=\"font:700 80px Inter\">Recently Deleted</div><div style=\"font:400 38px Inter;color:#8e8e93\">41 Items · Kept for up to 30 days</div></div><div style=\"position:absolute;left:0;right:0;top:440px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div style=\"aspect-ratio:1;position:relative;background:linear-gradient(135deg,#f7d6e0,#e88aa6)\"><div data-l=\"29 days\" style=\"position:absolute;left:0;right:0;bottom:0;padding:12px;font:600 36px Inter;background:linear-gradient(transparent,rgba(0,0,0,.75))\">29 days</div><div style=\"position:absolute;right:14px;bottom:14px;width:60px;height:60px;border-radius:30px;background:#0A84FF;border:4px solid #fff;font:700 36px Inter;display:flex;align-items:center;justify-content:center\">✓</div></div><div style=\"aspect-ratio:1;position:relative;background:linear-gradient(135deg,#fff1c9,#f0b65a)\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:12px;font:600 36px Inter;background:linear-gradient(transparent,rgba(0,0,0,.75))\">29 days</div><div style=\"position:absolute;right:14px;bottom:14px;width:60px;height:60px;border-radius:30px;background:#0A84FF;border:4px solid #fff;font:700 36px Inter;display:flex;align-items:center;justify-content:center\">✓</div></div><div style=\"aspect-ratio:1;position:relative;background:linear-gradient(135deg,#f9e0c2,#d9803f)\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:12px;font:600 36px Inter;background:linear-gradient(transparent,rgba(0,0,0,.75))\">29 days</div><div style=\"position:absolute;right:14px;bottom:14px;width:60px;height:60px;border-radius:30px;background:#0A84FF;border:4px solid #fff;font:700 36px Inter;display:flex;align-items:center;justify-content:center\">✓</div></div><div style=\"aspect-ratio:1;position:relative;background:linear-gradient(135deg,#e8d2ff,#a37be0)\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:12px;font:600 36px Inter;background:linear-gradient(transparent,rgba(0,0,0,.75))\">29 days</div><div style=\"position:absolute;right:14px;bottom:14px;width:60px;height:60px;border-radius:30px;background:#0A84FF;border:4px solid #fff;font:700 36px Inter;display:flex;align-items:center;justify-content:center\">✓</div></div><div style=\"aspect-ratio:1;position:relative;background:linear-gradient(135deg,#ffe0e0,#e0607a)\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:12px;font:600 36px Inter;background:linear-gradient(transparent,rgba(0,0,0,.75))\">29 days</div><div style=\"position:absolute;right:14px;bottom:14px;width:60px;height:60px;border-radius:30px;background:#0A84FF;border:4px solid #fff;font:700 36px Inter;display:flex;align-items:center;justify-content:center\">✓</div></div><div style=\"aspect-ratio:1;position:relative;background:linear-gradient(135deg,#fdf0d5,#c98d4f)\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:12px;font:600 36px Inter;background:linear-gradient(transparent,rgba(0,0,0,.75))\">29 days</div><div style=\"position:absolute;right:14px;bottom:14px;width:60px;height:60px;border-radius:30px;background:#0A84FF;border:4px solid #fff;font:700 36px Inter;display:flex;align-items:center;justify-content:center\">✓</div></div><div style=\"aspect-ratio:1;position:relative;background:linear-gradient(135deg,#7a5230,#d8a56b)\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:12px;font:600 36px Inter;background:linear-gradient(transparent,rgba(0,0,0,.75))\">24 days</div></div><div style=\"aspect-ratio:1;position:relative;background:linear-gradient(135deg,#2c5f6f,#7fc1c9)\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:12px;font:600 36px Inter;background:linear-gradient(transparent,rgba(0,0,0,.75))\">23 days</div></div><div style=\"aspect-ratio:1;position:relative;background:linear-gradient(135deg,#8c2f39,#e3a6a1)\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:12px;font:600 36px Inter;background:linear-gradient(transparent,rgba(0,0,0,.75))\">22 days</div></div><div style=\"aspect-ratio:1;position:relative;background:linear-gradient(135deg,#4b6b2f,#c4d88a)\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:12px;font:600 36px Inter;background:linear-gradient(transparent,rgba(0,0,0,.75))\">21 days</div></div><div style=\"aspect-ratio:1;position:relative;background:linear-gradient(135deg,#6a3d7a,#d7a6e3)\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:12px;font:600 36px Inter;background:linear-gradient(transparent,rgba(0,0,0,.75))\">20 days</div></div><div style=\"aspect-ratio:1;position:relative;background:linear-gradient(135deg,#2b4f81,#8fb3e8)\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:12px;font:600 36px Inter;background:linear-gradient(transparent,rgba(0,0,0,.75))\">19 days</div></div></div><div style=\"position:absolute;left:50px;right:50px;top:2280px;display:flex;justify-content:space-between;font:600 48px Inter\"><span class=\"glass\" style=\"padding:26px 50px;color:#FF453A\">Delete</span><span style=\"font:500 40px Inter;color:#ccc;padding-top:30px\">6 Photos Selected</span><span data-l=\"Recover\" class=\"glass\" style=\"padding:26px 50px;color:#0A84FF\">Recover</span></div>"
+  },
+  "photo": {
+   "app": "Photos",
+   "nonav": true,
+   "bg": "#000",
+   "over": "<div style=\"position:absolute;left:0;top:486px\"><svg width=\"1170\" height=\"1560\" viewBox=\"0 0 1170 1560\" preserveAspectRatio=\"xMidYMid slice\" style=\"display:block\">\n<defs><linearGradient id=\"fsky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7DB9EC\"/><stop offset=\"1\" stop-color=\"#D9EEFB\"/></linearGradient>\n<linearGradient id=\"fgr\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#6DB547\"/><stop offset=\"1\" stop-color=\"#3C8A27\"/></linearGradient>\n<linearGradient id=\"ffe\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C99A6B\"/><stop offset=\"1\" stop-color=\"#9C6E44\"/></linearGradient></defs>\n<rect width=\"1170\" height=\"560\" fill=\"url(#fsky)\"/>\n<circle cx=\"150\" cy=\"420\" r=\"150\" fill=\"#3F7A35\"/><circle cx=\"330\" cy=\"380\" r=\"170\" fill=\"#4C8B3E\"/><circle cx=\"620\" cy=\"430\" r=\"140\" fill=\"#3F7A35\"/><circle cx=\"1050\" cy=\"400\" r=\"190\" fill=\"#467F39\"/>\n<rect y=\"520\" width=\"1170\" height=\"400\" fill=\"url(#ffe)\"/>\n<rect x=\"70\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"148\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"226\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"304\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"382\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"460\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"538\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"616\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"694\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"772\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"850\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"928\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1006\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1084\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1162\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/>\n<rect y=\"560\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/><rect y=\"840\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/>\n<rect x=\"800\" y=\"610\" width=\"200\" height=\"112\" rx=\"12\" fill=\"#262626\"/><text x=\"900\" y=\"694\" font-family=\"Inter\" font-weight=\"700\" font-size=\"78\" fill=\"#F4F4F4\" text-anchor=\"middle\">214</text>\n<rect y=\"900\" width=\"1170\" height=\"660\" fill=\"url(#fgr)\"/>\n<path d=\"M0 1050h1170M0 1250h1170M0 1450h1170\" stroke=\"#5AA43A\" stroke-width=\"40\" opacity=\".35\"/>\n<rect x=\"890\" y=\"800\" width=\"320\" height=\"200\" rx=\"40\" fill=\"#B8322A\"/><rect x=\"930\" y=\"760\" width=\"240\" height=\"110\" rx=\"30\" fill=\"#9E2A23\"/><rect x=\"955\" y=\"780\" width=\"200\" height=\"70\" rx=\"14\" fill=\"#BFD6E6\" opacity=\".8\"/>\n<circle cx=\"960\" cy=\"1010\" r=\"44\" fill=\"#1E1E1E\"/><circle cx=\"960\" cy=\"1010\" r=\"18\" fill=\"#777\"/>\n<rect x=\"990\" y=\"920\" width=\"160\" height=\"56\" rx=\"8\" fill=\"#F5F5F0\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"1070\" y=\"960\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#1B3A8A\" text-anchor=\"middle\">7LMR 482</text>\n<ellipse cx=\"230\" cy=\"1035\" rx=\"180\" ry=\"44\" fill=\"#D8C3A0\"/><rect x=\"215\" y=\"1050\" width=\"30\" height=\"150\" fill=\"#A88B62\"/><rect x=\"100\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/><rect x=\"340\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/>\n<g transform=\"rotate(-8 220 1015)\"><rect x=\"160\" y=\"985\" width=\"130\" height=\"78\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><rect x=\"262\" y=\"992\" width=\"20\" height=\"24\" fill=\"#D9534F\"/><path d=\"M176 1028h70M176 1042h86M176 1052h50\" stroke=\"#555\" stroke-width=\"5\"/></g>\n<ellipse cx=\"575\" cy=\"1395\" rx=\"170\" ry=\"34\" fill=\"#2F6E1F\" opacity=\".55\"/>\n<path d=\"M520 1180l-30 200h56l22-160zM610 1180l38 196h56l-46-200z\" fill=\"#E7B48D\"/>\n<path d=\"M490 1370h62v34h-70zM646 1366h62l10 36h-72z\" fill=\"#F2F2F2\"/>\n<rect x=\"500\" y=\"1120\" width=\"160\" height=\"110\" rx=\"20\" fill=\"#2F5DA8\"/>\n<path d=\"M480 980q100-40 200 0l20 170H460z\" fill=\"#2E9E57\"/><text x=\"580\" y=\"1080\" font-family=\"Inter\" font-weight=\"800\" font-size=\"26\" fill=\"#fff\" text-anchor=\"middle\">SPRINGFIELD</text>\n<path d=\"M470 1000l-80 120 30 22 80-100zM690 1000l90 90-24 26-86-76z\" fill=\"#2E9E57\"/><circle cx=\"398\" cy=\"1130\" r=\"24\" fill=\"#E7B48D\"/><circle cx=\"770\" cy=\"1112\" r=\"24\" fill=\"#E7B48D\"/>\n<circle cx=\"580\" cy=\"900\" r=\"74\" fill=\"#E7B48D\"/><path d=\"M506 890q0-80 74-82q76 2 76 82q-30-40-76-40q-44 0-74 40z\" fill=\"#6B4226\"/>\n<circle cx=\"556\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><circle cx=\"606\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><path d=\"M556 935q24 22 50 0\" stroke=\"#8A3B2A\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/>\n<circle cx=\"800\" cy=\"1330\" r=\"60\" fill=\"#F7F7F7\"/><path d=\"M800 1290l22 16-8 26h-28l-8-26z\" fill=\"#222\"/><path d=\"M752 1310l20 10M848 1310l-20 10M770 1376l14-20M830 1376l-14-20\" stroke=\"#222\" stroke-width=\"7\"/>\n</svg></div><div style=\"position:absolute;left:44px;top:150px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;z-index:22\"><svg width=\"34\" height=\"56\" viewBox=\"0 0 17 28\"><path d=\"M14 2L3 14l11 12\" stroke=\"#fff\" stroke-width=\"3.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:0;right:0;top:158px;text-align:center;z-index:22\"><div style=\"font:600 50px Inter\">Sunday</div><div style=\"font:400 38px Inter;color:#C7C7CC;margin-top:4px\">November 30, 2025 · 3:42 PM</div></div><div data-l=\"More\" style=\"position:absolute;right:44px;top:150px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;z-index:22\"><svg width=\"70\" height=\"16\" viewBox=\"0 0 70 16\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"#fff\"/><circle cx=\"35\" cy=\"8\" r=\"7\" fill=\"#fff\"/><circle cx=\"62\" cy=\"8\" r=\"7\" fill=\"#fff\"/></svg></div><div data-l=\"Share\" style=\"position:absolute;left:60px;top:2250px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;z-index:22\"><svg width=\"56\" height=\"70\" viewBox=\"0 0 28 35\"><path d=\"M14 2v20M7 9l7-7 7 7\" stroke=\"#fff\" stroke-width=\"2.8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M9 14H5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V16a2 2 0 0 0-2-2h-4\" stroke=\"#fff\" stroke-width=\"2.8\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><div style=\"position:absolute;left:300px;width:570px;top:2250px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:space-around;z-index:22\"><span style=\"display:flex\"><svg width=\"66\" height=\"58\" viewBox=\"0 0 33 29\"><path d=\"M16.5 27S2 18.5 2 9.5A7 7 0 0 1 16.5 6a7 7 0 0 1 14.5 3.5C31 18.5 16.5 27 16.5 27z\" stroke=\"#fff\" stroke-width=\"2.8\" fill=\"none\" stroke-linejoin=\"round\"/></svg></span><span data-l=\"Info\" style=\"display:flex;padding:20px\"><svg width=\"64\" height=\"64\" viewBox=\"0 0 32 32\"><circle cx=\"16\" cy=\"16\" r=\"14\" stroke=\"#fff\" stroke-width=\"2.8\" fill=\"none\"/><circle cx=\"16\" cy=\"9.5\" r=\"2\" fill=\"#fff\"/><path d=\"M16 14v10\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span><span style=\"display:flex\"><svg width=\"64\" height=\"60\" viewBox=\"0 0 32 30\"><path d=\"M3 7h26M3 15h26M3 23h26\" stroke=\"#fff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"7\" r=\"3.6\" fill=\"#333\" stroke=\"#fff\" stroke-width=\"2.6\"/><circle cx=\"10\" cy=\"15\" r=\"3.6\" fill=\"#333\" stroke=\"#fff\" stroke-width=\"2.6\"/><circle cx=\"22\" cy=\"23\" r=\"3.6\" fill=\"#333\" stroke=\"#fff\" stroke-width=\"2.6\"/></svg></span></div><div style=\"position:absolute;right:60px;top:2250px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;z-index:22\"><svg width=\"56\" height=\"64\" viewBox=\"0 0 28 32\"><path d=\"M3 7h22M10 7V3h8v4M6 7l1.6 22h12.8L22 7\" stroke=\"#fff\" stroke-width=\"2.8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div>"
+  },
+  "locservices": {
+   "title": "Location Services",
+   "de": [
+    "privacy",
+    "Location Services"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Location Services",
+       "tog": 1
+      }
+     ],
+     "f": "Location Services uses GPS, Bluetooth, and crowd-sourced Wi-Fi hotspot and cell tower locations to determine your approximate location. <a>About Location Services &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Location Alerts"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Share My Location"
+      }
+     ],
+     "f": "This iPhone is being used for location sharing."
+    },
+    {
+     "rows": [
+      {
+       "l": "App Store",
+       "ic": "appstore",
+       "v": "While Using"
+      },
+      {
+       "l": "Calendar",
+       "ic": "calendar",
+       "v": "While Using"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera",
+       "v": "While Using"
+      },
+      {
+       "l": "Find My",
+       "ic": "findmy",
+       "v": "While Using"
+      },
+      {
+       "l": "Maps",
+       "ic": "maps",
+       "v": "While Using"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "v": "While Using"
+      },
+      {
+       "l": "Photos",
+       "ic": "photos",
+       "v": "While Using"
+      },
+      {
+       "l": "Safari Websites",
+       "ic": "safari",
+       "v": "Ask"
+      },
+      {
+       "l": "Siri",
+       "ic": "siri",
+       "v": "While Using"
+      },
+      {
+       "l": "Weather",
+       "ic": "weather",
+       "v": "Always"
+      },
+      {
+       "l": "System Services",
+       "ic": "settings"
+      }
+     ]
+    }
+   ]
+  },
+  "sharesheet": {
+   "de": [
+    "photo",
+    "Share"
+   ],
+   "nonav": true,
+   "bg": "#000",
+   "cstyle": "padding-top:300px",
+   "html": "<div style=\"background:#1C1C1E;border-radius:70px 70px 0 0;padding:70px 0 40px;min-height:2300px\"><div style=\"display:flex;align-items:center;gap:36px;margin:0 60px\"><div style=\"flex:none;width:150px;height:150px;border-radius:24px;overflow:hidden\"><svg width=\"150\" height=\"150\" viewBox=\"0 0 1170 1560\" preserveAspectRatio=\"xMidYMid slice\" style=\"display:block\">\n<defs><linearGradient id=\"tssky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7DB9EC\"/><stop offset=\"1\" stop-color=\"#D9EEFB\"/></linearGradient>\n<linearGradient id=\"tsgr\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#6DB547\"/><stop offset=\"1\" stop-color=\"#3C8A27\"/></linearGradient>\n<linearGradient id=\"tsfe\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C99A6B\"/><stop offset=\"1\" stop-color=\"#9C6E44\"/></linearGradient></defs>\n<rect width=\"1170\" height=\"560\" fill=\"url(#tssky)\"/>\n<circle cx=\"150\" cy=\"420\" r=\"150\" fill=\"#3F7A35\"/><circle cx=\"330\" cy=\"380\" r=\"170\" fill=\"#4C8B3E\"/><circle cx=\"620\" cy=\"430\" r=\"140\" fill=\"#3F7A35\"/><circle cx=\"1050\" cy=\"400\" r=\"190\" fill=\"#467F39\"/>\n<rect y=\"520\" width=\"1170\" height=\"400\" fill=\"url(#tsfe)\"/>\n<rect x=\"70\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"148\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"226\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"304\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"382\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"460\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"538\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"616\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"694\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"772\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"850\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"928\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1006\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1084\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1162\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/>\n<rect y=\"560\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/><rect y=\"840\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/>\n<rect x=\"800\" y=\"610\" width=\"200\" height=\"112\" rx=\"12\" fill=\"#262626\"/><text x=\"900\" y=\"694\" font-family=\"Inter\" font-weight=\"700\" font-size=\"78\" fill=\"#F4F4F4\" text-anchor=\"middle\">214</text>\n<rect y=\"900\" width=\"1170\" height=\"660\" fill=\"url(#tsgr)\"/>\n<path d=\"M0 1050h1170M0 1250h1170M0 1450h1170\" stroke=\"#5AA43A\" stroke-width=\"40\" opacity=\".35\"/>\n<rect x=\"890\" y=\"800\" width=\"320\" height=\"200\" rx=\"40\" fill=\"#B8322A\"/><rect x=\"930\" y=\"760\" width=\"240\" height=\"110\" rx=\"30\" fill=\"#9E2A23\"/><rect x=\"955\" y=\"780\" width=\"200\" height=\"70\" rx=\"14\" fill=\"#BFD6E6\" opacity=\".8\"/>\n<circle cx=\"960\" cy=\"1010\" r=\"44\" fill=\"#1E1E1E\"/><circle cx=\"960\" cy=\"1010\" r=\"18\" fill=\"#777\"/>\n<rect x=\"990\" y=\"920\" width=\"160\" height=\"56\" rx=\"8\" fill=\"#F5F5F0\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"1070\" y=\"960\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#1B3A8A\" text-anchor=\"middle\">7LMR 482</text>\n<ellipse cx=\"230\" cy=\"1035\" rx=\"180\" ry=\"44\" fill=\"#D8C3A0\"/><rect x=\"215\" y=\"1050\" width=\"30\" height=\"150\" fill=\"#A88B62\"/><rect x=\"100\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/><rect x=\"340\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/>\n<g transform=\"rotate(-8 220 1015)\"><rect x=\"160\" y=\"985\" width=\"130\" height=\"78\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><rect x=\"262\" y=\"992\" width=\"20\" height=\"24\" fill=\"#D9534F\"/><path d=\"M176 1028h70M176 1042h86M176 1052h50\" stroke=\"#555\" stroke-width=\"5\"/></g>\n<ellipse cx=\"575\" cy=\"1395\" rx=\"170\" ry=\"34\" fill=\"#2F6E1F\" opacity=\".55\"/>\n<path d=\"M520 1180l-30 200h56l22-160zM610 1180l38 196h56l-46-200z\" fill=\"#E7B48D\"/>\n<path d=\"M490 1370h62v34h-70zM646 1366h62l10 36h-72z\" fill=\"#F2F2F2\"/>\n<rect x=\"500\" y=\"1120\" width=\"160\" height=\"110\" rx=\"20\" fill=\"#2F5DA8\"/>\n<path d=\"M480 980q100-40 200 0l20 170H460z\" fill=\"#2E9E57\"/><text x=\"580\" y=\"1080\" font-family=\"Inter\" font-weight=\"800\" font-size=\"26\" fill=\"#fff\" text-anchor=\"middle\">SPRINGFIELD</text>\n<path d=\"M470 1000l-80 120 30 22 80-100zM690 1000l90 90-24 26-86-76z\" fill=\"#2E9E57\"/><circle cx=\"398\" cy=\"1130\" r=\"24\" fill=\"#E7B48D\"/><circle cx=\"770\" cy=\"1112\" r=\"24\" fill=\"#E7B48D\"/>\n<circle cx=\"580\" cy=\"900\" r=\"74\" fill=\"#E7B48D\"/><path d=\"M506 890q0-80 74-82q76 2 76 82q-30-40-76-40q-44 0-74 40z\" fill=\"#6B4226\"/>\n<circle cx=\"556\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><circle cx=\"606\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><path d=\"M556 935q24 22 50 0\" stroke=\"#8A3B2A\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/>\n<circle cx=\"800\" cy=\"1330\" r=\"60\" fill=\"#F7F7F7\"/><path d=\"M800 1290l22 16-8 26h-28l-8-26z\" fill=\"#222\"/><path d=\"M752 1310l20 10M848 1310l-20 10M770 1376l14-20M830 1376l-14-20\" stroke=\"#222\" stroke-width=\"7\"/>\n</svg></div><div style=\"flex:1\"><div style=\"font:600 48px Inter\">1 Photo Selected</div><div data-l=\"Options\" data-go=\"shareoptions\" style=\"display:inline-flex;align-items:center;gap:10px;margin-top:10px;padding:10px 30px;border-radius:40px;background:rgba(120,120,128,.24);font:500 40px Inter;color:#fff\">Options<svg width=\"16\" height=\"28\" viewBox=\"0 0 11 18\"><path d=\"M2 2l7 7-7 7\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div></div><div style=\"flex:none;width:100px;height:100px;border-radius:50px;background:rgba(120,120,128,.32);display:flex;align-items:center;justify-content:center\"><svg width=\"36\" height=\"36\" viewBox=\"0 0 18 18\"><path d=\"M3 3l12 12M15 3L3 15\" stroke=\"#C7C7CC\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg></div></div><div style=\"height:2px;background:#38383A;margin:50px 0 46px\"></div><div style=\"display:flex;gap:30px;padding:0 40px;overflow:hidden\"><div style=\"flex:none;width:190px;text-align:center\"><div style=\"width:170px;height:170px;margin:0 auto;border-radius:40px;overflow:hidden\"><img src=\"icones/airdrop.png\" style=\"width:170px;height:170px\"></div><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">AirDrop</div></div><div style=\"flex:none;width:190px;text-align:center\"><div style=\"width:170px;height:170px;margin:0 auto;border-radius:85px;background:linear-gradient(160deg,#c9a27e,#8a6a4f);font:600 64px Inter;display:flex;align-items:center;justify-content:center\">MH</div><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Mary Harper</div></div><div style=\"flex:none;width:190px;text-align:center\"><div style=\"width:170px;height:170px;margin:0 auto;border-radius:85px;background:linear-gradient(160deg,#a3b18a,#588157);font:600 64px Inter;display:flex;align-items:center;justify-content:center\">SC</div><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Sam Cole</div></div><div style=\"flex:none;width:190px;text-align:center\"><div style=\"width:170px;height:170px;margin:0 auto;border-radius:85px;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 64px Inter;display:flex;align-items:center;justify-content:center\">RD</div><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Ruth Davis</div></div><div style=\"flex:none;width:190px;text-align:center\"><div style=\"width:170px;height:170px;margin:0 auto;border-radius:85px;background:linear-gradient(160deg,#e9c46a,#bc6c25);font:600 64px Inter;display:flex;align-items:center;justify-content:center\">JN</div><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Joan Nash</div></div></div><div style=\"height:2px;background:#38383A;margin:46px 0\"></div><div style=\"display:flex;gap:30px;padding:0 40px;overflow:hidden\"><div style=\"flex:none;width:190px;text-align:center\"><img src=\"apps/messages.png\" style=\"width:170px;height:170px;border-radius:40px\"><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Messages</div></div><div style=\"flex:none;width:190px;text-align:center\"><img src=\"apps/mail.png\" style=\"width:170px;height:170px;border-radius:40px\"><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Mail</div></div><div style=\"flex:none;width:190px;text-align:center\"><img src=\"apps/notes.png\" style=\"width:170px;height:170px;border-radius:40px\"><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Notes</div></div><div style=\"flex:none;width:190px;text-align:center\"><img src=\"icones/files.png\" style=\"width:170px;height:170px;border-radius:40px\"><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Files</div></div><div style=\"flex:none;width:190px;text-align:center\"><img src=\"icones/reminders.png\" style=\"width:170px;height:170px;border-radius:40px\"><div style=\"font:400 34px Inter;margin-top:14px;white-space:nowrap\">Reminders</div></div></div><div style=\"height:50px\"></div><div class=\"grp\" style=\"background:#2C2C2E\"><div class=\"row noic nochev\"><div class=\"l \">Copy</div></div><div class=\"row noic nochev\"><div class=\"l \">Add to Shared Album</div></div><div class=\"row noic nochev\"><div class=\"l \">Add to Album</div></div><div class=\"row noic nochev\"><div class=\"l \">Duplicate</div></div><div class=\"row noic nochev\"><div class=\"l \">Hide</div></div><div class=\"row noic nochev\"><div class=\"l \">Slideshow</div></div><div class=\"row noic nochev\"><div class=\"l \">AirPlay</div></div><div class=\"row noic nochev\"><div class=\"l \">Use as Wallpaper</div></div><div class=\"row noic nochev\"><div class=\"l \">Copy iCloud Link</div></div><div class=\"row noic nochev\"><div class=\"l \">Save to Files</div></div><div class=\"row noic nochev\"><div class=\"l \">Print</div></div></div></div>"
+  },
+  "shareoptions": {
+   "title": "Options",
+   "root": true,
+   "de": [
+    "sharesheet",
+    "Options"
+   ],
+   "navR": "Done",
+   "html": "<div style=\"display:flex;align-items:center;gap:36px;margin:0 60px\"><div style=\"flex:none;width:150px;height:150px;border-radius:24px;overflow:hidden\"><svg width=\"150\" height=\"150\" viewBox=\"0 0 1170 1560\" preserveAspectRatio=\"xMidYMid slice\" style=\"display:block\">\n<defs><linearGradient id=\"tvsky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7DB9EC\"/><stop offset=\"1\" stop-color=\"#D9EEFB\"/></linearGradient>\n<linearGradient id=\"tvgr\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#6DB547\"/><stop offset=\"1\" stop-color=\"#3C8A27\"/></linearGradient>\n<linearGradient id=\"tvfe\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C99A6B\"/><stop offset=\"1\" stop-color=\"#9C6E44\"/></linearGradient></defs>\n<rect width=\"1170\" height=\"560\" fill=\"url(#tvsky)\"/>\n<circle cx=\"150\" cy=\"420\" r=\"150\" fill=\"#3F7A35\"/><circle cx=\"330\" cy=\"380\" r=\"170\" fill=\"#4C8B3E\"/><circle cx=\"620\" cy=\"430\" r=\"140\" fill=\"#3F7A35\"/><circle cx=\"1050\" cy=\"400\" r=\"190\" fill=\"#467F39\"/>\n<rect y=\"520\" width=\"1170\" height=\"400\" fill=\"url(#tvfe)\"/>\n<rect x=\"70\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"148\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"226\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"304\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"382\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"460\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"538\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"616\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"694\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"772\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"850\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"928\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1006\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1084\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1162\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/>\n<rect y=\"560\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/><rect y=\"840\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/>\n<rect x=\"800\" y=\"610\" width=\"200\" height=\"112\" rx=\"12\" fill=\"#262626\"/><text x=\"900\" y=\"694\" font-family=\"Inter\" font-weight=\"700\" font-size=\"78\" fill=\"#F4F4F4\" text-anchor=\"middle\">214</text>\n<rect y=\"900\" width=\"1170\" height=\"660\" fill=\"url(#tvgr)\"/>\n<path d=\"M0 1050h1170M0 1250h1170M0 1450h1170\" stroke=\"#5AA43A\" stroke-width=\"40\" opacity=\".35\"/>\n<rect x=\"890\" y=\"800\" width=\"320\" height=\"200\" rx=\"40\" fill=\"#B8322A\"/><rect x=\"930\" y=\"760\" width=\"240\" height=\"110\" rx=\"30\" fill=\"#9E2A23\"/><rect x=\"955\" y=\"780\" width=\"200\" height=\"70\" rx=\"14\" fill=\"#BFD6E6\" opacity=\".8\"/>\n<circle cx=\"960\" cy=\"1010\" r=\"44\" fill=\"#1E1E1E\"/><circle cx=\"960\" cy=\"1010\" r=\"18\" fill=\"#777\"/>\n<rect x=\"990\" y=\"920\" width=\"160\" height=\"56\" rx=\"8\" fill=\"#F5F5F0\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"1070\" y=\"960\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#1B3A8A\" text-anchor=\"middle\">7LMR 482</text>\n<ellipse cx=\"230\" cy=\"1035\" rx=\"180\" ry=\"44\" fill=\"#D8C3A0\"/><rect x=\"215\" y=\"1050\" width=\"30\" height=\"150\" fill=\"#A88B62\"/><rect x=\"100\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/><rect x=\"340\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/>\n<g transform=\"rotate(-8 220 1015)\"><rect x=\"160\" y=\"985\" width=\"130\" height=\"78\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><rect x=\"262\" y=\"992\" width=\"20\" height=\"24\" fill=\"#D9534F\"/><path d=\"M176 1028h70M176 1042h86M176 1052h50\" stroke=\"#555\" stroke-width=\"5\"/></g>\n<ellipse cx=\"575\" cy=\"1395\" rx=\"170\" ry=\"34\" fill=\"#2F6E1F\" opacity=\".55\"/>\n<path d=\"M520 1180l-30 200h56l22-160zM610 1180l38 196h56l-46-200z\" fill=\"#E7B48D\"/>\n<path d=\"M490 1370h62v34h-70zM646 1366h62l10 36h-72z\" fill=\"#F2F2F2\"/>\n<rect x=\"500\" y=\"1120\" width=\"160\" height=\"110\" rx=\"20\" fill=\"#2F5DA8\"/>\n<path d=\"M480 980q100-40 200 0l20 170H460z\" fill=\"#2E9E57\"/><text x=\"580\" y=\"1080\" font-family=\"Inter\" font-weight=\"800\" font-size=\"26\" fill=\"#fff\" text-anchor=\"middle\">SPRINGFIELD</text>\n<path d=\"M470 1000l-80 120 30 22 80-100zM690 1000l90 90-24 26-86-76z\" fill=\"#2E9E57\"/><circle cx=\"398\" cy=\"1130\" r=\"24\" fill=\"#E7B48D\"/><circle cx=\"770\" cy=\"1112\" r=\"24\" fill=\"#E7B48D\"/>\n<circle cx=\"580\" cy=\"900\" r=\"74\" fill=\"#E7B48D\"/><path d=\"M506 890q0-80 74-82q76 2 76 82q-30-40-76-40q-44 0-74 40z\" fill=\"#6B4226\"/>\n<circle cx=\"556\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><circle cx=\"606\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><path d=\"M556 935q24 22 50 0\" stroke=\"#8A3B2A\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/>\n<circle cx=\"800\" cy=\"1330\" r=\"60\" fill=\"#F7F7F7\"/><path d=\"M800 1290l22 16-8 26h-28l-8-26z\" fill=\"#222\"/><path d=\"M752 1310l20 10M848 1310l-20 10M770 1376l14-20M830 1376l-14-20\" stroke=\"#222\" stroke-width=\"7\"/>\n</svg></div><div style=\"flex:1\"><div style=\"font:600 48px Inter\">1 Photo Selected</div><div data-l=\"Location Not Included\" style=\"height:52px;min-width:400px;width:fit-content;font:400 38px Inter;color:#8E8E93;margin-top:6px\"><span data-vk=\"v11-locnote\"></span></div><div data-l=\"Options\" style=\"display:inline-flex;align-items:center;gap:10px;margin-top:10px;padding:10px 30px;border-radius:40px;background:rgba(120,120,128,.24);font:500 40px Inter;color:#fff\">Options<svg width=\"16\" height=\"28\" viewBox=\"0 0 11 18\"><path d=\"M2 2l7 7-7 7\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div></div><div style=\"flex:none;width:100px;height:100px;border-radius:50px;background:rgba(120,120,128,.32);display:flex;align-items:center;justify-content:center\"><svg width=\"36\" height=\"36\" viewBox=\"0 0 18 18\"><path d=\"M3 3l12 12M15 3L3 15\" stroke=\"#C7C7CC\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "h": "Include",
+     "rows": [
+      {
+       "l": "Location",
+       "tog": 1,
+       "vk_off": {
+        "v11-locnote": "Location Not Included"
+       }
+      },
+      {
+       "l": "All Photos Data",
+       "tog": 0
+      }
+     ],
+     "f": "All Photos Data includes the original file with its metadata, edit history, and depth information."
+    },
+    {
+     "h": "Send As",
+     "rows": [
+      {
+       "l": "Automatic",
+       "ck": 1
+      },
+      {
+       "l": "Individual Photos",
+       "ck": 0
+      },
+      {
+       "l": "iCloud Link",
+       "ck": 0
+      }
+     ]
+    }
+   ]
+  },
+  "adjustloc": {
+   "title": "Adjust Location",
+   "navL": "Cancel",
+   "navR": "Done",
+   "html": "<div style=\"margin:0 48px 50px;height:120px;border-radius:60px;background:#1C1C1E;display:flex;align-items:center;padding-left:44px;gap:24px\"><svg width=\"50\" height=\"50\" viewBox=\"0 0 20 20\"><circle cx=\"8.5\" cy=\"8.5\" r=\"6.5\" stroke=\"#8E8E93\" stroke-width=\"2.2\" fill=\"none\"/><path d=\"M13.5 13.5L18 18\" stroke=\"#8E8E93\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg><span style=\"font:400 50px Inter;color:#8E8E93\">Search</span></div><div class=\"grp\"><div class=\"row\" data-l=\"No Location\" style=\"padding-left:150px\"><div style=\"position:absolute;left:52px;top:50%;margin-top:-27px\"><svg width=\"60\" height=\"60\" viewBox=\"0 0 30 30\"><path d=\"M15 2a9 9 0 0 0-9 9c0 7 9 17 9 17s9-10 9-17a9 9 0 0 0-9-9z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.4\"/><circle cx=\"15\" cy=\"11\" r=\"3\" fill=\"#fff\"/><path d=\"M4 4l22 22\" stroke=\"#FF453A\" stroke-width=\"2.6\"/></svg></div><div class=\"l\" style=\"left:150px;\">No Location</div></div></div><div class=\"gap\"></div><div class=\"hd\">Suggestions</div><div class=\"grp\"><div class=\"row sub\" data-l=\"Springfield\" style=\"padding-left:150px\"><div style=\"position:absolute;left:52px;top:50%;margin-top:-27px\"><svg width=\"54\" height=\"54\" viewBox=\"0 0 30 30\" style=\"flex:none\"><path d=\"M15 2a9 9 0 0 0-9 9c0 7 9 17 9 17s9-10 9-17a9 9 0 0 0-9-9z\" fill=\"#8E8E93\"/><circle cx=\"15\" cy=\"11\" r=\"3.4\" fill=\"#1C1C1E\"/></svg></div><div class=\"l\" style=\"left:150px;\">Springfield<small>City</small></div></div><div class=\"row sub\" data-l=\"Maple Street Park\" style=\"padding-left:150px\"><div style=\"position:absolute;left:52px;top:50%;margin-top:-27px\"><svg width=\"54\" height=\"54\" viewBox=\"0 0 30 30\" style=\"flex:none\"><path d=\"M15 2a9 9 0 0 0-9 9c0 7 9 17 9 17s9-10 9-17a9 9 0 0 0-9-9z\" fill=\"#8E8E93\"/><circle cx=\"15\" cy=\"11\" r=\"3.4\" fill=\"#1C1C1E\"/></svg></div><div class=\"l\" style=\"left:150px;\">Maple Street Park<small>Park · Springfield</small></div></div><div class=\"row sub\" data-l=\"Riverside Library\" style=\"padding-left:150px\"><div style=\"position:absolute;left:52px;top:50%;margin-top:-27px\"><svg width=\"54\" height=\"54\" viewBox=\"0 0 30 30\" style=\"flex:none\"><path d=\"M15 2a9 9 0 0 0-9 9c0 7 9 17 9 17s9-10 9-17a9 9 0 0 0-9-9z\" fill=\"#8E8E93\"/><circle cx=\"15\" cy=\"11\" r=\"3.4\" fill=\"#1C1C1E\"/></svg></div><div class=\"l\" style=\"left:150px;\">Riverside Library<small>Library · Springfield</small></div></div><div class=\"row sub\" data-l=\"Springfield Community Church\" style=\"padding-left:150px\"><div style=\"position:absolute;left:52px;top:50%;margin-top:-27px\"><svg width=\"54\" height=\"54\" viewBox=\"0 0 30 30\" style=\"flex:none\"><path d=\"M15 2a9 9 0 0 0-9 9c0 7 9 17 9 17s9-10 9-17a9 9 0 0 0-9-9z\" fill=\"#8E8E93\"/><circle cx=\"15\" cy=\"11\" r=\"3.4\" fill=\"#1C1C1E\"/></svg></div><div class=\"l\" style=\"left:150px;\">Springfield Community Church<small>Church · Springfield</small></div></div></div>"
+  },
+  "home": {
+   "tipo": "home",
+   "apps": [
+    [
+     "mail",
+     "Mail"
+    ],
+    [
+     "calendar",
+     "Calendar"
+    ],
+    [
+     "photos",
+     "Photos"
+    ],
+    [
+     "camera",
+     "Camera"
+    ],
+    [
+     "clock",
+     "Clock"
+    ],
+    [
+     "weather",
+     "Weather"
+    ],
+    [
+     "notes",
+     "Notes"
+    ],
+    [
+     "maps",
+     "Maps"
+    ],
+    [
+     "settings",
+     "Settings"
+    ],
+    [
+     "appstore",
+     "App Store"
+    ],
+    [
+     "magnifier",
+     "Magnifier"
+    ],
+    [
+     "translate",
+     "Translate"
+    ],
+    [
+     "health",
+     "Health"
+    ],
+    [
+     "walletapp",
+     "Wallet"
+    ],
+    [
+     "findmy",
+     "Find My"
+    ],
+    [
+     "passwords",
+     "Passwords"
+    ]
+   ],
+   "dock": [
+    [
+     "phone",
+     "Phone"
+    ],
+    [
+     "safari",
+     "Safari"
+    ],
+    [
+     "messages",
+     "Messages"
+    ],
+    [
+     "music",
+     "Music"
+    ]
+   ]
+  },
+  "photoslib": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:200px\"><div style=\"display:flex;justify-content:space-between;align-items:flex-end;margin:0 50px 30px\"><div><div style=\"font:700 96px Inter\">Photos</div><div style=\"font:400 42px Inter;color:#8E8E93\">2,316 Items</div></div><div class=\"glass\" style=\"height:120px;padding:0 44px;line-height:120px;font:500 46px Inter\">Select</div></div><div style=\"display:grid;grid-template-columns:repeat(4,1fr);gap:4px\"><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#c96f53,#f2b880)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#3f6e8c,#9cc5d8)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#2f5d3a,#8fbf6a)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#b23a48,#f28f7b)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#e0b04a,#f6e3a1)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#5b4a8a,#a99ad6)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#7a5230,#d8a56b)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#2c5f6f,#7fc1c9)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#8c2f39,#e3a6a1)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#4b6b2f,#c4d88a)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#6a3d7a,#d7a6e3)\"></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#2b4f81,#8fb3e8)\"></div></div><div data-l=\"Collections\" style=\"margin:50px 50px 0\"><div style=\"font:700 60px Inter;margin-bottom:24px\">Pinned Collections ›</div><div style=\"display:flex;gap:24px\"><div data-l=\"Favorites\" style=\"flex:1;padding:34px;border-radius:40px;background:#1c1c1e\"><div style=\"font:400 64px Inter\">♥</div><div style=\"font:600 46px Inter;margin-top:14px\">Favorites</div><div style=\"font:400 36px Inter;color:#8e8e93\">148</div></div><div data-l=\"Recently Saved\" style=\"flex:1;padding:34px;border-radius:40px;background:#1c1c1e\"><div style=\"font:400 64px Inter\">⬇</div><div style=\"font:600 46px Inter;margin-top:14px\">Recently Saved</div><div style=\"font:400 36px Inter;color:#8e8e93\">12</div></div></div></div><div style=\"margin:50px 50px 0\"><div style=\"font:700 60px Inter;margin-bottom:24px\">Utilities ›</div><div style=\"display:flex;gap:24px\"><div data-l=\"Duplicates\" style=\"flex:1;padding:34px;border-radius:40px;background:#1c1c1e\"><div style=\"font:400 64px Inter\">⧉</div><div style=\"font:600 46px Inter;margin-top:14px\">Duplicates</div><div style=\"font:400 36px Inter;color:#8e8e93\">37</div></div><div data-l=\"Recently Deleted\" style=\"flex:1;padding:34px;border-radius:40px;background:#1c1c1e\"><div style=\"font:400 64px Inter\">🗑</div><div style=\"font:600 46px Inter;margin-top:14px\">Recently Deleted</div><div style=\"font:400 36px Inter;color:#8e8e93\">41</div></div><div data-l=\"Hidden\" style=\"flex:1;padding:34px;border-radius:40px;background:#1c1c1e\"><div style=\"font:400 64px Inter\">👁</div><div style=\"font:600 46px Inter;margin-top:14px\">Hidden</div><div style=\"font:400 36px Inter;color:#8e8e93\">🔒</div></div></div></div></div><div data-l=\"Search\" style=\"position:absolute;right:60px;top:2290px;width:150px;height:150px;border-radius:75px;background:rgba(90,90,95,.8);display:flex;align-items:center;justify-content:center;font:400 70px Inter\">⌕</div><div style=\"position:absolute;left:60px;top:2290px;height:150px;width:560px;border-radius:75px;background:rgba(90,90,95,.8);display:flex;align-items:center;justify-content:space-around;font:500 40px Inter\"><span style=\"color:#0A84FF\">Library</span><span>Collections</span></div>",
+   "tapa": {
+    "Search": {
+     "go": "photosearch"
+    },
+    "Duplicates": {
+     "go": "dupes"
+    },
+    "Recently Deleted": {
+     "go": "deleted"
+    }
+   }
+  },
+  "photosearch": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:200px;height:120px;border-radius:60px;background:#2c2c2e;display:flex;align-items:center;padding:0 40px;font:400 54px Inter;gap:24px\"><span style=\"color:#8e8e93\">⌕</span>birthday cake<span style=\"display:inline-block;width:5px;height:60px;background:#0A84FF;margin-left:-14px\"></span></div><div data-l=\"Results\" style=\"position:absolute;left:0;right:0;top:380px\"><div style=\"margin:0 50px 24px;font:600 48px Inter\">Photos <span style=\"color:#8e8e93;font-weight:400\">· 23 results</span></div><div style=\"display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#f7d6e0,#e88aa6);position:relative\"><div style=\"position:absolute;left:28%;right:28%;top:42%;height:30%;border-radius:12px;background:#f4a3b6;box-shadow:0 -14px 0 #fff\"></div><div style=\"position:absolute;left:48%;top:22%;width:4%;height:16%;background:#ffd34d;border-radius:4px\"></div></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#fff1c9,#f0b65a);position:relative\"><div style=\"position:absolute;left:28%;right:28%;top:42%;height:30%;border-radius:12px;background:#fbe7a1;box-shadow:0 -14px 0 #fff\"></div><div style=\"position:absolute;left:48%;top:22%;width:4%;height:16%;background:#ffd34d;border-radius:4px\"></div></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#f9e0c2,#d9803f);position:relative\"><div style=\"position:absolute;left:28%;right:28%;top:42%;height:30%;border-radius:12px;background:#d9a27a;box-shadow:0 -14px 0 #fff\"></div><div style=\"position:absolute;left:48%;top:22%;width:4%;height:16%;background:#ffd34d;border-radius:4px\"></div></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#e8d2ff,#a37be0);position:relative\"><div style=\"position:absolute;left:28%;right:28%;top:42%;height:30%;border-radius:12px;background:#f4a3b6;box-shadow:0 -14px 0 #fff\"></div><div style=\"position:absolute;left:48%;top:22%;width:4%;height:16%;background:#ffd34d;border-radius:4px\"></div></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#ffe0e0,#e0607a);position:relative\"><div style=\"position:absolute;left:28%;right:28%;top:42%;height:30%;border-radius:12px;background:#fbe7a1;box-shadow:0 -14px 0 #fff\"></div><div style=\"position:absolute;left:48%;top:22%;width:4%;height:16%;background:#ffd34d;border-radius:4px\"></div></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#fdf0d5,#c98d4f);position:relative\"><div style=\"position:absolute;left:28%;right:28%;top:42%;height:30%;border-radius:12px;background:#d9a27a;box-shadow:0 -14px 0 #fff\"></div><div style=\"position:absolute;left:48%;top:22%;width:4%;height:16%;background:#ffd34d;border-radius:4px\"></div></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#f7d6e0,#e88aa6);position:relative\"><div style=\"position:absolute;left:28%;right:28%;top:42%;height:30%;border-radius:12px;background:#f4a3b6;box-shadow:0 -14px 0 #fff\"></div><div style=\"position:absolute;left:48%;top:22%;width:4%;height:16%;background:#ffd34d;border-radius:4px\"></div></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#fff1c9,#f0b65a);position:relative\"><div style=\"position:absolute;left:28%;right:28%;top:42%;height:30%;border-radius:12px;background:#fbe7a1;box-shadow:0 -14px 0 #fff\"></div><div style=\"position:absolute;left:48%;top:22%;width:4%;height:16%;background:#ffd34d;border-radius:4px\"></div></div><div style=\"aspect-ratio:1;background:linear-gradient(135deg,#f9e0c2,#d9803f);position:relative\"><div style=\"position:absolute;left:28%;right:28%;top:42%;height:30%;border-radius:12px;background:#d9a27a;box-shadow:0 -14px 0 #fff\"></div><div style=\"position:absolute;left:48%;top:22%;width:4%;height:16%;background:#ffd34d;border-radius:4px\"></div></div></div></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:780px;background:#2b2b2e;display:flex;flex-direction:column;gap:22px;padding:30px 12px;box-sizing:border-box\"><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">q</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">w</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">e</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">r</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">t</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">y</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">u</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">i</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">o</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">p</div></div><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">a</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">s</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">d</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">f</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">g</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">h</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">j</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">k</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">l</div></div><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">z</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">x</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">c</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">v</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">b</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">n</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">m</div></div><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:700px;height:130px;border-radius:16px;background:#6b6b6f;font:400 44px Inter;display:flex;align-items:center;justify-content:center\">space</div><div style=\"width:240px;height:130px;border-radius:16px;background:#0A84FF;font:500 44px Inter;display:flex;align-items:center;justify-content:center\">search</div></div></div>"
+  },
+  "photo36": {
+   "app": "Photos",
+   "nonav": true,
+   "bg": "#000",
+   "over": "<div style=\"position:absolute;left:0;top:486px\"><svg width=\"1170\" height=\"1560\" viewBox=\"0 0 1170 1560\" preserveAspectRatio=\"xMidYMid slice\" style=\"display:block\">\n<defs><linearGradient id=\"fsky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7DB9EC\"/><stop offset=\"1\" stop-color=\"#D9EEFB\"/></linearGradient>\n<linearGradient id=\"fgr\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#6DB547\"/><stop offset=\"1\" stop-color=\"#3C8A27\"/></linearGradient>\n<linearGradient id=\"ffe\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#C99A6B\"/><stop offset=\"1\" stop-color=\"#9C6E44\"/></linearGradient></defs>\n<rect width=\"1170\" height=\"560\" fill=\"url(#fsky)\"/>\n<circle cx=\"150\" cy=\"420\" r=\"150\" fill=\"#3F7A35\"/><circle cx=\"330\" cy=\"380\" r=\"170\" fill=\"#4C8B3E\"/><circle cx=\"620\" cy=\"430\" r=\"140\" fill=\"#3F7A35\"/><circle cx=\"1050\" cy=\"400\" r=\"190\" fill=\"#467F39\"/>\n<rect y=\"520\" width=\"1170\" height=\"400\" fill=\"url(#ffe)\"/>\n<rect x=\"70\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"148\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"226\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"304\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"382\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"460\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"538\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"616\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"694\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"772\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"850\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"928\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1006\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1084\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/><rect x=\"1162\" y=\"520\" width=\"4\" height=\"400\" fill=\"#7E5634\" opacity=\".7\"/>\n<rect y=\"560\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/><rect y=\"840\" width=\"1170\" height=\"18\" fill=\"#8A5F3A\" opacity=\".6\"/>\n<rect x=\"800\" y=\"610\" width=\"200\" height=\"112\" rx=\"12\" fill=\"#262626\"/><text x=\"900\" y=\"694\" font-family=\"Inter\" font-weight=\"700\" font-size=\"78\" fill=\"#F4F4F4\" text-anchor=\"middle\">214</text>\n<rect y=\"900\" width=\"1170\" height=\"660\" fill=\"url(#fgr)\"/>\n<path d=\"M0 1050h1170M0 1250h1170M0 1450h1170\" stroke=\"#5AA43A\" stroke-width=\"40\" opacity=\".35\"/>\n<rect x=\"890\" y=\"800\" width=\"320\" height=\"200\" rx=\"40\" fill=\"#B8322A\"/><rect x=\"930\" y=\"760\" width=\"240\" height=\"110\" rx=\"30\" fill=\"#9E2A23\"/><rect x=\"955\" y=\"780\" width=\"200\" height=\"70\" rx=\"14\" fill=\"#BFD6E6\" opacity=\".8\"/>\n<circle cx=\"960\" cy=\"1010\" r=\"44\" fill=\"#1E1E1E\"/><circle cx=\"960\" cy=\"1010\" r=\"18\" fill=\"#777\"/>\n<rect x=\"990\" y=\"920\" width=\"160\" height=\"56\" rx=\"8\" fill=\"#F5F5F0\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"1070\" y=\"960\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#1B3A8A\" text-anchor=\"middle\">7LMR 482</text>\n<ellipse cx=\"230\" cy=\"1035\" rx=\"180\" ry=\"44\" fill=\"#D8C3A0\"/><rect x=\"215\" y=\"1050\" width=\"30\" height=\"150\" fill=\"#A88B62\"/><rect x=\"100\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/><rect x=\"340\" y=\"1060\" width=\"20\" height=\"120\" fill=\"#A88B62\"/>\n<g transform=\"rotate(-8 220 1015)\"><rect x=\"160\" y=\"985\" width=\"130\" height=\"78\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#BDBDBD\" stroke-width=\"2\"/><rect x=\"262\" y=\"992\" width=\"20\" height=\"24\" fill=\"#D9534F\"/><path d=\"M176 1028h70M176 1042h86M176 1052h50\" stroke=\"#555\" stroke-width=\"5\"/></g>\n<ellipse cx=\"575\" cy=\"1395\" rx=\"170\" ry=\"34\" fill=\"#2F6E1F\" opacity=\".55\"/>\n<path d=\"M520 1180l-30 200h56l22-160zM610 1180l38 196h56l-46-200z\" fill=\"#E7B48D\"/>\n<path d=\"M490 1370h62v34h-70zM646 1366h62l10 36h-72z\" fill=\"#F2F2F2\"/>\n<rect x=\"500\" y=\"1120\" width=\"160\" height=\"110\" rx=\"20\" fill=\"#2F5DA8\"/>\n<path d=\"M480 980q100-40 200 0l20 170H460z\" fill=\"#2E9E57\"/><text x=\"580\" y=\"1080\" font-family=\"Inter\" font-weight=\"800\" font-size=\"26\" fill=\"#fff\" text-anchor=\"middle\">SPRINGFIELD</text>\n<path d=\"M470 1000l-80 120 30 22 80-100zM690 1000l90 90-24 26-86-76z\" fill=\"#2E9E57\"/><circle cx=\"398\" cy=\"1130\" r=\"24\" fill=\"#E7B48D\"/><circle cx=\"770\" cy=\"1112\" r=\"24\" fill=\"#E7B48D\"/>\n<circle cx=\"580\" cy=\"900\" r=\"74\" fill=\"#E7B48D\"/><path d=\"M506 890q0-80 74-82q76 2 76 82q-30-40-76-40q-44 0-74 40z\" fill=\"#6B4226\"/>\n<circle cx=\"556\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><circle cx=\"606\" cy=\"905\" r=\"7\" fill=\"#3A2A20\"/><path d=\"M556 935q24 22 50 0\" stroke=\"#8A3B2A\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/>\n<circle cx=\"800\" cy=\"1330\" r=\"60\" fill=\"#F7F7F7\"/><path d=\"M800 1290l22 16-8 26h-28l-8-26z\" fill=\"#222\"/><path d=\"M752 1310l20 10M848 1310l-20 10M770 1376l14-20M830 1376l-14-20\" stroke=\"#222\" stroke-width=\"7\"/>\n</svg></div><div style=\"position:absolute;left:44px;top:150px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;z-index:22\"><svg width=\"34\" height=\"56\" viewBox=\"0 0 17 28\"><path d=\"M14 2L3 14l11 12\" stroke=\"#fff\" stroke-width=\"3.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:0;right:0;top:158px;text-align:center;z-index:22\"><div style=\"font:600 50px Inter\">Sunday</div><div style=\"font:400 38px Inter;color:#C7C7CC;margin-top:4px\">November 30, 2025 · 3:42 PM</div></div><div data-l=\"More\" style=\"position:absolute;right:44px;top:150px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;z-index:22\"><svg width=\"70\" height=\"16\" viewBox=\"0 0 70 16\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"#fff\"/><circle cx=\"35\" cy=\"8\" r=\"7\" fill=\"#fff\"/><circle cx=\"62\" cy=\"8\" r=\"7\" fill=\"#fff\"/></svg></div><div data-l=\"Share\" style=\"position:absolute;left:60px;top:2250px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;z-index:22\"><svg width=\"56\" height=\"70\" viewBox=\"0 0 28 35\"><path d=\"M14 2v20M7 9l7-7 7 7\" stroke=\"#fff\" stroke-width=\"2.8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M9 14H5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V16a2 2 0 0 0-2-2h-4\" stroke=\"#fff\" stroke-width=\"2.8\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><div style=\"position:absolute;left:300px;width:570px;top:2250px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:space-around;z-index:22\"><span style=\"display:flex\"><svg width=\"66\" height=\"58\" viewBox=\"0 0 33 29\"><path d=\"M16.5 27S2 18.5 2 9.5A7 7 0 0 1 16.5 6a7 7 0 0 1 14.5 3.5C31 18.5 16.5 27 16.5 27z\" stroke=\"#fff\" stroke-width=\"2.8\" fill=\"none\" stroke-linejoin=\"round\"/></svg></span><span data-l=\"Info\" style=\"display:flex;padding:20px\"><svg width=\"64\" height=\"64\" viewBox=\"0 0 32 32\"><circle cx=\"16\" cy=\"16\" r=\"14\" stroke=\"#fff\" stroke-width=\"2.8\" fill=\"none\"/><circle cx=\"16\" cy=\"9.5\" r=\"2\" fill=\"#fff\"/><path d=\"M16 14v10\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span><span style=\"display:flex\"><svg width=\"64\" height=\"60\" viewBox=\"0 0 32 30\"><path d=\"M3 7h26M3 15h26M3 23h26\" stroke=\"#fff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"7\" r=\"3.6\" fill=\"#333\" stroke=\"#fff\" stroke-width=\"2.6\"/><circle cx=\"10\" cy=\"15\" r=\"3.6\" fill=\"#333\" stroke=\"#fff\" stroke-width=\"2.6\"/><circle cx=\"22\" cy=\"23\" r=\"3.6\" fill=\"#333\" stroke=\"#fff\" stroke-width=\"2.6\"/></svg></span></div><div style=\"position:absolute;right:60px;top:2250px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;z-index:22\"><svg width=\"56\" height=\"64\" viewBox=\"0 0 28 32\"><path d=\"M3 7h22M10 7V3h8v4M6 7l1.6 22h12.8L22 7\" stroke=\"#fff\" stroke-width=\"2.8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div data-l=\"Favorite\" style=\"position:absolute;left:310px;top:2270px;width:150px;height:150px;border-radius:75px;background:rgba(60,60,64,.85);display:flex;align-items:center;justify-content:center;font:400 72px Inter;color:#fff\">♡</div>",
+   "abre": "show"
+  },
+  "photoedit": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:170px;display:flex;justify-content:space-between;font:500 46px Inter\"><span class=\"glass\" style=\"padding:20px 40px\">Cancel</span><span data-l=\"Revert\" class=\"glass\" style=\"padding:20px 40px;color:#FF453A\">Revert</span><span class=\"glass\" style=\"padding:20px 40px;color:#FFD60A\">Done</span></div><div style=\"position:absolute;left:80px;right:80px;top:420px;height:1240px;border-radius:8px;background:linear-gradient(180deg,#5a4a3a,#2e241a);overflow:hidden\"><div style=\"position:absolute;left:30%;top:40%;width:40%;height:50%;border-radius:200px 200px 40px 40px;background:#7a5c44\"></div><div style=\"position:absolute;left:38%;top:22%;width:24%;height:22%;border-radius:50%;background:#9b7558\"></div></div><div style=\"position:absolute;left:0;right:0;top:1760px;text-align:center;font:600 40px Inter;color:#FFD60A\">AUTO</div><div style=\"position:absolute;left:0;right:0;top:1840px;display:flex;justify-content:center;gap:50px\"><div data-l=\"Auto\" style=\"width:150px;height:150px;border-radius:75px;border:5px solid #FFD60A;display:flex;align-items:center;justify-content:center;font:400 70px Inter\">🪄</div><div style=\"width:150px;height:150px;border-radius:75px;border:4px solid #5c5c5f;display:flex;align-items:center;justify-content:center;font:400 60px Inter;color:#aaa\">☀</div><div style=\"width:150px;height:150px;border-radius:75px;border:4px solid #5c5c5f;display:flex;align-items:center;justify-content:center;font:400 60px Inter;color:#aaa\">◐</div><div style=\"width:150px;height:150px;border-radius:75px;border:4px solid #5c5c5f;display:flex;align-items:center;justify-content:center;font:400 60px Inter;color:#aaa\">◑</div></div><div style=\"position:absolute;left:0;right:0;top:2160px;display:flex;justify-content:center;gap:120px;font:500 40px Inter;color:#aaa\"><span style=\"color:#FFD60A\">Adjust</span><span>Filters</span><span>Crop</span></div>"
+  },
+  "loc-camera": {
+   "title": "Camera",
+   "de": [
+    "locservices",
+    "Camera"
+   ],
+   "groups": [
+    {
+     "h": "Allow Location Access",
+     "rows": [
+      {
+       "l": "Never",
+       "ck": 0
+      },
+      {
+       "l": "Ask Next Time Or When I Share",
+       "ck": 0
+      },
+      {
+       "l": "While Using the App",
+       "ck": 1
+      }
+     ],
+     "f": "App explanation: “Camera uses your location to tag photos and videos with where they were taken.”"
+    },
+    {
+     "rows": [
+      {
+       "l": "Precise Location",
+       "tog": 1
+      }
+     ],
+     "f": "Allows apps to use your specific location. With this setting off, apps can only determine your approximate location."
+    }
+   ]
+  },
+  "photoscoll": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:200px\"><div style=\"font:700 96px Inter;margin-bottom:50px\">Collections</div><div style=\"display:flex;justify-content:space-between;align-items:center;margin-bottom:30px\"><div style=\"font:700 60px Inter\">Shared Albums ›</div><div data-l=\"Add\" style=\"width:110px;height:110px;border-radius:55px;background:#2c2c2e;font:300 80px Inter;display:flex;align-items:center;justify-content:center;color:#0A84FF\">+</div></div><div style=\"display:flex;gap:30px\"><div style=\"flex:1\"><div style=\"aspect-ratio:1;border-radius:30px;background:linear-gradient(135deg,#b23a48,#f28f7b)\"></div><div style=\"font:600 42px Inter;margin-top:14px\">Lake Trip 2026</div><div style=\"font:400 36px Inter;color:#8e8e93\">Tom</div></div><div style=\"flex:1\"><div style=\"aspect-ratio:1;border-radius:30px;background:linear-gradient(135deg,#2f5d3a,#8fbf6a)\"></div><div style=\"font:600 42px Inter;margin-top:14px\">Grandkids</div><div style=\"font:400 36px Inter;color:#8e8e93\">Mary</div></div></div><div style=\"font:700 60px Inter;margin:70px 0 30px\">Albums ›</div><div style=\"display:flex;gap:30px\"><div style=\"flex:1\"><div style=\"aspect-ratio:1;border-radius:30px;background:linear-gradient(135deg,#3f6e8c,#9cc5d8)\"></div><div style=\"font:600 42px Inter;margin-top:14px\">Favorites</div></div><div style=\"flex:1\"><div style=\"aspect-ratio:1;border-radius:30px;background:linear-gradient(135deg,#8c2f39,#e3a6a1)\"></div><div style=\"font:600 42px Inter;margin-top:14px\">Garden</div></div></div></div>",
+   "tapa": {
+    "Add": {
+     "go": "newshared"
+    }
+   }
+  },
+  "newshared": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:140px;bottom:0;border-radius:50px 50px 0 0;background:#111;padding:40px 50px\"><div style=\"display:flex;justify-content:space-between;font:500 46px Inter;margin-bottom:50px\"><span style=\"color:#0A84FF\">Cancel</span><b>New Shared Album</b><span style=\"color:#0A84FF;font-weight:600\">Done</span></div><div style=\"background:#1c1c1e;border-radius:40px;overflow:hidden;margin-bottom:40px\"><div style=\"display:flex;justify-content:space-between;align-items:center;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Shared Album Name</span><span style=\"color:#fff\">Harper Christmas</span></div></div><div style=\"background:#1c1c1e;border-radius:40px;padding:40px;margin-bottom:40px\"><div style=\"font:400 46px Inter;margin-bottom:30px;color:#0A84FF\">Add Photos</div><div style=\"display:flex;gap:16px\"><div style=\"flex:1;aspect-ratio:1;border-radius:16px;background:linear-gradient(135deg,#b23a48,#f28f7b)\"></div><div style=\"flex:1;aspect-ratio:1;border-radius:16px;background:linear-gradient(135deg,#2f5d3a,#8fbf6a)\"></div><div style=\"flex:1;aspect-ratio:1;border-radius:16px;background:linear-gradient(135deg,#e0b04a,#f6e3a1)\"></div><div style=\"flex:1;aspect-ratio:1;border-radius:16px;background:linear-gradient(135deg,#3f6e8c,#9cc5d8)\"></div></div></div><div style=\"background:#1c1c1e;border-radius:40px;overflow:hidden;margin-bottom:20px\"><div data-l=\"Sharing Options\" style=\"display:flex;justify-content:space-between;align-items:center;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Sharing Options</span><span style=\"color:#8e8e93\">People You Choose ›</span></div></div><div style=\"font:400 38px Inter;color:#8e8e93;margin:0 20px 40px\">Only people you invite can see and add to this album.</div><div style=\"background:#1c1c1e;border-radius:40px;overflow:hidden\"><div data-l=\"Make Album Temporary\" style=\"display:flex;justify-content:space-between;align-items:center;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Make Album Temporary</span><span style=\"color:#8e8e93\"><span style=\"display:inline-block;width:186px;height:84px;border-radius:42px;background:#39393D;position:relative\"><i style=\"position:absolute;top:4px;left:4px;width:114px;height:76px;border-radius:38px;background:#fff\"></i></span></span></div></div><div style=\"font:400 38px Inter;color:#8e8e93;margin:20px 20px\">The album will be deleted after 30 days.</div></div>"
+  },
+  "dupes": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:190px\"><div style=\"font:700 90px Inter\">Duplicates</div><div style=\"font:400 40px Inter;color:#8e8e93;margin-bottom:40px\">37 sets · Merging keeps the best quality and all details</div><div style=\"display:flex;align-items:center;gap:16px;margin-bottom:46px\"><div style=\"width:300px;height:300px;background:linear-gradient(135deg,#c96f53,#f2b880)\"></div><div style=\"width:300px;height:300px;background:linear-gradient(135deg,#c96f53,#f2b880)\"></div><div style=\"flex:1;text-align:right\"><div style=\"font:400 36px Inter;color:#8e8e93;margin-bottom:20px\">Jul 4, 2025</div><span data-l=\"Merge\" style=\"display:inline-block;padding:22px 44px;border-radius:40px;background:#1c1c1e;color:#0A84FF;font:600 44px Inter\">Merge</span></div></div><div style=\"display:flex;align-items:center;gap:16px;margin-bottom:46px\"><div style=\"width:300px;height:300px;background:linear-gradient(135deg,#3f6e8c,#9cc5d8)\"></div><div style=\"width:300px;height:300px;background:linear-gradient(135deg,#3f6e8c,#9cc5d8)\"></div><div style=\"flex:1;text-align:right\"><div style=\"font:400 36px Inter;color:#8e8e93;margin-bottom:20px\">Dec 25, 2025</div><span style=\"display:inline-block;padding:22px 44px;border-radius:40px;background:#1c1c1e;color:#0A84FF;font:600 44px Inter\">Merge</span></div></div><div style=\"display:flex;align-items:center;gap:16px;margin-bottom:46px\"><div style=\"width:300px;height:300px;background:linear-gradient(135deg,#2f5d3a,#8fbf6a)\"></div><div style=\"width:300px;height:300px;background:linear-gradient(135deg,#2f5d3a,#8fbf6a)\"></div><div style=\"flex:1;text-align:right\"><div style=\"font:400 36px Inter;color:#8e8e93;margin-bottom:20px\">Mar 9, 2026</div><span style=\"display:inline-block;padding:22px 44px;border-radius:40px;background:#1c1c1e;color:#0A84FF;font:600 44px Inter\">Merge</span></div></div><div style=\"display:flex;align-items:center;gap:16px;margin-bottom:46px\"><div style=\"width:300px;height:300px;background:linear-gradient(135deg,#b23a48,#f28f7b)\"></div><div style=\"width:300px;height:300px;background:linear-gradient(135deg,#b23a48,#f28f7b)\"></div><div style=\"flex:1;text-align:right\"><div style=\"font:400 36px Inter;color:#8e8e93;margin-bottom:20px\">Aug 14, 2026</div><span style=\"display:inline-block;padding:22px 44px;border-radius:40px;background:#1c1c1e;color:#0A84FF;font:600 44px Inter\">Merge</span></div></div></div>"
+  },
+  "photossettings": {
+   "title": "Photos",
+   "de": [
+    "apps",
+    "Photos"
+   ],
+   "groups": [
+    {
+     "h": "Allow Photos to Access",
+     "rows": [
+      {
+       "l": "Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Search",
+       "ic": "search"
+      },
+      {
+       "l": "Cellular Data",
+       "ic": "cellular",
+       "v": "On"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "iCloud Photos",
+       "v": "On"
+      }
+     ]
+    },
+    {
+     "h": "Albums",
+     "rows": [
+      {
+       "l": "Shared Albums",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Use Face ID",
+       "tog": 0
+      }
+     ],
+     "f": "Face ID is required to view the Hidden and Recently Deleted albums."
+    },
+    {
+     "rows": [
+      {
+       "l": "Show Hidden Album",
+       "tog": 1
+      }
+     ],
+     "f": "The Hidden album will appear in Utilities. Hidden photos and videos won’t show in your library."
+    },
+    {
+     "h": "Memories &amp; Featured Content",
+     "rows": [
+      {
+       "l": "Show Featured Content",
+       "tog": 1
+      },
+      {
+       "l": "Show Holiday Events",
+       "tog": 1
+      },
+      {
+       "l": "Reset Suggested Memories",
+       "blue": 1
+      },
+      {
+       "l": "Reset People &amp; Pets Suggestions",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "h": "Transfer to Mac or PC",
+     "rows": [
+      {
+       "l": "Automatic",
+       "ck": 1
+      },
+      {
+       "l": "Keep Originals",
+       "ck": 0
+      }
+     ]
+    }
+   ]
+  },
+  "magnifier": {
+   "title": "",
+   "nonav": true,
+   "app": "Magnifier",
+   "cstyle": "padding:0;height:2532px",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0;height:1900px;overflow:hidden;background:radial-gradient(120% 80% at 50% 40%,#f3ead2,#cdbf98)\"><div style=\"position:absolute;left:-80px;top:380px;width:1400px;transform:rotate(-3deg);color:#1d1d1d\"><div style=\"font:800 150px Inter;letter-spacing:-2px\">TAKE 1 TABLET</div><div style=\"font:700 130px Inter;letter-spacing:-1px;margin-top:20px\">BY MOUTH TWICE</div><div style=\"font:700 130px Inter;letter-spacing:-1px;margin-top:20px\">DAILY WITH FOOD</div><div style=\"height:10px;background:#1d1d1d;margin:60px 0 50px;width:1100px\"></div><div style=\"font:600 96px Inter\">Qty: 60 · Refills: 2</div><div style=\"font:600 96px Inter;margin-top:30px\">Dr. A. Bennett</div></div></div><div style=\"position:absolute;left:0;right:0;top:1900px;bottom:0;background:#0b0b0c\"></div><div style=\"position:absolute;left:120px;right:120px;top:1990px;height:10px;border-radius:5px;background:#48484A\"><div style=\"position:absolute;left:0;top:0;width:62%;height:10px;border-radius:5px;background:#FFD60A\"></div><div style=\"position:absolute;left:62%;top:-30px;width:70px;height:70px;margin-left:-35px;border-radius:35px;background:#fff\"></div></div><div style=\"position:absolute;left:0;right:0;top:2050px;text-align:center;font:600 40px Inter;color:#FFD60A\">6.2×</div><div data-l=\"Flashlight\" style=\"position:absolute;left:130px;top:2160px;width:160px;height:160px;border-radius:80.0px;background:rgba(120,120,128,.4);display:flex;align-items:center;justify-content:center\"><svg width=\"50\" height=\"80\" viewBox=\"0 0 14 24\"><path d=\"M2 1h10v5l-2 3v14H4V9L2 6z\" fill=\"#fff\"/><rect x=\"6\" y=\"11\" width=\"2\" height=\"5\" rx=\"1\" fill=\"#000\"/></svg></div><div  style=\"position:absolute;left:490px;top:2140px;width:190px;height:190px;border-radius:95.0px;background:transparent;border:8px solid #fff;display:flex;align-items:center;justify-content:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:#fff\"></div></div><div  style=\"position:absolute;left:880px;top:2160px;width:160px;height:160px;border-radius:80.0px;background:rgba(120,120,128,.4);display:flex;align-items:center;justify-content:center\"><svg width=\"70\" height=\"70\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"9\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M12 3a9 9 0 0 1 0 18z\" fill=\"#fff\"/></svg></div>",
+   "over": "<div data-l=\"Double Tap\" style=\"position:absolute;left:0;top:3200px;width:10px;height:10px\"></div>"
+  },
+  "privacy": {
+   "title": "Privacy & Security",
+   "de": [
+    "settings",
+    "Privacy & Security"
+   ],
+   "hero": {
+    "ic": "privacy",
+    "t": "Privacy & Security",
+    "d": "Control which apps can access your data, location, camera, and microphone, and manage safety protections. <a>Learn more…</a>"
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Location Services",
+       "ic": "location",
+       "sub": "3 always, 12 while using, & more"
+      },
+      {
+       "l": "Tracking",
+       "ic": "tracking",
+       "v": "4"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Calendars",
+       "ic": "calendars",
+       "sub": "2 full access"
+      },
+      {
+       "l": "Contacts",
+       "ic": "contacts",
+       "sub": "3 full access"
+      },
+      {
+       "l": "Files & Folders",
+       "ic": "files",
+       "sub": "6 apps"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus",
+       "sub": "None"
+      },
+      {
+       "l": "Health",
+       "ic": "health",
+       "sub": "1 app"
+      },
+      {
+       "l": "Home",
+       "ic": "homeapp",
+       "sub": "None"
+      },
+      {
+       "l": "Media & Apple Music",
+       "ic": "media",
+       "sub": "1 app"
+      },
+      {
+       "l": "Passkeys Access for Web Browsers",
+       "ic": "passkeys",
+       "sub": "None"
+      },
+      {
+       "l": "Photos",
+       "ic": "photos",
+       "sub": "4 full access"
+      },
+      {
+       "l": "Reminders",
+       "ic": "reminders",
+       "sub": "None"
+      },
+      {
+       "l": "Wallet",
+       "ic": "walletpriv",
+       "sub": "None"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Accessories",
+       "ic": "accessories",
+       "v": "0"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "5"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera",
+       "v": "9"
+      },
+      {
+       "l": "Critical Messages",
+       "ic": "criticalmsg",
+       "v": "0"
+      },
+      {
+       "l": "Local Network",
+       "ic": "localnet",
+       "v": "5"
+      },
+      {
+       "l": "Microphone",
+       "ic": "microphone",
+       "v": "6"
+      },
+      {
+       "l": "Motion & Fitness",
+       "ic": "motion",
+       "v": "2"
+      },
+      {
+       "l": "Nearby Interactions",
+       "ic": "nearby",
+       "v": "0"
+      },
+      {
+       "l": "Paired Devices",
+       "ic": "paired",
+       "v": "0"
+      },
+      {
+       "l": "Research Sensor & Usage Data",
+       "ic": "research",
+       "v": "0"
+      },
+      {
+       "l": "Speech Recognition",
+       "ic": "speech",
+       "v": "2"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Journaling Suggestions",
+       "ic": "journaling"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Blocked Contacts",
+       "ic": "blocked"
+      },
+      {
+       "l": "Safety Check",
+       "ic": "safetycheck"
+      }
+     ],
+     "f": "Protect your personal safety by staying aware of which people, apps, and devices have access to your information."
+    },
+    {
+     "rows": [
+      {
+       "l": "Sensitive Content Warning",
+       "ic": "sensitive",
+       "v": "Off"
+      }
+     ],
+     "f": "Detect nude photos and videos before they are viewed on your iPhone, and receive guidance to help make a safe choice. Apple does not have access to the photos or videos. <a>Learn more…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Analytics & Improvements",
+       "ic": "analytics"
+      },
+      {
+       "l": "Apple Advertising",
+       "ic": "advertising"
+      }
+     ]
+    },
+    {
+     "h": "Transparency Logs",
+     "rows": [
+      {
+       "l": "App Privacy Report",
+       "ic": "appprivacy",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "h": "Security",
+     "rows": [
+      {
+       "l": "Wired Accessories",
+       "ic": "wired",
+       "sub": "Automatically Allow When Unlocked"
+      },
+      {
+       "l": "Background Security Improvements",
+       "ic": "bgsecurity"
+      },
+      {
+       "l": "Stolen Device Protection",
+       "ic": "sdp",
+       "v": "On"
+      },
+      {
+       "l": "Lockdown Mode",
+       "ic": "lockdown",
+       "v": "Off"
+      }
+     ]
+    }
+   ]
+  },
+  "apps": {
+   "title": "Apps",
+   "de": [
+    "settings",
+    "Apps"
+   ],
+   "idx": true,
+   "search": "Search Apps",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Default Apps",
+       "ic": "L:✓:#8E8E93",
+       "sub": "Manage default apps on iPhone"
+      },
+      {
+       "l": "Hidden Apps",
+       "ic": "L:⊘:#8E8E93",
+       "sub": "1 app"
+      }
+     ]
+    },
+    {
+     "h": "A",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "App Store",
+       "ic": "appstore"
+      }
+     ]
+    },
+    {
+     "h": "B",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Books",
+       "ic": "books"
+      }
+     ]
+    },
+    {
+     "h": "C",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Calendar",
+       "ic": "calendar"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera"
+      },
+      {
+       "l": "Clock",
+       "ic": "clock"
+      },
+      {
+       "l": "Contacts",
+       "ic": "contacts"
+      }
+     ]
+    },
+    {
+     "h": "F",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "FaceTime",
+       "ic": "facetime"
+      },
+      {
+       "l": "Files",
+       "ic": "files"
+      },
+      {
+       "l": "Find My",
+       "ic": "findmy"
+      }
+     ]
+    },
+    {
+     "h": "H",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Health",
+       "ic": "health"
+      }
+     ]
+    },
+    {
+     "h": "M",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Mail",
+       "ic": "mail"
+      },
+      {
+       "l": "Maps",
+       "ic": "maps"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages"
+      },
+      {
+       "l": "Music",
+       "ic": "music"
+      }
+     ]
+    },
+    {
+     "h": "N",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Notes",
+       "ic": "notes"
+      }
+     ]
+    },
+    {
+     "h": "P",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Passwords",
+       "ic": "passwords"
+      },
+      {
+       "l": "Phone",
+       "ic": "phone"
+      },
+      {
+       "l": "Photos",
+       "ic": "photos"
+      }
+     ]
+    },
+    {
+     "h": "R",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Reminders",
+       "ic": "reminders"
+      }
+     ]
+    },
+    {
+     "h": "S",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Safari",
+       "ic": "safari"
+      },
+      {
+       "l": "Shortcuts",
+       "ic": "shortcuts"
+      }
+     ]
+    },
+    {
+     "h": "T",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Translate",
+       "ic": "translate"
+      }
+     ]
+    },
+    {
+     "h": "W",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Wallet",
+       "ic": "walletapp"
+      },
+      {
+       "l": "Weather",
+       "ic": "weather"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "tally": {
+   "titulo": "<style>#card-tally li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-tally li em{font-size:61px;margin-top:6px}#card-tally li span{top:90px}#card-tally .rod{bottom:100px;font-size:50px}</style>How many did you know?",
+   "rod": "Walter Harper Tips",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "1 to 5",
+     "you’re about to have fun"
+    ],
+    [
+     "6 to 11",
+     "better than most"
+    ],
+    [
+     "12 to 16",
+     "you should teach this class"
+    ]
+   ],
+   "sub": "16 lessons, one mark each",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
+  },
+  "who": {
+   "titulo": "<style>#card-who li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px}#card-who li em{font-size:61px;margin-top:6px}#card-who li span{top:90px}#card-who .rod{bottom:100px;font-size:50px}</style>Who gets the map?",
+   "rod": "Check Options before you send",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "The person you text",
+     ""
+    ],
+    [
+     "Anyone they forward it to",
+     ""
+    ],
+    [
+     "A buyer who asked for “more pictures”",
+     ""
+    ]
+   ],
+   "sub": "When you share the original picture",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
+  },
+  "stay": {
+   "titulo": "<style>#card-stay li{font-size:76px;padding:71px 40px 71px 150px;margin-bottom:35px;border-radius:34px}#card-stay li em{font-size:61px;margin-top:6px}#card-stay li span{top:77px}#card-stay .rod{bottom:100px;font-size:50px}</style>Take off the map",
+   "rod": "Your own copy keeps its map",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Open the picture",
+     ""
+    ],
+    [
+     "Tap Share",
+     ""
+    ],
+    [
+     "Tap Options, at the top",
+     ""
+    ],
+    [
+     "Turn off Location",
+     ""
+    ],
+    [
+     "Look for “Location Not Included”",
+     ""
+    ]
+   ],
+   "sub": "Before you share",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
+  },
+  "m-old": {
+   "titulo": "<style>#card-m-old li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-m-old li em{font-size:61px;margin-top:6px}#card-m-old li span{top:90px}#card-m-old .rod{bottom:100px;font-size:50px}</style>Before you post",
+   "rod": "The picture itself can tell your address",
+   "tipo": "lista",
+   "num": false,
+   "itens": [
+    [
+     "House number",
+     "on the mailbox or door"
+    ],
+    [
+     "License plate",
+     "in the driveway"
+    ],
+    [
+     "Papers and pill bottles",
+     "on the table behind you"
+    ]
+   ],
+   "sub": "3 things to look for",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
+  },
+  "lesson1": {
+   "titulo": "<style>#card-lesson1 li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-lesson1 li em{font-size:61px;margin-top:6px}#card-lesson1 li span{top:90px}#card-lesson1 .rod{bottom:100px;font-size:50px}</style>1 · Open it in one second",
+   "rod": "Old pictures stay locked",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Wake the phone",
+     ""
+    ],
+    [
+     "Swipe left",
+     "the camera opens, no passcode"
+    ],
+    [
+     "Or press the camera button",
+     "newest iPhones"
+    ]
+   ],
+   "sub": "From the Lock Screen",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
+  },
+  "lesson2": {
+   "titulo": "<style>#card-lesson2 li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px}#card-lesson2 li em{font-size:61px;margin-top:6px}#card-lesson2 li span{top:90px}#card-lesson2 .rod{bottom:100px;font-size:50px}</style>2 · Hold it like a pro",
+   "rod": "Camera",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Two hands, elbows in",
+     ""
+    ],
+    [
+     "Wipe the lens",
+     ""
+    ],
+    [
+     "Sideways for groups",
+     ""
+    ],
+    [
+     "Light behind you, not behind them",
+     ""
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
+  },
+  "lesson3": {
+   "titulo": "<style>#card-lesson3 li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-lesson3 li em{font-size:61px;margin-top:6px}#card-lesson3 li span{top:90px}#card-lesson3 .rod{bottom:100px;font-size:50px}</style>3 · Sharp and bright",
+   "rod": "Camera",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Tap the face",
+     "it focuses there"
+    ],
+    [
+     "Slide the little sun",
+     "up is brighter"
+    ],
+    [
+     "Hold to lock",
+     "“AE/AF Lock”"
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
+  },
+  "lesson4": {
+   "titulo": "<style>#card-lesson4 li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-lesson4 li em{font-size:61px;margin-top:6px}#card-lesson4 li span{top:90px}#card-lesson4 .rod{bottom:100px;font-size:50px}</style>4 · No more shaking",
+   "rod": "Camera",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Press a volume button",
+     "instead of the screen"
+    ],
+    [
+     "Or use the timer",
+     "3, 5 or 10 seconds"
+    ],
+    [
+     "Red circle?",
+     "that’s video, let go"
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
+  },
+  "lesson5": {
+   "titulo": "<style>#card-lesson5 li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-lesson5 li em{font-size:61px;margin-top:6px}#card-lesson5 li span{top:90px}#card-lesson5 .rod{bottom:100px;font-size:50px}</style>5 · Zoom the right way",
+   "rod": "Camera",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "0.5",
+     "wide, for small rooms"
+    ],
+    [
+     "1",
+     "normal"
+    ],
+    [
+     "2 and up",
+     "brings things closer"
+    ],
+    [
+     "Your feet",
+     "the best zoom of all"
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
+  },
+  "lesson6": {
+   "titulo": "<style>#card-lesson6 li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-lesson6 li em{font-size:61px;margin-top:6px}#card-lesson6 li span{top:90px}#card-lesson6 .rod{bottom:100px;font-size:50px}</style>6 · Portraits and selfies",
+   "rod": "Camera",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Choose Portrait",
+     ""
+    ],
+    [
+     "Stand a few steps back",
+     "until it turns yellow"
+    ],
+    [
+     "Selfie: tap the curved arrows",
+     ""
+    ],
+    [
+     "Hold it above your eyes",
+     ""
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
+  },
+  "lesson7": {
+   "titulo": "<style>#card-lesson7 li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-lesson7 li em{font-size:61px;margin-top:6px}#card-lesson7 li span{top:90px}#card-lesson7 .rod{bottom:100px;font-size:50px}</style>7 · The perfect moment",
+   "rod": "Camera",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Live Photo on",
+     "the round icon"
+    ],
+    [
+     "Somebody blinked? Tap Edit",
+     ""
+    ],
+    [
+     "Pick a better moment",
+     "eyes open"
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
+  },
+  "lesson9": {
+   "titulo": "<style>#card-lesson9 li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px}#card-lesson9 li em{font-size:61px;margin-top:6px}#card-lesson9 li span{top:90px}#card-lesson9 .rod{bottom:100px;font-size:50px}</style>9 · Videos people watch",
+   "rod": "Camera",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Turn the phone sideways first",
+     ""
+    ],
+    [
+     "Hold still, thirty seconds",
+     ""
+    ],
+    [
+     "No zooming in and out",
+     ""
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
+  },
+  "drill": {
+   "titulo": "<style>#card-drill li{font-size:70px;padding:55px 40px 55px 150px;margin-bottom:29px;border-radius:34px}#card-drill li em{font-size:56px;margin-top:6px}#card-drill li span{top:58px}#card-drill .rod{bottom:100px;font-size:50px}</style>One real picture, together",
+   "rod": "Six small moves",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Wipe the lens",
+     ""
+    ],
+    [
+     "Turn toward the window",
+     ""
+    ],
+    [
+     "Tap the face",
+     ""
+    ],
+    [
+     "Slide the sun up a little",
+     ""
+    ],
+    [
+     "Press the volume button",
+     ""
+    ],
+    [
+     "Share, Options, Location off",
+     ""
+    ]
+   ],
+   "sub": "Go slowly",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
+  },
+  "three": {
+   "titulo": "<style>#card-three li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px}#card-three li em{font-size:61px;margin-top:6px}#card-three li span{top:90px}#card-three .rod{bottom:100px;font-size:50px}</style>Pick three for this week",
+   "rod": "The rest will wait for you",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Swipe left for the camera",
+     ""
+    ],
+    [
+     "Tap the face",
+     ""
+    ],
+    [
+     "Options, Location off",
+     ""
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
+  },
+  "summary": {
+   "titulo": "<style>#card-summary li{font-size:48px;padding:24px 40px 24px 150px;margin-bottom:24px;border-radius:34px}#card-summary li em{font-size:39px;margin-top:6px}#card-summary li span{top:40px}#card-summary .rod{bottom:100px;font-size:50px}</style>The whole class on one card",
+   "rod": "Walter Harper Tips",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "The map",
+     "Options, Location off"
+    ],
+    [
+     "Camera",
+     "swipe left, clean lens, light behind you"
+    ],
+    [
+     "Sharp",
+     "tap the face, slide the sun"
+    ],
+    [
+     "Better shots",
+     "lens numbers, Portrait, Grid"
+    ],
+    [
+     "Video",
+     "sideways, hold still"
+    ],
+    [
+     "Finding",
+     "search what’s in the picture"
+    ],
+    [
+     "Fixing",
+     "Edit, Auto, Revert"
+    ],
+    [
+     "Never lose one",
+     "Recently Deleted, iCloud Photos"
+    ]
+   ],
+   "revelar": 0,
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
+  }
+ },
+ "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
+}
