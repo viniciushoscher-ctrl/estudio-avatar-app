@@ -23,7 +23,7 @@
 23: i j18 dir "“Have you *met* her?”" / And@ v / Not@ i j06 lento "“Not *yet*”" / She@ i j18 lento
 24: i j32 lento "The *other side*~of the screen" / In@ i j30 in "There is no *Grace*" / There's@ i j10 in "A *room* full of people" / Frank@ i j12 in "71. Widower.~Bad knee. *Tomato*."
 25: i j11 in / The@ i j10 dir "United Nations:~*forced* to send them" / There@ i j11 dir "A victim on~*both ends*"
-26: i j22 dir / I#2@ i j10 lento "It explains~the *patience*" / They@ c R Grace "<Good morning, Frank!|<Good morning, Frank!|<Good morning, Frank!" / before@ i j09 lento "…and to~*50 other Franks*"
+26: i j22 dir / I#1@ i j10 lento "It explains~the *patience*" / They@ c R Grace "<Good morning, Frank!|<Good morning, Frank!|<Good morning, Frank!" / before@ i j09 lento "…and to~*50 other Franks*"
 27: i j12 in "The *notebook*" / His@ i j20 in "“*Ellen*”" / He#0@ i j21 in "“The *roof*”" / He's@ i j99 lento / It@ i j12 dir "A map of~where he’s *soft*"
 28: i j12 lento / When@ c alvo Grace "<Ellen would’ve wanted you to have this." / When#1@ i j21 dir / If@ i j11 lento / You@ i j05 in "*You* told them"
 29: i j08 lento "<i>DOOR 2</i>*Every single day*" / When@ c L Grace "<Good morning, Frank!|<Did you sleep well?" / If@ i j09 dir "Began with a *mistake*?" / it#1@ i j40 lento "It wasn’t~*a mistake*"
@@ -52,7 +52,7 @@
 53: i j41 lento "A little out~proves *nothing*" / The@ x R "$931.40|Withdraw all" / without@ i j65 lento "*All* of it.~*Today*."
 54: i j88 in "The *test*" / Not@ i j41 in / All@ i j88 dir "*All* of it" / A@ i j51 in "Real: “*Yes, sir*”" / The@ i j35 in "Fake: *excuses*"
 55: x alvo "$20,000.00|+212%" "*DAY 38*" / Frank's@ i j06 dir / Not@ i j44 in "Not *greedy*" / He@ i j44 dir "For *the girls*"
-56: v / They@ i j45 in "“To help with~the *college*”" / I#4@ i j45 dir / It's@ i j05 lento "A *good heart*,~being steered"
+56: v / They@ i j45 in "“To help with~the *college*”" / I#2@ i j45 dir / It's@ i j05 lento "A *good heart*,~being steered"
 57: c alvo Grace "<If the bank asks, say it’s for your house." / That's@ i j08 in "<i>DOOR 6</i>The *lie*" / She's@ i j46 in / And@ c R Grace "<Banks don’t like it when customers do better than they do."
 58: v / Mister@ i j46 dir "“Is everything~*all right*?”" / And@ i j21 lento / He@ i j47 in "He *practiced* it~in the car"
 59: i j48 in / They@ v / So@ i j46 lento "A second question?~*Say thank you*" / She@ i j48 dir "On *your side*"
@@ -62,14 +62,14 @@
 63: i j51 in / to@ i j65 dir "New money to get~*old money*?" / If@ i j52 in / If#1@ i j52 dir "Taxes go~to the *IRS*"
 64: t "A *friend* you never met|A *link*|A *promise*|A *fee* to get out" / On#1@ i j51 dir "You *picked* them" / there's@ i j51 lento / and#1@ i j52 lento / Dull@ i j52 dir "*Dull* is good"
 65: v / Ask@ i j53 in "Ask *about* them" / Your@ i j53 dir "Your *state* office" / Tell@ i j53 lento / If#1@ i j59 lento "*Never* heard of it?"
-66: i j50 dir "The *last step*?" / It@ i j50 lento "*No.*" / The@ i j33 dir "There *never was*~any money" / The#1@ i j54 in / Don't@ i j54 dir "*Close* the book"
+66: i j50 dir "The *last step*?" / It@ i j50 lento "*No.*" / The@ i j33 dir "There *never was*~any money" / moment@ i j54 in / Don't@ i j54 dir "*Close* the book"
 67: i j35 dir "“You’re *lucky*”" / They'll#1@ c alvo Grace "<I’ll lend you half.|<I believe in you, Frank." / She's@ i j26 lento "Money that~*doesn’t exist*"
 68: i j57 dir "He *paid* it" / He@ i j55 in "He borrowed~on the *house*" / And@ x R "$241,870.55||Security deposit: $20,000" "*DAY 58*" / You@ c L Support ">You said the tax was the last one.|<Your account will be frozen in 1 day."
 69: v / All@ i j56 in "A *clock*,~ticking" / Because@ i j65 lento / When@ i j17 dir "Nobody asks about~the *tomato*"
 70: i j32 dir "Still a way *out*" / Listen@ i j08 in / But@ i j65 dir "The next $20,000~is *still yours*" / Every@ i j41 lento / It's@ i k20 lento "It’s *never too late*"
 71: c alvo Grace ">Grace? Are you there?|!Not Delivered" "*DAY 63*" / The@ i j33 lento / And@ i j57 in / He's@ i j20 lento "“She knew about~*my wife*”"
 72: i j59 in "They don’t only take~the *savings*" / They@ i j59 dir "They take~a *friend*" / He@ i j60 lento
-73: i j60 in / He@ v / He#1@ i j58 dir / If@ i j60 dir / It's#1@ i j57 lento "They’d have to~*say it out loud*"
+73: i j60 in / He@ v / He#1@ i j58 dir / If@ i j60 dir / It's@ i j57 lento "They’d have to~*say it out loud*"
 74: i j18 lento "“Something~very *stupid*”" / And@ i j61 in "“Something~very *kind*”" / I@ v / And#1@ i bg6 in "*Subscribe*,~and pass it on"
 75: i j01 lento "Frank’s *made up*" / But@ i j09 in "*Real* reports" / In@ i j34 dir "*$7 billion*~in one year" / Billion@ i j34 in "With a *B*"
 76: i j62 in "The FBI *called*~to warn them" / They'd@ i j63 dir "Nearly *9,000* people" / And@ i j63 in "*3 out of 4*~had no idea" / They@ i j25 lento
@@ -82,7 +82,7 @@
 83: i j67 in "Write them on~a *card*" / You@ i j26 lento / Nobody@ v / That's@ i j68 in "*Pilots* have a list"
 84: i j12 dir "Other *pages*" / Because@ i j01 dir / But@ i j12 in / They#1@ i j30 dir "They pick one~that *fits*"
 85: i j69 in "*Roses*? She loves roses" / If#1@ i j70 lento / or@ i j70 in "He’s a *colonel*" / And@ c alvo Unknown "<Would you pray for me?" / They've@ i j11 lento "They read your page~*first*"
-86: i j70 dir "The *Colonel*" / And@ c L Colonel "<Good morning, my dear.|<How did you sleep?" / Then@ i j71 in / And#2@ i j71 dir "Always a *fee*~for the box"
+86: i j70 dir "The *Colonel*" / And@ c L Colonel "<Good morning, my dear.|<How did you sleep?" / Then@ i j71 in / notice@ i j71 dir "Always a *fee*~for the box"
 87: i j72 in "The *Student*" / She@ c R Lily "<Hi! I’m new in the city.|<Good night, Grandma!" / And#1@ v / It's@ i j72 dir "Nothing to do with~being *greedy*"
 88: i j25 dir "*So much*~in common?" / When@ v / Real@ i j73 in "Real people~*disagree*" / My@ i j73 dir
 89: i j80 in "A little *test*" / Change@ v / If@ c alvo Grace ">You know, I never could stand the ocean." / A@ i j74 in "Friend: “*What?*”" / But@ c R Grace ">You know, I never could stand the ocean.|<Oh, me too!"
@@ -93,7 +93,7 @@
 94: i j77 dir "Still *nothing*" / But@ i j78 in "They’d *call*" / The@ i j77 lento
 95: c alvo Unknown "<Hi, we met at the conference last spring, you told me to text you about the job.|<Easy, part time, from home. $300 a day." / You@ i j79 in / This@ i j34 lento "Straight to *money*"
 96: i j80 in "*Nothing!*" / You're@ i j80 dir / It's@ i j24 lento "Better by~*doing less*"
-97: i j35 in / That's@ i j40 dir "A dangerous~kind of *proud*" / You@ i j09 dir / You#1@ i j80 lento "Just *don’t answer*"
+97: i j35 in / That's@ i j40 dir "A dangerous~kind of *proud*" / You@ i j09 dir / only@ i j80 lento "Just *don’t answer*"
 98: c R Unknown "<Hi Linda! Are we still on for golf Saturday?" / Open@ f L / Under@ f alvo / Tap@ f L "" / It's@ i j75 lento
 99: i j08 lento / Open@ f L / Look@ f alvo
 100: f alvo / Now@ f R "Their *own list*" / They're@ i j81 in / You@ i j81 dir
@@ -110,7 +110,7 @@
 111: x L "$241,870.55|Withdraw all" / Say@ i j89 lento "“Let’s take *all*~of it out today”" / Then@ x alvo "$241,870.55||Withdrawal declined"
 112: i j88 in / Don't@ i j89 in "*Don’t* say~“you see?”" / Let@ x R "$241,870.55||Withdrawal declined" / Then@ v / He'll@ i j61 lento
 113: i j89 dir "“I’m not going~*anywhere*”" / Because@ i j61 dir / he's@ v
-114: v / He's#2@ i j90 in "Phone *face down*" / He's#3@ c R Grace "<Good morning, my dear." / He@ i j47 dir "“How would you~*sell stock*?”"
+114: v / He's#1@ i j90 in "Phone *face down*" / He's#2@ c R Grace "<Good morning, my dear." / He@ i j47 dir "“How would you~*sell stock*?”"
 115: i j85 in "He *misses* things" / The#1@ i j91 in / That's@ v / She'll@ c L Grace "<Your family doesn’t understand us." / that's@ i j92 in "That’s *a fence*"
 116: i j18 in "*Say this*~to him" / Say@ i j88 lento "“You can *tell me*”" / And@ v / It's@ i b14 lento "*One* sentence"
 117: i j57 in "If *you* are Frank…" / First@ i a28 in "*STOP.*" / Not@ i j65 dir "Not *one more*~payment"

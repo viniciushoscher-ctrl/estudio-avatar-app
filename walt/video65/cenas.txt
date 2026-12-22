@@ -4,7 +4,7 @@
 4: i g01 dir "*2 seconds*" / unless@ f C ""
 5: i e05 in "The *old* phone" / codes@ i e34 dir
 6: i e01 dir / The@ i e06 in / They@ i e07 in "Nobody checked~if it was *locked*"
-7: i e34 lento / It's#1@ i e05 dir / may@ f R "" / That's@ i e13 in "*Number 13*"
+7: i e34 lento / It's@ i e05 dir / may@ f R "" / That's@ i e13 in "*Number 13*"
 8: p treze 0 "*13* together" / A@ i e10 in "Keep *thieves* out" / A#1@ i e15 in "Make life *easier*" / Big@ i bg6 dir
 9: i e02 dir "<i>NUMBER 1</i>Update it" / Open@ f L
 10: i e02 in / This@ f alvo / and@ i e30 dir
@@ -182,7 +182,7 @@
 182: f alvo / It@ f L "*Today* or~yesterday" / That@ i e09 in
 183: i b03 in "*2 weeks* ago?" / plug@ i e30 in "*Plug it in*" / and#0@ f alvo / Then@ i e09 dir
 184: t "Settings|Your name|iCloud|*iCloud Backup*"
-185: i h04 in "<i>STEP 2</i>*Clean* the desk" / Recipes@ i d07 in / the#2@ i h04 dir
+185: i h04 in "<i>STEP 2</i>*Clean* the desk" / Recipes@ i d07 in / that@ i h04 dir
 186: f L / There's@ f alvo
 187: f alvo "Press and~*hold*"
 188: f alvo / A@ i h05 in "A *clean* desk"
