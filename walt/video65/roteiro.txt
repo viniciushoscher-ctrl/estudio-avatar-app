@@ -1,25 +1,30 @@
-[w: fala-1425] So there's a brand new iPhone in your hands. Maybe it was under the tree. Maybe the grandkids set it up for you, gave you a hug, and went home.
-[w: fala-1426] It's shiny, it's fast, and it smells like a new car. It feels like the safest phone you've ever owned. And in a couple of weeks, if you set it up right, it will be.
-[sfx: hit @0:25] [virada: paradoxo | o celular novo já sai da caixa desatualizado] [w: fala-1427] But right now, out of the box, it's probably already out of date. New phones can sit in a warehouse for months, and the software inside is as old as the day it was packed.
-[w: fala-1428] So we'll do thirteen things in your first week, together, slowly. A few keep thieves out. A few just make life easier. You don't need to know anything about phones. Just follow my finger.
-[sfx: whoosh @0:53] [virada: pendência escondida | o celular velho continua ligado à sua conta] [w: fala-1785] And stay for number thirteen. If you had an old iPhone, there's one thing almost everybody forgets to do with it, and it's still connected to your account right now.
-[w: fala-1786] After the thirteen, four more parts. Leaked passwords. The setting thieves use first. A ten-minute Sunday routine. And paying with your phone. Chapters are in the description.
+[sfx: hit @0:00] [virada: promessa do título | as 13 primeiras coisas do iPhone novo] [a: root] [p: iPhone 17  first 13 things to do] These are the first thirteen things to do on a new iPhone 17, and most people skip the last one.
+[sfx: whoosh @0:08] [virada: cold open 1 | já sai da caixa desatualizado] [a: abrir swupdate] Right out of the box, it's probably already out of date.
+[sfx: whoosh @0:12] [virada: cold open 2 | um ajuste para o ladrão que sabe a senha] [a: abrir sdp] One switch can stop a thief who already knows your passcode.
+[sfx: whoosh @0:17] [virada: cold open 3 | dois segundos para esconder o celular] [a: abrir cc] Two seconds is all he needs to hide your phone from you, unless you've locked one little menu.
+[sfx: whoosh @0:24] [virada: cold open 4 | o celular velho recebe seus códigos] [a: abrir olddevice] And your old phone may still be getting codes that were meant for you.
+[sfx: riser @0:30] [virada: paradoxo | celular novo não é celular seguro] [a: go home] You'd think a brand new phone is a safe phone. The grandkids set it up, gave you a hug, and went home. They set it up to work. Nobody checked if it was locked.
+[pausa: 0.5] [a: abrir olddevice] And there's one thing almost everybody forgets. It isn't about the new phone at all. It's about the old one, in the drawer, that may still be connected to your account right now. That's number thirteen. Hold on to that.
+[sfx: swell @1:00] [virada: quem fala e o que você ganha | treze coisas na primeira semana] [a: go home] I'm Walt, and we'll do these thirteen together, slowly. A few keep thieves out. A few just make life easier. Big screens, one step at a time, and the chapters are in the description.
 [a: root] [p: #1  Update the software] Number one. Open Settings. That's the gray icon with the gear. Tap General, then Software Update.
 [a: go swupdate] Remember that warehouse? This is where we fix it. If you see an update, tap Update Now, and let it finish while the phone charges.
 [a: hl Automatic Updates] Then tap Automatic Updates, and turn everything on. Now your phone fixes itself at night, while you sleep.
-[sfx: ding @1:40] [virada: conserto em minutos | a Apple fecha brecha urgente sem atualização grande] Inside, you'll see Security Responses and System Files. Make sure that one is on too. It lets Apple patch an urgent security hole in minutes, without waiting for a big update.
+[sfx: ding @1:37] [virada: conserto em minutos | a Apple fecha brecha urgente sem atualização grande] Inside, you'll see Security Responses and System Files. Make sure that one is on too. It lets Apple patch an urgent security hole in minutes, without waiting for a big update.
 [p: Settings › General › Software Update] Settings. General. Software Update. Pause here if you see one.
+[sfx: ding @1:54] [virada: placar | uma de treze, conte comigo] [a: card summary] [a: reveal 1] That's one. Now keep score with me. Thirteen boxes, and I'd like you to check every one of them. At the end, they'll all be on one card you can take a picture of.
 [a: root] [p: #2  Stolen Device Protection] Number two. The most important one. In Settings, tap Face ID and Passcode, and type your passcode.
 [a: go facepass@53] Scroll down to Stolen Device Protection. If it says Off, tap it, and turn it on.
-[sfx: heartbeat @2:10] [virada: cena do ladrão | o ladrão viu sua senha e mesmo assim não consegue] [a: go sdp] Now, if a thief watches you type your passcode and grabs your phone, he still can't change your password or empty your accounts. The phone wants your face.
+[sfx: heartbeat @2:21] [virada: cena do ladrão | o ladrão viu sua senha e mesmo assim não consegue] [a: go sdp] Now, if a thief watches you type your passcode and grabs your phone, he still can't change your password or empty your accounts. The phone wants your face.
 [a: on Stolen Device Protection] There. On. You'll barely notice it at home.
-[sfx: scratch @2:24] [virada: senha fraca | aniversário é a primeira senha que o ladrão tenta] [a: back] [a: hl Change Passcode] And while you're on this screen, a word about your passcode. If it's your birthday, your address, or one two three four five six, change it. Tap Change Passcode.
+[sfx: hit @2:36] [virada: contraintuitivo | com Face ID a senha importa mais, não menos] [a: back] [a: hl Change Passcode] You'd think your passcode doesn't matter anymore, now that the phone knows your face. It's the other way around. When the phone can't see your face, it takes the passcode instead.
+[sfx: scratch @2:48] [virada: senha fraca | aniversário é a primeira senha que o ladrão tenta] [a: hl Change Passcode] So that's the one a thief goes after. If it's your birthday, your address, or one two three four five six, change it. Tap Change Passcode.
 Pick six numbers that mean something only to you. An old phone number, or a date nobody else would guess. A thief tries birthdays first.
 [a: go sdp] Now back to Stolen Device Protection for a second.
 [a: hl Away from Familiar Locations] Away from home, some big changes also make you wait an hour, and use your face twice. A thief doesn't have an hour. At home, at your familiar places, nothing changes.
 [p: Settings › Face ID & Passcode › Stolen Device Protection] Settings. Face ID and Passcode. Stolen Device Protection. On. Pause here.
 [pausa: 5] Take your time.
 [w: fala-1429] If you only do one thing from this video, do number two. I mean it.
+[w: fala-1431] [qr] All thirteen, with a box to check for each one, are in a workbook you print at home. Point your camera at this square.
 [a: root] [p: #3  Bigger text] Number three. In Settings, tap Display and Brightness. Turn on Bold Text.
 [a: go display] [a: on Bold Text] Then tap Text Size, and slide it to the right until reading is easy. Your new phone, your eyes.
 [a: hl Text Size] [p: Settings › Display & Brightness › Text Size] Settings. Display and Brightness. Bold Text, and Text Size. If you need it bigger still, there's Larger Text in Accessibility. I covered that one in another video.
@@ -29,8 +34,6 @@ Pick six numbers that mean something only to you. An old phone number, or a date
 [a: hl Back Up Now] Tap Back Up Now once, today, so you don't wait for tonight. Apple gives you five gigabytes free. If the phone says your iCloud is full, the next size up costs about a dollar a month in the US. For all your photos, that's money well spent.
 [p: Settings › your name › iCloud › iCloud Backup] Settings. Your name. iCloud. iCloud Backup. On.
 [w: fala-1430] Four down. Those four are the foundation. The rest is the furniture.
-[w: fala-1431] [qr] All thirteen, with a box to check for each one, are in a workbook you print at home. Point your camera at this square.
-[w: fala-1432] Take your time with the camera. It's in the description too. Number five.
 [a: root] [p: #5  Find My iPhone] Number five. Tap your name again, then Find My, then Find My iPhone.
 [a: go findmyiphone] Make sure Find My iPhone is on. And turn on Send Last Location. If the battery is about to die somewhere, the phone sends its location first.
 [a: on Send Last Location] Now you can find it from any computer, or from your family's phone.
@@ -239,7 +242,7 @@ Here's a trick. Instead of the whole password, write a hint only you would under
 [a: reveal 3] Hold the top of the phone near the machine, by the wave symbol.
 [a: reveal 4] Another card? Tap the cards at the bottom, and choose.
 [a: reveal 5] Online. Tap Buy with Apple Pay. No typing.
-[w: fala-1791] That's everything for your new iPhone. Thirteen first steps, your passwords, the thief lock, a Sunday routine, and safe paying.
-[w: fala-1792] Every step from today is in my printable workbook, with a box to tick. The link is at the top of the description.
-[w: fala-1793] Tell me below. Which one did the grandkids forget? I read every comment.
+[a: card summary] [a: reveal 13] [w: fala-1791] That's everything for your new iPhone. Thirteen first steps, your passwords, the thief lock, a Sunday routine, and safe paying.
+[a: card guide] [w: fala-1792] Every step from today is in my printable workbook, with a box to tick. The link is at the top of the description.
+[a: card summary] [a: reveal 13] [w: fala-1793] Tell me below. Which one did the grandkids forget? I read every comment.
 [w: fala-1794] [end] Talk soon. I'm Walt. Take good care of yourself.

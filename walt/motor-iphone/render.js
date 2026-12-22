@@ -12,10 +12,14 @@ const fs = require('fs'), path = require('path');
   pg.on('console', m => { if (m.type() === 'warning' || m.type() === 'error') console.log('[palco]', m.text()); });
   await pg.goto('file://' + path.resolve(__dirname, novo ? 'palco.html' : 'palco9.html')); await pg.evaluate(() => document.fonts.ready); await pg.waitForTimeout(1000);
   if (novo) { await pg.evaluate(e => window.iniciar(e), ev); await pg.evaluate(() => window.imagens()); } else await pg.evaluate(e => window.iniciar(e.eventos, e.resumo), ev);
-  const N = Math.round((fim - ini) * fps); const t0 = Date.now();
+  const N = Math.round((fim - ini) * fps); const t0 = Date.now(); const cdp = await pg.context().newCDPSession(pg); let buf, antes = null;
   for (let i = 0; i < N; i++) {
     await pg.evaluate(t => window.render(t), ini + i / fps);
-    const buf = await pg.screenshot({ type: 'jpeg', quality: 93 });
+    // com um cartão na tela o celular fica escondido e nada se mexe: quadro igual ao anterior não precisa de foto nova
+    const sig = novo ? await pg.evaluate(() => { const c = [...document.querySelectorAll('.card')].find(x => x.style.display === 'block');
+      return c && document.getElementById('phone').style.visibility === 'hidden' ? c.outerHTML + document.getElementById('stamp').outerHTML : null; }) : null;
+    if (sig === null || sig !== antes) buf = Buffer.from((await cdp.send('Page.captureScreenshot', { format: 'jpeg', quality: 93, optimizeForSpeed: true })).data, 'base64');
+    antes = sig;
     if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
     if (i % 300 === 0) console.log(`${path.basename(out)}: ${i}/${N} (${((Date.now()-t0)/1000/(i+1)).toFixed(2)} s/quadro)`);
   }

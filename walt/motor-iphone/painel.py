@@ -236,7 +236,7 @@ class Linha:
                 self.ev(ini - 0.2, "card", c="qr"); self.ev(ini + 6.8, "card", c=None)
             if n < com_a[0]:
                 continue
-            if n == com_a[0] and not any(k in ("go", "home", "root", "lockdemo") or (k == "a" and v.split()[0] in ("go", "home", "root", "lockdemo")) for k, v in acoes):
+            if n == com_a[0] and not any(k in ("go", "home", "root", "lockdemo") or (k == "a" and v.split()[0] in ("go", "abrir", "home", "root", "lockdemo")) for k, v in acoes):
                 self.mostra(ini - 0.4, "settings")
             if n > com_a[-1]: continue
             t = a0
@@ -247,6 +247,7 @@ class Linha:
                 if verbo not in ("card", "reveal", "stamp") and self.card:
                     self.ev(ini - 0.2, "card", c=None); self.card = None
                 if verbo == "go": t = self.vai(t, arg, n)
+                elif verbo == "abrir": self.mostra(ini - 0.1, arg); t = ini + 0.2   # corte seco (cold open): abre a tela já pronta
                 elif verbo == "root":
                     if "settings" in self.pilha: self.pop_ate(t, "settings"); self.ev(t + 0.5, "scroll", y=0, d=0.8); t += 1.3
                     else: self.mostra(t, "settings"); t += 0.3
@@ -305,6 +306,10 @@ def main():
     resumo_arq = W / f"video{v}" / "resumo.json"
     resumo = json.loads(resumo_arq.read_text(encoding="utf-8")) if resumo_arq.exists() else []
     cartoes = dict(extra.get("cartoes", {}))
+    # vídeos longos: o cartão 'summary@29' trouxe CSS de '#card-summary'; sem isto ele fica sem estilo e estraga o 'summary'
+    for cid, c in cartoes.items():
+        if "@" in cid and c.get("html"):
+            c["html"] = re.sub(rf"#card-{re.escape(cid.split('@')[0])}(?![\w@-])", f'[id="card-{cid}"]', c["html"])
     if "summary" not in cartoes:
         cartoes["summary"] = dict(tipo="lista", titulo="Let's go over it", revelar=1, itens=[[a, b] for a, b in resumo])
     # ícones que não existem

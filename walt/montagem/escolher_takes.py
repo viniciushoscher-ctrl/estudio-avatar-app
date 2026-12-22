@@ -1,0 +1,46 @@
+#!/usr/bin/env python3
+"""Escolhe a melhor tentativa de cada linha da narração e diz quais refazer.
+Mede cada tentativa DEPOIS do tom -0,7 e do ritmo 0,88 (é assim que vai ao ar; medir a crua dá ~0,2 a menos no ECAPA):
+transcrição (faster-whisper) contra o roteiro, semelhança com a voz aprovada (ECAPA) e tom mediano contra o alvo.
+  BASE=.../producao/video64 python escolher_takes.py 64     guarda BASE/takes/, deixa a melhor em BASE/linhas/, imprime "refazer:"
+Depois: SEMENTE=2 python narrar_cpu.py 64 <linhas> e rode este de novo. Resultado em BASE/confere.json."""
+import difflib, hashlib, json, os, re, shutil, subprocess, sys
+from pathlib import Path
+import librosa, numpy as np, torch
+from faster_whisper import WhisperModel
+from speechbrain.inference.speaker import EncoderClassifier
+W = Path(__file__).resolve().parent.parent; V = sys.argv[1]; BASE = Path(os.environ["BASE"])
+LIN, TK = BASE / "linhas", BASE / "takes"; TK.mkdir(exist_ok=True)
+L = [l for l in (W / f"video{V}/roteiro.txt").read_text(encoding="utf-8").splitlines() if l.strip()]
+NT = int(os.environ.get("NT", "2")); torch.set_num_threads(NT)
+wm = WhisperModel("small.en", device="cpu", compute_type="int8", cpu_threads=NT)
+ec = EncoderClassifier.from_hparams(source="speechbrain/spkrec-ecapa-voxceleb", savedir="/tmp/ecapa", run_opts={"device": "cpu"})
+def emb(y):
+    with torch.no_grad(): v = ec.encode_batch(torch.tensor(y)[None]).squeeze().numpy()
+    return v / np.linalg.norm(v)
+R = emb(librosa.load(os.environ.get("REF", "/mnt/project-files/canal-walt/producao/vozes/walt-aprovada-longa.wav"), sr=16000)[0])
+ALVO = 145.4 * 2 ** (-0.7 / 12)      # tom mediano aprovado, já com o -0,7
+norm = lambda t: re.sub(r"[^a-z0-9 ]", "", t.lower().replace("-", " ")).split()
+AF = f"rubberband=pitch={2 ** (-0.7 / 12)}:tempo=0.88:formant=preserved:pitchq=quality:window=standard"
+arq = BASE / "confere.json"; res = json.loads(arq.read_text()) if arq.exists() else {}
+def mede(f, n):
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(f), "-af", AF, "-ar", "16000", "-ac", "1", "-f", "f32le", "-"], capture_output=True, check=True).stdout
+    y = np.frombuffer(raw, np.float32).copy(); txt = re.sub(r"\[[^\]]*\]", "", L[n - 1]).strip()
+    ouv = " ".join(s.text for s in wm.transcribe(y, beam_size=1, language="en")[0]).strip()
+    f0 = librosa.yin(y, fmin=60, fmax=300, sr=16000, frame_length=1024, hop_length=320); e = librosa.feature.rms(y=y, frame_length=1024, hop_length=320)[0]
+    voz = e > np.percentile(e, 40); hz = float(np.median(f0[voz])); on = np.where(e > 0.1 * e.max())[0]
+    return dict(texto=round(difflib.SequenceMatcher(None, norm(txt), norm(ouv)).ratio(), 3), voz=round(float(emb(y) @ R), 3),
+                tom=round(12 * np.log2(hz / ALVO), 1), buraco=round(float(np.diff(on).max() * 0.02) if len(on) > 1 else 0, 2), palavras=len(norm(txt)), ouvido=ouv)
+def vozmin(m): return 0.72 if m["palavras"] >= 12 else 0.68      # frase curta mede menos
+def ok(m): return m["texto"] >= 0.9 and m["voz"] >= vozmin(m) and abs(m["tom"]) <= 3 and m["buraco"] <= 1.0
+def nota(m): return 20 * (1 - m["texto"]) + 30 * max(0, 0.80 - m["voz"]) + 0.6 * max(0, abs(m["tom"]) - 1) + 4 * max(0, m["buraco"] - 0.7)
+for f in sorted(LIN.glob("fala-*.wav")):
+    n = int(f.stem[5:]); feitos = res.setdefault(str(n), {}); tam = hashlib.md5(f.read_bytes()).hexdigest()
+    if any(m.get("id") == tam for m in feitos.values()): continue
+    k = f"t{len(feitos) + 1}"; shutil.copy2(f, TK / f"fala-{n:03d}-{k}.wav"); feitos[k] = dict(mede(f, n), id=tam)
+    melhor = min(feitos, key=lambda x: nota(feitos[x]))
+    if melhor != k: shutil.copy2(TK / f"fala-{n:03d}-{melhor}.wav", f)
+    arq.write_text(json.dumps(res, ensure_ascii=False, indent=1)); m = feitos[k]
+    print(n, k, "ok" if ok(m) else "RUIM", m["texto"], m["voz"], m["tom"], m["buraco"], flush=True)
+ruins = sorted(int(n) for n, t in res.items() if not ok(min(t.values(), key=nota)))
+print("refazer:", *ruins)

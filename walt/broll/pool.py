@@ -5,9 +5,11 @@ escolhe para cada linha [b:] o clipe cujo nome mais combina com a cena (sem repe
 import json, re, subprocess, sys
 sys.argv, V = sys.argv[:1], sys.argv[1]
 import broll as B
-TEMAS = ["phone", "smartphone", "mobile phone", "texting", "bar", "night city", "street", "cafe", "restaurant", "thief",
-         "old man", "senior", "grandmother", "woman phone", "man phone", "laptop", "credit card", "atm", "bank", "airport",
-         "travel", "car", "police", "family", "home", "kitchen", "shopping", "money", "office", "hands", "worried", "security"]
+import os
+TEMAS = ["phone", "smartphone", "mobile phone", "texting", "bar", "night city", "street", "cafe", "old man", "grandmother",
+         "laptop", "credit card", "airport", "police", "family", "kitchen", "money"]
+MAXV = int(os.environ.get("MAXV", "40"))   # no máximo tantos clipes conferidos; depois reusa (longe da última vez)
+VER = {}   # cid -> pagina dos já conferidos como videoFree
 R = B.W / f"video{V}"; L = [l for l in (R / "roteiro.txt").read_text().splitlines() if l.strip()]
 pool = {}
 for t in TEMAS:
@@ -25,9 +27,15 @@ for n, l in enumerate(L, 1):
     nota = sorted(((len(alvo & pal(nome)) + 0.5 * len(pal(" ".join(tags)) & pal(nome)), cid) for cid, nome in pool.items()
                   if cid not in usados), reverse=True)
     esc = []
-    for s, cid in nota[:6]:
-        lic, pag = B.licenca(cid, pool[cid])
-        if lic == "videoFree": esc.append(dict(id=cid, nome=pool[cid], pagina=pag)); usados.add(cid); break
+    if len(VER) < MAXV:
+        for s, cid in nota[:6]:
+            lic, pag = B.licenca(cid, pool[cid])
+            if lic == "videoFree":
+                esc.append(dict(id=cid, nome=pool[cid], pagina=pag)); usados.add(cid); VER[cid] = (pag, len(cenas)); break
+    if not esc and VER:   # reusa um conferido que não apareceu nas últimas 12 cenas
+        ok = [(len(alvo & pal(pool[c])), c) for c, (pg, k) in VER.items() if len(cenas) - k > 12]
+        if ok:
+            c = max(ok)[1]; esc.append(dict(id=c, nome=pool[c], pagina=VER[c][0])); VER[c] = (VER[c][0], len(cenas))
     cenas.append(dict(linha=n, desc=desc, tags=tags, clipes=esc))
     print(n, desc[:50], "->", esc[0]["nome"] if esc else "FALTA", flush=True)
     (R / "broll.json").write_text(json.dumps(cenas, ensure_ascii=False, indent=1))

@@ -17,15 +17,16 @@ Passos (cada um pula o que já existe, para retomar se a máquina parar):
 """
 import json, os, re, subprocess, sys
 from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor
 import numpy as np, soundfile as sf
 
 W = Path(__file__).resolve().parent.parent
 V, ETAPA = sys.argv[1], sys.argv[2]
 PJ = Path(os.environ.get("PROJ", "/mnt/project-files/canal-walt"))
-LINHAS = Path(os.environ.get("LINHAS", PJ / f"narracao/v{V}/linhas"))
+LINHAS = Path(os.environ.get("LINHAS", Path(os.environ.get("BASE", PJ / f"narracao/v{V}")) / "linhas"))
 CLIPES = PJ / "walt-clipes-videos-4-a-8"; SFX = PJ / "sfx"
 TMP = Path(os.environ.get("TMP_MONT", f"/home/user/mont{V}")); TMP.mkdir(parents=True, exist_ok=True)
-OUT = PJ / f"narracao/v{V}"
+OUT = Path(os.environ.get("BASE", PJ / f"narracao/v{V}"))
 SR, FPS, GAP = 48000, 30, 0.45
 R = W / f"video{V}"
 L = [l for l in (R / "roteiro.txt").read_text(encoding="utf-8").splitlines() if l.strip()]
@@ -132,7 +133,6 @@ def video():
     trechos = json.loads((TMP / "painel.json").read_text()) if (TMP / "painel.json").exists() else []
     broll = {c["linha"]: c for c in json.loads((R / "broll.json").read_text())}
     extra = {int(k): v for k, v in PLANO.get("cenas_extra", {}).items()}
-    fundo = PLANO.get("fundo_painel", "#2a0d0d")
     seg_dir = TMP / "seg"; seg_dir.mkdir(exist_ok=True); lista = []
     ENC = ["-c:v", "libx264", "-preset", os.environ.get("PRESET", "veryfast"), "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(FPS), "-an"]
     FULL = "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1"
@@ -170,8 +170,10 @@ def video():
         else:   # painel 1920x2160 no meio, fundo da cor do vídeo
             k = next(j for j, (a, b) in enumerate(trechos) if a - 0.01 <= p["ini"] <= b)
             off = p["ini"] - (trechos[k][0] - 0.2)
-            ff("-f", "lavfi", "-i", f"color=c={fundo}:s=3840x2160:r={FPS}", "-ss", f"{off:.3f}", "-i", str(TMP / f"painel-{k:02d}.mp4"),
-               "-filter_complex", "[0][1]overlay=(W-w)/2:0:shortest=1", "-t", f"{d:.3f}", *ENC, str(s))
+            # laterais = continuação da borda do próprio painel (sem emenda de cor entre o fundo e o painel)
+            lados = ("[0]split=3[a][b][c];[b]crop=8:2160:0:0,boxblur=2:1:cr=0:ar=0,scale=960:2160:flags=neighbor[l];"
+                     "[c]crop=8:2160:1912:0,boxblur=2:1:cr=0:ar=0,scale=960:2160:flags=neighbor[r];[l][a][r]hstack=3,setsar=1")
+            ff("-ss", f"{off:.3f}", "-i", str(TMP / f"painel-{k:02d}.mp4"), "-filter_complex", lados, "-t", f"{d:.3f}", *ENC, str(s))
     (TMP / "lista.txt").write_text("".join(f"file '{x}'\n" for x in lista))
     final = OUT / f"walt-v{V}-4k.mp4"
     ff("-f", "concat", "-safe", "0", "-i", str(TMP / "lista.txt"), "-i", str(OUT / f"trilha-v{V}.wav"),
