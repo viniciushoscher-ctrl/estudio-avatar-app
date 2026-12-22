@@ -187,7 +187,7 @@ def video():
                 folga = max(0.0, dur_cache(x) - nq / FPS - 0.1); ini = folga * [0, 0.6, 0.3, 0.9][rep % 4]
                 ins += ["-stream_loop", "-1", "-ss", f"{ini:.3f}", "-t", f"{nq / FPS + 0.2:.3f}", "-i", x]
                 esc = ["3840:2160", "4416:2484"][rep % 2]
-                partes.append(f"[{j}:v]fps={FPS},scale={esc}:force_original_aspect_ratio=increase:flags=bicubic,crop=3840:2160,setsar=1,eq=saturation=0.92,"
+                partes.append(f"[{j}:v]fps={FPS},scale={esc}:force_original_aspect_ratio=increase:flags=bicubic,crop=3840:2160,setsar=1,eq=saturation=0.95:gamma=1.12,"
                               f"format=yuv420p,trim=end_frame={nq},setpts=N/{FPS}/TB[p{j}]")
             vf = ";".join(partes) + ";" + "".join(f"[p{j}]" for j in range(nt)) + f"concat=n={nt}:v=1:a=0"
             if titulo:
