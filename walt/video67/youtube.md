@@ -11,7 +11,7 @@ Your iPhone Is Tracking You And Listening - TURN THIS OFF (Seniors Edition)
 ## Descrição
 Turn off the iPhone settings that track you and listen, ask your iPhone who can see where you are right now, stop the bedtime charging mistake that ages your battery, and take a tour of the Photos app. For iPhone users 65 and over.
 
-📘 The Phone Security Guide, my printable workbook (big letters, a box to check for every step):
+📘 The Phone Security Guide, my printable workbook (45 methods for your phone, big letters, boxes to tick):
 https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ⏱️ Chapters

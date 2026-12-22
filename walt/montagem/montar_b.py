@@ -52,6 +52,17 @@ def voz(n):
 def clipe(c):
     v, f = c.split("/"); return CLIPES / v / f"{f}-4k.mp4"
 
+def wav_walt(c):
+    w = TMP / "walt" / (c.replace("/", "-") + ".wav"); w.parent.mkdir(exist_ok=True)
+    if not w.exists(): ff("-i", str(clipe(c)), "-vn", "-ac", "1", "-ar", str(SR), str(w))
+    return w
+
+def inicio_fala(c):
+    """segundos parados no começo do clipe (LongCat nasce parado ~0,6 s): entra 0,08 s antes da 1ª palavra"""
+    a, _ = sf.read(wav_walt(c), dtype="float32"); e = np.abs(a)
+    j = int(np.argmax(e > max(0.02, e.max() * 0.08)))
+    return max(0.0, round(j / SR - 0.08, 3))
+
 def audio():
     antes = {int(k): v for k, v in PLANO.get("antes", {}).items()}      # linha -> [clipes] tocados antes dela
     lugar = {int(k): v for k, v in PLANO.get("no_lugar", {}).items()}   # linha -> [clipes] que substituem a linha
@@ -63,7 +74,8 @@ def audio():
         ini_linha = t
         s = re.search(r"\[sfx:\s*([\w-]+)", l); efeito = s.group(1) if s else None
         for c in antes.get(n, []) + lugar.get(n, []):
-            d = dur(clipe(c)); tl.append(dict(tipo="walt", clipe=c, ini=round(t, 3), dur=round(d, 3), linha=n)); t += d + 0.25
+            o = inicio_fala(c); d = dur(clipe(c)) - o
+            tl.append(dict(tipo="walt", clipe=c, ini=round(t, 3), dur=round(d, 3), linha=n, off=o)); t += d + 0.25
         if n in lugar:
             next(p for p in tl if p["linha"] == n and p["ini"] >= round(ini_linha, 3))["sfx"] = efeito
             frases.append(dict(n=n, ini=round(ini_linha, 3), fim=round(t, 3))); continue
@@ -83,9 +95,7 @@ def audio():
         if p["tipo"] == "linha":
             a, _ = sf.read(voz(p["linha"]), dtype="float32"); por(a, p["ini"], alvo / rms(a))
         else:
-            w = TMP / "walt" / (p["clipe"].replace("/", "-") + ".wav"); w.parent.mkdir(exist_ok=True)
-            if not w.exists(): ff("-i", str(clipe(p["clipe"])), "-vn", "-ac", "1", "-ar", str(SR), str(w))
-            a, _ = sf.read(w, dtype="float32"); por(a, p["ini"], alvo / rms(a))
+            a, _ = sf.read(wav_walt(p["clipe"]), dtype="float32"); a = a[int(p.get("off", 0) * SR):]; por(a, p["ini"], alvo / rms(a))
         if p.get("sfx"):
             e, sr = sf.read(SFX / f"{p['sfx']}.wav", dtype="float32")
             if e.ndim > 1: e = e.mean(1)
@@ -169,15 +179,28 @@ def video():
                 ff("-loop", "1", "-t", f"{d:.3f}", "-i", str(PJ / "qr-card-4k.png"), "-vf", "setsar=1", *ENC, "-frames:v", str(nf), str(s)); continue
             zoom = sum(q["tipo"] == "walt" for q in tl[: i + 1]) % 2
             vf = FULL if not zoom else "scale=4300:-2:flags=lanczos,crop=3840:2160:(iw-3840)/2:(ih-2160)/3,setsar=1"
-            ff("-i", str(clipe(p["clipe"])), "-vf", vf + ",tpad=stop_mode=clone:stop_duration=8", *ENC, "-frames:v", str(nf), str(s)); continue
+            ff("-ss", f"{p.get('off', 0):.3f}", "-i", str(clipe(p["clipe"])), "-vf", vf + ",tpad=stop_mode=clone:stop_duration=8", *ENC, "-frames:v", str(nf), str(s)); continue
         n = p["linha"]; l = L[n - 1]; tipo = visual_de(n, pl)
         m = re.search(r"\[p:\s*(PART[^\]]*)\]", l)
         if m: titulo = re.sub(r"\s{2,}", " · ", m.group(1).strip())
         if tipo in ("broll", "extra"):
             cand = (broll.get(n, {}).get("clipes", []) if tipo == "broll" else []) + [dict(arquivo=a) for a in extra.get(n, [])]
             cand = [c for c in cand if c.get("arquivo") and (R / c["arquivo"]).exists()]
-            if not cand:   # sem cena: repete a cena anterior mais usada ainda não esgotada
-                cand = [dict(arquivo=a) for a in sorted(usados, key=usados.get)][:1]
+            if not cand:   # sem cena: cartão com a frase principal da linha, letra grande (público 65+)
+                frase = re.split(r"(?<=[.?!])\s", re.sub(r"\[[^\]]*\]", "", l).strip())[0]
+                linhas_txt, cur = [], ""
+                for w in frase.split():
+                    if len(cur) + len(w) > 26: linhas_txt.append(cur.strip()); cur = ""
+                    cur += w + " "
+                linhas_txt.append(cur.strip())
+                tf = seg_dir / f"{i:04d}-cartao.txt"; tf.write_text("\n".join(linhas_txt[:5]), encoding="utf-8")
+                vf = f"drawtext=fontfile={FONTE}:textfile={tf}:fontcolor=white:fontsize=150:line_spacing=40:x=(w-text_w)/2:y=(h-text_h)/2"
+                if titulo:
+                    tt = seg_dir / f"{i:04d}.txt"; tt.write_text(titulo.upper(), encoding="utf-8")
+                    vf += (f",drawbox=x=0:y=1720:w=iw:h=280:color=black@0.6:t=fill:enable='lt(t,4)',"
+                           f"drawtext=fontfile={FONTE}:textfile={tt}:fontcolor=white:fontsize=110:x=160:y=1800:enable='lt(t,4)'")
+                ff("-f", "lavfi", "-i", f"color=c={fundo}:s=3840x2160:r={FPS}", "-vf", vf, *ENC, "-frames:v", str(nf), str(s))
+                continue
             src = [str(R / c["arquivo"]) for c in cand[:4]]
             for x in src: usados[os.path.relpath(x, R)] = usados.get(os.path.relpath(x, R), 0) + 1
             ins, k = [], len(src)      # várias cenas na mesma linha: corte seco, tempo dividido por igual

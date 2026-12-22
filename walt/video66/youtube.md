@@ -11,7 +11,7 @@ Partes: 54, 24, 44, 38, 43. Montado por walt/longos/montar_longo.py (L07.json).
 ## Descrição
 15 signs someone is tracking your iPhone and how to stop each one, then a full iPhone checkup: hearing help built into your iPhone, the Health app report card, 5 fixes for a slow or frozen iPhone, and maps that work with no signal. For iPhone users 65 and over.
 
-📘 The Phone Security Guide, my printable workbook (big letters, a box to check for every step):
+📘 The Phone Security Guide, my printable workbook (45 methods for your phone, big letters, boxes to tick):
 https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ⏱️ Chapters
