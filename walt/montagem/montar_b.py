@@ -126,7 +126,7 @@ def fundo_oficina():
 sys.path.insert(0, str(W / "broll")); import arquivo
 FILMES, LETRAS = arquivo.ler(R)      # filmes.txt e letreiros.txt: cenas de domínio público e frases ao lado
 
-def cena_filme(n, nf, titulo, seg):
+def cena_filme(n, nf, titulo, seg, qr=False):
     """Linha com filme antigo: moldura clara sobre a oficina desfocada; com letreiro, o filme vai para a esquerda e a frase entra grande à direita."""
     letra = LETRAS.get(n); w, h = (2200, 1650) if letra else (2520, 1890); x0 = 150 if letra else (3840 - w) // 2; y0 = (2160 - h) // 2
     base = seg.with_name(seg.stem + "-base.png")      # tudo o que não se mexe é desenhado uma vez só
@@ -155,6 +155,8 @@ def cena_filme(n, nf, titulo, seg):
         tf = seg.with_name(seg.stem + "-t.txt"); tf.write_text(titulo.upper(), encoding="utf-8")
         fc += (f",drawbox=x=0:y=1720:w=iw:h=280:color=black@0.72:t=fill:enable='lt(t,4)',drawtext=fontfile={FONTE}:textfile={tf}:expansion=none:"
                f"fontcolor=white:fontsize=110:x=160:y=1800:enable='lt(t,4)'")
+    if qr:      # o cartão do QR fica mais 2 s sobre o começo da linha seguinte (6 a 8 s no total)
+        ins += ["-i", str(PJ / "qr-card-4k.png")]; fc += f"[v];[{len(tom) + 1}]scale=3840:2160,setsar=1,format=yuv420p[q];[v][q]overlay=0:0:enable='lt(t,2)'"
     return [*ins, "-filter_complex", fc]
 
 def visual_de(n, eventos_palco):
@@ -213,7 +215,7 @@ def video():
         m = re.search(r"\[p:\s*(PART[^\]]*)\]", l)
         if m: titulo = re.sub(r"\s{2,}", " · ", m.group(1).strip())
         if tipo == "filme":
-            if not feito: grava(*cena_filme(n, nf, titulo, s))
+            if not feito: grava(*cena_filme(n, nf, titulo, s, qr=i > 0 and tl[i - 1].get("clipe") in PLANO.get("qr_em", [])))
             continue
         if tipo in ("broll", "extra"):
             cand = (broll.get(n, {}).get("clipes", []) if tipo == "broll" else []) + [dict(arquivo=a) for a in extra.get(n, [])]

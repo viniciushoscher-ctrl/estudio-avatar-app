@@ -6,7 +6,7 @@
 
 **Thumb:** Walt à direita, sério, apontando para uma parede de monitores escura com uma lista de nomes; um nome circulado em vermelho. Texto grande: "YOUR NAME IS ON THIS LIST".
 
-**Duração estimada:** 30:28 (ritmo medido da voz do Walt)
+**Duração:** 32:35
 
 ## Descrição
 
@@ -23,17 +23,17 @@ Free help if it happens to you:
 ## Chapters
 
 0:00 Why your name is on a list
-1:04 Part 1: Inside a scam office
-6:17 iPhone wall #1: Screen Unknown Callers
-7:43 Part 2: The three buttons
-13:43 iPhone wall #2: Report Junk
-14:36 Part 3: Follow the money
-17:42 iPhone wall #3: Stolen Device Protection
-18:39 Part 4: Give them less
-21:54 Part 5: Six calls you'll get this year
-25:41 Part 6: The first hour
-26:35 Who to call: Free help
-29:19 Recap: Off the list
+1:14 Part 1: Inside a scam office
+6:54 iPhone wall #1: Screen Unknown Callers
+8:27 Part 2: The three buttons
+15:02 iPhone wall #2: Report Junk
+16:16 Part 3: Follow the money
+19:09 iPhone wall #3: Stolen Device Protection
+20:09 Part 4: Give them less
+23:21 Part 5: Six calls you'll get this year
+27:06 Part 6: The first hour
+27:59 Who to call: Free help
+30:36 Recap: Off the list
 
 ## 📚 Sources
 
