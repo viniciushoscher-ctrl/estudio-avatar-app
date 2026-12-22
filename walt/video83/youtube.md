@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, mãos na cabeça; à esquerda, iPhone grande com a barra de armazenamento toda vermelha "iPhone Storage Full" circulada com seta. Texto: "STILL FULL?!".
 
-**Duração estimada:** 35:53 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 35:58 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -24,7 +24,7 @@ The numbers on Walt's scale are an example. Yours will be different.
 10:25 Box 3: Videos of the floor
 13:15 Box 4: The one where you delete nothing
 15:45 Box 5: Apps you never open
-18:15 Box 6: Your messages are heavy
+18:20 Box 6: Your messages are heavy
 
 ## 📚 Sources
 
