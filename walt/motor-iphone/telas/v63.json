@@ -578,7 +578,7 @@
        "tog": 1
       }
      ],
-     "f": "Allow Siri to learn from how you use “Messages” to make suggestions across apps."
+     "f": "Allow Siri to learn from how you use “Harbor Bank” to make suggestions across apps."
     },
     {
      "h": "Suggestions",
@@ -600,7 +600,7 @@
        "tog": 1
       }
      ],
-     "f": "Allow suggestions and content from “Messages” and shortcuts for the app to appear in Search, on Home Screen, and when using the keyboard."
+     "f": "Allow suggestions and content from “Harbor Bank” and shortcuts for the app to appear in Search, on Home Screen, and when using the keyboard."
     }
    ]
   },
@@ -1658,6 +1658,109 @@
      "go": "textrepl"
     }
    }
+  },
+  "co-maps": {
+   "title": "Location",
+   "groups": [
+    {
+     "h": "Allow Location Access",
+     "rows": [
+      {
+       "l": "Never",
+       "ck": 0
+      },
+      {
+       "l": "Ask Next Time Or When I Share",
+       "ck": 0
+      },
+      {
+       "l": "While Using the App or Widgets",
+       "ck": 1
+      },
+      {
+       "l": "Always",
+       "ck": 0
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Precise Location",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Visited Places",
+       "tog": 1
+      }
+     ],
+     "f": "Maps can remember places you visit so you can easily find them later. Visited places are end-to-end encrypted and can’t be read by Apple."
+    }
+   ],
+   "abre": "show"
+  },
+  "co-bank": {
+   "title": "Harbor Bank",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Learn from this App",
+       "tog": 1
+      }
+     ],
+     "f": "Allow Siri to learn from how you use “Harbor Bank” to make suggestions across apps."
+    },
+    {
+     "h": "Suggestions",
+     "rows": [
+      {
+       "l": "Show in App",
+       "tog": 1
+      },
+      {
+       "l": "Show on Home Screen",
+       "tog": 1
+      },
+      {
+       "l": "Suggest App",
+       "tog": 1
+      },
+      {
+       "l": "Suggest Notifications",
+       "tog": 1
+      }
+     ],
+     "f": "Allow suggestions and content from “Harbor Bank” and shortcuts for the app to appear in Search, on Home Screen, and when using the keyboard."
+    }
+   ],
+   "abre": "show"
+  },
+  "co-glass": {
+   "title": "Liquid Glass",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Clear",
+       "ck": 1
+      },
+      {
+       "l": "Tinted",
+       "ck": 0,
+       "vk_on": {
+        "display|Liquid Glass": "Tinted"
+       }
+      }
+     ],
+     "f": "Choose your preferred look for Liquid Glass. Clear is more transparent, revealing the content beneath. Tinted increases opacity and adds more contrast."
+    }
+   ],
+   "abre": "show"
   }
  },
  "cartoes": {
@@ -2105,6 +2208,72 @@
    ],
    "rod": "Level one tonight. One level a day.",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#123d35,#04130f)"
+  },
+  "goback": {
+   "titulo": "Go back to the old one?",
+   "emo": "↩️",
+   "corpo": "<b>Don't.</b><br>The update closes security holes.",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#123f42,#04100f)"
+  },
+  "two": {
+   "titulo": "Number 2",
+   "emo": "🗺️",
+   "corpo": "A list of <b>places you've been</b>",
+   "rod": "I'll show you where it hides",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#123f42,#04100f)"
+  },
+  "walt": {
+   "titulo": "Keep the update",
+   "emo": "📱",
+   "corpo": "Choose which <b>new habits</b> stay.<br>Change any of them back.",
+   "rod": "Walter Harper Tips",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#123f42,#04100f)"
+  },
+  "map": {
+   "tipo": "lista",
+   "titulo": "Today, in five parts",
+   "itens": [
+    [
+     "6 settings to turn off",
+     "iOS 27"
+    ],
+    [
+     "A week with Apple Intelligence",
+     ""
+    ],
+    [
+     "10 quick tricks",
+     ""
+    ],
+    [
+     "Quiet nights",
+     ""
+    ],
+    [
+     "Easier typing",
+     ""
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#123f42,#04100f)"
+  },
+  "score": {
+   "titulo": "Keep a tally",
+   "emo": "✏️",
+   "corpo": "How many of the <b>6</b><br>were already switched on?",
+   "rod": "We compare at the end",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#123f42,#04100f)"
+  },
+  "final": {
+   "titulo": "Your phone, your way",
+   "emo": "👏",
+   "corpo": "6 settings · Apple Intelligence · 10 tricks<br>quiet nights · easier typing",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#123f42,#04100f)"
+  },
+  "ask": {
+   "titulo": "Tell me below",
+   "emo": "💬",
+   "corpo": "What <b>surprised you most</b><br>after the update?",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#123f42,#04100f)"
   }
  },
  "remendos": {

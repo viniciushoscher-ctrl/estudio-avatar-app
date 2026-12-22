@@ -50,6 +50,19 @@ def voz(n):
 def clipe(c):
     v, f = c.split("/"); return CLIPES / v / f"{f}-4k.mp4"
 
+def aparo(c):
+    """(início, duração) da fala dentro do clipe: os clipes nascem parados ~0,7 s; entra 0,08 s antes da 1ª palavra."""
+    a = wav_walt(c); y, _ = sf.read(a, dtype="float32")
+    q = int(0.01 * SR); e = np.sqrt(np.mean(y[: len(y) // q * q].reshape(-1, q) ** 2, axis=1)); on = np.where(e > 0.06 * e.max())[0]
+    i = max(0.0, on[0] * 0.01 - 0.08); f = min(len(y) / SR, on[-1] * 0.01 + 0.22)
+    vd = float(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=duration", "-of", "csv=p=0", str(clipe(c))], capture_output=True, text=True).stdout)
+    return round(i, 3), round(min(f, vd) - i, 3)
+
+def wav_walt(c):
+    w = TMP / "walt" / (c.replace("/", "-") + ".wav"); w.parent.mkdir(exist_ok=True)
+    if not w.exists(): ff("-i", str(clipe(c)), "-vn", "-ac", "1", "-ar", str(SR), str(w))
+    return w
+
 def audio():
     antes = {int(k): v for k, v in PLANO.get("antes", {}).items()}      # linha -> [clipes] tocados antes dela
     lugar = {int(k): v for k, v in PLANO.get("no_lugar", {}).items()}   # linha -> [clipes] que substituem a linha
@@ -57,7 +70,7 @@ def audio():
     for n, l in enumerate(L, 1):
         ini_linha = t
         for c in antes.get(n, []) + lugar.get(n, []):
-            d = dur(clipe(c)); tl.append(dict(tipo="walt", clipe=c, ini=round(t, 3), dur=round(d, 3), linha=n)); t += d + 0.25
+            i0, d = aparo(c); tl.append(dict(tipo="walt", clipe=c, ini=round(t, 3), dur=round(d, 3), de=i0, linha=n)); t += d + 0.12
         pz = sum(float(x) for x in re.findall(r"\[pausa:\s*([\d.]+)\]", l))
         if n in lugar:
             frases.append(dict(n=n, ini=round(ini_linha, 3), fim=round(t, 3))); continue
@@ -82,9 +95,8 @@ def audio():
                 if e.ndim > 1: e = e.mean(1)
                 por(e, max(0, p["ini"] - 0.15), 0.35)
         else:
-            w = TMP / "walt" / (p["clipe"].replace("/", "-") + ".wav"); w.parent.mkdir(exist_ok=True)
-            if not w.exists(): ff("-i", str(clipe(p["clipe"])), "-vn", "-ac", "1", "-ar", str(SR), str(w))
-            a, _ = sf.read(w, dtype="float32"); por(a, p["ini"], alvo / rms(a))
+            a, _ = sf.read(wav_walt(p["clipe"]), dtype="float32"); a = a[int(p["de"] * SR): int((p["de"] + p["dur"]) * SR)].copy()
+            g = int(0.02 * SR); a[:g] *= np.linspace(0, 1, g); a[-g:] *= np.linspace(1, 0, g); por(a, p["ini"], alvo / rms(a))
     pk = np.max(np.abs(y)); y = y / pk * 0.89 if pk > 0.89 else y
     sf.write(OUT / f"trilha-v{V}.wav", y, SR)
     # legenda (inglês)
@@ -104,6 +116,7 @@ def audio():
 
 def visual_de(n, eventos_palco):
     l = L[n - 1]
+    if str(n) in PLANO.get("filmes", {}): return "filme"
     if re.search(r"\[b:", l): return "broll"
     if n in PLANO.get("cenas_extra", {}): return "extra"
     a, b = eventos_palco
@@ -114,6 +127,7 @@ def palco_linhas():
     return com_a[0], com_a[-1]
 
 def painel():
+    fundo_oficina(); os.environ["FUNDO_IMG"] = str(TMP / "fundo-centro.jpg")   # o painel usa o miolo do mesmo fundo: sem borda dos lados
     tl = json.loads((TMP / "linha_do_tempo.json").read_text()); pl = palco_linhas()
     trechos = []
     for p in tl:
@@ -127,10 +141,21 @@ def painel():
            "--ate", f"{b + 0.2:.2f}", "--partes", os.environ.get("PARTES", "2"), "--fps", str(FPS), "--saida", str(s))
     (TMP / "painel.json").write_text(json.dumps(trechos))
 
+def fundo_oficina():
+    """Oficina do Walt desfocada e escura, atrás do painel e dos filmes (em vez de cor lisa)."""
+    o = TMP / "fundo.png"
+    if not o.exists():   # só a janela (esquerda) e as prateleiras (direita) da foto, sem o Walt no meio
+        ff("-i", str(PJ / "walt-avatar/fotos-originais/walt-07.jpg"), "-filter_complex",
+           "scale=1920:1080,split[a][b];[a]crop=520:1080:0:0[l];[b]crop=560:1080:1360:0[r];[l][r]hstack,scale=960:540,gblur=sigma=22,"
+           "eq=brightness=-0.14:saturation=0.9,colorbalance=bs=0.10:bm=0.05,scale=3840:2160:flags=bicubic,setsar=1", "-frames:v", "1", str(o))
+        ff("-i", str(o), "-vf", "crop=1920:2160:960:0", "-q:v", "2", str(TMP / "fundo-centro.jpg"))
+    return o
+
 def video():
     tl = json.loads((TMP / "linha_do_tempo.json").read_text()); pl = palco_linhas()
     trechos = json.loads((TMP / "painel.json").read_text()) if (TMP / "painel.json").exists() else []
-    broll = {c["linha"]: c for c in json.loads((R / "broll.json").read_text())}
+    broll = {c["linha"]: c for c in json.loads((R / "broll.json").read_text())} if (R / "broll.json").exists() else {}
+    fundo_img = fundo_oficina()
     extra = {int(k): v for k, v in PLANO.get("cenas_extra", {}).items()}
     fundo = PLANO.get("fundo_painel", "#2a0d0d")
     seg_dir = TMP / "seg"; seg_dir.mkdir(exist_ok=True); lista = []
@@ -140,18 +165,24 @@ def video():
     usados = {}
     for i, p in enumerate(tl):
         s = seg_dir / f"{i:04d}.mp4"; lista.append(s); d = p["dur"] if p["tipo"] == "walt" else p["dur"]
-        if p["tipo"] == "walt": d = p["dur"] + 0.25
+        prox = tl[i + 1]["ini"] if i + 1 < len(tl) else p["ini"] + p["dur"] + 1.0
+        N = round(prox * FPS) - round(p["ini"] * FPS); d = N / FPS      # cada pedaço termina no quadro em que o próximo começa
         if s.exists(): continue
         titulo = None
         if p["tipo"] == "walt":
             if p["clipe"] in PLANO.get("qr_em", []):
-                ff("-loop", "1", "-t", f"{d:.3f}", "-i", str(PJ / "qr-card-4k.png"), "-vf", "setsar=1", *ENC, str(s)); continue
+                ff("-loop", "1", "-r", str(FPS), "-i", str(PJ / "qr-card-4k.png"), "-vf", "setsar=1", *ENC, "-frames:v", str(N), str(s)); continue
             zoom ^= 1
             vf = FULL if not zoom else "scale=4300:-2:flags=lanczos,crop=3840:2160:(iw-3840)/2:(ih-2160)/3,setsar=1"
-            ff("-i", str(clipe(p["clipe"])), "-t", f"{d:.3f}", "-vf", vf + ",tpad=stop_mode=clone:stop_duration=1", *ENC, "-t", f"{d:.3f}", str(s)); continue
+            ff("-ss", f"{p['de']:.3f}", "-i", str(clipe(p["clipe"])), "-vf", vf + f",fps={FPS},tpad=stop_mode=clone:stop_duration=1", *ENC, "-frames:v", str(N), str(s)); continue
         n = p["linha"]; l = L[n - 1]; tipo = visual_de(n, pl)
         m = re.search(r"\[p:\s*(PART[^\]]*)\]", l)
         if m: titulo = re.sub(r"\s{2,}", " · ", m.group(1).strip())
+        if tipo == "filme":      # filme antigo de domínio público numa moldura, com zoom lento, sobre a oficina desfocada
+            arq, de = PLANO["filmes"][str(n)]; c = PLANO.get("filmes_corte", {}).get(arq, "crop=iw*0.94:ih*0.92")
+            ff("-loop", "1", "-r", str(FPS), "-i", str(fundo_img), "-ss", str(de), "-t", f"{d + 1:.3f}", "-i", str(PJ / f"producao/cenas-arquivo/{arq}.mp4"),
+               "-filter_complex", f"[1]{c},fps={FPS},setsar=1,scale=2520:1890:flags=lanczos,zoompan=z='1+0.05*on/{N}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=2520x1890:fps={FPS},"
+               f"noise=alls=5:allf=t,vignette=PI/5,pad=2580:1950:30:30:0xf3ead8,tpad=stop_mode=clone:stop_duration=1[f];[0][f]overlay=(W-w)/2:(H-h)/2,setsar=1", *ENC, "-frames:v", str(N), str(s)); continue
         if tipo in ("broll", "extra"):
             cand = (broll.get(n, {}).get("clipes", []) if tipo == "broll" else []) + [dict(arquivo=a) for a in extra.get(n, [])]
             cand = [c for c in cand if c.get("arquivo") and (R / c["arquivo"]).exists()]
@@ -166,16 +197,16 @@ def video():
                 vf += (f",drawbox=x=0:y=1720:w=iw:h=280:color=black@0.6:t=fill:enable='lt(t,4)',"
                        f"drawtext=fontfile=/root/.fonts/ArchivoBlack-Regular.ttf:textfile={tf}:"
                        f"fontcolor=white:fontsize=110:x=160:y=1800:enable='lt(t,4)'")
-            ff(*ins, "-t", f"{d:.3f}", "-vf", vf, *ENC, str(s))
+            ff(*ins, "-t", f"{d:.3f}", "-vf", vf, *ENC, "-frames:v", str(N), str(s))
         else:   # painel 1920x2160 no meio, fundo da cor do vídeo
             k = next(j for j, (a, b) in enumerate(trechos) if a - 0.01 <= p["ini"] <= b)
             off = p["ini"] - (trechos[k][0] - 0.2)
-            ff("-f", "lavfi", "-i", f"color=c={fundo}:s=3840x2160:r={FPS}", "-ss", f"{off:.3f}", "-i", str(TMP / f"painel-{k:02d}.mp4"),
-               "-filter_complex", "[0][1]overlay=(W-w)/2:0:shortest=1", "-t", f"{d:.3f}", *ENC, str(s))
+            ff("-loop", "1", "-r", str(FPS), "-i", str(fundo_img), "-ss", f"{off:.3f}", "-i", str(TMP / f"painel-{k:02d}.mp4"),
+               "-filter_complex", "[1]tpad=stop_mode=clone:stop_duration=1[p];[0][p]overlay=(W-w)/2:0", "-t", f"{d:.3f}", *ENC, "-frames:v", str(N), str(s))
     (TMP / "lista.txt").write_text("".join(f"file '{x}'\n" for x in lista))
     final = OUT / f"walt-v{V}-4k.mp4"
     ff("-f", "concat", "-safe", "0", "-i", str(TMP / "lista.txt"), "-i", str(OUT / f"trilha-v{V}.wav"),
        "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-shortest", "-movflags", "+faststart", str(final))
     print("pronto:", final, f"{dur(final) / 60:.1f} min")
 
-{"audio": audio, "painel": painel, "video": video}[ETAPA]()
+{"audio": audio, "painel": painel, "video": video, "fundo": fundo_oficina}[ETAPA]()

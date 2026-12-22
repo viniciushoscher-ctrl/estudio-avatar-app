@@ -1541,6 +1541,214 @@
    "abre": "show",
    "cstyle": "padding:0;height:2532px;position:relative;background:#000",
    "html": "<div style=\"position:absolute;inset:0;display:grid\"><div style=\"position:relative;border-radius:40px;overflow:hidden;background:linear-gradient(170deg,#26304f,#0b0f22)\"><div style=\"position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);width:46%;aspect-ratio:1;border-radius:50%;background:rgba(255,224,200,.9)\"><i style=\"position:absolute;left:30%;top:42%;width:9%;height:9%;border-radius:50%;background:#3a2a20\"></i><i style=\"position:absolute;right:30%;top:42%;width:9%;height:9%;border-radius:50%;background:#3a2a20\"></i><i style=\"position:absolute;left:32%;right:32%;top:58%;height:16%;border-bottom:8px solid #a0523c;border-radius:0 0 50% 50%\"></i><i style=\"position:absolute;left:-4%;right:-4%;top:-8%;height:38%;border-radius:50% 50% 20% 20%;background:rgba(90,60,40,.75)\"></i></div><div style=\"position:absolute;left:50%;bottom:-10%;transform:translateX(-50%);width:80%;height:40%;border-radius:50% 50% 0 0;background:rgba(0,0,0,.25)\"></div><div style=\"position:absolute;left:30px;bottom:24px;font:600 40px Inter\">Mary</div></div></div><div data-l=\"Fireworks\" style=\"position:absolute;left:0;right:0;top:250px;height:1500px\"><div style=\"position:absolute;left:80px;top:60px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,#FFD60A 0 8%,transparent 9%),repeating-conic-gradient(#FFD60A 0 3deg,transparent 3deg 18deg);-webkit-mask:radial-gradient(circle,transparent 18%,#000 20%,#000 60%,transparent 62%);opacity:.95\"></div><div style=\"position:absolute;left:600px;top:0px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,#FF453A 0 8%,transparent 9%),repeating-conic-gradient(#FF453A 0 3deg,transparent 3deg 18deg);-webkit-mask:radial-gradient(circle,transparent 18%,#000 20%,#000 60%,transparent 62%);opacity:.95\"></div><div style=\"position:absolute;left:380px;top:520px;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,#30D158 0 8%,transparent 9%),repeating-conic-gradient(#30D158 0 3deg,transparent 3deg 18deg);-webkit-mask:radial-gradient(circle,transparent 18%,#000 20%,#000 60%,transparent 62%);opacity:.95\"></div><div style=\"position:absolute;left:-60px;top:720px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,#0A84FF 0 8%,transparent 9%),repeating-conic-gradient(#0A84FF 0 3deg,transparent 3deg 18deg);-webkit-mask:radial-gradient(circle,transparent 18%,#000 20%,#000 60%,transparent 62%);opacity:.95\"></div><div style=\"position:absolute;left:760px;top:760px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,#FF9F0A 0 8%,transparent 9%),repeating-conic-gradient(#FF9F0A 0 3deg,transparent 3deg 18deg);-webkit-mask:radial-gradient(circle,transparent 18%,#000 20%,#000 60%,transparent 62%);opacity:.95\"></div></div><div style=\"position:absolute;left:0;right:0;top:1420px;text-align:center;font:400 150px Inter\">👍 👍</div><div style=\"position:absolute;left:60px;right:60px;top:2250px;height:170px;border-radius:85px;background:rgba(40,40,44,.85);display:flex;align-items:center;justify-content:space-around;font:400 60px Inter\"><span>🔇</span><span>📹</span><span>⋯</span><span style=\"width:120px;height:120px;border-radius:60px;background:#FF3B30;display:flex;align-items:center;justify-content:center\">✕</span></div>"
+  },
+  "co-touch": {
+   "title": "Touch",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "AssistiveTouch",
+       "v": "Off"
+      }
+     ],
+     "f": "AssistiveTouch allows you to use your iPhone if you have difficulty touching the screen or if you require an adaptive accessory."
+    },
+    {
+     "rows": [
+      {
+       "l": "Reachability",
+       "tog": 1
+      }
+     ],
+     "f": "Swipe down on the bottom edge of the screen to bring the top into reach."
+    },
+    {
+     "rows": [
+      {
+       "l": "Haptic Touch"
+      },
+      {
+       "l": "Touch Accommodations",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Tap or Swipe to Wake",
+       "tog": 1
+      }
+     ],
+     "f": "Wake the screen when you tap on the display or swipe up from the bottom."
+    },
+    {
+     "rows": [
+      {
+       "l": "Shake to Undo",
+       "tog": 1
+      }
+     ],
+     "f": "If you tend to shake your iPhone by accident, you can disable Shake to Undo to prevent the Undo alert from appearing."
+    },
+    {
+     "rows": [
+      {
+       "l": "Vibration",
+       "tog": 1
+      }
+     ],
+     "f": "When this switch is off, all vibration on your iPhone will be disabled, including those for earthquake, tsunami, and other emergency alerts."
+    },
+    {
+     "rows": [
+      {
+       "l": "Prevent Lock to End Call",
+       "tog": 0
+      }
+     ],
+     "f": "Prevent the side button from ending the current call."
+    },
+    {
+     "rows": [
+      {
+       "l": "Call Audio Routing",
+       "v": "Automatic"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Back Tap",
+       "v": "Off"
+      }
+     ],
+     "f": "Double or triple tap on the back of your iPhone to perform actions quickly."
+    }
+   ],
+   "abre": "show"
+  },
+  "co-backtap": {
+   "title": "Back Tap",
+   "html": "<style>#s-co-backtap .row .v:after{font-size:51px}#views:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]) #s-co-backtap .row[data-l=\"Double Tap\"] .v{font-size:0}#views:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]) #s-co-backtap .row[data-l=\"Double Tap\"] .v:after{content:\"Magnifier\"}#views:has(.chk[data-c=\"backtaplist|Screenshot\"][style*=\"visible\"]) #s-co-backtap .row[data-l=\"Triple Tap\"] .v{font-size:0}#views:has(.chk[data-c=\"backtaplist|Screenshot\"][style*=\"visible\"]) #s-co-backtap .row[data-l=\"Triple Tap\"] .v:after{content:\"Screenshot\"}</style>",
+   "over": "<div data-l=\"Choose Action\" style=\"position:absolute;left:0;top:3200px;width:10px;height:10px\"></div>",
+   "groups": [
+    {
+     "l": "Back Tap",
+     "rows": [
+      {
+       "l": "Double Tap",
+       "v": "None"
+      },
+      {
+       "l": "Triple Tap",
+       "v": "None"
+      }
+     ],
+     "f": "Double or triple tap on the back of your iPhone to perform actions quickly."
+    }
+   ],
+   "abre": "show"
+  },
+  "co-medicalid": {
+   "title": "Medical ID",
+   "navL": "Cancel",
+   "navR": "Done",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Walt Harper",
+       "av": "WH",
+       "sub": "Age 74",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Date of Birth",
+       "v": "March 14, 1951",
+       "nochev": 1
+      },
+      {
+       "l": "Medical Conditions",
+       "sub": "High blood pressure",
+       "nochev": 1
+      },
+      {
+       "l": "Medications",
+       "sub": "Lisinopril 10 mg, once a day",
+       "nochev": 1
+      },
+      {
+       "l": "Allergies & Reactions",
+       "sub": "Penicillin",
+       "nochev": 1
+      },
+      {
+       "l": "Blood Type",
+       "v": "O+",
+       "nochev": 1
+      },
+      {
+       "l": "Organ Donor",
+       "v": "Yes",
+       "nochev": 1
+      },
+      {
+       "l": "Weight",
+       "v": "172 lb",
+       "nochev": 1
+      },
+      {
+       "l": "Height",
+       "v": "5′ 10″",
+       "nochev": 1
+      },
+      {
+       "l": "Primary Language",
+       "v": "English",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "h": "Emergency Contacts",
+     "rows": [
+      {
+       "l": "Mary Harper",
+       "lh": "<svg width=\"58\" height=\"58\" viewBox=\"0 0 24 24\" style=\"vertical-align:middle;margin-right:26px\"><circle cx=\"12\" cy=\"12\" r=\"11\" fill=\"#FF3B30\"/><path d=\"M6.5 12h11\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>Mary Harper",
+       "v": "daughter",
+       "nochev": 1
+      },
+      {
+       "l": "add emergency contact",
+       "lh": "<svg width=\"58\" height=\"58\" viewBox=\"0 0 24 24\" style=\"vertical-align:middle;margin-right:26px\"><circle cx=\"12\" cy=\"12\" r=\"11\" fill=\"#30D158\"/><path d=\"M6.5 12h11M12 6.5v11\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>add emergency contact",
+       "nochev": 1
+      }
+     ],
+     "f": "Your emergency contacts will receive a message saying you have called emergency services when you use Emergency SOS."
+    },
+    {
+     "h": "Emergency Access",
+     "rows": [
+      {
+       "l": "Show When Locked",
+       "tog": 0
+      },
+      {
+       "l": "Share During Emergency Call",
+       "tog": 1
+      }
+     ],
+     "f": "Your Medical ID can be viewed when iPhone is locked by tapping Emergency, then Medical ID."
+    }
+   ],
+   "abre": "show"
   }
  },
  "cartoes": {
@@ -1892,6 +2100,71 @@
    ],
    "rod": "Same family, same love",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2210,#120802)"
+  },
+  "factory": {
+   "titulo": "It was never you",
+   "emo": "👓",
+   "corpo": "Thirteen settings chosen for<br><b>perfect eyes</b> and <b>tiny thumbs</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)"
+  },
+  "eleven": {
+   "titulo": "Number 11",
+   "emo": "📞",
+   "corpo": "The <b>cheek</b> one.<br>Stay for it.",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)"
+  },
+  "walt": {
+   "titulo": "13 settings",
+   "emo": "📱",
+   "corpo": "One at a time.<br><b>Nothing gets deleted.</b><br>Change any of them back.",
+   "rod": "Walter Harper Tips",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)"
+  },
+  "map": {
+   "tipo": "lista",
+   "titulo": "Today, in five parts",
+   "itens": [
+    [
+     "13 settings to change",
+     ""
+    ],
+    [
+     "7 free tools",
+     "FREE"
+    ],
+    [
+     "Messages tricks",
+     ""
+    ],
+    [
+     "A day with my iPhone",
+     "7 AM to 9 PM"
+    ],
+    [
+     "FaceTime",
+     "THE NEW WAY"
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)"
+  },
+  "score": {
+   "titulo": "Keep score",
+   "emo": "✏️",
+   "corpo": "<b>1 point</b> for every setting you had<br>already changed before today",
+   "rod": "We add it up at number 13",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)"
+  },
+  "final": {
+   "titulo": "You did the whole thing",
+   "emo": "👏",
+   "corpo": "13 settings · free tools · Messages<br>a day with your phone · FaceTime",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)"
+  },
+  "ask": {
+   "titulo": "Tell me below",
+   "emo": "💬",
+   "corpo": "Which one will you use <b>first</b>?<br>And what was your <b>score</b>?",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)"
   }
  }
 }
