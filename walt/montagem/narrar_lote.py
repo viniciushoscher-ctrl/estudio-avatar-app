@@ -1,106 +1,83 @@
-#!/usr/bin/env python3
-"""Narração do Walt na CPU em lotes, com bfloat16 (AMX/AVX512): ~2x mais rápido que float32 linha a linha.
-Mesma voz do canal (Qwen3-TTS 1.7B-Base, walt-c + 50% walt-b). Cada linha é conferida JÁ com o pós-processo
-(tom -0,7, ritmo 0,88): transcrição, ECAPA contra a voz aprovada, tom, rouquidão e buracos. Reprovada = nova take
-(até TAKES), fica a melhor. Retoma de onde parou: pula as linhas aprovadas cujo texto não mudou.
+"""Narração do Walt na CPU em LOTE (Qwen3-TTS 1.7B-Base, mesma voz do voz_hiroshi.py: walt-c + 50% walt-b).
 
-  python narrar_lote.py 61 [linhas...]       LOTE=8 TAKES=5
-Saída: narracao/vNN/linhas/fala-NNN.wav (cru) e narracao/vNN/confere.json
+Gera várias linhas ao mesmo tempo em bfloat16. Em Xeon com AMX (grep amx_bf16 /proc/cpuinfo) mede ~1,6x o tempo
+do áudio, contra ~6x uma linha por vez em float32. Já confere cada linha (transcrição e voz) e refaz as ruins.
+
+  python walt/montagem/narrar_lote.py 69                     # todas as que faltam
+  LINHAS="3 17" python walt/montagem/narrar_lote.py 69       # refaz só essas
+Variáveis: SAIDA (pasta), LOTE (12), TENTATIVAS (3), PULA="94 95" (linhas trocadas por clipe do Walt).
+Saída: fala-NNN.wav crua (tom e ritmo entram no montar_b.py) e confere.json ao lado da pasta.
+A voz é medida DEPOIS do tom/ritmo do canal: crua ela dá ~0,60 de semelhança e reprovaria tudo.
 """
-import difflib, hashlib, json, os, re, subprocess, sys, tempfile, time
+import difflib, json, os, re, subprocess, sys, tempfile, time, warnings
 from pathlib import Path
 import librosa, numpy as np, soundfile as sf, torch
-from faster_whisper import WhisperModel
-from huggingface_hub import snapshot_download
+warnings.filterwarnings("ignore")
+import transformers.tokenization_utils_base as tub
+if hasattr(tub, "is_base_mistral"): tub.is_base_mistral = lambda *a, **k: False
 from qwen_tts import Qwen3TTSModel
+from huggingface_hub import snapshot_download
+from faster_whisper import WhisperModel
 from speechbrain.inference.speaker import EncoderClassifier
 
-W = Path(__file__).resolve().parent.parent; V = sys.argv[1]
-PJ = Path(os.environ.get("PROJ", "/mnt/project-files/canal-walt")); VZ = Path(os.environ.get("VOZES", PJ / "producao/vozes"))
-OUT = PJ / f"narracao/v{V}"; LIN = OUT / "linhas"; LIN.mkdir(parents=True, exist_ok=True)
-LOTE, TAKES = int(os.environ.get("LOTE", "8")), int(os.environ.get("TAKES", "5"))
-L = [l for l in (W / f"video{V}/roteiro.txt").read_text(encoding="utf-8").splitlines() if l.strip()]
-plano = W / f"video{V}/montagem.json"
-fora = {int(k) for k in json.loads(plano.read_text())["no_lugar"]} if plano.exists() else set()
-texto = lambda n: re.sub(r"\[[^\]]*\]", "", L[n - 1]).strip()
-marca = lambda n: hashlib.md5(texto(n).encode()).hexdigest()[:10]
-CONF = OUT / "confere.json"; res = json.loads(CONF.read_text()) if CONF.exists() else {}
+REPO = Path(__file__).resolve().parents[2]; V = sys.argv[1]
+SAIDA = Path(os.environ.get("SAIDA", f"/mnt/project-files/canal-walt/producao/video{V}/linhas")); SAIDA.mkdir(parents=True, exist_ok=True)
+LOTE, TENT = int(os.environ.get("LOTE", "12")), int(os.environ.get("TENTATIVAS", "3"))
+L = [l for l in (REPO / f"walt/video{V}/roteiro.txt").read_text(encoding="utf-8").splitlines() if l.strip()]
+falas = {n: re.sub(r"\[[^\]]*\]", "", l).strip() for n, l in enumerate(L, 1)}
+num = lambda s: [int(x) for x in os.environ.get(s, "").replace(",", " ").split()]
+pedidas = num("LINHAS")
+fila = pedidas or [n for n in falas if n not in num("PULA") and not (SAIDA / f"fala-{n:03d}.wav").exists()]
 
-REPO = snapshot_download("Qwen/Qwen3-TTS-12Hz-1.7B-Base")
-m = Qwen3TTSModel.from_pretrained(REPO, dtype=torch.bfloat16, device_map="cpu")
-def pr(v): return m.create_voice_clone_prompt(ref_audio=str(VZ / f"{v}.wav"), ref_text=(VZ / f"{v}.txt").read_text().strip())
-P, _o = pr("walt-c"), pr("walt-b"); _a, _b = P[0].ref_spk_embedding, _o[0].ref_spk_embedding
-_e = 0.5 * _a + 0.5 * _b; P[0].ref_spk_embedding = _e * (_a.norm() / _e.norm())
-
-wm = WhisperModel("small.en", device="cpu", compute_type="int8", cpu_threads=4)
+p = snapshot_download("Qwen/Qwen3-TTS-12Hz-1.7B-Base")
+m = Qwen3TTSModel.from_pretrained(p, dtype=torch.bfloat16, device_map="cpu")
+def voz(n): return m.create_voice_clone_prompt(ref_audio=str(REPO / f"vozes/{n}.wav"), ref_text=(REPO / f"vozes/{n}.txt").read_text().strip())
+P, O = voz("walt-c"), voz("walt-b"); a, b = P[0].ref_spk_embedding, O[0].ref_spk_embedding
+e = 0.5 * a + 0.5 * b; P[0].ref_spk_embedding = e * (a.norm() / e.norm())
+asr = WhisperModel("small.en", device="cpu", compute_type="int8", cpu_threads=os.cpu_count())
 ec = EncoderClassifier.from_hparams(source="speechbrain/spkrec-ecapa-voxceleb", savedir="/tmp/ecapa", run_opts={"device": "cpu"})
 def emb(y):
     with torch.no_grad(): v = ec.encode_batch(torch.tensor(y)[None]).squeeze().numpy()
     return v / np.linalg.norm(v)
-REF = emb(librosa.load(str(VZ / "walt-aprovada-longa.wav"), sr=16000)[0])
-NUM = {w: str(i) for i, w in enumerate("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty".split())}
-NUM |= {"thirty": "30", "forty": "40", "fifty": "50", "sixty": "60", "seventy": "70", "eighty": "80", "ninety": "90"}
-def norm(t):
-    t = re.sub(r"[^a-z0-9 ]", "", t.lower().replace("-", " ").replace("wi fi", "wifi").replace("%", " percent"))
-    return "".join(NUM.get(p, p) for p in t.split())      # letras coladas: "Face Time" = "FaceTime", "13" = "thirteen"
+REF = emb(librosa.load(str(REPO / "vozes/walt-aprovada-longa.wav"), sr=16000)[0])
+NUMEROS = set("zero oh one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million billion percent dollars dollar and point dot".split())
+norm = lambda t: [w for w in re.sub(r"[^a-z0-9 ]", "", re.sub(r"[-/.]", " ", t.lower().replace("'", ""))).split() if w not in NUMEROS and not re.search(r"\d", w)]
 
-def medir(w, sr, txt):
+def nota(wav, sr, alvo):
+    """Problemas da tomada: palavras, voz, ritmo e buraco. Menor é melhor; 0 = aprovada."""
     with tempfile.TemporaryDirectory() as d:
-        sf.write(f"{d}/a.wav", w, sr)
+        sf.write(f"{d}/a.wav", wav, sr)
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", f"{d}/a.wav", "-af",
                         f"rubberband=pitch={2 ** (-0.7 / 12)}:tempo=0.88:formant=preserved:pitchq=quality:window=standard", "-ar", "16000", "-ac", "1", f"{d}/b.wav"], check=True)
-        y = sf.read(f"{d}/b.wav", dtype="float32")[0]
-    ouv = " ".join(s.text for s in wm.transcribe(y, beam_size=1, language="en")[0]).strip()
-    ac = difflib.SequenceMatcher(None, norm(txt), norm(ouv), autojunk=False).ratio()
+        y = librosa.load(f"{d}/b.wav", sr=16000)[0]
+    ouvido = " ".join(s.text for s in asr.transcribe(y, beam_size=1, language="en")[0]).strip()
+    A, B = norm(alvo), norm(ouvido)
+    texto = difflib.SequenceMatcher(None, A, B, autojunk=False).ratio() if A else 1.0
     sim = float(emb(y) @ REF)
-    f0 = librosa.yin(y, fmin=60, fmax=300, sr=16000, frame_length=1024, hop_length=320)
-    r = librosa.feature.rms(y=y, frame_length=1024, hop_length=320)[0]; v = r > np.percentile(r, 40)
-    hz = float(np.median(f0[v])); fry = float(np.mean(f0[v] < 0.72 * hz))
-    on = np.where(r > 0.1 * r.max())[0]; bur = float(np.diff(on).max() * 0.02) if len(on) > 1 else 0.0
-    st = 12 * np.log2(hz / 138); pal = max(1, len(txt.split())); spp = len(y) / 16000 / pal
-    curta = pal < 8; smin = 0.45 if pal < 5 else 0.60 if curta else 0.68 if pal < 14 else 0.72   # frase curta: medida de voz instável
-    ruim = []
-    if ac < 0.92: ruim.append("texto")
-    if sim < smin: ruim.append("voz")
-    if abs(st) > (4.0 if curta else 3.0): ruim.append("tom")
-    if bur > 1.6: ruim.append("buraco")
-    if fry > 0.30: ruim.append("rouca")
-    nota = max(0, 0.97 - ac) * 20 + max(0, smin + 0.06 - sim) * 15 + max(0, abs(st) - 1.5) + max(0, bur - 1.0) * 3 + max(0, fry - 0.15) * 8 + 3 * len(ruim)
-    return dict(texto=round(ac, 3), voz=round(sim, 3), st=round(float(st), 1), fry=round(fry, 2), buraco=round(bur, 2), spp=round(spp, 3),
-                ruim=ruim, nota=round(float(nota), 2), ouvido=ouv, md5="")
+    r = librosa.feature.rms(y=y, frame_length=1024, hop_length=320)[0]; on = np.where(r > 0.06 * r.max())[0]
+    buraco = float(np.diff(on).max() * 0.02) if len(on) > 1 else 9.0
+    ritmo = len(y) / 16000 / max(len(alvo.split()), 1)
+    prob = max(0, 0.93 - texto) * 10 + max(0, 0.72 - sim) * 10 + max(0, buraco - 1.3) * 2
+    if len(alvo.split()) > 8: prob += max(0, ritmo - 0.50) * 10 + max(0, 0.26 - ritmo) * 20
+    return prob, dict(texto=round(texto, 3), voz=round(sim, 3), buraco=round(buraco, 2), seg_palavra=round(ritmo, 3), ouvido=ouvido)
 
-def aparar(w, sr):   # tira silêncio das pontas e deixa 0,08 s antes e 0,15 s depois
-    on = np.where(np.abs(w) > 0.012)[0]
-    if len(on): w = w[max(0, on[0] - int(0.08 * sr)): on[-1] + int(0.15 * sr)]
-    return w
-
-so = [int(x) for x in sys.argv[2:]]
-for n in so: res.pop(str(n), None)
-def pend(k):   # linhas ainda sem áudio aprovado e com menos de k takes
-    o = []
-    for n in (so or range(1, len(L) + 1)):
-        r = res.get(str(n))
-        if n in fora or (r and r["md5"] == marca(n) and (not r["ruim"] or r["takes"] >= k) and (LIN / f"fala-{n:03d}.wav").exists()): continue
-        o.append(n)
-    return o
-t0, feito = time.time(), 0.0
-for k in range(1, TAKES + 1):
-    fila = sorted(pend(k), key=lambda n: len(texto(n)))
-    print(f"== take {k}: {len(fila)} linhas", flush=True)
-    for i in range(0, len(fila), LOTE):
-        ns = fila[i:i + LOTE]; T = [texto(n) for n in ns]
-        torch.manual_seed(1000 * k + ns[0])
-        ws, sr = m.generate_voice_clone(text=T, language=["English"] * len(T), voice_clone_prompt=P * len(T),
-                                           max_new_tokens=int(max(len(t.split()) for t in T) * 6.5 + 40))   # 12,5 quadros/s: corta a take que não termina
-        for n, w in zip(ns, ws):
-            w = aparar(w.astype(np.float32), sr); d = medir(w, sr, texto(n)); d["md5"] = marca(n)
-            ant = res.get(str(n)); ant = ant if ant and ant["md5"] == marca(n) else None
-            d["takes"] = (ant["takes"] if ant else 0) + 1
-            if ant is None or d["nota"] < ant["nota"]: sf.write(LIN / f"fala-{n:03d}.wav", w, sr); res[str(n)] = d
-            else: ant["takes"] = d["takes"]
-            feito += len(w) / sr / 0.88
-            print(f"{n:3d} t{d['takes']} texto {d['texto']:.2f} voz {d['voz']:.2f} st {d['st']:+.1f} fry {d['fry']:.2f} {' '.join(d['ruim'])}{' | ' + d['ouvido'][:90] if 'texto' in d['ruim'] else ''}", flush=True)
-        CONF.write_text(json.dumps(res, indent=1, ensure_ascii=False))
-        print(f"-- {time.strftime('%H:%M')} {time.time() - t0:.0f} s de CPU, {feito:.0f} s de voz, faltam {len(fila) - i - len(ns)} nesta rodada", flush=True)
-    if not pend(k + 1): break
-print("reprovadas:", *[n for n, r in sorted(res.items(), key=lambda x: int(x[0])) if r["ruim"] and int(n) not in fora])
+rel = SAIDA.parent / "confere.json"; res = json.loads(rel.read_text()) if rel.exists() else {}
+melhor = {}; t0 = time.time()
+for tent in range(TENT):
+    ordem = sorted(fila, key=lambda n: len(falas[n]))
+    refazer = []
+    for k in range(0, len(ordem), LOTE):
+        g = ordem[k:k + LOTE]; torch.manual_seed(1 + 1000 * tent + (k if tent else 0) + (7 if pedidas else 0))
+        wavs, sr = m.generate_voice_clone(text=[falas[n] for n in g], language=["English"] * len(g), voice_clone_prompt=P * len(g),
+            max_new_tokens=int(12.5 * (4 + 0.55 * max(len(falas[n].split()) for n in g))))   # uma linha que não termina não prende o lote inteiro
+        for n, w in zip(g, wavs):
+            q = np.zeros(int(sr * 0.25), np.float32); w = np.concatenate([q, w.astype(np.float32), q])
+            pr, d = nota(w, sr, falas[n])
+            if n not in melhor or pr < melhor[n]:
+                melhor[n] = pr; res[str(n)] = d; sf.write(SAIDA / f"fala-{n:03d}.wav", w, sr)
+            if melhor[n] > 0: refazer.append(n)
+        rel.write_text(json.dumps(res, indent=1, ensure_ascii=False))
+        print(f"[{(time.time() - t0) / 60:.1f} min] tentativa {tent + 1}: {k + len(g)}/{len(ordem)}, a refazer {len(refazer)}", flush=True)
+    fila = refazer
+    if not fila: break
+print("reprovadas depois das tentativas:", {n: (round(melhor[n], 2), res[str(n)]) for n in fila})

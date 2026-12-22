@@ -266,7 +266,7 @@ class Linha:
                     c = cartoes.get(cid, {})
                     self.ev(t - 0.5, "card", c=cid, r=0 if c.get("revelar") else None); self.card = cid
                 elif verbo == "reveal":
-                    m = re.match(r"(\d+)", arg); self.ev(t, "reveal", n=int(m.group(1)) if m else 99)
+                    m = re.match(r"(\d+)", arg); k = int(m.group(1)) if m else 99; self.ev(t, "reveal", n=k, hot=k if k < 99 else 0)
                 elif verbo == "stamp": self.ev(t + 0.4, "stamp", v=arg)
                 elif verbo in ("lockdemo", "unlock", "speakdemo"):
                     nome = f"{verbo}-{arg}" if arg else verbo
