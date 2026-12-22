@@ -79,6 +79,9 @@ def audio():
         tl.append(dict(tipo="linha", linha=n, ini=round(t, 3), dur=round(d + GAP + pz, 3), voz=round(d, 3), sfx=s.group(1) if s else None))
         frases.append(dict(n=n, ini=round(t, 3), fim=round(t + d, 3))); t += d + GAP + pz
     total = t + 1.0
+    if os.environ.get("ATE"):   # teste curto: o painel exige o roteiro inteiro, o resto entra com tempo de mentira
+        todas = [l for l in (R / "roteiro.txt").read_text(encoding="utf-8").splitlines() if l.strip()]
+        frases += [dict(n=n, ini=total + 5 * (n - len(L)), fim=total + 5 * (n - len(L)) + 4) for n in range(len(L) + 1, len(todas) + 1)]
     (R / "pecas.json").write_text(json.dumps(dict(frases=frases, duracao=round(total, 3)), indent=0))
     (TMP / "linha_do_tempo.json").write_text(json.dumps(tl, indent=0))
     # trilha: voz -16 LUFS aprox. (pico), Walt igualado, efeitos -20 dB

@@ -319,7 +319,7 @@ def main():
                  palco_ini=round(G.ini, 3), palco_fim=round(G.fim, 3), tempos="pecas.json" if pecas else "estimados")
     if os.environ.get("FUNDO_IMG"):     # fundo = miolo da oficina desfocada; cartões translúcidos que somem nas bordas
         dados["fundo"] = f"url('file://{os.environ['FUNDO_IMG']}') center/1920px 2160px"
-        vidro = "linear-gradient(90deg,rgba(8,14,28,0),rgba(8,14,28,.88) 9%,rgba(8,14,28,.88) 91%,rgba(8,14,28,0))"
+        vidro = "linear-gradient(90deg,rgba(8,14,28,0) 0%,rgba(8,14,28,0.05) 2%,rgba(8,14,28,0.18) 4%,rgba(8,14,28,0.42) 7%,rgba(8,14,28,0.64) 10%,rgba(8,14,28,0.8) 14%,rgba(8,14,28,0.86) 18%,rgba(8,14,28,0.86) 82%,rgba(8,14,28,0.8) 86%,rgba(8,14,28,0.64) 90%,rgba(8,14,28,0.42) 93%,rgba(8,14,28,0.18) 96%,rgba(8,14,28,0.05) 98%,rgba(8,14,28,0) 100%)"
         dados["card"] = vidro
         for c in cartoes.values(): c["fundo"] = vidro
     arq = M / f"eventos-v{v}.json"; arq.write_text(json.dumps(dados, ensure_ascii=False), encoding="utf-8")
