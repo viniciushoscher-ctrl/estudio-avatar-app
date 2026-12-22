@@ -1,0 +1,20 @@
+{
+ "_doc": "Gerado por walt/roteiros/fechar.py a partir das marcas [walt: ...] do roteiro. antes = toca antes da linha; no_lugar = substitui a narração da linha.",
+ "antes": {
+  "120": [
+   "v08/fala-112"
+  ]
+ },
+ "no_lugar": {
+  "37": [
+   "v06/fala-060",
+   "v06/fala-053"
+  ]
+ },
+ "qr_em": [
+  "v06/fala-053"
+ ],
+ "fundo_painel": "#2f2a14",
+ "cenas_busca": {},
+ "cenas_extra": {}
+}
