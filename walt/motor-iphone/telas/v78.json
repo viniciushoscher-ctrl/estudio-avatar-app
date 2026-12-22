@@ -1,0 +1,1107 @@
+{
+ "telas": {
+  "recents78": {
+   "title": "Recents",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "+222 45 550 147",
+       "v": "3:07 AM"
+      },
+      {
+       "l": "No Caller ID",
+       "v": "9:12 AM"
+      },
+      {
+       "l": "(555) 014-2290",
+       "v": "10:30 AM"
+      },
+      {
+       "l": "Walt Harper",
+       "v": "11:45 AM"
+      },
+      {
+       "l": "Spam Risk",
+       "v": "12:20 PM"
+      },
+      {
+       "l": "County Sheriff",
+       "v": "2:05 PM"
+      },
+      {
+       "l": "(555) 013-7716 (2)",
+       "v": "3:40 PM"
+      },
+      {
+       "l": "Voicemail",
+       "v": "4:15 PM"
+      },
+      {
+       "l": "(555) 016-3348",
+       "v": "6:02 PM"
+      }
+     ]
+    }
+   ]
+  },
+  "settings": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular"
+      },
+      {
+       "l": "Personal Hotspot",
+       "ic": "hotspot",
+       "v": "Off"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility"
+      },
+      {
+       "l": "Action Button",
+       "ic": "actionbutton"
+      },
+      {
+       "l": "Apple Intelligence & Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera"
+      },
+      {
+       "l": "Control Center",
+       "ic": "controlcenter"
+      },
+      {
+       "l": "Display & Brightness",
+       "ic": "display"
+      },
+      {
+       "l": "Home Screen & App Library",
+       "ic": "homescreen"
+      },
+      {
+       "l": "Search",
+       "ic": "search"
+      },
+      {
+       "l": "StandBy",
+       "ic": "standby"
+      },
+      {
+       "l": "Wallpaper",
+       "ic": "wallpaper"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Notifications",
+       "ic": "notifications"
+      },
+      {
+       "l": "Sounds & Haptics",
+       "ic": "sounds"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus"
+      },
+      {
+       "l": "Screen Time",
+       "ic": "screentime"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Face ID & Passcode",
+       "ic": "faceid"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Game Center",
+       "ic": "gamecenter"
+      },
+      {
+       "l": "iCloud",
+       "ic": "icloud"
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "ic": "wallet"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Apps",
+       "ic": "apps"
+      }
+     ]
+    }
+   ],
+   "app": "Settings"
+  },
+  "dndpeople": {
+   "title": "People",
+   "de": [
+    "dnd",
+    "People"
+   ],
+   "groups": [
+    {
+     "h": "Allow Notifications From",
+     "rows": [
+      {
+       "l": "Add People",
+       "blue": 1,
+       "noic": 1
+      }
+     ]
+    },
+    {
+     "h": "Also Allow",
+     "rows": [
+      {
+       "l": "Calls From",
+       "v": "Favorites"
+      },
+      {
+       "l": "Allow Repeated Calls",
+       "tog": 0
+      }
+     ],
+     "f": "When enabled, a second call from the same person within three minutes will not be silenced."
+    }
+   ]
+  },
+  "livevm": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#3a3f4a,#15171c)\"></div><div style=\"position:absolute;top:260px;left:0;right:0;text-align:center\"><div style=\"font:400 44px Inter;color:#d1d1d6\">Live Voicemail</div><div style=\"font:500 96px Inter;margin-top:18px\">Mary</div></div><div data-l=\"Live Voicemail\" style=\"position:absolute;left:70px;right:70px;top:620px;border-radius:50px;background:rgba(255,255,255,.12);padding:50px\"><div style=\"font:600 40px Inter;color:#d1d1d6\">Live Voicemail</div><div style=\"font:400 52px Inter;margin-top:24px;line-height:1.35\">Hi Dad, it’s Mary, the car broke down on Route 9, can you<span style=\"color:#0A84FF\">…</span></div></div><div data-l=\"Answer\" style=\"position:absolute;left:480px;top:1950px;width:210px;text-align:center\"><div style=\"width:210px;height:210px;border-radius:50%;background:#30D158;display:flex;align-items:center;justify-content:center;font:400 90px Inter\">✆</div><div style=\"font:400 40px Inter;margin-top:20px\">Answer</div></div>"
+  },
+  "phoneset": {
+   "title": "Phone",
+   "de": [
+    "apps",
+    "Phone"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "My Number",
+       "v": "+1 (555) 010-7731",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "h": "Calls",
+     "rows": [
+      {
+       "l": "Announce Calls",
+       "v": "Never"
+      },
+      {
+       "l": "Call Forwarding"
+      },
+      {
+       "l": "Call Waiting"
+      },
+      {
+       "l": "Show My Caller ID"
+      }
+     ]
+    },
+    {
+     "h": "Screen Unknown Callers",
+     "l": "Screen Unknown Callers",
+     "rows": [
+      {
+       "l": "Never",
+       "ck": 1,
+       "noic": 1
+      },
+      {
+       "l": "Ask Reason for Calling",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "Silence",
+       "ck": 0,
+       "noic": 1
+      }
+     ],
+     "f": "Calls from unknown numbers will be asked for more information before iPhone rings."
+    },
+    {
+     "rows": [
+      {
+       "l": "Unknown Callers",
+       "tog": 0
+      }
+     ],
+     "f": "Calls from unknown numbers are removed from your Recents list and sent to the Unknown Callers list."
+    },
+    {
+     "rows": [
+      {
+       "l": "Live Voicemail",
+       "tog": 1
+      },
+      {
+       "l": "Blocked Contacts"
+      },
+      {
+       "l": "SMS/Call Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "screening": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#3a3f4a,#15171c)\"></div><div style=\"position:absolute;top:260px;left:0;right:0;text-align:center\"><div style=\"font:400 44px Inter;color:#d1d1d6\">Screening · Asked reason for calling</div><div style=\"font:500 96px Inter;margin-top:18px\">(555) 018-4432</div></div><div style=\"position:absolute;left:70px;right:70px;top:620px;border-radius:50px;background:rgba(255,255,255,.12);padding:50px\"><div style=\"font:600 40px Inter;color:#d1d1d6\">Call Screening</div><div style=\"font:400 50px Inter;margin-top:24px;line-height:1.35\">“Hi, this is Linda from Doctor Bennett’s office, about your appointment Thursday.”</div></div><div data-l=\"Decline\" style=\"position:absolute;left:150px;top:1950px;width:210px;text-align:center\"><div style=\"width:210px;height:210px;border-radius:50%;background:#FF3B30;display:flex;align-items:center;justify-content:center;font:400 90px Inter\">✆</div><div style=\"font:400 40px Inter;margin-top:20px\">Decline</div></div><div data-l=\"Answer\" style=\"position:absolute;left:810px;top:1950px;width:210px;text-align:center\"><div style=\"width:210px;height:210px;border-radius:50%;background:#30D158;display:flex;align-items:center;justify-content:center;font:400 90px Inter\">✆</div><div style=\"font:400 40px Inter;margin-top:20px\">Answer</div></div><div data-l=\"Ask Reason for Calling\" style=\"position:absolute;left:70px;right:70px;top:620px;height:420px;opacity:0\"></div>",
+   "html2": ""
+  },
+  "contactcard": {
+   "app": "Phone",
+   "title": "",
+   "navR": "Done",
+   "navL": "Cancel",
+   "html": "<div style=\"text-align:center;padding-top:40px\"><div style=\"width:240px;height:240px;border-radius:50%;background:#8E8E93;margin:0 auto;display:flex;align-items:center;justify-content:center;font:700 110px Inter\">MH</div><div style=\"font:600 78px Inter;margin-top:30px\">Mary Harper</div><div style=\"font:400 44px Inter;color:#8E8E93;margin-top:8px\">Daughter</div></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "mobile",
+       "v": "(555) 014-2271",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Ringtone",
+       "v": "Default"
+      },
+      {
+       "l": "Text Tone",
+       "v": "Default"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "add url",
+       "blue": 1,
+       "noic": 1
+      }
+     ]
+    }
+   ]
+  },
+  "home": {
+   "tipo": "home",
+   "apps": [
+    [
+     "mail",
+     "Mail"
+    ],
+    [
+     "calendar",
+     "Calendar"
+    ],
+    [
+     "photos",
+     "Photos"
+    ],
+    [
+     "camera",
+     "Camera"
+    ],
+    [
+     "clock",
+     "Clock"
+    ],
+    [
+     "weather",
+     "Weather"
+    ],
+    [
+     "notes",
+     "Notes"
+    ],
+    [
+     "maps",
+     "Maps"
+    ],
+    [
+     "settings",
+     "Settings"
+    ],
+    [
+     "appstore",
+     "App Store"
+    ],
+    [
+     "magnifier",
+     "Magnifier"
+    ],
+    [
+     "translate",
+     "Translate"
+    ],
+    [
+     "health",
+     "Health"
+    ],
+    [
+     "walletapp",
+     "Wallet"
+    ],
+    [
+     "findmy",
+     "Find My"
+    ],
+    [
+     "passwords",
+     "Passwords"
+    ]
+   ],
+   "dock": [
+    [
+     "phone",
+     "Phone"
+    ],
+    [
+     "safari",
+     "Safari"
+    ],
+    [
+     "messages",
+     "Messages"
+    ],
+    [
+     "music",
+     "Music"
+    ]
+   ]
+  },
+  "dnd": {
+   "title": "Do Not Disturb",
+   "de": [
+    "focus",
+    "Do Not Disturb"
+   ],
+   "html": "<div style=\"text-align:center;margin:10px 0 40px\"><div style=\"width:180px;height:180px;border-radius:50%;background:#5E5CE6;margin:0 auto;display:flex;align-items:center;justify-content:center\"><svg width=\"100\" height=\"100\" viewBox=\"0 0 24 24\"><path d=\"M15 3a9 9 0 1 0 6 15.5A8 8 0 0 1 15 3z\" fill=\"#fff\"/></svg></div></div>",
+   "groups": [
+    {
+     "h": "Allow Notifications",
+     "rows": [
+      {
+       "l": "People",
+       "v": "None allowed",
+       "go": "dndpeople"
+      },
+      {
+       "l": "Apps",
+       "v": "None allowed"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Focus Status",
+       "v": "On"
+      },
+      {
+       "l": "Intelligent Breakthrough & Silencing",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "h": "Customize Screens",
+     "rows": [
+      {
+       "l": "Lock Screen",
+       "v": "Dim"
+      }
+     ]
+    },
+    {
+     "h": "Set a Schedule",
+     "f": "Have this Focus turn on automatically at a set time, location, or while using a certain app.",
+     "rows": [
+      {
+       "l": "Set a Schedule",
+       "blue": 1,
+       "noic": 1
+      }
+     ]
+    }
+   ]
+  },
+  "apps": {
+   "title": "Apps",
+   "de": [
+    "settings",
+    "Apps"
+   ],
+   "idx": true,
+   "search": "Search Apps",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Default Apps",
+       "ic": "L:✓:#8E8E93",
+       "sub": "Manage default apps on iPhone"
+      },
+      {
+       "l": "Hidden Apps",
+       "ic": "L:⊘:#8E8E93",
+       "sub": "1 app"
+      }
+     ]
+    },
+    {
+     "h": "A",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "App Store",
+       "ic": "appstore"
+      }
+     ]
+    },
+    {
+     "h": "B",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Books",
+       "ic": "books"
+      }
+     ]
+    },
+    {
+     "h": "C",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Calendar",
+       "ic": "calendar"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera"
+      },
+      {
+       "l": "Clock",
+       "ic": "clock"
+      },
+      {
+       "l": "Contacts",
+       "ic": "contacts"
+      }
+     ]
+    },
+    {
+     "h": "F",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "FaceTime",
+       "ic": "facetime"
+      },
+      {
+       "l": "Files",
+       "ic": "files"
+      },
+      {
+       "l": "Find My",
+       "ic": "findmy"
+      }
+     ]
+    },
+    {
+     "h": "H",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Health",
+       "ic": "health"
+      }
+     ]
+    },
+    {
+     "h": "M",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Mail",
+       "ic": "mail"
+      },
+      {
+       "l": "Maps",
+       "ic": "maps"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages"
+      },
+      {
+       "l": "Music",
+       "ic": "music"
+      }
+     ]
+    },
+    {
+     "h": "N",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Notes",
+       "ic": "notes"
+      }
+     ]
+    },
+    {
+     "h": "P",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Passwords",
+       "ic": "passwords"
+      },
+      {
+       "l": "Phone",
+       "ic": "phone"
+      },
+      {
+       "l": "Photos",
+       "ic": "photos"
+      }
+     ]
+    },
+    {
+     "h": "R",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Reminders",
+       "ic": "reminders"
+      }
+     ]
+    },
+    {
+     "h": "S",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Safari",
+       "ic": "safari"
+      },
+      {
+       "l": "Shortcuts",
+       "ic": "shortcuts"
+      }
+     ]
+    },
+    {
+     "h": "T",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Translate",
+       "ic": "translate"
+      }
+     ]
+    },
+    {
+     "h": "W",
+     "hc": "letra",
+     "rows": [
+      {
+       "l": "Wallet",
+       "ic": "walletapp"
+      },
+      {
+       "l": "Weather",
+       "ic": "weather"
+      }
+     ]
+    }
+   ]
+  },
+  "focus": {
+   "title": "Focus",
+   "de": [
+    "settings",
+    "Focus"
+   ],
+   "navR": "+",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Do Not Disturb",
+       "ic": "focus",
+       "v": "On",
+       "go": "dnd"
+      },
+      {
+       "l": "Personal",
+       "ic": "person",
+       "v": "Set Up"
+      },
+      {
+       "l": "Sleep",
+       "ic": "focus",
+       "v": "Set Up"
+      },
+      {
+       "l": "Work",
+       "ic": "general",
+       "v": "Set Up"
+      }
+     ]
+    },
+    {
+     "f": "Focus lets you customize your device and silence calls and notifications. Turn it on and off in Control Center.",
+     "rows": [
+      {
+       "l": "Share Across Devices",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Focus Status",
+       "v": "On"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "tally": {
+   "titulo": "<style>#card-tally li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-tally li em{font-size:61px;margin-top:6px}#card-tally li span{top:90px}#card-tally .rod{bottom:100px;font-size:50px}</style>Nine strange calls",
+   "rod": "We count at the end",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "1 to 3",
+     "they’re just warming up"
+    ],
+    [
+     "4 to 6",
+     "an ordinary phone"
+    ],
+    [
+     "7 to 9",
+     "your number is on a lot of lists"
+    ]
+   ],
+   "sub": "Make a mark for each one you’ve had",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#05070c)"
+  },
+  "one": {
+   "titulo": "<style>#card-one .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-one .corpo b{font-weight:800}#card-one .rod{bottom:100px;font-size:50px}</style>#1 · One ring, then nothing",
+   "rod": "Don’t call back",
+   "tipo": "texto",
+   "emo": "🔔",
+   "corpo": "They want <b>you</b> to call <b>them</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#05070c)"
+  },
+  "codes": {
+   "titulo": "<style>#card-codes li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-codes li em{font-size:61px;margin-top:6px}#card-codes li span{top:90px}#card-codes .rod{bottom:100px;font-size:50px}</style>Not every number is local",
+   "rod": "Named in FCC one-ring warnings",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "222",
+     "Mauritania, in Africa"
+    ],
+    [
+     "232",
+     "Sierra Leone, in Africa"
+    ]
+   ],
+   "sub": "These look like area codes, but aren’t",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#05070c)"
+  },
+  "bill": {
+   "titulo": "<style>#card-bill li{font-size:76px;padding:82px 40px 82px 150px;margin-bottom:38px;border-radius:34px}#card-bill li em{font-size:61px;margin-top:6px}#card-bill li span{top:89px}#card-bill .rod{bottom:100px;font-size:50px}</style>If you already called back",
+   "rod": "#1 · One ring",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Hang up as soon as you notice",
+     ""
+    ],
+    [
+     "Look at your next phone bill",
+     ""
+    ],
+    [
+     "Dispute charges with your carrier",
+     ""
+    ],
+    [
+     "Ask to block international calls",
+     ""
+    ],
+    [
+     "Report it at fcc.gov/complaints",
+     ""
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#05070c)"
+  },
+  "two": {
+   "titulo": "<style>#card-two .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-two .corpo b{font-weight:800}#card-two .rod{bottom:100px;font-size:50px}</style>#2 · You say hello, nobody’s there",
+   "rod": "Say nothing, hang up",
+   "tipo": "texto",
+   "emo": "🤐",
+   "corpo": "Often a <b>machine</b>, dialing many people at once",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#05070c)"
+  },
+  "three": {
+   "titulo": "<style>#card-three .corpo{font-size:104px;line-height:1.28;left:110px;right:110px}#card-three .corpo b{font-weight:800}#card-three .rod{bottom:100px;font-size:50px}</style>#3 · A number that looks like yours",
+   "rod": "It’s called neighbor spoofing",
+   "tipo": "texto",
+   "emo": "🏘️",
+   "corpo": "Same area code. Same first numbers. <b>Not your neighbor.</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#05070c)"
+  },
+  "four": {
+   "titulo": "<style>#card-four .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-four .corpo b{font-weight:800}#card-four .rod{bottom:100px;font-size:50px}</style>#4 · Your own number is calling",
+   "rod": "Don’t answer, don’t call back",
+   "tipo": "texto",
+   "emo": "🪞",
+   "corpo": "You’re not hacked. The number is <b>a mask</b>.",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#05070c)"
+  },
+  "used": {
+   "titulo": "<style>#card-used .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-used .corpo b{font-weight:800}#card-used .rod{bottom:100px;font-size:50px}</style>“Why did you call me?”",
+   "rod": "It usually passes in a while",
+   "tipo": "texto",
+   "emo": "😠",
+   "corpo": "Somebody is <b>wearing</b> your number",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#05070c)"
+  },
+  "five": {
+   "titulo": "<style>#card-five .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-five .corpo b{font-weight:800}#card-five .rod{bottom:100px;font-size:50px}</style>#5 · Press one",
+   "rod": "Don’t press, hang up",
+   "tipo": "texto",
+   "emo": "1️⃣",
+   "corpo": "Any button tells them <b>somebody’s home</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#05070c)"
+  },
+  "six": {
+   "titulo": "<style>#card-six .corpo{font-size:104px;line-height:1.28;left:110px;right:110px}#card-six .corpo b{font-weight:800}#card-six .rod{bottom:100px;font-size:50px}</style>#6 · The sheriff on your screen",
+   "rod": "Call the real number yourself",
+   "tipo": "texto",
+   "emo": "⭐",
+   "corpo": "The name on the screen can be <b>typed by anyone</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#05070c)"
+  },
+  "seven": {
+   "titulo": "<style>#card-seven .corpo{font-size:104px;line-height:1.28;left:110px;right:110px}#card-seven .corpo b{font-weight:800}#card-seven .rod{bottom:100px;font-size:50px}</style>#7 · Two calls in a row",
+   "rod": "Allow Repeated Calls",
+   "tipo": "texto",
+   "emo": "🔁",
+   "corpo": "The second call can get through <b>Do Not Disturb</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#05070c)"
+  },
+  "eight": {
+   "titulo": "<style>#card-eight .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-eight .corpo b{font-weight:800}#card-eight .rod{bottom:100px;font-size:50px}</style>#8 · Half a voicemail",
+   "rod": "The missing half is the bait",
+   "tipo": "texto",
+   "emo": "📼",
+   "corpo": "“…regarding your case. Call us before five.”",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#05070c)"
+  },
+  "nine": {
+   "titulo": "<style>#card-nine .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-nine .corpo b{font-weight:800}#card-nine .rod{bottom:100px;font-size:50px}</style>#9 · “Can you hear me?”",
+   "rod": "Hang up, don’t play",
+   "tipo": "texto",
+   "emo": "👂",
+   "corpo": "A question that wants a <b>yes</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#05070c)"
+  },
+  "rule": {
+   "titulo": "<style>#card-rule .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-rule .corpo b{font-weight:800}#card-rule .rod{bottom:100px;font-size:50px}</style>The rule for all nine",
+   "rod": "And I’ll call the number I already have",
+   "tipo": "texto",
+   "emo": "📞",
+   "corpo": "<b>“If it matters, they’ll leave a message.”</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#05070c)"
+  },
+  "know": {
+   "titulo": "<style>#card-know .col p{font-size:58px}#card-know .col h5{font-size:66px}#card-know .rod{bottom:100px;font-size:50px}</style>Be honest about it",
+   "rod": "FCC and FTC advice",
+   "tipo": "compara",
+   "esq": {
+    "t": "ONLY A GUESS",
+    "itens": [
+     "Why one silent call happened",
+     "Who is behind it",
+     "How they got you"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "WHAT WE KNOW",
+    "itens": [
+     "One ring wants a callback",
+     "Caller ID can be faked",
+     "Buttons bring more calls"
+    ],
+    "cls": "good"
+   },
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#05070c)"
+  },
+  "quiz": {
+   "titulo": "<style>#card-quiz .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-quiz .corpo b{font-weight:800}#card-quiz .rod{bottom:100px;font-size:50px}</style>Your turn",
+   "rod": "Say it out loud",
+   "tipo": "texto",
+   "emo": "🎧",
+   "corpo": "Which number is this?",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#05070c)"
+  },
+  "polite": {
+   "titulo": "<style>#card-polite li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px}#card-polite li em{font-size:61px;margin-top:6px}#card-polite li span{top:90px}#card-polite .rod{bottom:100px;font-size:50px}</style>If hanging up feels rude",
+   "rod": "Don’t wait for an answer",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "“No, thank you. Goodbye.”",
+     ""
+    ],
+    [
+     "“Please mail it to me.”",
+     ""
+    ],
+    [
+     "“I don’t do business on the telephone.”",
+     ""
+    ]
+   ],
+   "sub": "Say one, then hang up",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#05070c)"
+  },
+  "real": {
+   "titulo": "<style>#card-real li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-real li em{font-size:61px;margin-top:6px}#card-real li span{top:90px}#card-real .rod{bottom:100px;font-size:50px}</style>Strange, but often real",
+   "rod": "Good strangers say who they are first",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Hospital or doctor",
+     "may hide the number"
+    ],
+    [
+     "Someone at your gate",
+     "driver, plumber"
+    ],
+    [
+     "The pharmacy’s robot",
+     "never asks for money"
+    ],
+    [
+     "County emergency alert",
+     "storm, fire, water"
+    ]
+   ],
+   "sub": "Don’t miss these",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#05070c)"
+  },
+  "kinds": {
+   "titulo": "<style>#card-kinds li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-kinds li em{font-size:61px;margin-top:6px}#card-kinds li span{top:90px}#card-kinds .rod{bottom:100px;font-size:50px}</style>Three choices for unknown numbers",
+   "rod": "The middle one is mine",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Never",
+     "every call rings"
+    ],
+    [
+     "Ask Reason for Calling",
+     "the phone asks first"
+    ],
+    [
+     "Silence",
+     "straight to voicemail"
+    ]
+   ],
+   "sub": "Settings › Apps › Phone",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#05070c)"
+  },
+  "save": {
+   "titulo": "<style>#card-save li{font-size:70px;padding:37px 40px 37px 150px;margin-bottom:35px;border-radius:34px}#card-save li em{font-size:56px;margin-top:6px}#card-save li span{top:77px}#card-save .rod{bottom:100px;font-size:50px}</style>Save these before you start",
+   "rod": "Ten minutes, once",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Doctor and dentist",
+     ""
+    ],
+    [
+     "Pharmacy",
+     ""
+    ],
+    [
+     "Bank",
+     "number on your card"
+    ],
+    [
+     "The kids’ schools",
+     ""
+    ],
+    [
+     "Repair people you’re waiting for",
+     ""
+    ]
+   ],
+   "sub": "So they always ring",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#05070c)"
+  },
+  "free": {
+   "titulo": "<style>#card-free li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-free li em{font-size:61px;margin-top:6px}#card-free li span{top:90px}#card-free .rod{bottom:100px;font-size:50px}</style>Three free helpers",
+   "rod": "No one should charge you for these",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "donotcall.gov",
+     "stops honest salespeople"
+    ],
+    [
+     "Your phone company",
+     "ask for its free spam blocker"
+    ],
+    [
+     "fcc.gov/complaints",
+     "report the bad ones"
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#05070c)"
+  },
+  "summary": {
+   "titulo": "<style>#card-summary li{font-size:48px;padding:24px 40px 24px 150px;margin-bottom:24px;border-radius:34px}#card-summary li em{font-size:39px;margin-top:6px}#card-summary li span{top:40px}#card-summary .rod{bottom:100px;font-size:50px}</style>Nine calls, one page",
+   "rod": "If it matters, they’ll leave a message",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "One ring",
+     "never call back"
+    ],
+    [
+     "Nobody there",
+     "hang up quietly"
+    ],
+    [
+     "Looks local, or it’s your number",
+     "a mask"
+    ],
+    [
+     "Press one",
+     "press nothing"
+    ],
+    [
+     "The sheriff, the bank",
+     "call them yourself"
+    ],
+    [
+     "Twice in a row",
+     "check your contacts"
+    ],
+    [
+     "Half a voicemail",
+     "look up the number"
+    ],
+    [
+     "Can you hear me?",
+     "hang up"
+    ]
+   ],
+   "revelar": 0,
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#05070c)"
+  }
+ },
+ "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#05070c)"
+}
