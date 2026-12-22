@@ -12,7 +12,7 @@
 
 A doctor you trust, selling a powder. A famous face, giving money away. A bear on a trampoline. Six videos, and a computer made them. In this one Walt doesn't teach you to count fingers, because that stopped working. He shows how each trick is done, like a magic show, and then the four questions that work even when your eyes can't tell. You'll also see how to use your iPhone to look for the original, where YouTube puts its AI label, what Google's Gemini can check and what it can't, and what to do if you already bought something.
 
-The six videos, the doctor, the product and the people in the stories are made-up examples. About this channel: Walt is a presenter character, and his picture and voice are made with AI tools. The tips and the sources are real, and you can check every one below.
+The six videos, the doctor, the product and the people in the stories are made-up examples. The tips and the sources are real, and you can check every one below.
 
 📘 My printable workbook, The Phone Security Guide, has 45 methods for your phone (iPhone and Android), in big letters, with boxes to tick: https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
