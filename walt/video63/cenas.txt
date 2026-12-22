@@ -1,0 +1,554 @@
+# mesma linguagem do 61 (ver walt/cinema/plano.py); abertura: noite da atualização, tom de filme, luz de fim de tarde
+1 . img w_noite in "Updated<br><b>last night</b>?"
+1 :turn img relogio_3h lento "Turn off<br>these <b>6</b>"
+2 . fone "Every place<br>you’ve <b>been</b>"
+3 . img filha_msg in "<b>Rewritten</b><br>by your phone"
+3 :and img w_choque in "…and <b>wrong</b>"
+4 . fone "Learning from<br>your <b>bank</b>"
+4 :and img w_sol in z1.1 "Nobody <b>asked</b>"
+5 . img vidro_molhado in "Like <b>wet glass</b>"
+5 :Who img w_sol dir z1.15
+6 . img loja_velha in "Go back to<br>the <b>old one</b>?"
+6 :And numero No "<b>Don’t.</b>"
+6 :closes img cofre in "It closes<br><b>security holes</b>"
+6 :six img interruptores dir "<b>6</b> new habits"
+7 . numero 2 "The one that <b>got me</b>"
+7 :My img barbeiro in "It knew my <b>barber</b>"
+7 :I'll img mapa_papel dir
+8 . walt v08/fala-113 I'm Walt. "Walt Harper<small>Walter Harper Tips</small>"
+8 :We're img interruptores in z1.1 "<b>You</b> choose<br>what stays"
+8 :One img w_varanda in
+8 :switch img w_varanda dir z1.15 "Switch it <b>back</b><br>anytime"
+9 . mapa 0
+9 :worth mapa 1
+9 :ten mapa 2
+9 :quiet mapa 3
+9 :easier mapa 4
+9 :chapters img w_varanda in z1.1 "Chapters in the<br><b>description</b>"
+9+ . walt v08/fala-095 I'll stop so you can write it down.
+10 . fone
+11 . fone
+12 . fone
+12 :but img vidro_molhado dir z1.15 "Words get <b>lost</b>"
+13 . img netos_foto in
+13 :With fone
+14 . fone
+14 :Much img w_sol in z1.05 "<b>Easier</b> on<br>the eyes"
+15 . fone
+16 . pausa vidro_molhado "Take your time.<br><b>I’ll wait.</b>"
+17 . fone "Try <b>Tinted</b><br>first"
+17 :switch img interruptores dir z1.15 "Settings › Accessibility ›<br>Display & Text Size ›<br><b>Reduce Transparency</b>"
+18 . placar 0/6 "Count the ones<br>already <b>on</b>"
+18 :I img w_choque in z1.15 "I had <b>5 of 6</b>"
+19 . img w_varanda dir z1.05 "<b>My</b> phone again"
+19+ . walt v08/fala-096
+19+ . qr v08/fala-097
+20 . fone
+21 . fone
+21 :Glass img leitora in "Now you can<br><b>read it</b>"
+22 . fone
+23 . fone
+24 . img mapa_papel in "Does a map<br><b>forget</b>?"
+24 :doesn't. numero No "It keeps a <b>list</b>"
+24 :When fone
+24 :restaurants img restaurante in
+24 :so fone
+25 . fone
+25 :stops img mapa_papel dir z1.15 "No more <b>list</b>"
+26 . fone
+27 . fone
+27 :Maps img clinica_carro in "Gets you there.<br><b>Doesn’t watch.</b>"
+28 . fone
+29 . fone
+30 . fone
+30 :But img curioso in "Anyone with<br>your <b>passcode</b>"
+30 :Someone img curioso dir z1.2
+31 . img mapa_papel esq z1.05 "Maps › Places ›<br>Visited Places ›<br><b>Clear History</b>"
+31+ . walt v06/fala-057
+32 . pausa mapa_papel "Worth the<br><b>extra minute</b>"
+33 . img restaurante dir z1.1 "Save it to<br><b>Favorites</b>"
+33 :decide img w_varanda in z1.2 "<b>You</b> decide"
+34 . img barbeiro dir z1.1 "My barber doesn’t<br>need a <b>diary</b>"
+34 :number img banco in "<b>#5</b> is the<br>bank one"
+35 . fone
+36 . fone
+36 :But img filha_msg dir z1.15 "Sometimes<br><b>wrong</b>"
+37 . img filha_carro in "“I’m fine, but<br>the <b>car</b> isn’t”"
+37 :summary img w_choque dir z1.2 "“<b>Car accident</b>”"
+38 . fone
+38 :Now img filha_msg in z1.2 "The <b>real</b> words"
+39 . fone
+40 . fone
+41 . fone
+42 . img farmacia_carta in "Missed<br>for <b>hours</b>"
+42 :If fone
+43 . img neta_escreve in "Typos <b>and all</b>"
+44 . img w_noite dir z1.15 "Read it <b>all</b>.<br>Then breathe."
+45 . fone
+46 . fone
+46 :If img w_cozinha_siri in "What you <b>say</b><br>to Siri"
+47 . fone
+48 . fone
+48 :It img w_cozinha_siri dir z1.15 "Not from<br><b>my kitchen</b>"
+49 . fone
+49 :That's img interruptores in z1.2 "A <b>daily</b> report"
+50 . fone
+51 . fone
+52 . fone
+53 . img banco dir z1.05 "More than<br><b>I want</b>"
+53 :Tap fone
+54 . fone
+55 . fone
+55 :Do img cofre dir z1.15 "Private <b>stays</b><br>private"
+56 . fone
+57 . fone
+57 :Siri img pressao in "Blood pressure ≠<br><b>kitchen timer</b>"
+58 . fone
+59 . fone
+60 . fone
+61 . fone
+61 :telling img relogio_3h dir z1.15 "Nobody <b>asked</b>"
+62 . fone
+62 :When img foto_errada in "To the <b>wrong</b><br>person"
+62 :If fone
+63 . fone
+64 . fone
+65 . placar 6/6 "<b>All 6!</b> How many were on?"
+65 :Write img caderno dir "Your <b>number</b><br>in the comments"
+66 . img cofre in z1.1 "<b>Keep</b> these on"
+66 :Those img w_varanda in z1.1 "They <b>protect</b> you"
+67 . walt v08/fala-101
+68 . lista
+69 . lista
+70 . lista
+71 . lista
+72 . img folhinha in "<i>PART 2</i>One <b>honest</b> week"
+73 . img w_varanda esq z1.15
+73 :And img poeira in "A year.<br><b>Ignored.</b>"
+74 . img caderno in "One feature<br><b>a day</b>"
+74 :If img lixeira in "Useless?<br><b>Off.</b>"
+75 . img folhinha dir z1.15
+75 :Some img lixeira dir z1.1
+76 . img lago in "Tuesday<br><b>saved this</b>"
+77 . img caixas_iphone in "Do you<br><b>have it</b>?"
+77 :The img caixas_iphone dir z1.15 "<b>iPhone 15 Pro</b><br>16 and newer"
+78 . img loja_velha dir z1.1
+78 :notice img w_varanda in z1.05 "A new<br><b>Siri</b> app"
+78 :older, img poeira dir z1.1 "Older phone?<br><b>That’s fine</b>"
+78 :Sunday, img lixeira in z1.15 "One got<br><b>thrown out</b>"
+79 . img w_bravo in "<i>MONDAY</i>An <b>angry</b> email"
+79 :type img dois_dedos in "<b>Two</b> fingers"
+80 . fone
+81 . fone
+81 :There's img w_bravo dir z1.1 "“<b>Friendly</b>”"
+81 :verdict carimbo KEEP "Letter checker"
+82 . img lago dir z1.05 "<i>TUESDAY</i>The <b>eraser</b>"
+82 :And img laranja in "Who’s <b>that</b>?"
+83 . fone
+83 :Then img laranja dir z1.25 "<b>Circle</b> him"
+84 . fone "He <b>disappeared</b>"
+84 :Just img lago in z1.15 "Just <b>her</b>"
+84 :printed img geladeira_foto in
+85 . fone
+85 :Verdict? carimbo KEEP "Keep, keep, <b>keep</b>"
+86 . img esposa_geladeira in "<b>Good</b> tears"
+87 . img celular_vibra in "<i>WEDNESDAY</i>The <b>short</b><br>version"
+88 . fone "30 messages,<br><b>1 line</b>"
+88 :Mary, img jantar_plano in "Sunday dinner.<br><b>Ruth brings pie.</b>"
+89 . fone
+89 :Once img neto_confuso in "“In <b>trouble</b>”?<br>He wasn’t."
+89 :Verdict? carimbo KEEP "…but <b>double-check</b>"
+90 . img espera in "<i>THURSDAY</i>Everybody<br><b>hears you</b>"
+91 . fone "Just<br><b>type</b> it"
+92 . fone
+92 :Nobody img espera dir z1.15 "Nobody <b>knows</b>"
+92 :Verdict? carimbo KEEP "For every <b>waiting room</b>"
+93 . img igreja in "<i>FRIDAY</i>The camera<br>that <b>reads</b>"
+93 :Normally img caderno esq z1.1
+94 . img w_flyer in "Press and <b>hold</b><br>the camera button"
+94 :read img folhinha in z1.2 "On my calendar.<br><b>One tap.</b>"
+94 :some img w_flyer dir z1.15 "Or the <b>Action button</b>"
+95 . carimbo KEEP "The camera that <b>reads</b>"
+95 :Though img folhinha dir z1.05 "Old <b>habits</b>"
+96 . walt v05/fala-035
+97 . guia
+98 . img barco in "<i>SATURDAY</i>A <b>silly</b> one"
+99 . fone
+99 :grandpa img barco dir z1.15 "“<b>Grandpa</b> fishing in<br>a tiny boat”"
+100 . fone
+100 :She img neta_escreve dir z1.1 "She sent<br><b>nine</b>"
+100 :Verdict? carimbo USELESS "…and I <b>loved</b> it"
+101 . img w_varanda in "<i>SUNDAY</i>The <b>verdict</b>"
+101 :Out placar 5/6 "I kept <b>5</b> out of 6"
+101 :The#1 img lago esq z1.1 "Every <b>week</b>"
+102 . img celular_vibra dir z1.1 "I <b>double-check</b>"
+102 :And img cofre esq z1.1 "Most of it stays<br><b>on the phone</b>"
+103 . img w_varanda dir z1.2 "For <b>us</b>?<br>Yes. Mostly."
+104 . lista
+105 . lista
+106 . lista
+107 . lista
+108 . lista
+109 . lista
+110 . lista
+111 . img cronometro in "<i>PART 3</i>10 tricks,<br><b>10 minutes</b>"
+112 . img cronometro dir z1.15
+112 :I've img w_timer in "Starting it<br><b>now</b>"
+113 . img w_timer dir z1.1 "One trick,<br><b>one minute</b>"
+113 :If img piscar in "Don’t <b>blink</b>"
+114 . img receita_escura in "<b>#7</b> saves<br>every recipe"
+115 . img cronometro in z1.25 "<b>Go!</b>"
+116 . img elevador in "<i>TRICK 1</i>The secret<br><b>elevator</b>"
+117 . fone
+118 . fone "Tap the <b>clock</b>"
+118 :It img elevador dir z1.15 "Works almost<br><b>everywhere</b>"
+119 . img palheiro in "<i>TRICK 2</i>Lost an <b>app</b>?"
+120 . fone "Pull<br><b>down</b>"
+121 . fone
+122 . fone
+122 :It's img palheiro dir z1.2 "<b>Fastest</b> way around"
+123 . img calculadora_velha in "<i>TRICK 3</i>Fix a <b>wrong</b><br>number"
+124 . fone "One digit<br><b>too many</b>"
+125 . fone "<b>Swipe</b> to<br>erase one"
+126 . placar 3/10 "<b>3</b> down, 7 to go"
+127 . img bolinha in "<i>TRICK 4</i>The hidden<br><b>trackpad</b>"
+128 . fone "Hold the<br><b>space bar</b>"
+129 . fone
+130 . img ponto in "<i>TRICK 5</i>Two taps,<br><b>one period</b>"
+131 . fone "Space,<br><b>space</b>"
+132 . fone
+133 . fone
+134 . img album in "<i>TRICK 6</i>A <b>picture</b><br>of your screen"
+135 . img maos_botoes in "<b>Side</b> button +<br><b>volume up</b>"
+135 :You'll img maos_botoes dir z1.2 "<b>Click!</b>"
+135 :It img album dir z1.15 "Straight to <b>Photos</b>"
+136 . img cafe in "<b>6</b> tricks.<br>Coffee’s warm."
+137 . numero 7 "This is the <b>one</b>"
+138 . img receita_escura dir z1.15 "<i>TRICK 7</i>The screen that<br><b>goes dark</b>"
+138 :wipe img maos_farinha in
+139 . fone
+140 . fone
+141 . fone
+141 :Now img maos_farinha dir z1.1 "Read a <b>whole</b> step"
+142 . fone
+143 . fone "Not<br><b>Never</b>"
+144 . img letras_finas in "<i>TRICK 8</i><b>Thicker</b> letters"
+145 . fone
+146 . fone
+146 :It's img leitora dir z1.15 "<b>Easiest</b> thing<br>you’ll do"
+147 . img taxi_chuva in "<i>TRICK 9</i>Battery at <b>10%</b>"
+148 . fone
+149 . fone
+150 . fone
+150 :Calls img taxi_chuva dir z1.15 "Calls <b>still work</b>"
+151 . fone
+151 :And img w_timer in z1.2 "<b>Subscribe</b>,<br>it’s free"
+152 . img chaves_carro in "<i>TRICK 10</i>Light in<br>the <b>dark</b>"
+153 . img lanterna in "Lock Screen,<br><b>bottom left</b>"
+153 :Press img lanterna dir z1.2 "Press and <b>hold</b>"
+154 . img chaves_carro dir z1.15 "“Siri, turn on<br>the <b>flashlight</b>”"
+155 . lista
+156 . lista
+157 . lista
+158 . lista
+159 . lista
+160 . lista
+161 . img quarto_noite in "<i>PART 4</i><b>Quiet</b> nights"
+162 . img relogio_3h in z1.1 "<b>2:00 AM</b>"
+162 :Your img celular_vibra in z1.15
+162 :It's img moveis in "Patio furniture.<br><b>On sale.</b>"
+163 . img w_acordado in
+163 :What img filha_noite in "What if<br><b>she calls</b>?"
+164 . img w_acordado dir z1.15 "So we sleep<br><b>badly</b>"
+165 . img quarto_noite dir z1.1 "<b>5</b> questions"
+165 :Question numero 4 "The one that lets<br>you <b>sleep</b>"
+166 . img celular_vibra esq z1.1 "<i>QUESTION 1</i>How do I make<br>it <b>quiet</b>?"
+167 . fone
+168 . fone "Purple<br><b>moon</b>"
+169 . fone
+170 . fone
+171 . fone
+172 . fone
+172 :quiet img quarto_noite in z1.15 "<b>Every</b> night"
+173 . fone "<b>10 PM</b><br>to <b>7 AM</b>"
+174 . walt v05/fala-031 There you go.
+174 :Every img lua in "All by <b>itself</b>"
+175 . img lua dir z1.15 "Look for the<br>little <b>moon</b>"
+176 . img despertador in "Your <b>alarm</b><br>still rings"
+176 :Always. img despertador dir z1.2 "<b>Always.</b>"
+177 . img manha in "Nothing<br><b>gets lost</b>"
+177 :wake img quarto_noite esq z1.1 "It just <b>didn’t<br>wake you</b>"
+178 . img filha_noite dir z1.1 "“What about<br>my <b>kids</b>?”"
+179 . img filha_noite in z1.2 "<i>QUESTION 2</i>What if <b>family</b> calls?"
+180 . fone
+181 . fone
+182 . fone
+183 . fone
+183 :children, img familia_porta in "<b>Your</b> people"
+183 :Nobody img familia_porta dir z1.15 "Nobody <b>else</b>"
+184 . fone
+185 . fone
+186 . fone "Look for<br><b>Calls</b>"
+187 . walt v05/fala-033
+188 . fone
+189 . fone
+190 . fone
+191 . fone "<b>4 or 5</b><br>people"
+191 :Do img familia_porta in z1.15 "At <b>3 AM</b>?<br>Only them."
+192 . fone "<b>2 taps</b><br>to call her"
+193 . img vizinha in "<i>QUESTION 3</i>What if it’s<br>an <b>emergency</b>?"
+193 :hospital. img hospital in
+194 . fone
+195 . fone
+195 :If img telefone_escuro in "<b>2 calls</b><br>in 3 minutes"
+196 . img vendedor in "Calls once,<br><b>gives up</b>"
+196 :Somebody img vizinha dir z1.15 "Calls <b>right back</b>"
+197 . img mae in "On my <b>mother’s</b><br>phone"
+198 . img lua in z1.1 "<i>QUESTION 4</i>Can <b>one person</b><br>always get through?"
+199 . numero Yes "<b>Emergency Bypass</b>"
+199 :and img tesouro in "Hidden in<br>your <b>Contacts</b>"
+199 :Open fone
+200 . fone
+201 . fone
+202 . fone
+203 . fone
+203 :Now img filha_noite dir z1.25 "She <b>rings</b>.<br>Always."
+204 . fone
+205 . fone "Don’t skip<br>the last <b>Done</b>"
+206 . fone
+207 . img familia_porta esq z1.1 "<b>One or two</b><br>people"
+208 . img w_dorme in "Sleep.<br><b>She can reach you.</b>"
+209 . img manha dir z1.1 "<i>QUESTION 5</i>How do I<br><b>turn it off</b>?"
+210 . img maos_botoes in z1.15 "Swipe down from<br>the <b>top right</b>"
+210 :You'll img lua dir z1.05 "Tap the <b>moon</b>"
+211 . img igreja dir z1.1 "Doctor. Movie.<br><b>Church.</b>"
+212 . fone
+213 . fone
+213 :If img w_dorme dir z1.15 "Same steps,<br>tap <b>Sleep</b>"
+214 . lista
+215 . lista
+216 . lista
+217 . lista
+218 . img dois_dedos dir z1.1 "<i>PART 5</i>Easier <b>typing</b>"
+219 . img igreja in z1.15 "“See you<br>at <b>church</b>”"
+219 :and img amigas_ri in "“…at <b>crunch</b>”"
+219 :hit img w_choque in z1.1 "<b>Sent.</b>"
+220 . img neta_escreve in z1.15
+220 :We've img amigas_ri dir z1.15 "<b>Twice</b> this week"
+221 . img dois_dedos in z1.15 "You’re <b>not</b> slow"
+221 :It's img escada in "<b>5</b> levels"
+222 . img escada dir z1.15
+222 :By img casa_endereco in "<b>4 letters</b> =<br>your address"
+223 . img teclas in "<i>LEVEL 1</i><b>Feel</b> every key"
+224 . fone
+225 . fone
+226 . fone
+227 . fone
+227 :Now img dedo_vidro in "A tiny <b>tap</b><br>in your finger"
+228 . fone
+229 . fone
+229 :Some img igreja esq z1.1 "Annoying<br>in <b>church</b>"
+230 . fone "Works even<br>on <b>silent</b>"
+230 :Try img dedo_vidro dir z1.15
+231 . img teclas dir z1.1 "Fewer <b>missed</b><br>letters"
+232 . img ponto dir z1.15 "<i>LEVEL 2</i>The quick<br><b>period</b>"
+233 . fone
+234 . fone
+235 . fone
+235 :We'll img painel_controle in "The <b>control room</b>"
+236 . fone
+237 . fone
+238 . fone
+238 :Perfect img bolo_irmao in "<b>HAPPY<br>BIRTHDAY!</b>"
+239 . fone
+239 :If img dedo_vidro in z1.15 "Slide, <b>then lift</b>"
+239 :Two img escada in z1.2 "Two more,<br><b>then magic</b>"
+240 . img w_fala in "<i>LEVEL 3</i>Let your<br><b>voice</b> type"
+241 . fone
+242 . fone
+243 . fone
+243 :Like img w_fala dir z1.1 "Like a<br><b>voicemail</b>"
+244 . fone "Speak<br><b>normally</b>"
+245 . img caderno in z1.2 "Say it <b>out loud</b>:<br>comma, period"
+246 . fone "“…Sunday<br><b>question mark</b>”"
+247 . fone
+247 :Anywhere img w_varanda esq z1.2 "<b>Anywhere</b> there’s<br>a microphone"
+248 . fone
+248 :noisy img casamento in "Like a mic<br>at a <b>wedding</b>"
+249 . img neta_escreve in z1.05 "She can<br><b>read</b> them"
+249+ . walt v04/fala-012
+250 . img boxe in "<i>LEVEL 4</i>Beat the<br><b>autocorrect</b>"
+251 . fone "Faint<br><b>blue line</b>"
+252 . fone
+253 . fone
+253 :Long img peru in "“<b>Thanksgiving</b>”:<br>3 letters, 1 tap"
+254 . fone
+254 :like img neta_escreve dir z1.2
+255 . fone
+255 :But img boxe dir z1.15 "It’s <b>your</b> phone"
+256 . img celular_deitado in "Turn it <b>sideways</b>"
+256 :If img celular_deitado dir z1.15 "Stuck? Tap the<br><b>rotation lock</b>"
+257 . img escada dir z1.25 "Top of<br>the <b>ladder</b>"
+258 . img casa_endereco dir z1.1 "<i>LEVEL 5</i>4 letters,<br><b>whole address</b>"
+259 . fone
+260 . fone "“<b>omw</b>” =<br>On my way!"
+261 . fone
+262 . fone "The <b>long</b><br>thing"
+263 . fone "The <b>short</b><br>code"
+264 . fone
+265 . fone
+265 :whole img casa_endereco in z1.2 "The <b>whole</b> address"
+266 . fone
+266 :That's img neta_escreve in z1.25 "The <b>cure</b><br>I promised"
+267 . img cofre dir z1.25 "<b>Never</b> passwords<br>or bank numbers"
+268 . lista
+269 . lista
+270 . lista
+271 . lista
+272 . img w_varanda in z1.15 "New software,<br><b>your way</b>"
+273 . guia
+274 . img caderno in z1.1 "What <b>surprised</b><br>you most?"
+275 . walt v06/fala-068
+
+[imagens]
+w_noite = The man sits up in bed at night, his face lit by the glow of a smartphone, dark bedroom, puzzled look, gray t-shirt.
+w_choque = Tight portrait of the man staring at a smartphone with raised eyebrows and open mouth, evening lamp light.
+w_sol = The man stands outside in blazing sun, shading his smartphone screen with one hand and squinting at it, parking lot, harsh light.
+w_varanda = The man sits on a wooden porch at golden hour with a smartphone in his hand, relaxed confident smile, looking at the camera.
+w_cozinha_siri = The man stirs a pot in a kitchen at dusk and talks toward a smartphone lying on the counter, steam in warm light.
+w_bravo = The man frowns angrily while typing with two fingers on a smartphone at a desk covered with insurance papers, evening light.
+w_flyer = The man holds a smartphone up toward a paper flyer pinned on a church notice board, seen from behind his shoulder.
+w_timer = The man holds a round red kitchen timer up to the camera with a playful grin, kitchen counter, warm light.
+w_acordado = The man lies awake in bed at night staring at the ceiling, blue moonlight, a dark smartphone on the nightstand.
+w_dorme = The man sleeps peacefully on his side in bed at night, eyes closed, soft blue moonlight, a dark smartphone on the nightstand.
+w_fala = The man holds a smartphone close to his mouth and talks into its lower edge, smiling, garden bench at sunset.
+relogio_3h = A bedside digital clock glowing in a dark bedroom beside a smartphone with a lit screen, blue night light. Nobody in the picture.
+filha_msg = A woman in her forties with brown hair types on a smartphone beside her car on a roadside at dusk, headlights glowing.
+filha_carro = A woman in her forties with brown hair stands unhurt and smiling with a shrug next to a small car with steam coming out of the open hood, roadside at sunset.
+vidro_molhado = A smartphone seen through a window covered with raindrops, colorful blurred lights refracted in the wet glass, abstract. Nobody in the picture.
+loja_velha = An older man talks with a young phone store employee across a bright counter in the evening, a smartphone lying between them.
+cofre = A heavy steel bank vault door with big round handle, half closed, golden light coming through the gap. Nobody in the picture.
+interruptores = A row of six old brass light switches on a dark green wall, dramatic side light. Nobody in the picture.
+barbeiro = An old fashioned barber shop at dusk, a barber trimming the white hair of an older man in the chair, warm light, red and white pole.
+mapa_papel = An unfolded paper road map on a car hood with a red line and several red pins, golden hour light, an older hand pointing at it.
+netos_foto = Two small laughing grandchildren on a beach at sunset, colorful swimsuits, busy bright picture.
+leitora = An older woman with short gray curly hair reads a smartphone easily under a floor lamp in the evening, relaxed smile, armchair.
+restaurante = A cozy small town diner at night with a glowing window, an older couple sitting inside in a booth, seen from the street.
+clinica_carro = An older woman parks her car in front of a small medical clinic at sunset, holding her purse.
+curioso = A man in his fifties secretly looks at somebody else's smartphone on a coffee table in a dim living room, glancing over his shoulder.
+banco = A grand old stone bank building with columns at dusk, warm lights in the windows. Nobody in the picture.
+farmacia_carta = An older woman at a closed pharmacy at night, looking disappointed at a smartphone, green neon cross light.
+neta_escreve = A twelve year old girl with long brown hair giggles while typing on a smartphone on a sofa, warm evening lamp.
+pressao = Close-up of an older man's arm with a blood pressure cuff on a kitchen table, a home monitor with blank display, evening light.
+foto_errada = An older woman covers her mouth in embarrassment while looking at a smartphone in a dim living room.
+caderno = Older hands writing with a pencil in an open lined notebook by lamp light, blurred smartphone beside it.
+folhinha = A paper wall calendar page with seven empty boxes and a pen hanging on a string, warm kitchen light at dusk. Nobody in the picture.
+poeira = A smartphone covered with dust and a small cobweb on an old wooden shelf, a beam of light, humorous. Nobody in the picture.
+lixeira = A crumpled paper ball flying into a metal wastebasket in a home office, frozen in the air, evening light. Nobody in the picture.
+lago = A woman in her late sixties with shoulder-length silver hair and a white summer dress stands smiling by a calm mountain lake at golden hour.
+laranja = A woman in her late sixties with shoulder-length silver hair and a white summer dress smiles by a mountain lake, and close behind her a funny man in a bright orange shirt waves both arms.
+caixas_iphone = Three modern smartphones with several camera lenses lying side by side on a dark slate surface, dramatic studio light. Nobody in the picture.
+dois_dedos = Close-up of an older man's two index fingers pecking at a glass smartphone lying on a wooden desk, warm lamp light.
+geladeira_foto = A printed photo of a silver haired woman by a lake held by a magnet on a refrigerator door, evening kitchen light. Nobody in the picture.
+esposa_geladeira = A woman in her late sixties with shoulder-length silver hair stands in front of a refrigerator touching a small photo, moved, happy tears, warm kitchen.
+celular_vibra = A smartphone buzzing on a wooden nightstand beside a glass of water with ripples, dark room, glowing screen. Nobody in the picture.
+jantar_plano = A freshly baked cherry pie on a dinner table set for the whole family, candles, warm evening light. Nobody in the picture.
+neto_confuso = A teenage boy with brown hair in a school hallway shrugs with a confused innocent smile, holding a smartphone.
+espera = A quiet doctor's waiting room with several older people sitting, one man in front hides his smartphone close to his chest, late light.
+igreja = A small white wooden church in a green field at golden hour, people in Sunday clothes walking to the door.
+barco = A cheerful grandpa with a white beard fishing in a comically tiny wooden boat on a calm lake at sunrise, whimsical.
+cronometro = A round red vintage kitchen timer on a dark counter, dramatic spotlight. Nobody in the picture.
+piscar = Extreme close-up of an older person's bright blue eye, wrinkles, reflection of a window, dramatic light.
+receita_escura = A smartphone with a completely black screen leaning on a jar next to chopped vegetables and flour, moody evening kitchen. Nobody in the picture.
+elevador = An elegant vintage brass elevator with open doors in an old hotel lobby, warm glow. Nobody in the picture.
+palheiro = A single shiny needle sticking out of a big golden haystack in a barn, sunbeam. Nobody in the picture.
+calculadora_velha = A vintage adding machine with a long curled paper roll on a wooden desk beside grocery receipts, lamp light. Nobody in the picture.
+bolinha = Older fingers gliding over a smooth glowing glass surface in the dark, soft blue light trails, magical.
+ponto = Macro photograph of the period key of a vintage black typewriter, shallow focus, warm lamp light. Nobody in the picture.
+album = An old photo album open on a table with black and white and color family pictures, a smartphone beside it, evening lamp. Nobody in the picture.
+maos_botoes = Close-up of two older hands holding a dark smartphone and pressing the buttons on both of its sides, plain dark background.
+cafe = A steaming cup of coffee beside a red kitchen timer on a wooden table, low sun light. Nobody in the picture.
+maos_farinha = Older hands covered in flour kneading dough on a dark counter, a smartphone standing behind, warm evening kitchen.
+letras_finas = An open book with tiny pale print and a magnifying glass lying on it, dark wooden desk, lamp light. Nobody in the picture.
+taxi_chuva = An older woman with an umbrella on a rainy city street at night holds a smartphone and raises her hand for a yellow taxi, neon reflections.
+chaves_carro = View under a dark car seat: a bunch of keys on the floor mat lit by a narrow beam of light. Nobody in the picture.
+lanterna = An older hand holds up a smartphone whose back flashlight shines a bright beam in a dark garage.
+quarto_noite = A cozy bedroom at night with a made bed, moonlight through the curtains, a dark smartphone on the nightstand. Nobody in the picture.
+moveis = Cheerful patio furniture with a striped umbrella standing absurdly alone under a spotlight at night. Nobody in the picture.
+filha_noite = A woman in her forties with brown hair sits on her bed at night making a phone call, worried face, small lamp.
+lua = A thin bright crescent moon over a quiet small town with a few lit windows, deep blue night. Nobody in the picture.
+despertador = A classic twin bell alarm clock ringing on a nightstand in the first sunlight. Nobody in the picture.
+manha = Curtains opening to a golden sunrise over a small town, a cup of coffee on the window sill, a smartphone beside it. Nobody in the picture.
+familia_porta = A happy family, a daughter in her forties, a son and two kids, stands at the open front door of a house at dusk, warm light from inside.
+vizinha = An older neighbor woman in a robe on a dark porch at night holds a phone to her ear, worried, porch light.
+hospital = The entrance of a hospital at night with bright windows, seen from the street. Nobody in the picture.
+telefone_escuro = A smartphone ringing with a bright glowing screen in complete darkness on a wooden table. Nobody in the picture.
+vendedor = A bored salesman with a headset in a call center hangs up a phone, rows of desks, cold light.
+mae = A very old woman in her nineties with white hair and a knitted shawl holds a smartphone in her lap by a window at sunset, gentle smile.
+tesouro = An old wooden treasure chest slightly open in a dark attic with golden light glowing from inside, dust in the air. Nobody in the picture.
+amigas_ri = Three older women on a porch laugh hard at a smartphone together, golden hour.
+escada = A wooden ladder with five rungs leaning against an old apple tree at sunset. Nobody in the picture.
+casa_endereco = A small white house with a red mailbox and a maple tree with golden autumn leaves, warm evening light. Nobody in the picture.
+teclas = Macro photograph of round keys of an old typewriter being pressed by an older finger, warm dramatic light.
+dedo_vidro = Macro photograph of an older fingertip touching dark glass with a soft glowing ripple around it, black background.
+painel_controle = A vintage control room with hundreds of glowing knobs and switches, dramatic light. Nobody in the picture.
+bolo_irmao = An older man with a gray beard shouts with joy behind a birthday cake with many candles, dark room lit by candles.
+casamento = An older man gives a toast with a microphone at a wedding party at night, string lights, laughing guests.
+boxe = Old red leather boxing gloves hanging on a nail against a brick wall, dramatic light. Nobody in the picture.
+peru = A golden roast turkey on a Thanksgiving table with candles and pumpkins, family blurred behind.
+celular_deitado = Older hands hold a dark smartphone sideways in landscape orientation with both thumbs on it, sofa, evening lamp.
+
+[estilo]
+Cinematic film still, shallow depth of field, rich contrast, warm golden hour and lamp light, deep shadows, natural skin texture.
+
+[sons]
+w_noite = grilos -40 amb
+w_acordado = relogio2 -34 amb
+w_dorme = grilos -40 amb
+w_sol = estrada -38 amb
+w_varanda = grilos -40 amb
+w_cozinha_siri = fritar -37 amb
+w_timer = relogio2 -29 amb
+w_fala = passaros -39 amb
+relogio_3h = relogio2 -33 amb
+filha_msg = estrada -36 amb
+filha_carro = estrada -34 amb
+barbeiro = 260123 -41 amb
+restaurante = 260123 -36 amb
+farmacia_carta = estrada -40 amb
+neta_escreve = riso2 -26
+caderno = lapis -28
+folhinha = lapis2 -29
+lago = floresta -38 amb
+esposa_geladeira = 429144 -31
+jantar_plano = talher -28
+igreja = passaros -37 amb
+barco = passaros -37 amb
+cronometro = relogio2 -28 amb
+calculadora_velha = maquina -31 amb
+ponto = maquina -31
+teclas = maquina -29 amb
+cafe = xicara -28
+taxi_chuva = carro -33 amb
+chaves_carro = moedas -27
+moveis = grilos -38 amb
+lua = grilos -38 amb
+quarto_noite = grilos -40 amb
+despertador = 426615 -27
+manha = passaros -36 amb
+familia_porta = sala_criancas -38 amb
+vizinha = grilos -37 amb
+hospital = ambulancia -37 amb
+telefone_escuro = 426615 -23
+vendedor = publico -40 amb
+amigas_ri = riso2 -23
+bolo_irmao = aplauso -30
+casamento = torcida -32 amb
+peru = sala_criancas -39 amb
+
+[musicas]
+Bossa_Antigua -17
+Dewdrop_Fantasy -16
+Lobby_Time -18
+George_Street_Shuffle -19
+Local_Forecast_-_Elevator -18

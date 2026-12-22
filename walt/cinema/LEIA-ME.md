@@ -1,0 +1,20 @@
+# Vídeo longo no padrão "cinema" (amostra nova do 74, aprovada em 22/12)
+
+Tudo sai de um texto por vídeo, `walt/videoNN/cenas.txt`: cada fala do roteiro ganha uma ou mais cenas em tela cheia
+(imagem, celular, clipe do Walt, lista, placar, número, carimbo), com o letreiro e a palavra em que a cena entra.
+A linguagem está no começo de `plano.py`; exemplos prontos: 61 (dia claro), 63 (filme, luz de fim de tarde), 78 (detetive dos anos 70), 80 (tarde de outono).
+O bloco `[estilo]` muda a cara do vídeo inteiro; `[imagens]`, `[listas]`, `[sons]` e `[musicas]` completam.
+
+Ordem (T = pasta de trabalho fora do repositório, KIT = pasta com sfx/ e mus/):
+
+1. `python3 plano.py NN` confere tudo; `python3 gatilhos.py NN` acerta as palavras repetidas.
+2. `python gera.py NN T/img`: imagens com FLUX.2-klein (Apache 2.0) na CPU, ~100 s cada, ~130 s as do Walt. Retoma sozinho. Não rodar com narração.
+3. `python som.py NN T`: tempos de cada palavra, voz final, legenda .srt.
+4. `python telas.py NN T` e `node telas.js T 0 1`: telas do iPhone.
+5. `python grafs.py NN T` e `node grafs.js T`: letreiros. Refaz só o que mudou.
+6. `python prof.py T`: profundidade das imagens, para o movimento de câmera.
+7. `python mix.py NN T KIT`: voz, ambiente, efeitos e música, a -14 LUFS.
+8. Conferir quadros: `QUADROS=.6 python cinema.py T 540 T/q 0 20`. Final: `python cinema.py T 2160 saida.mp4 id0 id1`, em partes.
+
+Sons: FSD50K, só os CC0. Músicas: Kevin MacLeod (incompetech.com), CC BY 4.0, com crédito na descrição.
+Mídia não entra no repositório. `capa.png` é a capa da apostila, copiada da pasta do projeto.
