@@ -1,0 +1,235 @@
+W1 | w "Is your iPhone<br><b>listening?</b>"@.5
+1 | i aerial_home in "Your iPhone is<br><b>tracking you</b>"@.2 ; apps: i ear_phone in ; exactly: i switches in "<b>6 switches</b><br>to turn off"@.1
+4 | i porch_photo in ; stranger: i stranger_look in "Your <b>address</b>"@.6
+5 | i recipe in ; knows#0: f perto ; day: i watch_window in "Day <b>and night</b>"@.1
+6 | i coffee_down in ; some: i money_map in "Some of it<br>gets <b>sold</b>"@.2 ; federal: i court in "Federal Trade<br><b>Commission</b>"@.3 ; selling: i data_room in ; doctor's: i clinic in ; worship: i church in
+7 | i spy in "<b>Not</b> a spy movie"@.2 ; handful: i switches esq ; sneakiest: g 6 0 "The sneakiest:<br><b>number 4</b>" ; hides: i envelope_photo in "Inside your <b>pictures</b>"@.3
+W8 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
+8 | i workshop2 in ; four: g 6 4 "<b>4</b> tracking + 2 listening" ; who: i detective in "+ Who can <b>find you</b>"@.1 ; bedtime: i night_plug in "+ The <b>charging</b> mistake"@.1 ; tour: i photo_box in "+ Your <b>Photos</b> app"@.1 ; half: i tally in "Chapters in the<br><b>description</b>"@.2
+10 | i diary in ; open: f frente ; tap: f zoom
+11 | f zoom
+12 | f zoom ; use: f frente
+13 | f frente ; church: i church esq ; grocery: i grocery in ; doctor: i clinic lento ; phone: f perto "It learned<br>your <b>routine</b>"@.3
+14 | f zoom ; every: i clinic esq "The day.<br><b>The time.</b>"@.3 ; not: i lost_phone in ; pharmacy: i pharmacy in
+15 | i vault in "Encrypted"@.6 ; anyone: i stranger_look esq "But your <b>passcode</b><br>opens it"@.3 ; never: i diary dir
+16 | f zoom ; clear: f frente ; erase: i fireplace in "<b>Erased</b>"@.2
+17 | f path
+18 | i wait_chair in
+19 | i diary_shut in "<b>1</b> down, 5 to go"@.6
+20 | g 6 1 "<b>6 switches</b> today" ; write: i tally esq ; compare: g 6 1 "How many were <b>on</b>?"
+21 | f frente ; analytics: f zoom
+22 | f zoom ; daily: i data_room esq
+23 | f zoom ; nice: i road_map in ; it's: f frente ; maps#1: i road_map esq
+24 | i switches lento "Turn off <b>everything</b>?"@.3 ; isn't: i ambulance in "<b>No.</b>"@.1 ; leave: f zoom ; find: f frente ; those: i lost_phone esq
+25 | i aerial_home esq ; back: f frente ; list: f zoom
+26 | f frente ; always: f zoom ; even: i watch_window esq
+27 | f zoom ; unless: f frente ; using: f perto
+28 | i game_phone in ; pick: f zoom
+29 | f zoom ; app: f frente
+30 | i frank in ; coffee: i coffee_brew in ; read: f frente ; new: i frank esq "<b>Once a month</b>"@.2
+31 | f zoom ; town: i town in ; not: i front_door in "Your town,<br>not your <b>front door</b>"@.1
+32 | f path ; number: i envelope_photo esq "<b>Number 4</b> is next door"@.2
+33 | i recipe esq ; meatloaf: i recipe lento
+34 | i data_room lento "Where does<br>it <b>go?</b>"@.2 ; sell: i brokers in "<b>Data brokers</b>"@.7 ; package: i package in ; resell: i money_map esq
+35 | i court esq ; doctor's: i clinic dir ; churches: i church dir ; shelters: i shelter in
+36 | i brokers esq ; stop: i faucet in "Close the <b>tap</b>"@.3
+37 | i tally lento ; forty: k "<b>45 methods</b><br>with boxes to tick"@.2>dir ; point: q
+38 | q ; number: i mall lento
+39 | i mall in ; settings: f frente ; bluetooth: f zoom
+40 | f zoom ; hearing: i car_dash in ; notice: i beacon in "This <b>notices</b> you"@.3 ; walk: i mall esq ; tracking: f frente
+41 | f zoom
+42 | i word_game in ; leave: f zoom
+43 | f zoom ; car: i car_dash esq ; scale: i scale in ; stay: f frente
+44 | f path
+45 | i envelope_photo lento "The note in<br>your <b>pictures</b>"@.4
+46 | i backlens in ; write: i backlens esq ; standing: i new_porch in "It saves <b>the place</b>"@.1
+47 | i porch_photo esq ; stranger: i buyer in ; lawn: i mower in ; sending: i new_porch esq "With your<br><b>address</b>"@.1
+48 | i detective esq ; open: f frente ; tap: f zoom ; map: f perto
+49 | f zoom ; tap: f frente ; options: f perto
+50 | f zoom ; note: f frente ; picture: i new_porch lento "Same picture.<br><b>No address.</b>"@.3
+51 | i buyer esq
+52 | f zoom ; everything: f frente ; lawn: i mower esq ; leave: f perto
+53 | i backlens lento ; settings: f frente ; camera#1: f zoom
+54 | f frente ; vacation: i vacation in
+55 | f path ; two: g 6 4 "<b>2</b> left: listening"
+56 | i mic_studio in ; settings: f frente
+57 | f zoom ; phone#0: i facetime_gran in ; fine: f frente
+58 | f zoom ; puzzle: f perto
+59 | f frente
+60 | f zoom ; that: i facetime_gran esq ; it's: f perto
+61 | f path
+62 | i mic_studio esq ; use: i workshop2 esq "Same rule for<br><b>Speech Recognition</b>"@.2
+63 | t doto ear_phone ilha ; there: i ear_phone esq "On this moment"@9 ; app: i mic_studio lento "An app is<br><b>listening</b>"@.2 ; swipe: f frente
+64 | i siri_wait in ; settings: f frente ; requests: f zoom
+65 | f zoom ; always: i siri_wait esq "<b>Always</b> waiting"@.2 ; never: f frente
+66 | f zoom
+67 | f zoom ; listens: f frente ; telling: i truck_dream in "Your talk stays<br><b>yours</b>"@1
+68 | f path
+69 | g 6 6 "All <b>6</b>. How many were on?" ; six: i tally dir ; usually: i friends_bench lento ; still: i switches dir
+70 | i faucet esq ; few: i switches lento
+71 | i friends_bench in "Do it with<br><b>one friend</b>"@.3 ; sit: i share_friend in ; learned: i friends_bench esq
+72 | l 0
+73 | l 1 ; apps: l 2
+74 | l 3 ; location: l 4
+75 | l 5 ; siri: l 6
+76 | i three_doors in "<i>PART 2</i>Who can<br><b>find you</b> right now?"@.1
+77 | i three_doors esq "<b>3 questions</b>"@.1 ; see: i people_map in ; photos: i kids_photo in ; signed: i old_ipad in
+78 | i forgot_name in "Nobody, nobody,<br>only <b>mine</b>"@1.2 ; open: f frente ; answers: i case_board in
+79 | i bus_trip in ; app: i apps_many in ; ipad: i old_ipad esq ; still: i people_map esq "All <b>still connected</b>"@.1
+80 | i detective lento ; grab: i case_board esq
+81 | f frente ; green: f zoom
+82 | f frente ; row: f zoom
+83 | f path ; notebook: i tally in
+84 | f zoom ; some: i people_map lento ; can: f frente ; family: i grandkids in
+85 | f zoom ; read: f frente ; see: f perto
+86 | i son in ; hunting: i forgot_name esq "The names<br>you <b>forgot</b>"@.3
+87 | f zoom
+88 | i hard_talk lento "They <b>may notice</b>"@.6 ; older: i drawer_phone in
+89 | i hard_talk in ; talk: i helper in "<b>You</b> come first"@2.2
+90 | f zoom ; pauses: f frente
+91 | f zoom ; stops: f frente
+92 | i son esq ; share: i grandkids esq ; names: i forgot_name lento
+93 | f zoom ; someone: i leave_home in ; arrive: i holiday lento ; name: f frente
+94 | i holiday in ; kept: i window_open in "For <b>years</b>"@.6 ; nobody: i forgot_name dir ; question: i old_ipad lento "Question 3:<br><b>almost nobody checks</b>"@.2
+95 | i people_map dir "Question 1<br><b>Solved</b>"@.3 ; photos: i kids_photo esq
+96 | i kids_photo in ; open: f frente ; scroll: f zoom
+97 | f frente ; safety: f zoom
+98 | f path
+99 | f frente ; leave: f zoom ; second: f zoom2 ; may: f frente
+100 | i glass_door in "Nothing changes<br><b>unless you say so</b>"@.6 ; look: i window_open esq
+101 | f frente ; under: f zoom ; shared: i cruise in
+102 | f zoom ; review: f frente ; button: f perto
+103 | i cruise esq ; invited: i bus_trip esq ; new: i grandkids lento "They see<br><b>every new photo</b>"@.3
+104 | i apps_many esq ; these: f frente ; if: f zoom
+105 | i rain_umbrella in "Weather app? <b>Yes.</b>"@.5 ; flashlight: i flashlight in "Flashlight app? <b>No.</b>"@.3 ; reason: i switches in
+106 | f zoom ; next: f frente
+107 | i apps_many lento ; others: i photo_box esq "<b>Every</b> single one"@.5
+108 | f path ; go: f frente ; list: f zoom
+109 | f frente ; full: f zoom ; limited: f frente ; none: f perto
+110 | i cards in ; every: i grandkids dir ; not: f zoom
+111 | f frente ; camera: f zoom ; if: i ear_phone lento
+112 | i backlens dir ; closing: i window_open lento "One window,<br><b>closed</b>"@.4
+113 | i workshop2 lento ; nobody: i case_board lento
+115 | k "Link in the<br><b>description</b>"@.2>dir ; now: i old_ipad dir "Question <b>3</b>"@.2
+116 | i drawer_phone esq ; tap: f frente ; name: f zoom
+117 | f frente ; list: f zoom ; phone: f perto
+118 | f path
+119 | i grandchild_pad in ; phone: i trade_in in ; computer: i pc_attic in "Whose is <b>this?</b>"@.8
+120 | f frente ; often: i pc_attic esq ; worth: i detective dir
+121 | i drawer_phone lento ; photos: i photo_box lento ; iphone: i aerial_home lento ; drawer: i drawer_phone in "From a drawer in<br><b>another state</b>"@.1
+122 | f zoom ; tap: f frente ; lost: i lost_phone lento
+123 | i pc_attic lento "It can <b>come back</b>"@1 ; sign: i trade_in esq
+124 | f frente ; look: f zoom ; that's: i vault esq "Your <b>codes</b><br>go here"@.2
+125 | f zoom ; old: i old_door in "A door <b>unlocked</b>"@.6
+126 | f zoom ; if: i key_change in ; tap: f frente ; new: i key_change esq
+127 | i case_board dir ; only: i own_house in "<b>Case closed</b>"@2.4
+128 | i frightened in ; need: i frightened esq "You need them<br><b>out, fast</b>"@.3
+129 | f frente ; top: f zoom ; stops: f perto
+130 | f frente ; password: i key_change lento ; passcode: f zoom
+131 | f zoom ; one: f frente ; anything: i porch_light in
+132 | i porch_light esq ; fire: i extinguisher in ; learning: i friends_bench dir "Tap <b>Subscribe</b><small>It’s free</small>"@.2
+133 | i phone_911 in "In danger?<br><b>Call 911</b>"@.4 ; setting: i helper esq
+134 | g 3 1 "<b>Who</b> sees where you are?" ; find: i people_map in
+135 | g 3 2 "Who sees your <b>photos</b>?" ; phones: g 3 3 "Which phones are <b>you</b>?"
+136 | i night_plug lento "<i>PART 3</i>The bedtime<br><b>charging mistake</b>"@.1 ; tonight: i alarm in
+137 | i sleeping in ; last: i sleeping esq ; plenty: i pillow lento
+138 | i night_plug in ; pillow: i pillow in "Under the <b>pillow</b>"@.1 ; full: i alarm esq "Full <b>all night</b>"@.1
+139 | i pillow esq ; heat: i hot_phone in "Full + <b>heat</b>"@.1 ; wears: i hot_phone esq
+140 | g 4 0 "<b>4 better habits</b>" ; keep: i nightstand in
+141 | f frente ; top: f zoom
+142 | f zoom ; iphone: f frente
+143 | f path
+144 | f zoom ; slider: f frente
+145 | f zoom ; instead: i alarm lento
+146 | i rubber in ; stretched: i rubber esq "Stretched<br><b>all night</b>"@.1 ; tires: i rubber_old in
+147 | i supper in ; dies: i supper esq "Dead at <b>4 o’clock</b>"@.1
+148 | i nightstand esq "Lots left?<br><b>80 or 85%</b>"@1.6 ; tight: f frente "Tight days?<br><b>90%</b>"@.1>dir ; very: f frente "Long days?<br><b>100%</b>"@.1>dir
+149 | i roadtrip in ; slide: f zoom ; back: i own_house esq
+150 | f frente ; that's: i nightstand lento "<b>On purpose</b>"@.1
+151 | i parking_spot in ; overcharges: i switches esq ; trouble: i parking_spot esq "The problem:<br>hours <b>at the top</b>"@.3 ; habit: i sleeping lento
+152 | i workshop2 dir
+153 | f path
+154 | f zoom ; only: f frente
+155 | f path ; same: f zoom
+156 | i sunrise_bed in ; learns: i alarm dir ; holds: i nightstand dir "Waits at <b>80%</b>"@.2 ; finishes: i sunrise_bed esq "<b>100%</b> when you wake"@.2
+157 | i coffee_brew esq ; charge: i nightstand in ; nightstand: i nightstand esq
+158 | t lockhold nightstand notif ; hurry: i leave_home esq ; touch: t lockhold2 nightstand notif "Touch and hold,<br><b>Charge Now</b>"@.2>dir
+159 | i clinic lento ; drive: i roadtrip esq ; full: i sunrise_bed lento
+160 | i friends_bench esq "Limit or <b>switch?</b>"@1.5 ; limit#1: f frente ; switch#1: f zoom ; never: i sleeping dir
+161 | g 4 1 "Habit <b>1</b>: don’t stop at full" ; iphone: i parking_spot lento
+162 | i nightstand lento ; never: i pillow lento "<b>Never</b> under<br>the pillow"@.2
+163 | i nightstand dir ; pillow: i pillow dir ; bakes: i hot_phone lento "It <b>bakes</b>"@.1
+164 | i hot_phone dir ; permanently#1: i rubber_old esq "<b>Permanently</b>"@.1
+165 | i alarm in ; put: i nightstand in "<b>Beside</b> the bed"@.2
+166 | i hot_phone in "Hot? Case <b>off</b>"@2 ; suggests: i workshop2 in ; dashboard: i dashboard_sun in "Never on<br>a <b>dashboard</b>"@.1
+167 | i bread in ; airy: i window_open dir ; phone: i bread esq
+168 | t lockheat dashboard_sun notif ; let: i wait_chair esq "Let it <b>cool down</b>"@.2
+169 | i fridge in "<b>Not</b> the fridge"@.5 ; room: i fridge esq ; cold: i road_map lento ; recovers: i coffee_brew lento
+170 | i usb_macro in
+171 | i cheap_charger in ; hot: i hot_phone esq ; dangerous: i cheap_charger esq
+172 | i usb_macro esq "<b>USB-C</b><br>iPhone 15 and newer"@.6 ; older: i workshop2 esq "<b>Lightning</b><br>older iPhones"@.2
+173 | i detective in ; wider: i usb_macro lento "Wider, rounded:<br><b>USB-C</b>"@.1 ; thinner: i frayed lento "Thinner:<br><b>Lightning</b>"@.1
+174 | i cheap_charger lento "Look for<br><b>Made for iPhone</b>"@.8 ; brand: i trade_in lento "A brand<br>you <b>know</b>"@.2
+175 | i cheap_charger dir "<b>$3</b> charger? No."@.6 ; nightstand: i nightstand in
+176 | i frayed in ; trash: i trash in ; damaged: i frayed esq
+177 | i usb_macro dir ; name: i workshop2 lento
+178 | i tape_cable in ; please: i tape_cable esq "Please <b>don’t</b>"@.1
+179 | i spring_fall in ; settings: f frente ; tap: f zoom
+180 | f path
+181 | f zoom ; compared: f frente
+182 | i detective esq ; spring: i spring_fall esq "Spring <b>and</b> fall"@.1 ; dies: i supper lento
+183 | i spring_fall lento
+184 | f zoom ; year: i shoes lento
+185 | f frente "iPhone 15 and newer:<br><b>1,000 charges</b>"@1.5>dir ; ideal: i workshop2 esq ; older: f frente "Older models:<br><b>500</b>"@.2>dir ; normal: i shoes in
+186 | i tally esq "Remember<br><b>80%</b>"@1.2 ; above: f zoom ; below: i battery_swap lento
+187 | i battery_swap in ; apple: i battery_swap esq ; message: f zoom ; politely: i spring_fall dir
+188 | f frente ; how: f zoom ; after: i photo_box in "Next: the room<br>that <b>saved Ruth</b>"@.6
+189 | i airport in ; ports: i airport esq
+190 | t trust airport notif ; tap: i airport lento "Tap <b>Don’t Trust</b>"@.1
+191 | i usb_macro in ; never: i photo_box dir ; better: i airport dir "Bring your<br><b>own plug</b>"@.2
+192 | l 0 ; stop: l 1 ; charge: l 2
+193 | l 3 ; peek: l 4
+194 | i ruth_cry in "<i>PART 4</i>She <b>lost</b><br>every photo"@.1 ; iphone: i photo_box esq
+195 | i ruth_cry esq ; deleted: i birthday70 in ; accident: i trash_desk in "<b>All of them</b>"@.6
+196 | i leave_home lento ; minute: i relief2 in "About <b>1 minute</b>"@.1 ; hugged: i ruth_hug in
+197 | f frente ; rooms: i house_open in
+198 | i house_open esq "<b>6 rooms</b>"@1.5 ; last: i ruth_hug esq
+199 | i house_open in ; open: f frente ; colorful: f zoom
+200 | i hall_photos in ; pictures: f frente ; scroll: f zoom ; looking: i hall_photos esq
+201 | f frente ; rest: i house_open lento ; albums: f zoom ; useful: i hall_photos lento
+202 | i library in ; own: i library esq
+203 | f zoom
+204 | f frente ; birthday: i cake in ; dog: i dog_beach in ; red: i red_car in ; grandma's: i grandma_kitchen in
+205 | f zoom ; every: i cake esq ; learned: f frente ; happens: i vault lento "It stays<br>on <b>your phone</b>"@.2
+206 | f zoom ; mary: i holiday esq ; favorite: i library lento
+207 | i shelf in ; pictures: i shelf esq
+208 | f frente ; wedding: i wedding in ; grandchild: i grandkids in ; dog: i puppy in
+209 | f zoom
+210 | f frente ; only: f zoom ; sister: i share_friend esq ; forty: i parking_spot lento
+212 | i twins lento "Free <b>space</b>"@1.2
+213 | i twins in ; same: i twins esq
+214 | f frente ; duplicates: f zoom
+215 | f zoom ; exactly: f frente
+216 | f frente ; tap: f zoom ; puts: i trash_desk lento ; nothing: f perto ; good: i relief2 esq
+217 | i crop_desk in
+218 | i dark_photo in ; tap: f zoom
+219 | f zoom ; light: i bright_photo in "<b>One tap</b>"@1
+220 | i crop_desk esq ; don't: f frente ; tap: f zoom ; original: i dark_photo esq
+221 | i crop_desk lento ; straighten: i bright_photo esq ; can't: f frente
+222 | i ruth_cry lento ; saved: i trash_desk esq
+223 | f frente ; recently: f zoom
+224 | f frente ; keep: i vault in ; then: f zoom
+225 | f zoom ; trash: i trash_desk in "<b>30 days</b>"@.1 ; garbage: i garbage_truck in
+226 | f zoom ; gone: i garbage_truck esq
+227 | f zoom ; tap: f frente ; go: f perto ; what: i ruth_hug lento ; birthday: i birthday70 esq
+228 | i relief2 lento "<b>Don’t panic</b>"@1.5 ; check: f frente ; wait: f zoom
+229 | i hall_photos dir ; librarian: i library dir ; shelf: i shelf lento ; closet: i twins lento ; workshop: i crop_desk dir ; trash: i trash_desk dir
+230 | l 0
+231 | l 1
+232 | l 2
+233 | l 3
+234 | l 4
+235 | l 5
+236 | l 6
+237 | i own_house lento "<b>That’s everything</b>"@.1 ; listening: i switches in ; battery: i nightstand lento ; photos: i couple_evening in
+238 | k "<b>45 methods</b><br>with boxes to tick"@.2>dir ; link: q

@@ -1,0 +1,137 @@
+W1 | w "<b>Which password</b><br>is on a list?"@.4
+1 | i locks in ; list: i sold in "It’s already<br><b>on a list</b>"@.1 ; careless: i dot_desk in ; pizza: i pizza in "Because of<br><b>a pizza</b>"@.1
+2 | i robot in ; robot: i robot esq ; second: i robot_open in "About <b>1 second</b>"@.1
+3 | i calendar_burn in "<s>Every 90 days</s>"@.4 ; people: i capitol in ; don't: i capitol esq "<b>Not anymore</b>"@.2
+4 | i silence in ; stop: i two_doors in "<b>Stop.</b>"@.1 ; saved: i bank_fake in
+5 | i fluffy in ; birthday: i cat_hat in ; exclamation: i marks in "Fluffy1962<b>!</b>"@.1
+6 | i car_doors in ; night: i robot_doors in ; sheet: i pencil_paper in ; six: g 6 0 "<b>6</b> short lessons" ; notebook: i mower_book in "The last one:<br><b>the notebook</b>"@.1 ; different: i mower_book esq
+W7 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
+7 | i pencil_paper esq "<b>One sheet</b> of paper"@.3 ; class: i class in ; homework: i student in
+8 | i fluffy esq "<b>Fluffy1962!</b>"@1 ; belongs: i dot_desk in ; cat: i cat_hat esq ; school: i class esq ; capital: i keyboard_note in "Capital. Number.<br>Symbol. <b>“Strong”</b>"@.2
+9 | i dot_desk esq ; pizza: i dot_pizza in ; account: i dot_desk lento ; fine: i pizza esq ; never: i dot_pizza esq
+10 | i nephew in ; family: i pizza_shop in ; nephew: i nephew esq ; pepperoni: i pizza lento ; key: i key_one in "The <b>same key</b><br>as your bank"@.2 ; mine: i lures in
+11 | i pizza_shop esq ; broke: i crate_list in "The <b>whole list</b>"@1.5 ; dot: i dot_pizza lento ; lock: i second_lock in ; window: i pizza_shop lento
+12 | i sold in ; robot: i robot in ; somewhere: i robot_doors in ; store#1: i robot_doors esq ; tired: i robot esq ; door: i robot_open in "Her <b>email</b> opened"@.1
+13 | i caller in "Not a man<br>in a <b>hood</b>"@.4 ; nobody: i dot_desk dir ; program: i robot_doors lento "<b>Millions</b> of pairs"@1.2 ; street: i car_doors in ; pick: i car_doors esq ; opened: i robot_open esq
+14 | i pencil_paper lento ; questions: i write_hand in "<b>4</b> questions"@.1 ; password: i key_one esq "1. One password,<br><b>many places</b>"@.1 ; birthday: i cat_hat in "2. A birthday<br>or a <b>pet</b>"@.1 ; exclamation: i marks esq "3. A <b>1</b> or a <b>!</b><br>at the end"@.1 ; sticky: i sticky_monitor in "4. A <b>sticky note</b>"@.1 ; four#1: i marks lento "I had <b>all four</b>"@.1
+15 | i fluffy lento ; twenty: i squiggle in ; pizza: i pizza_shop in ; twice: i key_ring in ; worse: i key_one lento "Reused is <b>worse</b><br>than weak"@.05
+16 | i key_ring esq ; door: i three_doors in "<b>One door, one key</b>"@.1 ; pizza: i dot_pizza dir ; can't: i vault in
+17 | i key_ring lento ; house: i three_doors esq ; safe: i vault esq ; drop: i dropkey in ; nobody: i key_ring dir
+18 | i capitol in ; now: i capitol lento ; change#1: i letter_open in "Change it when<br>it’s <b>leaked</b>"@.6 ; years: i calendar_burn esq ; stop: i shrug in "We can <b>stop</b>"@.1
+19 | i shrug esq ; fluffy: i cat_hat dir "Fluffy <b>2</b>, Fluffy <b>3</b>…"@.3 ; retired: i shrug lento "Up to <b>19</b>"@1.4 ; safer: i locks esq ; bottom: i keyboard_note in
+20 | i nephew_talk in ; smile: i smile_slow in ; institute: i capitol esq "<b>N I S T</b><small>says so</small>"@.3 ; slowly: i smile_slow esq
+21 | i sold esq ; iphone: f frente ; trying: i letter_open esq ; go: f frente ; apps: f zoom ; passwords: f zoom2
+22 | f frente ; make: f zoom ; compares: i sold lento ; scrambled: i squiggle esq ; read: f zoom2
+23 | f frente ; key: i key_one in ; open: f zoom ; face: i passkey_face in
+24 | f frente ; type: f zoom ; older: i drawer_kitchen in ; look: f frente ; kitchen: i drawer_kitchen esq
+25 | f frente ; security: f zoom ; eleven: i eleven_keys in "Mine said <b>11</b>"@.1 ; faint: i faint in ; robbed: i car_doors lento ; improve: i eleven_keys esq
+26 | f frente ; reused: f zoom ; leak: f zoom2 ; robot's: i robot in "Those go <b>first</b>"@.6
+27 | i write_hand in ; names: i write_hand esq "Only the <b>names</b>"@.3 ; shoe: i shoe_store in ; star: i star_paper in ; money: i star_paper esq ; done: g 6 1 "Lesson 1: <b>done</b>"
+28 | f frente ; list: f zoom ; stolen: i key_ring in ; garden: i garden_club in ; make: i garden_club esq ; dollar: i bank_front in "Not with a <b>$</b>"@.1
+29 | i magnifier in ; real: f zoom ; jumps: i shout in "“Call <b>this number!</b>”"@1 ; that's: i shout esq ; somebody: i caller esq
+30 | i drawer_kitchen lento ; answer: i write_hand lento ; more: i key_ring esq "More than<br><b>3 places?</b>"@.2 ; computer: i sold esq ; write: i pencil_paper dir
+31 | i mountain in ; walt: i faint esq ; three: i three_doors in "Only <b>3</b>"@.1 ; rest: i three_doors lento
+32 | i mountain esq ; lie: i nap in ; trick: i hallway in ; breaks: i lures esq ; bass: i bass in
+33 | i three_doors in "<b>Email</b>"@.05 ; bank: i bank_front esq "<b>Bank</b>"@.05 ; apple: i passkey_face esq "<b>Apple Account</b>"@.05 ; strong: i second_lock esq ; ahead: i mountain lento
+34 | i bank_front in ; email: i hallway in "Start with<br><b>the email</b>"@.1 ; forget: i squiggle lento ; send: i polite_letter in ; whoever: i hallway esq ; open: i hallway lento "It opens<br><b>every door</b>"@.1
+35 | i dot_desk lento ; into: i robot_open lento ; website: i bank_front dir ; bank#2: i polite_letter in ; robbing: i polite_letter esq
+36 | i pencil_paper in "Check in <b>1 minute</b>"@.7 ; phone: i no_phone in ; still: i old_house in ; two: i old_house esq "<b>2011?</b>"@.1 ; standing: i porch_locked in
+37 | i write_hand in "Email. Bank. <b>Apple.</b>"@1.4 ; pension: i vault in ; everything: i pizza in "Everything else:<br><b>a pizza place</b>"@.1
+38 | i student esq ; squiggles: i squiggle in ; lantern: i lantern in "<b>Lantern</b>"@.05 ; turnip: i turnip in "<b>Turnip</b>"@.05 ; canoe: i canoe in "<b>Canoe</b>"@.05 ; tuesday: i turnip_canoe in "<b>Tuesday</b>"@.05
+39 | i turnip esq ; child: i grandkids in ; robot: i robot_letters in ; every: i robot_letters esq ; long: i canoe esq "<b>Long</b> beats strange"@.05 ; fifteen: i capitol lento "<b>15</b> letters or more"@.05
+40 | i turnip_canoe esq ; already: i lantern esq ; try#1: i squiggle esq "Q7&z9"@1.2 ; gone: i wiped in ; pictures: i canoe lento ; ampersands: i squiggle lento ; works: i turnip_canoe lento
+41 | i shout lento ; look: i dictionary in ; finger: i dictionary esq "<b>4</b> times"@.7 ; picture: i turnip_canoe in ; never: i sunset_dock in
+42 | i dictionary lento ; just: i flowers in ; love: i icecream in "Love, summer,<br>coffee, dog: <b>no</b>"@.4 ; book: i dictionary esq ; gravel: i gravel in "<b>Gravel</b>"@.05 ; picked: i gravel esq
+43 | i strangers in "<b>Strangers</b><br>to each other"@.7 ; song: i robot_book in ; hurts: i robot_book esq ; children: i grandkids esq "No kids, no pets,<br><b>no street</b>"@.2 ; page: i magnifier esq
+44 | i old_house lento ; insist: i nephew_talk esq ; capital#1: i capital_hat in "<b>T</b>urnip"@.4 ; seven: i canoe dir "can<b>7</b>oe"@.2 ; picture: i turnip_canoe esq
+45 | i strangers esq ; three: i lantern lento "<b>3</b> words is fine"@.05 ; spaces: i turnip lento ; picture's: i sunset_dock esq ; paper: i write_hand esq
+46 | i eye_glass in ; left: i cat_hat in "<s>Fluffy1962!</s><br><s>Summer2024!</s>"@.3 ; yours: i robot in "Gone in <b>1 minute</b>"@.4 ; right: i turnip_canoe in "Long, odd,<br><b>yours</b>"@.3
+47 | i pencil_paper in ; four: i dictionary in ; quietly: i whisper in ; write: i write_hand dir ; key: i key_one in "The new key<br>to your <b>email</b>"@.1
+48 | i eye_glass esq "Tap the <b>eye</b>"@1.8 ; see: i magnifier lento ; behind: i cowboy in ; half: i eye_glass lento
+50 | i shoe_store esq ; shoe: i shoe_store in ; library: i library in ; never: i pizza esq ; phone: i passkey_face lento "<b>Your phone</b> will"@.1
+51 | f frente ; general: f zoom ; turn: f zoom2 ; visit: f frente ; face: i passkey_face in ; types: f zoom
+52 | f frente ; delete: f zoom ; codes: f zoom2 ; amazed: i tickets in ; bus: i tickets esq
+53 | f frente ; security: f zoom ; store: i shoe_store lento ; change: f zoom2 ; takes: f frente
+54 | f frente ; use: f zoom ; ugly: i squiggle in "Long. <b>Ugly.</b><br>Perfect."@.2 ; read: i nap esq ; already: f zoom2
+55 | f frente ; tap: f zoom ; shows: f zoom2 ; mess: i arrows in ; tomorrow: i nap lento "Leave it for<br><b>tomorrow</b>"@.2
+56 | f frente ; less: f zoom "<b>One less</b>"@.05>dir ; night: i tv_night in ; four: i tv_night esq "11 › <b>4</b>"@.1 ; peas: i peas in
+57 | i closed_shop in ; close: i closed_shop esq "<b>Close</b> them"@.1 ; settings: i magnifier in ; leak: i wiped esq ; nine: i closed_shop lento "I closed <b>9</b>"@.05 ; lures: i lures lento
+58 | i key_ring in ; remembering#1: i two_doors in "It knows <b>where</b><br>it belongs"@.4 ; real: i bank_front in
+59 | i letter_open lento ; bank's: i bank_front esq ; logo: i bank_fake in ; phone: i silence in ; sits: i silence esq "That <b>silence</b><br>means something"@1
+60 | i eye_glass in ; address: i magnifier in ; letter: i magnifier esq "One little <b>letter</b>"@.1 ; before: i two_doors esq ; stop: i bank_fake esq "<b>Stop.</b> Close it."@.05 ; saved: i silence lento
+61 | i shrug in ; changed: i old_sheet in ; prove: i two_doors lento "Don’t trust<br><b>this door</b> yet"@1.6 ; know: i three_doors esq ; wakes: i passkey_face esq
+62 | i library_pc in "<b>iCloud</b><br>for Windows"@1.6 ; look: i passkey_face in ; other: i vault lento ; keeper: i second_lock in "One keeper,<br>one <b>good lock</b>"@.6
+63 | f frente ; wi: f zoom ; grandson: i grandson in ; tap: f zoom2 ; crawling: i tv_crawl in
+64 | i vault in ; scrambled: i squiggle in ; face: i passkey_face in ; good: f zoom ; one: i marks in "Not <b>1 2 3 4</b>"@.1 ; birthday: i pie in "Not your <b>birthday</b>"@.05 ; tonight's: i tv_night in
+65 | f frente ; change: f zoom ; six: f zoom2 ; hint: i notebook in ; guarding: i vault esq ; subscribe: i class lento "Tap <b>Subscribe</b><small>It’s free</small>"@.1
+66 | i second_lock in ; thief: i thief_door in ; second: i second_lock esq "The <b>second lock</b>"@.1 ; voice: i thief_door esq "“And what’s<br><b>the code?</b>”"@.5 ; kitchen: i tea in
+67 | i second_lock lento ; nuisance: i smile_slow lento ; scrap: i scrap in "<b>Scrap metal</b>"@.1 ; big: i three_doors in ; settings: i bank_front lento "<b>Two-step</b><br>or two-factor"@1.2
+68 | f frente ; sign: f zoom ; two: f zoom2 ; most: i second_lock in
+69 | f frente ; code: i polite_letter lento ; old: i old_house in ; take: f zoom ; second: i second_lock esq ; mailed: i old_house esq "Mailed to your<br><b>old house</b>"@.1
+70 | i thief_door lento ; asks: i caller in "He <b>asks you</b>"@.05 ; i'm: i caller esq ; read: i caller lento "“<b>Read it</b> to me…”"@.05 ; help: i hand_key in
+71 | i write_hand in ; type: i pencil_paper lento "I <b>type</b> it.<br>I <b>never say</b> it."@.05 ; bank: i no_phone in ; policeman: i no_phone esq ; standing: i hand_key esq ; key: i hand_key lento
+72 | i tea esq ; itself: i silence in "A code,<br><b>all by itself?</b>"@.1 ; somebody: i robot_doors in ; stopped: i second_lock in ; change: i write_hand lento "Change it <b>today</b>"@.1 ; thank: i butler in
+73 | f frente ; codes: f zoom ; somebody: i helper in ; better: f zoom2
+74 | i pencil_paper in ; backup: i arrows in "<b>Backup codes</b><br>Print them"@.1 ; fold: i turn_page in ; lawn: i mower_book in ; really: i mower_book esq
+75 | i passkey_face lento ; passkey: i second_lock dir "Create a <b>passkey?</b>"@.1 ; no: i faint lento ; yes: i passkey_face in "Press <b>Yes</b>"@.05
+76 | i wiped in "<b>No password</b> at all"@.7 ; look: i passkey_face esq ; remember: i nap in ; pizza: i pizza_shop in ; secret: i vault in ; leak: i crate_list in "They <b>can’t leak it</b>"@.1
+77 | f frente ; fake: i bank_fake in ; real: i bank_front in ; showing: f zoom ; great: i grandkids in
+78 | i two_doors in ; old: i key_one in ; store: i shoe_store in ; bank: i bank_front esq ; parking: i parking in ; road: i parking esq
+79 | i notebook in ; never: i shout in "“<b>Never</b> write it down!”"@.1 ; easy: i key_ring lento ; fluffy: i fluffy in "<b>Fluffy</b><br>at the bank"@.1
+80 | i notebook esq ; isn't: i robot in ; world: i robot esq ; drawer: i drawer_kitchen in ; good: i notebook lento "Paper <b>at home</b><br>is fine"@.3
+81 | i break_in in ; television: i break_in esq ; helping: i helper in ; person: i hallway lento ; locked: i lockbox in "A <b>locked box</b>"@.1 ; know: i lockbox esq
+82 | i notebook in ; cover: i mower_book in "<b>Lawn Mower</b>"@.7 ; purse: i purse in ; computer: i keyboard_note esq ; picture: i photos_box in "<b>No photos</b> of it"@.1
+83 | i three_doors esq ; hint: i write_hand in "Write a <b>hint</b>"@.1 ; dinner: i sunset_dock in "“Dinner<br><b>on the lake</b>”"@.1 ; bank: i vault in ; long: i turnip_canoe in
+84 | i arrows in ; cross: i turn_page in "New page.<br><b>Write the date.</b>"@.8 ; watched: i arrows esq ; three: i arrows lento ; man#1: i shrug in "That man<br>was <b>me</b>"@.1
+85 | i notebook in "<b>Once a year</b>"@.2 ; cross: i turn_page esq ; clocks: i clock_change in ; smoke: i smoke_alarm in ; lunchtime: i lunch in
+86 | i helper esq "Tell <b>one person</b>"@.1 ; friend: i widow in ; passed: i widow esq ; pictures: i photos_box in ; year: i photos_box esq ; stories: i widow lento "“All his stories,<br><b>none of his passwords</b>”"@.1
+87 | i couple_write in ; three: i couple_write esq "<b>3 things</b><br>only you know"@.1 ; insurance: i old_sheet in ; water: i pipe in ; trade: i couple_write lento ; flowers: i flowers in
+88 | f frente ; shared: f zoom ; electric: f zoom2 ; daughter: i helper in ; bank: f frente ; pick: f zoom
+89 | i helper in ; just: i batteries in ; drawer: i batteries esq "“The book about<br>the <b>lawn mower</b>”"@.6 ; strange: i mower_book lento ; kindest: i helper lento
+90 | i fluffy in ; first: i cat_hat in "Your <b>first pet?</b>"@.1 ; street: i old_house lento "Your <b>street?</b>"@.1 ; mother's: i photos_box lento "Your mother’s<br><b>maiden name?</b>"@.1 ; ask: i magnifier lento ; funny: i smile_slow in
+91 | i courtroom in "It isn’t<br>a <b>courtroom</b>"@2 ; website: i old_sheet esq ; tugboat: i tugboat in "<b>Tugboat</b>"@.05 ; marmalade: i marmalade in "<b>Marmalade</b>"@.05 ; refrigerator: i fridge in "<b>Refrigerator</b>"@.05
+92 | i photos_box in ; phone: i dictionary lento ; dot: i dot_desk in ; hat: i cat_hat in ; silly: i tugboat esq ; notebook: i notebook in ; forget: i fridge esq
+93 | i three_doors in "<b>Continue with</b><br>Apple / Google"@2.4 ; trick: i smile_slow esq ; honest: i shoe_store in ; asks: i butler in "“Is this<br><b>really her?</b>”"@.1 ; yes: i butler esq ; key: i key_one esq
+94 | i shoe_store esq ; pile: i eleven_keys in ; opens: i hallway in ; turnip: i turnip in ; second: i second_lock in ; book: i notebook esq "“Pizza, <b>by way<br>of Apple</b>”"@1.4
+95 | i letter_open in "“…about<br><b>an incident</b>”"@2.4 ; pizza: i pizza_shop esq ; four: i old_sheet lento ; throw: i arrows in ; awake: i awake in ; here's: i letter_open esq
+96 | i letter_open lento "<b>No links</b>"@.6 ; crooks: i caller in ; myself: i walk_bank in ; change: i write_hand in ; anyplace: i three_doors lento
+97 | i magnifier in ; email: i lunch in "Only an email?<br><b>Lunch.</b>"@.2
+98 | i old_sheet in ; different: i awake esq ; freeze: i ice_block in "<b>Freeze</b> your credit<br><small>3 companies, free</small>"@.1 ; stops: i ice_block esq ; year: i letter_open in ; real: i walk_bank esq
+99 | i tv_teens in ; roommate: i tv_teens esq ; denver: i tv_teens lento ; never: i key_one in ; napkin: i napkin in ; own: i napkin esq "Its <b>own</b> password"@.6
+100 | i router in "Your Wi-Fi has<br><b>two</b> passwords"@.3 ; company: i grandson esq ; inside: i router esq ; older: i router lento "“<b>password</b>”"@1.6 ; call: i no_phone lento ; walk: i helper in
+101 | i exam in ; four: i pencil_paper in "<b>4</b> questions"@.1 ; website: i calendar_burn in "“It’s been<br><b>90 days</b>”"@2 ; safety: i exam esq "Do I <b>have to?</b>"@.1
+102 | i smile_slow in "<b>No.</b>"@.1 ; calendar: i calendar_burn lento ; phone: i passkey_face in ; two: i exam lento ; click: i letter_open in "“<b>Click here</b><br>to change it”"@.1
+103 | i dropkey in ; true: i two_doors in ; open: i vault esq ; wrong: i two_doors esq "True news,<br><b>wrong door</b>"@.1 ; bank's: i bank_fake in ; won't: i silence in "It won’t<br><b>fill in</b>"@.1
+104 | i bank_fake esq "<b>Stop.</b> Close it."@.05 ; bank's: i bank_front in ; pie: i pie in ; bank#1: i caller in ; six: i caller esq "“The <b>6 numbers</b>…”"@.1
+105 | i no_phone in "I type it.<br>I <b>never say it.</b>"@.1 ; hundred: i student in "<b>100%</b>"@.05 ; pie: i pie esq ; offices: i office in
+106 | i couple_bills in ; ask: i couple_bills esq "“Ask <b>him</b>.”"@.1 ; month: i calendar_burn dir "Once a month,<br><b>trade places</b>"@.2 ; bill: i couple_write in ; tongue: i couple_bills lento
+107 | i widow in ; forty: i photos_box in "<b>46</b> years"@.1 ; dress: i widow esq ; afternoon: i helper in ; just: i widow lento
+108 | i cowboy in ; cowboy: i cowboy esq ; library: i library_pc in ; bank: i library_pc esq "<b>No bank</b> here"@.1
+109 | i library_pc lento "Press <b>Sign Out</b>"@1.8
+110 | i library_pc in ; no: i stranger_keys in "“Save password?”<br><b>No.</b>"@.05 ; friend: i passkey_face in ; stranger: i stranger_keys esq ; depends: i three_doors in
+111 | i marks in ; six: i second_lock in "The <b>6 numbers</b><br>of your phone"@.2 ; nobody: i silence lento ; gone: i wiped in
+112 | i notebook in ; page: i turn_page in ; lawn: i mower_book in
+113 | i mountain in ; lock: i porch_locked esq ; weeks: i calendar_burn in "<b>4</b> weeks"@.1 ; email: i write_hand in "Week 1: <b>email</b>"@.1 ; four: i turnip_canoe in ; second: i second_lock esq ; ice: i icecream in
+114 | i bank_front in "Week 2: <b>bank</b>"@.05 ; person: i teller in ; third: i passkey_face in "Week 3: <b>Apple</b>"@.05 ; fourth: i eleven_keys in "Week 4: <b>the list</b>"@.05 ; commercials: i tv_night in
+115 | i pencil_paper esq ; close: i silence esq ; tea: i tea in "One small <b>test</b>"@.05 ; come: i passkey_face esq ; yours: i key_one in ; today: i write_hand esq ; midnight: i awake in
+116 | f frente ; sign: f zoom ; passcode: f frente ; devices: f zoom2 ; recognize: f frente ; yes: f zoom
+117 | i break_in in ; message: i robot_open in ; friend: i faint in ; email: i hallway in "1. <b>Email</b> first"@.1 ; second: i second_lock in "2. <b>Second lock</b>"@.1 ; sign: i three_doors esq "3. <b>Sign out</b> of<br>all other devices"@.2
+118 | i bank_front in "4. <b>The bank</b>"@.4 ; back: i no_phone in ; same: i eleven_keys esq ; urgent: i vault in ; leave: i break_in esq ; press: i robot_open esq
+119 | i helper in ; forwarding: i magnifier in "<b>Forwarding</b>"@.1 ; pipe: i pipe in ; flowing: i pipe esq ; lock: i locksmith in ; look: i magnifier esq
+120 | i dot_desk in "<b>Not your fault</b>"@.3 ; company: i crate_list in ; regret: i letter_open esq ; changing: i locksmith esq ; people: i locksmith lento
+121 | l 0
+122 | l 1
+123 | l 2
+124 | l 3
+125 | l 4
+126 | l 5
+127 | l 6
+128 | l 7
+129 | l 8
+130 | i closed_shop in ; best: i wiped lento "The one you<br><b>don’t need</b>"@.4 ; list: i eleven_keys lento ; shop: i closed_shop esq "Since <b>2011?</b>"@1 ; close: i closed_shop dir
+131 | i magnifier lento ; hiding: i drawer_kitchen lento ; lose: i dropkey esq "No door,<br><b>no key</b> to lose"@.4
+132 | i dot_dance in "Dot closed <b>19</b>"@.1 ; weekend: i dot_dance esq ; pizza: i pizza_shop in ; purse: i purse_clean in ; mint: i purse_clean esq ; light: i dot_dance lento
+133 | i marks in ; month: i calendar_burn in ; four#2: i marks esq "4 › <b>1</b>"@1 ; sticky: i sticky_monitor in ; milk: i sticky_monitor esq "“Buy <b>milk</b>”"@.05
+134 | i dot_desk in ; bank: i bank_front in ; locks: i locksmith in ; cat: i new_cat in ; walter: i new_cat esq "His name’s<br><b>Walter</b>"@.05 ; proud: i new_cat lento
+135 | i whisper in "<b>Don’t</b> tell me<br>your password"@.5 ; many: i calendar_burn esq "How many <b>2</b>s,<br><b>3</b>s, <b>4</b>s?"@.6
+136 | i sunset_dock in "<b>One door, one key</b>"@1 ; nice: i turnip in

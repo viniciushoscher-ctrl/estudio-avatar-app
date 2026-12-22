@@ -1,0 +1,100 @@
+"""python plano.py NN: plano.txt + tempos.json -> shots.json + eventos do celular"""
+import json,re,sys,difflib
+V=sys.argv[1];RA='/home/user/estudio-avatar-app/walt';T=json.load(open('tempos.json'));C=json.load(open('config.json'))
+R=[l for l in open(f'{RA}/video{V}/roteiro.txt',encoding='utf-8').read().splitlines() if l.strip()]
+TELAS=json.load(open('telas.json'));LIS=json.load(open('listas.json'))
+P={}
+for l in open('plano.txt',encoding='utf-8'):
+    if l.strip() and l[0]!='#': a,_,b=l.partition('|');P[a.strip()]=b.strip()
+nrm=lambda s:re.sub(r"[^a-z0-9']",'',s.lower().replace('’',"'"))
+AV=[]
+def quando(nome,anc):
+    d=0.
+    if re.search(r'\+[\d.]+$',anc): anc,x=anc.rsplit('+',1);d=float(x)
+    w,_,k=anc.partition('#');k=int(k or 0);c=[t for p,t in T[nome]['pal'] if nrm(p)==nrm(w)]
+    if len(c)<=k:
+        m=difflib.get_close_matches(nrm(w),[nrm(p) for p,_ in T[nome]['pal']],1,.6)
+        if m and not k: c=[t for p,t in T[nome]['pal'] if nrm(p)==m[0]]
+        else: AV.append(f'{nome}: não achei "{anc}" em {" ".join(p for p,_ in T[nome]["pal"])[:120]}');return None
+    return c[min(k,len(c)-1)]-.1+d
+def titulo(n):
+    if not n.isdigit(): return None
+    m=re.search(r'\[p: ([^\]]*)\]',R[int(n)-1]);return m[1] if m else None
+S=[];secao=C['fundos'][0][1]
+nf=0;BG={int(a):b for a,b in C['fundos']};bgs=[C['fundos'][0][1][0]];ultimg=None
+for nome in T:
+    n=int(re.sub(r'\D','',nome))
+    for a in sorted(BG):
+        if n>=a: bgs=BG[a]
+    linha=P.get(nome)
+    if T[nome]['chave'][0]=='w':
+        z=[1.0,1.13,1.05,1.2][len([s for s in S if s['tipo']=='walt'])%4]
+        s=dict(tipo='walt',nome=nome,z=z,txt=[],a=T[nome]['ini'])
+        for h,x,p in re.findall(r'"([^"]*)"(?:@([\d.]+))?(?:>(\w+))?',linha or ''): s['txt'].append(dict(html=h,at=float(x or .15),pos=p or 'be',tam=1.0))
+        S.append(s);continue
+    if not linha: AV.append(f'sem plano {nome}');linha='f frente ; '
+    tit=titulo(nome);jap=False
+    segs=[x.strip() for x in linha.split(' ; ') if x.strip()]
+    for q,seg in enumerate(segs):
+        a=T[nome]['ini']
+        if q:
+            anc,_,seg=seg.partition(': ');a=quando(nome,anc)
+            if a is None: continue
+        txt=[dict(html=h,at=float(x or .15),pos=p or 'be',tam=1.0) for h,x,p in re.findall(r'"([^"]*)"(?:@([\d.]+))?(?:>(\w+))?',seg)]
+        k=re.sub(r'"[^"]*"\S*','',seg).split();tipo=k[0]
+        if tipo=='i':
+            s=dict(tipo='img',src=k[1],mov=k[2] if len(k)>2 else 'in',z0=1.0,txt=txt)
+            us=sum(x.get('src')==k[1] for x in S);s['z0']=[1.0,1.16,1.3,1.1][us%4]
+            if tit and not jap and '›' not in tit and not txt: x,_,b=tit.partition('  ');s['txt']=[dict(html=f'<i>{x}</i>{b or x}',at=.1,pos='be',tam=.95 if len(b)<26 else .8)];jap=True
+        elif tipo=='a': s=dict(tipo='film',src=k[1],s=k[2],txt=txt)
+        elif tipo=='f':
+            cam=k[1];nf+=1;bg=bgs[nf%len(bgs)]
+            if cam=='path':
+                cam='lado';ps=[x.strip() for x in tit.split('›')];jap=True
+                txt=[dict(html='<div class=cam>'+''.join(f'<p>{"<em>›</em>" if z else ""}{x}</p>' for z,x in enumerate(ps))+'</div>',at=.1,pos='dir',tam=.78 if max(map(len,ps))<20 else .62)]
+            elif cam=='frente' and not txt:
+                if tit and not jap and '›' not in tit: x,_,b=tit.partition('  ');txt=[dict(html=f'<i>{x}</i>{b or x}',at=.1,pos='dir',tam=.8)];jap=True;cam=['lado','frente'][nf%2]
+                else: cam=['meio','meio2','alto'][nf%3]
+            elif cam=='perto': cam='zoom2'
+            elif cam=='meio': cam='meio2'
+            if cam in('meio','meio2') and txt: cam='frente'
+            if cam in('zoom','zoom2') and any(x['pos']=='dir' for x in txt): cam='zoomE'
+            s=dict(tipo='motor',cam=cam,bg=bg,txt=txt)
+        elif tipo=='t':
+            t=TELAS[k[1]];s=dict(tipo='fone',tela=t,bg=k[2] if len(k)>2 else bgs[0],cam=k[3] if len(k)>3 else 'meio',txt=txt)
+        elif tipo=='w': continue
+        else:
+            bg=bgs[len(S)%len(bgs)];g=dict(k=tipo)
+            if tipo=='g': g.update(N=int(k[1]),n=int(k[2]),tit=txt[0]['html'])
+            elif tipo=='l':
+                m=[x for x in sorted(map(int,LIS)) if x<=n][-1];L=LIS[str(m)];g.update(tit=L['tit'],itens=L['itens'],n=int(k[1]),passo=5 if len(L['itens'])>8 else 1)
+                if L.get('bgs'): bg=L['bgs'][int(k[1])%len(L['bgs'])]
+            elif tipo=='h': g.update(b=int(k[1]),e=int(k[2]))
+            elif tipo=='r': g.update(tit=txt[0]['html'],p=k[1])
+            s=dict(tipo='carta',g=g,bg=bg,txt=[dict(x) for x in txt] if tipo=='k' else [])
+        s['a']=a;S.append(s)
+S.sort(key=lambda s:s['a']);S[0]['a']=0;fim=max(d['fim'] for d in T.values())+1.6
+O=[]
+for i,s in enumerate(S):
+    # fala do Walt começa exatamente com a voz; o corte antes de uma fala nova fica no meio da pausa
+    s['ini']=round((s.pop('a')-(0 if s['tipo']=='walt' else .06))*25)/25;O.append(s)
+O[0]['ini']=0
+for i,s in enumerate(O): s['ini']=max(0,s['ini']);s['fim']=O[i+1]['ini'] if i+1<len(O) else round(fim*25)/25
+O=[s for s in O if s['fim']-s['ini']>=.2]
+for i,s in enumerate(O):
+    s['fim']=O[i+1]['ini'] if i+1<len(O) else s['fim'];s['id']=i;d=s['fim']-s['ini']
+    s['txt']=[x for x in s['txt'] if x['at']<d-.5] or [dict(x,at=.1) for x in s['txt'][:1]]
+    if d>7.3: AV.append(f'longo {d:.1f}s id{i} t={s["ini"]:.0f} {s["tipo"]} {s.get("src","")}')
+    if d<.9: AV.append(f'curto {d:.2f}s id{i} t={s["ini"]:.0f} {s["tipo"]} {s.get("src","")}')
+json.dump(O,open('shots.json','w'))
+sys.argv=['x'];sys.path.insert(0,RA+'/motor-iphone');import painel
+from pathlib import Path
+Lm=[re.sub(r'\[a: (card|reveal|stamp)[^\]]*\]|\[qr\]','',l) for l in R];F={};u=0
+for n in range(1,len(R)+1):
+    d=T.get(str(n));F[n]=(d['ini'],d['fim']) if d else (u,u+.01);u=F[n][1]
+telas,extra=painel.carregar_telas(V);G=painel.Linha(V,Lm,F,telas,extra);ev=G.gerar();M=Path(RA)/'motor-iphone'
+json.dump(dict(eventos=ev,telas=telas,cartoes={},resumo=[],fundo=None,card=None,icones=sorted(p.stem for p in (M/'icones').glob('*.png')),apps=sorted(p.stem for p in (M/'apps').glob('*.png')),palco_ini=0,palco_fim=fim),open('eventos.json','w'))
+for a in AV+G.avisos: print('AVISO',a)
+imgs={s['src'] for s in O if s['tipo']=='img'}|{s['bg'] for s in O if s.get('bg')};tem=set(json.load(open('p.json')))
+print('sem prompt',imgs-tem);print('sem uso',tem-imgs)
+from collections import Counter;print(len(O),'planos',Counter(s['tipo'] for s in O),'fim',fim/60,'média',fim/len(O),'Walt',sum(s['fim']-s['ini'] for s in O if s['tipo']=='walt'))
