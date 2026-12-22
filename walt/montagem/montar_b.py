@@ -118,6 +118,7 @@ def audio():
 
 def visual_de(n, eventos_palco):
     l = L[n - 1]
+    if str(n) in PLANO.get("filmes", {}): return "filme"
     if re.search(r"\[b:", l): return "broll"
     if n in PLANO.get("cenas_extra", {}): return "extra"
     a, b = eventos_palco
@@ -155,6 +156,7 @@ def laterais(tl):
                 a, _, b = v.partition("  "); esq, dirp, novo = (a.strip(), b.strip().lstrip("· ")), None, True
         ac = re.findall(r"\[a:\s*(\w+)", l)
         if ac: cartao = ac[-1] in ("card", "reveal")
+        if str(n) in PLANO.get("filmes", {}): por_linha[n] = uniq.setdefault("[null]", len(uniq)); continue
         ch = json.dumps([None if cartao else [esq, dirp]]); por_linha[n] = uniq.setdefault(ch, len(uniq))
     (TMP / "lat").mkdir(exist_ok=True)
     esc = lambda x: x.replace("&", "&amp;").replace("<", "&lt;")
@@ -191,7 +193,7 @@ def video():
     seg_dir = TMP / "seg"; seg_dir.mkdir(exist_ok=True); lista = []
     ENC = ["-c:v", "libx264", "-preset", os.environ.get("PRESET", "veryfast"), "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(FPS), "-an"]
     FULL = "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1"
-    zoom = 0; LAT = laterais(tl)
+    zoom = 0; LAT = laterais(tl)   # PNG decodificado uma vez só (loop) = 3x mais rápido que -loop 1
     usados = {}
     for i, p in enumerate(tl):
         s = seg_dir / f"{i:04d}.mp4"; lista.append(s); d = p["dur"] if p["tipo"] == "walt" else p["dur"]
@@ -209,6 +211,11 @@ def video():
         n = p["linha"]; l = L[n - 1]; tipo = visual_de(n, pl)
         m = re.search(r"\[p:\s*(PART[^\]]*)\]", l)
         if m: titulo = re.sub(r"\s{2,}", " · ", m.group(1).strip())
+        if tipo == "filme":   # filme antigo de domínio público numa moldura, com zoom lento, sobre o fundo do vídeo
+            arq, de = PLANO["filmes"][str(n)]; c = PLANO.get("filmes_corte", {}).get(arq, "crop=iw*0.92:ih*0.90")
+            ff("-framerate", str(FPS), "-i", str(LAT[n]), "-ss", str(de), "-t", f"{d + 1:.3f}", "-i", str(PJ / f"producao/cenas-arquivo/{arq}.mp4"),
+               "-filter_complex", f"[0]format=yuv420p,loop=-1:1:0[b];[1]{c},fps={FPS},setsar=1,scale=2520:1890:flags=lanczos,zoompan=z='1+0.05*on/{nq}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=2520x1890:fps={FPS},"
+               f"noise=alls=5:allf=t,vignette=PI/5,pad=2580:1950:30:30:0xf3ead8,tpad=stop_mode=clone:stop_duration=2[f];[b][f]overlay=(W-w)/2:(H-h)/2,setsar=1", *ENC, *NQ, str(s)); continue
         if tipo in ("broll", "extra"):
             cand = (broll.get(n, {}).get("clipes", []) if tipo == "broll" else []) + [dict(arquivo=a) for a in extra.get(n, [])]
             cand = [c for c in cand if c.get("arquivo") and (R / c["arquivo"]).exists()]
@@ -227,11 +234,11 @@ def video():
         else:   # painel 1920x2160 no meio, fundo da cor do vídeo
             k = next(j for j, (a, b) in enumerate(trechos) if a - 0.01 <= p["ini"] <= b)
             off = p["ini"] - (trechos[k][0] - 0.2)
-            base = ["-loop", "1", "-framerate", str(FPS), "-i", str(LAT[n])] if LAT else ["-f", "lavfi", "-i", f"color=c={fundo}:s=3840x2160:r={FPS}"]
+            base = ["-framerate", str(FPS), "-i", str(LAT[n])] if LAT else ["-f", "lavfi", "-i", f"color=c={fundo}:s=3840x2160:r={FPS}"]
             T = f"(t+{p['ini']:.3f})"   # deriva leve do celular (nunca parado), contínua entre os pedaços
-            mov = f"x='(W-w)/2+14*sin({T}*0.449+1.3)':y='10*sin({T}*0.661)':format=yuv444" if LAT else "(W-w)/2:0"
+            mov = f"x='(W-w)/2+14*sin({T}*0.449+1.3)':y='10*sin({T}*0.661)'" if LAT else "(W-w)/2:0"
             ff(*base, "-ss", f"{off:.3f}", "-i", str(TMP / f"painel-{k:02d}.mp4"),
-               "-filter_complex", f"[0][1]overlay={mov}:eof_action=repeat", *ENC, *NQ, str(s))
+               "-filter_complex", ("[0]format=yuv420p,loop=-1:1:0[b];[b]" if LAT else "[0]") + f"[1]overlay={mov}:eof_action=repeat", *ENC, *NQ, str(s))
     (TMP / "lista.txt").write_text("".join(f"file '{x}'\n" for x in lista))
     final = OUT / f"walt-v{V}-4k.mp4"
     ff("-f", "concat", "-safe", "0", "-i", str(TMP / "lista.txt"), "-i", str(OUT / f"trilha-v{V}.wav"),

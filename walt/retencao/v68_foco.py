@@ -1,17 +1,15 @@
-"""68: abertura no modelo Foco + público 65+, sem fala nova do Walt na câmera (clipes prontos + cenas Coverr).
+"""68: abertura no modelo Foco + público 65+, sem fala nova do Walt na câmera (clipes prontos + filmes de domínio público).
 Parte do roteiro do commit 663816a. Uso: python3 v68_foco.py && python3 viradas.py 68"""
 import json, re, subprocess
 from pathlib import Path
 W = Path(__file__).resolve().parents[1]; P = W / "video68/roteiro.txt"
 L = subprocess.run(["git", "-C", str(W), "show", "663816a:walt/video68/roteiro.txt"], capture_output=True, text=True, check=True).stdout.rstrip("\n").split("\n")
 L = [re.sub(r"\[(w: fala-\d+|quadro|end)\] ", "", l) for l in L]
-CENAS = []   # (trecho da linha, cena)
 def ix(s):
     k = [i for i, l in enumerate(L) if s in l]; assert len(k) == 1, (s, k); return k[0]
 def sub(s, a, b): k = ix(s); assert a in L[k], (a, L[k]); L[k] = L[k].replace(a, b)
 def troca(s, novo): L[ix(s)] = novo
 def dep(s, *n): k = ix(s) + 1; L[k:k] = list(n)
-def cena(s, *c): k = ix(s); L[k] = re.sub(r"^((?:\[(?:sfx|virada)[^\]]*\] )*)", r"\1[b: " + c[0].replace("-", " ") + "] ", L[k]); CENAS.append((s, c))
 CL = lambda c, t, a="": f"[w: {c}] {a}{t}"
 
 i0 = ix("That move is a squeeze"); L[:i0] = [
@@ -56,33 +54,19 @@ troca("Watch my hand", "[a: home] Picture this. No button to press. Nothing to t
 troca("Every step from today is in my printable workbook", "[a: card summary] If you like having things on paper, my printable workbook has forty-five methods for your phone, with boxes to tick. The link is at the top of the description.")
 troca("That's everything. Help when you fall", "[a: card summary] That's everything. Help when you fall, fake websites, your real monthly cost, and a secret button. You did the whole thing.")
 sub("Tell me below. Did you set up", "Tell me below.", "[a: home] Tell me below.")
-# cenas em vídeo
-cena("If you fell right now, all alone", "old-man-making-a-cup-of-coffee")
-cena("quiet Tuesday morning. Your slipper", "old-man-sipping-coffee")
-cena("It doesn't. Your iPhone can't feel", "close-up-of-an-old-mans-face")
-cena("And that call isn't even the best part", "old-man-making-a-call")
-cena("First, we get your phone ready", "old-man-using-his-mobile-phone")
-cena("Your daughter's phone buzzes at work", "working-in-the-office")
-cena("A good neighbor belongs on that list", "old-man-greeting-and-waving-to-his-neighbor")
-cena("So that's the morning at home", "old-man-entering-his-apartment")
-cena("That's finger number four. I like this", "old-man-walking-in-a-park")
-cena("Nobody will be cross with you", "hand-on-a-steering-wheel")
-cena("Two bank websites. Same logo", "old-man-looking-at-a-laptop-screen")
-cena("Could you tell which one is which", "fast-typing-on-a-black-keyboard")
-cena("Grab a pen and an old envelope", "elderly-man-writing-in-a-notebook")
-cena("Not a guess. A real number", "calculating-expenses-with-cash-and")
-cena("That's a little over eighteen dollars", "close-up-of-stack-of-us-dollars")
-cena("Apple doesn't say yes to every request", "old-man-concentrating")
-cena("Moment number three. A dark parking lot", "blurred-car-lights-at-night")
-cena("Groceries in both arms", "grocery-store")
-cena("Talk soon. I'm Walt", "old-man-waving-to-his-neighbor")
+# filmes antigos de domínio público (canal-walt/producao/cenas-arquivo), numa moldura: (trecho da linha, arquivo, segundo)
+FILMES = [("If you fell right now, all alone", "RelaxedW1957", 269.5), ("quiet Tuesday morning. Your slipper", "RelaxedW1957", 520.3),
+ ("And that call isn't even the best part", "Nationat1951", 148.5), ("Your daughter's phone buzzes at work", "Century21964", 632.5),
+ ("Nobody will be cross with you", "FromDawn1937_2", 16.5), ("Grab a pen and an old envelope", "DateWith1950", 74.5), ("Not a guess. A real number", "American1962_2", 640.2)]
+sub("It doesn't. Your iPhone can't feel", "[pausa: 0.6]", "[pausa: 0.6] [a: go sos] [a: hl Call with Hold and Release]")
+sub("First, we get your phone ready", "I'm Walt.", "[a: home] I'm Walt.")
+sub("Two bank websites. Same logo", "Two bank", "[a: home] Two bank")
 L = [l for l in L if l.strip()]
 P.write_text("\n".join(L) + "\n")
 fundo = "radial-gradient(60% 85% at 50% 42%,#4a2640,#150a14) center/3840px 2160px"
-(W / "video68/montagem.json").write_text(json.dumps({"_doc": "Vídeo 68: clipes genéricos do Walt no lugar da linha; cenas em broll.json; o resto é narração sobre a tela.",
+(W / "video68/montagem.json").write_text(json.dumps({"_doc": "Vídeo 68: clipes genéricos do Walt no lugar da linha; filmes de domínio público; o resto é narração sobre a tela.",
  "no_lugar": {str(i): [re.search(r"\[w: (v\d+/fala-\d+)\]", l).group(1)] for i, l in enumerate(L, 1) if "[w: v" in l},
- "qr_em": ["v04/fala-007"], "laterais": {}, "gamma_cenas": 1.18, "fundo_painel": fundo}, indent=1))
-(W / "video68/cenas.json").write_text(json.dumps({str(ix(s) + 1): list(c) for s, c in CENAS}, indent=1))
+ "qr_em": ["v04/fala-007"], "laterais": {}, "filmes": {str(ix(t) + 1): [a, d] for t, a, d in FILMES}, "fundo_painel": fundo}, indent=1))
 T = W / "motor-iphone/telas/v68.json"; D = json.loads(T.read_text()); D["fundo"], D["liso"] = fundo, 1
 for c in D["cartoes"].values(): c["fundo"] = fundo
 T.write_text(json.dumps(D, ensure_ascii=False, indent=1))
