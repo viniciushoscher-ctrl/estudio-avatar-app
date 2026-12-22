@@ -3,14 +3,14 @@
 [sfx: whoosh @0:10] [virada: cold open 2 | o resumo que troca o sentido] [a: card summarywrong] Your phone rewrites your daughter's messages, and sometimes it gets them wrong.
 [sfx: whoosh @0:15] [virada: cold open 3 | a Siri aprende com o app do banco] [a: go co-bank] [a: hl Learn from this App] Siri is quietly learning from your bank app, and nobody asked you first.
 [sfx: whoosh @0:21] [virada: cold open 4 | botões de vidro] [a: go co-glass] And the buttons look like wet glass. Who on earth can read that in the sun?
-[sfx: riser @0:26] [virada: conselho invertido | não volte: a atualização é a parte segura] [a: card goback] So can you go back to the old one? I asked at the store. And here's my answer. Don't. The update closes security holes. It's the good part. The problem is six new habits that came along with it.
+[sfx: riser @0:27] [virada: conselho invertido | não volte: a atualização é a parte segura] [a: card goback] So can you go back to the old one? I asked at the store. And here's my answer. Don't. The update closes security holes. It's the good part. The problem is six new habits that came along with it.
 [pausa: 0.5] [a: card two] Number two is the one that got me. My phone knew about my barber. I'll show you exactly where that list hides.
-[sfx: swell @0:51] [virada: quem fala e a premissa | escolher os hábitos que ficam] [a: card walt] I'm Walt. We're not undoing anything today. We're choosing which new habits get to stay. One screen at a time, and you can switch any of them back.
-[sfx: whoosh @1:02] [virada: promessa extra | depois dos 6, o que vale a pena manter] [a: card map] And after the six, the good part. What's worth keeping. A week with Apple Intelligence, ten quick tricks, quiet nights, and easier typing. The chapters are in the description.
+[sfx: swell @0:52] [virada: quem fala e a premissa | escolher os hábitos que ficam] [a: card walt] I'm Walt. We're not undoing anything today. We're choosing which new habits get to stay. One screen at a time, and you can switch any of them back.
+[sfx: whoosh @1:04] [virada: promessa extra | depois dos 6, o que vale a pena manter] [a: card map] And after the six, the good part. What's worth keeping. A week with Apple Intelligence, ten quick tricks, quiet nights, and easier typing. The chapters are in the description.
 [a: root] [p: #1  The see-through glass look] Open Settings. That's the gray icon with the gear. Tap Display and Brightness.
 [a: go display] Find Liquid Glass, and tap it. That's Apple's name for the new see-through look on your buttons and menus.
 [a: go liquidglass] Right now it says Clear. Clear looks pretty, but words can get lost on top of your pictures.
-[sfx: glass @1:35] [virada: bonito, mas ilegível | o vidro transparente esconde as letras] [a: hl Clear] Look at the menus over a busy photo, or the clock over your grandkids' picture on the lock screen. With Clear, the letters float over everything behind them, and some days you just can't read them.
+[sfx: glass @1:36] [virada: bonito, mas ilegível | o vidro transparente esconde as letras] [a: hl Clear] Look at the menus over a busy photo, or the clock over your grandkids' picture on the lock screen. With Clear, the letters float over everything behind them, and some days you just can't read them.
 [a: check Tinted] Pick Tinted. Now buttons and menus get a solid background, and the words stand out. Much easier on the eyes.
 [p: Settings › Display & Brightness › Liquid Glass › Tinted] Let me say that again. Settings. Display and Brightness. Liquid Glass. Tinted. Pause here, and do it with me.
 [pausa: 5] Take your time. I'll wait.
@@ -19,7 +19,7 @@
 That one alone made my phone feel like my phone again.
 [a: root] [a: go display] And while we're on this screen, two quick extras from my other videos. Bold Text, on. Every word gets thicker.
 [a: on Bold Text] There. Glass on top, bold letters underneath. Now you can actually read what the glass is covering.
-[a: root] [p: #2  Visited Places in Maps] Number two. The one I promised. Back to Settings. Scroll down to Apps, and tap Maps.
+[sfx: whoosh @3:01] [virada: nova parte | #2 Visited Places in Maps] [a: root] [p: #2  Visited Places in Maps] Number two. The one I promised. Back to Settings. Scroll down to Apps, and tap Maps.
 [a: go mapsapp] Tap Location.
 [sfx: hit @3:09] [virada: contraintuitivo | o mapa não esquece quando você vai embora] [a: go maps-loc] You'd think a map forgets a place once you've left it. It doesn't. There it is. Visited Places. When it's on, Maps keeps a list of the restaurants, stores, and offices you've been to, so it can suggest them later.
 [a: off Visited Places] Turn it off. Maps still gives you directions, the same as always. It just stops keeping the list.
@@ -30,9 +30,9 @@ That one alone made my phone feel like my phone again.
 [a: hl Visited Places] Let me be fair. Apple says this list is locked so even Apple can't read it. But anybody who knows your passcode can open Maps and scroll through it. A nosy relative. Someone who took your phone.
 [a: card clearvisited] And the list it already made? Open the Maps app, tap Places, then Visited Places, and scroll to the bottom. Tap Clear History.
 [pausa: 5] Pause here. This one is worth the extra minute.
-[a: card clearvisited] If you like the idea of Maps remembering a favorite restaurant, don't use this list for it. Just open the place in Maps, and tap the plus button, or save it to your Favorites. You decide what goes on the list, not the phone.
-Apple says that list is private, and only on your devices. Still. My barber doesn't need a diary, and neither does my map.
-[a: root] [p: #3  Notification summaries] Number three. In Settings, tap Notifications, then Summarize Notifications.
+[sfx: ding @4:38] [virada: micro-virada | passo novo na tela] [a: card clearvisited] If you like the idea of Maps remembering a favorite restaurant, don't use this list for it. Just open the place in Maps, and tap the plus button, or save it to your Favorites. You decide what goes on the list, not the phone.
+Apple says that list is private, and only on your devices. Still. My barber doesn't need a diary, and neither does my map. And number five is the one about your bank, so don't go anywhere.
+[sfx: tick @5:09] [virada: nova parte | #3 Notification summaries] [a: root] [p: #3  Notification summaries] Number three. In Settings, tap Notifications, then Summarize Notifications.
 [a: go summarize] On phones with Apple Intelligence, your phone can shorten a pile of messages into one line. Sounds handy. But sometimes the short version gets it wrong.
 [a: card summarywrong] Imagine your daughter writes, I'm fine, but the car isn't. The summary might just say, car accident. That's how you get a heart attack before breakfast.
 [a: off Summarize Notifications] Turn Summarize Notifications off. Now you see the real words people sent you, nothing rewritten.
@@ -42,13 +42,13 @@ Apple says that list is private, and only on your devices. Still. My barber does
 That's how people miss a text from the pharmacy, or a reminder from the doctor's office, for hours. If you turned it on by accident, tap it, and turn it off.
 I'd rather read my granddaughter's whole message. Typos and all.
 And if the summaries ever scare you, read the full message before you call anybody in a panic. Then breathe.
-[a: root] [p: #4  Improve Siri & Apple Intelligence] Number four. In Settings, tap Privacy and Security. Scroll to the very bottom, and tap Analytics and Improvements.
+[sfx: whoosh @6:30] [virada: nova parte | #4 Improve Siri & Apple Intelligence] [a: root] [p: #4  Improve Siri & Apple Intelligence] Number four. In Settings, tap Privacy and Security. Scroll to the very bottom, and tap Analytics and Improvements.
 [a: go analytics] With the newest software, there's a switch called Improve Siri and Apple Intelligence. If it's on, you agreed to let Apple keep samples of what you say and type to Siri, to help improve it.
 [a: off Improve Siri & Apple Intelligence] Turn it off. And while you're here, turn off Improve Siri and Dictation too.
 [a: off Improve Siri & Dictation] Siri works exactly the same. It just stops learning from your kitchen.
 [a: off Share iPhone Analytics] And while we're here, the one at the top. Share iPhone Analytics. Off. That's the daily report your phone sends about how you use it. Your phone runs the same without it.
 [p: Settings › Privacy & Security › Analytics & Improvements] Settings. Privacy and Security. Analytics and Improvements.
-[a: root] [p: #5  Siri learning from your bank] Number five. In Settings, tap Siri, then App Access.
+[sfx: ding @7:18] [virada: nova parte | #5 Siri learning from your bank] [a: root] [p: #5  Siri learning from your bank] Number five. In Settings, tap Siri, then App Access.
 [a: go siriapps] Here's every app on your phone. Siri quietly learns how you use each one, so it can make suggestions.
 [a: hl Harbor Bank] For your bank app, your pharmacy, your health apps, that's more than I want. Tap your bank.
 [a: go siriapp-bank] Turn off Learn from this App. Then turn off the suggestions below it too.
@@ -56,14 +56,14 @@ And if the summaries ever scare you, read the full message before you call anybo
 [a: back] [a: hl CareRx Pharmacy] Then go back, and do the same for your pharmacy, your doctor's app, and anything with a password you'd never say out loud.
 [a: hl Health] Health too. Siri doesn't need to learn from your blood pressure readings to set a kitchen timer.
 [p: Settings › Siri › App Access] Settings. Siri. App Access. Your bank. Learn from this App, off.
-[a: back] [p: #6  Siri suggestion pop-ups] And number six. Go back to the Siri screen.
+[sfx: tick @8:10] [virada: nova parte | #6 Siri suggestion pop-ups] [a: back] [p: #6  Siri suggestion pop-ups] And number six. Go back to the Siri screen.
 [a: go siri] Scroll down to Suggestions. Turn off Allow Notifications.
 [a: off Allow Notifications] That stops those little suggestion pop-ups on your lock screen, telling you to open an app you didn't ask about.
 [a: hl Show When Sharing] And right below, Show When Sharing. When you tap share on a picture, Siri guesses who you want to send it to, and puts faces at the top. If you've ever sent a photo to the wrong person by accident, turn it off.
 [a: off Show When Sharing] Off. Now you pick the person yourself, from your contacts, every time.
 [p: Settings › Siri › Suggestions › Allow Notifications] Settings. Siri. Allow Notifications. Off.
 That's all six. So, how many were switched on? Write your number in the comments. And if it was six, you're in good company.
-And here's what I did NOT turn off. Find My iPhone. Automatic security updates. Your emergency settings. Those protect you.
+[sfx: hit @8:59] [virada: surpresa | contra o que se espera] And here's what I did NOT turn off. Find My iPhone. Automatic security updates. Your emergency settings. Those protect you.
 Turning off the right things, and keeping the right things on. That's the whole game.
 [a: card summary] [p: Recap  6 new settings to turn off] Here's the whole list. Take a picture of your screen.
 [a: reveal 2] Liquid Glass, Tinted. Visited Places in Maps, off, and Clear History.
@@ -74,34 +74,34 @@ My phone has artificial intelligence in it now. Apple calls it Apple Intelligenc
 So last month, I made myself a deal. One week. One new feature every day. If it was useless, I'd turn it off and tell you so.
 Here's my honest diary, Monday to Sunday. Some of it surprised me. Some of it, I turned right off.
 And Tuesday's feature fixed a picture of my wife that I thought was ruined forever. Stay for that one.
-[a: root] [a: card day0] [p: Before Monday  Do you have it?] First, does your phone even have it? Apple Intelligence only works on newer iPhones. The iPhone 15 Pro, the 15 Pro Max, and every iPhone 16 and newer.
-[a: card models] How do you know? If you have one of those, and your software is up to date, you have it. You'll notice a new Siri app on your Home Screen, and new tools inside Photos and Mail. If your phone is older, that's fine. Everything else on this channel still works for you.
-[a: card mon] [p: Monday  The letter checker] Monday. I wrote an email to my insurance company. I was a little angry, and I type with two fingers.
+[sfx: ding @10:18] [virada: nova parte | Before Monday Do you have it?] [a: root] [a: card day0] [p: Before Monday  Do you have it?] First, does your phone even have it? Apple Intelligence only works on newer iPhones. The iPhone 15 Pro, the 15 Pro Max, and every iPhone 16 and newer.
+[a: card models] How do you know? If you have one of those, and your software is up to date, you have it. You'll notice a new Siri app on your Home Screen, and new tools inside Photos and Mail. If your phone is older, that's fine. Everything else on this channel still works for you. And by Sunday, I'd thrown one of them out. I'll tell you which.
+[sfx: tick @10:55] [virada: nova parte | Monday The letter checker] [a: card mon] [p: Monday  The letter checker] Monday. I wrote an email to my insurance company. I was a little angry, and I type with two fingers.
 [a: go mailtools] I selected the whole message, and a menu came up with Writing Tools. I tapped it, then tapped Proofread.
 [a: tap Proofread] It fixed my spelling and my commas, and underlined each change, so I could see what it did. There's also a button called Friendly. I tapped it. It took the anger out, and kept the point. My verdict for Monday? Keep.
-[a: card tue] [p: Tuesday  The eraser] Tuesday. The big one. I have a picture of my wife at the lake, on our fortieth anniversary trip. And right behind her, a man in a bright orange shirt, waving at somebody else.
+[sfx: whoosh @11:27] [virada: nova parte | Tuesday The eraser] [a: card tue] [p: Tuesday  The eraser] Tuesday. The big one. I have a picture of my wife at the lake, on our fortieth anniversary trip. And right behind her, a man in a bright orange shirt, waving at somebody else.
 [a: go cleanup] I opened the picture in Photos, tapped the little edit button, then Tools, then Clean Up. Then I just drew a circle around the man in the orange shirt with my finger.
 [a: tap Clean Up] He disappeared. The lake filled in behind him, like he was never there. Just her, and the water. I printed it, and it's on my fridge now.
 [a: hl Reset] And if you don't like it, it's not permanent. Open the edit button again, and tap Reset. The original comes back. Verdict? Keep, keep, keep.
 My wife saw it on the fridge and cried. Good tears. That one paid for the whole week.
-[a: card wed] [p: Wednesday  The short version] Wednesday. My phone buzzes all day. Group chats, the pharmacy, the news. So I tried notification summaries.
+[sfx: ding @12:21] [virada: nova parte | Wednesday The short version] [a: card wed] [p: Wednesday  The short version] Wednesday. My phone buzzes all day. Group chats, the pharmacy, the news. So I tried notification summaries.
 [a: go lockai] Now, when a group chat has thirty messages, the Lock Screen shows a short summary instead. Mary, Tom and Ruth are planning Sunday dinner, Ruth is bringing pie.
 [a: hl Summary] It's mostly right. Once it got a joke wrong, and said my grandson was in trouble. He wasn't. So I read the real messages when it matters. Verdict? Keep, but don't trust it with the important stuff.
-[a: card thu] [p: Thursday  Typing to Siri] Thursday. I don't like talking to my phone in the doctor's waiting room. Everybody hears you.
+[sfx: tick @12:54] [virada: nova parte | Thursday Typing to Siri] [a: card thu] [p: Thursday  Typing to Siri] Thursday. I don't like talking to my phone in the doctor's waiting room. Everybody hears you.
 [a: go siritype] So I tried typing to Siri. With the newest software, there's a Siri app. Open it, tap the keyboard, and type what you'd say. Remind me to call the pharmacy at three.
 [a: hl Type to Siri] Tap the button to send it, and Siri does it, quietly. Nobody knows. Verdict? Keep. This one's for every waiting room in America.
-[a: card fri] [p: Friday  The camera that reads] Friday. A flyer at the church for a pancake breakfast. Date, time, address. Normally I'd squint and type it all into my calendar.
+[sfx: whoosh @13:23] [virada: nova parte | Friday The camera that reads] [a: card fri] [p: Friday  The camera that reads] Friday. A flyer at the church for a pancake breakfast. Date, time, address. Normally I'd squint and type it all into my calendar.
 [a: card visual] On my phone, I pressed and held the camera button on the side, pointed it at the flyer, and tapped the button to look. It read the flyer, and offered to add the event to my calendar. One tap. On some iPhones, you start it from the Action button, or from Control Center instead.
 [a: card friverdict] Verdict? Keep. Though I'll admit I still wrote it on the paper calendar too. Old habits.
 My workbook, The Phone Security Guide, covers the plain old features too, the ones every phone has. For iPhone and Android, printed at home.
 The link is in the first comment, and at the top of the description.
-[a: card sat] [p: Saturday  A silly one] Saturday, I tried something just for fun. It's called Genmoji. You describe a little picture, and the phone draws it for you, like an emoji.
+[sfx: ding @14:15] [virada: nova parte | Saturday A silly one] [a: card sat] [p: Saturday  A silly one] Saturday, I tried something just for fun. It's called Genmoji. You describe a little picture, and the phone draws it for you, like an emoji.
 [a: go genmoji] In a message, I tapped the smiley face on the keyboard, then the little button with the plus sign, and typed, grandpa fishing in a tiny boat.
 [a: hl Genmoji] It drew one. I sent it to my granddaughter. She sent back nine of them. Verdict? Useless, and I loved it.
-[a: card sun] [p: Sunday  The verdict] Sunday. The verdict. Out of six features, I kept five. The eraser in Photos, the letter checker, typing to Siri, and the camera that reads, I use every week now.
+[sfx: tick @14:45] [virada: nova parte | Sunday The verdict] [a: card sun] [p: Sunday  The verdict] Sunday. The verdict. Out of six features, I kept five. The eraser in Photos, the letter checker, typing to Siri, and the camera that reads, I use every week now.
 [a: card privacy] The notification summaries, I keep, but I double-check. And none of it sends my pictures or emails off to strangers. Apple says most of it happens right on the phone. You can read their privacy page, it's in the description.
 So, is it for people like me? Turns out, it is. Just not all of it.
-[a: card summary@42] [p: Recap  One week with Apple Intelligence] Here's my week. Take a picture of your screen.
+[sfx: whoosh @15:19] [virada: nova parte | Recap One week with Apple Intelligence] [a: card summary@42] [p: Recap  One week with Apple Intelligence] Here's my week. Take a picture of your screen.
 [a: reveal 1] Monday. Select your text, Writing Tools, Proofread.
 [a: reveal 2] Tuesday. Photos, edit, Tools, Clean Up. Circle what you want gone.
 [a: reveal 3] Wednesday. Notification summaries. Handy, but double-check.
@@ -113,46 +113,46 @@ Ten iPhone tricks. Ten minutes. I've got a kitchen timer right here, and I'm sta
 No long stories today, I promise. One trick, one minute, then the next. If you blink, there's a recap card at the end.
 And number seven is the one people thank me for the most. It stops your screen from going dark while you're reading a recipe.
 Ready? Timer's running. Here we go.
-[a: root] [a: card tip1] [p: Tip 1 of 10  The secret elevator] Tip one. You've scrolled way down a long page. Emails, a news story, a long list in Settings. And now you want to get back to the top.
+[sfx: ding @16:20] [virada: nova parte | Tip 1 of 10 The secret elevator] [a: root] [a: card tip1] [p: Tip 1 of 10  The secret elevator] Tip one. You've scrolled way down a long page. Emails, a news story, a long list in Settings. And now you want to get back to the top.
 [a: go general] Don't swipe, swipe, swipe with your thumb. Look at the very top edge of your screen, where the clock is.
 [a: hl About] Tap once, right up there by the clock. The whole page zooms back to the top, like an elevator. It works in almost every app. Mail, Safari, Messages, Settings.
-[a: card tip2] [p: Tip 2 of 10  Lost an app?] Tip two. You know you have an app somewhere, but you can't find it between all the pages of icons.
+[sfx: tick @16:50] [virada: nova parte | Tip 2 of 10 Lost an app?] [a: card tip2] [p: Tip 2 of 10  Lost an app?] Tip two. You know you have an app somewhere, but you can't find it between all the pages of icons.
 [a: home] Go to your Home Screen. Put your finger in the middle of the screen, not at the very top, and pull down a little.
 [a: go search36] A search box opens, and the keyboard pops up. Type the first few letters. C, A, L. There's your Calculator, right on top. Tap it, and it opens.
 [a: hl Calculator] It finds apps, contacts, messages, even settings. It's the fastest way around the phone, and almost nobody uses it.
-[a: card tip3] [p: Tip 3 of 10  Fix a wrong number] Tip three, since we're in the Calculator anyway.
+[sfx: whoosh @17:27] [virada: nova parte | Tip 3 of 10 Fix a wrong number] [a: card tip3] [p: Tip 3 of 10  Fix a wrong number] Tip three, since we're in the Calculator anyway.
 [a: go calc] You're adding up the grocery bill. You type twelve hundred and fifty, but you meant one hundred and twenty-five. One digit too many.
 [a: hl Display] You don't have to clear everything and start over. Swipe your finger sideways across the numbers at the top, left or right. Each swipe erases the last digit. On newer iPhones there's also a little delete button with an arrow. Either one works.
-Three down. Seven to go. And we're not even three minutes in.
-[a: card tip4] [p: Tip 4 of 10  The hidden trackpad] Tip four. This one feels like magic. You're typing a message, and you made a typo three words back.
+Three down. Seven to go. And we're not even three minutes in. And number seven is my favorite.
+[sfx: ding @18:04] [virada: nova parte | Tip 4 of 10 The hidden trackpad] [a: card tip4] [p: Tip 4 of 10  The hidden trackpad] Tip four. This one feels like magic. You're typing a message, and you made a typo three words back.
 [a: go trackpad] Trying to tap exactly between two tiny letters is nearly impossible. So don't. Press and hold the space bar on the keyboard.
 [a: hl Cursor] The letters disappear, and the whole keyboard turns into a little touch pad. Now slide your finger around, and the blinking line follows you. Put it right where the mistake is, lift your finger, and fix it.
-[a: card tip5] [p: Tip 5 of 10  Two taps, one period] Tip five. When you finish a sentence, you don't have to go hunting for the period key.
+[sfx: tick @18:36] [virada: nova parte | Tip 5 of 10 Two taps, one period] [a: card tip5] [p: Tip 5 of 10  Two taps, one period] Tip five. When you finish a sentence, you don't have to go hunting for the period key.
 [a: go keyboard] Just tap the space bar twice, quickly. Your iPhone puts a period and a space for you, and gets ready for the next sentence.
 [a: hl “.” Shortcut] If that doesn't happen on your phone, here's where it's turned on. Settings, General, Keyboard. Look for the switch with a period in quotation marks. Make sure it's green.
 [p: Settings › General › Keyboard › “.” Shortcut] Settings. General. Keyboard. Period Shortcut. Pause here.
-[pausa: 4] [a: card tip6] [p: Tip 6 of 10  A picture of your screen] Tip six. You want to save what's on your screen. A recipe, a confirmation number, a funny message from your grandson.
+[sfx: whoosh @19:07] [virada: nova parte | Tip 6 of 10 A picture of your screen] [pausa: 4] [a: card tip6] [p: Tip 6 of 10  A picture of your screen] Tip six. You want to save what's on your screen. A recipe, a confirmation number, a funny message from your grandson.
 [a: card shot] Press the side button and the volume up button at the same time, and let go quickly. You'll hear a little click, and a small picture appears in the corner. That's a screenshot. It goes straight into your Photos app.
 Halfway there. Six tricks, about five minutes. My coffee's still warm.
 Now, number seven. This is the one.
-[a: card tip7] [p: Tip 7 of 10  The screen that goes dark] You're reading a recipe, hands covered in flour, and the screen goes black. Again. You have to wipe your hands and unlock it.
+[sfx: ding @19:43] [virada: nova parte | Tip 7 of 10 The screen that goes dark] [a: card tip7] [p: Tip 7 of 10  The screen that goes dark] You're reading a recipe, hands covered in flour, and the screen goes black. Again. You have to wipe your hands and unlock it.
 [a: go display@36] That's a setting called Auto-Lock. Open Settings, and tap Display and Brightness.
 [a: tap Auto-Lock] Scroll down a little, and tap Auto-Lock. Yours probably says thirty seconds.
 [a: check 5 minutes] Choose five minutes. Now the screen stays on long enough to read a whole step. It still locks by itself, so nobody can snoop if you leave it on the counter.
 [p: Settings › Display & Brightness › Auto-Lock] Settings. Display and Brightness. Auto-Lock. Pause here.
 [pausa: 4] [a: hl 5 minutes] One honest note. A longer time uses a bit more battery. Five minutes is a good middle. I wouldn't pick Never.
-[a: card tip8] [p: Tip 8 of 10  Thicker letters] Tip eight, and we're still in the same place. If the words on your phone look thin and faint, even when they're big enough.
+[sfx: tick @20:31] [virada: nova parte | Tip 8 of 10 Thicker letters] [a: card tip8] [p: Tip 8 of 10  Thicker letters] Tip eight, and we're still in the same place. If the words on your phone look thin and faint, even when they're big enough.
 [a: go display8] Go back to Display and Brightness.
 [a: on Bold Text] Find Bold Text, and turn it on. Every word on the phone gets a little thicker and darker. Menus, messages, all of it. It's the easiest thing you'll do for your eyes today.
-[a: card tip9] [p: Tip 9 of 10  Battery at ten percent] Tip nine. You're out, the battery is low, and you still need the phone to call for a ride home.
+[sfx: whoosh @20:56] [virada: nova parte | Tip 9 of 10 Battery at ten percent] [a: card tip9] [p: Tip 9 of 10  Battery at ten percent] Tip nine. You're out, the battery is low, and you still need the phone to call for a ride home.
 [a: go battery] Open Settings, and tap Battery.
 [a: tap Power Mode] Up top, tap Power Mode.
 [a: on Low Power Mode] Turn on Low Power Mode. The battery icon turns yellow. Your iPhone stops a few things in the background, and the battery lasts quite a bit longer. Calls and messages still work just fine.
-[a: hl Low Power Mode] When you charge it back up past eighty percent, it turns itself off. You don't have to remember.
-[a: card tip10] [p: Tip 10 of 10  Light in the dark] Tip ten. The last one. It's dark, you dropped your keys under the car seat.
+[a: hl Low Power Mode] When you charge it back up past eighty percent, it turns itself off. You don't have to remember. And if these are useful, tap subscribe. It doesn't cost anything, and I've got plenty more where these came from.
+[sfx: ding @21:37] [virada: nova parte | Tip 10 of 10 Light in the dark] [a: card tip10] [p: Tip 10 of 10  Light in the dark] Tip ten. The last one. It's dark, you dropped your keys under the car seat.
 [a: card torch] On the Lock Screen, without even unlocking the phone, there's a little flashlight button in the bottom left corner. Press and hold it until it clicks, and the light comes on. Press and hold again to turn it off.
 [a: card torch] Or just say, Siri, turn on the flashlight. Works when your hands are full too.
-[a: card summary@36] [p: Recap  10 tricks in 10 minutes] Here's the card. Take a picture of your screen, so you have them all.
+[sfx: tick @22:05] [virada: nova parte | Recap 10 tricks in 10 minutes] [a: card summary@36] [p: Recap  10 tricks in 10 minutes] Here's the card. Take a picture of your screen, so you have them all.
 [a: reveal 1] Tap the clock at the top to jump up. Pull down on the Home Screen to search.
 [a: reveal 2] Swipe the Calculator numbers to erase one. Hold the space bar to move the cursor.
 [a: reveal 3] Two taps on the space bar for a period. Side button and volume up for a screenshot.
@@ -163,7 +163,7 @@ Two in the morning. Your phone buzzes on the nightstand. It's an app telling you
 You turn it off, and then you lie awake thinking. What if my daughter calls tonight, and I miss it?
 That worry is the reason most of us never silence our phones at night. So we sleep badly instead.
 Tonight I'm answering the five questions people ask me most about a phone at night. Question four is the one that lets you sleep. Don't miss it.
-[a: root] [a: card q1] [p: Question 1  How do I make it quiet at night?] Question one. How do I make the phone quiet at night, without turning it off?
+[sfx: whoosh @23:23] [virada: nova parte | Question 1 How do I make it quiet at night?] [a: root] [a: card q1] [p: Question 1  How do I make it quiet at night?] Question one. How do I make the phone quiet at night, without turning it off?
 [a: go settings] The answer is called Do Not Disturb. Open Settings. That's the gray icon with the gear.
 [a: go focus] Scroll down a little, and tap Focus. It has a purple moon on it.
 [a: go dnd] Now tap Do Not Disturb. It's usually the first one on the list.
@@ -172,11 +172,11 @@ Tonight I'm answering the five questions people ask me most about a phone at nig
 [pausa: 5] [a: tap Set a Schedule] Tap it, then tap Time. That's how we tell the phone, every night, go quiet at a certain hour, and wake up at another.
 [a: go dndtime] I picked ten at night to seven in the morning. Pick whatever matches your bedtime. And make sure the switch at the top is green.
 There you go. Every night at ten, the phone goes quiet all by itself. You don't have to remember a thing.
-[a: card moon] And here's how you'll know it's working. A little moon shows up at the top of the screen, and on the lock screen it says Do Not Disturb.
+[sfx: hit @24:32] [virada: surpresa | contra o que se espera] [a: card moon] And here's how you'll know it's working. A little moon shows up at the top of the screen, and on the lock screen it says Do Not Disturb.
 [a: card moon] Now, two things people worry about. First, your alarm clock. Your morning alarm still rings in Do Not Disturb. Always. It's not a notification, it's an alarm, and the phone treats it differently.
 [a: card moon] Second, you don't lose anything. Every text and every notification that came in quietly is waiting for you in the morning. Just swipe up on the lock screen, and there they are. The phone just didn't wake you up for them.
 Now, I can hear some of you already. Walt, that's exactly what scares me. What about my kids?
-[a: card q2] [p: Question 2  What if my family calls at night?] That's question two. What if my son or daughter calls in the middle of the night?
+[sfx: tick @25:20] [virada: nova parte | Question 2 What if my family calls at night?] [a: card q2] [p: Question 2  What if my family calls at night?] That's question two. What if my son or daughter calls in the middle of the night?
 [a: go dnd] Go back to the Do Not Disturb screen. Near the top, you'll see People. Tap it.
 [a: go dndpeople] This screen decides who can still reach you, even while the phone is quiet.
 [a: hl Calls From] Find the line that says Calls From. Tap it, and choose Favorites.
@@ -188,14 +188,14 @@ When you're done, come right back. Because we still haven't put anybody on that 
 [a: home] Let's do it. Go to your Home Screen, and open the green Phone app.
 [a: go phonefav] At the bottom, tap Favorites. It has a little star.
 [a: tap Add] At the top, tap the plus sign. Your contacts open up. Pick your daughter, then pick Call.
-[a: go phonefav] That's it. She's on the list. Do the same for anybody you'd want to hear from at three in the morning. Keep it short. Four or five people.
+[sfx: whoosh @26:39] [virada: micro-virada | passo novo na tela] [a: go phonefav] That's it. She's on the list. Do the same for anybody you'd want to hear from at three in the morning. Keep it short. Four or five people.
 [a: go phonefav] And here's a little bonus. Those same Favorites show up first whenever you open the Phone app. So it's also the quickest way to call the people you call most. Two taps, and you're talking to your daughter.
 [a: card q3] [p: Question 3  What if it's an emergency?] Question three. What if somebody who's not on my list has an emergency? A neighbor. A hospital. A grandchild calling from a friend's phone.
 [a: go dndpeople] Go back to the People screen in Do Not Disturb. Under Calls From, there's a switch called Allow Repeated Calls.
 [a: on Allow Repeated Calls] Turn it on, so it's green. Here's what it does. If anybody calls twice within three minutes, the second call rings out loud.
 Think about it. A salesman calls once and gives up. Somebody in real trouble calls right back. Now that second call wakes you.
 It's a small switch, but it's the one I'd want on my mother's phone.
-[a: card q4] [p: Question 4  Can one person always get through?] Question four. The one that lets you sleep. Can one person always get through, no matter what? Calls and texts?
+[sfx: ding @27:48] [virada: nova parte | Question 4 Can one person always get through?] [a: card q4] [p: Question 4  Can one person always get through?] Question four. The one that lets you sleep. Can one person always get through, no matter what? Calls and texts?
 [a: home] Yes. Apple calls it Emergency Bypass, and it lives somewhere strange. Not in Settings. In your Contacts. Open the Phone app again.
 [a: go contactcard] Tap Contacts at the bottom, and find the person. Let's say your daughter, Mary. Tap her name, then tap Edit in the top corner.
 [a: hl Ringtone] Scroll down a little, and tap Ringtone.
@@ -205,7 +205,7 @@ It's a small switch, but it's the one I'd want on my mother's phone.
 [pausa: 5] [a: tap Done] Tap Done at the top, and then Done again on her contact card. If you skip that last Done, the phone forgets everything you just did.
 [a: hl Text Tone] Right under Ringtone, there's Text Tone. It has its own Emergency Bypass. Turn that on too, if you want her text messages to come through at night as well.
 I'd only give that to one or two people. Somebody who wouldn't text you at midnight unless it really mattered.
-That's the one. Now you can turn the noise down, and still be the first to know.
+[sfx: tick @29:12] [virada: micro-virada | passo novo na tela] That's the one. Now you can turn the noise down, and still be the first to know.
 [a: card q5] [p: Question 5  How do I turn it off?] Question five. How do I turn it off when I want to, and what's that moon?
 [a: card cc] Swipe down from the top right corner of the screen. That's Control Center. You'll see a button that says Focus, or a little moon.
 [a: card cc] Tap it once, and Do Not Disturb turns on or off right now. Handy for a doctor's appointment, a movie, or church on Sunday morning.
@@ -214,13 +214,13 @@ That's the one. Now you can turn the noise down, and still be the first to know.
 [a: card summary@32] Alright. Five questions, five answers, one card. Let's go through it quickly.
 [a: reveal 2] Number one. A schedule in Do Not Disturb. Number two. Calls from Favorites, and you fill that Favorites list in the Phone app.
 [a: reveal 4] Number three. Allow Repeated Calls. Number four. Emergency Bypass, inside the contact, for one or two people.
-[a: reveal 5] Number five. Control Center, for the moon, whenever you want it.
+[sfx: whoosh @30:40] [virada: micro-virada | passo novo na tela] [a: reveal 5] Number five. Control Center, for the moon, whenever you want it.
 And the last part. Typing on that little glass keyboard, from hunt and peck to easy, in five levels.
 You type "see you at church," and your phone changes it to "see you at crunch." And you hit send before you notice.
 Then your granddaughter writes back, with three laughing faces. We've all been there. I've been there twice this week.
 Typing on that little glass keyboard isn't hard because you're slow. It's hard because nobody showed you the five levels.
 We'll start at level one, for anybody. By level five, you'll type your whole address with four letters. Stay for that one.
-[a: root] [a: card levels] [p: Level 1  Feel every key] Here's the ladder. Five levels. Level one is the easiest thing in the whole video. Let's make the keyboard tap you back.
+[sfx: ding @31:27] [virada: nova parte | Level 1 Feel every key] [a: root] [a: card levels] [p: Level 1  Feel every key] Here's the ladder. Five levels. Level one is the easiest thing in the whole video. Let's make the keyboard tap you back.
 [a: go settings] Open Settings. That's the gray icon with the gear.
 [a: go sounds] Scroll down, and tap Sounds and Haptics. It has a red speaker on it.
 [a: go keyfeedback] Now tap Keyboard Feedback.
@@ -229,25 +229,25 @@ We'll start at level one, for anybody. By level five, you'll type your whole add
 [pausa: 5] [a: hl Sound] There's a Sound switch, too, for a little click. Some people love it, some people find it annoying in church. Your choice.
 [a: hl Haptic] If you don't feel anything, check that the little switch on the side of your phone isn't the reason. Haptic works even on silent, so you should feel it either way. Try typing a few letters in a text to someone, and you'll see what I mean.
 Why does that matter? Because now your finger knows it hit something, without you staring at the screen. Fewer double letters, fewer missed ones.
-[a: card levels] [p: Level 2  The quick period] Level two. Two small tricks that save you a lot of hunting.
+[sfx: tick @32:45] [virada: nova parte | Level 2 The quick period] [a: card levels] [p: Level 2  The quick period] Level two. Two small tricks that save you a lot of hunting.
 [a: go settings] Go back to Settings, and tap General.
 [a: go general] Then tap Keyboard. It's about halfway down.
 [a: go keyboard] This is the control room for your keyboard. We'll come back here three times today, so remember the way. Settings. General. Keyboard.
 [a: hl “.” Shortcut] Find the switch with a little dot in quotes. It's called Period Shortcut. Make sure it's green.
 [p: Settings › General › Keyboard › Period Shortcut] With that on, at the end of a sentence, just tap the space bar twice. The phone puts a period and a space for you. No more hunting for the dot on the other keyboard.
 [pausa: 5] [a: hl Enable Caps Lock] And right above it, Enable Caps Lock. Tap the arrow key twice, quickly, and it stays on. Perfect for typing a name in all capitals, or yelling happy birthday at your brother.
-[a: hl Character Preview] And while you're here, look for Character Preview. When it's on, the letter you touch pops up bigger above your finger, so you can see it before you let go. If you keep hitting the wrong letter, slide your finger to the right one before you lift it. The phone only types the letter when your finger leaves the glass.
-[a: card levels] [p: Level 3  Let your voice type] Level three. Dictation. Your voice becomes your fingers.
+[a: hl Character Preview] And while you're here, look for Character Preview. When it's on, the letter you touch pops up bigger above your finger, so you can see it before you let go. If you keep hitting the wrong letter, slide your finger to the right one before you lift it. The phone only types the letter when your finger leaves the glass. Two more levels after this one, and the last one types your whole address for you.
+[sfx: whoosh @34:14] [virada: nova parte | Level 3 Let your voice type] [a: card levels] [p: Level 3  Let your voice type] Level three. Dictation. Your voice becomes your fingers.
 [a: hl Enable Dictation] In the same Keyboard screen, scroll down to Enable Dictation, and make sure it's green.
 [a: on Auto-Punctuation] Right under it, turn on Auto-Punctuation. That lets the phone add commas and periods on its own while you talk.
 [a: go dictdemo] Now open a message to someone. See the little microphone, at the bottom of the keyboard? Tap it, and just talk. Like you're leaving a voicemail.
 [a: hl Mic] Speak normally. Not slow, not loud. When you're done, tap the microphone again, and read it over before you send.
-And here's the part almost nobody knows. You can say the punctuation out loud. Comma. Period. Question mark. Exclamation point.
+[sfx: hit @34:50] [virada: surpresa | contra o que se espera] And here's the part almost nobody knows. You can say the punctuation out loud. Comma. Period. Question mark. Exclamation point.
 [a: go dictdemo] So you say, hi sweetheart comma are you coming Sunday question mark. And it writes it exactly right.
 [a: hl Mic] It works for emails and notes, too. Anywhere you see that microphone, the keyboard will listen.
 [a: go dictdemo] If it gets a word wrong, don't start over. Tap the word, and fix just that one. And if it's a noisy room, hold the phone a little closer to your mouth. Like a microphone at a wedding.
 I write almost all my texts this way now. My fingers are happy, and my granddaughter can actually read them.
-[a: card levels] [p: Level 4  Beat the autocorrect] Level four. The "church" and "crunch" problem. Let's fight back.
+[sfx: tick @35:35] [virada: nova parte | Level 4 Beat the autocorrect] [a: card levels] [p: Level 4  Beat the autocorrect] Level four. The "church" and "crunch" problem. Let's fight back.
 [a: go autodemo] When the phone changes a word you didn't want changed, don't delete the whole thing. Look closely. The word it changed has a faint blue line under it.
 [a: hl crunch] Tap that word. A little menu pops up with what you actually typed. Tap your word, and it puts it back.
 [a: hl Suggestions] And look right above the keys. That gray bar shows three guesses while you type. If the right word is there, just tap it. Long words like Thanksgiving or prescription are three letters and one tap.
@@ -255,7 +255,7 @@ I write almost all my texts this way now. My fingers are happy, and my granddaug
 [a: hl Auto-Correction] Some people turn off Auto-Correction completely, right here. I don't. I'd rather fix one word a day than spell everything myself. But it's your phone.
 [a: card sideways] Here's a bonus while we're at it. Turn your phone sideways. In most apps the keyboard turns with it, and the keys get wider. If the screen won't turn, swipe down from the top right corner and tap the little lock with the circle arrow, so it's no longer red.
 Okay. You made it to the top of the ladder. This last one feels like magic the first time.
-[a: card levels] [p: Level 5  Four letters, whole address] Level five. Text Replacement. You teach the phone a short code, and it types the long thing for you.
+[sfx: whoosh @37:02] [virada: nova parte | Level 5 Four letters, whole address] [a: card levels] [p: Level 5  Four letters, whole address] Level five. Text Replacement. You teach the phone a short code, and it types the long thing for you.
 [a: go keyboard] In the Keyboard screen, near the top, tap Text Replacement.
 [a: go textrepl] You'll see the phone already knows one. O M W becomes "On my way!" Try it sometime. It's fun.
 [a: tap Add] Tap the plus sign, at the top right corner.
@@ -265,7 +265,7 @@ Okay. You made it to the top of the ladder. This last one feels like magic the f
 [pausa: 5] [a: tap Save] Tap Save. Now type A D D R and a space, anywhere. In a text, in a form, in an email. And your whole address appears.
 [a: go textrepl] You can make as many as you like. Your email address. Your doctor's phone number. Your grandson's long name that autocorrect keeps changing. That's the cure I promised.
 One thing to be careful with. Don't make one for your passwords, or your bank account number. Those stay in your head.
-[a: card summary@33] [p: Recap  Five levels] Here's your whole ladder, on one card.
+[sfx: ding @38:23] [virada: nova parte | Recap Five levels] [a: card summary@33] [p: Recap  Five levels] Here's your whole ladder, on one card.
 [a: reveal 2] Level one. Haptic keyboard feedback, so you feel every tap. Level two. Two taps on the space bar for a period, and Caps Lock.
 [a: reveal 3] Level three. Dictation, and say the punctuation out loud.
 [a: reveal 5] Level four. Tap the blue-underlined word to undo autocorrect. Level five. Text Replacement, for your address and anything long.
