@@ -1,6 +1,9 @@
 {
  "_doc": "Vídeo 60 com clipes do Walt dos vídeos 4, 5, 7 e 8. antes = toca antes da linha; no_lugar = substitui a narração da linha.",
  "antes": {
+  "8": [
+   "v06/fala-068[9:11]"
+  ],
   "9": [
    "v04/fala-005"
   ],
@@ -13,11 +16,18 @@
   "35": [
    "v06/fala-053"
   ],
+  "37": [
+   "v05/fala-039"
+  ],
   "39": [
    "v08/fala-099"
   ],
   "41": [
-   "v08/fala-101"
+   "v08/fala-100"
+  ],
+  "42": [
+   "v08/fala-101",
+   "v08/fala-102"
   ],
   "61": [
    "v04/fala-012"
@@ -25,11 +35,26 @@
   "103": [
    "v05/fala-033"
   ],
+  "108": [
+   "v05/fala-032"
+  ],
+  "137": [
+   "v06/fala-059"
+  ],
+  "144": [
+   "v08/fala-095"
+  ],
   "149": [
    "v08/fala-103"
   ],
   "160": [
    "v08/fala-111"
+  ],
+  "172": [
+   "v04/fala-013"
+  ],
+  "234": [
+   "v05/fala-034"
   ],
   "241": [
    "v07/fala-080"
@@ -41,6 +66,9 @@
  "no_lugar": {
   "2": [
    "v08/fala-091"
+  ],
+  "20": [
+   "v05/fala-031"
   ],
   "172": [
    "v06/fala-060"
@@ -62,5 +90,8 @@
   "196": "PART 4: Emails that spy on you",
   "9": "PART 1: 7 settings to turn off now",
   "198": ""
+ },
+ "corta_inicio": {
+  "8": 2
  }
 }
