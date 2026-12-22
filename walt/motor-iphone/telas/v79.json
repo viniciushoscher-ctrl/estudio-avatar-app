@@ -518,7 +518,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
   },
   "doors": {
-   "titulo": "<style>#card-doors li{font-size:60px;padding:47px 40px 47px 150px;margin-bottom:25px;border-radius:34px;min-height:168px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-doors li em{font-size:48px;margin-top:6px}#card-doors li span{top:44px}#card-doors .rod{bottom:100px;font-size:50px}</style>Seven open doors",
+   "titulo": "<style>#card-doors li{font-size:66px;padding:52px 40px 52px 150px;margin-bottom:27px;border-radius:34px;min-height:184px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-doors li em{font-size:53px;margin-top:6px}#card-doors li span{top:52px}#card-doors .rod{bottom:100px;font-size:50px}</style>Seven open doors",
    "rod": "Count them with me",
    "tipo": "lista",
    "num": true,
@@ -552,7 +552,6 @@
      ""
     ]
    ],
-   "sub": "Places Frank could have walked out",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
   },
   "tally": {

@@ -14,7 +14,7 @@ Your phone rings once and stops. You answer another call and nobody is there. A 
 
 We say clearly what is confirmed by the FCC and the FTC, and what is only the most likely explanation.
 
-📘 Every step is in my printable workbook, The Phone Security Guide. You print it at home, in big letters: https://phonesecurityguide.gumroad.com/l/phone-security-guide
+📘 My printable workbook, The Phone Security Guide, has 45 methods for your phone (iPhone and Android), in big letters, with boxes to tick: https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ## Chapters
 

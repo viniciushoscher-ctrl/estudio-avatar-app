@@ -22,9 +22,10 @@ Busca na Mixkit (licença grátis, uso comercial e YouTube), por walt/broll/pool
 | 63 | 16:29 | 21 s | person using a computer and phone together at a desk | laptop, smartphone, home, office |
 | 75 | 20:10 | 19 s | older man asking a younger woman for help with a smartphone | old man, family, smartphone, home |
 | 82 | 22:12 | 21 s | kitchen drawer being opened with papers inside | kitchen, home, hands |
-| 86 | 23:31 | 22 s | older couple sitting together at a kitchen table with a notebook | senior, family, kitchen, home |
-| 87 | 23:53 | 21 s | older man and woman looking at papers together and smiling | senior, family, home |
-| 89 | 24:33 | 17 s | father handing a notebook to his adult daughter | family, home, hands |
-| 102 | 28:32 | 15 s | older woman on the phone with papers in front of her | grandmother, phone, worried, bank |
-| 113 | 29:39 | 15 s | older woman smiling and closing a notebook at home | grandmother, home, hands |
-| 115 | 30:10 | 4 s | old man smiling at a kitchen table with a cup of coffee | old man, kitchen, home |
+| 86 | 23:31 | 22 s | older woman tidying a kitchen drawer | grandmother, kitchen, hands |
+| 87 | 23:54 | 22 s | older couple sitting together at a kitchen table with a notebook | senior, family, kitchen, home |
+| 88 | 24:15 | 21 s | older man and woman looking at papers together and smiling | senior, family, home |
+| 90 | 24:55 | 17 s | father handing a notebook to his adult daughter | family, home, hands |
+| 103 | 28:55 | 15 s | older woman on the phone with papers in front of her | grandmother, phone, worried, bank |
+| 114 | 30:01 | 15 s | older woman smiling and closing a notebook at home | grandmother, home, hands |
+| 116 | 30:32 | 4 s | old man smiling at a kitchen table with a cup of coffee | old man, kitchen, home |

@@ -14,7 +14,7 @@ Almost everything on your iPhone does one thing when you tap it, and something e
 
 The exact words in each menu can change with your iPhone model, your apps and your version of iOS. This was prepared for iOS 27.
 
-📘 Every step is in my printable workbook, The Phone Security Guide. You print it at home, in big letters: https://phonesecurityguide.gumroad.com/l/phone-security-guide
+📘 My printable workbook, The Phone Security Guide, has 45 methods for your phone (iPhone and Android), in big letters, with boxes to tick: https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ## Chapters
 

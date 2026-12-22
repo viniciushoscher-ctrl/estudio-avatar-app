@@ -42,5 +42,5 @@ Busca na Mixkit (licença grátis, uso comercial e YouTube), por walt/broll/pool
 | 130 | 27:38 | 13 s | family talking together at a table | family, home |
 | 143 | 30:05 | 14 s | older couple talking at home | senior couple, home |
 | 144 | 30:18 | 12 s | older woman talking on the phone at home | senior, phone |
-| 146 | 30:37 | 10 s | person typing a comment on a phone | texting, phone |
-| 147 | 30:46 | 6 s | older man relaxed and smiling at home | old man, home |
+| 146 | 30:43 | 10 s | person typing a comment on a phone | texting, phone |
+| 147 | 30:52 | 6 s | older man relaxed and smiling at home | old man, home |

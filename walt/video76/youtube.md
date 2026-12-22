@@ -14,7 +14,7 @@ Every picture you take with your iPhone can carry a small hidden map of exactly 
 
 Settings names were checked for iOS 27. If your iPhone has an older version, a few names may be slightly different.
 
-📘 Every step is in my printable workbook, The Phone Security Guide. You print it at home, in big letters: https://phonesecurityguide.gumroad.com/l/phone-security-guide
+📘 My printable workbook, The Phone Security Guide, has 45 methods for your phone (iPhone and Android), in big letters, with boxes to tick: https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ## Chapters
 

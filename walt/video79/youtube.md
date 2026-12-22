@@ -16,7 +16,7 @@ The conversation is a dramatization, put together from what the FBI and the FTC 
 
 ☎️ If this is happening to you: FBI https://www.ic3.gov · FTC https://reportfraud.ftc.gov · AARP Fraud Watch Network Helpline: 877-908-3360
 
-📘 Every step is in my printable workbook, The Phone Security Guide. You print it at home, in big letters: https://phonesecurityguide.gumroad.com/l/phone-security-guide
+📘 My printable workbook, The Phone Security Guide, has 45 methods for your phone (iPhone and Android), in big letters, with boxes to tick: https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ## Chapters
 

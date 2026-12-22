@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, sério, mão espalmada de "pare"; à esquerda, iPhone grande com chamada recebida "Grandson" e o botão vermelho circulado com seta. Texto: "HANG UP!".
 
-**Duração estimada:** 30:52 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 30:58 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -14,7 +14,7 @@ Scammers are calling, texting and knocking on doors every day, and most of them 
 
 ☎️ Free help: AARP Fraud Watch Network Helpline: 877-908-3360 · National Elder Fraud Hotline (U.S. Department of Justice): 833-372-8311, weekdays 10 a.m. to 6 p.m. Eastern · Report fraud: https://reportfraud.ftc.gov and https://www.ic3.gov
 
-📘 Every step is in my printable workbook, The Phone Security Guide. You print it at home, in big letters: https://phonesecurityguide.gumroad.com/l/phone-security-guide
+📘 My printable workbook, The Phone Security Guide, has 45 methods for your phone (iPhone and Android), in big letters, with boxes to tick: https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ## Chapters
 

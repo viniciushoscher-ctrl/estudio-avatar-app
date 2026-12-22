@@ -16,7 +16,7 @@ The call in this video is a dramatization, put together from what the FTC and th
 
 ☎️ Free help: AARP Fraud Watch Network Helpline: 877-908-3360 · National Elder Fraud Hotline (U.S. Department of Justice): 833-372-8311 · Report fraud: https://reportfraud.ftc.gov and https://www.ic3.gov
 
-📘 Every step is in my printable workbook, The Phone Security Guide. You print it at home, in big letters: https://phonesecurityguide.gumroad.com/l/phone-security-guide
+📘 My printable workbook, The Phone Security Guide, has 45 methods for your phone (iPhone and Android), in big letters, with boxes to tick: https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ## Chapters
 

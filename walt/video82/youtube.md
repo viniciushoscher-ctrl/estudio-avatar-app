@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, segurando um caderninho, cara de "opa"; à esquerda, iPhone grande com o aviso "This password has appeared in a data leak" circulado em vermelho com seta. Texto: "LEAKED!".
 
-**Duração estimada:** 30:14 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 30:37 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -14,7 +14,7 @@ Most of us have one favorite password, with a capital letter at the front and a 
 
 No password shown in this video is real. Please don't use them.
 
-📘 Every step is in my printable workbook, The Phone Security Guide. You print it at home, in big letters: https://phonesecurityguide.gumroad.com/l/phone-security-guide
+📘 My printable workbook, The Phone Security Guide, has 45 methods for your phone (iPhone and Android), in big letters, with boxes to tick: https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ## Chapters
 

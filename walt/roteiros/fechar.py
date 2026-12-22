@@ -184,7 +184,7 @@ def fecha(v):
 ## Descrição
 
 {chr(10).join(x + chr(10) for x in D)}
-📘 Every step is in my printable workbook, The Phone Security Guide. You print it at home, in big letters: {LIVRO}
+📘 My printable workbook, The Phone Security Guide, has 45 methods for your phone (iPhone and Android), in big letters, with boxes to tick: {LIVRO}
 
 ## Chapters
 
