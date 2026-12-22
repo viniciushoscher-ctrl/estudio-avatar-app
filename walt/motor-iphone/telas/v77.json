@@ -623,7 +623,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#33151c,#05070c)"
   },
   "marks": {
-   "titulo": "<style>#card-marks li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-marks li em{font-size:61px;margin-top:6px}#card-marks li span{top:90px}#card-marks .rod{bottom:100px;font-size:50px}</style>How many tricks can you catch?",
+   "titulo": "<style>#card-marks li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-marks li em{font-size:61px;margin-top:6px}#card-marks li span{top:90px}#card-marks .rod{bottom:100px;font-size:50px}</style>How many tricks can you catch?",
    "rod": "Write each one down",
    "tipo": "lista",
    "num": true,
@@ -701,7 +701,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#33151c,#05070c)"
   },
   "seven": {
-   "titulo": "<style>#card-seven li{font-size:60px;padding:47px 40px 47px 150px;margin-bottom:25px;border-radius:34px}#card-seven li em{font-size:48px;margin-top:6px}#card-seven li span{top:44px}#card-seven .rod{bottom:100px;font-size:50px}</style>The seven tricks",
+   "titulo": "<style>#card-seven li{font-size:60px;padding:47px 40px 47px 150px;margin-bottom:25px;border-radius:34px;min-height:168px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-seven li em{font-size:48px;margin-top:6px}#card-seven li span{top:44px}#card-seven .rod{bottom:100px;font-size:50px}</style>The seven tricks",
    "rod": "Two or more? Hang up",
    "tipo": "lista",
    "num": true,
@@ -747,7 +747,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#33151c,#05070c)"
   },
   "three": {
-   "titulo": "<style>#card-three li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px}#card-three li em{font-size:61px;margin-top:6px}#card-three li span{top:90px}#card-three .rod{bottom:100px;font-size:50px}</style>Hang up, then three calls",
+   "titulo": "<style>#card-three li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-three li em{font-size:61px;margin-top:6px}#card-three li span{top:90px}#card-three .rod{bottom:100px;font-size:50px}</style>Hang up, then three calls",
    "rod": "Not the number that called you",
    "tipo": "lista",
    "num": true,
@@ -803,7 +803,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#33151c,#05070c)"
   },
   "teach": {
-   "titulo": "<style>#card-teach li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px}#card-teach li em{font-size:61px;margin-top:6px}#card-teach li span{top:90px}#card-teach .rod{bottom:100px;font-size:50px}</style>The five-minute family meeting",
+   "titulo": "<style>#card-teach li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-teach li em{font-size:61px;margin-top:6px}#card-teach li span{top:90px}#card-teach .rod{bottom:100px;font-size:50px}</style>The five-minute family meeting",
    "rod": "Repeat it every few months",
    "tipo": "lista",
    "num": true,
@@ -829,7 +829,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#33151c,#05070c)"
   },
   "where": {
-   "titulo": "<style>#card-where li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-where li em{font-size:61px;margin-top:6px}#card-where li span{top:90px}#card-where .rod{bottom:100px;font-size:50px}</style>Where a voice gets copied",
+   "titulo": "<style>#card-where li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-where li em{font-size:61px;margin-top:6px}#card-where li span{top:90px}#card-where .rod{bottom:100px;font-size:50px}</style>Where a voice gets copied",
    "rod": "Private accounts make it harder",
    "tipo": "lista",
    "num": true,
@@ -868,7 +868,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#33151c,#05070c)"
   },
   "ask": {
-   "titulo": "<style>#card-ask li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-ask li em{font-size:61px;margin-top:6px}#card-ask li span{top:90px}#card-ask .rod{bottom:100px;font-size:50px}</style>Three questions",
+   "titulo": "<style>#card-ask li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-ask li em{font-size:61px;margin-top:6px}#card-ask li span{top:90px}#card-ask .rod{bottom:100px;font-size:50px}</style>Three questions",
    "rod": "Walter Harper Tips",
    "tipo": "lista",
    "num": true,
@@ -889,7 +889,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#33151c,#05070c)"
   },
   "paid": {
-   "titulo": "<style>#card-paid li{font-size:59px;padding:30px 40px 30px 150px;margin-bottom:29px;border-radius:34px}#card-paid li em{font-size:47px;margin-top:6px}#card-paid li span{top:58px}#card-paid .rod{bottom:100px;font-size:50px}</style>If the money already left",
+   "titulo": "<style>#card-paid li{font-size:59px;padding:30px 40px 30px 150px;margin-bottom:29px;border-radius:34px;min-height:196px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-paid li em{font-size:47px;margin-top:6px}#card-paid li span{top:58px}#card-paid .rod{bottom:100px;font-size:50px}</style>If the money already left",
    "rod": "Fast matters more than perfect",
    "tipo": "lista",
    "num": true,
@@ -923,7 +923,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#33151c,#05070c)"
   },
   "fridge": {
-   "titulo": "<style>#card-fridge li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px}#card-fridge li em{font-size:61px;margin-top:6px}#card-fridge li span{top:90px}#card-fridge .rod{bottom:100px;font-size:50px}</style>Tape this by the phone",
+   "titulo": "<style>#card-fridge li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-fridge li em{font-size:61px;margin-top:6px}#card-fridge li span{top:90px}#card-fridge .rod{bottom:100px;font-size:50px}</style>Tape this by the phone",
    "rod": "Walter Harper Tips",
    "tipo": "lista",
    "num": true,
@@ -944,7 +944,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#33151c,#05070c)"
   },
   "summary": {
-   "titulo": "<style>#card-summary li{font-size:55px;padding:28px 40px 28px 150px;margin-bottom:27px;border-radius:34px}#card-summary li em{font-size:44px;margin-top:6px}#card-summary li span{top:52px}#card-summary .rod{bottom:100px;font-size:50px}</style>One page to remember",
+   "titulo": "<style>#card-summary li{font-size:55px;padding:28px 40px 28px 150px;margin-bottom:27px;border-radius:34px;min-height:184px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-summary li em{font-size:44px;margin-top:6px}#card-summary li span{top:52px}#card-summary .rod{bottom:100px;font-size:50px}</style>One page to remember",
    "rod": "Walter Harper Tips",
    "tipo": "lista",
    "num": true,

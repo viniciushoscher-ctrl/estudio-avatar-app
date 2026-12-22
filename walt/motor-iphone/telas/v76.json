@@ -1130,7 +1130,7 @@
  },
  "cartoes": {
   "tally": {
-   "titulo": "<style>#card-tally li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-tally li em{font-size:61px;margin-top:6px}#card-tally li span{top:90px}#card-tally .rod{bottom:100px;font-size:50px}</style>How many did you know?",
+   "titulo": "<style>#card-tally li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-tally li em{font-size:61px;margin-top:6px}#card-tally li span{top:90px}#card-tally .rod{bottom:100px;font-size:50px}</style>How many did you know?",
    "rod": "Walter Harper Tips",
    "tipo": "lista",
    "num": true,
@@ -1152,7 +1152,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
   },
   "who": {
-   "titulo": "<style>#card-who li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px}#card-who li em{font-size:61px;margin-top:6px}#card-who li span{top:90px}#card-who .rod{bottom:100px;font-size:50px}</style>Who gets the map?",
+   "titulo": "<style>#card-who li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-who li em{font-size:61px;margin-top:6px}#card-who li span{top:90px}#card-who .rod{bottom:100px;font-size:50px}</style>Who gets the map?",
    "rod": "Check Options before you send",
    "tipo": "lista",
    "num": true,
@@ -1174,7 +1174,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
   },
   "stay": {
-   "titulo": "<style>#card-stay li{font-size:76px;padding:71px 40px 71px 150px;margin-bottom:35px;border-radius:34px}#card-stay li em{font-size:61px;margin-top:6px}#card-stay li span{top:77px}#card-stay .rod{bottom:100px;font-size:50px}</style>Take off the map",
+   "titulo": "<style>#card-stay li{font-size:76px;padding:71px 40px 71px 150px;margin-bottom:35px;border-radius:34px;min-height:235px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-stay li em{font-size:61px;margin-top:6px}#card-stay li span{top:77px}#card-stay .rod{bottom:100px;font-size:50px}</style>Take off the map",
    "rod": "Your own copy keeps its map",
    "tipo": "lista",
    "num": true,
@@ -1204,7 +1204,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
   },
   "m-old": {
-   "titulo": "<style>#card-m-old li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-m-old li em{font-size:61px;margin-top:6px}#card-m-old li span{top:90px}#card-m-old .rod{bottom:100px;font-size:50px}</style>Before you post",
+   "titulo": "<style>#card-m-old li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-m-old li em{font-size:61px;margin-top:6px}#card-m-old li span{top:90px}#card-m-old .rod{bottom:100px;font-size:50px}</style>Before you post",
    "rod": "The picture itself can tell your address",
    "tipo": "lista",
    "num": false,
@@ -1226,7 +1226,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
   },
   "lesson1": {
-   "titulo": "<style>#card-lesson1 li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-lesson1 li em{font-size:61px;margin-top:6px}#card-lesson1 li span{top:90px}#card-lesson1 .rod{bottom:100px;font-size:50px}</style>1 · Open it in one second",
+   "titulo": "<style>#card-lesson1 li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-lesson1 li em{font-size:61px;margin-top:6px}#card-lesson1 li span{top:90px}#card-lesson1 .rod{bottom:100px;font-size:50px}</style>1 · Open it in one second",
    "rod": "Old pictures stay locked",
    "tipo": "lista",
    "num": true,
@@ -1248,7 +1248,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
   },
   "lesson2": {
-   "titulo": "<style>#card-lesson2 li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px}#card-lesson2 li em{font-size:61px;margin-top:6px}#card-lesson2 li span{top:90px}#card-lesson2 .rod{bottom:100px;font-size:50px}</style>2 · Hold it like a pro",
+   "titulo": "<style>#card-lesson2 li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-lesson2 li em{font-size:61px;margin-top:6px}#card-lesson2 li span{top:90px}#card-lesson2 .rod{bottom:100px;font-size:50px}</style>2 · Hold it like a pro",
    "rod": "Camera",
    "tipo": "lista",
    "num": true,
@@ -1273,7 +1273,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
   },
   "lesson3": {
-   "titulo": "<style>#card-lesson3 li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-lesson3 li em{font-size:61px;margin-top:6px}#card-lesson3 li span{top:90px}#card-lesson3 .rod{bottom:100px;font-size:50px}</style>3 · Sharp and bright",
+   "titulo": "<style>#card-lesson3 li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-lesson3 li em{font-size:61px;margin-top:6px}#card-lesson3 li span{top:90px}#card-lesson3 .rod{bottom:100px;font-size:50px}</style>3 · Sharp and bright",
    "rod": "Camera",
    "tipo": "lista",
    "num": true,
@@ -1294,7 +1294,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
   },
   "lesson4": {
-   "titulo": "<style>#card-lesson4 li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-lesson4 li em{font-size:61px;margin-top:6px}#card-lesson4 li span{top:90px}#card-lesson4 .rod{bottom:100px;font-size:50px}</style>4 · No more shaking",
+   "titulo": "<style>#card-lesson4 li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-lesson4 li em{font-size:61px;margin-top:6px}#card-lesson4 li span{top:90px}#card-lesson4 .rod{bottom:100px;font-size:50px}</style>4 · No more shaking",
    "rod": "Camera",
    "tipo": "lista",
    "num": true,
@@ -1315,7 +1315,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
   },
   "lesson5": {
-   "titulo": "<style>#card-lesson5 li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-lesson5 li em{font-size:61px;margin-top:6px}#card-lesson5 li span{top:90px}#card-lesson5 .rod{bottom:100px;font-size:50px}</style>5 · Zoom the right way",
+   "titulo": "<style>#card-lesson5 li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-lesson5 li em{font-size:61px;margin-top:6px}#card-lesson5 li span{top:90px}#card-lesson5 .rod{bottom:100px;font-size:50px}</style>5 · Zoom the right way",
    "rod": "Camera",
    "tipo": "lista",
    "num": true,
@@ -1340,7 +1340,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
   },
   "lesson6": {
-   "titulo": "<style>#card-lesson6 li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-lesson6 li em{font-size:61px;margin-top:6px}#card-lesson6 li span{top:90px}#card-lesson6 .rod{bottom:100px;font-size:50px}</style>6 · Portraits and selfies",
+   "titulo": "<style>#card-lesson6 li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-lesson6 li em{font-size:61px;margin-top:6px}#card-lesson6 li span{top:90px}#card-lesson6 .rod{bottom:100px;font-size:50px}</style>6 · Portraits and selfies",
    "rod": "Camera",
    "tipo": "lista",
    "num": true,
@@ -1365,7 +1365,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
   },
   "lesson7": {
-   "titulo": "<style>#card-lesson7 li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-lesson7 li em{font-size:61px;margin-top:6px}#card-lesson7 li span{top:90px}#card-lesson7 .rod{bottom:100px;font-size:50px}</style>7 · The perfect moment",
+   "titulo": "<style>#card-lesson7 li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-lesson7 li em{font-size:61px;margin-top:6px}#card-lesson7 li span{top:90px}#card-lesson7 .rod{bottom:100px;font-size:50px}</style>7 · The perfect moment",
    "rod": "Camera",
    "tipo": "lista",
    "num": true,
@@ -1386,7 +1386,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
   },
   "lesson9": {
-   "titulo": "<style>#card-lesson9 li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px}#card-lesson9 li em{font-size:61px;margin-top:6px}#card-lesson9 li span{top:90px}#card-lesson9 .rod{bottom:100px;font-size:50px}</style>9 · Videos people watch",
+   "titulo": "<style>#card-lesson9 li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-lesson9 li em{font-size:61px;margin-top:6px}#card-lesson9 li span{top:90px}#card-lesson9 .rod{bottom:100px;font-size:50px}</style>9 · Videos people watch",
    "rod": "Camera",
    "tipo": "lista",
    "num": true,
@@ -1407,7 +1407,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
   },
   "drill": {
-   "titulo": "<style>#card-drill li{font-size:70px;padding:55px 40px 55px 150px;margin-bottom:29px;border-radius:34px}#card-drill li em{font-size:56px;margin-top:6px}#card-drill li span{top:58px}#card-drill .rod{bottom:100px;font-size:50px}</style>One real picture, together",
+   "titulo": "<style>#card-drill li{font-size:70px;padding:55px 40px 55px 150px;margin-bottom:29px;border-radius:34px;min-height:196px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-drill li em{font-size:56px;margin-top:6px}#card-drill li span{top:58px}#card-drill .rod{bottom:100px;font-size:50px}</style>One real picture, together",
    "rod": "Six small moves",
    "tipo": "lista",
    "num": true,
@@ -1441,7 +1441,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
   },
   "three": {
-   "titulo": "<style>#card-three li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px}#card-three li em{font-size:61px;margin-top:6px}#card-three li span{top:90px}#card-three .rod{bottom:100px;font-size:50px}</style>Pick three for this week",
+   "titulo": "<style>#card-three li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-three li em{font-size:61px;margin-top:6px}#card-three li span{top:90px}#card-three .rod{bottom:100px;font-size:50px}</style>Pick three for this week",
    "rod": "The rest will wait for you",
    "tipo": "lista",
    "num": true,
@@ -1462,7 +1462,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#12303a,#05070c)"
   },
   "summary": {
-   "titulo": "<style>#card-summary li{font-size:48px;padding:24px 40px 24px 150px;margin-bottom:24px;border-radius:34px}#card-summary li em{font-size:39px;margin-top:6px}#card-summary li span{top:40px}#card-summary .rod{bottom:100px;font-size:50px}</style>The whole class on one card",
+   "titulo": "<style>#card-summary li{font-size:48px;padding:24px 40px 24px 150px;margin-bottom:24px;border-radius:34px;min-height:161px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-summary li em{font-size:39px;margin-top:6px}#card-summary li span{top:40px}#card-summary .rod{bottom:100px;font-size:50px}</style>The whole class on one card",
    "rod": "Walter Harper Tips",
    "tipo": "lista",
    "num": true,

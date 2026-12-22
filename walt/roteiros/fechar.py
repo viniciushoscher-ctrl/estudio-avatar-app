@@ -71,7 +71,7 @@ def estilo(cid, c):
         topo = 560 if c.get("sub") else 430; n = len(c["itens"]); h = min(300, (2160 - topo - 250) / n); vao = h * 0.13; util = h - vao
         det = any(len(i) > 1 and i[1] for i in c["itens"]); f = min(76, util * (0.30 if det else 0.36)); e = f * 0.80
         pad = max(8, (util - f * 1.22 - (e * 1.22 + 6 if det else 0)) / 2)
-        css = (f"{q} li{{font-size:{f:.0f}px;padding:{pad:.0f}px 40px {pad:.0f}px 150px;margin-bottom:{vao:.0f}px;border-radius:34px}}"
+        css = (f"{q} li{{font-size:{f:.0f}px;padding:{pad:.0f}px 40px {pad:.0f}px 150px;margin-bottom:{vao:.0f}px;border-radius:34px;min-height:{util:.0f}px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}}"
                f"{q} li em{{font-size:{e:.0f}px;margin-top:6px}}{q} li span{{top:{(util - 80) / 2:.0f}px}}")
     elif c["tipo"] == "msgs": css = f"{q} .bx .m{{font-size:66px}}{q} .bx .m small{{font-size:46px}}{q} .bx .tag{{font-size:48px}}"
     else: css = f"{q} .col p{{font-size:58px}}{q} .col h5{{font-size:66px}}"

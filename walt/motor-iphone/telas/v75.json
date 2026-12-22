@@ -958,7 +958,7 @@
    "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2a14,#05070c)"
   },
   "three": {
-   "titulo": "<style>#card-three li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px}#card-three li em{font-size:61px;margin-top:6px}#card-three li span{top:90px}#card-three .rod{bottom:100px;font-size:50px}</style>Every scam does 3 things",
+   "titulo": "<style>#card-three li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-three li em{font-size:61px;margin-top:6px}#card-three li span{top:90px}#card-three .rod{bottom:100px;font-size:50px}</style>Every scam does 3 things",
    "tipo": "lista",
    "num": true,
    "itens": [
@@ -980,7 +980,7 @@
    "rod": "Walter Harper Tips"
   },
   "hour": {
-   "titulo": "<style>#card-hour li{font-size:59px;padding:30px 40px 30px 150px;margin-bottom:29px;border-radius:34px}#card-hour li em{font-size:47px;margin-top:6px}#card-hour li span{top:58px}#card-hour .rod{bottom:100px;font-size:50px}</style>If you already paid",
+   "titulo": "<style>#card-hour li{font-size:59px;padding:30px 40px 30px 150px;margin-bottom:29px;border-radius:34px;min-height:196px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-hour li em{font-size:47px;margin-top:6px}#card-hour li span{top:58px}#card-hour .rod{bottom:100px;font-size:50px}</style>If you already paid",
    "tipo": "lista",
    "num": true,
    "itens": [
@@ -1030,7 +1030,7 @@
    "rod": "Walter Harper Tips"
   },
   "summary": {
-   "titulo": "<style>#card-summary li{font-size:48px;padding:24px 40px 24px 150px;margin-bottom:24px;border-radius:34px}#card-summary li em{font-size:39px;margin-top:6px}#card-summary li span{top:40px}#card-summary .rod{bottom:100px;font-size:50px}</style>25 scams, one sentence each",
+   "titulo": "<style>#card-summary li{font-size:48px;padding:24px 40px 24px 150px;margin-bottom:24px;border-radius:34px;min-height:161px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-summary li em{font-size:39px;margin-top:6px}#card-summary li span{top:40px}#card-summary .rod{bottom:100px;font-size:50px}</style>25 scams, one sentence each",
    "tipo": "lista",
    "num": true,
    "itens": [

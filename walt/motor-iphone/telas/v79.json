@@ -1,0 +1,879 @@
+{
+ "telas": {
+  "msgset79": {
+   "title": "Messages",
+   "de": [
+    "apps",
+    "Messages"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "iMessage",
+       "tog": 1
+      },
+      {
+       "l": "Send & Receive",
+       "v": "2 Addresses"
+      },
+      {
+       "l": "Text Message Forwarding"
+      }
+     ]
+    },
+    {
+     "h": "Unknown Senders",
+     "f": "Conversations from unknown senders will be moved to a separate list.",
+     "rows": [
+      {
+       "l": "Screen Unknown Senders",
+       "tog": 0
+      },
+      {
+       "l": "Allow Notifications",
+       "v": "None"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Blocked Contacts"
+      }
+     ]
+    }
+   ]
+  },
+  "settings": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular"
+      },
+      {
+       "l": "Personal Hotspot",
+       "ic": "hotspot",
+       "v": "Off"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility"
+      },
+      {
+       "l": "Action Button",
+       "ic": "actionbutton"
+      },
+      {
+       "l": "Apple Intelligence & Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera"
+      },
+      {
+       "l": "Control Center",
+       "ic": "controlcenter"
+      },
+      {
+       "l": "Display & Brightness",
+       "ic": "display"
+      },
+      {
+       "l": "Home Screen & App Library",
+       "ic": "homescreen"
+      },
+      {
+       "l": "Search",
+       "ic": "search"
+      },
+      {
+       "l": "StandBy",
+       "ic": "standby"
+      },
+      {
+       "l": "Wallpaper",
+       "ic": "wallpaper"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Notifications",
+       "ic": "notifications"
+      },
+      {
+       "l": "Sounds & Haptics",
+       "ic": "sounds"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus"
+      },
+      {
+       "l": "Screen Time",
+       "ic": "screentime"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Face ID & Passcode",
+       "ic": "faceid"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Game Center",
+       "ic": "gamecenter"
+      },
+      {
+       "l": "iCloud",
+       "ic": "icloud"
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "ic": "wallet"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Apps",
+       "ic": "apps"
+      }
+     ]
+    }
+   ],
+   "app": "Settings"
+  },
+  "junklist": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Messages",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;top:200px\"><div style=\"font:700 96px Inter\">Unknown Senders</div></div><div style=\"position:absolute;left:0;right:0;top:380px\"><div style=\"position:relative;overflow:hidden\"><div style=\"transform:translateX(-520px)\"><div style=\"display:flex;align-items:center;gap:30px;padding:30px 50px;border-bottom:2px solid #1c1c1e;background:#000\"><div style=\"width:120px;height:120px;border-radius:60px;background:#5a5a5f;font:600 54px Inter;display:flex;align-items:center;justify-content:center;flex:none\">?</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 48px Inter\">+1 (555) 014-2281</b><span style=\"font:400 38px Inter;color:#8e8e93\">Sat</span></div><div style=\"font:400 42px Inter;color:#8e8e93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">USPS: Your package is on hold. Pay $1.95 to release: usps-redelivery.example</div></div></div></div><div style=\"position:absolute;right:0;top:0;bottom:0;width:520px;display:flex\"><div data-l=\"Report Junk\" style=\"flex:1;background:#FF9F0A;display:flex;align-items:center;justify-content:center;font:600 40px Inter;text-align:center\">Report<br>Junk</div><div style=\"flex:1;background:#FF3B30;display:flex;align-items:center;justify-content:center;font:400 70px Inter\">🗑</div></div></div><div style=\"display:flex;align-items:center;gap:30px;padding:30px 50px;border-bottom:2px solid #1c1c1e;background:#000\"><div style=\"width:120px;height:120px;border-radius:60px;background:#5a5a5f;font:600 54px Inter;display:flex;align-items:center;justify-content:center;flex:none\">?</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 48px Inter\">+1 (555) 019-7740</b><span style=\"font:400 38px Inter;color:#8e8e93\">Fri</span></div><div style=\"font:400 42px Inter;color:#8e8e93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">TOLL NOTICE: Your unpaid toll balance is past due. Avoid fees: pay-tolls.example</div></div></div><div style=\"display:flex;align-items:center;gap:30px;padding:30px 50px;border-bottom:2px solid #1c1c1e;background:#000\"><div style=\"width:120px;height:120px;border-radius:60px;background:#5a5a5f;font:600 54px Inter;display:flex;align-items:center;justify-content:center;flex:none\">?</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 48px Inter\">+1 (555) 017-3302</b><span style=\"font:400 38px Inter;color:#8e8e93\">Wed</span></div><div style=\"font:400 42px Inter;color:#8e8e93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Your account has been locked. Verify now: secure-verify.example</div></div></div><div style=\"display:flex;align-items:center;gap:30px;padding:30px 50px;border-bottom:2px solid #1c1c1e;background:#000\"><div style=\"width:120px;height:120px;border-radius:60px;background:#5a5a5f;font:600 54px Inter;display:flex;align-items:center;justify-content:center;flex:none\">?</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 48px Inter\">+1 (555) 012-9921</b><span style=\"font:400 38px Inter;color:#8e8e93\">Tue</span></div><div style=\"font:400 42px Inter;color:#8e8e93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Congratulations! You've won a $500 gift card. Claim: prize.example</div></div></div></div>"
+  },
+  "home": {
+   "tipo": "home",
+   "apps": [
+    [
+     "mail",
+     "Mail"
+    ],
+    [
+     "calendar",
+     "Calendar"
+    ],
+    [
+     "photos",
+     "Photos"
+    ],
+    [
+     "camera",
+     "Camera"
+    ],
+    [
+     "clock",
+     "Clock"
+    ],
+    [
+     "weather",
+     "Weather"
+    ],
+    [
+     "notes",
+     "Notes"
+    ],
+    [
+     "maps",
+     "Maps"
+    ],
+    [
+     "settings",
+     "Settings"
+    ],
+    [
+     "appstore",
+     "App Store"
+    ],
+    [
+     "magnifier",
+     "Magnifier"
+    ],
+    [
+     "translate",
+     "Translate"
+    ],
+    [
+     "health",
+     "Health"
+    ],
+    [
+     "walletapp",
+     "Wallet"
+    ],
+    [
+     "findmy",
+     "Find My"
+    ],
+    [
+     "passwords",
+     "Passwords"
+    ]
+   ],
+   "dock": [
+    [
+     "phone",
+     "Phone"
+    ],
+    [
+     "safari",
+     "Safari"
+    ],
+    [
+     "messages",
+     "Messages"
+    ],
+    [
+     "music",
+     "Music"
+    ]
+   ]
+  }
+ },
+ "cartoes": {
+  "d1": {
+   "titulo": "<style>#card-d1 .bx .m{font-size:66px}#card-d1 .bx .m small{font-size:46px}#card-d1 .bx .tag{font-size:48px}#card-d1 .rod{bottom:100px;font-size:50px}</style>Day 1",
+   "rod": "A Monday morning",
+   "tipo": "msgs",
+   "tag": "Unknown number",
+   "msgs": [
+    {
+     "de": "+1 (555) 012-8834",
+     "txt": "Hi Linda! Are we still on for golf Saturday? ⛳"
+    },
+    {
+     "txt": "Sorry, wrong number.",
+     "lado": "out"
+    },
+    {
+     "de": "+1 (555) 012-8834",
+     "txt": "Oh no, I’m so embarrassed! Thank you for being so kind about it 😊"
+    }
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "d1b": {
+   "titulo": "<style>#card-d1b .bx .m{font-size:66px}#card-d1b .bx .m small{font-size:46px}#card-d1b .bx .tag{font-size:48px}#card-d1b .rod{bottom:100px;font-size:50px}</style>Day 1, that evening",
+   "rod": "Four messages in",
+   "tipo": "msgs",
+   "tag": "Unknown number",
+   "msgs": [
+    {
+     "de": "+1 (555) 012-8834",
+     "txt": "You must think I’m silly. I’m Grace, by the way"
+    },
+    {
+     "txt": "Not at all. I’m Frank.",
+     "lado": "out"
+    },
+    {
+     "de": "+1 (555) 012-8834",
+     "txt": "What a strong name. Maybe it was meant to be 😊"
+    }
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "d4": {
+   "titulo": "<style>#card-d4 .bx .m{font-size:66px}#card-d4 .bx .m small{font-size:46px}#card-d4 .bx .tag{font-size:48px}#card-d4 .rod{bottom:100px;font-size:50px}</style>Day 4",
+   "rod": "Now it’s every morning",
+   "tipo": "msgs",
+   "tag": "Grace",
+   "msgs": [
+    {
+     "de": "Grace",
+     "txt": "Good morning Frank! Did you sleep well?"
+    },
+    {
+     "txt": "Can’t complain. Making eggs.",
+     "lado": "out"
+    },
+    {
+     "de": "Grace",
+     "txt": "My late husband made the best eggs"
+    }
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "d9": {
+   "titulo": "<style>#card-d9 .bx .m{font-size:66px}#card-d9 .bx .m small{font-size:46px}#card-d9 .bx .tag{font-size:48px}#card-d9 .rod{bottom:100px;font-size:50px}</style>Day 9",
+   "rod": "Moving day",
+   "tipo": "msgs",
+   "tag": "Grace",
+   "msgs": [
+    {
+     "de": "Grace",
+     "txt": "Could we use another app? This one is slow for me"
+    },
+    {
+     "txt": "I only know this one",
+     "lado": "out"
+    },
+    {
+     "de": "Grace",
+     "txt": "I’ll help you, it’s easy 😊"
+    }
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "d16": {
+   "titulo": "<style>#card-d16 .bx .m{font-size:66px}#card-d16 .bx .m small{font-size:46px}#card-d16 .bx .tag{font-size:48px}#card-d16 .rod{bottom:100px;font-size:50px}</style>Day 16",
+   "rod": "The hook, baited backward",
+   "tipo": "msgs",
+   "tag": "Grace",
+   "msgs": [
+    {
+     "de": "Grace",
+     "txt": "Sorry I was quiet. I was watching the market with my uncle"
+    },
+    {
+     "txt": "What market?",
+     "lado": "out"
+    },
+    {
+     "de": "Grace",
+     "txt": "Oh, I don’t like to talk about money with friends"
+    }
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "d21": {
+   "titulo": "<style>#card-d21 .bx .m{font-size:66px}#card-d21 .bx .m small{font-size:46px}#card-d21 .bx .tag{font-size:48px}#card-d21 .rod{bottom:100px;font-size:50px}</style>Day 21",
+   "rod": "She calls it practice",
+   "tipo": "msgs",
+   "tag": "Grace",
+   "msgs": [
+    {
+     "de": "Grace",
+     "txt": "You could try with a tiny amount. I’ll sit with you"
+    },
+    {
+     "txt": "How much is tiny?",
+     "lado": "out"
+    },
+    {
+     "de": "Grace",
+     "txt": "500. Only what you’d spend on dinner with friends"
+    }
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "d24": {
+   "titulo": "<style>#card-d24 .bx .m{font-size:66px}#card-d24 .bx .m small{font-size:46px}#card-d24 .bx .tag{font-size:48px}#card-d24 .rod{bottom:100px;font-size:50px}</style>Day 24",
+   "rod": "The most important day",
+   "tipo": "msgs",
+   "tag": "Grace",
+   "msgs": [
+    {
+     "txt": "Balance: $500 → $668",
+     "lado": "ntf"
+    },
+    {
+     "txt": "Would you look at that!",
+     "lado": "out"
+    },
+    {
+     "de": "Grace",
+     "txt": "Take some out, so you know it’s real"
+    }
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "d38": {
+   "titulo": "<style>#card-d38 .bx .m{font-size:66px}#card-d38 .bx .m small{font-size:46px}#card-d38 .bx .tag{font-size:48px}#card-d38 .rod{bottom:100px;font-size:50px}</style>Day 38",
+   "rod": "The secret arrives",
+   "tipo": "msgs",
+   "tag": "Grace",
+   "msgs": [
+    {
+     "txt": "Balance: $41,200",
+     "lado": "ntf"
+    },
+    {
+     "de": "Grace",
+     "txt": "If the bank asks, say it’s for your house"
+    },
+    {
+     "txt": "They did ask. I said the roof.",
+     "lado": "out"
+    }
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "d52": {
+   "titulo": "<style>#card-d52 .bx .m{font-size:66px}#card-d52 .bx .m small{font-size:46px}#card-d52 .bx .tag{font-size:48px}#card-d52 .rod{bottom:100px;font-size:50px}</style>Day 52",
+   "rod": "The first fee",
+   "tipo": "msgs",
+   "tag": "Support desk",
+   "msgs": [
+    {
+     "txt": "I’d like to take out 60,000 please",
+     "lado": "out"
+    },
+    {
+     "de": "Support",
+     "txt": "Your account needs a 15% tax payment first"
+    },
+    {
+     "de": "Grace",
+     "txt": "It’s normal, Frank. I paid mine too"
+    }
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "d58": {
+   "titulo": "<style>#card-d58 .bx .m{font-size:66px}#card-d58 .bx .m small{font-size:46px}#card-d58 .bx .tag{font-size:48px}#card-d58 .rod{bottom:100px;font-size:50px}</style>Day 58",
+   "rod": "The second fee",
+   "tipo": "msgs",
+   "tag": "Support desk",
+   "msgs": [
+    {
+     "de": "Support",
+     "txt": "Now a security deposit of 20,000"
+    },
+    {
+     "txt": "You said the tax was the last one",
+     "lado": "out"
+    },
+    {
+     "de": "Support",
+     "txt": "Your account will be frozen in 24 hours"
+    }
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "d63": {
+   "titulo": "<style>#card-d63 .bx .m{font-size:66px}#card-d63 .bx .m small{font-size:46px}#card-d63 .bx .tag{font-size:48px}#card-d63 .rod{bottom:100px;font-size:50px}</style>Day 63",
+   "rod": "Sixty-three days",
+   "tipo": "msgs",
+   "tag": "Grace",
+   "msgs": [
+    {
+     "txt": "Grace? Are you there?",
+     "lado": "out"
+    },
+    {
+     "txt": "Not delivered",
+     "lado": "ntf"
+    }
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "doors": {
+   "titulo": "<style>#card-doors li{font-size:60px;padding:47px 40px 47px 150px;margin-bottom:25px;border-radius:34px;min-height:168px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-doors li em{font-size:48px;margin-top:6px}#card-doors li span{top:44px}#card-doors .rod{bottom:100px;font-size:50px}</style>Seven open doors",
+   "rod": "Count them with me",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "The first reply",
+     ""
+    ],
+    [
+     "The first good morning",
+     ""
+    ],
+    [
+     "The new app",
+     ""
+    ],
+    [
+     "The first “tip”",
+     ""
+    ],
+    [
+     "The first deposit",
+     ""
+    ],
+    [
+     "The lie for the bank",
+     ""
+    ],
+    [
+     "The fee to get his money",
+     ""
+    ]
+   ],
+   "sub": "Places Frank could have walked out",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "tally": {
+   "titulo": "<style>#card-tally li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-tally li em{font-size:61px;margin-top:6px}#card-tally li span{top:90px}#card-tally .rod{bottom:100px;font-size:50px}</style>How far did your text go?",
+   "rod": "There’s no bad answer",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Never answered",
+     "perfect"
+    ],
+    [
+     "Answered once",
+     "no harm done, stop there"
+    ],
+    [
+     "Still chatting",
+     "this video is for you"
+    ]
+   ],
+   "sub": "Your own score",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "d1rule": {
+   "titulo": "<style>#card-d1rule .col p{font-size:58px}#card-d1rule .col h5{font-size:66px}#card-d1rule .rod{bottom:100px;font-size:50px}</style>Which wrong number is it?",
+   "rod": "Real mistakes end quickly",
+   "tipo": "compara",
+   "esq": {
+    "t": "BAIT",
+    "itens": [
+     "So friendly",
+     "Asks your name",
+     "Writes again tomorrow"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "A REAL MISTAKE",
+    "itens": [
+     "“Sorry!” and it ends",
+     "No questions",
+     "No pictures"
+    ],
+    "cls": "good"
+   },
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "why": {
+   "titulo": "<style>#card-why .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-why .corpo b{font-weight:800}#card-why .rod{bottom:100px;font-size:50px}</style>Why “Linda”?",
+   "rod": "Day 1",
+   "tipo": "texto",
+   "emo": "🎯",
+   "corpo": "So you’d be <b>kind enough to correct her</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "farm": {
+   "titulo": "<style>#card-farm .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-farm .corpo b{font-weight:800}#card-farm .rod{bottom:100px;font-size:50px}</style>Who’s typing?",
+   "rod": "Not one lonely woman",
+   "tipo": "texto",
+   "emo": "⌨️",
+   "corpo": "Often a <b>team</b>, reading from a script",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "fake": {
+   "titulo": "<style>#card-fake .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-fake .corpo b{font-weight:800}#card-fake .rod{bottom:100px;font-size:50px}</style>The app on his phone",
+   "rod": "Day 24",
+   "tipo": "texto",
+   "emo": "📱",
+   "corpo": "A <b>picture of money</b>. Not money.",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "real": {
+   "titulo": "<style>#card-real .col p{font-size:58px}#card-real .col h5{font-size:66px}#card-real .rod{bottom:100px;font-size:50px}</style>Is it a real investment?",
+   "rod": "Check with someone you know",
+   "tipo": "compara",
+   "esq": {
+    "t": "WARNING",
+    "itens": [
+     "A friend you never met",
+     "An app you got from a link",
+     "Guaranteed profit",
+     "A fee to get your money"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "GOOD SIGNS",
+    "itens": [
+     "You chose the company",
+     "You can visit or call",
+     "Risk is explained",
+     "Fees come out of your balance"
+    ],
+    "cls": "good"
+   },
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "say": {
+   "titulo": "<style>#card-say .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-say .corpo b{font-weight:800}#card-say .rod{bottom:100px;font-size:50px}</style>What to answer",
+   "rod": "Delete and Report Junk",
+   "tipo": "texto",
+   "emo": "🤐",
+   "corpo": "<b>Nothing.</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "numbers": {
+   "titulo": "<style>#card-numbers li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-numbers li em{font-size:61px;margin-top:6px}#card-numbers li span{top:90px}#card-numbers .rod{bottom:100px;font-size:50px}</style>What the FBI has seen",
+   "rod": "Sources in the description",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "$7.2 billion",
+     "lost to crypto investment fraud"
+    ],
+    [
+     "Nearly 9,000 people",
+     "warned by FBI calls"
+    ],
+    [
+     "About 3 in 4",
+     "didn’t know it was a scam yet"
+    ]
+   ],
+   "sub": "2025, people of all ages",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "test": {
+   "titulo": "<style>#card-test li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-test li em{font-size:61px;margin-top:6px}#card-test li span{top:90px}#card-test .rod{bottom:100px;font-size:50px}</style>The three-question test",
+   "rod": "One “no” is enough",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Have I met this person in real life?",
+     ""
+    ],
+    [
+     "Could I tell my bank the whole truth?",
+     ""
+    ],
+    [
+     "Can I get all my money back today, with no new payment?",
+     ""
+    ]
+   ],
+   "sub": "Ask before any money moves",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "friend": {
+   "titulo": "<style>#card-friend li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-friend li em{font-size:61px;margin-top:6px}#card-friend li span{top:90px}#card-friend .rod{bottom:100px;font-size:50px}</style>If a friend is inside one",
+   "rod": "Don’t say “I told you so”",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "“Tell me about them. How did you meet?”",
+     ""
+    ],
+    [
+     "“Can we video call them together?”",
+     ""
+    ],
+    [
+     "“Let’s take all of it out today.”",
+     ""
+    ],
+    [
+     "“I’m not going anywhere.”",
+     ""
+    ]
+   ],
+   "sub": "What to say",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "paid": {
+   "titulo": "<style>#card-paid li{font-size:59px;padding:30px 40px 30px 150px;margin-bottom:29px;border-radius:34px;min-height:196px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-paid li em{font-size:47px;margin-top:6px}#card-paid li span{top:58px}#card-paid .rod{bottom:100px;font-size:50px}</style>If money already went",
+   "rod": "Nobody honest charges to recover it",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Stop",
+     "no more fees, not one"
+    ],
+    [
+     "Call your bank",
+     "say the word fraud"
+    ],
+    [
+     "Save the texts",
+     "don’t delete now"
+    ],
+    [
+     "Gave your ID?",
+     "freeze your credit, free"
+    ],
+    [
+     "Report at ic3.gov",
+     "names, dates, amounts"
+    ],
+    [
+     "Tell one person you trust",
+     ""
+    ]
+   ],
+   "sub": "In this order",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "notes": {
+   "titulo": "<style>#card-notes li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-notes li em{font-size:61px;margin-top:6px}#card-notes li span{top:90px}#card-notes .rod{bottom:100px;font-size:50px}</style>The notebook",
+   "rod": "Every kind word gets written down",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Wife’s name",
+     "Ellen"
+    ],
+    [
+     "Worries about",
+     "the roof"
+    ],
+    [
+     "Doesn’t talk to",
+     "his brother"
+    ],
+    [
+     "Loves",
+     "the dog, the tomatoes"
+    ]
+   ],
+   "sub": "What Frank told “Grace”",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "cash": {
+   "titulo": "<style>#card-cash .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-cash .corpo b{font-weight:800}#card-cash .rod{bottom:100px;font-size:50px}</style>“We’ll send someone”",
+   "rod": "Lock the door, call the police",
+   "tipo": "texto",
+   "emo": "🚗",
+   "corpo": "No real company <b>collects cash</b> at your door",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "p1": {
+   "titulo": "<style>#card-p1 .bx .m{font-size:66px}#card-p1 .bx .m small{font-size:46px}#card-p1 .bx .tag{font-size:48px}#card-p1 .rod{bottom:100px;font-size:50px}</style>Mistake, or bait?",
+   "rod": "Practice, 1 of 3",
+   "tipo": "msgs",
+   "tag": "Unknown number",
+   "msgs": [
+    {
+     "de": "+1 (555) 019-2207",
+     "txt": "Hey, it’s Dave, running 10 min late, save me a seat"
+    }
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "p2": {
+   "titulo": "<style>#card-p2 .bx .m{font-size:66px}#card-p2 .bx .m small{font-size:46px}#card-p2 .bx .tag{font-size:48px}#card-p2 .rod{bottom:100px;font-size:50px}</style>Mistake, or bait?",
+   "rod": "Practice, 2 of 3",
+   "tipo": "msgs",
+   "tag": "Unknown number",
+   "msgs": [
+    {
+     "de": "+1 (555) 017-5560",
+     "txt": "Hello, is this Dr. Lee’s office? My little dog isn’t eating and I’m so worried 😢"
+    }
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "p3": {
+   "titulo": "<style>#card-p3 .bx .m{font-size:66px}#card-p3 .bx .m small{font-size:46px}#card-p3 .bx .tag{font-size:48px}#card-p3 .rod{bottom:100px;font-size:50px}</style>Mistake, or bait?",
+   "rod": "Practice, 3 of 3",
+   "tipo": "msgs",
+   "tag": "Unknown number",
+   "msgs": [
+    {
+     "de": "+1 (555) 011-9043",
+     "txt": "Hi, we met at the conference last spring. You said to text you about the job. Part time, from home, $300 a day"
+    }
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  },
+  "summary": {
+   "titulo": "<style>#card-summary li{font-size:55px;padding:28px 40px 28px 150px;margin-bottom:27px;border-radius:34px;min-height:184px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-summary li em{font-size:44px;margin-top:6px}#card-summary li span{top:52px}#card-summary .rod{bottom:100px;font-size:50px}</style>One page to keep",
+   "rod": "Walter Harper Tips",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Friendly wrong number?",
+     "don’t answer"
+    ],
+    [
+     "Never met?",
+     "no money"
+    ],
+    [
+     "New app from a chat?",
+     "no"
+    ],
+    [
+     "“Take some out”",
+     "that’s the bait"
+    ],
+    [
+     "A lie for the bank?",
+     "stop everything"
+    ],
+    [
+     "A fee to withdraw?",
+     "it’s over, don’t pay"
+    ],
+    [
+     "Report it",
+     "ic3.gov"
+    ]
+   ],
+   "revelar": 0,
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+  }
+ },
+ "fundo": "radial-gradient(110% 90% at 50% 25%,#10312b,#05070c)"
+}
