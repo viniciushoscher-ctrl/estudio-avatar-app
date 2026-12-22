@@ -35,7 +35,8 @@ if os.environ.get("ATE"): L = L[: int(os.environ["ATE"])]   # teste curto
 PLANO = json.loads((R / "montagem.json").read_text(encoding="utf-8"))
 sh = lambda *a: subprocess.run(a, check=True)
 
-def ff(*a): sh("ffmpeg", "-loglevel", "error", "-y", *a)
+def ff(*a):      # grava com outro nome e troca no fim: se cair no meio, não sobra pedaço pela metade
+    o = Path(a[-1]); t = o.with_name("_" + o.name); sh("ffmpeg", "-loglevel", "error", "-y", *a[:-1], str(t)); t.replace(o)
 
 def dur(p): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)],
                                         capture_output=True, text=True).stdout)
@@ -195,7 +196,7 @@ def video():
                 ins += ["-ss", str(de), "-t", f"{q / FPS + 1:.3f}", "-i", str(PJ / f"producao/cenas-arquivo/{arq}.mp4")]
                 fc += (f"[{j + 1}]setpts=PTS-STARTPTS,crop=iw*0.94:ih*0.92,fps={FPS},setsar=1,scale=2520:1890:flags=lanczos,"
                        f"zoompan=z='1+0.05*on/{q}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=2520x1890:fps={FPS},"
-                       f"tpad=stop_mode=clone:stop_duration=2,trim=end_frame={q},setpts=PTS-STARTPTS[f{j}];")
+                       f"tpad=stop_mode=clone:stop_duration=2,trim=end_frame={q},setsar=1,setpts=PTS-STARTPTS[f{j}];")
             arq = W / f"motor-iphone/fundo-v{V}.mp4"
             tras = ["-stream_loop", "-1", "-i", str(arq)] if arq.exists() else ["-f", "lavfi", "-i", f"color=c={fundo}:s=3840x2160:r={FPS}"]
             fc += "".join(f"[f{j}]" for j in range(len(fs))) + f"concat=n={len(fs)}:v=1,noise=alls=5:allf=t,vignette=PI/5,pad=2580:1950:30:30:0xf3ead8[f];[0][f]overlay=(W-w)/2:(H-h)/2,setsar=1"
