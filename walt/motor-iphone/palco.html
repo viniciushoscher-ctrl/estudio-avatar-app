@@ -166,6 +166,7 @@ html,body{width:1920px;height:2160px;overflow:hidden;background:#000}
 .card ol.n5 li span{top:50%;margin-top:-40px}.card ol.n5 li em{margin-top:0;text-align:right;flex-shrink:1}
 .card ol.n8{display:grid;grid-auto-flow:column;column-gap:28px}
 .card ol.n8 li{padding:24px 24px 24px 124px;margin-bottom:22px}.card ol.n8 li span{left:26px}.card ol.n8 li em{font-size:42px;margin-top:4px}
+.card ol.duas{display:grid;grid-auto-flow:column;gap:22px 28px;left:70px;right:70px;top:370px}.card ol.duas li{margin:0;padding:34px 24px 34px 128px;font-size:54px;border-radius:34px}.card ol.duas li span{left:26px;top:32px}.card:has(ol.duas) .rod{bottom:60px}   /* listas com mais de 6 itens: duas colunas, senão saem da tela */
 .card .cols{position:absolute;left:90px;right:90px;top:430px;display:grid;grid-template-columns:1fr 1fr;gap:50px}
 .card .col{background:rgba(255,255,255,.07);border-radius:50px;padding:50px 46px;min-height:900px}
 .card .col h5{font:800 54px Inter;margin-bottom:34px;text-align:center}
@@ -175,7 +176,8 @@ html,body{width:1920px;height:2160px;overflow:hidden;background:#000}
 .card .corpo{position:absolute;left:130px;right:130px;top:520px;font:500 60px Inter;line-height:1.38;text-align:center}
 .card .corpo b{color:#FFD60A}
 .card .emo{position:absolute;left:50%;top:430px;width:300px;height:300px;margin-left:-150px;font-size:230px;line-height:300px;text-align:center}
-.card.comemo .corpo{top:820px}
+.card.comemo h3{font-size:116px}.card.comemo .emo{top:480px;width:420px;height:420px;margin-left:-210px;font-size:330px;line-height:420px}
+.card.comemo .corpo{top:1010px;left:110px;right:110px;font-size:82px;line-height:1.36}.card.comemo .rod{font-size:56px}   /* público 65+: letra grande */
 .card .bx{position:absolute;left:150px;right:150px;top:480px;display:flex;flex-direction:column;gap:30px}
 .card .bx .m{background:#26252A;border-radius:56px;padding:40px 50px;font:400 52px Inter;line-height:1.32;color:#fff;align-self:flex-start;max-width:1400px}
 .card .bx .m.out{background:#0A84FF;align-self:flex-end}
@@ -337,11 +339,11 @@ function build(name,s){
 function buildCards(){
   const box=document.getElementById('cards'); let h='';
   for(const id in CARDS){ const c=CARDS[id]; const st=c.fundo?`style="background:${c.fundo}"`:'';
-    if(c.tipo==='lista'){ h+=`<div class="card ${c.sub?'temsh':''}" id="card-${id}" ${st}><h3>${c.titulo}</h3>${c.sub?`<div class="sh">${c.sub}</div>`:''}<ol>${c.itens.map((it,i)=>`<li data-k="${i+1}"><span>${it[2]||(c.num===false?'•':i+1)}</span>${it[0]}${it[1]?`<em>${it[1]}</em>`:''}</li>`).join('')}</ol>${c.rod?`<div class="rod">${c.rod}</div>`:''}</div>`; }
+    if(c.tipo==='lista'){ h+=`<div class="card ${c.sub?'temsh':''}" id="card-${id}" ${st}><h3>${c.titulo}</h3>${c.sub?`<div class="sh">${c.sub}</div>`:''}<ol ${c.itens.length>6?`class="duas" style="grid-template-columns:1fr 1fr;grid-template-rows:repeat(${Math.ceil(c.itens.length/2)},auto)"`:''}>${c.itens.map((it,i)=>`<li data-k="${i+1}"><span>${it[2]||(c.num===false?'•':i+1)}</span>${it[0]}${it[1]?`<em>${it[1]}</em>`:''}</li>`).join('')}</ol>${c.rod?`<div class="rod">${c.rod}</div>`:''}</div>`; }
     else if(c.tipo==='compara'){ h+=`<div class="card" id="card-${id}" ${st}><h3>${c.titulo}</h3><div class="cols"><div class="col ${c.esq.cls||'bad'}"><h5>${c.esq.t}</h5>${c.esq.itens.map(x=>`<p>${x}</p>`).join('')}</div><div class="col ${c.dir.cls||'good'}"><h5>${c.dir.t}</h5>${c.dir.itens.map(x=>`<p>${x}</p>`).join('')}</div></div>${c.rod?`<div class="rod">${c.rod}</div>`:''}</div>`; }
     else if(c.tipo==='msgs'){ h+=`<div class="card" id="card-${id}" ${st}><h3>${c.titulo}</h3><div class="bx">${c.tag?`<div class="tag">${c.tag}</div>`:''}${c.msgs.map(m=>`<div class="m ${m.lado||''}">${m.de?`<small>${m.de}</small>`:''}${m.txt}</div>`).join('')}</div>${c.rod?`<div class="rod">${c.rod}</div>`:''}</div>`; }
     else if(c.tipo==='ba'){ h+=`<div class="card" id="card-${id}" ${st}><h3>${c.titulo||'Before and after'}</h3><div class="ba"><div class="hdr"><span></span><span>${c.antes||'BEFORE'}</span><span>${c.depois||'AFTER'}</span></div>${c.itens.map((s,i)=>`<div class="r" data-k="${i+1}"><div class="tt">${s[0]}${s[1]?`<em>${s[1]}</em>`:''}</div><div class="s" style="background:${s[3]==='off'?'#39393D':'#34C759'}"><i style="left:${s[3]==='off'?4:68}px"></i></div><div class="s" style="background:${s[2]==='on'?'#34C759':'#39393D'}"><i style="left:${s[2]==='on'?68:4}px"></i></div></div>`).join('')}</div>${c.rod?`<div class="rod">${c.rod}</div>`:''}</div>`; }
-    else if(c.tipo==='html'){ h+=`<div class="card" id="card-${id}" ${st}>${c.html}</div>`; }
+    else if(c.tipo==='html'){ h+=`<div class="card" id="card-${id}" ${st}>${c.html.split('#card-'+id.split('@')[0]+' ').join('[id="card-'+id+'"] ')}</div>`; }
     else { h+=`<div class="card ${c.emo?'comemo':''}" id="card-${id}" ${st}><h3>${c.titulo||''}</h3>${c.emo?`<div class="emo">${c.emo}</div>`:''}<div class="corpo">${c.corpo||''}</div>${c.rod?`<div class="rod">${c.rod}</div>`:''}</div>`; }
   }
   box.innerHTML=h; encher(box);
