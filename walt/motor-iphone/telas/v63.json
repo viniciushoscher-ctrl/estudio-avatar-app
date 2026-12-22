@@ -1,0 +1,2126 @@
+{
+ "telas": {
+  "display": {
+   "title": "Display & Brightness",
+   "de": [
+    "settings",
+    "Display & Brightness"
+   ],
+   "hero": {
+    "ic": "display",
+    "t": "Display & Brightness",
+    "d": "Adjust brightness, text size, and the appearance of iPhone, and choose when the display turns off."
+   },
+   "html": "<div class=\"hd\">Appearance</div><div class=\"grp\" style=\"padding:40px 0 0\"><div style=\"display:flex;justify-content:space-around\"><div style=\"text-align:center\"><div style=\"width:200px;height:400px;border-radius:36px;background:linear-gradient(#e9eef6,#c9d4e6);border:6px solid #3A3A3C\"></div><div style=\"font:400 44px Inter;margin-top:20px\">Light</div><div style=\"width:60px;height:60px;border-radius:30px;border:4px solid #636366;margin:20px auto 0\"></div></div><div style=\"text-align:center\"><div style=\"width:200px;height:400px;border-radius:36px;background:linear-gradient(#24305a,#0b0f20);border:6px solid #3A3A3C\"></div><div style=\"font:400 44px Inter;margin-top:20px\">Dark</div><div style=\"width:60px;height:60px;border-radius:30px;background:#0A84FF;margin:20px auto 0;display:flex;align-items:center;justify-content:center\"><svg width=\"32\" height=\"26\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div></div></div><div style=\"height:40px\"></div><div class=\"row noic nochev\"><div class=\"l \">Automatic</div><div style=\"position:absolute;right:41px;top:50%;width:186px;height:84px;margin-top:-42px;border-radius:42px;background:#39393D\"><i style=\"position:absolute;top:4px;left:4px;width:114px;height:76px;border-radius:38px;background:#fff\"></i></div></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Text Size"
+      },
+      {
+       "l": "Bold Text",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "h": "Brightness",
+     "rows": [
+      {
+       "l": "True Tone",
+       "tog": 1
+      }
+     ],
+     "f": "Automatically adapt iPhone display based on ambient lighting conditions to make colors appear consistent in different environments."
+    },
+    {
+     "rows": [
+      {
+       "l": "Night Shift",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Auto-Lock",
+       "v": "30 seconds",
+       "go": "autolock"
+      },
+      {
+       "l": "Raise to Wake",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Always On Display",
+       "v": "On"
+      }
+     ]
+    },
+    {
+     "h": "Display",
+     "rows": [
+      {
+       "l": "Display Zoom",
+       "v": "Default"
+      }
+     ],
+     "f": "Choose a view for iPhone. Larger Text shows larger controls. Default shows more content."
+    },
+    {
+     "rows": [
+      {
+       "l": "Liquid Glass",
+       "v": "Clear",
+       "go": "liquidglass"
+      }
+     ]
+    }
+   ]
+  },
+  "liquidglass": {
+   "title": "Liquid Glass",
+   "de": [
+    "display",
+    "Liquid Glass"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Clear",
+       "ck": 1
+      },
+      {
+       "l": "Tinted",
+       "ck": 0,
+       "vk_on": {
+        "display|Liquid Glass": "Tinted"
+       }
+      }
+     ],
+     "f": "Choose your preferred look for Liquid Glass. Clear is more transparent, revealing the content beneath. Tinted increases opacity and adds more contrast."
+    }
+   ]
+  },
+  "mapsapp": {
+   "title": "Maps",
+   "de": [
+    "apps",
+    "Maps"
+   ],
+   "groups": [
+    {
+     "h": "Allow Maps to Access",
+     "rows": [
+      {
+       "l": "Location",
+       "ic": "location",
+       "v": "While Using",
+       "go": "maps-loc"
+      },
+      {
+       "l": "Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Notifications",
+       "ic": "notifications",
+       "sub": "Banners, Sounds"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Preferred Type of Travel",
+       "v": "Driving"
+      }
+     ]
+    }
+   ]
+  },
+  "maps-loc": {
+   "title": "Location",
+   "de": [
+    "mapsapp",
+    "Location"
+   ],
+   "groups": [
+    {
+     "h": "Allow Location Access",
+     "rows": [
+      {
+       "l": "Never",
+       "ck": 0
+      },
+      {
+       "l": "Ask Next Time Or When I Share",
+       "ck": 0
+      },
+      {
+       "l": "While Using the App or Widgets",
+       "ck": 1
+      },
+      {
+       "l": "Always",
+       "ck": 0
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Precise Location",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Visited Places",
+       "tog": 1
+      }
+     ],
+     "f": "Maps can remember places you visit so you can easily find them later. Visited places are end-to-end encrypted and can’t be read by Apple."
+    }
+   ]
+  },
+  "notifs": {
+   "title": "Notifications",
+   "de": [
+    "settings",
+    "Notifications"
+   ],
+   "hero": {
+    "ic": "notifications",
+    "t": "Notifications",
+    "d": "Choose how notifications appear on iPhone, and turn them on or off for each app."
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Display As",
+       "v": "Stack"
+      },
+      {
+       "l": "Scheduled Summary",
+       "v": "Off"
+      },
+      {
+       "l": "Summarize Notifications",
+       "v": "On",
+       "go": "summarize"
+      },
+      {
+       "l": "Show Previews",
+       "v": "Always"
+      },
+      {
+       "l": "Screen Sharing",
+       "v": "Notifications Off"
+      }
+     ]
+    },
+    {
+     "h": "Siri",
+     "rows": [
+      {
+       "l": "Announce Notifications",
+       "v": "Off"
+      },
+      {
+       "l": "Siri Suggestions"
+      }
+     ]
+    },
+    {
+     "h": "Notification Style",
+     "rows": [
+      {
+       "l": "App Store",
+       "ic": "appstore",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Calendar",
+       "ic": "calendar",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Harbor Bank",
+       "ic": "L:HB:#1F5FBF",
+       "sub": "Banners, Sounds"
+      },
+      {
+       "l": "Mail",
+       "ic": "mail",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Phone",
+       "ic": "phone",
+       "sub": "Banners, Sounds, Badges"
+      }
+     ]
+    }
+   ]
+  },
+  "summarize": {
+   "title": "Summarize Notifications",
+   "de": [
+    "notifs",
+    "Summarize Notifications"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Summarize Notifications",
+       "tog": 1,
+       "vk_off": {
+        "notifs|Summarize Notifications": "Off"
+       }
+      }
+     ],
+     "f": "Summaries of your notifications are created with Apple Intelligence. Summarization may change the meaning of the original notifications."
+    },
+    {
+     "rows": [
+      {
+       "l": "Choose Notifications to Summarize"
+      }
+     ]
+    },
+    {
+     "h": "Apps",
+     "rows": [
+      {
+       "l": "Calendar",
+       "ic": "calendar",
+       "tog": 1
+      },
+      {
+       "l": "Mail",
+       "ic": "mail",
+       "tog": 1
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "tog": 1
+      },
+      {
+       "l": "Phone",
+       "ic": "phone",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  },
+  "analytics": {
+   "title": "Analytics & Improvements",
+   "de": [
+    "privacy",
+    "Analytics & Improvements"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Share iPhone Analytics",
+       "tog": 1,
+       "junto": [
+        "Share With App Developers"
+       ]
+      },
+      {
+       "l": "Share With App Developers",
+       "tog": 1
+      }
+     ],
+     "f": "Help Apple improve its products and services by automatically sending daily diagnostic and usage data. Data may include location information. <a>About Analytics &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Improve Safety Features",
+       "tog": 0
+      },
+      {
+       "l": "Improve Siri & Dictation",
+       "tog": 1
+      },
+      {
+       "l": "Improve Siri & Apple Intelligence",
+       "tog": 1
+      },
+      {
+       "l": "Improve AssistiveTouch",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Share iCloud Analytics",
+       "tog": 1
+      }
+     ],
+     "f": "Help Apple improve its products and services, including Siri and other intelligent features, by allowing analytics of usage and data from your iCloud account."
+    },
+    {
+     "rows": [
+      {
+       "l": "Analytics Data"
+      }
+     ]
+    }
+   ]
+  },
+  "siri": {
+   "title": "Siri",
+   "de": [
+    "settings",
+    "Siri"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Requests",
+       "v": "“Siri” or “Hey Siri”",
+       "go": "sirireq"
+      },
+      {
+       "l": "Language",
+       "v": "English (United States)"
+      },
+      {
+       "l": "Voice",
+       "v": "American (Voice 4)"
+      },
+      {
+       "l": "Responses"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "My Information",
+       "v": "Walt Harper"
+      }
+     ]
+    },
+    {
+     "h": "Visual Intelligence",
+     "rows": [
+      {
+       "l": "Automatic Visual Look Up",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "App Access",
+       "go": "siriapps"
+      },
+      {
+       "l": "Excluded Apps",
+       "v": "None"
+      }
+     ],
+     "f": "Siri, Search, and suggestions won’t use the apps you add here."
+    },
+    {
+     "h": "Suggestions",
+     "rows": [
+      {
+       "l": "Allow Notifications",
+       "tog": 1
+      },
+      {
+       "l": "Show in App Library",
+       "tog": 1
+      },
+      {
+       "l": "Show When Sharing",
+       "tog": 1
+      },
+      {
+       "l": "Show Listening Suggestions",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  },
+  "siriapps": {
+   "title": "App Access",
+   "de": [
+    "siri",
+    "App Access"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "App Store",
+       "ic": "appstore"
+      },
+      {
+       "l": "Books",
+       "ic": "books"
+      },
+      {
+       "l": "Calendar",
+       "ic": "calendar"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera"
+      },
+      {
+       "l": "CareRx Pharmacy",
+       "ic": "L:Rx:#E5484D"
+      },
+      {
+       "l": "Clock",
+       "ic": "clock"
+      },
+      {
+       "l": "Contacts",
+       "ic": "contacts"
+      },
+      {
+       "l": "FaceTime",
+       "ic": "facetime"
+      },
+      {
+       "l": "Harbor Bank",
+       "ic": "L:HB:#1F5FBF",
+       "go": "siriapp-bank"
+      },
+      {
+       "l": "Health",
+       "ic": "health"
+      },
+      {
+       "l": "Mail",
+       "ic": "mail"
+      },
+      {
+       "l": "Maps",
+       "ic": "maps"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "go": "siriapp-messages"
+      },
+      {
+       "l": "Notes",
+       "ic": "notes"
+      },
+      {
+       "l": "Phone",
+       "ic": "phone"
+      },
+      {
+       "l": "Photos",
+       "ic": "photos"
+      },
+      {
+       "l": "Safari",
+       "ic": "safari"
+      },
+      {
+       "l": "Wallet",
+       "ic": "walletapp"
+      },
+      {
+       "l": "Weather",
+       "ic": "weather"
+      }
+     ]
+    }
+   ]
+  },
+  "siriapp-bank": {
+   "title": "Harbor Bank",
+   "de": [
+    "siriapps",
+    "Harbor Bank"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Learn from this App",
+       "tog": 1
+      }
+     ],
+     "f": "Allow Siri to learn from how you use “Messages” to make suggestions across apps."
+    },
+    {
+     "h": "Suggestions",
+     "rows": [
+      {
+       "l": "Show in App",
+       "tog": 1
+      },
+      {
+       "l": "Show on Home Screen",
+       "tog": 1
+      },
+      {
+       "l": "Suggest App",
+       "tog": 1
+      },
+      {
+       "l": "Suggest Notifications",
+       "tog": 1
+      }
+     ],
+     "f": "Allow suggestions and content from “Messages” and shortcuts for the app to appear in Search, on Home Screen, and when using the keyboard."
+    }
+   ]
+  },
+  "aisiri": {
+   "title": "Apple Intelligence & Siri",
+   "de": [
+    "settings",
+    "Apple Intelligence & Siri"
+   ],
+   "hero": {
+    "ic": "siri",
+    "t": "Apple Intelligence & Siri",
+    "d": "Apple Intelligence helps you write, express yourself, and get things done effortlessly. Built with privacy from the ground up."
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Apple Intelligence",
+       "tog": 1
+      }
+     ],
+     "f": "Requires iPhone 15 Pro or later. <a>About Apple Intelligence & Privacy…</a>"
+    },
+    {
+     "h": "Siri",
+     "rows": [
+      {
+       "l": "Talk & Type to Siri",
+       "v": "“Siri” or “Hey Siri”"
+      },
+      {
+       "l": "Language",
+       "v": "English (United States)"
+      },
+      {
+       "l": "Voice",
+       "v": "American (Voice 4)"
+      },
+      {
+       "l": "Siri Responses"
+      }
+     ]
+    }
+   ]
+  },
+  "mailtools": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Mail",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:200px;font:400 44px Inter\"><div style=\"display:flex;justify-content:space-between;font:500 46px Inter;margin-bottom:30px\"><span style=\"color:#0A84FF\">Cancel</span><b>Claim #44817</b><span style=\"width:110px;height:110px;border-radius:55px;background:#0A84FF;display:inline-flex;align-items:center;justify-content:center\">↑</span></div><div style=\"border-bottom:2px solid #2c2c2e;padding:20px 0;color:#8e8e93\">To: <span style=\"color:#0A84FF\">claims@insurance.example</span></div><div style=\"border-bottom:2px solid #2c2c2e;padding:20px 0\">Subject: Claim #44817</div><div style=\"margin-top:30px;line-height:1.5;font:400 46px Inter\"><span style=\"background:rgba(10,132,255,.35)\">To who it may concern, this is the THIRD time i write about my claim. nobody call me back and its been six weeks.. i want a answer this week</span></div></div><div style=\"position:absolute;left:30px;right:30px;top:1100px;border-radius:50px;background:#2c2c2e;padding:40px;box-shadow:0 20px 60px rgba(0,0,0,.6)\"><div style=\"display:flex;align-items:center;gap:20px;font:600 46px Inter;margin-bottom:34px\"><span style=\"width:60px;height:60px;border-radius:30px;background:linear-gradient(90deg,#4f8cff,#b05cff,#ff5c8a,#ffb04f)\"></span>Writing Tools</div><div style=\"display:flex;gap:24px;margin-bottom:34px\"><div data-l=\"Proofread\" style=\"flex:1;height:170px;border-radius:30px;background:#3a3a3c;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font:500 38px Inter\"><span style=\"font-size:56px\">✓</span>Proofread</div><div style=\"flex:1;height:170px;border-radius:30px;background:#3a3a3c;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font:500 38px Inter\"><span style=\"font-size:56px\">↻</span>Rewrite</div></div><div style=\"display:flex;gap:20px;flex-wrap:wrap\"><span data-l=\"Friendly\" style=\"padding:24px 40px;border-radius:40px;background:#3a3a3c;font:500 40px Inter\">Friendly</span><span style=\"padding:24px 40px;border-radius:40px;background:#3a3a3c;font:500 40px Inter\">Professional</span><span style=\"padding:24px 40px;border-radius:40px;background:#3a3a3c;font:500 40px Inter\">Concise</span><span style=\"padding:24px 40px;border-radius:40px;background:#3a3a3c;font:500 40px Inter\">Summary</span><span style=\"padding:24px 40px;border-radius:40px;background:#3a3a3c;font:500 40px Inter\">Key Points</span></div></div>",
+   "tapa": {
+    "Proofread": {
+     "go": "mailfixed"
+    }
+   }
+  },
+  "cleanup": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:420px;height:1500px;overflow:hidden;background:linear-gradient(180deg,#9cc9ec 0 40%,#3f7fae 40% 75%,#c9b48a 75%)\"><div style=\"position:absolute;left:0;right:0;top:36%;height:8%;background:linear-gradient(180deg,#5a8a4a,#3f6b35)\"></div><div style=\"position:absolute;left:22%;top:46%;width:22%;height:52%\"><div style=\"margin:0 auto;width:52%;aspect-ratio:1;border-radius:50%;background:#e8c4a0;box-shadow:0 -22px 0 6px #b0b0b8\"></div><div style=\"margin:-10px auto 0;width:100%;height:70%;border-radius:120px 120px 20px 20px;background:#2f6db0\"></div></div><div style=\"position:absolute;left:64%;top:40%;width:12%;height:34%\"><div style=\"margin:0 auto;width:55%;aspect-ratio:1;border-radius:50%;background:#d9a77a\"></div><div style=\"width:100%;height:70%;border-radius:60px 60px 10px 10px;background:#ff7a1a\"></div></div><div data-l=\"Clean Up\" style=\"position:absolute;left:58%;top:34%;width:26%;height:48%;border:8px dashed rgba(255,255,255,.9);border-radius:50%\"></div></div><div style=\"position:absolute;left:50px;right:50px;top:190px;display:flex;justify-content:space-between;font:500 46px Inter\"><span class=\"glass\" style=\"padding:20px 40px\">Cancel</span><span class=\"glass\" style=\"padding:20px 40px\">Clean Up</span><span data-l=\"Reset\" class=\"glass\" style=\"padding:20px 40px;color:#FFD60A\">Reset</span></div><div style=\"position:absolute;left:0;right:0;top:2040px;text-align:center;font:500 42px Inter;color:#ddd\">Tap, brush, or circle what you want to remove.</div>",
+   "tapa": {
+    "Clean Up": {
+     "go": "cleandone"
+    }
+   }
+  },
+  "cleandone": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:420px;height:1500px;overflow:hidden;background:linear-gradient(180deg,#9cc9ec 0 40%,#3f7fae 40% 75%,#c9b48a 75%)\"><div style=\"position:absolute;left:0;right:0;top:36%;height:8%;background:linear-gradient(180deg,#5a8a4a,#3f6b35)\"></div><div style=\"position:absolute;left:22%;top:46%;width:22%;height:52%\"><div style=\"margin:0 auto;width:52%;aspect-ratio:1;border-radius:50%;background:#e8c4a0;box-shadow:0 -22px 0 6px #b0b0b8\"></div><div style=\"margin:-10px auto 0;width:100%;height:70%;border-radius:120px 120px 20px 20px;background:#2f6db0\"></div></div><div data-l=\"Clean Up\" style=\"position:absolute;left:58%;top:34%;width:26%;height:48%\"></div></div><div style=\"position:absolute;left:50px;right:50px;top:190px;display:flex;justify-content:space-between;font:500 46px Inter\"><span class=\"glass\" style=\"padding:20px 40px\">Cancel</span><span class=\"glass\" style=\"padding:20px 40px\">Clean Up</span><span data-l=\"Reset\" class=\"glass\" style=\"padding:20px 40px;color:#FFD60A\">Reset</span></div><div style=\"position:absolute;left:0;right:0;top:2040px;text-align:center;font:500 42px Inter;color:#ddd\">Tap, brush, or circle what you want to remove.</div>"
+  },
+  "lockai": {
+   "tipo": "lock",
+   "notifs": [
+    {
+     "ic": "messages",
+     "t": "Sunday Dinner · 31 messages",
+     "m": "✦ Mary, Tom and Ruth are planning Sunday dinner at 5; Ruth is bringing apple pie.",
+     "q": "now",
+     "l": "Summary"
+    },
+    {
+     "ic": "L:Rx:#30A050",
+     "t": "Pharmacy",
+     "m": "✦ Your prescription is ready for pickup until 7 PM.",
+     "q": "12m"
+    }
+   ]
+  },
+  "siritype": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(100% 70% at 50% 30%,#2a3550,#0a0c16 70%)\"></div><div style=\"position:absolute;inset:0;border-radius:150px;box-shadow:inset 0 0 50px 18px rgba(176,92,255,.55),inset 0 0 20px 6px rgba(255,92,138,.5)\"></div><div style=\"position:absolute;left:50px;top:200px;font:700 96px Inter\">Siri</div><div style=\"position:absolute;left:50px;right:50px;top:360px;font:400 44px Inter;color:#8e8e93\">New conversation</div><div data-l=\"Type to Siri\" style=\"position:absolute;left:30px;right:30px;top:1560px;height:150px;border-radius:75px;background:rgba(60,60,64,.95);display:flex;align-items:center;padding:0 50px;font:400 48px Inter\">Remind me to call the pharmacy at 3<span style=\"display:inline-block;width:5px;height:56px;background:#0A84FF;margin-left:6px\"></span></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:780px;background:#2b2b2e;display:flex;flex-direction:column;gap:22px;padding:30px 12px;box-sizing:border-box\"><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">q</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">w</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">e</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">r</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">t</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">y</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">u</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">i</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">o</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">p</div></div><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">a</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">s</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">d</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">f</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">g</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">h</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">j</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">k</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">l</div></div><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">z</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">x</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">c</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">v</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">b</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">n</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">m</div></div></div>"
+  },
+  "genmoji": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Messages",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div class=\"chat\" style=\"position:absolute;left:0;right:0;top:400px\"><div class=\"when\">Saturday 10:12 AM</div><div class=\"bub in\">Grandpa what are you doing today?</div></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:1150px;background:#1c1c1e;border-radius:50px 50px 0 0;padding:40px\"><div style=\"height:120px;border-radius:60px;background:#2c2c2e;display:flex;align-items:center;padding:0 40px;font:400 46px Inter;gap:20px\"><span>✦</span>grandpa fishing in a tiny boat</div><div data-l=\"Genmoji\" style=\"display:flex;gap:40px;justify-content:center;margin-top:60px\"><div style=\"width:260px;height:260px;border-radius:50px;background:#2c2c2e;position:relative;overflow:hidden\"><div style=\"position:absolute;left:10%;right:10%;bottom:16%;height:22%;border-radius:0 0 60px 60px;background:#c0563c\"></div><div style=\"position:absolute;left:38%;bottom:36%;width:26%;aspect-ratio:1;border-radius:50%;background:#f2c9a0;box-shadow:0 -10px 0 2px #6b8f5a\"></div><div style=\"position:absolute;left:62%;top:14%;width:4px;height:52%;background:#c9a46b;transform:rotate(25deg)\"></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:18%;background:#4fa3e0\"></div></div><div style=\"width:260px;height:260px;border-radius:50px;background:#2c2c2e;position:relative;overflow:hidden\"><div style=\"position:absolute;left:10%;right:10%;bottom:16%;height:22%;border-radius:0 0 60px 60px;background:#d9822b\"></div><div style=\"position:absolute;left:38%;bottom:36%;width:26%;aspect-ratio:1;border-radius:50%;background:#f2c9a0;box-shadow:0 -10px 0 2px #6b8f5a\"></div><div style=\"position:absolute;left:62%;top:14%;width:4px;height:52%;background:#c9a46b;transform:rotate(25deg)\"></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:18%;background:#4fa3e0\"></div></div><div style=\"width:260px;height:260px;border-radius:50px;background:#2c2c2e;position:relative;overflow:hidden\"><div style=\"position:absolute;left:10%;right:10%;bottom:16%;height:22%;border-radius:0 0 60px 60px;background:#8a5a3c\"></div><div style=\"position:absolute;left:38%;bottom:36%;width:26%;aspect-ratio:1;border-radius:50%;background:#f2c9a0;box-shadow:0 -10px 0 2px #6b8f5a\"></div><div style=\"position:absolute;left:62%;top:14%;width:4px;height:52%;background:#c9a46b;transform:rotate(25deg)\"></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:18%;background:#4fa3e0\"></div></div></div><div style=\"text-align:center;font:500 40px Inter;color:#8e8e93;margin-top:40px\">Genmoji · tap to add</div></div>"
+  },
+  "mailfixed": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Mail",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:200px;font:400 44px Inter\"><div style=\"display:flex;justify-content:space-between;font:500 46px Inter;margin-bottom:30px\"><span style=\"color:#0A84FF\">Cancel</span><b>Claim #44817</b><span style=\"width:110px;height:110px;border-radius:55px;background:#0A84FF;display:inline-flex;align-items:center;justify-content:center\">↑</span></div><div style=\"border-bottom:2px solid #2c2c2e;padding:20px 0;color:#8e8e93\">To: <span style=\"color:#0A84FF\">claims@insurance.example</span></div><div style=\"border-bottom:2px solid #2c2c2e;padding:20px 0\">Subject: Claim #44817</div><div style=\"margin-top:30px;line-height:1.5;font:400 46px Inter\"><span>To <span style=\"border-bottom:5px solid #b05cff\">whom</span> it may concern, this is the third time <span style=\"border-bottom:5px solid #b05cff\">I am writing</span> about my claim. <span style=\"border-bottom:5px solid #b05cff\">Nobody has called</span> me back, and <span style=\"border-bottom:5px solid #b05cff\">it has</span> been six weeks. I would <span style=\"border-bottom:5px solid #b05cff\">appreciate an answer</span> this week.</span></div></div><div style=\"position:absolute;left:30px;right:30px;top:1100px;border-radius:50px;background:#2c2c2e;padding:40px;font:500 42px Inter;display:flex;justify-content:space-between\"><span>✓ Proofread · 6 changes</span><span style=\"color:#0A84FF\">Done</span></div>"
+  },
+  "search36": {
+   "nonav": true,
+   "abre": "show",
+   "bg": "radial-gradient(100% 70% at 50% 30%,#2a3550,#0a0c16 70%)",
+   "html": "<div style=\"margin:-40px 60px 0\"><div style=\"display:flex;align-items:center;gap:24px;height:120px;border-radius:60px;background:rgba(255,255,255,.14);padding:0 40px;font:400 54px Inter\"><span style=\"color:#C7C7CC\">⌕</span><span>cal</span><span style=\"display:inline-block;width:5px;height:60px;background:#0A84FF;margin-left:-18px\"></span></div><div style=\"font:600 44px Inter;color:#C7C7CC;margin:60px 0 30px\">Top Hit</div><div data-l=\"Calculator\" style=\"display:flex;align-items:center;gap:40px;padding:30px;border-radius:50px;background:rgba(255,255,255,.1)\"><div style=\"width:180px;height:180px;border-radius:42px;background:#1c1c1e;display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:30px;box-sizing:border-box\"><i style=\"background:#8e8e93;border-radius:50%\"></i><i style=\"background:#FF9F0A;border-radius:50%\"></i><i style=\"background:#8e8e93;border-radius:50%\"></i><i style=\"background:#FF9F0A;border-radius:50%\"></i></div><div><div style=\"font:600 58px Inter\">Calculator</div><div style=\"font:400 40px Inter;color:#C7C7CC;margin-top:6px\">Utilities</div></div></div><div style=\"font:600 44px Inter;color:#C7C7CC;margin:70px 0 20px\">Contacts</div><div style=\"display:flex;align-items:center;gap:30px;padding:30px;border-radius:50px;background:rgba(255,255,255,.1)\"><div style=\"width:120px;height:120px;border-radius:60px;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 54px Inter;display:flex;align-items:center;justify-content:center\">C</div><div style=\"font:500 52px Inter\">Cal Johnson</div></div><div style=\"font:600 44px Inter;color:#C7C7CC;margin:70px 0 20px\">Calendar</div><div style=\"padding:30px;border-radius:50px;background:rgba(255,255,255,.1);font:500 52px Inter\">Calendar<div style=\"font:400 40px Inter;color:#C7C7CC;margin-top:6px\">App</div></div></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:780px;background:#2b2b2e;display:flex;flex-direction:column;gap:22px;padding:30px 12px;box-sizing:border-box\"><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">q</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">w</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">e</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">r</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">t</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">y</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">u</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">i</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">o</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">p</div></div><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">a</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">s</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">d</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">f</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">g</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">h</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">j</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">k</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">l</div></div><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">z</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">x</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">c</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">v</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">b</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">n</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">m</div></div><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:700px;height:130px;border-radius:16px;background:#6b6b6f;font:400 44px Inter;display:flex;align-items:center;justify-content:center\">space</div><div style=\"width:240px;height:130px;border-radius:16px;background:#0A84FF;font:500 44px Inter;display:flex;align-items:center;justify-content:center\">go</div></div></div>"
+  },
+  "calc": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:#000\"></div><div data-l=\"Display\" style=\"position:absolute;right:80px;left:80px;top:700px;text-align:right;font:300 230px Inter;letter-spacing:-4px\">1,250<div style=\"font:400 44px Inter;color:#8e8e93;letter-spacing:0;margin-top:10px\">← swipe to erase one digit →</div></div><div style=\"position:absolute;left:60px;right:60px;top:1240px;display:flex;flex-direction:column;gap:34px\"><div style=\"display:flex;justify-content:space-between\"><div style=\"width:230px;height:230px;border-radius:115px;background:#5c5c5f;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">⌫</div><div style=\"width:230px;height:230px;border-radius:115px;background:#5c5c5f;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">AC</div><div style=\"width:230px;height:230px;border-radius:115px;background:#5c5c5f;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">%</div><div style=\"width:230px;height:230px;border-radius:115px;background:#FF9F0A;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">÷</div></div><div style=\"display:flex;justify-content:space-between\"><div style=\"width:230px;height:230px;border-radius:115px;background:#2c2c2e;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">7</div><div style=\"width:230px;height:230px;border-radius:115px;background:#2c2c2e;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">8</div><div style=\"width:230px;height:230px;border-radius:115px;background:#2c2c2e;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">9</div><div style=\"width:230px;height:230px;border-radius:115px;background:#FF9F0A;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">×</div></div><div style=\"display:flex;justify-content:space-between\"><div style=\"width:230px;height:230px;border-radius:115px;background:#2c2c2e;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">4</div><div style=\"width:230px;height:230px;border-radius:115px;background:#2c2c2e;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">5</div><div style=\"width:230px;height:230px;border-radius:115px;background:#2c2c2e;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">6</div><div style=\"width:230px;height:230px;border-radius:115px;background:#FF9F0A;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">−</div></div><div style=\"display:flex;justify-content:space-between\"><div style=\"width:230px;height:230px;border-radius:115px;background:#2c2c2e;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">1</div><div style=\"width:230px;height:230px;border-radius:115px;background:#2c2c2e;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">2</div><div style=\"width:230px;height:230px;border-radius:115px;background:#2c2c2e;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">3</div><div style=\"width:230px;height:230px;border-radius:115px;background:#FF9F0A;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">+</div></div><div style=\"display:flex;justify-content:space-between\"><div style=\"width:230px;height:230px;border-radius:115px;background:#2c2c2e;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">+/−</div><div style=\"width:230px;height:230px;border-radius:115px;background:#2c2c2e;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">0</div><div style=\"width:230px;height:230px;border-radius:115px;background:#2c2c2e;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">.</div><div style=\"width:230px;height:230px;border-radius:115px;background:#FF9F0A;font:400 96px Inter;display:flex;align-items:center;justify-content:center\">=</div></div></div>"
+  },
+  "trackpad": {
+   "title": "",
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0;height:330px;background:#000\"></div><div style=\"position:absolute;left:44px;top:150px;width:132px;height:132px;border-radius:66.0px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;\"><svg width=\"44\" height=\"56\" viewBox=\"0 0 11 18\"><path d=\"M9 2L2 9l7 7\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:0;right:0;top:140px;display:flex;flex-direction:column;align-items:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 60px Inter;display:flex;align-items:center;justify-content:center\">M</div><div style=\"font:500 38px Inter;margin-top:12px\">Mary ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Today 4:12 PM</div><div class=\"bub in\">Are we still on for lunch this week?</div><div class=\"bub out\">Yes! Which day works for you?</div><div class=\"bub in\">Thursday is perfect 😊</div></div><div style=\"position:absolute;left:150px;right:40px;top:1530px;min-height:130px;border-radius:65px;border:3px solid #3A3A3C;padding:30px 44px;font:400 50px Inter;line-height:1.3\">See you on <span data-l=\"Cursor\" style=\"position:relative\">Tursday<span style=\"display:inline-block;width:5px;height:60px;background:#0A84FF;vertical-align:-10px;margin-left:2px\"></span></span> at the diner</div><div style=\"position:absolute;left:36px;top:1540px;width:100px;height:100px;border-radius:50px;background:#2C2C2E;font:300 76px Inter;line-height:92px;text-align:center;color:#ccc\">+</div><div style=\"position:absolute;left:0;right:0;top:1710px;height:822px;background:#1E1E20\"><div style=\"position:absolute;left:22.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:136.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:250.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:364.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:478.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:592.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:706.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:820.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:934.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:1048.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:79.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:193.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:307.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:421.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:535.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:649.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:763.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:877.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:991.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:193.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:307.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:421.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:535.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:649.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:763.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:877.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:12px;top:340px;width:135px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 54px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:1023px;top:340px;width:135px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 54px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:12px;top:498px;width:250px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 50px Inter;line-height:126px;text-align:center\"></div><div data-l=\"Space\" style=\"position:absolute;left:280px;top:498px;width:610px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 50px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:908px;top:498px;width:250px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 50px Inter;line-height:126px;text-align:center\"></div><svg style=\"position:absolute;left:80px;top:674px\" width=\"70\" height=\"70\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/></svg><svg style=\"position:absolute;right:80px;top:670px\" width=\"56\" height=\"80\" viewBox=\"0 0 14 20\"><rect x=\"4\" y=\"1\" width=\"6\" height=\"11\" rx=\"3\" fill=\"#fff\"/><path d=\"M1.5 9a5.5 5.5 0 0 0 11 0M7 14.5V19\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/></svg></div>"
+  },
+  "keyboard": {
+   "title": "Keyboards",
+   "de": [
+    "general",
+    "Keyboard"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Keyboards",
+       "v": "2"
+      },
+      {
+       "l": "Text Replacement",
+       "go": "textrepl"
+      },
+      {
+       "l": "One-Handed Keyboard",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "h": "All Keyboards",
+     "rows": [
+      {
+       "l": "Auto-Capitalization",
+       "tog": 1
+      },
+      {
+       "l": "Auto-Correction",
+       "tog": 1
+      },
+      {
+       "l": "Check Spelling",
+       "tog": 1
+      },
+      {
+       "l": "Enable Caps Lock",
+       "tog": 1
+      },
+      {
+       "l": "Predictive Text",
+       "tog": 1
+      },
+      {
+       "l": "Slide to Type",
+       "tog": 1
+      },
+      {
+       "l": "Character Preview",
+       "tog": 1
+      },
+      {
+       "l": "“.” Shortcut",
+       "tog": 1
+      }
+     ],
+     "f": "Double tapping the space bar will insert a period followed by a space."
+    },
+    {
+     "h": "Dictation",
+     "rows": [
+      {
+       "l": "Enable Dictation",
+       "tog": 1
+      },
+      {
+       "l": "Auto-Punctuation",
+       "tog": 0
+      }
+     ],
+     "f": "Dictation processes many voice inputs on iPhone. <a>About Dictation & Privacy…</a>"
+    }
+   ]
+  },
+  "display@36": {
+   "title": "Display & Brightness",
+   "de": [
+    "settings",
+    "Display & Brightness"
+   ],
+   "hero": {
+    "ic": "display",
+    "t": "Display & Brightness",
+    "d": "Adjust brightness, text size, and the appearance of iPhone, and choose when the display turns off."
+   },
+   "html": "<div class=\"hd\">Appearance</div><div class=\"grp\" style=\"padding:40px 0 0\"><div style=\"display:flex;justify-content:space-around\"><div style=\"text-align:center\"><div style=\"width:200px;height:400px;border-radius:36px;background:linear-gradient(#e9eef6,#c9d4e6);border:6px solid #3A3A3C\"></div><div style=\"font:400 44px Inter;margin-top:20px\">Light</div><div style=\"width:60px;height:60px;border-radius:30px;border:4px solid #636366;margin:20px auto 0\"></div></div><div style=\"text-align:center\"><div style=\"width:200px;height:400px;border-radius:36px;background:linear-gradient(#24305a,#0b0f20);border:6px solid #3A3A3C\"></div><div style=\"font:400 44px Inter;margin-top:20px\">Dark</div><div style=\"width:60px;height:60px;border-radius:30px;background:#0A84FF;margin:20px auto 0;display:flex;align-items:center;justify-content:center\"><svg width=\"32\" height=\"26\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div></div></div><div style=\"height:40px\"></div><div class=\"row noic nochev\"><div class=\"l \">Automatic</div><div style=\"position:absolute;right:41px;top:50%;width:186px;height:84px;margin-top:-42px;border-radius:42px;background:#39393D\"><i style=\"position:absolute;top:4px;left:4px;width:114px;height:76px;border-radius:38px;background:#fff\"></i></div></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Text Size"
+      },
+      {
+       "l": "Bold Text",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "h": "Brightness",
+     "rows": [
+      {
+       "l": "True Tone",
+       "tog": 1
+      }
+     ],
+     "f": "Automatically adapt iPhone display based on ambient lighting conditions to make colors appear consistent in different environments."
+    },
+    {
+     "rows": [
+      {
+       "l": "Night Shift",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Auto-Lock",
+       "v": "30 seconds",
+       "go": "autolock"
+      },
+      {
+       "l": "Raise to Wake",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Always On Display",
+       "v": "On"
+      }
+     ]
+    },
+    {
+     "h": "Display",
+     "rows": [
+      {
+       "l": "Display Zoom",
+       "v": "Default"
+      }
+     ],
+     "f": "Choose a view for iPhone. Larger Text shows larger controls. Default shows more content."
+    }
+   ]
+  },
+  "autolock": {
+   "title": "Auto-Lock",
+   "de": [
+    "display@36",
+    "Auto-Lock"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "30 seconds",
+       "ck": 1,
+       "noic": 1
+      },
+      {
+       "l": "1 minute",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "2 minutes",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "3 minutes",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "4 minutes",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "5 minutes",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "Never",
+       "ck": 0,
+       "noic": 1
+      }
+     ]
+    }
+   ]
+  },
+  "battery": {
+   "title": "Battery",
+   "de": [
+    "settings",
+    "Battery"
+   ],
+   "hero": {
+    "ic": "battery",
+    "t": "Battery",
+    "d": "View battery usage and activity, check battery health, and manage power settings."
+   },
+   "html": "<div class=\"grp\" style=\"padding:44px 48px\"><div style=\"display:flex;align-items:baseline;gap:24px\"><span style=\"font:700 110px Inter;letter-spacing:-2px\">82%</span><span style=\"font:400 42px Inter;color:#8E8E93\">Last charged to 100% · 6:40 AM</span></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Power Mode",
+       "go": "powermode"
+      },
+      {
+       "l": "Battery Health & Charging"
+      }
+     ]
+    },
+    {
+     "h": "Insights and Suggestions",
+     "l": "Insights",
+     "rows": [
+      {
+       "l": "Display Brightness",
+       "sub": "Turn on Auto-Brightness to save battery"
+      }
+     ]
+    },
+    {
+     "h": "Daily Usage",
+     "l": "Daily Usage",
+     "f": "<div style=\"margin:0 -48px;background:#1C1C1E;border-radius:63px;padding:44px 48px 36px\"><div style=\"display:flex;justify-content:space-between;font:400 40px Inter;color:#C7C7CC\"><span>Last 7 Days</span><span>Average 64%</span></div><div style=\"position:relative;height:420px;margin-top:30px;border-bottom:2px solid #48484A\"><div style=\"position:absolute;left:0;right:110px;top:0;border-top:2px dashed #3A3A3C\"></div><div style=\"position:absolute;right:0;top:-24px;font:400 32px Inter;color:#8E8E93\">100%</div><div style=\"position:absolute;left:0;right:110px;top:210px;border-top:2px dashed #3A3A3C\"></div><div style=\"position:absolute;right:0;top:186px;font:400 32px Inter;color:#8E8E93\">50%</div><div style=\"position:absolute;left:20px;right:140px;bottom:0;top:0;display:flex;justify-content:space-between;align-items:flex-end\"><div style=\"width:72px;height:260px;border-radius:14px 14px 4px 4px;background:#34C759\"></div><div style=\"width:72px;height:294px;border-radius:14px 14px 4px 4px;background:#34C759\"></div><div style=\"width:72px;height:231px;border-radius:14px 14px 4px 4px;background:#34C759\"></div><div style=\"width:72px;height:370px;border-radius:14px 14px 4px 4px;background:#30D158\"></div><div style=\"width:72px;height:277px;border-radius:14px 14px 4px 4px;background:#34C759\"></div><div style=\"width:72px;height:202px;border-radius:14px 14px 4px 4px;background:#34C759\"></div><div style=\"width:72px;height:311px;border-radius:14px 14px 4px 4px;background:#34C759\"></div></div></div><div style=\"display:flex;justify-content:space-between;padding:14px 140px 0 20px;font:500 34px Inter;color:#8E8E93\"><span style=\"width:72px;text-align:center\">M</span><span style=\"width:72px;text-align:center\">T</span><span style=\"width:72px;text-align:center\">W</span><span style=\"width:72px;text-align:center\">T</span><span style=\"width:72px;text-align:center\">F</span><span style=\"width:72px;text-align:center\">S</span><span style=\"width:72px;text-align:center\">S</span></div></div>"
+    },
+    {
+     "rows": [
+      {
+       "l": "View All Battery Usage",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "h": "Battery Usage",
+     "l": "Battery Usage",
+     "rows": [
+      {
+       "l": "Facebook",
+       "ic": "L:FB:#5E5CE7",
+       "v": "24%",
+       "nochev": 1
+      },
+      {
+       "l": "Home & Lock Screen",
+       "ic": "homescreen",
+       "v": "15%",
+       "nochev": 1
+      },
+      {
+       "l": "Solitaire",
+       "ic": "L:SO:#16A34B",
+       "v": "12%",
+       "nochev": 1
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "v": "9%",
+       "nochev": 1
+      },
+      {
+       "l": "Safari",
+       "ic": "safari",
+       "v": "7%",
+       "nochev": 1
+      },
+      {
+       "l": "Daily Deals",
+       "ic": "L:DD:#F59E0C",
+       "v": "6%",
+       "nochev": 1
+      },
+      {
+       "l": "Weather",
+       "ic": "weather",
+       "v": "4%",
+       "nochev": 1
+      },
+      {
+       "l": "Mail",
+       "ic": "mail",
+       "v": "3%",
+       "nochev": 1
+      }
+     ],
+     "f": "Shows proportion of battery used by each app in the last 7 days."
+    }
+   ]
+  },
+  "powermode": {
+   "title": "Power Mode",
+   "de": [
+    "battery",
+    "Power Mode"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Low Power Mode",
+       "tog": 0
+      }
+     ],
+     "f": "Low Power Mode temporarily reduces background activity like downloads and mail fetch until you can fully charge your iPhone."
+    },
+    {
+     "rows": [
+      {
+       "l": "Adaptive Power",
+       "tog": 1
+      }
+     ],
+     "f": "When your usage is higher than usual, Adaptive Power makes small performance adjustments to extend battery life, like lowering display brightness slightly or allowing some activities to take a little longer."
+    },
+    {
+     "rows": [
+      {
+       "l": "Adaptive Power Notifications",
+       "tog": 1
+      }
+     ],
+     "f": "Get a notification when Adaptive Power is in use."
+    }
+   ]
+  },
+  "display8": {
+   "title": "Display & Brightness",
+   "de": [
+    "settings",
+    "Display & Brightness"
+   ],
+   "hero": {
+    "ic": "display",
+    "t": "Display & Brightness",
+    "d": "Adjust brightness, text size, and the appearance of iPhone, and choose when the display turns off."
+   },
+   "html": "<div class=\"hd\">Appearance</div><div class=\"grp\" style=\"padding:40px 0 0\"><div style=\"display:flex;justify-content:space-around\"><div style=\"text-align:center\"><div style=\"width:200px;height:400px;border-radius:36px;background:linear-gradient(#e9eef6,#c9d4e6);border:6px solid #3A3A3C\"></div><div style=\"font:400 44px Inter;margin-top:20px\">Light</div><div style=\"width:60px;height:60px;border-radius:30px;border:4px solid #636366;margin:20px auto 0\"></div></div><div style=\"text-align:center\"><div style=\"width:200px;height:400px;border-radius:36px;background:linear-gradient(#24305a,#0b0f20);border:6px solid #3A3A3C\"></div><div style=\"font:400 44px Inter;margin-top:20px\">Dark</div><div style=\"width:60px;height:60px;border-radius:30px;background:#0A84FF;margin:20px auto 0;display:flex;align-items:center;justify-content:center\"><svg width=\"32\" height=\"26\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div></div></div><div style=\"height:40px\"></div><div class=\"row noic nochev\"><div class=\"l \">Automatic</div><div style=\"position:absolute;right:41px;top:50%;width:186px;height:84px;margin-top:-42px;border-radius:42px;background:#39393D\"><i style=\"position:absolute;top:4px;left:4px;width:114px;height:76px;border-radius:38px;background:#fff\"></i></div></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Text Size"
+      },
+      {
+       "l": "Bold Text",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "h": "Brightness",
+     "rows": [
+      {
+       "l": "True Tone",
+       "tog": 1
+      }
+     ],
+     "f": "Automatically adapt iPhone display based on ambient lighting conditions to make colors appear consistent in different environments."
+    },
+    {
+     "rows": [
+      {
+       "l": "Night Shift",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Auto-Lock",
+       "v": "5 minutes"
+      },
+      {
+       "l": "Raise to Wake",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Always On Display",
+       "v": "On"
+      }
+     ]
+    },
+    {
+     "h": "Display",
+     "rows": [
+      {
+       "l": "Display Zoom",
+       "v": "Default"
+      }
+     ],
+     "f": "Choose a view for iPhone. Larger Text shows larger controls. Default shows more content."
+    }
+   ]
+  },
+  "focus": {
+   "title": "Focus",
+   "de": [
+    "settings",
+    "Focus"
+   ],
+   "navR": "+",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Do Not Disturb",
+       "ic": "focus",
+       "v": "On",
+       "go": "dnd"
+      },
+      {
+       "l": "Personal",
+       "ic": "person",
+       "v": "Set Up"
+      },
+      {
+       "l": "Sleep",
+       "ic": "focus",
+       "v": "Set Up"
+      },
+      {
+       "l": "Work",
+       "ic": "general",
+       "v": "Set Up"
+      }
+     ]
+    },
+    {
+     "f": "Focus lets you customize your device and silence calls and notifications. Turn it on and off in Control Center.",
+     "rows": [
+      {
+       "l": "Share Across Devices",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Focus Status",
+       "v": "On"
+      }
+     ]
+    }
+   ]
+  },
+  "dnd": {
+   "title": "Do Not Disturb",
+   "de": [
+    "focus",
+    "Do Not Disturb"
+   ],
+   "html": "<div style=\"text-align:center;margin:10px 0 40px\"><div style=\"width:180px;height:180px;border-radius:50%;background:#5E5CE6;margin:0 auto;display:flex;align-items:center;justify-content:center\"><svg width=\"100\" height=\"100\" viewBox=\"0 0 24 24\"><path d=\"M15 3a9 9 0 1 0 6 15.5A8 8 0 0 1 15 3z\" fill=\"#fff\"/></svg></div></div>",
+   "groups": [
+    {
+     "h": "Allow Notifications",
+     "rows": [
+      {
+       "l": "People",
+       "v": "None allowed",
+       "go": "dndpeople"
+      },
+      {
+       "l": "Apps",
+       "v": "None allowed"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Focus Status",
+       "v": "On"
+      },
+      {
+       "l": "Intelligent Breakthrough & Silencing",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "h": "Customize Screens",
+     "rows": [
+      {
+       "l": "Lock Screen",
+       "v": "Dim"
+      }
+     ]
+    },
+    {
+     "h": "Set a Schedule",
+     "f": "Have this Focus turn on automatically at a set time, location, or while using a certain app.",
+     "rows": [
+      {
+       "l": "Set a Schedule",
+       "blue": 1,
+       "noic": 1,
+       "go": "dndtime"
+      }
+     ]
+    }
+   ]
+  },
+  "dndtime": {
+   "title": "Time",
+   "de": [
+    "dnd",
+    "Set a Schedule"
+   ],
+   "navR": "Done",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Schedule",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "From",
+       "v": "10:00 PM",
+       "nochev": 1
+      },
+      {
+       "l": "To",
+       "v": "7:00 AM",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "h": "Repeat",
+     "rows": [
+      {
+       "l": "Every Day",
+       "v": "S M T W T F S",
+       "nochev": 1
+      }
+     ]
+    }
+   ]
+  },
+  "dndpeople": {
+   "title": "People",
+   "de": [
+    "dnd",
+    "People"
+   ],
+   "groups": [
+    {
+     "h": "Allow Notifications From",
+     "rows": [
+      {
+       "l": "Add People",
+       "blue": 1,
+       "noic": 1
+      }
+     ]
+    },
+    {
+     "h": "Also Allow",
+     "rows": [
+      {
+       "l": "Calls From",
+       "v": "Favorites",
+       "go": "callsfrom"
+      },
+      {
+       "l": "Allow Repeated Calls",
+       "tog": 0
+      }
+     ],
+     "f": "When enabled, a second call from the same person within three minutes will not be silenced."
+    }
+   ]
+  },
+  "callsfrom": {
+   "title": "Calls From",
+   "de": [
+    "dndpeople",
+    "Calls From"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Everyone",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "Allowed People Only",
+       "ck": 1,
+       "noic": 1
+      },
+      {
+       "l": "Favorites",
+       "ck": 0,
+       "noic": 1,
+       "vk_on": {
+        "dndpeople|Calls From": "Favorites"
+       }
+      },
+      {
+       "l": "All Contacts",
+       "ck": 0,
+       "noic": 1
+      }
+     ]
+    }
+   ],
+   "intro": "Allow incoming calls from:"
+  },
+  "phonefav": {
+   "app": "Phone",
+   "nonav": true,
+   "html": "<div style=\"padding:0 60px\"><div style=\"display:flex;justify-content:space-between;align-items:center;margin:10px 0 30px\"><span style=\"font:700 92px Inter\">Favorites</span><span data-l=\"Add\" style=\"font:400 90px Inter;color:#0A84FF\">+</span></div><div style=\"display:flex;align-items:center;gap:36px;padding:40px 0;border-bottom:2px solid #2c2c2e\"><div style=\"width:150px;height:150px;border-radius:50%;background:#636366;display:flex;align-items:center;justify-content:center;font:600 60px Inter\">MH</div><div><div style=\"font:600 64px Inter\">Mary</div><div style=\"font:400 46px Inter;color:#8E8E93\">mobile</div></div></div><div style=\"display:flex;align-items:center;gap:36px;padding:40px 0;border-bottom:2px solid #2c2c2e\"><div style=\"width:150px;height:150px;border-radius:50%;background:#636366;display:flex;align-items:center;justify-content:center;font:600 60px Inter\">TH</div><div><div style=\"font:600 64px Inter\">Tom</div><div style=\"font:400 46px Inter;color:#8E8E93\">mobile</div></div></div><div style=\"display:flex;align-items:center;gap:36px;padding:40px 0;border-bottom:2px solid #2c2c2e\"><div style=\"width:150px;height:150px;border-radius:50%;background:#636366;display:flex;align-items:center;justify-content:center;font:600 60px Inter\">DB</div><div><div style=\"font:600 64px Inter\">Dr. Bennett</div><div style=\"font:400 46px Inter;color:#8E8E93\">work</div></div></div></div><div style=\"position:absolute;left:0;right:0;bottom:60px;display:flex;justify-content:space-around;font:500 40px Inter;color:#8E8E93\"><span style=\"color:#0A84FF\">★ Favorites</span><span>Recents</span><span>Contacts</span><span>Keypad</span><span>Voicemail</span></div>",
+   "tapa": {
+    "Add": {
+     "alert": {
+      "t": "Add Favorite",
+      "m": "Choose Mary · Call · mobile",
+      "b": [
+       "Done"
+      ]
+     }
+    }
+   }
+  },
+  "contactcard": {
+   "app": "Phone",
+   "title": "",
+   "navR": "Done",
+   "navL": "Cancel",
+   "html": "<div style=\"text-align:center;padding-top:40px\"><div style=\"width:240px;height:240px;border-radius:50%;background:#8E8E93;margin:0 auto;display:flex;align-items:center;justify-content:center;font:700 110px Inter\">MH</div><div style=\"font:600 78px Inter;margin-top:30px\">Mary Harper</div><div style=\"font:400 44px Inter;color:#8E8E93;margin-top:8px\">Daughter</div></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "mobile",
+       "v": "(555) 014-2271",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Ringtone",
+       "v": "Default",
+       "go": "ringtone"
+      },
+      {
+       "l": "Text Tone",
+       "v": "Default"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "add url",
+       "blue": 1,
+       "noic": 1
+      }
+     ]
+    }
+   ]
+  },
+  "ringtone": {
+   "title": "Ringtone",
+   "de": [
+    "contactcard",
+    "Ringtone"
+   ],
+   "navR": "Done",
+   "navL": "Cancel",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Emergency Bypass",
+       "tog": 0
+      }
+     ],
+     "f": "Emergency Bypass allows sounds and vibrations from this person even when Do Not Disturb is on."
+    },
+    {
+     "rows": [
+      {
+       "l": "Vibration",
+       "v": "Default"
+      }
+     ]
+    },
+    {
+     "h": "Ringtones",
+     "rows": [
+      {
+       "l": "Reflection (Default)",
+       "ck": 1,
+       "noic": 1
+      },
+      {
+       "l": "Apex",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "Beacon",
+       "ck": 0,
+       "noic": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Text Tone",
+       "v": "Default",
+       "nochev": 1
+      }
+     ]
+    }
+   ],
+   "tapa": {
+    "Done": {
+     "go": "contactcard"
+    }
+   }
+  },
+  "sounds": {
+   "title": "Sounds & Haptics",
+   "de": [
+    "settings",
+    "Sounds & Haptics"
+   ],
+   "hero": {
+    "ic": "sounds",
+    "t": "Sounds & Haptics",
+    "d": "Customize sounds and vibrations for ringtones, alerts, and more."
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Silent Mode",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "h": "Ringtone and Alerts Volume",
+     "rows": [
+      {
+       "l": "Change with Buttons",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Ringtone",
+       "v": "Reflection"
+      },
+      {
+       "l": "Text Tone",
+       "v": "Note"
+      },
+      {
+       "l": "New Voicemail",
+       "v": "Tri-tone"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Keyboard Feedback",
+       "v": "None",
+       "go": "keyfeedback"
+      },
+      {
+       "l": "Lock Sound",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Haptics",
+       "v": "Always Play"
+      }
+     ]
+    }
+   ]
+  },
+  "keyfeedback": {
+   "title": "Keyboard Feedback",
+   "de": [
+    "sounds",
+    "Keyboard Feedback"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Sound",
+       "tog": 0
+      },
+      {
+       "l": "Haptic",
+       "tog": 0,
+       "vk_on": {
+        "sounds|Keyboard Feedback": "Haptic"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "dictdemo": {
+   "app": "Messages",
+   "nonav": true,
+   "abre": "show",
+   "html": "<div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div style=\"position:fixed\"></div><div style=\"position:absolute;top:-330px;left:0;right:0;text-align:center\"><div style=\"width:120px;height:120px;border-radius:60px;background:#8E8E93;margin:0 auto;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">EM</div><div style=\"font:500 38px Inter;margin-top:10px\">Emma ›</div></div><div class=\"when\">Today 4:12 PM</div><div class=\"bub in\">Are you coming Sunday?</div></div><div style=\"position:absolute;left:40px;right:40px;bottom:1040px;min-height:110px;border-radius:55px;border:3px solid #3a3a3c;padding:22px 40px;font:400 50px Inter\">Hi sweetheart, are you coming Sunday?<span style=\"color:#0A84FF\">|</span></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:1010px;background:#2b2b2d;padding:28px 8px 0\"><div data-l=\"Suggestions\" style=\"display:flex;justify-content:space-around;font:400 46px Inter;color:#fff;height:110px;align-items:center;border-bottom:2px solid #3a3a3c;margin:0 20px 22px\"><span>“church”</span><span>Sunday</span><span>dinner</span></div><div style=\"display:flex;justify-content:center;gap:16px;margin:0 0 26px\"><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">q</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">w</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">e</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">r</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">t</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">y</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">u</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">i</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">o</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">p</div></div><div style=\"display:flex;justify-content:center;gap:16px;margin:0 0 26px\"><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">a</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">s</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">d</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">f</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">g</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">h</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">j</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">k</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">l</div></div><div style=\"display:flex;justify-content:center;gap:16px;margin:0 0 26px\"><div style=\"width:132px;height:150px;border-radius:14px;background:#5a5a5e;display:flex;align-items:center;justify-content:center;font:500 54px Inter\">⇧</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">z</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">x</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">c</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">v</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">b</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">n</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">m</div><div style=\"width:132px;height:150px;border-radius:14px;background:#5a5a5e;display:flex;align-items:center;justify-content:center;font:500 50px Inter\">⌫</div></div><div style=\"display:flex;justify-content:center;gap:16px\"><div style=\"width:220px;height:150px;border-radius:14px;background:#5a5a5e;display:flex;align-items:center;justify-content:center;font:500 46px Inter\">123</div><div style=\"width:560px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 46px Inter\">space</div><div style=\"width:220px;height:150px;border-radius:14px;background:#5a5a5e;display:flex;align-items:center;justify-content:center;font:500 46px Inter\">return</div></div><div style=\"display:flex;justify-content:space-between;padding:40px 70px 0\"><span style=\"font:400 70px Inter\">☺︎</span><span data-l=\"Mic\" style=\"width:120px;height:120px;border-radius:60px;display:flex;align-items:center;justify-content:center\"><svg width=\"60\" height=\"80\" viewBox=\"0 0 12 16\"><rect x=\"3.5\" y=\"0.5\" width=\"5\" height=\"10\" rx=\"2.5\" fill=\"#fff\"/><path d=\"M1 7.5a5 5 0 0 0 10 0M6 12.5v3\" stroke=\"#fff\" fill=\"none\" stroke-width=\"1.2\"/></svg></span></div></div>",
+   "cstyle": "padding:0;height:2532px;position:relative"
+  },
+  "autodemo": {
+   "app": "Messages",
+   "nonav": true,
+   "abre": "show",
+   "html": "<div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div style=\"position:fixed\"></div><div style=\"position:absolute;top:-330px;left:0;right:0;text-align:center\"><div style=\"width:120px;height:120px;border-radius:60px;background:#8E8E93;margin:0 auto;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">EM</div><div style=\"font:500 38px Inter;margin-top:10px\">Emma ›</div></div><div class=\"when\">Today 4:12 PM</div><div class=\"bub in\">What time tomorrow?</div><div class=\"bub out\">See you at <span data-l=\"crunch\" style=\"border-bottom:5px solid #64D2FF\">crunch</span> at 10</div></div><div style=\"position:absolute;left:40px;right:40px;bottom:1040px;min-height:110px;border-radius:55px;border:3px solid #3a3a3c;padding:22px 40px;font:400 50px Inter\">Typing…</div><div style=\"position:absolute;left:0;right:0;bottom:0;height:1010px;background:#2b2b2d;padding:28px 8px 0\"><div data-l=\"Suggestions\" style=\"display:flex;justify-content:space-around;font:400 46px Inter;color:#fff;height:110px;align-items:center;border-bottom:2px solid #3a3a3c;margin:0 20px 22px\"><span>“church”</span><span>Sunday</span><span>dinner</span></div><div style=\"display:flex;justify-content:center;gap:16px;margin:0 0 26px\"><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">q</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">w</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">e</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">r</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">t</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">y</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">u</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">i</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">o</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">p</div></div><div style=\"display:flex;justify-content:center;gap:16px;margin:0 0 26px\"><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">a</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">s</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">d</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">f</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">g</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">h</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">j</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">k</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">l</div></div><div style=\"display:flex;justify-content:center;gap:16px;margin:0 0 26px\"><div style=\"width:132px;height:150px;border-radius:14px;background:#5a5a5e;display:flex;align-items:center;justify-content:center;font:500 54px Inter\">⇧</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">z</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">x</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">c</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">v</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">b</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">n</div><div style=\"width:98px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 64px Inter\">m</div><div style=\"width:132px;height:150px;border-radius:14px;background:#5a5a5e;display:flex;align-items:center;justify-content:center;font:500 50px Inter\">⌫</div></div><div style=\"display:flex;justify-content:center;gap:16px\"><div style=\"width:220px;height:150px;border-radius:14px;background:#5a5a5e;display:flex;align-items:center;justify-content:center;font:500 46px Inter\">123</div><div style=\"width:560px;height:150px;border-radius:14px;background:#6b6b6f;display:flex;align-items:center;justify-content:center;font:400 46px Inter\">space</div><div style=\"width:220px;height:150px;border-radius:14px;background:#5a5a5e;display:flex;align-items:center;justify-content:center;font:500 46px Inter\">return</div></div><div style=\"display:flex;justify-content:space-between;padding:40px 70px 0\"><span style=\"font:400 70px Inter\">☺︎</span><span data-l=\"Mic\" style=\"width:120px;height:120px;border-radius:60px;display:flex;align-items:center;justify-content:center\"><svg width=\"60\" height=\"80\" viewBox=\"0 0 12 16\"><rect x=\"3.5\" y=\"0.5\" width=\"5\" height=\"10\" rx=\"2.5\" fill=\"#fff\"/><path d=\"M1 7.5a5 5 0 0 0 10 0M6 12.5v3\" stroke=\"#fff\" fill=\"none\" stroke-width=\"1.2\"/></svg></span></div></div>",
+   "cstyle": "padding:0;height:2532px;position:relative"
+  },
+  "textrepl": {
+   "title": "Text Replacement",
+   "de": [
+    "keyboard",
+    "Text Replacement"
+   ],
+   "navR": "+",
+   "search": "Search",
+   "groups": [
+    {
+     "hc": "letra",
+     "h": "O",
+     "rows": [
+      {
+       "l": "On my way!",
+       "v": "omw",
+       "nochev": 1
+      }
+     ]
+    }
+   ],
+   "tapa": {
+    "Add": {
+     "go": "newrepl"
+    },
+    "+": {
+     "go": "newrepl"
+    }
+   },
+   "html": "<div data-l=\"Add\" style=\"position:absolute;right:50px;top:-210px;width:110px;height:110px;opacity:0\"></div>"
+  },
+  "newrepl": {
+   "title": "Text Replacement",
+   "de": [
+    "textrepl",
+    "Add"
+   ],
+   "abre": "show",
+   "navL": "‹ Back",
+   "navR": "Save",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Phrase",
+       "v": "12 Maple Street, Springfield",
+       "nochev": 1
+      },
+      {
+       "l": "Shortcut",
+       "v": "addr",
+       "nochev": 1
+      }
+     ],
+     "f": "Create a shortcut that will automatically expand into the word or phrase as you type."
+    }
+   ],
+   "html": "<div data-l=\"Save\" style=\"position:absolute;right:40px;top:-200px;width:160px;height:110px;opacity:0\"></div>",
+   "tapa": {
+    "Save": {
+     "go": "textrepl"
+    }
+   }
+  }
+ },
+ "cartoes": {
+  "summarywrong": {
+   "tipo": "msgs",
+   "titulo": "When the summary gets it wrong",
+   "tag": "EXAMPLE",
+   "msgs": [
+    {
+     "de": "Mary · Messages",
+     "txt": "I'm fine, Dad! But the car isn't. Fender bender in the lot. Call you tonight ❤️"
+    },
+    {
+     "txt": "Summary: Car accident; will call tonight",
+     "lado": "ntf"
+    }
+   ],
+   "rod": "Turn summaries off, read the real words",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)"
+  },
+  "clearvisited": {
+   "titulo": "Clear the old list",
+   "emo": "🗺️",
+   "corpo": "Open <b>Maps</b> › <b>Places</b><br>› <b>Visited Places</b><br>Scroll down › <b>Clear History</b>",
+   "rod": "Turning it off doesn't erase what's already there",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)"
+  },
+  "summary": {
+   "tipo": "lista",
+   "titulo": "6 new settings to turn off",
+   "num": true,
+   "revelar": 1,
+   "itens": [
+    [
+     "Liquid Glass",
+     "TINTED"
+    ],
+    [
+     "Maps › Visited Places",
+     "OFF + Clear History"
+    ],
+    [
+     "Summarize Notifications",
+     "OFF"
+    ],
+    [
+     "Improve Siri & Apple Intelligence",
+     "OFF"
+    ],
+    [
+     "Learn from this App (bank)",
+     "OFF"
+    ],
+    [
+     "Siri suggestion notifications",
+     "OFF"
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)",
+   "rod": "Do number 2 tonight"
+  },
+  "day0": {
+   "titulo": "Before Monday",
+   "emo": "📱",
+   "corpo": "Do you have it?<br><b>iPhone 15 Pro</b> or newer",
+   "rod": "One week with Apple Intelligence",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  },
+  "models": {
+   "tipo": "lista",
+   "titulo": "Phones that have it",
+   "itens": [
+    [
+     "iPhone 15 Pro",
+     "and 15 Pro Max"
+    ],
+    [
+     "iPhone 16",
+     "every model"
+    ],
+    [
+     "iPhone 17 and newer",
+     "every model"
+    ]
+   ],
+   "rod": "With up-to-date software",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  },
+  "mon": {
+   "titulo": "Monday",
+   "emo": "✉️",
+   "corpo": "The <b>letter checker</b>",
+   "rod": "One week with Apple Intelligence",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  },
+  "tue": {
+   "titulo": "Tuesday",
+   "emo": "🖼",
+   "corpo": "The <b>eraser</b>",
+   "rod": "One week with Apple Intelligence",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  },
+  "wed": {
+   "titulo": "Wednesday",
+   "emo": "🔔",
+   "corpo": "The <b>short version</b>",
+   "rod": "One week with Apple Intelligence",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  },
+  "thu": {
+   "titulo": "Thursday",
+   "emo": "⌨️",
+   "corpo": "Typing to <b>Siri</b>",
+   "rod": "One week with Apple Intelligence",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  },
+  "fri": {
+   "titulo": "Friday",
+   "emo": "📷",
+   "corpo": "The camera that <b>reads</b>",
+   "rod": "One week with Apple Intelligence",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  },
+  "sat": {
+   "titulo": "Saturday",
+   "emo": "🎣",
+   "corpo": "A <b>silly</b> one",
+   "rod": "One week with Apple Intelligence",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  },
+  "sun": {
+   "titulo": "Sunday",
+   "emo": "⚖️",
+   "corpo": "The <b>verdict</b>:<br>five of six, kept",
+   "rod": "One week with Apple Intelligence",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  },
+  "visual": {
+   "titulo": "Visual Intelligence",
+   "emo": "🥞",
+   "corpo": "Point at the flyer.<br><b>Add to Calendar</b>, one tap.",
+   "rod": "Hold the camera button · or Action button / Control Center",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  },
+  "friverdict": {
+   "titulo": "Friday",
+   "emo": "📅",
+   "corpo": "Verdict: <b>keep</b>.<br>(And the paper calendar too.)",
+   "rod": "One week with Apple Intelligence",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  },
+  "privacy": {
+   "titulo": "Privacy",
+   "emo": "🔒",
+   "corpo": "Apple says most of it happens<br><b>right on the phone</b>",
+   "rod": "One week with Apple Intelligence",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  },
+  "summary@42": {
+   "tipo": "lista",
+   "titulo": "One week with Apple Intelligence",
+   "num": false,
+   "revelar": 1,
+   "itens": [
+    [
+     "Mon · Writing Tools",
+     "Proofread, Friendly"
+    ],
+    [
+     "Tue · Clean Up",
+     "circle it, it is gone"
+    ],
+    [
+     "Wed · Summaries",
+     "handy, double-check"
+    ],
+    [
+     "Thu · Type to Siri",
+     "open the Siri app, type"
+    ],
+    [
+     "Fri · Visual Intelligence",
+     "hold the camera button"
+    ],
+    [
+     "Sat · Genmoji",
+     "just for fun"
+    ]
+   ],
+   "rod": "iPhone 15 Pro and newer",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2a1a4a,#0a0516)"
+  },
+  "tip1": {
+   "titulo": "Tip 1 of 10",
+   "emo": "🛗",
+   "corpo": "Way down a long page?<br>Tap the <b>clock at the top</b>.",
+   "rod": "⏱ Ten tricks, ten minutes",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "tip2": {
+   "titulo": "Tip 2 of 10",
+   "emo": "🔍",
+   "corpo": "Can't find an app?<br><b>Pull down</b> on the Home Screen.",
+   "rod": "⏱ Ten tricks, ten minutes",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "tip3": {
+   "titulo": "Tip 3 of 10",
+   "emo": "🧮",
+   "corpo": "Typed one digit too many?<br><b>Swipe</b> the numbers.",
+   "rod": "⏱ Ten tricks, ten minutes",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "tip4": {
+   "titulo": "Tip 4 of 10",
+   "emo": "⌨️",
+   "corpo": "Typo three words back?<br><b>Hold the space bar</b>.",
+   "rod": "⏱ Ten tricks, ten minutes",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "tip5": {
+   "titulo": "Tip 5 of 10",
+   "emo": "⏺",
+   "corpo": "End of a sentence?<br><b>Two taps</b> on the space bar.",
+   "rod": "⏱ Ten tricks, ten minutes",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "tip6": {
+   "titulo": "Tip 6 of 10",
+   "emo": "📸",
+   "corpo": "Save what's on the screen:<br><b>a screenshot</b>.",
+   "rod": "⏱ Ten tricks, ten minutes",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "tip7": {
+   "titulo": "Tip 7 of 10",
+   "emo": "🍳",
+   "corpo": "Screen goes dark while<br>you read a <b>recipe</b>?",
+   "rod": "⏱ Ten tricks, ten minutes",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "tip8": {
+   "titulo": "Tip 8 of 10",
+   "emo": "🔠",
+   "corpo": "Letters look thin and faint?<br>Make them <b>bold</b>.",
+   "rod": "⏱ Ten tricks, ten minutes",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "tip9": {
+   "titulo": "Tip 9 of 10",
+   "emo": "🪫",
+   "corpo": "Battery at <b>ten percent</b>,<br>far from home?",
+   "rod": "⏱ Ten tricks, ten minutes",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "tip10": {
+   "titulo": "Tip 10 of 10",
+   "emo": "🔦",
+   "corpo": "Dropped your keys<br><b>in the dark</b>?",
+   "rod": "⏱ Ten tricks, ten minutes",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "shot": {
+   "titulo": "Screenshot",
+   "emo": "📱",
+   "corpo": "<b>Side button + Volume Up</b><br>press together, let go quickly",
+   "rod": "It goes straight into Photos",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "torch": {
+   "titulo": "Flashlight",
+   "emo": "🔦",
+   "corpo": "Lock Screen, bottom left:<br><b>press and hold</b> until it clicks",
+   "rod": "Or say: “Siri, turn on the flashlight”",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "summary@36": {
+   "tipo": "lista",
+   "titulo": "10 tricks in 10 minutes",
+   "num": true,
+   "revelar": 1,
+   "itens": [
+    [
+     "Tap the clock at the top",
+     "Pull down to search"
+    ],
+    [
+     "Swipe Calculator to erase",
+     "Hold the space bar"
+    ],
+    [
+     "Two taps = period",
+     "Side + Volume Up = screenshot"
+    ],
+    [
+     "Auto-Lock: 5 minutes",
+     "Bold Text on"
+    ],
+    [
+     "Low Power Mode",
+     "Hold the flashlight button"
+    ]
+   ],
+   "rod": "Take a picture of this card",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a12,#140c03)"
+  },
+  "q1": {
+   "titulo": "Question 1",
+   "emo": "✉️",
+   "corpo": "How do I make it quiet at night, without turning it off?",
+   "rod": "The questions I get most · phone at night",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26245a,#0b0a1c)"
+  },
+  "q2": {
+   "titulo": "Question 2",
+   "emo": "✉️",
+   "corpo": "What if my family calls in the middle of the night?",
+   "rod": "The questions I get most · phone at night",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26245a,#0b0a1c)"
+  },
+  "q3": {
+   "titulo": "Question 3",
+   "emo": "✉️",
+   "corpo": "What if it's a real emergency, from someone not on my list?",
+   "rod": "The questions I get most · phone at night",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26245a,#0b0a1c)"
+  },
+  "q4": {
+   "titulo": "Question 4",
+   "emo": "✉️",
+   "corpo": "Can ONE person always get through? Calls AND texts?",
+   "rod": "The questions I get most · phone at night",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26245a,#0b0a1c)"
+  },
+  "q5": {
+   "titulo": "Question 5",
+   "emo": "✉️",
+   "corpo": "How do I turn it off, and what's that moon?",
+   "rod": "The questions I get most · phone at night",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26245a,#0b0a1c)"
+  },
+  "moon": {
+   "titulo": "How you'll know",
+   "emo": "🌙",
+   "corpo": "A little <b>moon</b> at the top.<br>Your <b>alarm still rings</b>.<br>Nothing is lost: it's all there in the morning.",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26245a,#0b0a1c)"
+  },
+  "cc": {
+   "titulo": "Control Center",
+   "emo": "🎛️",
+   "corpo": "Swipe down from the <b>top right corner</b>.<br>Tap <b>Focus</b> (the moon) to turn it on or off.",
+   "rod": "Doctor's office · movies · church"
+  },
+  "summary@32": {
+   "tipo": "lista",
+   "titulo": "Your phone at night",
+   "sub": "Five questions, five answers",
+   "num": true,
+   "revelar": 1,
+   "itens": [
+    [
+     "Do Not Disturb",
+     "schedule 10 PM–7 AM"
+    ],
+    [
+     "Calls From",
+     "Favorites"
+    ],
+    [
+     "Allow Repeated Calls",
+     "ON"
+    ],
+    [
+     "Emergency Bypass",
+     "1 or 2 people"
+    ],
+    [
+     "Control Center",
+     "the moon"
+    ]
+   ],
+   "rod": "Quiet for the world. Loud for your family."
+  },
+  "levels": {
+   "tipo": "lista",
+   "titulo": "Five levels of typing",
+   "num": true,
+   "itens": [
+    [
+     "Feel every key",
+     "haptic"
+    ],
+    [
+     "The quick period",
+     "two taps on space"
+    ],
+    [
+     "Let your voice type",
+     "dictation"
+    ],
+    [
+     "Beat the autocorrect",
+     "tap the blue word"
+    ],
+    [
+     "Four letters, whole address",
+     "text replacement"
+    ]
+   ],
+   "rod": "Climb one level a day",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#123d35,#04130f)"
+  },
+  "sideways": {
+   "titulo": "Bonus: bigger keys",
+   "emo": "📱",
+   "corpo": "Turn the phone <b>sideways</b>.<br>Won't turn? Swipe down from the top right and tap the <b>lock with the arrow</b>.",
+   "rod": "Control Center › Orientation Lock"
+  },
+  "summary@33": {
+   "tipo": "lista",
+   "titulo": "Your typing ladder",
+   "num": true,
+   "revelar": 1,
+   "itens": [
+    [
+     "Haptic keyboard",
+     "feel every tap"
+    ],
+    [
+     "Space bar ×2",
+     "period + Caps Lock"
+    ],
+    [
+     "Dictation",
+     "say “comma”, “period”"
+    ],
+    [
+     "Autocorrect",
+     "tap the blue-underlined word"
+    ],
+    [
+     "Text Replacement",
+     "addr → your address"
+    ]
+   ],
+   "rod": "Level one tonight. One level a day.",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#123d35,#04130f)"
+  }
+ },
+ "remendos": {
+  "settings": {
+   "Apple Intelligence & Siri": {
+    "l": "Siri",
+    "go": "siri"
+   },
+   "Notifications": {
+    "go": "notifs"
+   }
+  },
+  "apps": {
+   "Maps": {
+    "go": "mapsapp"
+   }
+  }
+ }
+}

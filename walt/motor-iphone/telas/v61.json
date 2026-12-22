@@ -1,0 +1,1897 @@
+{
+ "telas": {
+  "display": {
+   "title": "Display & Brightness",
+   "de": [
+    "settings",
+    "Display & Brightness"
+   ],
+   "hero": {
+    "ic": "display",
+    "t": "Display & Brightness",
+    "d": "Adjust brightness, text size, and the appearance of iPhone, and choose when the display turns off."
+   },
+   "html": "<div class=\"hd\">Appearance</div><div class=\"grp\" style=\"padding:40px 0 0\"><div style=\"display:flex;justify-content:space-around\"><div style=\"text-align:center\"><div style=\"width:200px;height:400px;border-radius:36px;background:linear-gradient(#e9eef6,#c9d4e6);border:6px solid #3A3A3C\"></div><div style=\"font:400 44px Inter;margin-top:20px\">Light</div><div style=\"width:60px;height:60px;border-radius:30px;border:4px solid #636366;margin:20px auto 0\"></div></div><div style=\"text-align:center\"><div style=\"width:200px;height:400px;border-radius:36px;background:linear-gradient(#24305a,#0b0f20);border:6px solid #3A3A3C\"></div><div style=\"font:400 44px Inter;margin-top:20px\">Dark</div><div style=\"width:60px;height:60px;border-radius:30px;background:#0A84FF;margin:20px auto 0;display:flex;align-items:center;justify-content:center\"><svg width=\"32\" height=\"26\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div></div></div><div style=\"height:40px\"></div><div class=\"row noic nochev\"><div class=\"l \">Automatic</div><div style=\"position:absolute;right:41px;top:50%;width:186px;height:84px;margin-top:-42px;border-radius:42px;background:#39393D\"><i style=\"position:absolute;top:4px;left:4px;width:114px;height:76px;border-radius:38px;background:#fff\"></i></div></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Text Size"
+      },
+      {
+       "l": "Bold Text",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "h": "Brightness",
+     "rows": [
+      {
+       "l": "True Tone",
+       "tog": 1
+      }
+     ],
+     "f": "Automatically adapt iPhone display based on ambient lighting conditions to make colors appear consistent in different environments."
+    },
+    {
+     "rows": [
+      {
+       "l": "Night Shift",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Auto-Lock",
+       "v": "30 seconds",
+       "go": "autolock"
+      },
+      {
+       "l": "Raise to Wake",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Always On Display",
+       "v": "On"
+      }
+     ]
+    },
+    {
+     "h": "Display",
+     "rows": [
+      {
+       "l": "Display Zoom",
+       "v": "Default"
+      }
+     ],
+     "f": "Choose a view for iPhone. Larger Text shows larger controls. Default shows more content."
+    }
+   ]
+  },
+  "autolock": {
+   "title": "Auto-Lock",
+   "de": [
+    "display",
+    "Auto-Lock"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "30 seconds",
+       "ck": 1,
+       "noic": 1
+      },
+      {
+       "l": "1 minute",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "2 minutes",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "3 minutes",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "4 minutes",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "5 minutes",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "Never",
+       "ck": 0,
+       "noic": 1
+      }
+     ]
+    }
+   ]
+  },
+  "battery": {
+   "title": "Battery",
+   "de": [
+    "settings",
+    "Battery"
+   ],
+   "hero": {
+    "ic": "battery",
+    "t": "Battery",
+    "d": "View battery level and usage, and manage charging, battery health, and power settings."
+   },
+   "html": "<div class=\"grp\" style=\"padding:46px 56px 52px\"><div style=\"display:flex;align-items:baseline;justify-content:space-between\"><span style=\"font:700 104px Inter;letter-spacing:-2px\">76%</span><span style=\"font:400 44px Inter;color:#8E8E93\">About 14 hr left</span></div><div style=\"height:30px;border-radius:15px;background:#38383A;margin-top:26px;overflow:hidden\"><div style=\"width:76%;height:100%;border-radius:15px;background:#30D158\"></div></div><div style=\"font:400 42px Inter;color:#8E8E93;margin-top:30px\">Last charged to 100% · 6:12 AM</div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Battery Percentage",
+       "tog": 0
+      },
+      {
+       "l": "Battery Health",
+       "v": "Normal",
+       "go": "batthealth"
+      },
+      {
+       "l": "Charging",
+       "v": "100%",
+       "go": "charging"
+      }
+     ]
+    },
+    {
+     "h": "Power Mode",
+     "rows": [
+      {
+       "l": "Low Power Mode",
+       "tog": 0
+      },
+      {
+       "l": "Adaptive Power",
+       "tog": 1
+      }
+     ],
+     "f": "Adaptive Power makes small performance adjustments to extend battery life when your usage is higher than usual."
+    },
+    {
+     "h": "Last 24 Hours",
+     "f": "<div style=\"margin:30px -96px 0;background:#1C1C1E;border-radius:63px;padding:44px 50px 34px\"><div style=\"font:600 40px Inter;color:#fff;margin-bottom:24px\">Battery Level</div><div style=\"display:flex;align-items:flex-end;gap:12px;height:300px;border-bottom:2px solid #38383A\"><i style=\"flex:1;height:22%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:30%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:18%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:12%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:8%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:6%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:5%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:5%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:6%;background:#FFD60A;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:40%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:70%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:88%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:92%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:86%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:80%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:74%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:68%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:60%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:55%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:50%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:46%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:40%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:34%;background:#30D158;border-radius:6px 6px 0 0\"></i><i style=\"flex:1;height:28%;background:#30D158;border-radius:6px 6px 0 0\"></i></div><div style=\"display:flex;justify-content:space-between;font:400 32px Inter;color:#8E8E93;margin-top:14px\"><span>12 PM</span><span>6 PM</span><span>12 AM</span><span>6 AM</span></div></div>"
+    }
+   ]
+  },
+  "charging": {
+   "title": "Charging",
+   "de": [
+    "battery",
+    "Charging"
+   ],
+   "html": "<style>#s-charging .ckhid{display:none}#s-charging .slc{margin:0 48px;background:#1C1C1E;border-radius:63px;padding:46px 64px 40px}#s-charging .slc .tt{display:flex;justify-content:space-between;font:400 51px Inter}#s-charging .slc .cur{color:#98989F}#s-charging .trk{position:relative;height:84px;margin:44px 38px 0}#s-charging .trk .bg{position:absolute;left:0;right:0;top:36px;height:12px;border-radius:6px;background:#48484A}#s-charging .trk .fill{position:absolute;left:0;top:36px;height:12px;border-radius:6px;background:#30D158;width:100%}#s-charging .trk .th{position:absolute;top:0;width:84px;height:84px;margin-left:-42px;border-radius:42px;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.35);left:100%}#s-charging .tks{position:relative;height:70px;margin:26px 38px 0}#s-charging .tks span{position:absolute;top:0;transform:translateX(-50%);font:400 40px Inter;color:#98989F;padding:6px 10px}#s-charging:has([data-c=\"charging|80%\"][style*=\"visible\"]) .trk .th{left:0%}#s-charging:has([data-c=\"charging|80%\"][style*=\"visible\"]) .trk .fill{width:0%}#s-charging:has([data-c=\"charging|80%\"][style*=\"visible\"]) .slc .cur::after{content:'80%'}#s-charging:has([data-c=\"charging|85%\"][style*=\"visible\"]) .trk .th{left:25%}#s-charging:has([data-c=\"charging|85%\"][style*=\"visible\"]) .trk .fill{width:25%}#s-charging:has([data-c=\"charging|85%\"][style*=\"visible\"]) .slc .cur::after{content:'85%'}#s-charging:has([data-c=\"charging|90%\"][style*=\"visible\"]) .trk .th{left:50%}#s-charging:has([data-c=\"charging|90%\"][style*=\"visible\"]) .trk .fill{width:50%}#s-charging:has([data-c=\"charging|90%\"][style*=\"visible\"]) .slc .cur::after{content:'90%'}#s-charging:has([data-c=\"charging|95%\"][style*=\"visible\"]) .trk .th{left:75%}#s-charging:has([data-c=\"charging|95%\"][style*=\"visible\"]) .trk .fill{width:75%}#s-charging:has([data-c=\"charging|95%\"][style*=\"visible\"]) .slc .cur::after{content:'95%'}#s-charging:has([data-c=\"charging|100%\"][style*=\"visible\"]) .trk .th{left:100%}#s-charging:has([data-c=\"charging|100%\"][style*=\"visible\"]) .trk .fill{width:100%}#s-charging:has([data-c=\"charging|100%\"][style*=\"visible\"]) .slc .cur::after{content:'100%'}#s-charging:has([data-c=\"charging|100%\"][style*=\"hidden\"]) .optg{display:none}</style><div class=\"slc\" data-l=\"Charge Limit\"><div class=\"tt\"><span>Charge Limit</span><span class=\"cur\"></span></div><div class=\"trk\"><div class=\"bg\"></div><div class=\"fill\"></div><div class=\"th\"></div></div><div class=\"tks\"><span style=\"left:0%\" data-l=\"80%\">80%</span><span style=\"left:25%\" data-l=\"85%\">85%</span><span style=\"left:50%\" data-l=\"90%\">90%</span><span style=\"left:75%\" data-l=\"95%\">95%</span><span style=\"left:100%\" data-l=\"100%\">100%</span></div></div><div class=\"ft\">iPhone will only charge up to the limit you set. Occasionally, iPhone may charge to 100% to maintain accurate battery estimates.</div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "cls": "optg",
+     "rows": [
+      {
+       "l": "Optimized Battery Charging",
+       "tog": 0
+      }
+     ],
+     "f": "To reduce battery aging, iPhone learns from your daily charging routine so it can wait to finish charging past 80% until you need to use it."
+    },
+    {
+     "cls": "ckhid",
+     "rows": [
+      {
+       "l": "80%",
+       "ck": 0
+      },
+      {
+       "l": "85%",
+       "ck": 0
+      },
+      {
+       "l": "90%",
+       "ck": 0
+      },
+      {
+       "l": "95%",
+       "ck": 0
+      },
+      {
+       "l": "100%",
+       "ck": 1
+      }
+     ]
+    }
+   ]
+  },
+  "sounds": {
+   "title": "Sounds & Haptics",
+   "de": [
+    "settings",
+    "Sounds & Haptics"
+   ],
+   "hero": {
+    "ic": "sounds",
+    "t": "Sounds & Haptics",
+    "d": "Customize sounds and vibrations for ringtones, alerts, and more."
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Silent Mode",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "h": "Ringtone and Alerts Volume",
+     "rows": [
+      {
+       "l": "Change with Buttons",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Ringtone",
+       "v": "Reflection"
+      },
+      {
+       "l": "Text Tone",
+       "v": "Note"
+      },
+      {
+       "l": "New Voicemail",
+       "v": "Tri-tone"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Keyboard Feedback",
+       "v": "None",
+       "go": "keyfeedback"
+      },
+      {
+       "l": "Lock Sound",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Haptics",
+       "v": "Always Play"
+      }
+     ]
+    }
+   ]
+  },
+  "keyfeedback": {
+   "title": "Keyboard Feedback",
+   "de": [
+    "sounds",
+    "Keyboard Feedback"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Sound",
+       "tog": 0
+      },
+      {
+       "l": "Haptic",
+       "tog": 0,
+       "vk_on": {
+        "sounds|Keyboard Feedback": "Haptic"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "phoneset": {
+   "title": "Phone",
+   "de": [
+    "apps",
+    "Phone"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "My Number",
+       "v": "+1 (555) 010-7731",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "h": "Calls",
+     "rows": [
+      {
+       "l": "Announce Calls",
+       "v": "Never"
+      },
+      {
+       "l": "Call Forwarding"
+      },
+      {
+       "l": "Call Waiting"
+      },
+      {
+       "l": "Show My Caller ID"
+      }
+     ]
+    },
+    {
+     "h": "Screen Unknown Callers",
+     "l": "Screen Unknown Callers",
+     "rows": [
+      {
+       "l": "Never",
+       "ck": 1,
+       "noic": 1
+      },
+      {
+       "l": "Ask Reason for Calling",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "Silence",
+       "ck": 0,
+       "noic": 1
+      }
+     ],
+     "f": "Calls from unknown numbers will be asked for more information before iPhone rings."
+    },
+    {
+     "rows": [
+      {
+       "l": "Unknown Callers",
+       "tog": 0
+      }
+     ],
+     "f": "Calls from unknown numbers are removed from your Recents list and sent to the Unknown Callers list."
+    },
+    {
+     "rows": [
+      {
+       "l": "Live Voicemail",
+       "tog": 1
+      },
+      {
+       "l": "Blocked Contacts"
+      },
+      {
+       "l": "SMS/Call Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "wifi": {
+   "title": "Wi-Fi",
+   "de": [
+    "settings",
+    "Wi-Fi"
+   ],
+   "navR": "Edit",
+   "hero": {
+    "ic": "wifi",
+    "t": "Wi-Fi",
+    "d": "Connect to Wi-Fi, view available networks, and manage settings for joining networks and nearby hotspots. <a>Learn more…</a>"
+   },
+   "html": "<div class=\"grp\"><div class=\"row noic\"><div class=\"l\">Wi-Fi</div><div style=\"position:absolute;right:41px;top:50%;width:186px;height:84px;margin-top:-42px;border-radius:42px;background:#34C759\"><i style=\"position:absolute;top:4px;left:68px;width:114px;height:76px;border-radius:38px;background:#fff;box-shadow:0 3px 8px rgba(0,0,0,.25)\"></i></div></div><div class=\"row noic\" data-l=\"Harper Home\"><span style=\"position:absolute;left:44px;top:50%;margin-top:-22px;height:44px\"><svg width=\"44\" height=\"44\" viewBox=\"0 0 20 20\"><path d=\"M3 10.5l4.5 4.5L17 4.5\" stroke=\"#0A84FF\" stroke-width=\"2.8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><div class=\"l\" style=\"left:130px;right:300px\">Harper Home</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"30\" height=\"40\" viewBox=\"0 0 15 20\"><rect x=\"1\" y=\"8.5\" width=\"13\" height=\"10.5\" rx=\"2.4\" fill=\"#fff\"/><path d=\"M4 8.5V6a3.5 3.5 0 0 1 7 0v2.5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div></div><div class=\"gap\"></div><div class=\"hd\">Other Networks</div><div class=\"grp\"><div class=\"row noic\" data-l=\"Free Airport WiFi\"><div class=\"l\" style=\"left:51px;right:300px\">Free Airport WiFi</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Airport Guest\"><div class=\"l\" style=\"left:51px;right:300px\">Airport Guest</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Airport Free Internet\"><div class=\"l\" style=\"left:51px;right:300px\">Airport Free Internet</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Grand Plaza Guest\"><div class=\"l\" style=\"left:51px;right:300px\">Grand Plaza Guest</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"GrandPlaza-Free\"><div class=\"l\" style=\"left:51px;right:300px\">GrandPlaza-Free</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Plaza Staff\"><div class=\"l\" style=\"left:51px;right:300px\">Plaza Staff</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"30\" height=\"40\" viewBox=\"0 0 15 20\"><rect x=\"1\" y=\"8.5\" width=\"13\" height=\"10.5\" rx=\"2.4\" fill=\"#fff\"/><path d=\"M4 8.5V6a3.5 3.5 0 0 1 7 0v2.5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Neighbor 5G\"><div class=\"l\" style=\"left:51px;right:300px\">Neighbor 5G</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"30\" height=\"40\" viewBox=\"0 0 15 20\"><rect x=\"1\" y=\"8.5\" width=\"13\" height=\"10.5\" rx=\"2.4\" fill=\"#fff\"/><path d=\"M4 8.5V6a3.5 3.5 0 0 1 7 0v2.5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\"><div class=\"l\">Other…</div></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Ask to Join Networks",
+       "v": "Notify",
+       "go": "askjoin"
+      }
+     ],
+     "f": "Known networks will be joined automatically. If no known networks are available, you will be notified of available networks."
+    },
+    {
+     "rows": [
+      {
+       "l": "Auto-Join Hotspot",
+       "v": "Ask to Join"
+      }
+     ],
+     "f": "Allow this device to automatically discover nearby personal hotspots when no Wi-Fi network is available."
+    }
+   ]
+  },
+  "askjoin": {
+   "title": "Ask to Join Networks",
+   "de": [
+    "wifi",
+    "Ask to Join Networks"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Off",
+       "ck": 0
+      },
+      {
+       "l": "Notify",
+       "ck": 1
+      },
+      {
+       "l": "Ask",
+       "ck": 0,
+       "vk_on": {
+        "wifi|Ask to Join Networks": "Ask"
+       }
+      }
+     ],
+     "f": "Known networks will be joined automatically. If no known networks are available, you will be asked before joining a new network."
+    }
+   ]
+  },
+  "airdrop": {
+   "title": "AirDrop",
+   "de": [
+    "general",
+    "AirDrop"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Receiving Off",
+       "ck": 0
+      },
+      {
+       "l": "Contacts Only",
+       "ck": 0
+      },
+      {
+       "l": "Everyone for 10 Minutes",
+       "ck": 1
+      }
+     ],
+     "f": "AirDrop lets you share instantly with people nearby. You can be discoverable in AirDrop to receive from everyone or only people in your contacts. <a>About AirDrop &amp; Privacy…</a>"
+    },
+    {
+     "h": "Start Sharing By",
+     "rows": [
+      {
+       "l": "Bringing Devices Together",
+       "tog": 1
+      }
+     ],
+     "f": "Easily swap numbers with NameDrop, share photos, and more by holding the top of your iPhone close to another iPhone."
+    },
+    {
+     "h": "Out of Range",
+     "rows": [
+      {
+       "l": "Use Cellular Data",
+       "tog": 1
+      }
+     ],
+     "f": "Continue sharing content over the internet when AirDrop is out of range."
+    }
+   ]
+  },
+  "sos": {
+   "title": "Emergency SOS",
+   "de": [
+    "settings",
+    "Emergency SOS"
+   ],
+   "hero": {
+    "ic": "sos",
+    "t": "Emergency SOS",
+    "d": "Quickly call emergency services, alert your emergency contacts, and share your location when you need help. <a>Learn more…</a>"
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Call with Hold and Release",
+       "tog": 0
+      }
+     ],
+     "f": "Hold the side and either volume button to start a countdown to call emergency services. When the countdown ends, release the buttons to call."
+    },
+    {
+     "rows": [
+      {
+       "l": "Call with 5 Button Presses",
+       "tog": 0
+      }
+     ],
+     "f": "Rapidly press the side button 5 times to start a countdown to call emergency services."
+    },
+    {
+     "rows": [
+      {
+       "l": "Call Quietly",
+       "tog": 0
+      }
+     ],
+     "f": "Warning alarms, flashes, and VoiceOver audio will be silenced when you start a call with Hold and Release or 5 Button Presses."
+    },
+    {
+     "h": "Emergency Contacts",
+     "l": "Emergency Contacts",
+     "rows": [
+      {
+       "l": "Set Up Emergency Contacts in Health",
+       "lh": "<span style=\"font-size:47px\">Set Up Emergency Contacts in Health</span>",
+       "blue": 1,
+       "go": "medicalid"
+      }
+     ],
+     "f": "When an emergency call ends, iPhone will alert your emergency contacts with a text message, unless you choose to cancel. iPhone will send your current location and, for a period of time after you enter SOS mode, send updates to your emergency contacts when your location changes. <a>About Emergency SOS &amp; Privacy…</a>"
+    },
+    {
+     "h": "Crash Detection",
+     "rows": [
+      {
+       "l": "Call After Severe Crash",
+       "tog": 1
+      }
+     ],
+     "f": "iPhone will automatically contact emergency services if you are in a severe car crash and do not respond to an alert after 20 seconds."
+    },
+    {
+     "h": "Emergency SOS via Satellite",
+     "l": "satellite",
+     "rows": [
+      {
+       "l": "Try Demo",
+       "blue": 1
+      }
+     ],
+     "f": "When you don’t have cellular or Wi-Fi coverage, you can text emergency services using satellite. Try a demo to see how it works, without contacting emergency services."
+    }
+   ]
+  },
+  "medicalid": {
+   "title": "Medical ID",
+   "de": [
+    "sos",
+    "Set Up Emergency Contacts in Health"
+   ],
+   "navL": "Cancel",
+   "navR": "Done",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Walt Harper",
+       "av": "WH",
+       "sub": "Age 74",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Date of Birth",
+       "v": "March 14, 1951",
+       "nochev": 1
+      },
+      {
+       "l": "Medical Conditions",
+       "sub": "High blood pressure",
+       "nochev": 1
+      },
+      {
+       "l": "Medications",
+       "sub": "Lisinopril 10 mg, once a day",
+       "nochev": 1
+      },
+      {
+       "l": "Allergies & Reactions",
+       "sub": "Penicillin",
+       "nochev": 1
+      },
+      {
+       "l": "Blood Type",
+       "v": "O+",
+       "nochev": 1
+      },
+      {
+       "l": "Organ Donor",
+       "v": "Yes",
+       "nochev": 1
+      },
+      {
+       "l": "Weight",
+       "v": "172 lb",
+       "nochev": 1
+      },
+      {
+       "l": "Height",
+       "v": "5′ 10″",
+       "nochev": 1
+      },
+      {
+       "l": "Primary Language",
+       "v": "English",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "h": "Emergency Contacts",
+     "rows": [
+      {
+       "l": "Mary Harper",
+       "lh": "<svg width=\"58\" height=\"58\" viewBox=\"0 0 24 24\" style=\"vertical-align:middle;margin-right:26px\"><circle cx=\"12\" cy=\"12\" r=\"11\" fill=\"#FF3B30\"/><path d=\"M6.5 12h11\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>Mary Harper",
+       "v": "daughter",
+       "nochev": 1
+      },
+      {
+       "l": "add emergency contact",
+       "lh": "<svg width=\"58\" height=\"58\" viewBox=\"0 0 24 24\" style=\"vertical-align:middle;margin-right:26px\"><circle cx=\"12\" cy=\"12\" r=\"11\" fill=\"#30D158\"/><path d=\"M6.5 12h11M12 6.5v11\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>add emergency contact",
+       "nochev": 1
+      }
+     ],
+     "f": "Your emergency contacts will receive a message saying you have called emergency services when you use Emergency SOS."
+    },
+    {
+     "h": "Emergency Access",
+     "rows": [
+      {
+       "l": "Show When Locked",
+       "tog": 0
+      },
+      {
+       "l": "Share During Emergency Call",
+       "tog": 1
+      }
+     ],
+     "f": "Your Medical ID can be viewed when iPhone is locked by tapping Emergency, then Medical ID."
+    }
+   ]
+  },
+  "accessibility": {
+   "title": "Accessibility",
+   "de": [
+    "settings",
+    "Accessibility"
+   ],
+   "hero": {
+    "ic": "accessibility",
+    "t": "Accessibility",
+    "d": "Personalize iPhone in ways that work best for you with features for vision, hearing, physical and motor, speech, and more. <a>Learn more…</a>"
+   },
+   "groups": [
+    {
+     "h": "Vision",
+     "rows": [
+      {
+       "l": "VoiceOver",
+       "v": "Off",
+       "ic": "voiceover"
+      },
+      {
+       "l": "Zoom",
+       "v": "Off",
+       "ic": "zoom"
+      },
+      {
+       "l": "Display & Text Size",
+       "ic": "textsize"
+      },
+      {
+       "l": "Motion",
+       "ic": "motion_a"
+      },
+      {
+       "l": "Read & Speak",
+       "ic": "readspeak"
+      },
+      {
+       "l": "Audio Descriptions",
+       "v": "Off",
+       "ic": "audiodesc"
+      }
+     ]
+    },
+    {
+     "h": "Physical and Motor",
+     "rows": [
+      {
+       "l": "Touch",
+       "ic": "touch"
+      },
+      {
+       "l": "Face ID & Attention",
+       "ic": "faceid"
+      },
+      {
+       "l": "Switch Control",
+       "v": "Off",
+       "ic": "switchctl"
+      },
+      {
+       "l": "Voice Control",
+       "v": "Off",
+       "ic": "voicectl"
+      },
+      {
+       "l": "Eye Tracking",
+       "v": "Off",
+       "ic": "L:◎:#0A84FF"
+      },
+      {
+       "l": "Side Button",
+       "ic": "sidebutton"
+      },
+      {
+       "l": "Control Nearby Devices",
+       "ic": "nearbydev"
+      },
+      {
+       "l": "Apple TV Remote",
+       "ic": "L:▮:#8E8E93"
+      },
+      {
+       "l": "Keyboards & Typing",
+       "ic": "keyboards_a"
+      }
+     ]
+    },
+    {
+     "h": "Hearing",
+     "rows": [
+      {
+       "l": "Hearing Devices",
+       "ic": "hearing"
+      },
+      {
+       "l": "Hearing Control Center",
+       "ic": "hearingcc"
+      },
+      {
+       "l": "Sound Recognition",
+       "v": "Off",
+       "ic": "soundrec"
+      },
+      {
+       "l": "Audio & Visual",
+       "ic": "audiovisual"
+      },
+      {
+       "l": "Subtitles & Captioning",
+       "ic": "subtitles"
+      },
+      {
+       "l": "Live Captions",
+       "ic": "captions"
+      },
+      {
+       "l": "Music Haptics",
+       "v": "Off",
+       "ic": "L:♫:#FF2D55"
+      }
+     ]
+    },
+    {
+     "h": "Speech",
+     "rows": [
+      {
+       "l": "Live Speech",
+       "v": "Off",
+       "ic": "L:💬:#0A84FF"
+      },
+      {
+       "l": "Vocal Shortcuts",
+       "v": "Off",
+       "ic": "L:⌁:#0A84FF"
+      },
+      {
+       "l": "Personal Voice",
+       "ic": "L:◉:#0A84FF"
+      }
+     ]
+    },
+    {
+     "h": "General",
+     "rows": [
+      {
+       "l": "Guided Access",
+       "v": "Off",
+       "ic": "guidedaccess"
+      },
+      {
+       "l": "Assistive Access",
+       "ic": "L:☺:#0A84FF"
+      },
+      {
+       "l": "Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Accessibility Shortcut",
+       "v": "Off",
+       "ic": "a11yshortcut"
+      },
+      {
+       "l": "Per-App Settings",
+       "ic": "L:⚙:#0A84FF"
+      }
+     ]
+    }
+   ]
+  },
+  "touch": {
+   "title": "Touch",
+   "de": [
+    "accessibility",
+    "Touch"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "AssistiveTouch",
+       "v": "Off",
+       "go": "assistivetouch"
+      }
+     ],
+     "f": "AssistiveTouch allows you to use your iPhone if you have difficulty touching the screen or if you require an adaptive accessory."
+    },
+    {
+     "rows": [
+      {
+       "l": "Reachability",
+       "tog": 1
+      }
+     ],
+     "f": "Swipe down on the bottom edge of the screen to bring the top into reach."
+    },
+    {
+     "rows": [
+      {
+       "l": "Haptic Touch"
+      },
+      {
+       "l": "Touch Accommodations",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Tap or Swipe to Wake",
+       "tog": 1
+      }
+     ],
+     "f": "Wake the screen when you tap on the display or swipe up from the bottom."
+    },
+    {
+     "rows": [
+      {
+       "l": "Shake to Undo",
+       "tog": 1
+      }
+     ],
+     "f": "If you tend to shake your iPhone by accident, you can disable Shake to Undo to prevent the Undo alert from appearing."
+    },
+    {
+     "rows": [
+      {
+       "l": "Vibration",
+       "tog": 1
+      }
+     ],
+     "f": "When this switch is off, all vibration on your iPhone will be disabled, including those for earthquake, tsunami, and other emergency alerts."
+    },
+    {
+     "rows": [
+      {
+       "l": "Prevent Lock to End Call",
+       "tog": 0
+      }
+     ],
+     "f": "Prevent the side button from ending the current call."
+    },
+    {
+     "rows": [
+      {
+       "l": "Call Audio Routing",
+       "v": "Automatic"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Back Tap",
+       "v": "Off",
+       "go": "backtap"
+      }
+     ],
+     "f": "Double or triple tap on the back of your iPhone to perform actions quickly."
+    }
+   ]
+  },
+  "backtap": {
+   "title": "Back Tap",
+   "de": [
+    "touch",
+    "Back Tap"
+   ],
+   "html": "<style>#s-backtap .row .v:after{font-size:51px}#views:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]) #s-backtap .row[data-l=\"Double Tap\"] .v{font-size:0}#views:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]) #s-backtap .row[data-l=\"Double Tap\"] .v:after{content:\"Magnifier\"}#views:has(.chk[data-c=\"backtaplist|Screenshot\"][style*=\"visible\"]) #s-backtap .row[data-l=\"Triple Tap\"] .v{font-size:0}#views:has(.chk[data-c=\"backtaplist|Screenshot\"][style*=\"visible\"]) #s-backtap .row[data-l=\"Triple Tap\"] .v:after{content:\"Screenshot\"}</style>",
+   "over": "<div data-l=\"Choose Action\" style=\"position:absolute;left:0;top:3200px;width:10px;height:10px\"></div>",
+   "groups": [
+    {
+     "l": "Back Tap",
+     "rows": [
+      {
+       "l": "Double Tap",
+       "v": "None",
+       "go": "backtaplist"
+      },
+      {
+       "l": "Triple Tap",
+       "v": "None"
+      }
+     ],
+     "f": "Double or triple tap on the back of your iPhone to perform actions quickly."
+    }
+   ]
+  },
+  "backtaplist": {
+   "title": "<span class=\"t1\">Double Tap</span><span class=\"t2\">Triple Tap</span>",
+   "de": [
+    "backtap",
+    "Choose Action"
+   ],
+   "html": "<style>#s-backtaplist .t2{display:none}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]):not(:has(.content[style*=\"translateY(-2746px)\"])) .t1{display:none}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]):not(:has(.content[style*=\"translateY(-2746px)\"])) .t2{display:inline}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]) .chk[data-c=\"backtaplist|None\"]{visibility:hidden!important}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]):not(:has(.content[style*=\"translateY(-2746px)\"])):not(:has(.chk[data-c=\"backtaplist|Screenshot\"][style*=\"visible\"])) .chk[data-c=\"backtaplist|None\"]{visibility:visible!important}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]):not(:has(.content[style*=\"translateY(-2746px)\"])) .chk[data-c=\"backtaplist|Magnifier\"]{visibility:hidden!important}</style>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "None",
+       "ck": 1
+      }
+     ]
+    },
+    {
+     "h": "System",
+     "rows": [
+      {
+       "l": "App Switcher",
+       "ck": 0
+      },
+      {
+       "l": "Camera",
+       "ck": 0
+      },
+      {
+       "l": "Control Center",
+       "ck": 0
+      },
+      {
+       "l": "Home",
+       "ck": 0
+      },
+      {
+       "l": "Lock Rotation",
+       "ck": 0
+      },
+      {
+       "l": "Lock Screen",
+       "ck": 0
+      },
+      {
+       "l": "Mute",
+       "ck": 0
+      },
+      {
+       "l": "Notification Center",
+       "ck": 0
+      },
+      {
+       "l": "Reachability",
+       "ck": 0
+      },
+      {
+       "l": "Screenshot",
+       "ck": 0
+      },
+      {
+       "l": "Shake",
+       "ck": 0
+      },
+      {
+       "l": "Siri",
+       "ck": 0
+      },
+      {
+       "l": "Spotlight",
+       "ck": 0
+      },
+      {
+       "l": "Volume Down",
+       "ck": 0
+      },
+      {
+       "l": "Volume Up",
+       "ck": 0
+      }
+     ]
+    },
+    {
+     "h": "Accessibility",
+     "rows": [
+      {
+       "l": "AssistiveTouch",
+       "ck": 0
+      },
+      {
+       "l": "Background Sounds",
+       "ck": 0
+      },
+      {
+       "l": "Classic Invert",
+       "ck": 0
+      },
+      {
+       "l": "Color Filters",
+       "ck": 0
+      },
+      {
+       "l": "Magnifier",
+       "ck": 0
+      },
+      {
+       "l": "Reduce White Point",
+       "ck": 0
+      },
+      {
+       "l": "Smart Invert",
+       "ck": 0
+      },
+      {
+       "l": "Speak Screen",
+       "ck": 0
+      },
+      {
+       "l": "VoiceOver",
+       "ck": 0
+      },
+      {
+       "l": "Zoom",
+       "ck": 0
+      }
+     ]
+    },
+    {
+     "h": "Scroll Gestures",
+     "rows": [
+      {
+       "l": "Scroll Down",
+       "ck": 0
+      },
+      {
+       "l": "Scroll Up",
+       "ck": 0
+      }
+     ]
+    }
+   ]
+  },
+  "home": {
+   "tipo": "home",
+   "apps": [
+    [
+     "mail",
+     "Mail"
+    ],
+    [
+     "calendar",
+     "Calendar"
+    ],
+    [
+     "photos",
+     "Photos"
+    ],
+    [
+     "camera",
+     "Camera"
+    ],
+    [
+     "clock",
+     "Clock"
+    ],
+    [
+     "weather",
+     "Weather"
+    ],
+    [
+     "notes",
+     "Notes"
+    ],
+    [
+     "maps",
+     "Maps"
+    ],
+    [
+     "settings",
+     "Settings"
+    ],
+    [
+     "appstore",
+     "App Store"
+    ],
+    [
+     "files",
+     "Files"
+    ],
+    [
+     "translate",
+     "Translate"
+    ],
+    [
+     "health",
+     "Health"
+    ],
+    [
+     "walletapp",
+     "Wallet"
+    ],
+    [
+     "findmy",
+     "Find My"
+    ],
+    [
+     "passwords",
+     "Passwords"
+    ]
+   ],
+   "dock": [
+    [
+     "phone",
+     "Phone"
+    ],
+    [
+     "safari",
+     "Safari"
+    ],
+    [
+     "messages",
+     "Messages"
+    ],
+    [
+     "music",
+     "Music"
+    ]
+   ]
+  },
+  "photoinfo": {
+   "title": "",
+   "nonav": true,
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:300px;height:1080px;overflow:hidden;background:linear-gradient(#8a6a48 0 8%,#6f5236 8% 9%,#2f5a2a 9%,#24481f 60%,#1b3a18)\"><div style=\"position:absolute;left:0px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:130px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:260px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:390px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:520px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:650px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:780px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:910px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:1040px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:180px;top:300px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(225,215,255,.9) 0 18%,transparent 22%) 0 0/46px 46px,radial-gradient(circle,rgba(150,140,240,.9) 0 20%,transparent 24%) 23px 23px/46px 46px,radial-gradient(circle at 40% 35%,#c9b8ff,#7f8cf0 45%,#5a5fc8 75%,#3b3f8f)\"></div><div style=\"position:absolute;left:560px;top:420px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(225,215,255,.9) 0 18%,transparent 22%) 0 0/46px 46px,radial-gradient(circle,rgba(150,140,240,.9) 0 20%,transparent 24%) 23px 23px/46px 46px,radial-gradient(circle at 40% 35%,#c9b8ff,#7f8cf0 45%,#5a5fc8 75%,#3b3f8f)\"></div><div style=\"position:absolute;left:60px;top:620px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(225,215,255,.9) 0 18%,transparent 22%) 0 0/46px 46px,radial-gradient(circle,rgba(150,140,240,.9) 0 20%,transparent 24%) 23px 23px/46px 46px,radial-gradient(circle at 40% 35%,#c9b8ff,#7f8cf0 45%,#5a5fc8 75%,#3b3f8f)\"></div><div style=\"position:absolute;left:700px;top:160px;width:330px;height:330px;border-radius:50%;background:radial-gradient(circle,rgba(225,215,255,.9) 0 18%,transparent 22%) 0 0/46px 46px,radial-gradient(circle,rgba(150,140,240,.9) 0 20%,transparent 24%) 23px 23px/46px 46px,radial-gradient(circle at 40% 35%,#c9b8ff,#7f8cf0 45%,#5a5fc8 75%,#3b3f8f)\"></div><div style=\"position:absolute;left:40px;top:920px;width:260px;height:150px;border-radius:50%;background:#3d7a35;transform:rotate(-20deg)\"></div><div style=\"position:absolute;left:880px;top:820px;width:260px;height:150px;border-radius:50%;background:#3d7a35;transform:rotate(30deg)\"></div><div style=\"position:absolute;left:480px;top:930px;width:260px;height:150px;border-radius:50%;background:#3d7a35;transform:rotate(10deg)\"></div><div style=\"position:absolute;left:900px;top:560px;width:260px;height:150px;border-radius:50%;background:#3d7a35;transform:rotate(-40deg)\"></div><div style=\"position:absolute;left:470px;top:560px;width:110px;height:110px;border-radius:55px;background:rgba(40,40,44,.75);display:flex;align-items:center;justify-content:center\"><svg width=\"54\" height=\"54\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M20 4C9 4 4 9 4 18c0 1 0 2 .5 2C6 14 11 10 16 9c-4 2-8 6-10 11 9 0 14-5 14-16z\" fill=\"#fff\"/></svg></div></div><div style=\"position:absolute;left:44px;top:150px;width:132px;height:132px;border-radius:66.0px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;\"><svg width=\"44\" height=\"56\" viewBox=\"0 0 11 18\"><path d=\"M9 2L2 9l7 7\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:0;right:0;top:160px;text-align:center\"><div style=\"font:600 46px Inter\">Yesterday</div><div style=\"font:400 36px Inter;color:#98989F\">4:12 PM</div></div><div style=\"position:absolute;left:48px;right:48px;top:1420px;background:#1C1C1E;border-radius:63px;padding:40px 50px\"><div style=\"font:400 48px Inter;color:#636366\">Add a Caption</div><div data-l=\"Look Up\" style=\"position:relative;margin:30px -20px 0;padding:26px 20px;border-radius:30px;display:flex;align-items:center;gap:30px\"><div style=\"width:90px;height:90px;border-radius:45px;background:#3A3A3C;display:flex;align-items:center;justify-content:center\"><svg width=\"54\" height=\"54\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M20 4C9 4 4 9 4 18c0 1 0 2 .5 2C6 14 11 10 16 9c-4 2-8 6-10 11 9 0 14-5 14-16z\" fill=\"#fff\"/></svg></div><div style=\"font:600 50px Inter\">Look Up – <span style=\"font-weight:400\">Plant</span></div><div style=\"position:absolute;right:58px;top:50%;margin-top:-18px;height:36px\"><svg width=\"22\" height=\"36\" viewBox=\"0 0 11 18\"><path d=\"M2 2l7 7-7 7\" stroke=\"#5B5B5F\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div><div style=\"height:2px;background:#38383A;margin:24px 0\"></div><div style=\"font:600 44px Inter\">Yesterday · 4:12 PM</div><div style=\"font:400 40px Inter;color:#98989F;margin-top:12px;line-height:1.4\">iPhone 17 · Main Camera — 26 mm ƒ1.6<br>24 MP · 4284 × 5712 · 3.1 MB</div></div><div style=\"position:absolute;left:60px;right:60px;top:2290px;height:150px;border-radius:75px;background:rgba(58,58,62,.85);display:flex;justify-content:space-around;align-items:center\"><div  style=\"width:130px;height:130px;border-radius:65px;display:flex;align-items:center;justify-content:center\"><svg width=\"56\" height=\"66\" viewBox=\"0 0 20 24\" style=\"\"><path d=\"M10 15V2M5 6l5-5 5 5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M6 9H3v13h14V9h-3\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\"/></svg></div><div  style=\"width:130px;height:130px;border-radius:65px;display:flex;align-items:center;justify-content:center\"><svg width=\"60\" height=\"56\" viewBox=\"0 0 24 22\" style=\"\"><path d=\"M12 21S2 14.5 2 7.5A5 5 0 0 1 12 5a5 5 0 0 1 10 2.5C22 14.5 12 21 12 21z\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg></div><div data-l=\"Info\" style=\"width:130px;height:130px;border-radius:65px;display:flex;align-items:center;justify-content:center\"><div style=\"position:relative;width:70px;height:70px;border-radius:35px;background:#fff;color:#000;font:700 46px Georgia,serif;font-style:italic;display:flex;align-items:center;justify-content:center\">i<span style=\"position:absolute;right:-6px;top:-10px;font:700 34px Inter;font-style:normal;color:#fff\">✦</span></div></div><div  style=\"width:130px;height:130px;border-radius:65px;display:flex;align-items:center;justify-content:center\"><svg width=\"54\" height=\"62\" viewBox=\"0 0 20 24\" style=\"\"><path d=\"M2 5h16M7 5V2h6v3M4 5l1 17h10l1-17\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\"/></svg></div></div>"
+  },
+  "translate": {
+   "title": "",
+   "nonav": true,
+   "app": "Translate",
+   "cstyle": "padding:0;height:2532px",
+   "html": "<div style=\"position:absolute;left:60px;top:180px;font:700 80px Inter;letter-spacing:-1px\">Conversation</div><div style=\"position:absolute;left:60px;right:60px;top:330px;display:flex;gap:30px\"><div style=\"flex:1;height:130px;border-radius:65px;background:rgba(120,120,128,.32);font:600 44px Inter;line-height:130px;text-align:center\">English (US)</div><div style=\"flex:1;height:130px;border-radius:65px;background:rgba(120,120,128,.32);font:600 44px Inter;line-height:130px;text-align:center\">Spanish (Spain)</div></div><div style=\"position:absolute;left:60px;top:560px;max-width:860px;background:#2C2C2E;border-radius:56px;padding:40px 50px\"><div style=\"font:600 54px Inter;line-height:1.25\">Where is the nearest pharmacy?</div><div style=\"font:400 46px Inter;line-height:1.3;color:#98989F;margin-top:14px\">¿Dónde está la farmacia más cercana?</div></div><div style=\"position:absolute;right:60px;top:900px;max-width:860px;background:#0A84FF;border-radius:56px;padding:40px 50px\"><div style=\"font:600 54px Inter;line-height:1.25\">Está a dos calles, a la derecha.</div><div style=\"font:400 46px Inter;line-height:1.3;color:#DCEBFF;margin-top:14px\">It’s two blocks away, on the right.</div></div><div style=\"position:absolute;left:50%;top:1900px;width:240px;height:240px;margin-left:-120px;border-radius:120px;background:#0A84FF;display:flex;align-items:center;justify-content:center\"><svg width=\"70\" height=\"100\" viewBox=\"0 0 14 20\" style=\"\"><rect x=\"4\" y=\"1\" width=\"6\" height=\"11\" rx=\"3\" fill=\"#fff\"/><path d=\"M1.5 9a5.5 5.5 0 0 0 11 0M7 14.5V19\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/></svg></div><div style=\"position:absolute;left:40px;right:40px;top:2280px;height:170px;border-radius:85px;background:rgba(58,58,62,.9);display:flex;justify-content:space-around;align-items:center\"><div data-l=\"Translation\" style=\"display:flex;flex-direction:column;align-items:center;gap:6px;min-width:220px;padding:14px 0;border-radius:70px;color:#fff\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M3 5h10M8 3v2M5 5c1 4 4 7 7 8M11 5c-1 4-4 7-7 8M13 21l4-10 4 10M14.5 18h5\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></svg><div style=\"font:600 32px Inter\">Translation</div></div><div data-l=\"Camera\" style=\"display:flex;flex-direction:column;align-items:center;gap:6px;min-width:220px;padding:14px 0;border-radius:70px;color:#fff\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M3 8h4l2-3h6l2 3h4v12H3z\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\"/><circle cx=\"12\" cy=\"13\" r=\"4\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/></svg><div style=\"font:600 32px Inter\">Camera</div></div><div data-l=\"Conversation\" style=\"display:flex;flex-direction:column;align-items:center;gap:6px;min-width:220px;padding:14px 0;border-radius:70px;background:rgba(255,255,255,.12);color:#0A84FF\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M3 4h12v9H8l-4 3v-3H3zM17 8h4v9h-1v3l-4-3h-5v-2\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\"/></svg><div style=\"font:600 32px Inter\">Conversation</div></div><div data-l=\"Favorites\" style=\"display:flex;flex-direction:column;align-items:center;gap:6px;min-width:220px;padding:14px 0;border-radius:70px;color:#fff\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\"/></svg><div style=\"font:600 32px Inter\">Favorites</div></div></div>"
+  },
+  "transcam": {
+   "title": "",
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0;height:2150px;background:radial-gradient(90% 70% at 50% 45%,#5a4a35,#2a2118)\"></div><div style=\"position:absolute;left:150px;top:520px;width:870px;height:1280px;background:#efe6d2;border-radius:16px;transform:rotate(-2deg);box-shadow:0 30px 70px rgba(0,0,0,.6);padding:70px 60px\"><div style=\"font:800 64px Georgia,serif;color:#5b1d1d;text-align:center\">MENÚ</div><div style=\"margin-top:56px;background:rgba(255,255,255,.92);border-radius:14px;padding:14px 20px;font:600 50px Inter;color:#111;box-shadow:0 2px 10px rgba(0,0,0,.25)\">Soup of the day</div><div style=\"margin-top:56px;background:rgba(255,255,255,.92);border-radius:14px;padding:14px 20px;font:600 50px Inter;color:#111;box-shadow:0 2px 10px rgba(0,0,0,.25)\">Green salad</div><div style=\"margin-top:56px;background:rgba(255,255,255,.92);border-radius:14px;padding:14px 20px;font:600 50px Inter;color:#111;box-shadow:0 2px 10px rgba(0,0,0,.25)\">Roast chicken with potatoes</div><div style=\"margin-top:56px;background:rgba(255,255,255,.92);border-radius:14px;padding:14px 20px;font:600 50px Inter;color:#111;box-shadow:0 2px 10px rgba(0,0,0,.25)\">Grilled fish</div><div style=\"margin-top:56px;background:rgba(255,255,255,.92);border-radius:14px;padding:14px 20px;font:600 50px Inter;color:#111;box-shadow:0 2px 10px rgba(0,0,0,.25)\">Rice pudding</div><div style=\"margin-top:56px;background:rgba(255,255,255,.92);border-radius:14px;padding:14px 20px;font:600 50px Inter;color:#111;box-shadow:0 2px 10px rgba(0,0,0,.25)\">Homemade flan</div></div><div style=\"position:absolute;left:50%;top:330px;margin-left:-330px;width:660px;height:110px;border-radius:55px;background:rgba(40,40,44,.85);font:600 44px Inter;line-height:110px;text-align:center\">Spanish  →  English</div><div style=\"position:absolute;left:50%;top:1930px;width:190px;height:190px;margin-left:-95px;border-radius:95px;border:8px solid #fff;display:flex;align-items:center;justify-content:center\"><div style=\"width:150px;height:150px;border-radius:75px;background:#fff\"></div></div><div style=\"position:absolute;left:40px;right:40px;top:2280px;height:170px;border-radius:85px;background:rgba(58,58,62,.9);display:flex;justify-content:space-around;align-items:center\"><div data-l=\"Translation\" style=\"display:flex;flex-direction:column;align-items:center;gap:6px;min-width:220px;padding:14px 0;border-radius:70px;color:#fff\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M3 5h10M8 3v2M5 5c1 4 4 7 7 8M11 5c-1 4-4 7-7 8M13 21l4-10 4 10M14.5 18h5\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></svg><div style=\"font:600 32px Inter\">Translation</div></div><div data-l=\"Camera\" style=\"display:flex;flex-direction:column;align-items:center;gap:6px;min-width:220px;padding:14px 0;border-radius:70px;background:rgba(255,255,255,.12);color:#0A84FF\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M3 8h4l2-3h6l2 3h4v12H3z\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\"/><circle cx=\"12\" cy=\"13\" r=\"4\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/></svg><div style=\"font:600 32px Inter\">Camera</div></div><div data-l=\"Conversation\" style=\"display:flex;flex-direction:column;align-items:center;gap:6px;min-width:220px;padding:14px 0;border-radius:70px;color:#fff\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M3 4h12v9H8l-4 3v-3H3zM17 8h4v9h-1v3l-4-3h-5v-2\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\"/></svg><div style=\"font:600 32px Inter\">Conversation</div></div><div data-l=\"Favorites\" style=\"display:flex;flex-direction:column;align-items:center;gap:6px;min-width:220px;padding:14px 0;border-radius:70px;color:#fff\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\"/></svg><div style=\"font:600 32px Inter\">Favorites</div></div></div>",
+   "over": "<div data-l=\"Detect Text\" style=\"position:absolute;left:0;top:3200px;width:10px;height:10px\"></div>"
+  },
+  "photo": {
+   "title": "",
+   "nonav": true,
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:300px;height:1950px;background:linear-gradient(#6b5440,#4a3828)\"></div><div style=\"position:absolute;left:90px;top:520px;width:990px;height:1260px;background:#fbf6e6;border-radius:12px;transform:rotate(1.5deg);box-shadow:0 30px 70px rgba(0,0,0,.6);background-image:repeating-linear-gradient(#fbf6e6 0 118px,#c9d7ee 118px 121px);padding:40px 70px\"><div class=\"rt\" style=\"font-family:'Segoe Print','Bradley Hand','Comic Sans MS',cursive;color:#23324f;font-size:76px;font-weight:700;line-height:121px;display:inline-block\">Mom’s Pound Cake</div><div class=\"rt\" style=\"font-family:'Segoe Print','Bradley Hand','Comic Sans MS',cursive;color:#23324f;font-size:58px;line-height:121px;display:block;width:max-content\">1 cup butter, soft</div><div class=\"rt\" style=\"font-family:'Segoe Print','Bradley Hand','Comic Sans MS',cursive;color:#23324f;font-size:58px;line-height:121px;display:block;width:max-content\">2 cups sugar</div><div class=\"rt\" style=\"font-family:'Segoe Print','Bradley Hand','Comic Sans MS',cursive;color:#23324f;font-size:58px;line-height:121px;display:block;width:max-content\">5 eggs</div><div class=\"rt\" style=\"font-family:'Segoe Print','Bradley Hand','Comic Sans MS',cursive;color:#23324f;font-size:58px;line-height:121px;display:block;width:max-content\">3 cups flour</div><div class=\"rt\" style=\"font-family:'Segoe Print','Bradley Hand','Comic Sans MS',cursive;color:#23324f;font-size:58px;line-height:121px;display:block;width:max-content\">1 cup milk</div><div class=\"rt\" style=\"font-family:'Segoe Print','Bradley Hand','Comic Sans MS',cursive;color:#23324f;font-size:58px;line-height:121px;display:block;width:max-content\">1 tsp vanilla</div><div class=\"rt\" style=\"font-family:'Segoe Print','Bradley Hand','Comic Sans MS',cursive;color:#23324f;font-size:58px;line-height:121px;display:block;width:max-content\">Bake 325° for 75 min</div><div style=\"font-family:'Segoe Print','Bradley Hand','Comic Sans MS',cursive;color:#23324f;font-size:54px;line-height:121px\">Call June <span class=\"rt ph\">555-0142</span></div></div><div style=\"position:absolute;left:44px;top:150px;width:132px;height:132px;border-radius:66.0px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;\"><svg width=\"44\" height=\"56\" viewBox=\"0 0 11 18\"><path d=\"M9 2L2 9l7 7\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:60px;right:60px;top:2290px;height:150px;border-radius:75px;background:rgba(58,58,62,.85);display:flex;justify-content:space-around;align-items:center\"><div  style=\"width:130px;height:130px;border-radius:65px;display:flex;align-items:center;justify-content:center\"><svg width=\"56\" height=\"66\" viewBox=\"0 0 20 24\" style=\"\"><path d=\"M10 15V2M5 6l5-5 5 5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M6 9H3v13h14V9h-3\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\"/></svg></div><div  style=\"width:130px;height:130px;border-radius:65px;display:flex;align-items:center;justify-content:center\"><svg width=\"60\" height=\"56\" viewBox=\"0 0 24 22\" style=\"\"><path d=\"M12 21S2 14.5 2 7.5A5 5 0 0 1 12 5a5 5 0 0 1 10 2.5C22 14.5 12 21 12 21z\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg></div><div  style=\"width:130px;height:130px;border-radius:65px;display:flex;align-items:center;justify-content:center\"><div style=\"position:relative;width:70px;height:70px;border-radius:35px;background:#fff;color:#000;font:700 46px Georgia,serif;font-style:italic;display:flex;align-items:center;justify-content:center\">i<span style=\"position:absolute;right:-6px;top:-10px;font:700 34px Inter;font-style:normal;color:#fff\">✦</span></div></div><div  style=\"width:130px;height:130px;border-radius:65px;display:flex;align-items:center;justify-content:center\"><svg width=\"54\" height=\"62\" viewBox=\"0 0 20 24\" style=\"\"><path d=\"M2 5h16M7 5V2h6v3M4 5l1 17h10l1-17\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\"/></svg></div></div><div style=\"position:absolute;left:0;right:0;top:160px;text-align:center\"><div style=\"font:600 46px Inter\">Today</div><div style=\"font:400 36px Inter;color:#98989F\">10:05 AM</div></div><div data-l=\"Detect Text\" class=\"lt\" style=\"position:absolute;right:60px;top:2110px;width:130px;height:130px;border-radius:65px;background:rgba(40,40,44,.8);color:#fff;display:flex;align-items:center;justify-content:center\"><svg width=\"64\" height=\"64\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M8 9h8M8 12h8M8 15h5\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg></div><div class=\"ltm\" style=\"position:absolute;left:150px;top:420px;height:120px;border-radius:30px;background:rgba(44,44,46,.97);display:flex;white-space:nowrap;box-shadow:0 10px 40px rgba(0,0,0,.6);font:500 40px Inter;line-height:120px\"><div data-l=\"Copy\" style=\"padding:0 28px;\">Copy</div><div  style=\"padding:0 28px;border-left:2px solid #48484A\">Select All</div><div  style=\"padding:0 28px;border-left:2px solid #48484A\">Look Up</div><div  style=\"padding:0 28px;border-left:2px solid #48484A\">Translate</div><div  style=\"padding:0 28px;border-left:2px solid #48484A\">Share</div></div><div class=\"ltm\" data-l=\"Phone Number\" style=\"position:absolute;left:60px;top:2110px;height:130px;border-radius:65px;background:rgba(40,40,44,.85);display:flex;align-items:center;gap:20px;padding:0 50px 0 40px;font:600 48px Inter\"><svg width=\"52\" height=\"52\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z\" fill=\"#30D158\"/></svg>555-0142</div><style>#s-photo .ltm{visibility:hidden}#views:has([data-vk=\"v22text\"]:not(:empty)) #s-photo .ltm{visibility:visible}#views:has([data-vk=\"v22text\"]:not(:empty)) #s-photo .rt{background:rgba(255,214,10,.35);border-radius:8px}#views:has([data-vk=\"v22text\"]:not(:empty)) #s-photo .rt.ph{background:rgba(48,209,88,.35)}#views:has([data-vk=\"v22text\"]:not(:empty)) #s-photo .lt{background:#fff!important;color:#000!important}</style>",
+   "tapa": {
+    "Detect Text": {
+     "vk": {
+      "v22text": "1"
+     }
+    }
+   }
+  },
+  "notes": {
+   "title": "",
+   "nonav": true,
+   "app": "Notes",
+   "cstyle": "padding:0;height:2532px",
+   "html": "<div style=\"position:absolute;left:44px;top:150px;width:132px;height:132px;border-radius:66.0px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;\"><svg width=\"44\" height=\"56\" viewBox=\"0 0 11 18\"><path d=\"M9 2L2 9l7 7\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:760px;top:150px;width:132px;height:132px;border-radius:66.0px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;\"><svg width=\"46\" height=\"56\" viewBox=\"0 0 20 24\" style=\"\"><path d=\"M10 15V2M5 6l5-5 5 5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M6 9H3v13h14V9h-3\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:900px;top:150px;width:132px;height:132px;border-radius:66.0px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;\"><svg width=\"60\" height=\"14\" viewBox=\"0 0 60 14\"><circle cx=\"7\" cy=\"7\" r=\"6\" fill=\"#fff\"/><circle cx=\"30\" cy=\"7\" r=\"6\" fill=\"#fff\"/><circle cx=\"53\" cy=\"7\" r=\"6\" fill=\"#fff\"/></svg></div><div style=\"position:absolute;left:1040px;top:150px;width:110px;height:132px\"></div><div style=\"position:absolute;left:0;right:0;top:340px;text-align:center;font:400 38px Inter;color:#8E8E93\">December 2, 2026 at 9:41 AM</div><div style=\"position:absolute;left:70px;top:420px;width:5px;height:70px;background:#FFD60A\"></div><div style=\"position:absolute;left:0;right:0;top:1580px;height:130px;display:flex;justify-content:space-around;align-items:center;padding:0 30px\"><div style=\"font:600 50px Inter\">Aa</div><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\" style=\"\"><circle cx=\"5\" cy=\"6\" r=\"2.5\" stroke=\"#fff\" stroke-width=\"1.8\" fill=\"none\"/><circle cx=\"5\" cy=\"13\" r=\"2.5\" stroke=\"#fff\" stroke-width=\"1.8\" fill=\"none\"/><path d=\"M10 6h11M10 13h11M10 20h11\" stroke=\"#fff\" stroke-width=\"1.8\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\" style=\"\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\" stroke=\"#fff\" stroke-width=\"1.8\" fill=\"none\"/><path d=\"M3 10h18M3 15h18M9 4v16M15 4v16\" stroke=\"#fff\" stroke-width=\"1.6\"/></svg><div data-l=\"Attachments\" style=\"width:110px;height:110px;border-radius:55px;display:flex;align-items:center;justify-content:center\" class=\"clipb\"><svg width=\"60\" height=\"66\" viewBox=\"0 0 22 24\" style=\"\"><path d=\"M19 11l-8 8a5 5 0 0 1-7-7l9-9a3.3 3.3 0 0 1 5 5l-9 9a1.6 1.6 0 0 1-2.3-2.3L14 7\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M4 20l1-5L16 4l4 4L9 19z\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\"/></svg><svg width=\"50\" height=\"50\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M5 5l14 14M19 5L5 19\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg></div><div style=\"position:absolute;left:0;right:0;top:1710px;height:822px;background:#1E1E20\"><div style=\"position:absolute;left:22.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">q</div><div style=\"position:absolute;left:136.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">w</div><div style=\"position:absolute;left:250.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">e</div><div style=\"position:absolute;left:364.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">r</div><div style=\"position:absolute;left:478.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">t</div><div style=\"position:absolute;left:592.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">y</div><div style=\"position:absolute;left:706.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">u</div><div style=\"position:absolute;left:820.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">i</div><div style=\"position:absolute;left:934.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">o</div><div style=\"position:absolute;left:1048.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">p</div><div style=\"position:absolute;left:79.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">a</div><div style=\"position:absolute;left:193.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">s</div><div style=\"position:absolute;left:307.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">d</div><div style=\"position:absolute;left:421.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">f</div><div style=\"position:absolute;left:535.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">g</div><div style=\"position:absolute;left:649.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">h</div><div style=\"position:absolute;left:763.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">j</div><div style=\"position:absolute;left:877.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">k</div><div style=\"position:absolute;left:991.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">l</div><div style=\"position:absolute;left:193.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">z</div><div style=\"position:absolute;left:307.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">x</div><div style=\"position:absolute;left:421.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">c</div><div style=\"position:absolute;left:535.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">v</div><div style=\"position:absolute;left:649.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">b</div><div style=\"position:absolute;left:763.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">n</div><div style=\"position:absolute;left:877.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">m</div><div style=\"position:absolute;left:12px;top:340px;width:135px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 54px Inter;line-height:126px;text-align:center\">⇧</div><div style=\"position:absolute;left:1023px;top:340px;width:135px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 54px Inter;line-height:126px;text-align:center\">⌫</div><div style=\"position:absolute;left:12px;top:498px;width:250px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 50px Inter;line-height:126px;text-align:center\">123</div><div style=\"position:absolute;left:280px;top:498px;width:610px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 50px Inter;line-height:126px;text-align:center\">space</div><div style=\"position:absolute;left:908px;top:498px;width:250px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 50px Inter;line-height:126px;text-align:center\">return</div><svg style=\"position:absolute;left:80px;top:674px\" width=\"70\" height=\"70\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/></svg><svg style=\"position:absolute;right:80px;top:670px\" width=\"56\" height=\"80\" viewBox=\"0 0 14 20\"><rect x=\"4\" y=\"1\" width=\"6\" height=\"11\" rx=\"3\" fill=\"#fff\"/><path d=\"M1.5 9a5.5 5.5 0 0 0 11 0M7 14.5V19\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/></svg></div><div class=\"attm\" style=\"position:absolute;left:300px;top:690px;width:780px;background:rgba(44,44,46,.97);border-radius:50px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)\"><div  style=\"height:140px;display:flex;justify-content:space-between;align-items:center;padding:0 50px;font:400 48px Inter;\">Choose Photo or Video<svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><circle cx=\"9\" cy=\"10\" r=\"2\"/><path d=\"M3 17l6-5 5 4 3-2 4 3\"/></svg></div><div  style=\"height:140px;display:flex;justify-content:space-between;align-items:center;padding:0 50px;font:400 48px Inter;border-top:2px solid #48484A\">Take Photo or Video<svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 8h4l2-3h6l2 3h4v12H3z\"/><circle cx=\"12\" cy=\"13\" r=\"4\"/></svg></div><div data-l=\"Scan Documents\" style=\"height:140px;display:flex;justify-content:space-between;align-items:center;padding:0 50px;font:400 48px Inter;border-top:2px solid #48484A\">Scan Documents<svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5\"/><rect x=\"8\" y=\"7\" width=\"8\" height=\"10\" rx=\"1\"/></svg></div><div  style=\"height:140px;display:flex;justify-content:space-between;align-items:center;padding:0 50px;font:400 48px Inter;border-top:2px solid #48484A\">Scan Text<svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5M8 9h8M8 12h8M8 15h5\"/></svg></div><div  style=\"height:140px;display:flex;justify-content:space-between;align-items:center;padding:0 50px;font:400 48px Inter;border-top:2px solid #48484A\">Attach File<svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 2h8l5 5v15H6z M14 2v5h5\"/></svg></div><div  style=\"height:140px;display:flex;justify-content:space-between;align-items:center;padding:0 50px;font:400 48px Inter;border-top:2px solid #48484A\">Record Audio<svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 12h1M7 8v8M10 5v14M13 9v6M16 7v10M19 11v2\"/></svg></div></div><style>#s-notes .attm{visibility:hidden}#views:has([data-vk=\"v22att\"]:not(:empty)) #s-notes .attm{visibility:visible}#views:has([data-vk=\"v22att\"]:not(:empty)) #s-notes .clipb{background:rgba(255,255,255,.18)}</style>",
+   "tapa": {
+    "Attachments": {
+     "vk": {
+      "v22att": "1"
+     }
+    }
+   }
+  },
+  "scanner": {
+   "title": "",
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:300px;height:1700px;background:radial-gradient(90% 70% at 50% 50%,#3a2a1e,#140d08)\"></div><div style=\"position:absolute;left:230px;top:560px;width:720px;height:1020px;background:#f4f4f2;transform:perspective(1600px) rotateX(14deg) rotate(-4deg);box-shadow:0 20px 50px rgba(0,0,0,.6);padding:70px 60px\"><div style=\"font:700 42px Inter;color:#222\">MEDICAL AUTHORIZATION</div><div style=\"height:12px;background:#c8c8c8;margin-top:50px;width:100%\"></div><div style=\"height:12px;background:#c8c8c8;margin-top:38px;width:92%\"></div><div style=\"height:12px;background:#c8c8c8;margin-top:38px;width:96%\"></div><div style=\"height:12px;background:#c8c8c8;margin-top:38px;width:70%\"></div><div style=\"height:12px;background:#c8c8c8;margin-top:38px;width:88%\"></div><div style=\"height:12px;background:#c8c8c8;margin-top:38px;width:94%\"></div><div style=\"height:12px;background:#c8c8c8;margin-top:38px;width:60%\"></div><div style=\"height:12px;background:#c8c8c8;margin-top:38px;width:100%\"></div><div style=\"height:12px;background:#c8c8c8;margin-top:38px;width:92%\"></div><div style=\"height:12px;background:#c8c8c8;margin-top:38px;width:96%\"></div><div style=\"height:12px;background:#c8c8c8;margin-top:38px;width:70%\"></div><div style=\"position:absolute;left:60px;right:300px;bottom:110px;height:4px;background:#333\"></div><div style=\"position:absolute;left:60px;bottom:60px;font:500 30px Inter;color:#555\">Signature</div></div><div style=\"position:absolute;left:205px;top:540px;width:770px;height:1070px;border:8px solid #FFD60A;background:rgba(255,214,10,.18);transform:perspective(1600px) rotateX(14deg) rotate(-4deg);border-radius:10px\"></div><div style=\"position:absolute;left:44px;top:170px;font:500 48px Inter\">Cancel</div><div style=\"position:absolute;left:470px;top:160px;width:100px;height:100px;border-radius:50px;background:rgba(120,120,128,.35);display:flex;align-items:center;justify-content:center\"><svg width=\"40\" height=\"60\" viewBox=\"0 0 14 22\" style=\"\"><path d=\"M8 1L2 12h5l-2 9 7-12H7z\" fill=\"#fff\"/></svg></div><div style=\"position:absolute;left:600px;top:160px;width:100px;height:100px;border-radius:50px;background:rgba(120,120,128,.35);display:flex;align-items:center;justify-content:center\"><svg width=\"54\" height=\"54\" viewBox=\"0 0 24 24\" style=\"\"><circle cx=\"9\" cy=\"10\" r=\"6\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"15\" cy=\"10\" r=\"6\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"12\" cy=\"15\" r=\"6\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg></div><div data-l=\"Auto\" style=\"position:absolute;right:44px;top:160px;height:100px;padding:0 40px;border-radius:50px;background:rgba(120,120,128,.35);font:600 46px Inter;line-height:100px\">Auto</div><div style=\"position:absolute;left:0;right:0;top:2010px;bottom:0;background:#000\"></div><div style=\"position:absolute;left:60px;top:2060px;width:150px;height:200px;background:#f4f4f2;border-radius:10px;border:4px solid #fff\"></div><div style=\"position:absolute;left:50%;top:2060px;width:200px;height:200px;margin-left:-100px;border-radius:100px;border:8px solid #fff;display:flex;align-items:center;justify-content:center\"><div style=\"width:160px;height:160px;border-radius:80px;background:#fff\"></div></div><div style=\"position:absolute;right:60px;top:2110px;font:600 48px Inter\">Done (1)</div><div style=\"position:absolute;left:0;right:0;top:1870px;display:flex;justify-content:center;gap:60px\"><div data-l=\"Retake\" style=\"height:110px;padding:0 50px;border-radius:55px;background:rgba(120,120,128,.4);font:600 46px Inter;line-height:110px\">Retake</div><div style=\"height:110px;padding:0 50px;border-radius:55px;background:rgba(120,120,128,.4);font:600 46px Inter;line-height:110px\">Keep Scan</div></div>"
+  },
+  "notescan": {
+   "title": "",
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px",
+   "html": "<div class=\"nv\" style=\"position:absolute;inset:0\"><div style=\"position:absolute;left:44px;top:150px;width:132px;height:132px;border-radius:66.0px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;\"><svg width=\"44\" height=\"56\" viewBox=\"0 0 11 18\"><path d=\"M9 2L2 9l7 7\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div data-l=\"Share\" style=\"position:absolute;left:760px;top:150px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);display:flex;align-items:center;justify-content:center\"><svg width=\"56\" height=\"66\" viewBox=\"0 0 20 24\" style=\"\"><path d=\"M10 15V2M5 6l5-5 5 5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M6 9H3v13h14V9h-3\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:910px;top:150px;width:132px;height:132px;border-radius:66.0px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;\"><svg width=\"60\" height=\"14\" viewBox=\"0 0 60 14\"><circle cx=\"7\" cy=\"7\" r=\"6\" fill=\"#fff\"/><circle cx=\"30\" cy=\"7\" r=\"6\" fill=\"#fff\"/><circle cx=\"53\" cy=\"7\" r=\"6\" fill=\"#fff\"/></svg></div><div style=\"position:absolute;left:0;right:0;top:340px;text-align:center;font:400 38px Inter;color:#8E8E93\">December 2, 2026 at 9:43 AM</div><div style=\"position:absolute;left:70px;top:430px;font:700 70px Inter\">Scanned Document</div><div style=\"position:absolute;left:70px;top:560px\"><div style=\"position:relative;width:620px;height:799.8000000000001px;background:#f7f7f5;border-radius:10px;padding:49.6px 43.400000000000006px;box-shadow:0 10px 30px rgba(0,0,0,.5)\"><div style=\"font:700 27.9px Inter;color:#222\">MEDICAL AUTHORIZATION</div><div style=\"height:8.06px;background:#cfcfcf;margin-top:27.9px;width:100%\"></div><div style=\"height:8.06px;background:#cfcfcf;margin-top:27.9px;width:92%\"></div><div style=\"height:8.06px;background:#cfcfcf;margin-top:27.9px;width:96%\"></div><div style=\"height:8.06px;background:#cfcfcf;margin-top:27.9px;width:70%\"></div><div style=\"height:8.06px;background:#cfcfcf;margin-top:27.9px;width:88%\"></div><div style=\"height:8.06px;background:#cfcfcf;margin-top:27.9px;width:94%\"></div><div style=\"height:8.06px;background:#cfcfcf;margin-top:27.9px;width:60%\"></div><div style=\"height:8.06px;background:#cfcfcf;margin-top:27.9px;width:100%\"></div><div style=\"height:8.06px;background:#cfcfcf;margin-top:27.9px;width:92%\"></div><div style=\"height:8.06px;background:#cfcfcf;margin-top:27.9px;width:96%\"></div><div style=\"position:absolute;left:43.400000000000006px;right:217.0px;bottom:86.80000000000001px;height:3px;background:#333\"></div><div style=\"position:absolute;left:43.400000000000006px;bottom:49.6px;font:500 18.599999999999998px Inter;color:#666\">Signature</div></div></div><div style=\"position:absolute;left:70px;top:1390px;font:500 40px Inter;color:#98989F\">PDF · 1 page</div></div><div class=\"mk\" style=\"position:absolute;inset:0;background:#000\"><div style=\"position:absolute;left:0;right:0;top:180px;text-align:center;font:600 48px Inter\">Scanned Document</div><div data-l=\"Done\" style=\"position:absolute;right:44px;top:150px;height:132px;padding:0 50px;border-radius:66px;background:#0A84FF;font:600 50px Inter;line-height:132px\">Done</div><div style=\"position:absolute;left:135px;top:360px\"><div style=\"position:relative;width:900px;height:1161.0px;background:#f7f7f5;border-radius:10px;padding:72.0px 63.00000000000001px;box-shadow:0 10px 30px rgba(0,0,0,.5)\"><div style=\"font:700 40.5px Inter;color:#222\">MEDICAL AUTHORIZATION</div><div style=\"height:11.7px;background:#cfcfcf;margin-top:40.5px;width:100%\"></div><div style=\"height:11.7px;background:#cfcfcf;margin-top:40.5px;width:92%\"></div><div style=\"height:11.7px;background:#cfcfcf;margin-top:40.5px;width:96%\"></div><div style=\"height:11.7px;background:#cfcfcf;margin-top:40.5px;width:70%\"></div><div style=\"height:11.7px;background:#cfcfcf;margin-top:40.5px;width:88%\"></div><div style=\"height:11.7px;background:#cfcfcf;margin-top:40.5px;width:94%\"></div><div style=\"height:11.7px;background:#cfcfcf;margin-top:40.5px;width:60%\"></div><div style=\"height:11.7px;background:#cfcfcf;margin-top:40.5px;width:100%\"></div><div style=\"height:11.7px;background:#cfcfcf;margin-top:40.5px;width:92%\"></div><div style=\"height:11.7px;background:#cfcfcf;margin-top:40.5px;width:96%\"></div><div style=\"position:absolute;left:63.00000000000001px;right:315.0px;bottom:126.00000000000001px;height:3px;background:#333\"></div><div style=\"position:absolute;left:90.0px;bottom:135.0px;font:400 76.5px 'Segoe Script','Brush Script MT',cursive;color:#1a3fa8;transform:rotate(-4deg)\">Walt Harper</div><div style=\"position:absolute;left:63.00000000000001px;bottom:72.0px;font:500 27.0px Inter;color:#666\">Signature</div></div></div><div style=\"position:absolute;left:40px;right:40px;top:2090px;height:300px;border-radius:70px;background:rgba(44,44,46,.97);display:flex;align-items:flex-end;justify-content:center;gap:50px;padding-bottom:60px\"><div style=\"width:46px;height:170px;border-radius:10px 10px 4px 4px;background:#fff\"></div><div style=\"width:46px;height:150px;border-radius:10px 10px 4px 4px;background:#fff\"></div><div style=\"width:46px;height:160px;border-radius:10px 10px 4px 4px;background:#fff\"></div><div style=\"width:46px;height:140px;border-radius:10px 10px 4px 4px;background:#f5c542\"></div><div style=\"width:46px;height:130px;border-radius:10px 10px 4px 4px;background:#ddd\"></div><div style=\"width:100px;height:100px;border-radius:50px;background:#0A84FF;font:300 80px Inter;line-height:92px;text-align:center;margin-left:40px\">+</div></div><div style=\"position:absolute;right:60px;top:1600px;width:620px;background:rgba(58,58,62,.97);border-radius:46px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)\"><div  style=\"height:130px;padding:0 46px;font:400 46px Inter;line-height:130px;\">Add Text</div><div data-l=\"Add Signature\" style=\"height:130px;padding:0 46px;font:400 46px Inter;line-height:130px;border-top:2px solid #48484A\">Add Signature</div><div  style=\"height:130px;padding:0 46px;font:400 46px Inter;line-height:130px;border-top:2px solid #48484A\">Add Shapes</div><div  style=\"height:130px;padding:0 46px;font:400 46px Inter;line-height:130px;border-top:2px solid #48484A\">Add Description</div></div></div><style>#s-notescan .mk{visibility:hidden}#views:has([data-vk=\"v22mk\"]:not(:empty)) #s-notescan .mk{visibility:visible}#views:has([data-vk=\"v22mk\"]:not(:empty)) #s-notescan .nv{visibility:hidden}</style>",
+   "tapa": {
+    "Share": {
+     "menu": [
+      "Copy",
+      "Mail",
+      "Messages",
+      "Print",
+      "Save to Files"
+     ],
+     "x": 360,
+     "y": 330,
+     "vk": {
+      "v22mk": "1"
+     }
+    }
+   }
+  },
+  "files": {
+   "title": "",
+   "nonav": true,
+   "app": "Files",
+   "cstyle": "padding:0;height:2532px",
+   "html": "<div style=\"position:absolute;left:44px;top:150px;width:132px;height:132px;border-radius:66.0px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;\"><svg width=\"44\" height=\"56\" viewBox=\"0 0 11 18\"><path d=\"M9 2L2 9l7 7\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div data-l=\"More\" style=\"position:absolute;right:44px;top:150px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);display:flex;align-items:center;justify-content:center\" class=\"moreb\"><svg width=\"60\" height=\"14\" viewBox=\"0 0 60 14\"><circle cx=\"7\" cy=\"7\" r=\"6\" fill=\"#fff\"/><circle cx=\"30\" cy=\"7\" r=\"6\" fill=\"#fff\"/><circle cx=\"53\" cy=\"7\" r=\"6\" fill=\"#fff\"/></svg></div><div style=\"position:absolute;left:60px;top:330px;font:700 92px Inter;letter-spacing:-1.5px\">On My iPhone</div><div  style=\"position:absolute;left:48px;right:48px;top:470px;height:120px;border-radius:60px;background:rgba(120,120,128,.24);display:flex;align-items:center;padding:0 40px;font:400 50px Inter;color:#8E8E93\"><svg width=\"50\" height=\"50\" viewBox=\"0 0 20 20\" style=\"margin-right:24px\"><circle cx=\"8.5\" cy=\"8.5\" r=\"6.5\" stroke=\"#8E8E93\" stroke-width=\"2.2\" fill=\"none\"/><path d=\"M13.5 13.5L18 18\" stroke=\"#8E8E93\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>Search</div><div style=\"position:absolute;left:60px;top:680px;width:300px;text-align:center\"><div style=\"height:220px;display:flex;align-items:flex-end;justify-content:center\"><svg width=\"220\" height=\"176.0\" viewBox=\"0 0 50 40\" style=\"\"><path d=\"M2 6a3 3 0 0 1 3-3h13l4 4h23a3 3 0 0 1 3 3v27a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z\" fill=\"#1E8CF5\"/><path d=\"M2 12h46v25a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z\" fill=\"#5AB0FF\"/></svg></div><div style=\"font:500 40px Inter;margin-top:16px\">Downloads</div><div style=\"font:400 34px Inter;color:#8E8E93;margin-top:4px\">3 items</div></div><div style=\"position:absolute;left:435px;top:680px;width:300px;text-align:center\"><div style=\"height:220px;display:flex;align-items:flex-end;justify-content:center\"><svg width=\"220\" height=\"176.0\" viewBox=\"0 0 50 40\" style=\"\"><path d=\"M2 6a3 3 0 0 1 3-3h13l4 4h23a3 3 0 0 1 3 3v27a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z\" fill=\"#1E8CF5\"/><path d=\"M2 12h46v25a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z\" fill=\"#5AB0FF\"/></svg></div><div style=\"font:500 40px Inter;margin-top:16px\">Documents</div><div style=\"font:400 34px Inter;color:#8E8E93;margin-top:4px\">12 items</div></div><div style=\"position:absolute;left:40px;right:40px;top:2280px;height:170px;border-radius:85px;background:rgba(58,58,62,.9);display:flex;justify-content:space-around;align-items:center\"><div data-l=\"Recents\" style=\"display:flex;flex-direction:column;align-items:center;gap:6px;min-width:220px;padding:14px 0;border-radius:70px;color:#fff\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"\"><circle cx=\"12\" cy=\"12\" r=\"9\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M12 7v5l3 3\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></svg><div style=\"font:600 32px Inter\">Recents</div></div><div data-l=\"Shared\" style=\"display:flex;flex-direction:column;align-items:center;gap:6px;min-width:220px;padding:14px 0;border-radius:70px;color:#fff\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M3 8a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/></svg><div style=\"font:600 32px Inter\">Shared</div></div><div data-l=\"Browse\" style=\"display:flex;flex-direction:column;align-items:center;gap:6px;min-width:220px;padding:14px 0;border-radius:70px;background:rgba(255,255,255,.12);color:#0A84FF\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" fill=\"currentColor\"/></svg><div style=\"font:600 32px Inter\">Browse</div></div></div><div class=\"mrm\" style=\"position:absolute;right:44px;top:300px;width:700px;background:rgba(44,44,46,.97);border-radius:50px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)\"><div style=\"height:136px;padding:0 50px;font:400 48px Inter;line-height:136px;\">Select</div><div style=\"height:136px;padding:0 50px;font:400 48px Inter;line-height:136px;border-top:2px solid #48484A\">New Folder</div><div style=\"height:136px;padding:0 50px;font:400 48px Inter;line-height:136px;border-top:2px solid #48484A\">Scan Documents</div><div style=\"height:136px;padding:0 50px;font:400 48px Inter;line-height:136px;border-top:2px solid #48484A\">Connect to Server</div><div style=\"height:16px;background:#1C1C1E\"></div><div style=\"height:136px;padding:0 50px;font:400 48px Inter;line-height:136px;\">Icons  ✓</div><div style=\"height:136px;padding:0 50px;font:400 48px Inter;line-height:136px;border-top:2px solid #48484A\">List</div><div style=\"height:136px;padding:0 50px;font:400 48px Inter;line-height:136px;border-top:2px solid #48484A\">Sort By Name</div></div><style>#s-files .mrm{visibility:hidden}#views:has([data-vk=\"v22more\"]:not(:empty)) #s-files .mrm{visibility:visible}#views:has([data-vk=\"v22more\"]:not(:empty)) #s-files .moreb{background:rgba(255,255,255,.3)!important}</style>",
+   "tapa": {
+    "More": {
+     "vk": {
+      "v22more": "1"
+     }
+    }
+   }
+  },
+  "filesaved": {
+   "title": "",
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px",
+   "html": "<div style=\"position:absolute;left:44px;top:150px;width:132px;height:132px;border-radius:66.0px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;\"><svg width=\"44\" height=\"56\" viewBox=\"0 0 11 18\"><path d=\"M9 2L2 9l7 7\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div data-l=\"More\" style=\"position:absolute;right:44px;top:150px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.32);display:flex;align-items:center;justify-content:center\" class=\"moreb\"><svg width=\"60\" height=\"14\" viewBox=\"0 0 60 14\"><circle cx=\"7\" cy=\"7\" r=\"6\" fill=\"#fff\"/><circle cx=\"30\" cy=\"7\" r=\"6\" fill=\"#fff\"/><circle cx=\"53\" cy=\"7\" r=\"6\" fill=\"#fff\"/></svg></div><div style=\"position:absolute;left:60px;top:330px;font:700 92px Inter;letter-spacing:-1.5px\">On My iPhone</div><div data-l=\"Search\" style=\"position:absolute;left:48px;right:48px;top:470px;height:120px;border-radius:60px;background:rgba(120,120,128,.24);display:flex;align-items:center;padding:0 40px;font:400 50px Inter;color:#8E8E93\"><svg width=\"50\" height=\"50\" viewBox=\"0 0 20 20\" style=\"margin-right:24px\"><circle cx=\"8.5\" cy=\"8.5\" r=\"6.5\" stroke=\"#8E8E93\" stroke-width=\"2.2\" fill=\"none\"/><path d=\"M13.5 13.5L18 18\" stroke=\"#8E8E93\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>Search</div><div style=\"position:absolute;left:60px;top:680px;width:300px;text-align:center\"><div style=\"height:220px;display:flex;align-items:flex-end;justify-content:center\"><svg width=\"220\" height=\"176.0\" viewBox=\"0 0 50 40\" style=\"\"><path d=\"M2 6a3 3 0 0 1 3-3h13l4 4h23a3 3 0 0 1 3 3v27a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z\" fill=\"#1E8CF5\"/><path d=\"M2 12h46v25a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z\" fill=\"#5AB0FF\"/></svg></div><div style=\"font:500 40px Inter;margin-top:16px\">Downloads</div><div style=\"font:400 34px Inter;color:#8E8E93;margin-top:4px\">3 items</div></div><div style=\"position:absolute;left:435px;top:680px;width:300px;text-align:center\"><div style=\"height:220px;display:flex;align-items:flex-end;justify-content:center\"><svg width=\"220\" height=\"176.0\" viewBox=\"0 0 50 40\" style=\"\"><path d=\"M2 6a3 3 0 0 1 3-3h13l4 4h23a3 3 0 0 1 3 3v27a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z\" fill=\"#1E8CF5\"/><path d=\"M2 12h46v25a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z\" fill=\"#5AB0FF\"/></svg></div><div style=\"font:500 40px Inter;margin-top:16px\">Documents</div><div style=\"font:400 34px Inter;color:#8E8E93;margin-top:4px\">12 items</div></div><div style=\"position:absolute;left:810px;top:680px;width:300px;text-align:center\"><div style=\"height:220px;display:flex;align-items:flex-end;justify-content:center\"><svg width=\"220\" height=\"176.0\" viewBox=\"0 0 50 40\" style=\"\"><path d=\"M2 6a3 3 0 0 1 3-3h13l4 4h23a3 3 0 0 1 3 3v27a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z\" fill=\"#1E8CF5\"/><path d=\"M2 12h46v25a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z\" fill=\"#5AB0FF\"/></svg></div><div style=\"font:500 40px Inter;margin-top:16px\">House</div><div style=\"font:400 34px Inter;color:#8E8E93;margin-top:4px\">Empty</div></div><div style=\"position:absolute;left:60px;top:1110px;width:300px;text-align:center\"><div style=\"height:220px;display:flex;align-items:flex-end;justify-content:center\"><svg width=\"220\" height=\"176.0\" viewBox=\"0 0 50 40\" style=\"\"><path d=\"M2 6a3 3 0 0 1 3-3h13l4 4h23a3 3 0 0 1 3 3v27a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z\" fill=\"#1E8CF5\"/><path d=\"M2 12h46v25a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z\" fill=\"#5AB0FF\"/></svg></div><div style=\"font:500 40px Inter;margin-top:16px\">Medical</div><div style=\"font:400 34px Inter;color:#8E8E93;margin-top:4px\">Empty</div></div><div style=\"position:absolute;left:435px;top:1110px;width:300px;text-align:center\"><div style=\"height:220px;display:flex;align-items:flex-end;justify-content:center\"><svg width=\"220\" height=\"176.0\" viewBox=\"0 0 50 40\" style=\"\"><path d=\"M2 6a3 3 0 0 1 3-3h13l4 4h23a3 3 0 0 1 3 3v27a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z\" fill=\"#1E8CF5\"/><path d=\"M2 12h46v25a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z\" fill=\"#5AB0FF\"/></svg></div><div style=\"font:500 40px Inter;margin-top:16px\">Taxes</div><div style=\"font:400 34px Inter;color:#8E8E93;margin-top:4px\">Empty</div></div><div style=\"position:absolute;left:810px;top:1110px;width:300px;height:330px;border-radius:30px;background:rgba(255,255,255,.08)\"></div><div style=\"position:absolute;left:810px;top:1110px;width:300px;text-align:center\"><div style=\"height:220px;display:flex;align-items:flex-end;justify-content:center\"><div style=\"width:150px;height:200px;margin:0 35px;background:#f7f7f5;border-radius:8px;padding:20px 16px\"><div style=\"height:6px;background:#c8c8c8;margin-top:14px;width:90%\"></div><div style=\"height:6px;background:#c8c8c8;margin-top:14px;width:70%\"></div><div style=\"height:6px;background:#c8c8c8;margin-top:14px;width:95%\"></div><div style=\"height:6px;background:#c8c8c8;margin-top:14px;width:60%\"></div><div style=\"height:6px;background:#c8c8c8;margin-top:14px;width:85%\"></div><div style=\"height:6px;background:#c8c8c8;margin-top:14px;width:75%\"></div><div style=\"height:6px;background:#c8c8c8;margin-top:14px;width:50%\"></div></div></div><div style=\"font:500 40px Inter;margin-top:16px\">Scanned Document</div><div style=\"font:400 34px Inter;color:#8E8E93;margin-top:4px\">9:44 AM · 412 KB</div></div><div style=\"position:absolute;left:40px;right:40px;top:2280px;height:170px;border-radius:85px;background:rgba(58,58,62,.9);display:flex;justify-content:space-around;align-items:center\"><div data-l=\"Recents\" style=\"display:flex;flex-direction:column;align-items:center;gap:6px;min-width:220px;padding:14px 0;border-radius:70px;color:#fff\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"\"><circle cx=\"12\" cy=\"12\" r=\"9\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M12 7v5l3 3\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></svg><div style=\"font:600 32px Inter\">Recents</div></div><div data-l=\"Shared\" style=\"display:flex;flex-direction:column;align-items:center;gap:6px;min-width:220px;padding:14px 0;border-radius:70px;color:#fff\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M3 8a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/></svg><div style=\"font:600 32px Inter\">Shared</div></div><div data-l=\"Browse\" style=\"display:flex;flex-direction:column;align-items:center;gap:6px;min-width:220px;padding:14px 0;border-radius:70px;background:rgba(255,255,255,.12);color:#0A84FF\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" fill=\"currentColor\"/></svg><div style=\"font:600 32px Inter\">Browse</div></div></div><div style=\"position:absolute;left:440px;top:1470px;width:660px;background:rgba(44,44,46,.97);border-radius:50px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.7)\"><div data-l=\"Rename\" style=\"height:136px;padding:0 50px;font:400 48px Inter;line-height:136px;\">Rename</div><div  style=\"height:136px;padding:0 50px;font:400 48px Inter;line-height:136px;border-top:2px solid #48484A\">Duplicate</div><div  style=\"height:136px;padding:0 50px;font:400 48px Inter;line-height:136px;border-top:2px solid #48484A\">Move</div><div  style=\"height:136px;padding:0 50px;font:400 48px Inter;line-height:136px;border-top:2px solid #48484A\">Share</div><div  style=\"height:136px;padding:0 50px;font:400 48px Inter;line-height:136px;color:#FF453A;border-top:2px solid #48484A\">Delete</div></div>"
+  },
+  "zz-v22": {
+   "title": "",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "flag v22text",
+       "v": "",
+       "k": "v22text",
+       "nochev": 1
+      },
+      {
+       "l": "flag v22att",
+       "v": "",
+       "k": "v22att",
+       "nochev": 1
+      },
+      {
+       "l": "flag v22mk",
+       "v": "",
+       "k": "v22mk",
+       "nochev": 1
+      },
+      {
+       "l": "flag v22more",
+       "v": "",
+       "k": "v22more",
+       "nochev": 1
+      }
+     ]
+    }
+   ]
+  },
+  "chatoops": {
+   "app": "Messages",
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "html": "<div style=\"position:absolute;top:150px;left:0;right:0;text-align:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:#8E8E93;margin:0 auto;display:flex;align-items:center;justify-content:center;font:600 54px Inter\">FA</div><div style=\"font:500 40px Inter;margin-top:12px\">Family (11) ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Today 9:40 AM</div><div class=\"bub in\">Who's bringing the rolls Sunday?</div><div class=\"bub out\" data-l=\"Is your knee still swelling?\">Is your knee still swelling?</div></div><div style=\"position:absolute;left:30px;right:30px;bottom:120px;display:flex;align-items:center;gap:24px\"><div data-l=\"+\" style=\"width:110px;height:110px;border-radius:55px;background:#2c2c2e;display:flex;align-items:center;justify-content:center;font:300 80px Inter;color:#d1d1d6\">+</div><div style=\"flex:1;height:110px;border-radius:55px;border:3px solid #3a3a3c;padding:0 40px;display:flex;align-items:center;font:400 48px Inter;color:#8E8E93\">iMessage</div></div><div data-l=\"Undo Send\" style=\"position:absolute;left:200px;top:920px;width:760px;height:140px;opacity:0\"></div>",
+   "menus": {
+    "Is your knee still swelling?": [
+     "Reply",
+     "Edit",
+     "Undo Send",
+     "Copy",
+     "More…"
+    ]
+   },
+   "tapa": {
+    "Undo Send": {
+     "go": "chatundone"
+    }
+   }
+  },
+  "chatundone": {
+   "app": "Messages",
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "html": "<div style=\"position:absolute;top:150px;left:0;right:0;text-align:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:#8E8E93;margin:0 auto;display:flex;align-items:center;justify-content:center;font:600 54px Inter\">FA</div><div style=\"font:500 40px Inter;margin-top:12px\">Family (11) ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Today 9:40 AM</div><div class=\"bub in\">Who's bringing the rolls Sunday?</div><div class=\"when\" style=\"margin-top:40px\">You unsent a message. Family members may still see it on devices where the software hasn’t been updated.</div></div><div style=\"position:absolute;left:30px;right:30px;bottom:120px;display:flex;align-items:center;gap:24px\"><div data-l=\"+\" style=\"width:110px;height:110px;border-radius:55px;background:#2c2c2e;display:flex;align-items:center;justify-content:center;font:300 80px Inter;color:#d1d1d6\">+</div><div style=\"flex:1;height:110px;border-radius:55px;border:3px solid #3a3a3c;padding:0 40px;display:flex;align-items:center;font:400 48px Inter;color:#8E8E93\">iMessage</div></div>"
+  },
+  "chatedit": {
+   "app": "Messages",
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "html": "<div style=\"position:absolute;top:150px;left:0;right:0;text-align:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:#8E8E93;margin:0 auto;display:flex;align-items:center;justify-content:center;font:600 54px Inter\">JH</div><div style=\"font:500 40px Inter;margin-top:12px\">John ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Today 8:02 AM</div><div class=\"bub out\" data-l=\"Happy birthday Jhon!\">Happy birthday Jhon!</div></div><div style=\"position:absolute;left:30px;right:30px;bottom:120px;display:flex;align-items:center;gap:24px\"><div data-l=\"+\" style=\"width:110px;height:110px;border-radius:55px;background:#2c2c2e;display:flex;align-items:center;justify-content:center;font:300 80px Inter;color:#d1d1d6\">+</div><div style=\"flex:1;height:110px;border-radius:55px;border:3px solid #3a3a3c;padding:0 40px;display:flex;align-items:center;font:400 48px Inter;color:#8E8E93\">iMessage</div></div><div data-l=\"Edit\" style=\"position:absolute;left:200px;top:780px;width:760px;height:140px;opacity:0\"></div>",
+   "menus": {
+    "Happy birthday Jhon!": [
+     "Reply",
+     "Edit",
+     "Undo Send",
+     "Copy",
+     "More…"
+    ]
+   },
+   "tapa": {
+    "Edit": {
+     "go": "chatedited"
+    }
+   }
+  },
+  "chatedited": {
+   "app": "Messages",
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "html": "<div style=\"position:absolute;top:150px;left:0;right:0;text-align:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:#8E8E93;margin:0 auto;display:flex;align-items:center;justify-content:center;font:600 54px Inter\">JH</div><div style=\"font:500 40px Inter;margin-top:12px\">John ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Today 8:02 AM</div><div class=\"bub out\" data-l=\"Happy birthday John!\">Happy birthday John!</div><div data-l=\"Edited\" style=\"text-align:right;font:400 34px Inter;color:#8E8E93;margin:6px 60px 0\">Edited</div><div class=\"bub in\">Thanks Dad! 🎂</div></div><div style=\"position:absolute;left:30px;right:30px;bottom:120px;display:flex;align-items:center;gap:24px\"><div data-l=\"+\" style=\"width:110px;height:110px;border-radius:55px;background:#2c2c2e;display:flex;align-items:center;justify-content:center;font:300 80px Inter;color:#d1d1d6\">+</div><div style=\"flex:1;height:110px;border-radius:55px;border:3px solid #3a3a3c;padding:0 40px;display:flex;align-items:center;font:400 48px Inter;color:#8E8E93\">iMessage</div></div>"
+  },
+  "msglist": {
+   "app": "Messages",
+   "nonav": true,
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "html": "<div style=\"padding:150px 60px 0\"><div style=\"font:700 92px Inter\">Messages</div><div data-l=\"Search\" style=\"height:110px;border-radius:30px;background:#1C1C1E;margin:30px 0;display:flex;align-items:center;padding:0 36px;font:400 46px Inter;color:#8E8E93\">🔍 Search</div><div data-l=\"Mary\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">MH</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Mary</b><span style=\"font:400 38px Inter;color:#8E8E93\">9:41 AM</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Love you Dad, see you Sunday ❤️</div></div></div><div data-l=\"Pharmacy\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">Rx</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Pharmacy</b><span style=\"font:400 38px Inter;color:#8E8E93\">Yesterday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Your prescription is ready for pickup</div></div></div><div data-l=\"Tom\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">TH</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Tom</b><span style=\"font:400 38px Inter;color:#8E8E93\">Yesterday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Did you see the game?</div></div></div><div data-l=\"Bank Alerts\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">BA</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Bank Alerts</b><span style=\"font:400 38px Inter;color:#8E8E93\">Monday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Your statement is available</div></div></div><div data-l=\"Dr. Bennett's Office\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">DB</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Dr. Bennett's Office</b><span style=\"font:400 38px Inter;color:#8E8E93\">Monday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Reminder: appointment Thu 10:30</div></div></div><div data-l=\"Linda (neighbor)\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">LN</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Linda (neighbor)</b><span style=\"font:400 38px Inter;color:#8E8E93\">Sunday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">I fed Buster, all good!</div></div></div></div><div data-l=\"Pin\" style=\"position:absolute;left:0;top:470px;width:220px;height:190px;background:#FFD60A;display:flex;align-items:center;justify-content:center;font:600 40px Inter;color:#000\">📌<br>Pin</div>",
+   "tapa": {
+    "Pin": {
+     "go": "msgpinned"
+    }
+   }
+  },
+  "msgpinned": {
+   "app": "Messages",
+   "nonav": true,
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "html": "<div style=\"padding:150px 60px 0\"><div style=\"font:700 92px Inter\">Messages</div><div style=\"display:flex;justify-content:space-around;margin:50px 0 40px\"><div style=\"text-align:center\"><div style=\"width:250px;height:250px;border-radius:125px;background:#BF5AF2;display:flex;align-items:center;justify-content:center;font:700 90px Inter;position:relative\">MH<span style=\"position:absolute;left:-10px;top:110px;width:34px;height:34px;border-radius:17px;background:#0A84FF\"></span></div><div style=\"font:500 42px Inter;margin-top:16px\">Mary</div></div><div style=\"text-align:center\"><div style=\"width:250px;height:250px;border-radius:125px;background:#0A84FF;display:flex;align-items:center;justify-content:center;font:700 90px Inter;position:relative\">TH</div><div style=\"font:500 42px Inter;margin-top:16px\">Tom</div></div><div style=\"text-align:center\"><div style=\"width:250px;height:250px;border-radius:125px;background:#30D158;display:flex;align-items:center;justify-content:center;font:700 90px Inter;position:relative\">LN</div><div style=\"font:500 42px Inter;margin-top:16px\">Linda</div></div></div><div style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">Rx</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Pharmacy</b><span style=\"font:400 38px Inter;color:#8E8E93\">Yesterday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Your prescription is ready for pickup</div></div></div><div style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">BA</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Bank Alerts</b><span style=\"font:400 38px Inter;color:#8E8E93\">Monday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Your statement is available</div></div></div><div style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">DB</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Dr. Bennett's Office</b><span style=\"font:400 38px Inter;color:#8E8E93\">Monday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Reminder: appointment Thu 10:30</div></div></div></div>"
+  },
+  "chataudio": {
+   "app": "Messages",
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "html": "<div style=\"position:absolute;top:150px;left:0;right:0;text-align:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:#8E8E93;margin:0 auto;display:flex;align-items:center;justify-content:center;font:600 54px Inter\">JK</div><div style=\"font:500 40px Inter;margin-top:12px\">Jake ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Today 6:15 PM</div><div class=\"bub out\">How did the interview go? 🤞</div><div class=\"bub in\" style=\"width:640px\"><div style=\"display:flex;align-items:center;gap:24px\"><span style=\"font:600 56px Inter;color:#0A84FF\">▶</span><svg width=\"420\" height=\"70\" viewBox=\"0 0 60 10\"><rect x=\"0\" y=\"4.0\" width=\"1.2\" height=\"2\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"2\" y=\"3.0\" width=\"1.2\" height=\"4\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"4\" y=\"1.5\" width=\"1.2\" height=\"7\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"6\" y=\"3.5\" width=\"1.2\" height=\"3\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"8\" y=\"1.0\" width=\"1.2\" height=\"8\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"10\" y=\"0.5\" width=\"1.2\" height=\"9\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"12\" y=\"2.5\" width=\"1.2\" height=\"5\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"14\" y=\"3.5\" width=\"1.2\" height=\"3\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"16\" y=\"2.0\" width=\"1.2\" height=\"6\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"18\" y=\"1.0\" width=\"1.2\" height=\"8\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"20\" y=\"3.0\" width=\"1.2\" height=\"4\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"22\" y=\"4.0\" width=\"1.2\" height=\"2\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"24\" y=\"2.5\" width=\"1.2\" height=\"5\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"26\" y=\"1.5\" width=\"1.2\" height=\"7\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"28\" y=\"0.5\" width=\"1.2\" height=\"9\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"30\" y=\"2.0\" width=\"1.2\" height=\"6\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"32\" y=\"3.5\" width=\"1.2\" height=\"3\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"34\" y=\"3.0\" width=\"1.2\" height=\"4\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"36\" y=\"2.0\" width=\"1.2\" height=\"6\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"38\" y=\"1.0\" width=\"1.2\" height=\"8\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"40\" y=\"2.5\" width=\"1.2\" height=\"5\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"42\" y=\"4.0\" width=\"1.2\" height=\"2\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"44\" y=\"3.5\" width=\"1.2\" height=\"3\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"46\" y=\"2.0\" width=\"1.2\" height=\"6\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"48\" y=\"1.5\" width=\"1.2\" height=\"7\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"50\" y=\"3.0\" width=\"1.2\" height=\"4\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"52\" y=\"4.0\" width=\"1.2\" height=\"2\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"54\" y=\"3.5\" width=\"1.2\" height=\"3\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"56\" y=\"2.5\" width=\"1.2\" height=\"5\" rx=\".6\" fill=\"#8E8E93\"/><rect x=\"58\" y=\"4.0\" width=\"1.2\" height=\"2\" rx=\".6\" fill=\"#8E8E93\"/></svg><span style=\"font:400 36px Inter;color:#8E8E93\">3:58</span></div><div data-l=\"transcript\" style=\"font:400 42px Inter;color:#d1d1d6;margin-top:24px;line-height:1.35\">Hey Grandpa it’s Jake, so I got the job at the hardware store, I start Monday, and Mom says…</div></div></div><div style=\"position:absolute;left:30px;right:30px;bottom:120px;display:flex;align-items:center;gap:24px\"><div data-l=\"+\" style=\"width:110px;height:110px;border-radius:55px;background:#2c2c2e;display:flex;align-items:center;justify-content:center;font:300 80px Inter;color:#d1d1d6\">+</div><div style=\"flex:1;height:110px;border-radius:55px;border:3px solid #3a3a3c;padding:0 40px;display:flex;align-items:center;font:400 48px Inter;color:#8E8E93\">iMessage</div></div>"
+  },
+  "chatlater": {
+   "app": "Messages",
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "html": "<div style=\"position:absolute;top:150px;left:0;right:0;text-align:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:#8E8E93;margin:0 auto;display:flex;align-items:center;justify-content:center;font:600 54px Inter\">BH</div><div style=\"font:500 40px Inter;margin-top:12px\">Bob (brother) ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Last week</div><div class=\"bub in\">Don't forget the fishing trip!</div><div class=\"bub out\">I won't, see you there</div></div><div style=\"position:absolute;left:30px;right:30px;bottom:120px;display:flex;align-items:center;gap:24px\"><div data-l=\"+\" style=\"width:110px;height:110px;border-radius:55px;background:#2c2c2e;display:flex;align-items:center;justify-content:center;font:300 80px Inter;color:#d1d1d6\">+</div><div style=\"flex:1;height:110px;border-radius:55px;border:3px solid #3a3a3c;padding:0 40px;display:flex;align-items:center;font:400 48px Inter;color:#8E8E93\">iMessage</div></div>",
+   "inp": "iMessage"
+  },
+  "plusmenu": {
+   "app": "Messages",
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "html": "<div style=\"position:absolute;top:150px;left:0;right:0;text-align:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:#8E8E93;margin:0 auto;display:flex;align-items:center;justify-content:center;font:600 54px Inter\">BH</div><div style=\"font:500 40px Inter;margin-top:12px\">Bob (brother) ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Last week</div><div class=\"bub in\">Don't forget the fishing trip!</div><div class=\"bub out\">I won't, see you there</div></div><div style=\"position:absolute;left:30px;right:30px;bottom:120px;display:flex;align-items:center;gap:24px\"><div data-l=\"+\" style=\"width:110px;height:110px;border-radius:55px;background:#2c2c2e;display:flex;align-items:center;justify-content:center;font:300 80px Inter;color:#d1d1d6\">+</div><div style=\"flex:1;height:110px;border-radius:55px;border:3px solid #3a3a3c;padding:0 40px;display:flex;align-items:center;font:400 48px Inter;color:#8E8E93\">iMessage</div></div><div style=\"position:absolute;left:40px;bottom:270px;width:720px;border-radius:50px;background:rgba(44,44,46,.97);padding:20px 0\"><div data-l=\"Camera\" style=\"height:130px;display:flex;align-items:center;gap:36px;padding:0 50px;font:400 52px Inter\"><span style=\"width:70px;text-align:center\">📷</span>Camera</div><div data-l=\"Photos\" style=\"height:130px;display:flex;align-items:center;gap:36px;padding:0 50px;font:400 52px Inter\"><span style=\"width:70px;text-align:center\">🖼️</span>Photos</div><div data-l=\"Stickers\" style=\"height:130px;display:flex;align-items:center;gap:36px;padding:0 50px;font:400 52px Inter\"><span style=\"width:70px;text-align:center\">😀</span>Stickers</div><div data-l=\"Cash\" style=\"height:130px;display:flex;align-items:center;gap:36px;padding:0 50px;font:400 52px Inter\"><span style=\"width:70px;text-align:center\">💵</span>Cash</div><div data-l=\"Audio\" style=\"height:130px;display:flex;align-items:center;gap:36px;padding:0 50px;font:400 52px Inter\"><span style=\"width:70px;text-align:center\">🎙️</span>Audio</div><div data-l=\"Location\" style=\"height:130px;display:flex;align-items:center;gap:36px;padding:0 50px;font:400 52px Inter\"><span style=\"width:70px;text-align:center\">📍</span>Location</div><div data-l=\"Send Later\" style=\"height:130px;display:flex;align-items:center;gap:36px;padding:0 50px;font:400 52px Inter\"><span style=\"width:70px;text-align:center\">🕘</span>Send Later</div><div data-l=\"More\" style=\"height:130px;display:flex;align-items:center;gap:36px;padding:0 50px;font:400 52px Inter\"><span style=\"width:70px;text-align:center\">⋯</span>More</div></div>",
+   "tapa": {
+    "Send Later": {
+     "go": "chatsched"
+    }
+   }
+  },
+  "chatsched": {
+   "app": "Messages",
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "html": "<div style=\"position:absolute;top:150px;left:0;right:0;text-align:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:#8E8E93;margin:0 auto;display:flex;align-items:center;justify-content:center;font:600 54px Inter\">BH</div><div style=\"font:500 40px Inter;margin-top:12px\">Bob (brother) ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Last week</div><div class=\"bub in\">Don't forget the fishing trip!</div><div class=\"bub out\">I won't, see you there</div><div class=\"bub out\" style=\"background:transparent;border:4px dashed #0A84FF;color:#fff\">Happy birthday, little brother. Seventy-one looks good on you.</div><div style=\"text-align:right;font:400 34px Inter;color:#8E8E93;margin:6px 60px 0\">Sends Tomorrow at 8:00 AM</div></div><div style=\"position:absolute;left:30px;right:30px;bottom:250px;height:90px;border-radius:45px;background:#0A84FF22;border:3px solid #0A84FF;display:flex;align-items:center;justify-content:center;font:500 42px Inter;color:#0A84FF\" data-l=\"Tomorrow at 8:00 AM\">🕘 Tomorrow at 8:00 AM</div><div style=\"position:absolute;left:30px;right:30px;bottom:120px;display:flex;align-items:center;gap:24px\"><div data-l=\"+\" style=\"width:110px;height:110px;border-radius:55px;background:#2c2c2e;display:flex;align-items:center;justify-content:center;font:300 80px Inter;color:#d1d1d6\">+</div><div style=\"flex:1;height:110px;border-radius:55px;border:3px solid #3a3a3c;padding:0 40px;display:flex;align-items:center;font:400 48px Inter;color:#8E8E93\">Happy birthday, little brother…</div></div>"
+  },
+  "msgsearch": {
+   "app": "Messages",
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "html": "<div style=\"padding:150px 60px 0\"><div style=\"font:700 92px Inter\">Messages</div><div data-l=\"Search\" style=\"height:110px;border-radius:30px;background:#1C1C1E;margin:30px 0;display:flex;align-items:center;padding:0 36px;font:400 46px Inter;color:#8E8E93\">🔍 maple<span style=\"color:#0A84FF\">|</span></div><div data-l=\"Mary\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">MH</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Mary</b><span style=\"font:400 38px Inter;color:#8E8E93\">9:41 AM</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Love you Dad, see you Sunday ❤️</div></div></div><div data-l=\"Pharmacy\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">Rx</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Pharmacy</b><span style=\"font:400 38px Inter;color:#8E8E93\">Yesterday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Your prescription is ready for pickup</div></div></div><div data-l=\"Tom\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">TH</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Tom</b><span style=\"font:400 38px Inter;color:#8E8E93\">Yesterday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Did you see the game?</div></div></div><div data-l=\"Bank Alerts\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">BA</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Bank Alerts</b><span style=\"font:400 38px Inter;color:#8E8E93\">Monday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Your statement is available</div></div></div><div data-l=\"Dr. Bennett's Office\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">DB</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Dr. Bennett's Office</b><span style=\"font:400 38px Inter;color:#8E8E93\">Monday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Reminder: appointment Thu 10:30</div></div></div><div data-l=\"Linda (neighbor)\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">LN</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Linda (neighbor)</b><span style=\"font:400 38px Inter;color:#8E8E93\">Sunday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">I fed Buster, all good!</div></div></div></div>"
+  },
+  "clockalarms": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:#000\"></div><div style=\"position:absolute;left:0;right:0;top:140px;bottom:0;border-radius:50px 50px 0 0;background:#111;padding:40px 50px\"><div style=\"display:flex;justify-content:space-between;font:500 46px Inter;margin-bottom:40px\"><span style=\"color:#FF9F0A\">Cancel</span><b>Add Alarm</b><span style=\"color:#FF9F0A;font-weight:600\">Save</span></div><div style=\"height:520px;display:flex;align-items:center;justify-content:center;gap:40px;font:300 110px Inter;margin-bottom:40px;position:relative\"><div style=\"position:absolute;left:0;right:0;top:200px;height:120px;border-radius:24px;background:#2c2c2e\"></div><div style=\"position:relative;text-align:center;line-height:120px;color:#555\">5<br><span style=\"color:#fff\">7</span><br>9</div><div style=\"position:relative;text-align:center;line-height:120px;color:#555\">58<br><span style=\"color:#fff\">00</span><br>02</div><div style=\"position:relative;text-align:center;line-height:120px;color:#555;font-size:70px\"><span style=\"color:#fff\">AM</span><br>PM</div></div><div style=\"background:#1c1c1e;border-radius:40px;overflow:hidden;margin-bottom:40px\"><div data-l=\"Repeat\" style=\"display:flex;justify-content:space-between;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Repeat</span><span style=\"color:#8e8e93\">Weekdays ›</span></div><div data-l=\"Label\" style=\"display:flex;justify-content:space-between;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Label</span><span style=\"color:#8e8e93\">Pills with breakfast ›</span></div><div style=\"display:flex;justify-content:space-between;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Sound</span><span style=\"color:#8e8e93\">Radar ›</span></div><div style=\"display:flex;justify-content:space-between;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Snooze</span><span style=\"color:#8e8e93\">On</span></div></div></div>"
+  },
+  "remnew": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Reminders",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:200px\"><div style=\"font:700 90px Inter;color:#0A84FF;margin-bottom:40px\">Reminders</div><div style=\"display:flex;gap:30px;align-items:flex-start;padding:30px 0;border-bottom:2px solid #2c2c2e\"><div style=\"width:60px;height:60px;border-radius:30px;border:4px solid #555;flex:none;margin-top:6px\"></div><div><div style=\"font:400 50px Inter\">Call the pharmacy about the refill</div><div data-l=\"Tomorrow 9:00 AM\" style=\"display:inline-block;margin-top:16px;padding:12px 26px;border-radius:24px;background:rgba(10,132,255,.2);color:#0A84FF;font:500 40px Inter\">📅 Tomorrow, 9:00 AM</div></div></div></div><div style=\"position:absolute;right:60px;top:2260px;font:600 46px Inter;color:#0A84FF\">Done</div>"
+  },
+  "remgrocery": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Reminders",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:200px\"><div style=\"font:700 90px Inter;color:#30D158;margin-bottom:30px\">🛒 Groceries</div><div data-l=\"Produce\" style=\"margin-top:30px\"><div style=\"font:600 46px Inter;color:#8e8e93;border-bottom:2px solid #2c2c2e;padding-bottom:10px\">Produce</div><div style=\"display:flex;gap:30px;align-items:center;padding:24px 0\"><div style=\"width:56px;height:56px;border-radius:28px;border:4px solid #555\"></div><span style=\"font:400 48px Inter\">Apples</span></div><div style=\"display:flex;gap:30px;align-items:center;padding:24px 0\"><div style=\"width:56px;height:56px;border-radius:28px;border:4px solid #555\"></div><span style=\"font:400 48px Inter\">Bananas</span></div></div><div style=\"margin-top:30px\"><div style=\"font:600 46px Inter;color:#8e8e93;border-bottom:2px solid #2c2c2e;padding-bottom:10px\">Dairy & Eggs</div><div style=\"display:flex;gap:30px;align-items:center;padding:24px 0\"><div style=\"width:56px;height:56px;border-radius:28px;border:4px solid #555\"></div><span style=\"font:400 48px Inter\">Milk</span></div><div style=\"display:flex;gap:30px;align-items:center;padding:24px 0\"><div style=\"width:56px;height:56px;border-radius:28px;border:4px solid #555\"></div><span style=\"font:400 48px Inter\">Eggs</span></div></div><div style=\"margin-top:30px\"><div style=\"font:600 46px Inter;color:#8e8e93;border-bottom:2px solid #2c2c2e;padding-bottom:10px\">Meat</div><div style=\"display:flex;gap:30px;align-items:center;padding:24px 0\"><div style=\"width:56px;height:56px;border-radius:28px;border:4px solid #555\"></div><span style=\"font:400 48px Inter\">Chicken</span></div></div><div style=\"margin-top:30px\"><div style=\"font:600 46px Inter;color:#8e8e93;border-bottom:2px solid #2c2c2e;padding-bottom:10px\">Beverages</div><div style=\"display:flex;gap:30px;align-items:center;padding:24px 0\"><div style=\"width:56px;height:56px;border-radius:28px;border:4px solid #555\"></div><span style=\"font:400 48px Inter\">Coffee</span></div></div><div style=\"margin-top:30px\"><div style=\"font:600 46px Inter;color:#8e8e93;border-bottom:2px solid #2c2c2e;padding-bottom:10px\">Snacks & Sweets</div><div style=\"display:flex;gap:30px;align-items:center;padding:24px 0\"><div style=\"width:56px;height:56px;border-radius:28px;border:4px solid #555\"></div><span style=\"font:400 48px Inter\">Dark chocolate</span></div></div></div>"
+  },
+  "calevent": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:#000\"></div><div style=\"position:absolute;left:0;right:0;top:140px;bottom:0;border-radius:50px 50px 0 0;background:#111;padding:40px 50px\"><div style=\"display:flex;justify-content:space-between;font:500 46px Inter;margin-bottom:40px\"><span style=\"color:#FF453A\">Cancel</span><b>New Event</b><span style=\"color:#FF453A;font-weight:600\">Add</span></div><div style=\"background:#1c1c1e;border-radius:40px;overflow:hidden;margin-bottom:40px\"><div style=\"display:flex;justify-content:space-between;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Dentist</span><span style=\"color:#8e8e93\"></span></div><div style=\"display:flex;justify-content:space-between;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Main Street Dental</span><span style=\"color:#8e8e93\"></span></div></div><div style=\"background:#1c1c1e;border-radius:40px;overflow:hidden;margin-bottom:40px\"><div style=\"display:flex;justify-content:space-between;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Starts</span><span style=\"color:#8e8e93\">Thu, Dec 17   2:00 PM</span></div><div style=\"display:flex;justify-content:space-between;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Ends</span><span style=\"color:#8e8e93\">3:00 PM</span></div></div><div style=\"background:#1c1c1e;border-radius:40px;overflow:hidden;margin-bottom:40px\"><div data-l=\"Alert\" style=\"display:flex;justify-content:space-between;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Alert</span><span style=\"color:#8e8e93\">1 day before ›</span></div><div data-l=\"Second Alert\" style=\"display:flex;justify-content:space-between;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Second Alert</span><span style=\"color:#8e8e93\">1 hour before ›</span></div></div></div>"
+  },
+  "clocktimer": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Clock",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:200px\"><div style=\"font:700 90px Inter;margin-bottom:60px\">Timers</div><div style=\"text-align:center;font:200 220px Inter\">12:00</div><div style=\"display:flex;justify-content:space-between;margin-top:80px\"><div style=\"width:240px;height:240px;border-radius:120px;background:#333;display:flex;align-items:center;justify-content:center;font:500 50px Inter\">Cancel</div><div data-l=\"Start\" style=\"width:240px;height:240px;border-radius:120px;background:#0f3d1c;color:#30D158;display:flex;align-items:center;justify-content:center;font:500 50px Inter\">Start</div></div><div style=\"height:80px\"></div><div style=\"background:#1c1c1e;border-radius:40px;overflow:hidden;margin-bottom:40px\"><div style=\"display:flex;justify-content:space-between;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>Label</span><span style=\"color:#8e8e93\">Cookies</span></div><div style=\"display:flex;justify-content:space-between;padding:40px;border-bottom:2px solid #2c2c2e;font:400 46px Inter\"><span>When Timer Ends</span><span style=\"color:#8e8e93\">Radar ›</span></div></div></div>"
+  },
+  "remtoday": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Reminders",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:200px\"><div data-l=\"Scheduled\" style=\"font:700 90px Inter;color:#FF453A\">Scheduled</div><div style=\"margin-top:40px\"><div style=\"font:700 56px Inter\">Tomorrow</div><div style=\"display:flex;gap:30px;padding:26px 0;border-bottom:2px solid #2c2c2e\"><div style=\"width:56px;height:56px;border-radius:28px;border:4px solid #555;flex:none\"></div><div><div style=\"font:400 48px Inter\">Call the pharmacy about the refill</div><div style=\"font:400 38px Inter;color:#FF453A\">9:00 AM</div></div></div><div style=\"display:flex;gap:30px;padding:26px 0;border-bottom:2px solid #2c2c2e\"><div style=\"width:56px;height:56px;border-radius:28px;border:4px solid #555;flex:none\"></div><div><div style=\"font:400 48px Inter\">Plumber coming</div><div style=\"font:400 38px Inter;color:#FF453A\">1:00 PM</div></div></div></div><div style=\"margin-top:40px\"><div style=\"font:700 56px Inter\">Friday</div><div style=\"display:flex;gap:30px;padding:26px 0;border-bottom:2px solid #2c2c2e\"><div style=\"width:56px;height:56px;border-radius:28px;border:4px solid #555;flex:none\"></div><div><div style=\"font:400 48px Inter\">Mary's birthday: call her</div><div style=\"font:400 38px Inter;color:#FF453A\">All day</div></div></div></div><div style=\"margin-top:40px\"><div style=\"font:700 56px Inter\">Next Week</div><div style=\"display:flex;gap:30px;padding:26px 0;border-bottom:2px solid #2c2c2e\"><div style=\"width:56px;height:56px;border-radius:28px;border:4px solid #555;flex:none\"></div><div><div style=\"font:400 48px Inter\">Pay the water bill</div><div style=\"font:400 38px Inter;color:#FF453A\">Mon, 10:00 AM</div></div></div></div></div>"
+  },
+  "ftapp": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:200px\"><div style=\"font:700 96px Inter;margin-bottom:40px\">FaceTime</div><div style=\"display:flex;gap:30px;margin-bottom:60px\"><div data-l=\"Create Link\" style=\"flex:1;height:150px;border-radius:40px;background:#1c1c1e;display:flex;align-items:center;justify-content:center;gap:20px;font:600 46px Inter\">🔗 Create Link</div><div data-l=\"New FaceTime\" style=\"flex:1;height:150px;border-radius:40px;background:#30D158;display:flex;align-items:center;justify-content:center;gap:20px;font:600 46px Inter\">📹 New FaceTime</div></div><div style=\"font:600 44px Inter;color:#8e8e93;margin-bottom:10px\">Recent</div><div style=\"display:flex;align-items:center;gap:34px;padding:26px 0;border-bottom:2px solid #1c1c1e\"><div style=\"width:120px;height:120px;border-radius:60px;background:linear-gradient(160deg,#e7a39a,#b05a5a);font:600 54px Inter;display:flex;align-items:center;justify-content:center;flex:none\">M</div><div style=\"flex:1\"><div style=\"font:600 52px Inter\">Mary</div><div style=\"font:400 38px Inter;color:#8e8e93\">▶ FaceTime Video</div></div><div style=\"font:400 38px Inter;color:#8e8e93\">Sunday ⓘ</div></div><div style=\"display:flex;align-items:center;gap:34px;padding:26px 0;border-bottom:2px solid #1c1c1e\"><div style=\"width:120px;height:120px;border-radius:60px;background:linear-gradient(160deg,#9ac4e7,#4a6fa5);font:600 54px Inter;display:flex;align-items:center;justify-content:center;flex:none\">T</div><div style=\"flex:1\"><div style=\"font:600 52px Inter\">Tom, Mary & 1 more</div><div style=\"font:400 38px Inter;color:#8e8e93\">▶ Group FaceTime</div></div><div style=\"font:400 38px Inter;color:#8e8e93\">Sunday ⓘ</div></div><div style=\"display:flex;align-items:center;gap:34px;padding:26px 0;border-bottom:2px solid #1c1c1e\"><div style=\"width:120px;height:120px;border-radius:60px;background:linear-gradient(160deg,#c3a6e0,#7a5aa5);font:600 54px Inter;display:flex;align-items:center;justify-content:center;flex:none\">R</div><div style=\"flex:1\"><div style=\"font:600 52px Inter\">Aunt Ruth</div><div style=\"font:400 38px Inter;color:#8e8e93\">▶ FaceTime Video</div></div><div style=\"font:400 38px Inter;color:#8e8e93\">12/2 ⓘ</div></div><div style=\"display:flex;align-items:center;gap:34px;padding:26px 0;border-bottom:2px solid #1c1c1e\"><div style=\"width:120px;height:120px;border-radius:60px;background:linear-gradient(160deg,#a6e0b5,#4a9a6a);font:600 54px Inter;display:flex;align-items:center;justify-content:center;flex:none\">J</div><div style=\"flex:1\"><div style=\"font:600 52px Inter\">Jake</div><div style=\"font:400 38px Inter;color:#8e8e93\">▶ FaceTime Video</div></div><div style=\"font:400 38px Inter;color:#8e8e93\">11/28 ⓘ</div></div></div>",
+   "tapa": {
+    "New FaceTime": {
+     "go": "ftnew"
+    },
+    "Create Link": {
+     "go": "ftlink"
+    }
+   }
+  },
+  "ftnew": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:200px\"><div style=\"display:flex;justify-content:space-between;font:500 46px Inter;margin-bottom:40px\"><span style=\"color:#0A84FF\">Cancel</span><span style=\"font-weight:600\">New FaceTime</span><span style=\"width:120px\"></span></div><div style=\"font:400 48px Inter;padding:20px 0;border-bottom:2px solid #2c2c2e\"><span style=\"color:#8e8e93;margin-right:20px\">To:</span><span style=\"display:inline-block;padding:14px 30px;border-radius:40px;background:#0A84FF;font:500 44px Inter;margin:0 12px 12px 0\">Mary</span><span style=\"display:inline-block;width:5px;height:56px;background:#0A84FF;vertical-align:middle\"></span></div><div style=\"display:flex;align-items:center;gap:30px;padding:24px 0\"><div style=\"width:110px;height:110px;border-radius:55px;background:linear-gradient(160deg,#e7a39a,#b05a5a);font:600 50px Inter;display:flex;align-items:center;justify-content:center;flex:none\">M</div><div style=\"font:500 50px Inter\">Mary Harper</div></div><div style=\"display:flex;align-items:center;gap:30px;padding:24px 0\"><div style=\"width:110px;height:110px;border-radius:55px;background:linear-gradient(160deg,#9ac4e7,#4a6fa5);font:600 50px Inter;display:flex;align-items:center;justify-content:center;flex:none\">T</div><div style=\"font:500 50px Inter\">Mark</div></div><div data-l=\"FaceTime\" style=\"margin-top:50px;height:150px;border-radius:75px;background:#30D158;display:flex;align-items:center;justify-content:center;font:600 54px Inter\">📹 FaceTime</div></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:780px;background:#2b2b2e;display:flex;flex-direction:column;gap:22px;padding:30px 12px;box-sizing:border-box\"><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">q</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">w</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">e</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">r</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">t</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">y</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">u</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">i</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">o</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">p</div></div><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">a</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">s</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">d</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">f</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">g</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">h</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">j</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">k</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">l</div></div><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">z</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">x</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">c</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">v</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">b</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">n</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">m</div></div><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:700px;height:130px;border-radius:16px;background:#6b6b6f;font:400 44px Inter;display:flex;align-items:center;justify-content:center\">space</div><div style=\"width:240px;height:130px;border-radius:16px;background:#6b6b6f;font:500 44px Inter;display:flex;align-items:center;justify-content:center\">return</div></div></div>"
+  },
+  "ftnew2": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:200px\"><div style=\"display:flex;justify-content:space-between;font:500 46px Inter;margin-bottom:40px\"><span style=\"color:#0A84FF\">Cancel</span><span style=\"font-weight:600\">New FaceTime</span><span style=\"width:120px\"></span></div><div style=\"font:400 48px Inter;padding:20px 0;border-bottom:2px solid #2c2c2e\"><span style=\"color:#8e8e93;margin-right:20px\">To:</span><span style=\"display:inline-block;padding:14px 30px;border-radius:40px;background:#0A84FF;font:500 44px Inter;margin:0 12px 12px 0\">Mary</span><span style=\"display:inline-block;padding:14px 30px;border-radius:40px;background:#0A84FF;font:500 44px Inter;margin:0 12px 12px 0\">Tom</span><span style=\"display:inline-block;padding:14px 30px;border-radius:40px;background:#0A84FF;font:500 44px Inter;margin:0 12px 12px 0\">Aunt Ruth</span><span style=\"display:inline-block;width:5px;height:56px;background:#0A84FF;vertical-align:middle\"></span></div><div data-l=\"FaceTime\" style=\"margin-top:50px;height:150px;border-radius:75px;background:#30D158;display:flex;align-items:center;justify-content:center;font:600 54px Inter\">📹 FaceTime</div></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:780px;background:#2b2b2e;display:flex;flex-direction:column;gap:22px;padding:30px 12px;box-sizing:border-box\"><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">q</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">w</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">e</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">r</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">t</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">y</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">u</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">i</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">o</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">p</div></div><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">a</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">s</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">d</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">f</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">g</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">h</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">j</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">k</div><div style=\"width:96px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">l</div></div><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">z</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">x</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">c</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">v</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">b</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">n</div><div style=\"width:104px;height:130px;border-radius:16px;background:#6b6b6f;font:400 60px Inter;display:flex;align-items:center;justify-content:center\">m</div></div><div style=\"display:flex;justify-content:center;gap:18px\"><div style=\"width:700px;height:130px;border-radius:16px;background:#6b6b6f;font:400 44px Inter;display:flex;align-items:center;justify-content:center\">space</div><div style=\"width:240px;height:130px;border-radius:16px;background:#6b6b6f;font:500 44px Inter;display:flex;align-items:center;justify-content:center\">return</div></div></div>"
+  },
+  "ftcall": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;display:grid\"><div style=\"position:relative;border-radius:40px;overflow:hidden;background:linear-gradient(170deg,#f2c9a0,#a77b52)\"><div style=\"position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);width:46%;aspect-ratio:1;border-radius:50%;background:rgba(255,224,200,.9)\"><i style=\"position:absolute;left:30%;top:42%;width:9%;height:9%;border-radius:50%;background:#3a2a20\"></i><i style=\"position:absolute;right:30%;top:42%;width:9%;height:9%;border-radius:50%;background:#3a2a20\"></i><i style=\"position:absolute;left:32%;right:32%;top:58%;height:16%;border-bottom:8px solid #a0523c;border-radius:0 0 50% 50%\"></i><i style=\"position:absolute;left:-4%;right:-4%;top:-8%;height:38%;border-radius:50% 50% 20% 20%;background:rgba(90,60,40,.75)\"></i></div><div style=\"position:absolute;left:50%;bottom:-10%;transform:translateX(-50%);width:80%;height:40%;border-radius:50% 50% 0 0;background:rgba(0,0,0,.25)\"></div><div style=\"position:absolute;left:30px;bottom:24px;font:600 40px Inter\">Mary</div></div></div><div style=\"position:absolute;right:50px;top:1700px;width:300px;height:440px;border-radius:40px;overflow:hidden;border:4px solid rgba(255,255,255,.3)\"><div style=\"position:absolute;inset:0;display:grid\"><div style=\"position:relative;border-radius:40px;overflow:hidden;background:linear-gradient(170deg,#8aa0b8,#3d4f63)\"><div style=\"position:absolute;left:50%;top:34%;transform:translate(-50%,-50%);width:50%;aspect-ratio:1;border-radius:50%;background:rgba(255,224,200,.9)\"><i style=\"position:absolute;left:30%;top:42%;width:9%;height:9%;border-radius:50%;background:#3a2a20\"></i><i style=\"position:absolute;right:30%;top:42%;width:9%;height:9%;border-radius:50%;background:#3a2a20\"></i><i style=\"position:absolute;left:32%;right:32%;top:58%;height:16%;border-bottom:8px solid #a0523c;border-radius:0 0 50% 50%\"></i><i style=\"position:absolute;left:-4%;right:-4%;top:-8%;height:38%;border-radius:50% 50% 20% 20%;background:rgba(90,60,40,.75)\"></i></div><div style=\"position:absolute;left:50%;bottom:-10%;transform:translateX(-50%);width:80%;height:40%;border-radius:50% 50% 0 0;background:rgba(0,0,0,.25)\"></div><div style=\"position:absolute;left:30px;bottom:24px;font:600 40px Inter\"></div></div></div></div><div style=\"position:absolute;left:60px;right:60px;top:2250px;height:170px;border-radius:85px;background:rgba(40,40,44,.85);display:flex;align-items:center;justify-content:space-around;font:400 60px Inter\"><span>🔇</span><span>📹</span><span>⋯</span><span style=\"width:120px;height:120px;border-radius:60px;background:#FF3B30;display:flex;align-items:center;justify-content:center\">✕</span></div>"
+  },
+  "ftgroup": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:30px;right:30px;top:180px;height:2020px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1.3fr 1fr;gap:20px\"><div style=\"position:relative;border-radius:40px;grid-column:span 2;border:6px solid #fff;overflow:hidden;background:linear-gradient(170deg,#f2c9a0,#a77b52)\"><div style=\"position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);width:46%;aspect-ratio:1;border-radius:50%;background:rgba(255,224,200,.9)\"><i style=\"position:absolute;left:30%;top:42%;width:9%;height:9%;border-radius:50%;background:#3a2a20\"></i><i style=\"position:absolute;right:30%;top:42%;width:9%;height:9%;border-radius:50%;background:#3a2a20\"></i><i style=\"position:absolute;left:32%;right:32%;top:58%;height:16%;border-bottom:8px solid #a0523c;border-radius:0 0 50% 50%\"></i><i style=\"position:absolute;left:-4%;right:-4%;top:-8%;height:38%;border-radius:50% 50% 20% 20%;background:rgba(90,60,40,.75)\"></i></div><div style=\"position:absolute;left:50%;bottom:-10%;transform:translateX(-50%);width:80%;height:40%;border-radius:50% 50% 0 0;background:rgba(0,0,0,.25)\"></div><div style=\"position:absolute;left:30px;bottom:24px;font:600 40px Inter\">Mary</div></div><div style=\"position:relative;border-radius:40px;overflow:hidden;background:linear-gradient(170deg,#9ac4e7,#4a6fa5)\"><div style=\"position:absolute;left:50%;top:34%;transform:translate(-50%,-50%);width:50%;aspect-ratio:1;border-radius:50%;background:rgba(255,224,200,.9)\"><i style=\"position:absolute;left:30%;top:42%;width:9%;height:9%;border-radius:50%;background:#3a2a20\"></i><i style=\"position:absolute;right:30%;top:42%;width:9%;height:9%;border-radius:50%;background:#3a2a20\"></i><i style=\"position:absolute;left:32%;right:32%;top:58%;height:16%;border-bottom:8px solid #a0523c;border-radius:0 0 50% 50%\"></i><i style=\"position:absolute;left:-4%;right:-4%;top:-8%;height:38%;border-radius:50% 50% 20% 20%;background:rgba(90,60,40,.75)\"></i></div><div style=\"position:absolute;left:50%;bottom:-10%;transform:translateX(-50%);width:80%;height:40%;border-radius:50% 50% 0 0;background:rgba(0,0,0,.25)\"></div><div style=\"position:absolute;left:30px;bottom:24px;font:600 40px Inter\">Tom</div></div><div style=\"position:relative;border-radius:40px;overflow:hidden;background:linear-gradient(170deg,#c3a6e0,#7a5aa5)\"><div style=\"position:absolute;left:50%;top:34%;transform:translate(-50%,-50%);width:50%;aspect-ratio:1;border-radius:50%;background:rgba(255,224,200,.9)\"><i style=\"position:absolute;left:30%;top:42%;width:9%;height:9%;border-radius:50%;background:#3a2a20\"></i><i style=\"position:absolute;right:30%;top:42%;width:9%;height:9%;border-radius:50%;background:#3a2a20\"></i><i style=\"position:absolute;left:32%;right:32%;top:58%;height:16%;border-bottom:8px solid #a0523c;border-radius:0 0 50% 50%\"></i><i style=\"position:absolute;left:-4%;right:-4%;top:-8%;height:38%;border-radius:50% 50% 20% 20%;background:rgba(90,60,40,.75)\"></i></div><div style=\"position:absolute;left:50%;bottom:-10%;transform:translateX(-50%);width:80%;height:40%;border-radius:50% 50% 0 0;background:rgba(0,0,0,.25)\"></div><div style=\"position:absolute;left:30px;bottom:24px;font:600 40px Inter\">Aunt Ruth</div></div></div><div style=\"position:absolute;left:60px;right:60px;top:2250px;height:170px;border-radius:85px;background:rgba(40,40,44,.85);display:flex;align-items:center;justify-content:space-around;font:400 60px Inter\"><span>🔇</span><span>📹</span><span>⋯</span><span style=\"width:120px;height:120px;border-radius:60px;background:#FF3B30;display:flex;align-items:center;justify-content:center\">✕</span></div>"
+  },
+  "ftlink": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:200px\"><div style=\"font:700 96px Inter;margin-bottom:40px\">FaceTime</div><div style=\"display:flex;gap:30px;margin-bottom:60px\"><div data-l=\"Create Link\" style=\"flex:1;height:150px;border-radius:40px;background:#1c1c1e;display:flex;align-items:center;justify-content:center;gap:20px;font:600 46px Inter\">🔗 Create Link</div><div data-l=\"New FaceTime\" style=\"flex:1;height:150px;border-radius:40px;background:#30D158;display:flex;align-items:center;justify-content:center;gap:20px;font:600 46px Inter\">📹 New FaceTime</div></div><div style=\"font:600 44px Inter;color:#8e8e93;margin-bottom:10px\">Recent</div><div style=\"display:flex;align-items:center;gap:34px;padding:26px 0;border-bottom:2px solid #1c1c1e\"><div style=\"width:120px;height:120px;border-radius:60px;background:linear-gradient(160deg,#e7a39a,#b05a5a);font:600 54px Inter;display:flex;align-items:center;justify-content:center;flex:none\">M</div><div style=\"flex:1\"><div style=\"font:600 52px Inter\">Mary</div><div style=\"font:400 38px Inter;color:#8e8e93\">▶ FaceTime Video</div></div><div style=\"font:400 38px Inter;color:#8e8e93\">Sunday ⓘ</div></div><div style=\"display:flex;align-items:center;gap:34px;padding:26px 0;border-bottom:2px solid #1c1c1e\"><div style=\"width:120px;height:120px;border-radius:60px;background:linear-gradient(160deg,#9ac4e7,#4a6fa5);font:600 54px Inter;display:flex;align-items:center;justify-content:center;flex:none\">T</div><div style=\"flex:1\"><div style=\"font:600 52px Inter\">Tom, Mary & 1 more</div><div style=\"font:400 38px Inter;color:#8e8e93\">▶ Group FaceTime</div></div><div style=\"font:400 38px Inter;color:#8e8e93\">Sunday ⓘ</div></div><div style=\"display:flex;align-items:center;gap:34px;padding:26px 0;border-bottom:2px solid #1c1c1e\"><div style=\"width:120px;height:120px;border-radius:60px;background:linear-gradient(160deg,#c3a6e0,#7a5aa5);font:600 54px Inter;display:flex;align-items:center;justify-content:center;flex:none\">R</div><div style=\"flex:1\"><div style=\"font:600 52px Inter\">Aunt Ruth</div><div style=\"font:400 38px Inter;color:#8e8e93\">▶ FaceTime Video</div></div><div style=\"font:400 38px Inter;color:#8e8e93\">12/2 ⓘ</div></div><div style=\"display:flex;align-items:center;gap:34px;padding:26px 0;border-bottom:2px solid #1c1c1e\"><div style=\"width:120px;height:120px;border-radius:60px;background:linear-gradient(160deg,#a6e0b5,#4a9a6a);font:600 54px Inter;display:flex;align-items:center;justify-content:center;flex:none\">J</div><div style=\"flex:1\"><div style=\"font:600 52px Inter\">Jake</div><div style=\"font:400 38px Inter;color:#8e8e93\">▶ FaceTime Video</div></div><div style=\"font:400 38px Inter;color:#8e8e93\">11/28 ⓘ</div></div></div><div style=\"position:absolute;inset:0;background:#000;opacity:.6\"></div><div style=\"position:absolute;left:0;right:0;top:1100px;bottom:0;border-radius:60px 60px 0 0;background:#1c1c1e;padding:50px\"><div style=\"display:flex;align-items:center;gap:30px;margin-bottom:50px\"><div style=\"width:130px;height:130px;border-radius:30px;background:#30D158;display:flex;align-items:center;justify-content:center;font:400 70px Inter\">📹</div><div><div style=\"font:600 50px Inter\">FaceTime Link</div><div style=\"font:400 38px Inter;color:#8e8e93\">facetime.apple.com/join#v=1&p=…</div></div></div><div style=\"display:flex;gap:46px;margin-bottom:60px\"><div data-l=\"Messages\" style=\"text-align:center;width:170px\"><img src=\"apps/messages.png\" style=\"width:150px;height:150px;border-radius:34px\"><div style=\"font:400 36px Inter;margin-top:14px\">Messages</div></div><div style=\"text-align:center;width:170px\"><img src=\"apps/mail.png\" style=\"width:150px;height:150px;border-radius:34px\"><div style=\"font:400 36px Inter;margin-top:14px\">Mail</div></div><div style=\"text-align:center;width:170px\"><img src=\"apps/notes.png\" style=\"width:150px;height:150px;border-radius:34px\"><div style=\"font:400 36px Inter;margin-top:14px\">Notes</div></div></div><div class=\"grp\" style=\"margin:0;background:#2c2c2e\"><div class=\"row noic nochev\"><div class=\"l\">Copy Link</div></div><div class=\"row noic nochev\"><div class=\"l\">Add to Calendar</div></div></div></div>"
+  },
+  "ftmissed": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#3a3f4a,#15171c)\"></div><div style=\"position:absolute;top:400px;left:0;right:0;text-align:center\"><div style=\"margin:0 auto 40px;width:260px\"><div style=\"width:260px;height:260px;border-radius:130px;background:linear-gradient(160deg,#e7a39a,#b05a5a);font:600 117px Inter;display:flex;align-items:center;justify-content:center;flex:none\">M</div></div><div style=\"font:600 80px Inter\">Mary</div><div style=\"font:400 48px Inter;color:#d1d1d6;margin-top:16px\">Unavailable</div></div><div style=\"position:absolute;left:0;right:0;top:1850px;display:flex;justify-content:space-around\"><div style=\"text-align:center;width:300px\"><div style=\"width:200px;height:200px;border-radius:100px;margin:0 auto;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;font:400 84px Inter\">✕</div><div style=\"font:500 40px Inter;margin-top:20px\">Close</div></div><div data-l=\"Record Video\" style=\"text-align:center;width:300px\"><div style=\"width:200px;height:200px;border-radius:100px;margin:0 auto;background:#fff;display:flex;align-items:center;justify-content:center;font:400 84px Inter;color:#FF3B30\">⏺</div><div style=\"font:500 40px Inter;margin-top:20px\">Record Video</div></div><div style=\"text-align:center;width:300px\"><div style=\"width:200px;height:200px;border-radius:100px;margin:0 auto;background:#30D158;display:flex;align-items:center;justify-content:center;font:400 84px Inter\">📹</div><div style=\"font:500 40px Inter;margin-top:20px\">Call Again</div></div></div>"
+  },
+  "ftfire": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;display:grid\"><div style=\"position:relative;border-radius:40px;overflow:hidden;background:linear-gradient(170deg,#26304f,#0b0f22)\"><div style=\"position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);width:46%;aspect-ratio:1;border-radius:50%;background:rgba(255,224,200,.9)\"><i style=\"position:absolute;left:30%;top:42%;width:9%;height:9%;border-radius:50%;background:#3a2a20\"></i><i style=\"position:absolute;right:30%;top:42%;width:9%;height:9%;border-radius:50%;background:#3a2a20\"></i><i style=\"position:absolute;left:32%;right:32%;top:58%;height:16%;border-bottom:8px solid #a0523c;border-radius:0 0 50% 50%\"></i><i style=\"position:absolute;left:-4%;right:-4%;top:-8%;height:38%;border-radius:50% 50% 20% 20%;background:rgba(90,60,40,.75)\"></i></div><div style=\"position:absolute;left:50%;bottom:-10%;transform:translateX(-50%);width:80%;height:40%;border-radius:50% 50% 0 0;background:rgba(0,0,0,.25)\"></div><div style=\"position:absolute;left:30px;bottom:24px;font:600 40px Inter\">Mary</div></div></div><div data-l=\"Fireworks\" style=\"position:absolute;left:0;right:0;top:250px;height:1500px\"><div style=\"position:absolute;left:80px;top:60px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,#FFD60A 0 8%,transparent 9%),repeating-conic-gradient(#FFD60A 0 3deg,transparent 3deg 18deg);-webkit-mask:radial-gradient(circle,transparent 18%,#000 20%,#000 60%,transparent 62%);opacity:.95\"></div><div style=\"position:absolute;left:600px;top:0px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,#FF453A 0 8%,transparent 9%),repeating-conic-gradient(#FF453A 0 3deg,transparent 3deg 18deg);-webkit-mask:radial-gradient(circle,transparent 18%,#000 20%,#000 60%,transparent 62%);opacity:.95\"></div><div style=\"position:absolute;left:380px;top:520px;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,#30D158 0 8%,transparent 9%),repeating-conic-gradient(#30D158 0 3deg,transparent 3deg 18deg);-webkit-mask:radial-gradient(circle,transparent 18%,#000 20%,#000 60%,transparent 62%);opacity:.95\"></div><div style=\"position:absolute;left:-60px;top:720px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,#0A84FF 0 8%,transparent 9%),repeating-conic-gradient(#0A84FF 0 3deg,transparent 3deg 18deg);-webkit-mask:radial-gradient(circle,transparent 18%,#000 20%,#000 60%,transparent 62%);opacity:.95\"></div><div style=\"position:absolute;left:760px;top:760px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,#FF9F0A 0 8%,transparent 9%),repeating-conic-gradient(#FF9F0A 0 3deg,transparent 3deg 18deg);-webkit-mask:radial-gradient(circle,transparent 18%,#000 20%,#000 60%,transparent 62%);opacity:.95\"></div></div><div style=\"position:absolute;left:0;right:0;top:1420px;text-align:center;font:400 150px Inter\">👍 👍</div><div style=\"position:absolute;left:60px;right:60px;top:2250px;height:170px;border-radius:85px;background:rgba(40,40,44,.85);display:flex;align-items:center;justify-content:space-around;font:400 60px Inter\"><span>🔇</span><span>📹</span><span>⋯</span><span style=\"width:120px;height:120px;border-radius:60px;background:#FF3B30;display:flex;align-items:center;justify-content:center\">✕</span></div>"
+  }
+ },
+ "cartoes": {
+  "summary": {
+   "tipo": "lista",
+   "titulo": "13 settings to change",
+   "num": true,
+   "revelar": 1,
+   "itens": [
+    [
+     "Bold Text",
+     "ON"
+    ],
+    [
+     "Text Size",
+     "BIGGER"
+    ],
+    [
+     "Auto-Lock",
+     "2 MINUTES"
+    ],
+    [
+     "Battery Percentage",
+     "ON"
+    ],
+    [
+     "Charge Limit",
+     "80% (optional)"
+    ],
+    [
+     "Keyboard Haptic",
+     "ON"
+    ],
+    [
+     "Screen Unknown Callers",
+     "ASK REASON"
+    ],
+    [
+     "Ask to Join Networks",
+     "ASK"
+    ],
+    [
+     "AirDrop",
+     "CONTACTS ONLY"
+    ],
+    [
+     "Medical ID",
+     "SHOW WHEN LOCKED"
+    ],
+    [
+     "Prevent Lock to End Call",
+     "ON"
+    ],
+    [
+     "Shake to Undo",
+     "OFF"
+    ],
+    [
+     "Back Tap",
+     "SCREENSHOT"
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#26324a,#070a12)",
+   "rod": "Do number 11 tonight"
+  },
+  "summary@22": {
+   "tipo": "html",
+   "revelar": 1,
+   "html": "<style>\n#card-summary .tt{position:absolute;left:90px;right:90px;top:140px;text-align:center;font:900 92px 'Playfair Display',serif;color:#fff;line-height:1.08}\n#card-summary .st{position:absolute;left:120px;right:120px;top:270px;text-align:center;font:500 50px Inter;color:#cfd8e6;line-height:1.3}\n#card-summary li{all:unset;display:block}\n#card-summary .ln{display:flex;align-items:baseline;gap:16px;font-family:'Courier New',Consolas,monospace;color:#222;margin-bottom:38px}#card-summary .ln b{font-size:54px;white-space:nowrap}#card-summary .ln .d{flex:1;border-bottom:5px dotted #999;transform:translateY(-12px)}#card-summary .ln .pr{font-size:56px;font-weight:700}#card-summary .ln i{display:block;font-size:34px;font-style:normal;color:#666}</style><div style=\"position:absolute;left:330px;right:330px;top:90px;bottom:90px;background:#fbfaf5;box-shadow:0 30px 80px rgba(0,0,0,.5);padding:70px 70px;font-family:'Courier New',Consolas,monospace;color:#222;clip-path:polygon(0 0,100% 0,100% 98%,96% 100%,92% 98%,88% 100%,84% 98%,80% 100%,76% 98%,72% 100%,68% 98%,64% 100%,60% 98%,56% 100%,52% 98%,48% 100%,44% 98%,40% 100%,36% 98%,32% 100%,28% 98%,24% 100%,20% 98%,16% 100%,12% 98%,8% 100%,4% 98%,0 100%)\"><div style=\"text-align:center;font-size:66px;font-weight:700;letter-spacing:4px\">WALT'S RECEIPT</div><div style=\"text-align:center;font-size:36px;color:#666;margin:10px 0 50px\">7 free iPhone tools · already installed</div><li><div class=\"ln\"><div><b>1. Look Up</b><i>Photos › ⓘ</i></div><div class=\"d\"></div><div class=\"pr\">$0</div></div></li><li><div class=\"ln\"><div><b>2. Interpreter</b><i>Translate › Conversation</i></div><div class=\"d\"></div><div class=\"pr\">$0</div></div></li><li><div class=\"ln\"><div><b>3. Camera translator</b><i>Translate › Camera</i></div><div class=\"d\"></div><div class=\"pr\">$0</div></div></li><li><div class=\"ln\"><div><b>4. Copy words</b><i>Photos › Detect Text</i></div><div class=\"d\"></div><div class=\"pr\">$0</div></div></li><li data-k=\"5\"><div class=\"ln\"><div><b>5. Scanner</b><i>Notes › 📎 › Scan Documents</i></div><div class=\"d\"></div><div class=\"pr\">$0</div></div></li><li data-k=\"6\"><div class=\"ln\"><div><b>6. Signature</b><i>Markup › + › Add Signature</i></div><div class=\"d\"></div><div class=\"pr\">$0</div></div></li><li data-k=\"7\"><div class=\"ln\"><div><b>7. Filing cabinet</b><i>Files › ••• › Scan Documents</i></div><div class=\"d\"></div><div class=\"pr\">$0</div></div></li><li data-k=\"7\"><div style=\"border-top:5px dashed #333;margin-top:30px;padding-top:34px;display:flex;justify-content:space-between;align-items:center\"><b style=\"font-size:64px\">TOTAL</b><div style=\"font-size:72px;font-weight:700;border:8px solid #c0392b;color:#c0392b;border-radius:50%;padding:10px 40px;transform:rotate(-6deg)\">$0.00</div></div></li></div>",
+   "fundo": "radial-gradient(110% 90% at 50% 30%,#3a3f4a,#15171c)"
+  },
+  "wish": {
+   "tipo": "lista",
+   "titulo": "I wish someone had told me…",
+   "num": true,
+   "itens": [
+    [
+     "…I could take it back",
+     "Undo Send"
+    ],
+    [
+     "…I could fix a typo",
+     "Edit"
+    ],
+    [
+     "…my people could stay on top",
+     "Pin"
+    ],
+    [
+     "…I could READ voice messages",
+     "transcripts"
+    ],
+    [
+     "…I could send it later",
+     "Send Later"
+    ]
+   ],
+   "rod": "Five things about texting, from day one",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a0e,#140c03)"
+  },
+  "twominutes": {
+   "titulo": "The catch",
+   "emo": "⏱️",
+   "corpo": "Undo Send: <b>2 minutes</b>.<br>Edit: <b>15 minutes</b>.",
+   "rod": "Works best when everyone's iPhone is up to date"
+  },
+  "summary@34": {
+   "tipo": "lista",
+   "titulo": "Five texting wishes",
+   "num": true,
+   "revelar": 1,
+   "itens": [
+    [
+     "Undo Send",
+     "press and hold · 2 min"
+    ],
+    [
+     "Edit",
+     "press and hold · 15 min"
+    ],
+    [
+     "Pin",
+     "slide right · top of the list"
+    ],
+    [
+     "Voice messages",
+     "read the words"
+    ],
+    [
+     "Send Later",
+     "+ › Send Later"
+    ]
+   ],
+   "rod": "Pin your favorite person tonight",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a0e,#140c03)"
+  },
+  "h7": {
+   "titulo": "7:00 AM",
+   "emo": "⏰",
+   "corpo": "The alarm that<br><b>knows why</b>",
+   "rod": "A day with Walt",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a0a,#120a02)"
+  },
+  "h9": {
+   "titulo": "9:00 AM",
+   "emo": "📝",
+   "corpo": "The note that<br><b>taps your shoulder</b>",
+   "rod": "A day with Walt",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a0a,#120a02)"
+  },
+  "h11": {
+   "titulo": "11:00 AM",
+   "emo": "🛒",
+   "corpo": "The grocery list<br>that <b>sorts itself</b>",
+   "rod": "A day with Walt",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a0a,#120a02)"
+  },
+  "h14": {
+   "titulo": "2:00 PM",
+   "emo": "🦷",
+   "corpo": "<b>Two warnings</b>,<br>not one",
+   "rod": "A day with Walt",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a0a,#120a02)"
+  },
+  "h16": {
+   "titulo": "4:00 PM",
+   "emo": "🍪",
+   "corpo": "The kitchen timer<br><b>in your pocket</b>",
+   "rod": "A day with Walt",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a0a,#120a02)"
+  },
+  "h21": {
+   "titulo": "9:00 PM",
+   "emo": "🌙",
+   "corpo": "Tomorrow,<br><b>at a glance</b>",
+   "rod": "A day with Walt",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a0a,#120a02)"
+  },
+  "summary@47": {
+   "tipo": "lista",
+   "titulo": "A day with Walt",
+   "num": false,
+   "revelar": 1,
+   "itens": [
+    [
+     "7:00 Alarm",
+     "with a label, repeat"
+    ],
+    [
+     "9:00 Reminder",
+     "type it as you say it"
+    ],
+    [
+     "11:00 Groceries list",
+     "sorts itself by aisle"
+    ],
+    [
+     "2:00 Calendar",
+     "Alert + Second Alert"
+    ],
+    [
+     "4:00 Timer",
+     "goes where you go"
+    ],
+    [
+     "9:00 PM",
+     "Reminders › Scheduled"
+    ]
+   ],
+   "rod": "No more sticky notes",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d2a0a,#120a02)"
+  },
+  "old1": {
+   "tipo": "compara",
+   "titulo": "1. Seeing their face",
+   "esq": {
+    "t": "OLD WAY",
+    "itens": [
+     "A voice on the phone",
+     "“How big is the baby?”"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "NEW WAY",
+    "itens": [
+     "FaceTime video",
+     "See the baby yourself"
+    ],
+    "cls": "good"
+   },
+   "rod": "Family calls, then and now",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2210,#120802)"
+  },
+  "old2": {
+   "tipo": "compara",
+   "titulo": "2. The whole family",
+   "esq": {
+    "t": "OLD WAY",
+    "itens": [
+     "Three calls",
+     "Same news, three times"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "NEW WAY",
+    "itens": [
+     "One group call",
+     "Everyone at once"
+    ],
+    "cls": "good"
+   },
+   "rod": "Family calls, then and now",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2210,#120802)"
+  },
+  "old3": {
+   "tipo": "compara",
+   "titulo": "3. A different phone",
+   "esq": {
+    "t": "OLD WAY",
+    "itens": [
+     "“He doesn't have an iPhone”",
+     "Just a phone call"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "NEW WAY",
+    "itens": [
+     "Create Link",
+     "Joins from his browser"
+    ],
+    "cls": "good"
+   },
+   "rod": "Family calls, then and now",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2210,#120802)"
+  },
+  "old4": {
+   "tipo": "compara",
+   "titulo": "4. No answer",
+   "esq": {
+    "t": "OLD WAY",
+    "itens": [
+     "“Hi, it's Dad. Call me back.”",
+     "Nobody listens"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "NEW WAY",
+    "itens": [
+     "Record Video",
+     "They watch it ten times"
+    ],
+    "cls": "good"
+   },
+   "rod": "Family calls, then and now",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2210,#120802)"
+  },
+  "old5": {
+   "tipo": "compara",
+   "titulo": "5. Making them laugh",
+   "esq": {
+    "t": "OLD WAY",
+    "itens": [
+     "Tell a joke",
+     "Hope it lands"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "NEW WAY",
+    "itens": [
+     "Two thumbs up",
+     "Fireworks on screen"
+    ],
+    "cls": "good"
+   },
+   "rod": "Family calls, then and now",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2210,#120802)"
+  },
+  "summary@39": {
+   "tipo": "lista",
+   "titulo": "FaceTime, the new way",
+   "num": true,
+   "revelar": 1,
+   "itens": [
+    [
+     "See their face",
+     "FaceTime › New FaceTime"
+    ],
+    [
+     "Whole family",
+     "add more than one name"
+    ],
+    [
+     "Another kind of phone",
+     "Create Link › Messages"
+    ],
+    [
+     "No answer",
+     "Record Video"
+    ],
+    [
+     "Make them laugh",
+     "two thumbs up = fireworks"
+    ]
+   ],
+   "rod": "Same family, same love",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2210,#120802)"
+  }
+ }
+}

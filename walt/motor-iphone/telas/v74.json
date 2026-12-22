@@ -1,0 +1,391 @@
+{
+ "_doc": "Vídeo 74 — formato B, ladrões de iPhone. Telas v46 facepass + v53.",
+ "telas": {
+  "facepass": {
+   "title": "Face ID & Passcode",
+   "de": [
+    "settings",
+    "Face ID & Passcode"
+   ],
+   "groups": [
+    {
+     "h": "Use Face ID For:",
+     "rows": [
+      {
+       "l": "iPhone Unlock",
+       "tog": 1
+      },
+      {
+       "l": "iTunes & App Store",
+       "tog": 1
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "tog": 1
+      },
+      {
+       "l": "Password AutoFill",
+       "tog": 1
+      },
+      {
+       "l": "Other Apps",
+       "v": "4 Apps"
+      }
+     ],
+     "f": "iPhone can recognize the unique, three-dimensional features of your face to allow secure access to apps and payments. <a>About Face ID &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Set Up an Alternate Appearance",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Reset Face ID",
+       "red": 1
+      }
+     ]
+    },
+    {
+     "h": "Attention",
+     "rows": [
+      {
+       "l": "Require Attention for Face ID",
+       "tog": 1
+      },
+      {
+       "l": "Attention Aware Features",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Turn Passcode Off",
+       "blue": 1
+      },
+      {
+       "l": "Change Passcode",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Stolen Device Protection",
+       "v": "On"
+      }
+     ],
+     "f": "When your iPhone is away from familiar locations, some actions and settings changes require Face ID. <a>Learn more…</a>"
+    },
+    {
+     "h": "Allow Access When Locked:",
+     "rows": [
+      {
+       "l": "Today View and Search",
+       "tog": 1
+      },
+      {
+       "l": "Notification Center",
+       "tog": 1
+      },
+      {
+       "l": "Control Center",
+       "tog": 1
+      },
+      {
+       "l": "Lock Screen Widgets",
+       "tog": 1
+      },
+      {
+       "l": "Live Activities",
+       "tog": 1
+      },
+      {
+       "l": "Siri",
+       "tog": 0
+      },
+      {
+       "l": "Reply with Message",
+       "tog": 0
+      },
+      {
+       "l": "Home Control",
+       "tog": 1
+      },
+      {
+       "l": "Wallet",
+       "tog": 1
+      },
+      {
+       "l": "Return Missed Calls",
+       "tog": 1
+      },
+      {
+       "l": "Accessories",
+       "tog": 0
+      }
+     ],
+     "f": "Unlock iPhone to allow accessories to connect when it has been more than an hour since your iPhone was locked."
+    },
+    {
+     "rows": [
+      {
+       "l": "Erase Data",
+       "tog": 0
+      }
+     ],
+     "f": "Erase all data on this iPhone after 10 failed passcode attempts."
+    }
+   ]
+  },
+  "sdp": {
+   "title": "Stolen Device Protection",
+   "de": [
+    "facepass",
+    "Stolen Device Protection"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Stolen Device Protection",
+       "tog": 0,
+       "vk_on": {
+        "facepass|Stolen Device Protection": "On"
+       }
+      }
+     ],
+     "f": "When iPhone is away from familiar locations, some actions and settings changes require Face ID, and a security delay applies to some changes. <a>Learn more…</a>"
+    },
+    {
+     "h": "Require Security Delay",
+     "rows": [
+      {
+       "l": "Away from Familiar Locations",
+       "ck": 1
+      },
+      {
+       "l": "Always",
+       "ck": 0
+      }
+     ]
+    }
+   ]
+  },
+  "findmy": {
+   "title": "Find My",
+   "de": [
+    "appleacct",
+    "Find My"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Find My iPhone",
+       "v": "On",
+       "go": "findmyiphone"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Share My Location",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  },
+  "findmyiphone": {
+   "title": "Find My iPhone",
+   "de": [
+    "findmy",
+    "Find My iPhone"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Find My iPhone",
+       "tog": 1
+      }
+     ],
+     "f": "Locate, lock, or erase this iPhone and supported accessories. This iPhone cannot be erased and reactivated without your password."
+    },
+    {
+     "rows": [
+      {
+       "l": "Find My network",
+       "tog": 1
+      }
+     ],
+     "f": "Participating in the Find My network lets you locate this iPhone even when it’s offline."
+    },
+    {
+     "rows": [
+      {
+       "l": "Send Last Location",
+       "tog": 0
+      }
+     ],
+     "f": "Automatically send the location of this iPhone to Apple when the battery is critically low."
+    }
+   ]
+  },
+  "appleacct": {
+   "title": "Apple Account",
+   "acct": true,
+   "de": [
+    "settings",
+    "Walt Harper"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Personal Information",
+       "ic": "person"
+      },
+      {
+       "l": "Sign-In & Security",
+       "ic": "key",
+       "go": "signin"
+      },
+      {
+       "l": "Payment & Shipping",
+       "ic": "card",
+       "v": "Visa"
+      },
+      {
+       "l": "Subscriptions",
+       "ic": "subs",
+       "go": "subs"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "iCloud",
+       "ic": "icloud",
+       "v": "50 GB",
+       "go": "icloud"
+      },
+      {
+       "l": "Family",
+       "ic": "family",
+       "v": "Set Up"
+      },
+      {
+       "l": "Find My",
+       "ic": "findmy",
+       "go": "findmy"
+      },
+      {
+       "l": "Media & Purchases",
+       "ic": "media"
+      },
+      {
+       "l": "Sign in with Apple",
+       "ic": "siwa"
+      }
+     ]
+    },
+    {
+     "h": "Devices",
+     "rows": [
+      {
+       "l": "Walt's iPhone",
+       "ic": "iphone",
+       "sub": "This iPhone 17"
+      },
+      {
+       "l": "Walt's Old iPhone",
+       "ic": "iphone",
+       "sub": "iPhone 12",
+       "go": "olddevice"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Sign Out",
+       "red": 1,
+       "noic": 1,
+       "go": "signout"
+      }
+     ]
+    }
+   ]
+  },
+  "recovery": {
+   "title": "Recovery Contacts",
+   "de": [
+    "signin",
+    "Recovery Contacts"
+   ],
+   "intro": "A recovery contact is someone you trust who can help you get back into your account if you ever forget your password.",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Add Recovery Contact",
+       "blue": 1
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "summary": {
+   "tipo": "lista",
+   "titulo": "Make your iPhone worthless to thieves",
+   "num": true,
+   "revelar": 0,
+   "itens": [
+    [
+     "Hide your passcode",
+     "face in public · cup your hand"
+    ],
+    [
+     "Stolen Device Protection",
+     "on"
+    ],
+    [
+     "Longer passcode",
+     "Control Center off when locked"
+    ],
+    [
+     "Find My",
+     "all three on · Activation Lock"
+    ],
+    [
+     "Apple never texts",
+     "never give your Apple password"
+    ],
+    [
+     "Number lock PIN",
+     "no service at home? call now"
+    ],
+    [
+     "Recovery contact",
+     "front pocket, not the table"
+    ]
+   ],
+   "rod": "Walter Harper Tips",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3d1414,#120303)"
+  }
+ },
+ "fundo": "radial-gradient(110% 90% at 50% 25%,#3d1414,#120303)"
+}

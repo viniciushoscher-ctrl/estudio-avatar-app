@@ -1,0 +1,13 @@
+from edita import E
+e = E(69)
+e.troca(1, "Somewhere right now, in an office with a hundred desks, a young man in a headset is reading a list of names. Phone numbers, ages, towns. He dials one, waits three rings, and moves on to the next.")
+e.troca(2, "He's polite. He's patient. He has an answer ready for anything you might say. And somewhere on his list today, there's a name that looks a lot like yours.")
+e.troca(3, "He didn't pick you at random. Your name was bought, for a few cents, from a list sold to people like him. Today I'm going to show you how that list is made, and how to get off it.")
+e.tag(3, "hit", "você foi comprado", "seu nome foi vendido por centavos")
+e.troca(4, "I'm Walt. Six parts, about half an hour. We'll go inside a scam office, see the three buttons they push, follow the money, practice on the six calls you're most likely to get, and what to do in the first hour if it ever happens to you. And in between, three settings that make you a lot harder to reach.")
+e.tag(5, "whoosh", "imagem errada", "não é um homem no porão, é um escritório")
+e.tag(7, "typing", "o roteiro deles", "tem resposta pronta para tudo que você disser")
+e.tag(9, "cash", "time de vendas", "quadro com quem pegou dinheiro no dia")
+e.tag(13, "hit", "o tamanho", "US$ 7,7 bi perdidos por 60+ em um ano (FBI)")
+e.tag(15, "ding", "boa notícia", "3 em cada 4 idosos que relatam não perderam nada")
+e.grava()

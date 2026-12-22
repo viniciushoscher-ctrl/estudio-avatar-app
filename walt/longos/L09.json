@@ -1,0 +1,80 @@
+{
+ "num": 68,
+ "titulo": "If You Fell Right Now, Would Your iPhone Get You Help in Time?",
+ "cap0": "If you fell right now",
+ "nomes_partes": [
+  "If you fell right now",
+  "Spot the fake bank website",
+  "What your iPhone really costs each month",
+  "Knock twice on the back of your iPhone"
+ ],
+ "thumb": "sem original (não é parasita): fazer no estilo das parasitas",
+ "descricao": "Get your iPhone ready to call for help if you fall, then spot a fake bank website before it gets your password, add up what your iPhone really costs each month, and use the hidden Back Tap button. For iPhone users over 60.",
+ "abertura": [],
+ "partes": [
+  {
+   "v": 18,
+   "cortar": [
+    55,
+    56,
+    57,
+    58,
+    59
+   ],
+   "trocar": {
+    "4": [
+     "[w: fala-378] First, something most people don't know. Your iPhone can't feel a fall by itself. It needs one move from you.",
+     "[w: NOVA] This is the complete guide, about half an hour. After the fall, three more parts. Spotting a fake bank website.",
+     "[w: NOVA] Adding up what your iPhone really costs you each month. And a hidden button on the back of your phone. Chapters are in the description."
+    ]
+   },
+   "depois": [
+    "[w: NOVA] Part two is a game. Real or fake. Four bank websites, and only some of them are real."
+   ]
+  },
+  {
+   "v": 17,
+   "cortar": [
+    13,
+    59,
+    60
+   ],
+   "depois": [
+    "[w: NOVA] In part three, grab a pen. We're adding up what your iPhone really costs you, every single month."
+   ]
+  },
+  {
+   "v": 13,
+   "cortar": [
+    16,
+    17,
+    43,
+    44,
+    45,
+    70,
+    71
+   ],
+   "depois": [
+    "[w: NOVA] And the last part. Knock twice on the back of your iPhone, and watch what happens."
+   ]
+  },
+  {
+   "v": 23,
+   "cortar": [
+    13,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71
+   ]
+  }
+ ],
+ "final": [
+  "[w: NOVA] That's everything. Help when you fall, fake websites, your real monthly cost, and a secret button. You did the whole thing.",
+  "[w: NOVA] Every step from today is in my printable workbook, with a box to tick. The link is at the top of the description.",
+  "[w: NOVA] Tell me below. Did you set up the fall settings today? I read every comment.",
+  "[w: NOVA] [end] Talk soon. I'm Walt. Take good care of yourself."
+ ]
+}

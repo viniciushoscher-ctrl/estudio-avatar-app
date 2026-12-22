@@ -1,0 +1,12 @@
+from edita import E
+e = E(75)
+e.depois(40, "[w: NOVA] One more thing about Medicare. Read your Medicare statements when they come, the ones that list what was billed. If you see a test or a brace you never got, call Medicare. That's often the first sign someone has your number.")
+e.depois(43, "[b: social security card on a table next to a pen | social security card] And remember, the government doesn't call out of the blue to ask for your Social Security number. They already have it. Anyone who asks you to read it to them is fishing.")
+e.depois(68, "[w: NOVA] My wife once got a letter saying she'd won a cruise. She'd never entered anything in her life. She hung it on the fridge for a month, as a joke. Then it went in the recycling, where it belonged.")
+e.depois(83, "[b: hand typing a web address into a browser on a phone | browser, typing] If you're not sure a charity is real, look it up on a charity watchdog site before you give. And remember, after a disaster, the need lasts for months. There's no rush to give today, to a stranger on the phone.")
+e.depois(88, "[b: person working on a laptop at a kitchen table at night | laptop, night] These often start with a text from a recruiter you never contacted. A real company doesn't hire you by text message, and it never asks you to pay to start working.")
+e.depois(103, "[w: NOVA] [p: Protect someone who lives alone] Before the master sentence, one more thing, for anyone who has a parent or a friend living alone. You can't stop every call. But you can make them a lot easier to spot.")
+e.depois(103, "[b: grandfather and grandson looking at a phone together on a sofa | grandfather, grandson] Sit down with their phone together. Turn on Screen Unknown Callers and Filter Unknown Senders. Put the bank's real number, the doctor's number, and family numbers in the contacts, with clear names. Then any call that matters will show a name they know.")
+e.depois(103, "[b: index card with handwriting stuck to a refrigerator | note, refrigerator] And put the family code word, and the sentence we're about to learn, on a card on the fridge. Not the passwords. Just the sentence. When someone's scared, they don't remember advice. They remember what's in front of them.")
+e.depois(103, "[w: NOVA] And call them, just to chat, more often. Scammers look for people nobody's checking on. A weekly phone call from family is one of the best scam blockers there is. It's also just nice.")
+e.grava()

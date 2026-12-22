@@ -1,0 +1,237 @@
+[w: fala-1485] Your iPhone knows where you sleep, where you shop, and what time you leave for church on Sunday morning. That part, most people already suspect, and they're right.
+[w: fala-1486] What most people don't suspect is the next part. Some of the apps on your phone know it too. The weather app. A game. A coupon app. And they don't always keep it to themselves.
+[sfx: cash @0:25] [virada: dinheiro | localização de apps é vendida (casos da FTC)] [w: fala-1487] Some of it gets sold. The Federal Trade Commission has gone after companies for selling location data that could show who visited a doctor's office, or a place of worship.
+[w: fala-1488] It's not a spy movie. It's a handful of settings that came turned on, and permissions you tapped yes to years ago. Today we'll turn off six of them. Four about tracking, two about listening.
+[sfx: shutter @0:50] [virada: foto delatora | a foto enviada pode levar o local exato] [w: fala-1489] And stay for number four. Every picture you send can carry a little note that says exactly where you were standing when you took it. Your front porch included.
+[w: fala-1845] After the six, three more parts. Who can see where you are right now. The bedtime charging mistake that ages your phone.
+[w: fala-1846] And a tour of your Photos app, room by room. About half an hour, chapters in the description. Let's open your phone's diary.
+[a: root] [p: #1  Your phone's diary] Number one. Open Settings. That's the gray icon with the gear. Tap Privacy and Security, then Location Services.
+[a: go locservices] Scroll all the way down, and tap System Services.
+[a: go systemservices] Near the bottom, tap Significant Locations and Routes. Use your face or passcode.
+[sfx: ding @1:37] [virada: o diário | casa 200 vezes, igreja, mercado, médico] [a: go sigloc] This is the list. Home, two hundred times. Church. The grocery store. The doctor. Your phone learned your routine.
+[a: hl Doctor's Office] Look at this one. The doctor's office. Every visit, with the time you arrived and the time you left. That's not something I'd want on a phone that might get lost at the pharmacy.
+[sfx: whoosh @1:58] [virada: os dois lados | a Apple não lê, mas quem tem sua senha lê] [a: hl Summary] To be fair, Apple says this list is encrypted, and Apple can't read it. But anyone who has your passcode can. And you never asked for a diary in the first place.
+[a: off Significant Locations & Routes] Turn it off. Then tap Clear History at the bottom, to erase what it already wrote down.
+[p: Settings › Privacy & Security › Location Services › System Services › Significant Locations & Routes] Settings. Privacy and Security. Location Services. System Services. Significant Locations and Routes. Pause here, and do it with me.
+[pausa: 5] Take your time. I'll wait.
+[w: fala-1490] There you go. The diary is closed, and the pages are gone.
+[a: root] [a: go locservices] [a: go systemservices] While we're on that screen, two more switches near the bottom. iPhone Analytics, and Improve Maps.
+[sfx: tick @2:45] [virada: relatório com mapa | o relatório diário inclui onde o celular esteve] [a: off iPhone Analytics] iPhone Analytics sends Apple where your phone was, along with its daily report. Off.
+[a: hl Improve Maps] Improve Maps shares your trips to help Apple fix its maps. Nice of you, but not required. If it's on, turn it off. Your maps keep working exactly the same.
+[sfx: lock @3:02] [virada: o que NÃO desligar | SOS e Buscar iPhone ficam ligados] [a: hl Emergency Calls & SOS] And leave Emergency Calls and SOS, and Find My iPhone, turned on. Those help you on your worst day. Never turn those off.
+[a: root] [p: #2  Apps that always see you] Number two. Back to Location Services. This time, look at the list of apps.
+[a: go locservices] Each app says Never, Ask, While Using, or Always. Always means the app knows where you are, even when you're not using it.
+[a: go loc-weather] Tap any app that says Always. Unless it's something like Find My, pick While Using the App.
+[a: check While Using the App] And if an app has no business knowing where you are, a game, a coupon app, pick Never.
+[a: hl Ask Next Time Or When I Share] There's also Ask Next Time. That one is nice for apps you rarely use. The app has to ask you each time, and you decide right then.
+Here's a tip from my neighbor Frank. Once a month, while the coffee brews, open this list and read it top to bottom. New apps sneak in. It takes two minutes.
+[a: off Precise Location] While you're here, Precise Location. Off, for apps that only need your town, not your front door.
+[p: Settings › Privacy & Security › Location Services] Settings. Privacy and Security. Location Services. Go down the whole list.
+[w: fala-1491] I found a recipe app set to Always. My meatloaf doesn't need to know where I am.
+[w: fala-1492] So where does that location go? Some apps sell it to companies called data brokers. They package it, and resell it.
+[w: fala-1493] The government has gone after some of these companies for selling where people went. Doctor's offices, churches, shelters.
+[w: fala-1494] You can't call every data broker in America. But you can stop the app from collecting it. That's what we just did.
+[w: fala-1495] [qr] All six of these, with a box to check for each, are in a workbook you print at home. Point your camera at this square.
+[w: fala-1496] Take your time with the camera. It's in the description too. Number three.
+[a: root] [p: #3  Apps that scan around you] Number three. Settings, Privacy and Security, Bluetooth.
+[a: go bluetooth-priv] These apps can use Bluetooth. Your hearing aids and your car need it. But some apps use Bluetooth to notice which stores and beacons you walk past. That's tracking too.
+[a: off Coupon Hunter] A coupon app with Bluetooth? Off.
+[a: off Word Garden] A word game? Off. Leave on only the things you actually connect to.
+[a: hl Hearing Aid] Hearing aids, the car, the bathroom scale if you use it. Those stay green. Bluetooth is how they talk to your phone.
+[p: Settings › Privacy & Security › Bluetooth] Settings. Privacy and Security. Bluetooth.
+[w: fala-1497] Now number four. The note hiding in your pictures.
+[a: home] [p: #4  Where your photos were taken] Number four. When you take a picture, your phone can write down where you were standing, right inside the photo.
+[a: go photo] So when you text a picture of your new porch to a stranger selling a lawn mower, you might be sending your address with it.
+[a: hl Info] Want to see the note for yourself? Open any picture, and swipe up, or tap the little i. If there's a map, the photo knows where it was taken.
+[a: go sharesheet] Here's the fix, photo by photo. Tap Share, and at the top, tap Options.
+[a: go shareoptions] Turn off Location. Now that photo goes out without the note. The picture looks exactly the same.
+[a: off Location] Do this when you share with people you don't know well.
+[a: hl All Photos Data] And look right below. All Photos Data. That sends everything about the picture, including the date, what camera took it, and more. For a lawn mower sale, nobody needs that either. Leave it off.
+[a: root] [a: go loc-camera] And if you'd rather your camera never write it down, go to Settings, Privacy and Security, Location Services, Camera, and pick Never.
+[a: check Never] I keep mine on While Using, so I can find my vacation pictures on a map. Your choice.
+[p: Settings › Privacy & Security › Location Services › Camera] Settings. Privacy and Security. Location Services. Camera.
+[a: root] [p: #5  Apps that can listen] Now, listening. Number five. Settings, Privacy and Security, Microphone.
+[a: go mic] Every app here can use your microphone when it's open. Phone calls, FaceTime, Voice Memos. Fine.
+[a: off Coupon Hub] A coupon app? Off. A puzzle game? Off.
+[a: off Daily Puzzles] If an app really needs it later, it will ask you again.
+[a: hl Hearing Helper] Your hearing aid app is a different story. That one needs to hear the room. It's on, and it stays on.
+[p: Settings › Privacy & Security › Microphone] Settings. Privacy and Security. Microphone.
+Next door, in Speech Recognition, use the same rule. If you don't talk to the app, it doesn't need it.
+[a: card dot] And remember the orange dot at the top of your screen. If it's there, and you're not on a call, an app is using your microphone right now. Swipe down from the top right to see which one.
+[a: root] [p: #6  Siri always waiting] And number six. In Settings, tap Siri, then Requests.
+[a: go sirireq] If it says Siri or Hey Siri, your phone is always waiting to hear those words. If you never use them, pick Off.
+[a: check Off] You can still use Siri. Just hold the side button.
+[a: hl Press Side Button for Siri] Make sure Press Side Button for Siri stays on. Siri listens only when you press. Not while you're telling your wife about the new truck you want.
+[p: Settings › Siri › Requests] Settings. Siri. Requests. Off. On older software, it's called Listen for, under Apple Intelligence and Siri.
+[w: fala-1500] That's all six. Your phone still knows what it needs. It just stopped knowing what it doesn't.
+[w: fala-1501] And none of this was hard. No apps to buy, nothing to download. Just a few switches, in the right places.
+[w: fala-1502] Share this with one friend who has an iPhone. Sit with them, and do it together. That's how I learned half of what I know.
+[a: card summary] [p: Recap  Tracking & listening] Here's the whole list. Take a picture of your screen.
+[a: reveal 2] Significant Locations off. Apps on Always, changed to While Using.
+[a: reveal 4] Bluetooth off for apps you don't connect to. Location off when you share a photo.
+[a: reveal 6] Microphone off for apps that don't need it. And Siri Requests, off.
+[w: fala-1847] Part two. Three questions to ask your iPhone, to see who can find you right now.
+[w: fala-405] Three questions. Who can see where you are? Who can look at your photos? And which phones are signed in as you?
+[w: fala-406] Most people answer, nobody, nobody, and only mine. Then they open one screen on their iPhone, and the answers change.
+[w: fala-407] A neighbor from an old bus trip. An app you forgot. An iPad you gave away years ago. All still connected.
+[w: fala-408] So today we investigate, like detectives with reading glasses. Grab your iPhone. Question one starts right now.
+[a: home] [p: Question 1  Who sees where you are?] Find the Find My app on your home screen. It's the green one, with a blue dot in the middle. Tap it.
+[a: go findmypeople] Look at the very bottom of the screen. There's a row of tabs. Tap the one that says People. If your screen looks a bit different, just look for that word.
+[p: Find My › People] The path is short. Find My. Then People. If you keep a notebook for these things, write it down now.
+[pausa: 5] Every name in this list is connected to you. Some share their location with you. Some can see yours. Some do both. If you're in Family Sharing, your family may show up here on their own.
+[a: go findmyperson] Tap one name, and read the buttons. If you see Stop Sharing My Location, then yes, that person can see where your iPhone is, right now, today.
+[w: fala-409] For your own children, that might be exactly what you want. That's fine. We're hunting for the names you forgot.
+[a: hl Stop Sharing My Location] If it's someone who doesn't need to know anymore, tap Stop Sharing My Location, and confirm.
+Apple says the other person may notice that you stopped. On some older iPhones, they may even get a message about it.
+[w: fala-412] If that could cause trouble in your home, talk to someone you trust before you touch anything. You come first.
+[a: hl Hide Location] There's also a gentler choice. Tap More, then Hide Location. It pauses sharing, and it turns itself back on the next day.
+[a: go findmyme] Now tap Me, at the bottom. The switch called Share My Location stops sharing with everybody at once, if you ever want that.
+[a: hl Share My Location] And if a family member shares with you, and you share with them on purpose, that's perfectly fine. Leave it alone. This is only about the names you forgot.
+[a: hl Notifications About You] Scroll down to Notifications About You. If someone asked to be told when you leave home, or when you arrive somewhere, their name is listed right here.
+I've heard of people who set one of those up for a single holiday visit, and it kept running for years. Nobody remembered it was there.
+[w: fala-413] So. Question one. Who sees where you are? Now you know, and you decided. On to the photos.
+[a: go settings] [p: Question 2  Who sees your photos?] Close Find My, and open Settings. Scroll down a little, and tap Privacy and Security.
+[a: go privacy] Keep going toward the bottom of this screen, until you find Safety Check. Tap it.
+[a: go safetycheck] [p: Settings › Privacy & Security › Safety Check] Once more, slowly. Settings. Privacy and Security. Safety Check. Take a moment to copy that.
+[pausa: 5] [a: hl Manage Sharing & Access] There are two big buttons. Leave the top one, Emergency Reset, alone for now. Tap the second one, Manage Sharing and Access. It may ask for your face, or your passcode.
+[w: fala-414] Nothing changes on this screen unless you say so. It's a window, not a trap door. Look around freely.
+[a: go sharingpeople] First you see People. Under each name, in small gray letters, it tells you what you share with them. Location. A calendar. A note. And very often, a shared album of photos.
+[a: check Dave Miller] If a name surprises you, tap the circle beside it, then tap Review Sharing. You'll see each thing, one at a time, with a button to Stop Sharing.
+A shared album from a cruise many years ago can still be open to everyone you invited back then. Every new photo you add to it, they see too.
+[a: hl Apps] Next comes a list of Apps. These are the apps that can reach your photos, your camera, your location, and more. If you don't use an app anymore, stop its access here.
+For example, a weather app needs your location to tell you if rain is coming. A flashlight app does not. If an app's reason doesn't make sense to you, it doesn't need the access.
+[a: tap Continue] Tap Continue when you're done. The next screens cover your devices and your account. We'll get there another way in a few minutes.
+[w: fala-415] Now, apps are sneaky in a polite way. Some only see a few photos. Others see every single one.
+[a: go photosperm] [p: Settings › Privacy & Security › Photos] Here's how to tell them apart. Go back to Privacy and Security, and this time tap Photos. It's in the list near the top.
+[a: hl Full Access] Next to each app, you'll see a few words. Full Access means that app can see your whole library. Limited Access means only the photos you picked. None means none.
+Ask yourself one question for each app. Does a card game really need every picture of my grandchildren? If not, tap the app, and choose Limited Access, or None.
+[a: go cameraperm] One more place to peek, while you're in there. Go back one screen, tap Camera, and look at that list too. If an app you never use can open your camera, switch it off.
+Your camera still takes pictures. Your photos stay right where they are. You're only closing a window that was left open.
+[w: fala-416] [a: card guide] Quick word. Every screen we've opened today is written down in The Phone Security Guide, a workbook you print.
+[w: fala-417] [quadro] It works for iPhone, and for Android too. Each step has a little box you tick with a pen.
+[w: fala-418] [quadro] You'll find the link pinned in the first comment, and again up top in the description. Now, question three.
+[a: go settings] [p: Question 3  Which phones are signed in as you?] Back to Settings. This time, tap your own name, at the very top of the screen.
+[a: go appleacct@19] Scroll down, past all the buttons. At the bottom, you'll find a list of every device signed in with your Apple Account. The phone in your hand comes first.
+[p: Settings › (your name) › your devices] Settings. Your name. Then scroll down to the devices. Jot that one down if you like.
+[pausa: 5] Read each one carefully. An iPad you handed to a grandchild. The phone you traded in. A computer whose name means nothing to you at all.
+Some names are easy to recognize. Others look like a jumble of letters and numbers. That's often a Windows computer. If you don't own one, that's worth a closer look.
+Why does it matter? A device signed in as you can often see your photos, your notes, and where your iPhone is. Even from a drawer in another state.
+[a: go device] If one doesn't belong to you anymore, tap it, then tap Remove from Account, and confirm. If it was lost or stolen, use Find My to lock it first.
+A little catch. If that device is still signed in somewhere, it can show up again. So sign out on that device as well, when you can.
+[a: go signin@19] While you're here, go back, and tap Sign-In and Security. Look at the email addresses and phone numbers at the top. That's where your security codes are sent.
+[a: hl Email & Phone Numbers] Every number there should be yours, or belong to someone you truly trust. An old number from a phone you gave up is a door left unlocked. Remove it.
+[a: hl Two-Factor Authentication] Below that, Two-Factor Authentication should say On. And if anyone else ever knew your Apple password, tap Change Password, and pick a new one nobody in the house could guess.
+[w: fala-419] So. Question three. Which phones are signed in as you? Only the ones in your own house. Case closed.
+[w: fala-420] But what if the answers frightened you? Someone you no longer trust, and you need them out, fast?
+[a: go safetycheck] [p: Emergency Reset · Quick Exit] Go back to Safety Check. That top button we skipped, Emergency Reset, stops sharing with all people and all apps in one go.
+[a: hl Emergency Reset] Then it walks you through your devices, your phone numbers, your password, your emergency contacts, and your passcode and Face ID.
+[a: hl Quick Exit] And look at the top right corner. Quick Exit. One tap, Settings closes, and you're back at your home screen. Anything you already changed stays changed.
+Most days you'll never need either button. But it's good to know where they live, the same way you know where the fire extinguisher is in your kitchen.
+[w: fala-421] And if you ever feel unsafe, call nine one one. A setting on a phone never replaces real help.
+[a: card summary@19] [w: fala-422] Let's answer our three questions one more time. Who sees where you are? Find My, People, and Safety Check.
+[a: reveal 5] [w: fala-423] Who sees your photos? Shared albums and app access. Which phones are you? Your device list, and your phone numbers.
+[w: fala-1848] Part three. There's a bedtime charging mistake that's quietly aging your iPhone. Let's fix it tonight.
+[w: fala-645] Almost everybody makes the same charging mistake. Maybe you made it last night. Plenty of my friends make it every night.
+[w: fala-646] You plug the phone in at bedtime, tuck it under the pillow or the blanket, and leave it at full until morning.
+[w: fala-647] Hours sitting at full, plus heat with nowhere to go. That's the pair that wears out a battery before its time.
+[w: fala-648] So here are four better habits, and why each one works. Keep your phone in your hand for the first one.
+[a: go settings] [p: Habit 1  Stop short of full] Open Settings, and tap Battery. It's in the top group, next to a green battery icon.
+[a: go battery] Now tap Charging. This screen is on the iPhone fifteen and newer, including the iPhone seventeen.
+[a: go charging] [p: Settings › Battery › Charging] So it's Settings, Battery, Charging. Write that one on a sticky note.
+[pausa: 5] [a: hl Charge Limit] At the top, you'll see Charge Limit. It's a slider that goes from eighty percent up to one hundred.
+[a: check 80%] Slide it to eighty. Now your iPhone stops at about eighty percent and waits there, instead of sitting at the very top all night long.
+[w: fala-649] Here's the why. A battery is a bit like a rubber band. Stretched all the way, for hours, it tires out sooner.
+[w: fala-650] But don't pick eighty if you need every drop by suppertime. A phone that dies at four o'clock helps nobody.
+[a: check 90%] So here's my rule of thumb. Lots of battery left at bedtime? Eighty, or eighty-five. Tight days? Ninety. Very long days? Leave it at one hundred.
+And you can change it any day. Long trip tomorrow? Slide it up to one hundred tonight, and back down once you're home again.
+Every so often, your iPhone will still charge all the way to one hundred. That's on purpose. It keeps the battery reading honest.
+Now, notice what the mistake really is. Your iPhone never overcharges. It stops on its own. The trouble is the hours it spends sitting at the very top.
+[w: fala-652] Alright, back to the charging screen. This first habit has a second half.
+[a: check 100%] [p: At 100%  Optimized Battery Charging → ON] If you kept the limit at one hundred, look just below the slider.
+[a: on Optimized Battery Charging] There's a switch called Optimized Battery Charging. Make sure it's green. It only shows up when the limit is set to one hundred.
+[p: Older iPhones: Settings › Battery › Battery Health & Charging] On an iPhone fourteen or older, there's no Charging screen. Go to Settings, Battery, Battery Health and Charging. The same switch lives there.
+And here's the why. Your iPhone learns when you usually unplug in the morning. On a long night, it holds at eighty percent, then finishes the last bit shortly before you get up.
+It needs a little time to learn your routine. And it works best when you charge in the same place, for several hours at a stretch, like on your nightstand.
+[a: card lockcharge] When it's holding, a note on the lock screen tells you when charging will finish. In a hurry? Touch and hold that note, and tap Charge Now.
+That's handy before an early doctor's appointment, or a long drive to see the grandkids. Full when you need it, gentle when you don't.
+People often ask me which one is better, the limit or this switch. Both help. The limit protects a little more. The switch is easier, because you never notice it working.
+[w: fala-653] So that's habit one. Don't park at the top all night. Your iPhone can do the parking for you.
+[a: card heat] [p: Habit 2  Charge in open air] Habit two. Charge in open air, on a hard surface. Never under the pillow, and never under the blanket.
+The why. Charging always makes a little warmth. On a nightstand, that warmth just floats away. Under a pillow, it has nowhere to go, and the phone slowly bakes.
+Apple's own advice is that high heat can permanently damage a battery's capacity. Permanently. Once that capacity is gone, it doesn't come back.
+[w: fala-654] I know. The phone is your alarm clock and your night light. Fine. Just put it beside the bed, not in it.
+Two more heat rules. If the phone gets hot while it charges, slip it out of its case. Apple suggests that one too. And never leave it charging on a sunny dashboard, or on a windowsill.
+Think of where you'd keep a basket of fresh bread. Somewhere airy, out of the sun, away from the stove. Your phone likes those same spots.
+[a: card lockhold] If it does get too warm, your iPhone protects itself. You might see Charging On Hold on the lock screen. Let it cool down somewhere shady, and charging picks back up by itself.
+Not in the freezer, and not in the fridge, please. Room temperature does the job. Cold is a different story, by the way. A cold phone may run down faster for a while, but it recovers once it warms up.
+[a: card charger] [p: Habit 3  A charger you trust] Habit three. Use a cable and a wall plug you trust.
+The why. A cheap, badly made charger can run hot. And Apple warns that power adapters that don't meet safety standards can be dangerous.
+The iPhone fifteen and newer, including the seventeen, use USB-C. That's the small rounded plug that goes in either way up. Older iPhones use the thin Lightning plug.
+Not sure which one you have? Turn the phone over and look at the bottom edge. A wider, rounded opening means USB-C. A thinner, narrower slot means Lightning.
+For Lightning, look for the words Made for iPhone on the box. For USB-C, stick with Apple, or a brand you've heard of, bought at a real store.
+[w: fala-655] So skip the three dollar charger by the gas station register. Your nightstand will thank you.
+And look at your cable tonight. Frayed, bent, or peeling near the plug? Into the trash it goes. Not the tape drawer. A damaged cable can get hot.
+A good cable doesn't have to be fancy or expensive. It just has to come from a name you recognize. The same goes for the little plug that goes in the wall.
+[w: fala-656] My neighbor kept one wrapped in electrical tape for a whole year. Please don't be that household.
+[a: go battery] [p: Habit 4  Check Battery Health twice a year] Habit four. Look in on your battery's health a couple of times a year. In Settings, Battery, tap Battery Health.
+[a: go batthealth] [p: Settings › Battery › Battery Health] On older iPhones, it's inside Battery Health and Charging instead.
+[a: hl Maximum Capacity] Look for Maximum Capacity. That's how much your battery holds today, compared to when it was brand new.
+The why. You can't take care of what you never look at. Check it in the spring and again in the fall, and you'll notice a sudden drop long before the phone dies at lunch.
+An easy way to remember is to check it when the clocks change, spring and fall.
+Don't worry if it isn't one hundred. After a year or two, almost nobody's is.
+Apple says the iPhone fifteen and newer are built to keep eighty percent after about one thousand full charges, in ideal conditions. Older models, about five hundred. That's normal wear, like the soles of a good pair of shoes.
+[w: fala-657] So remember one number. Eighty. Above it, you're fine. Below it, a new battery may be worth asking about.
+[a: hl Maximum Capacity] A new battery costs far less than a new phone. An Apple Store, or an Apple Authorized Service Provider, can replace it for you. And if this screen ever shows a message about service, that's your iPhone politely telling you it's time.
+On some newer iPhones, you'll also see a Cycle Count. That's how many full charges your battery has used so far.
+[a: card trust] [p: When you travel  Don't Trust] One more for the road, since this habit travels with you. Airports and hotels often have USB ports right in the wall.
+If you plug in there, and your iPhone asks, Trust This Computer, tap Don't Trust. Your phone still charges just fine.
+A charging port only needs to give you power. It never needs your photos or your files. Don't Trust keeps it that way. Better still, bring your own wall plug, and use a regular outlet.
+[a: card summary@27] [w: fala-658] So, four habits. Stop short of full, or let your iPhone optimize it. Charge in open air.
+[a: reveal 4] [w: fala-659] A charger you trust. And a peek at Battery Health twice a year. That's really all there is.
+[w: fala-1849] And the last part. A friend of mine thought she lost every birthday photo. Her iPhone had them all along.
+[w: fala-945] My neighbor Ruth called me in tears last spring. She'd deleted the pictures from her husband's seventieth birthday. By accident. All of them.
+[w: fala-946] I walked over, opened one app, and in about a minute, every picture was back. She hugged me like I'd pulled her cat out of a tree.
+[w: fala-947] That app was Photos. The one you open every day. And it has rooms in it most people never walk into.
+[w: fala-948] So today, we're taking a tour. Six rooms in the Photos app. The last one is the room that saved Ruth.
+[a: root] [a: card room1] [p: Room 1  The front hall] Let's start at the front door. Open the Photos app, the one with the colorful flower.
+[a: go photoslib] This is the front hall. All your pictures, newest at the bottom. Most people stop right here, and scroll, and scroll, looking for one picture from three summers ago.
+[a: hl Collections] But if you push the pictures up, and keep scrolling down past them, the rest of the house appears. Albums, people, trips, and a few rooms with very useful things. We'll visit those.
+[a: card room2] [p: Room 2  The librarian] Room two is the librarian. You can ask it for a picture, in your own words.
+[a: tap Search] Tap the little magnifying glass. It's at the bottom of the screen.
+[a: go photosearch] Now type what's in the picture. Not a date, not a file name. Just what you remember. Birthday cake. Dog on the beach. Red car. Grandma's kitchen.
+[a: hl Results] And there they are. Every birthday cake you've ever photographed, in one place. The phone looked at your pictures and learned what's in them. It all happens on your phone, nobody is looking through them.
+[a: hl Results] You can even type a name, if you've told the phone who's who. Mary at Christmas. It's my favorite room in the house.
+[a: card room3] [p: Room 3  The good shelf] Room three is the good shelf. Where the pictures you love the most live.
+[a: go photo36] Open a picture you love. Your wedding day, a grandchild, the dog as a puppy.
+[a: tap Favorite] At the bottom, tap the little heart. It fills in.
+[a: go photoslib] Now, scroll down in the Photos app, and you'll find a collection called Favorites. Only the hearted pictures. When your sister says, show me the grandkids, you open Favorites, and you're not scrolling past forty pictures of your parking spot.
+[w: fala-949] Three rooms in, and you already know more about this app than most people who use it every day.
+[w: fala-951] Now, room four. This one gives you back space on your phone, for free.
+[a: card room4] [p: Room 4  The closet of doubles] Room four is the closet of doubles. You took the same picture five times, to be sure. We all do.
+[a: go photoslib] Scroll down in Photos, to the part called Utilities. Look for Duplicates.
+[a: tap Duplicates] If you have it, tap it. The phone has found the pictures that are exactly the same, and lined them up for you.
+[a: hl Merge] Next to each pair, there's a button called Merge. Tap it, and the phone keeps the best copy, with all the details, and puts the extra one in Recently Deleted. Nothing is lost by accident. If you don't see Duplicates at all, good news. You don't have any.
+[a: card room5] [p: Room 5  The workshop] Room five is my favorite kind of room. The workshop.
+[a: go photoedit] Open a picture that came out too dark. Tap Edit, at the bottom.
+[a: tap Auto] See the little magic wand? Tap it once. The phone fixes the light and the color for you. One tap.
+[a: hl Revert] And here's the secret. Nothing you do in the workshop is permanent. If you don't like it, even a year from now, open the picture, tap Edit, and tap Revert. The original comes right back.
+[a: hl Revert] So go ahead and play. Crop your thumb out of the corner. Straighten the horizon. You can't break it.
+[a: card room6] [p: Room 6  The room that saved Ruth] And now, room six. The one that saved Ruth.
+[a: go photoslib] Scroll down to Utilities again. Look for Recently Deleted.
+[a: tap Recently Deleted] It asks for your face, or your passcode. That's to keep other people out. Then it opens.
+[a: go deleted] Every picture you deleted in the last thirty days is waiting in here. It's like the trash can by your desk, before Tuesday's garbage pickup.
+[a: hl 29 days] Under each picture, it says how many days it has left. After that, it's gone for good.
+[a: tap Recover] Tap Select, choose the pictures, and tap Recover. They go right back where they were. That's what I did for Ruth. Her husband's birthday came home in about a minute.
+[a: hl 29 days] So if you ever delete something by mistake, don't panic. Check this room first. And don't wait a month.
+[w: fala-954] Six rooms. The front hall, the librarian, the good shelf, the closet of doubles, the workshop, and the trash can before garbage day.
+[a: card summary@37] [p: Recap  The Photos house tour] Here's the map of the house. Take a picture of your screen.
+[a: reveal 1] Room one. Scroll past your pictures to see the whole house.
+[a: reveal 2] Room two. The magnifying glass. Type what's in the picture.
+[a: reveal 3] Room three. Tap the heart, then open Favorites.
+[a: reveal 4] Room four. Utilities, Duplicates, Merge.
+[a: reveal 5] Room five. Edit and Auto. Revert brings back the original.
+[a: reveal 6] Room six. Recently Deleted. Thirty days to change your mind.
+[w: fala-1850] That's everything. Tracking, listening, who can see you, a healthier battery, and your photos, safe and easy to find.
+[w: fala-1851] Every step from today is in my printable workbook, with a box to tick. The link is at the top of the description.
+[w: fala-1852] Tell me below. Which app surprised you most? I read every comment.
+[w: fala-1853] [end] Talk soon. I'm Walt. Take good care of yourself.

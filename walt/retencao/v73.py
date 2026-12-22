@@ -1,0 +1,11 @@
+from edita import E
+e = E(73)
+e.troca(3, "And here's the surprise. Of all those rows, only about ten need you to do anything today. The rest, you can safely ignore. And I'll tell you which is which, so you never have to wonder again.")
+e.tag(3, "hit", "permissão para ignorar", "de toda a lista, só uns 10 pedem ação hoje")
+e.troca(4, "I'm Walt. This is the long version, about half an hour, chapters in the description. And don't worry if your list looks a little different from mine. Apple moves things around with every update. The big ones are all in the same place.")
+e.troca(5, "Each one gets a simple label. Set it, means do something today. Check it, means just look. And leave it, means don't worry about it at all. Let's open the control room.")
+e.tag(5, "whoosh", "o sistema de etiquetas", "ajuste / confira / deixe")
+e.tag(7, "ding", "atalho escondido", "puxar a tela de Ajustes abre a busca")
+e.tag(9, "scratch", "o mistério resolvido", "celular sem ligar? o aviãozinho ligado sem querer")
+e.tag(10, "whoosh", "segredo", "modo avião carrega mais rápido")
+e.grava()

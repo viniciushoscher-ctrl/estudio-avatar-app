@@ -1,0 +1,13 @@
+from edita import E
+e = E(72)
+e.troca(1, "Here's a question nobody likes to think about. I didn't either, until I had to. If something happened to you tonight, could your family get into your phone?")
+e.troca(2, "Your photos. Forty years of them, maybe. Your notes, your recipes, the voice messages from your grandkids. Most people assume somebody can open it for them. The phone store. The phone company. Apple, surely. Somebody must have a master key.")
+e.troca(3, "None of them can. Not even Apple. And without a plan, getting into the account can take a court order and months of paperwork. I know, because it happened in my own family.")
+e.tag(3, "lock", "ninguém abre", "nem a Apple destrava o celular de quem partiu")
+e.troca(4, "I'm Walt. Today I'll walk you through all of it, slowly. What really happens to a phone, a photo library, an email account and a bank app when someone passes. And the fifteen minutes of setup that spares your family all of it. Nine parts, about half an hour, chapters in the description.")
+e.troca(6, "Here's the thing most families don't expect. The same lock that keeps a thief out of your phone keeps your family out too. Nobody can unlock it. Not the phone store, not the phone company, and not Apple. Only the person with the passcode.")
+e.tag(6, "whoosh", "a tranca é a mesma", "o que barra o ladrão barra a família")
+e.tag(7, "tick", "chute piora", "cada senha errada faz o celular esperar mais")
+e.tag(9, "swell", "o álbum", "o celular virou o álbum de fotos da família")
+e.tag(12, "heartbeat", "história pessoal", "o celular da esposa do Walt ficou meses fechado")
+e.grava()

@@ -1,0 +1,11 @@
+from edita import E
+e = E(71)
+e.troca(3, "But the mistake that cost me the most had nothing to do with buttons. It was one phone call, with my bank's name right there on the screen. I'll tell you exactly what happened. It's number six.")
+e.tag(3, "hit", "confissão", "o erro mais caro foi uma ligação com o nome do banco")
+e.troca(4, "So today, I'm just going to talk to you, like we're sitting on the porch. Thirty things I wish someone had told me back then. Pour yourself a coffee. Chapters are in the description. Let's start with the fear.")
+e.tag(5, "whoosh", "medo desarmado", "você não quebra o celular tocando errado")
+e.tag(7, "ding", "tudo se desfaz", "foto apagada espera 30 dias; mensagem volta em 2 min")
+e.tag(8, "scratch", "quem é bom não é mais esperto", "só cutuca mais")
+e.tag(10, "heartbeat", "gancho de volta", "o caro foi confiar na pessoa errada; chega lá")
+e.tag(13, "tick", "um ano de óculos na corda", "só porque ninguém contou da letra grande")
+e.grava()

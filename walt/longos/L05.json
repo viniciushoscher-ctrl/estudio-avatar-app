@@ -1,0 +1,42 @@
+{
+ "num": 64,
+ "titulo": "How to Reset iPhone to Factory Settings (Seniors Edition)",
+ "cap0": "Before your old iPhone leaves the house",
+ "nomes_partes": ["Reset your old iPhone the safe way", "The backup test: will your photos survive?", "Before the grandkids grab your iPhone", "Who will open your photos when you're gone"],
+ "thumb": "p08-reset.jpg (walt/parasita/thumbs/), recriação da thumb do original 5jdKHx4Ed9A",
+ "descricao": "How to reset an iPhone to factory settings, the safe way, before you give it away, sell it or trade it in. Then the complete guide to keeping your photos safe: the one-date backup test, locking your phone before the grandkids grab it, and choosing who can open your photos one day. Slowly, one screen at a time, for iPhone users over 60.",
+ "abertura": [
+  "[w: NOVA] Somewhere this week, a used iPhone will be sold online with the old owner's photos, messages, and bank app still inside.",
+  "[w: NOVA] Not because anybody was careless. Because nobody told them that a factory reset alone isn't the whole job.",
+  "[w: NOVA] Today I'll show you how to reset an iPhone the right way. Five things stay home, then the phone goes in the box.",
+  "[w: NOVA] Then we'll make sure your photos are safe for good. A one-date backup test, a few locks for when the grandkids visit, and one quiet setting for your family.",
+  "[w: NOVA] It's the complete guide, about half an hour. The chapters are in the description, so you can jump to the part you need."
+ ],
+ "partes": [
+  {"v": 31, "cortar": ["1-4", "63-66"],
+   "depois": [
+    "[w: NOVA] That's the reset. Now, number one on that list was the backup. And most people think they have one, when they don't.",
+    "[w: NOVA] So part two is a little test. It takes one minute, and it tells you if your photos would survive tonight."
+   ]},
+  {"v": 29, "cortar": ["16", "65-69"],
+   "trocar": {"17": "[w: fala-711] Now, if your date wasn't from last night, let's fix it together."},
+   "antes": ["[w: NOVA] Part two. The backup test."],
+   "depois": [
+    "[w: NOVA] Your photos are backed up. Now let's protect what's on the phone itself, from the most loving thieves of all. Your grandkids."
+   ]},
+  {"v": 28, "cortar": ["16-17", "68-69"],
+   "antes": ["[w: NOVA] Part three. Before the grandkids grab your iPhone."],
+   "depois": [
+    "[w: NOVA] One more part. It's a gentle one, and it might be the most important thing you do on your phone this year."
+   ]},
+  {"v": 30, "cortar": ["15", "33-35", "64-65"],
+   "trocar": {"16": "[w: fala-742] There's no hurry today. Now, let's choose your person."},
+   "antes": ["[w: NOVA] Part four. Who will open your photos, when you're gone."]}
+ ],
+ "final": [
+  "[w: NOVA] And that's the whole guide. Your old phone is safe to give away, your photos are backed up, your phone is ready for little hands, and your memories have a key.",
+  "[w: NOVA] Every step from today is in my printable workbook, with a box to tick. The link is at the top of the description.",
+  "[w: NOVA] Tell me below. Where is your old phone going this Christmas? I read every comment.",
+  "[w: NOVA] [end] Merry Christmas, from my workshop to your kitchen table. I'm Walt. Take good care of yourself."
+ ]
+}

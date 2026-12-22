@@ -1,0 +1,365 @@
+{
+ "_doc": "Vídeo 69 — modelo Walt ensina (cenas em vídeo [b:] + 3 ajustes do iPhone). Telas de v35, v40, v53.",
+ "telas": {
+  "phoneset": {
+   "title": "Phone",
+   "de": [
+    "apps",
+    "Phone"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "My Number",
+       "v": "+1 (555) 010-7731",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "h": "Calls",
+     "rows": [
+      {
+       "l": "Announce Calls",
+       "v": "Never"
+      },
+      {
+       "l": "Call Forwarding"
+      },
+      {
+       "l": "Call Waiting"
+      },
+      {
+       "l": "Show My Caller ID"
+      }
+     ]
+    },
+    {
+     "h": "Screen Unknown Callers",
+     "l": "Screen Unknown Callers",
+     "rows": [
+      {
+       "l": "Never",
+       "ck": 1,
+       "noic": 1
+      },
+      {
+       "l": "Ask Reason for Calling",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "Silence",
+       "ck": 0,
+       "noic": 1
+      }
+     ],
+     "f": "Calls from unknown numbers will be asked for more information before iPhone rings."
+    },
+    {
+     "rows": [
+      {
+       "l": "Unknown Callers",
+       "tog": 0
+      }
+     ],
+     "f": "Calls from unknown numbers are removed from your Recents list and sent to the Unknown Callers list."
+    },
+    {
+     "rows": [
+      {
+       "l": "Live Voicemail",
+       "tog": 1
+      },
+      {
+       "l": "Blocked Contacts"
+      },
+      {
+       "l": "SMS/Call Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "screening": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#3a3f4a,#15171c)\"></div><div style=\"position:absolute;top:260px;left:0;right:0;text-align:center\"><div style=\"font:400 44px Inter;color:#d1d1d6\">Screening · Asked reason for calling</div><div style=\"font:500 96px Inter;margin-top:18px\">(555) 018-4432</div></div><div style=\"position:absolute;left:70px;right:70px;top:620px;border-radius:50px;background:rgba(255,255,255,.12);padding:50px\"><div style=\"font:600 40px Inter;color:#d1d1d6\">Call Screening</div><div style=\"font:400 50px Inter;margin-top:24px;line-height:1.35\">“Hi, this is Linda from Doctor Bennett’s office, about your appointment Thursday.”</div></div><div data-l=\"Decline\" style=\"position:absolute;left:150px;top:1950px;width:210px;text-align:center\"><div style=\"width:210px;height:210px;border-radius:50%;background:#FF3B30;display:flex;align-items:center;justify-content:center;font:400 90px Inter\">✆</div><div style=\"font:400 40px Inter;margin-top:20px\">Decline</div></div><div data-l=\"Answer\" style=\"position:absolute;left:810px;top:1950px;width:210px;text-align:center\"><div style=\"width:210px;height:210px;border-radius:50%;background:#30D158;display:flex;align-items:center;justify-content:center;font:400 90px Inter\">✆</div><div style=\"font:400 40px Inter;margin-top:20px\">Answer</div></div><div data-l=\"Ask Reason for Calling\" style=\"position:absolute;left:70px;right:70px;top:620px;height:420px;opacity:0\"></div>",
+   "html2": ""
+  },
+  "livevm": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#3a3f4a,#15171c)\"></div><div style=\"position:absolute;top:260px;left:0;right:0;text-align:center\"><div style=\"font:400 44px Inter;color:#d1d1d6\">Live Voicemail</div><div style=\"font:500 96px Inter;margin-top:18px\">Mary</div></div><div data-l=\"Live Voicemail\" style=\"position:absolute;left:70px;right:70px;top:620px;border-radius:50px;background:rgba(255,255,255,.12);padding:50px\"><div style=\"font:600 40px Inter;color:#d1d1d6\">Live Voicemail</div><div style=\"font:400 52px Inter;margin-top:24px;line-height:1.35\">Hi Dad, it’s Mary, the car broke down on Route 9, can you<span style=\"color:#0A84FF\">…</span></div></div><div data-l=\"Answer\" style=\"position:absolute;left:480px;top:1950px;width:210px;text-align:center\"><div style=\"width:210px;height:210px;border-radius:50%;background:#30D158;display:flex;align-items:center;justify-content:center;font:400 90px Inter\">✆</div><div style=\"font:400 40px Inter;margin-top:20px\">Answer</div></div>"
+  },
+  "junklist": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Messages",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;top:200px\"><div style=\"font:700 96px Inter\">Unknown Senders</div></div><div style=\"position:absolute;left:0;right:0;top:380px\"><div style=\"position:relative;overflow:hidden\"><div style=\"transform:translateX(-520px)\"><div style=\"display:flex;align-items:center;gap:30px;padding:30px 50px;border-bottom:2px solid #1c1c1e;background:#000\"><div style=\"width:120px;height:120px;border-radius:60px;background:#5a5a5f;font:600 54px Inter;display:flex;align-items:center;justify-content:center;flex:none\">?</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 48px Inter\">+1 (555) 014-2281</b><span style=\"font:400 38px Inter;color:#8e8e93\">Sat</span></div><div style=\"font:400 42px Inter;color:#8e8e93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">USPS: Your package is on hold. Pay $1.95 to release: usps-redelivery.example</div></div></div></div><div style=\"position:absolute;right:0;top:0;bottom:0;width:520px;display:flex\"><div data-l=\"Report Junk\" style=\"flex:1;background:#FF9F0A;display:flex;align-items:center;justify-content:center;font:600 40px Inter;text-align:center\">Report<br>Junk</div><div style=\"flex:1;background:#FF3B30;display:flex;align-items:center;justify-content:center;font:400 70px Inter\">🗑</div></div></div><div style=\"display:flex;align-items:center;gap:30px;padding:30px 50px;border-bottom:2px solid #1c1c1e;background:#000\"><div style=\"width:120px;height:120px;border-radius:60px;background:#5a5a5f;font:600 54px Inter;display:flex;align-items:center;justify-content:center;flex:none\">?</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 48px Inter\">+1 (555) 019-7740</b><span style=\"font:400 38px Inter;color:#8e8e93\">Fri</span></div><div style=\"font:400 42px Inter;color:#8e8e93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">TOLL NOTICE: Your unpaid toll balance is past due. Avoid fees: pay-tolls.example</div></div></div><div style=\"display:flex;align-items:center;gap:30px;padding:30px 50px;border-bottom:2px solid #1c1c1e;background:#000\"><div style=\"width:120px;height:120px;border-radius:60px;background:#5a5a5f;font:600 54px Inter;display:flex;align-items:center;justify-content:center;flex:none\">?</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 48px Inter\">+1 (555) 017-3302</b><span style=\"font:400 38px Inter;color:#8e8e93\">Wed</span></div><div style=\"font:400 42px Inter;color:#8e8e93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Your account has been locked. Verify now: secure-verify.example</div></div></div><div style=\"display:flex;align-items:center;gap:30px;padding:30px 50px;border-bottom:2px solid #1c1c1e;background:#000\"><div style=\"width:120px;height:120px;border-radius:60px;background:#5a5a5f;font:600 54px Inter;display:flex;align-items:center;justify-content:center;flex:none\">?</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 48px Inter\">+1 (555) 012-9921</b><span style=\"font:400 38px Inter;color:#8e8e93\">Tue</span></div><div style=\"font:400 42px Inter;color:#8e8e93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Congratulations! You've won a $500 gift card. Claim: prize.example</div></div></div></div>"
+  },
+  "sdp": {
+   "title": "Stolen Device Protection",
+   "de": [
+    "facepass",
+    "Stolen Device Protection"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Stolen Device Protection",
+       "tog": 0,
+       "vk_on": {
+        "facepass|Stolen Device Protection": "On"
+       }
+      }
+     ],
+     "f": "When iPhone is away from familiar locations, some actions and settings changes require Face ID, and a security delay applies to some changes. <a>Learn more…</a>"
+    },
+    {
+     "h": "Require Security Delay",
+     "rows": [
+      {
+       "l": "Away from Familiar Locations",
+       "ck": 1
+      },
+      {
+       "l": "Always",
+       "ck": 0
+      }
+     ]
+    }
+   ]
+  },
+  "facepass": {
+   "title": "Face ID & Passcode",
+   "de": [
+    "settings",
+    "Face ID & Passcode"
+   ],
+   "groups": [
+    {
+     "h": "Use Face ID For:",
+     "rows": [
+      {
+       "l": "iPhone Unlock",
+       "tog": 1
+      },
+      {
+       "l": "iTunes & App Store",
+       "tog": 1
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "tog": 1
+      },
+      {
+       "l": "Password AutoFill",
+       "tog": 1
+      },
+      {
+       "l": "Other Apps",
+       "v": "4 Apps"
+      }
+     ],
+     "f": "iPhone can recognize the unique, three-dimensional features of your face to allow secure access to apps and payments. <a>About Face ID &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Set Up an Alternate Appearance",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Reset Face ID",
+       "red": 1
+      }
+     ]
+    },
+    {
+     "h": "Attention",
+     "rows": [
+      {
+       "l": "Require Attention for Face ID",
+       "tog": 1
+      },
+      {
+       "l": "Attention Aware Features",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Turn Passcode Off",
+       "blue": 1
+      },
+      {
+       "l": "Change Passcode",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Stolen Device Protection",
+       "v": "Off",
+       "go": "sdp"
+      }
+     ],
+     "f": "When your iPhone is away from familiar locations, some actions and settings changes require Face ID. <a>Learn more…</a>"
+    },
+    {
+     "h": "Allow Access When Locked:",
+     "rows": [
+      {
+       "l": "Today View and Search",
+       "tog": 1
+      },
+      {
+       "l": "Notification Center",
+       "tog": 1
+      },
+      {
+       "l": "Control Center",
+       "tog": 1
+      },
+      {
+       "l": "Lock Screen Widgets",
+       "tog": 1
+      },
+      {
+       "l": "Live Activities",
+       "tog": 1
+      },
+      {
+       "l": "Siri",
+       "tog": 0
+      },
+      {
+       "l": "Reply with Message",
+       "tog": 0
+      },
+      {
+       "l": "Home Control",
+       "tog": 1
+      },
+      {
+       "l": "Wallet",
+       "tog": 1
+      },
+      {
+       "l": "Return Missed Calls",
+       "tog": 1
+      },
+      {
+       "l": "Accessories",
+       "tog": 0
+      }
+     ],
+     "f": "Unlock iPhone to allow accessories to connect when it has been more than an hour since your iPhone was locked."
+    },
+    {
+     "rows": [
+      {
+       "l": "Erase Data",
+       "tog": 0
+      }
+     ],
+     "f": "Erase all data on this iPhone after 10 failed passcode attempts."
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "scams": {
+   "tipo": "msgs",
+   "titulo": "Scams look like this",
+   "tag": "EXAMPLES",
+   "msgs": [
+    {
+     "de": "Unknown · Text Message",
+     "txt": "USPS: Your package is on hold. Pay $1.95 to release it: usps-redelivery.example"
+    },
+    {
+     "de": "Unknown · Text Message",
+     "txt": "TOLL NOTICE: Your unpaid toll balance is past due. Avoid fees now."
+    },
+    {
+     "de": "Unknown · Text Message",
+     "txt": "Your account has been locked. Verify now: secure-verify.example"
+    }
+   ],
+   "rod": "Never tap the link",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#4a3418,#160d03)"
+  },
+  "hotlines": {
+   "tipo": "lista",
+   "titulo": "Free help, if it happens",
+   "num": true,
+   "revelar": 2,
+   "itens": [
+    [
+     "Report to the FTC",
+     "ReportFraud.ftc.gov"
+    ],
+    [
+     "Online crimes, the FBI",
+     "ic3.gov"
+    ],
+    [
+     "National Elder Fraud Hotline",
+     "833-372-8311 · weekdays 10–6 ET"
+    ],
+    [
+     "AARP Fraud Watch Helpline",
+     "877-908-3360 · free"
+    ]
+   ],
+   "rod": "Take a picture of this screen",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#050b14)"
+  },
+  "summary": {
+   "tipo": "lista",
+   "titulo": "Off the list",
+   "num": true,
+   "revelar": 1,
+   "itens": [
+    [
+     "Hurry, fear, or secret",
+     "hang up, call back"
+    ],
+    [
+     "Gift cards, crypto, wire, cash",
+     "always no"
+    ],
+    [
+     "On the iPhone",
+     "Screen Unknown Callers · Report Junk · Stolen Device Protection"
+    ],
+    [
+     "At home",
+     "safe word · credit freeze · post less"
+    ],
+    [
+     "If it happens",
+     "bank · passwords · report · family"
+    ]
+   ],
+   "rod": "Walter Harper Tips",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#050b14)"
+  }
+ },
+ "fundo": "radial-gradient(110% 90% at 50% 25%,#14263d,#050b14)"
+}

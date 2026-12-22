@@ -1,0 +1,81 @@
+{
+ "num": 62,
+ "titulo": "iPhone Users Over 60: Turn This OFF Immediately! (your phone is listening)",
+ "cap0": "Your phone is listening",
+ "nomes_partes": [
+  "Your phone is listening",
+  "Take your address book back from the apps",
+  "A tracker is following you: your first 5 minutes",
+  "Make your iPhone answer scam calls first"
+ ],
+ "thumb": "p03 (thumbs-parasita), original rExDQd6hsMU",
+ "descricao": "Turn off the iPhone settings that let your phone and your apps listen, then take your address book back from the apps that copied it, learn the first 5 minutes when your iPhone says a tracker is moving with you, and make your iPhone answer scam calls first. For iPhone users over 60.",
+ "abertura": [],
+ "partes": [
+  {
+   "v": 51,
+   "cortar": [
+    46,
+    47,
+    72,
+    73,
+    74
+   ],
+   "trocar": {
+    "4": [
+     "[w: fala-1368] Stay to number five. It's a tiny dot on your screen that tells you, right now, if someone is using your microphone.",
+     "[w: NOVA] This is the complete guide. After the listening, three more parts. The apps that copied your address book.",
+     "[w: NOVA] What to do if your phone says a tracker is following you. And how to make your iPhone answer scam calls for you."
+    ]
+   },
+   "depois": [
+    "[w: NOVA] Part two. The apps that listen are only half of it. Some apps quietly copied your whole address book."
+   ]
+  },
+  {
+   "v": 25,
+   "cortar": [
+    16,
+    17,
+    67,
+    68
+   ],
+   "depois": [
+    "[w: NOVA] Part three is about a message nobody wants to see. Something is moving with you. Here's exactly what to do."
+   ]
+  },
+  {
+   "v": 21,
+   "cortar": [
+    14,
+    62,
+    63,
+    64,
+    65,
+    66
+   ],
+   "depois": [
+    "[w: NOVA] And the last part. Scam calls. Let your iPhone pick up first, so you never have to."
+   ]
+  },
+  {
+   "v": 35,
+   "cortar": [
+    20,
+    21,
+    32,
+    33,
+    50,
+    51,
+    52,
+    53
+   ]
+  }
+ ],
+ "final": [
+  "[w: NOVA] That's the whole guide. Your microphone, your address book, trackers, and scam calls. Your phone just got a lot more loyal to you.",
+  "[w: NOVA] Every step from today is in my printable workbook, with a box to tick. The link is at the top of the description.",
+  "[w: NOVA] Tell me below. How many apps had your microphone? I read every comment.",
+  "[w: NOVA] [end] Talk soon. I'm Walt. Take good care of yourself."
+ ]
+}

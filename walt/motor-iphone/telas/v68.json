@@ -1,0 +1,1798 @@
+{
+ "telas": {
+  "settings": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home",
+       "go": "wifi"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On",
+       "go": "bluetooth"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular",
+       "go": "cellular"
+      },
+      {
+       "l": "Personal Hotspot",
+       "ic": "hotspot",
+       "v": "Off"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery",
+       "go": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general",
+       "go": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility",
+       "go": "accessibility"
+      },
+      {
+       "l": "Action Button",
+       "ic": "actionbutton",
+       "go": "actionbutton"
+      },
+      {
+       "l": "Apple Intelligence & Siri",
+       "ic": "siri",
+       "go": "aisiri"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera",
+       "go": "camera"
+      },
+      {
+       "l": "Control Center",
+       "ic": "controlcenter"
+      },
+      {
+       "l": "Display & Brightness",
+       "ic": "display",
+       "go": "display"
+      },
+      {
+       "l": "Home Screen & App Library",
+       "ic": "homescreen",
+       "go": "homescreen"
+      },
+      {
+       "l": "Search",
+       "ic": "search",
+       "go": "search"
+      },
+      {
+       "l": "StandBy",
+       "ic": "standby"
+      },
+      {
+       "l": "Wallpaper",
+       "ic": "wallpaper"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Notifications",
+       "ic": "notifications",
+       "go": "notifications"
+      },
+      {
+       "l": "Sounds & Haptics",
+       "ic": "sounds",
+       "go": "sounds"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus",
+       "go": "focus"
+      },
+      {
+       "l": "Screen Time",
+       "ic": "screentime",
+       "go": "screentime"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Face ID & Passcode",
+       "ic": "faceid",
+       "go": "facepass"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos",
+       "go": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy",
+       "go": "privacy"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Game Center",
+       "ic": "gamecenter"
+      },
+      {
+       "l": "iCloud",
+       "ic": "icloud",
+       "go": "icloud"
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "ic": "wallet",
+       "go": "wallet"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Apps",
+       "ic": "apps",
+       "go": "apps"
+      }
+     ]
+    }
+   ],
+   "app": "Settings"
+  },
+  "sos": {
+   "title": "Emergency SOS",
+   "de": [
+    "settings",
+    "Emergency SOS"
+   ],
+   "hero": {
+    "ic": "sos",
+    "t": "Emergency SOS",
+    "d": "Quickly call emergency services, alert your emergency contacts, and share your location when you need help. <a>Learn more…</a>"
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Call with Hold and Release",
+       "tog": 0
+      }
+     ],
+     "f": "Hold the side and either volume button to start a countdown to call emergency services. When the countdown ends, release the buttons to call."
+    },
+    {
+     "rows": [
+      {
+       "l": "Call with 5 Button Presses",
+       "tog": 0
+      }
+     ],
+     "f": "Rapidly press the side button 5 times to start a countdown to call emergency services."
+    },
+    {
+     "rows": [
+      {
+       "l": "Call Quietly",
+       "tog": 0
+      }
+     ],
+     "f": "Warning alarms, flashes, and VoiceOver audio will be silenced when you start a call with Hold and Release or 5 Button Presses."
+    },
+    {
+     "h": "Emergency Contacts",
+     "l": "Emergency Contacts",
+     "rows": [
+      {
+       "l": "Set Up Emergency Contacts in Health",
+       "lh": "<span style=\"font-size:47px\">Set Up Emergency Contacts in Health</span>",
+       "blue": 1,
+       "go": "medicalid"
+      }
+     ],
+     "f": "When an emergency call ends, iPhone will alert your emergency contacts with a text message, unless you choose to cancel. iPhone will send your current location and, for a period of time after you enter SOS mode, send updates to your emergency contacts when your location changes. <a>About Emergency SOS &amp; Privacy…</a>"
+    },
+    {
+     "h": "Crash Detection",
+     "rows": [
+      {
+       "l": "Call After Severe Crash",
+       "tog": 1
+      }
+     ],
+     "f": "iPhone will automatically contact emergency services if you are in a severe car crash and do not respond to an alert after 20 seconds."
+    },
+    {
+     "h": "Emergency SOS via Satellite",
+     "l": "satellite",
+     "rows": [
+      {
+       "l": "Try Demo",
+       "blue": 1
+      }
+     ],
+     "f": "When you don’t have cellular or Wi-Fi coverage, you can text emergency services using satellite. Try a demo to see how it works, without contacting emergency services."
+    }
+   ]
+  },
+  "medicalid": {
+   "title": "Medical ID",
+   "de": [
+    "sos",
+    "Set Up Emergency Contacts in Health"
+   ],
+   "navL": "Cancel",
+   "navR": "Done",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Walt Harper",
+       "av": "WH",
+       "sub": "Age 74",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Date of Birth",
+       "v": "March 14, 1951",
+       "nochev": 1
+      },
+      {
+       "l": "Medical Conditions",
+       "sub": "High blood pressure",
+       "nochev": 1
+      },
+      {
+       "l": "Medications",
+       "sub": "Lisinopril 10 mg, once a day",
+       "nochev": 1
+      },
+      {
+       "l": "Allergies & Reactions",
+       "sub": "Penicillin",
+       "nochev": 1
+      },
+      {
+       "l": "Blood Type",
+       "v": "O+",
+       "nochev": 1
+      },
+      {
+       "l": "Organ Donor",
+       "v": "Yes",
+       "nochev": 1
+      },
+      {
+       "l": "Weight",
+       "v": "172 lb",
+       "nochev": 1
+      },
+      {
+       "l": "Height",
+       "v": "5′ 10″",
+       "nochev": 1
+      },
+      {
+       "l": "Primary Language",
+       "v": "English",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "h": "Emergency Contacts",
+     "rows": [
+      {
+       "l": "Mary Harper",
+       "lh": "<svg width=\"58\" height=\"58\" viewBox=\"0 0 24 24\" style=\"vertical-align:middle;margin-right:26px\"><circle cx=\"12\" cy=\"12\" r=\"11\" fill=\"#FF3B30\"/><path d=\"M6.5 12h11\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>Mary Harper",
+       "v": "daughter",
+       "nochev": 1
+      },
+      {
+       "l": "add emergency contact",
+       "lh": "<svg width=\"58\" height=\"58\" viewBox=\"0 0 24 24\" style=\"vertical-align:middle;margin-right:26px\"><circle cx=\"12\" cy=\"12\" r=\"11\" fill=\"#30D158\"/><path d=\"M6.5 12h11M12 6.5v11\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>add emergency contact",
+       "nochev": 1
+      }
+     ],
+     "f": "Your emergency contacts will receive a message saying you have called emergency services when you use Emergency SOS."
+    },
+    {
+     "h": "Emergency Access",
+     "rows": [
+      {
+       "l": "Show When Locked",
+       "tog": 1
+      },
+      {
+       "l": "Share During Emergency Call",
+       "tog": 1
+      }
+     ],
+     "f": "Your Medical ID can be viewed when iPhone is locked by tapping Emergency, then Medical ID."
+    }
+   ]
+  },
+  "msgthread": {
+   "app": "Messages",
+   "nonav": true,
+   "html": "<div class=\"chat\" style=\"padding-top:150px\"><div class=\"when\">Sunday 5:12 PM</div><div class=\"bub in\">Dinner Sunday at my place?</div><div class=\"bub out\">Yes! I’ll bring the pie.</div><div class=\"bub in\">Love you, Dad ❤️</div><div class=\"when\">Today 6:40 PM</div><div class=\"bub out\">Going for my walk around the lake.</div></div>",
+   "over": "<div style=\"position:absolute;left:0;right:0;top:0;height:420px;background:linear-gradient(#000 75%,rgba(0,0,0,0));z-index:5\"></div><div class=\"glass\" style=\"position:absolute;left:44px;top:170px;width:132px;height:132px;border-radius:66px;z-index:6;display:flex;align-items:center;justify-content:center\"><svg width=\"44\" height=\"56\" viewBox=\"0 0 11 18\"><path d=\"M9 2L2 9l7 7\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:0;right:0;top:160px;z-index:6;text-align:center\"><div style=\"width:150px;height:150px;border-radius:75px;margin:0 auto;background:linear-gradient(160deg,#c9a3e6,#8a6bbf);font:600 66px Inter;color:#fff;display:flex;align-items:center;justify-content:center\">M</div><div class=\"glass\" style=\"display:inline-block;margin-top:14px;padding:10px 34px;font:600 40px Inter;color:#fff\">Mary ›</div></div><div class=\"glass\" style=\"position:absolute;right:44px;top:170px;width:132px;height:132px;border-radius:66px;z-index:6;display:flex;align-items:center;justify-content:center\"><svg width=\"66\" height=\"44\" viewBox=\"0 0 30 20\"><rect x=\"1\" y=\"3\" width=\"19\" height=\"14\" rx=\"4\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\"/><path d=\"M21 8.5l7-4v11l-7-4z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(rgba(0,0,0,0),#000 40%);z-index:5\"></div><div class=\"glass\" style=\"position:absolute;left:44px;bottom:96px;width:140px;height:140px;border-radius:70px;z-index:6;display:flex;align-items:center;justify-content:center\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 20 20\"><path d=\"M10 3v14M3 10h14\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg></div><div style=\"position:absolute;left:210px;right:44px;bottom:96px;height:140px;border-radius:70px;border:3px solid #3A3A3C;z-index:6;display:flex;align-items:center;padding-left:50px;font:400 48px Inter;color:#8E8E93\">iMessage</div><div style=\"position:absolute;left:44px;bottom:270px;width:720px;padding:30px 0;border-radius:70px;background:rgba(50,50,54,.97);box-shadow:0 30px 80px rgba(0,0,0,.6);z-index:7\"><div  style=\"display:flex;align-items:center;gap:40px;height:150px;padding:0 50px\"><span style=\"width:96px;height:96px;border-radius:48px;background:#8E8E93;display:flex;align-items:center;justify-content:center\"><svg width=\"52\" height=\"44\" viewBox=\"0 0 26 22\"><rect x=\"1\" y=\"5\" width=\"24\" height=\"16\" rx=\"4\" fill=\"#fff\"/><circle cx=\"13\" cy=\"13\" r=\"4.6\" fill=\"#8E8E93\"/><path d=\"M8 5l2-3h6l2 3z\" fill=\"#fff\"/></svg></span><span style=\"font:500 52px Inter;color:#fff\">Camera</span></div><div  style=\"display:flex;align-items:center;gap:40px;height:150px;padding:0 50px\"><span style=\"width:96px;height:96px;border-radius:48px;background:linear-gradient(135deg,#FFCC00,#FF9500,#FF2D55,#AF52DE,#007AFF);display:flex;align-items:center;justify-content:center\"><svg width=\"50\" height=\"50\" viewBox=\"0 0 20 20\"><circle cx=\"10\" cy=\"10\" r=\"4\" fill=\"#fff\"/></svg></span><span style=\"font:500 52px Inter;color:#fff\">Photos</span></div><div  style=\"display:flex;align-items:center;gap:40px;height:150px;padding:0 50px\"><span style=\"width:96px;height:96px;border-radius:48px;background:#5AC8FA;display:flex;align-items:center;justify-content:center\"><svg width=\"50\" height=\"50\" viewBox=\"0 0 20 20\"><path d=\"M3 3h10l4 4v10H3z\" fill=\"#fff\"/></svg></span><span style=\"font:500 52px Inter;color:#fff\">Stickers</span></div><div data-l=\"Check In\" style=\"display:flex;align-items:center;gap:40px;height:150px;padding:0 50px\"><span style=\"width:96px;height:96px;border-radius:48px;background:#30D158;display:flex;align-items:center;justify-content:center\"><svg width=\"54\" height=\"54\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"8.5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.4\"/><path d=\"M8 12.2l3 3 5.2-6\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><span style=\"font:500 52px Inter;color:#fff\">Check In</span></div><div  style=\"display:flex;align-items:center;gap:40px;height:150px;padding:0 50px\"><span style=\"width:96px;height:96px;border-radius:48px;background:#FF453A;display:flex;align-items:center;justify-content:center\"><svg width=\"44\" height=\"50\" viewBox=\"0 0 16 20\"><rect x=\"4.5\" y=\"1\" width=\"7\" height=\"12\" rx=\"3.5\" fill=\"#fff\"/><path d=\"M1.5 9a6.5 6.5 0 0 0 13 0M8 15.5V19\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></svg></span><span style=\"font:500 52px Inter;color:#fff\">Audio</span></div><div  style=\"display:flex;align-items:center;gap:40px;height:150px;padding:0 50px\"><span style=\"width:96px;height:96px;border-radius:48px;background:#0A84FF;display:flex;align-items:center;justify-content:center\"><svg width=\"48\" height=\"48\" viewBox=\"0 0 20 20\"><path d=\"M2 9.5L18 2l-7.5 16-1.8-6.7z\" fill=\"#fff\"/></svg></span><span style=\"font:500 52px Inter;color:#fff\">Location</span></div><div  style=\"display:flex;align-items:center;gap:40px;height:150px;padding:0 50px\"><span style=\"width:96px;height:96px;border-radius:48px;background:#636366;display:flex;align-items:center;justify-content:center\"><svg width=\"52\" height=\"16\" viewBox=\"0 0 26 8\"><circle cx=\"4\" cy=\"4\" r=\"3.2\" fill=\"#fff\"/><circle cx=\"13\" cy=\"4\" r=\"3.2\" fill=\"#fff\"/><circle cx=\"22\" cy=\"4\" r=\"3.2\" fill=\"#fff\"/></svg></span><span style=\"font:500 52px Inter;color:#fff\">More</span></div></div><div style=\"position:absolute;inset:0;background:rgba(0,0,0,.35);z-index:4\"></div>"
+  },
+  "checkin": {
+   "de": [
+    "msgthread",
+    "Check In"
+   ],
+   "nonav": true,
+   "html": "<div class=\"chat\" style=\"padding-top:150px\"><div class=\"when\">Sunday 5:12 PM</div><div class=\"bub in\">Dinner Sunday at my place?</div><div class=\"bub out\">Yes! I’ll bring the pie.</div><div class=\"bub in\">Love you, Dad ❤️</div><div class=\"when\">Today 6:40 PM</div><div class=\"bub out\">Going for my walk around the lake.</div></div>",
+   "over": "<div style=\"position:absolute;left:0;right:0;top:0;height:420px;background:linear-gradient(#000 75%,rgba(0,0,0,0));z-index:5\"></div><div class=\"glass\" style=\"position:absolute;left:44px;top:170px;width:132px;height:132px;border-radius:66px;z-index:6;display:flex;align-items:center;justify-content:center\"><svg width=\"44\" height=\"56\" viewBox=\"0 0 11 18\"><path d=\"M9 2L2 9l7 7\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:0;right:0;top:160px;z-index:6;text-align:center\"><div style=\"width:150px;height:150px;border-radius:75px;margin:0 auto;background:linear-gradient(160deg,#c9a3e6,#8a6bbf);font:600 66px Inter;color:#fff;display:flex;align-items:center;justify-content:center\">M</div><div class=\"glass\" style=\"display:inline-block;margin-top:14px;padding:10px 34px;font:600 40px Inter;color:#fff\">Mary ›</div></div><div class=\"glass\" style=\"position:absolute;right:44px;top:170px;width:132px;height:132px;border-radius:66px;z-index:6;display:flex;align-items:center;justify-content:center\"><svg width=\"66\" height=\"44\" viewBox=\"0 0 30 20\"><rect x=\"1\" y=\"3\" width=\"19\" height=\"14\" rx=\"4\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\"/><path d=\"M21 8.5l7-4v11l-7-4z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(rgba(0,0,0,0),#000 40%);z-index:5\"></div><div class=\"glass\" style=\"position:absolute;left:44px;bottom:96px;width:140px;height:140px;border-radius:70px;z-index:6;display:flex;align-items:center;justify-content:center\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 20 20\"><path d=\"M10 3v14M3 10h14\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg></div><div style=\"position:absolute;left:210px;right:44px;bottom:96px;height:140px;border-radius:70px;border:3px solid #3A3A3C;z-index:6;display:flex;align-items:center;padding-left:50px;font:400 48px Inter;color:#8E8E93\">iMessage</div><div data-l=\"Check In\" style=\"position:absolute;left:44px;right:44px;bottom:270px;border-radius:56px;background:#1C1C1E;border:3px solid #3A3A3C;padding:44px 50px;z-index:7\"><div style=\"display:flex;align-items:center;gap:30px\"><span style=\"width:96px;height:96px;border-radius:48px;background:#30D158;display:flex;align-items:center;justify-content:center\"><svg width=\"54\" height=\"54\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"8.5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.4\"/><path d=\"M8 12.2l3 3 5.2-6\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><div style=\"flex:1\"><div style=\"font:700 54px Inter;color:#fff\">Check In</div><div style=\"font:400 42px Inter;color:#8E8E93;margin-top:6px\">When I arrive at Home · Walking</div></div><div class=\"glass\" style=\"padding:18px 40px;font:600 44px Inter;color:#fff\">Edit</div></div><div style=\"font:400 40px Inter;color:#8E8E93;margin-top:30px;line-height:1.35\">Mary will be notified when you arrive. If you don’t make progress toward Home, your iPhone will check in with you first.</div></div><div style=\"position:absolute;right:62px;bottom:116px;width:100px;height:100px;border-radius:50px;background:#0A84FF;z-index:8;display:flex;align-items:center;justify-content:center\"><svg width=\"48\" height=\"48\" viewBox=\"0 0 20 20\"><path d=\"M10 16V4M4.5 9.5L10 4l5.5 5.5\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div>"
+  },
+  "safaribar": {
+   "app": "Safari",
+   "nonav": true,
+   "html": "<div style=\"padding:190px 70px 0;color:#fff\"><div style=\"font:800 76px 'Playfair Display',serif;text-align:center;letter-spacing:.5px\">The Willow Creek Gazette</div><div style=\"font:500 34px Inter;color:#8E8E93;text-align:center;margin-top:12px;border-bottom:2px solid #38383A;padding-bottom:30px\">WEDNESDAY, DECEMBER 2 · LOCAL NEWS · WEATHER</div><div style=\"height:620px;border-radius:36px;margin-top:50px;background:linear-gradient(170deg,#6d8fb8,#c4a77d 60%,#7a6a52)\"></div><div style=\"font:700 66px Inter;line-height:1.2;margin-top:44px\">Library opens new reading room for winter</div><div style=\"font:400 44px Inter;color:#C7C7CC;line-height:1.4;margin-top:24px\">The reading room on Main Street will stay open until 8 p.m. on weekdays, with large-print books and free coffee on Fridays.</div><div style=\"font:700 56px Inter;line-height:1.2;margin-top:60px\">Weekend forecast: sunny and cold</div><div style=\"font:400 44px Inter;color:#C7C7CC;line-height:1.4;margin-top:20px\">Highs near 41°F on Saturday. Bring a warm coat to the farmers market.</div></div>",
+   "over": "<div style=\"position:absolute;left:0;right:0;bottom:0;height:330px;background:linear-gradient(rgba(0,0,0,0),#000 45%)\"></div><div class=\"glass\" style=\"position:absolute;left:44px;bottom:96px;width:150px;height:150px;border-radius:75px;display:flex;align-items:center;justify-content:center\"><svg width=\"40\" height=\"64\" viewBox=\"0 0 11 18\"><path d=\"M9 2L2 9l7 7\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div class=\"glass\" data-l=\"address\" style=\"position:absolute;left:220px;right:220px;bottom:96px;height:150px;border-radius:75px;display:flex;align-items:center;justify-content:center;gap:18px;font:500 46px Inter;color:#fff\"><svg width=\"26\" height=\"36\" viewBox=\"0 0 15 20\"><rect x=\"1\" y=\"8.5\" width=\"13\" height=\"10.5\" rx=\"2.4\" fill=\"#fff\"/><path d=\"M4 8.5V6a3.5 3.5 0 0 1 7 0v2.5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg><span>willowcreekgazette.com</span></div><div class=\"glass\" style=\"position:absolute;right:44px;bottom:96px;width:150px;height:150px;border-radius:75px;display:flex;align-items:center;justify-content:center;gap:12px\"><i style=\"width:16px;height:16px;border-radius:8px;background:#fff\"></i><i style=\"width:16px;height:16px;border-radius:8px;background:#fff\"></i><i style=\"width:16px;height:16px;border-radius:8px;background:#fff\"></i></div>"
+  },
+  "appswitch": {
+   "nonav": true,
+   "over": "<div style=\"position:absolute;inset:0;background:radial-gradient(100% 70% at 50% 30%,#3a4a7a,#141a33 60%,#06070d);filter:saturate(.9)\"></div><div style=\"position:absolute;left:-560px;top:520px;width:760px;height:1640px;border-radius:120px;background:#000;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)\"><div style=\"position:absolute;left:60px;right:60px;top:200px;height:260px;border-radius:50px;background:#1C1C1E\"></div><div style=\"position:absolute;left:60px;right:60px;top:520px;height:700px;border-radius:50px;background:#1C1C1E\"></div></div><div style=\"position:absolute;left:260px;top:400px;display:flex;align-items:center;gap:22px\"><img src=\"apps/safari.png\" style=\"width:90px;height:90px;border-radius:22px\"><span style=\"font:600 46px Inter;color:#fff\">Safari</span></div><div data-l=\"Safari card\" style=\"position:absolute;left:205px;top:520px;width:760px;height:1640px;border-radius:120px;overflow:hidden;background:#B3261E;box-shadow:0 30px 90px rgba(0,0,0,.7)\"><div style=\"position:absolute;left:60px;right:60px;top:300px;text-align:center;color:#fff\"><div style=\"font-size:150px\">⚠️</div><div style=\"font:800 64px Inter;margin-top:30px;line-height:1.15\">WARNING!<br>Your iPhone has a virus!</div><div style=\"font:600 44px Inter;margin-top:40px;line-height:1.3\">Call Apple Support now:<br>1-800-000-0000</div></div></div><svg style=\"position:absolute;left:520px;top:300px\" width=\"130\" height=\"90\" viewBox=\"0 0 26 18\"><path d=\"M3 15L13 4l10 11\" stroke=\"#FFD60A\" stroke-width=\"3.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+  },
+  "safari": {
+   "title": "Safari",
+   "de": [
+    "apps",
+    "Safari"
+   ],
+   "groups": [
+    {
+     "h": "Allow Safari to Access",
+     "rows": [
+      {
+       "l": "Apple Intelligence & Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Search",
+       "ic": "search"
+      }
+     ]
+    },
+    {
+     "h": "Search",
+     "rows": [
+      {
+       "l": "Search Engine"
+      },
+      {
+       "l": "Search Engine Suggestions",
+       "tog": 1
+      },
+      {
+       "l": "Safari Suggestions",
+       "tog": 1
+      },
+      {
+       "l": "Quick Website Search",
+       "v": "On"
+      },
+      {
+       "l": "Preload Top Hit",
+       "tog": 1
+      }
+     ],
+     "f": "<a>About Safari Search &amp; Privacy…</a>"
+    },
+    {
+     "h": "General",
+     "rows": [
+      {
+       "l": "AutoFill"
+      },
+      {
+       "l": "Favorites",
+       "v": "Favorites"
+      },
+      {
+       "l": "Block Pop-ups",
+       "tog": 0
+      },
+      {
+       "l": "Extensions"
+      },
+      {
+       "l": "Downloads",
+       "v": "iCloud Drive"
+      }
+     ]
+    },
+    {
+     "h": "Tabs",
+     "rows": [
+      {
+       "l": "Landscape Tab Bar",
+       "tog": 1
+      },
+      {
+       "l": "Allow Website Tinting",
+       "tog": 0
+      },
+      {
+       "l": "Open Links",
+       "v": "In New Tab"
+      },
+      {
+       "l": "Close Tabs",
+       "v": "Manually"
+      }
+     ],
+     "f": "Allow Safari to automatically close tabs that haven’t recently been viewed."
+    },
+    {
+     "h": "Profiles",
+     "rows": [
+      {
+       "l": "New Profile",
+       "blue": 1
+      }
+     ],
+     "f": "Profiles allow you to keep your browsing separated. You may want to set up a profile for work or school."
+    },
+    {
+     "h": "Privacy & Security",
+     "l": "Privacy & Security",
+     "rows": [
+      {
+       "l": "Prevent Cross-Site Tracking",
+       "tog": 1
+      },
+      {
+       "l": "Hide IP Address",
+       "v": "From Trackers",
+       "go": "hideip"
+      },
+      {
+       "l": "Require Face ID to Unlock Private Browsing",
+       "lh": "<span style=\"display:block;white-space:normal;font-size:51px;line-height:1.16\">Require Face ID to Unlock<br>Private Browsing</span>",
+       "tog": 1
+      },
+      {
+       "l": "Fraudulent Website Warning",
+       "tog": 0
+      },
+      {
+       "l": "Not Secure Connection Warning",
+       "tog": 1
+      }
+     ],
+     "f": "<a>About Safari &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Clear History and Website Data",
+       "blue": 1,
+       "go": "clearhist"
+      }
+     ]
+    },
+    {
+     "h": "Settings for Websites",
+     "rows": [
+      {
+       "l": "Share Across Devices",
+       "tog": 1
+      },
+      {
+       "l": "Page Zoom"
+      },
+      {
+       "l": "Request Desktop Website"
+      },
+      {
+       "l": "Reader"
+      },
+      {
+       "l": "Camera"
+      },
+      {
+       "l": "Microphone"
+      },
+      {
+       "l": "Location"
+      }
+     ]
+    },
+    {
+     "h": "Accessibility",
+     "rows": [
+      {
+       "l": "Show Color in Compact Tab Bar",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "h": "Reading List",
+     "rows": [
+      {
+       "l": "Automatically Save Offline",
+       "tog": 0
+      }
+     ],
+     "f": "Automatically save all Reading List items from iCloud for offline reading."
+    },
+    {
+     "rows": [
+      {
+       "l": "Advanced",
+       "go": "safariadv"
+      }
+     ]
+    }
+   ]
+  },
+  "hideip": {
+   "title": "Hide IP Address",
+   "de": [
+    "safari",
+    "Hide IP Address"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Trackers and Websites",
+       "ck": 0
+      },
+      {
+       "l": "From Trackers",
+       "ck": 1
+      },
+      {
+       "l": "Off",
+       "ck": 0
+      }
+     ],
+     "f": "Hide your IP address from known trackers. With iCloud+, you can also hide it from websites, using iCloud Private Relay."
+    }
+   ]
+  },
+  "safariadv": {
+   "title": "Advanced",
+   "de": [
+    "safari",
+    "Advanced"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Website Data"
+      }
+     ]
+    },
+    {
+     "h": "Privacy",
+     "rows": [
+      {
+       "l": "Advanced Tracking and Fingerprinting Protection",
+       "lh": "<span style=\"display:block;white-space:normal;font-size:45px;line-height:1.06\">Advanced Tracking<br>and Fingerprinting<br>Protection</span>",
+       "v": "Private Browsing",
+       "go": "fingerprint"
+      },
+      {
+       "l": "Block All Cookies",
+       "tog": 0
+      },
+      {
+       "l": "Privacy Preserving Ad Measurement",
+       "lh": "<span style=\"display:block;white-space:normal;font-size:51px;line-height:1.16\">Privacy Preserving<br>Ad Measurement</span>",
+       "tog": 1
+      },
+      {
+       "l": "Check for Apple Pay",
+       "tog": 1
+      }
+     ],
+     "f": "Allow websites to check if Apple Pay is enabled and if you have an Apple Card account. <a>About Safari &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "JavaScript",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "h": "Developer",
+     "rows": [
+      {
+       "l": "Web Inspector",
+       "tog": 0
+      },
+      {
+       "l": "Remote Automation",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Feature Flags"
+      }
+     ]
+    }
+   ]
+  },
+  "fingerprint": {
+   "title": "Advanced Tracking and Fingerprinting Protection",
+   "de": [
+    "safariadv",
+    "Advanced Tracking and Fingerprinting Protection"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Off",
+       "ck": 0
+      },
+      {
+       "l": "Private Browsing",
+       "ck": 1
+      },
+      {
+       "l": "All Browsing",
+       "ck": 0,
+       "vk_on": {
+        "safariadv|Advanced Tracking and Fingerprinting Protection": "All Browsing"
+       }
+      }
+     ],
+     "f": "Safari will protect against advanced tracking and fingerprinting techniques, and remove tracking information from links you share and visit. Some websites may not work as expected."
+    }
+   ]
+  },
+  "clearhist": {
+   "title": "Clear History",
+   "de": [
+    "safari",
+    "Clear History and Website Data"
+   ],
+   "groups": [
+    {
+     "h": "Timeframe",
+     "rows": [
+      {
+       "l": "Last Hour",
+       "ck": 0
+      },
+      {
+       "l": "Today",
+       "ck": 0
+      },
+      {
+       "l": "Today and Yesterday",
+       "ck": 0
+      },
+      {
+       "l": "All History",
+       "ck": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Close All Tabs",
+       "tog": 0
+      }
+     ],
+     "f": "Clearing will remove related cookies and website data. History will be cleared from devices signed into your iCloud account."
+    },
+    {
+     "rows": [
+      {
+       "l": "Clear History",
+       "red": 1,
+       "ctr": 1
+      }
+     ]
+    }
+   ]
+  },
+  "subs": {
+   "title": "Subscriptions",
+   "de": [
+    "appleacct",
+    "Subscriptions"
+   ],
+   "groups": [
+    {
+     "h": "Active",
+     "l": "Active",
+     "rows": [
+      {
+       "l": "PhotoPro Editor",
+       "ic": "L:PE:#7C3AED",
+       "sub": "$9.99/month · Renews Dec 18"
+      },
+      {
+       "l": "Weather Plus",
+       "ic": "L:WP:#0EA5E9",
+       "sub": "$4.99/month · Renews Jan 3",
+       "go": "subdetail"
+      },
+      {
+       "l": "iCloud+",
+       "ic": "icloud",
+       "sub": "$2.99/month · Renews Dec 22"
+      },
+      {
+       "l": "Free Trial",
+       "lh": "Word Puzzle Deluxe",
+       "ic": "L:WD:#F59E0B",
+       "sub": "Free trial ends Dec 9, then $39.99/yr"
+      }
+     ]
+    },
+    {
+     "h": "Inactive",
+     "rows": [
+      {
+       "l": "Bridge Club Live",
+       "ic": "L:BC:#64748B",
+       "sub": "Expired August 14"
+      },
+      {
+       "l": "Recipe Box",
+       "ic": "L:RB:#65A30D",
+       "sub": "Expired March 2"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Renewal Receipts",
+       "tog": 0
+      }
+     ],
+     "f": "Receive an email each time a subscription renews."
+    }
+   ]
+  },
+  "subdetail": {
+   "title": "Edit Subscription",
+   "de": [
+    "subs",
+    "Weather Plus"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Expires",
+       "k": "v13-renew",
+       "lh": "Weather Plus",
+       "ic": "L:WP:#0EA5E8",
+       "sub": "Weather Plus Premium",
+       "v": "Renews Jan 3",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "h": "Options",
+     "rows": [
+      {
+       "l": "1 Month · $4.99",
+       "ck": 1
+      },
+      {
+       "l": "1 Year · $39.99",
+       "ck": 0
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Cancel Subscription",
+       "red": 1
+      }
+     ],
+     "f": "If you cancel now, you can still access your subscription until January 3, 2027."
+    },
+    {
+     "rows": [
+      {
+       "l": "About Subscriptions and Privacy",
+       "blue": 1
+      }
+     ]
+    }
+   ],
+   "tapa": {
+    "Cancel Subscription": {
+     "alert": {
+      "t": "Confirm Cancellation",
+      "m": "If you confirm and end your subscription now, you can still access it until January 3, 2027.",
+      "b": [
+       "Not Now",
+       "Confirm"
+      ]
+     },
+     "vk": {
+      "v13-renew": "Expires Jan 3"
+     }
+    }
+   }
+  },
+  "appstore": {
+   "app": "App Store",
+   "nonav": true,
+   "html": "<div style=\"display:flex;justify-content:space-between;align-items:flex-end;margin:-70px 60px 50px\"><div><div style=\"font:600 38px Inter;color:#8E8E93\">WEDNESDAY, DECEMBER 2</div><div style=\"font:700 100px Inter;letter-spacing:-1.5px\">Today</div></div><div data-l=\"Account\" style=\"width:120px;height:120px;border-radius:60px;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 48px Inter;display:flex;align-items:center;justify-content:center;margin-bottom:10px\">WH</div></div><div style=\"margin:0 60px;height:1280px;border-radius:60px;overflow:hidden;position:relative;background:linear-gradient(160deg,#F2C14E,#E76F51 55%,#6D597A)\"><div style=\"position:absolute;left:60px;top:60px;font:700 40px Inter;color:rgba(255,255,255,.8)\">APP OF THE DAY</div><div style=\"position:absolute;left:60px;top:120px;right:60px;font:800 96px Inter;line-height:1.05\">Plan the garden of your dreams</div><div style=\"position:absolute;left:0;right:0;bottom:0;height:220px;background:rgba(0,0,0,.35);backdrop-filter:blur(20px);display:flex;align-items:center;gap:34px;padding:0 50px\"><div style=\"flex:none;width:120px;height:120px;border-radius:28px;background:#16A34A;display:flex;align-items:center;justify-content:center;font:800 55px Inter;color:#fff\">GP</div><div style=\"flex:1\"><div style=\"font:600 46px Inter\">Garden Planner</div><div style=\"font:400 38px Inter;color:#ddd\">Grow more, worry less</div></div><div style=\"padding:18px 44px;border-radius:40px;background:rgba(255,255,255,.3);font:700 40px Inter\">Get</div></div></div><div style=\"margin:60px 60px 0;height:600px;border-radius:60px;background:linear-gradient(160deg,#577590,#277DA1)\"></div>",
+   "over": "<div style=\"position:absolute;left:44px;right:44px;bottom:80px;height:170px;border-radius:85px;background:rgba(44,44,46,.92);display:flex;align-items:center;justify-content:space-around;z-index:22\"><span style=\"font:600 34px Inter;color:#0A84FF\">Today</span><span style=\"font:600 34px Inter;color:#C7C7CC\">Games</span><span style=\"font:600 34px Inter;color:#C7C7CC\">Apps</span><span style=\"font:600 34px Inter;color:#C7C7CC\">Arcade</span><span style=\"font:600 34px Inter;color:#C7C7CC\">Search</span></div>"
+  },
+  "account": {
+   "title": "Account",
+   "navR": "Done",
+   "root": true,
+   "de": [
+    "appstore",
+    "Account"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Walt Harper",
+       "av": "WH",
+       "sub": "walt@example.com"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Purchase History",
+       "go": "history"
+      },
+      {
+       "l": "Notifications"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Redeem Gift Card or Code",
+       "blue": 1
+      },
+      {
+       "l": "Send Gift Card by Email",
+       "blue": 1
+      },
+      {
+       "l": "Add Money to Account",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Personalized Recommendations"
+      },
+      {
+       "l": "Subscriptions"
+      }
+     ]
+    }
+   ]
+  },
+  "history": {
+   "title": "Purchase History",
+   "de": [
+    "account",
+    "Purchase History"
+   ],
+   "html": "<div style=\"display:flex;gap:24px;margin:0 48px\"><div data-l=\"Search\" style=\"flex:1;height:120px;border-radius:60px;background:#1C1C1E;display:flex;align-items:center;padding-left:44px;gap:24px\"><svg width=\"50\" height=\"50\" viewBox=\"0 0 20 20\"><circle cx=\"8.5\" cy=\"8.5\" r=\"6.5\" stroke=\"#8E8E93\" stroke-width=\"2.2\" fill=\"none\"/><path d=\"M13.5 13.5L18 18\" stroke=\"#8E8E93\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg><span style=\"font:400 48px Inter;color:#8E8E93\">Search</span></div></div><div style=\"margin:36px 60px 0\"><span data-l=\"Last 90 Days\" style=\"display:inline-flex;align-items:center;gap:16px;padding:20px 40px;border-radius:50px;background:#1C1C1E;font:600 44px Inter;color:#0A84FF\">Last 90 Days<svg width=\"30\" height=\"20\" viewBox=\"0 0 15 10\"><path d=\"M2 2l5.5 5.5L13 2\" stroke=\"#0A84FF\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></span></div><div><div class=\"hd\" style=\"margin-top:50px\">November 22, 2026</div><div class=\"grp\" style=\"padding:0\"><div style=\"display:flex;align-items:center;gap:34px;padding:30px 44px;border-bottom:2px solid #2C2C2E\"><img src=\"icones/icloud.png\" style=\"width:120px;height:120px;border-radius:28px\"><div style=\"flex:1\"><div style=\"font:500 46px Inter\">iCloud+</div><div style=\"font:400 38px Inter;color:#8E8E93;margin-top:4px\">50 GB · Monthly</div></div><div style=\"font:500 44px Inter\">$2.99</div></div></div></div><div><div class=\"hd\" style=\"margin-top:50px\">November 18, 2026</div><div class=\"grp\" style=\"padding:0\"><div style=\"display:flex;align-items:center;gap:34px;padding:30px 44px;border-bottom:2px solid #2C2C2E\"><div style=\"flex:none;width:120px;height:120px;border-radius:28px;background:#7C3AED;display:flex;align-items:center;justify-content:center;font:800 55px Inter;color:#fff\">PE</div><div style=\"flex:1\"><div style=\"font:500 46px Inter\">PhotoPro Editor</div><div style=\"font:400 38px Inter;color:#8E8E93;margin-top:4px\">Pro · Monthly</div></div><div style=\"font:500 44px Inter\">$9.99</div></div></div></div><div data-l=\"Coins\"><div class=\"hd\" style=\"margin-top:50px\">November 5 – 12, 2026</div><div class=\"grp\" style=\"padding:0\"><div style=\"display:flex;align-items:center;gap:34px;padding:30px 44px;border-bottom:2px solid #2C2C2E\"><div style=\"flex:none;width:120px;height:120px;border-radius:28px;background:#DC2626;display:flex;align-items:center;justify-content:center;font:800 55px Inter;color:#fff\">CC</div><div style=\"flex:1\"><div style=\"font:500 46px Inter\">Card Castle</div><div style=\"font:400 38px Inter;color:#8E8E93;margin-top:4px\">100 Coins · Nov 12</div></div><div style=\"font:500 44px Inter\">$0.99</div></div><div style=\"display:flex;align-items:center;gap:34px;padding:30px 44px;border-bottom:2px solid #2C2C2E\"><div style=\"flex:none;width:120px;height:120px;border-radius:28px;background:#DC2626;display:flex;align-items:center;justify-content:center;font:800 55px Inter;color:#fff\">CC</div><div style=\"flex:1\"><div style=\"font:500 46px Inter\">Card Castle</div><div style=\"font:400 38px Inter;color:#8E8E93;margin-top:4px\">100 Coins · Nov 10</div></div><div style=\"font:500 44px Inter\">$0.99</div></div><div style=\"display:flex;align-items:center;gap:34px;padding:30px 44px;border-bottom:2px solid #2C2C2E\"><div style=\"flex:none;width:120px;height:120px;border-radius:28px;background:#DC2626;display:flex;align-items:center;justify-content:center;font:800 55px Inter;color:#fff\">CC</div><div style=\"flex:1\"><div style=\"font:500 46px Inter\">Card Castle</div><div style=\"font:400 38px Inter;color:#8E8E93;margin-top:4px\">100 Coins · Nov 7</div></div><div style=\"font:500 44px Inter\">$0.99</div></div><div style=\"display:flex;align-items:center;gap:34px;padding:30px 44px;border-bottom:2px solid #2C2C2E\"><div style=\"flex:none;width:120px;height:120px;border-radius:28px;background:#DC2626;display:flex;align-items:center;justify-content:center;font:800 55px Inter;color:#fff\">CC</div><div style=\"flex:1\"><div style=\"font:500 46px Inter\">Card Castle</div><div style=\"font:400 38px Inter;color:#8E8E93;margin-top:4px\">100 Coins · Nov 5</div></div><div style=\"font:500 44px Inter\">$0.99</div></div></div></div><div><div class=\"hd\" style=\"margin-top:50px\">November 3, 2026</div><div class=\"grp\" style=\"padding:0\"><div style=\"display:flex;align-items:center;gap:34px;padding:30px 44px;border-bottom:2px solid #2C2C2E\"><div style=\"flex:none;width:120px;height:120px;border-radius:28px;background:#0EA5E9;display:flex;align-items:center;justify-content:center;font:800 55px Inter;color:#fff\">WP</div><div style=\"flex:1\"><div style=\"font:500 46px Inter\">Weather Plus</div><div style=\"font:400 38px Inter;color:#8E8E93;margin-top:4px\">Premium · Monthly</div></div><div style=\"font:500 44px Inter\">$4.99</div></div></div></div><div><div class=\"hd\" style=\"margin-top:50px\">October 22, 2026</div><div class=\"grp\" style=\"padding:0\"><div style=\"display:flex;align-items:center;gap:34px;padding:30px 44px;border-bottom:2px solid #2C2C2E\"><img src=\"icones/icloud.png\" style=\"width:120px;height:120px;border-radius:28px\"><div style=\"flex:1\"><div style=\"font:500 46px Inter\">iCloud+</div><div style=\"font:400 38px Inter;color:#8E8E93;margin-top:4px\">50 GB · Monthly</div></div><div style=\"font:500 44px Inter\">$2.99</div></div></div></div><div><div class=\"hd\" style=\"margin-top:50px\">October 18, 2026</div><div class=\"grp\" style=\"padding:0\"><div style=\"display:flex;align-items:center;gap:34px;padding:30px 44px;border-bottom:2px solid #2C2C2E\"><div style=\"flex:none;width:120px;height:120px;border-radius:28px;background:#7C3AED;display:flex;align-items:center;justify-content:center;font:800 55px Inter;color:#fff\">PE</div><div style=\"flex:1\"><div style=\"font:500 46px Inter\">PhotoPro Editor</div><div style=\"font:400 38px Inter;color:#8E8E93;margin-top:4px\">Pro · Monthly</div></div><div style=\"font:500 44px Inter\">$9.99</div></div></div></div><div><div class=\"hd\" style=\"margin-top:50px\">October 3, 2026</div><div class=\"grp\" style=\"padding:0\"><div style=\"display:flex;align-items:center;gap:34px;padding:30px 44px;border-bottom:2px solid #2C2C2E\"><div style=\"flex:none;width:120px;height:120px;border-radius:28px;background:#0EA5E9;display:flex;align-items:center;justify-content:center;font:800 55px Inter;color:#fff\">WP</div><div style=\"flex:1\"><div style=\"font:500 46px Inter\">Weather Plus</div><div style=\"font:400 38px Inter;color:#8E8E93;margin-top:4px\">Premium · Monthly</div></div><div style=\"font:500 44px Inter\">$4.99</div></div></div></div>"
+  },
+  "mediapurch": {
+   "title": "Password Settings",
+   "de": [
+    "appleacct",
+    "Media & Purchases"
+   ],
+   "groups": [
+    {
+     "h": "Purchases and In-App Purchases",
+     "rows": [
+      {
+       "l": "Always Require",
+       "ck": 1
+      },
+      {
+       "l": "Require After 15 Minutes",
+       "ck": 0
+      }
+     ],
+     "f": "Require a password for additional purchases on this device after making a purchase with “walt@example.com.”"
+    },
+    {
+     "h": "Free Downloads",
+     "rows": [
+      {
+       "l": "Require Password",
+       "tog": 1
+      }
+     ],
+     "f": "Require a password for free items on this device."
+    }
+   ]
+  },
+  "safari@13": {
+   "app": "Safari",
+   "nonav": true,
+   "html": "<div style=\"margin:-40px 60px 0\"><div style=\"font:700 64px Inter;margin-bottom:40px\">Favorites</div><div style=\"display:grid;grid-template-columns:repeat(4,1fr);row-gap:50px\"><div style=\"text-align:center\"><div style=\"margin:0 auto;width:160px;height:160px;border-radius:36px;background:#1C1C1E;display:flex;align-items:center;justify-content:center;font:800 73px Inter;color:#fff\">AP</div><div style=\"font:400 36px Inter;margin-top:16px\">Apple</div></div><div style=\"text-align:center\"><div style=\"margin:0 auto;width:160px;height:160px;border-radius:36px;background:#2563EB;display:flex;align-items:center;justify-content:center;font:800 73px Inter;color:#fff\">LB</div><div style=\"font:400 36px Inter;margin-top:16px\">Library</div></div><div style=\"text-align:center\"><div style=\"margin:0 auto;width:160px;height:160px;border-radius:36px;background:#0EA5E9;display:flex;align-items:center;justify-content:center;font:800 73px Inter;color:#fff\">WX</div><div style=\"font:400 36px Inter;margin-top:16px\">Weather</div></div><div style=\"text-align:center\"><div style=\"margin:0 auto;width:160px;height:160px;border-radius:36px;background:#DC2626;display:flex;align-items:center;justify-content:center;font:800 73px Inter;color:#fff\">NW</div><div style=\"font:400 36px Inter;margin-top:16px\">News</div></div><div style=\"text-align:center\"><div style=\"margin:0 auto;width:160px;height:160px;border-radius:36px;background:#16A34A;display:flex;align-items:center;justify-content:center;font:800 73px Inter;color:#fff\">GC</div><div style=\"font:400 36px Inter;margin-top:16px\">Garden Club</div></div><div style=\"text-align:center\"><div style=\"margin:0 auto;width:160px;height:160px;border-radius:36px;background:#F59E0B;display:flex;align-items:center;justify-content:center;font:800 73px Inter;color:#fff\">RC</div><div style=\"font:400 36px Inter;margin-top:16px\">Recipes</div></div><div style=\"text-align:center\"><div style=\"margin:0 auto;width:160px;height:160px;border-radius:36px;background:#7C3AED;display:flex;align-items:center;justify-content:center;font:800 73px Inter;color:#fff\">MP</div><div style=\"font:400 36px Inter;margin-top:16px\">Maps</div></div><div style=\"text-align:center\"><div style=\"margin:0 auto;width:160px;height:160px;border-radius:36px;background:#64748B;display:flex;align-items:center;justify-content:center;font:800 73px Inter;color:#fff\">CH</div><div style=\"font:400 36px Inter;margin-top:16px\">Church</div></div></div><div style=\"font:700 64px Inter;margin:80px 0 30px\">Suggestions</div><div style=\"display:flex;gap:30px;align-items:center;margin-bottom:30px\"><div style=\"flex:none;width:110px;height:110px;border-radius:24px;background:#0A84FF;display:flex;align-items:center;justify-content:center;font:800 50px Inter;color:#fff\">RA</div><div style=\"font:400 44px Inter;color:#C7C7CC\">reportaproblem.apple.com</div></div><div style=\"display:flex;gap:30px;align-items:center;margin-bottom:30px\"><div style=\"flex:none;width:110px;height:110px;border-radius:24px;background:#2563EB;display:flex;align-items:center;justify-content:center;font:800 50px Inter;color:#fff\">SL</div><div style=\"font:400 44px Inter;color:#C7C7CC\">springfieldlibrary.example</div></div></div>",
+   "over": "<div style=\"position:absolute;left:44px;right:44px;bottom:910px;height:140px;border-radius:70px;background:rgba(60,60,64,.98);display:flex;align-items:center;padding:0 50px;z-index:23;box-shadow:0 10px 40px rgba(0,0,0,.5)\"><span style=\"font:400 50px Inter\">reportaproblem.apple.com</span><span style=\"width:5px;height:64px;background:#0A84FF;margin-left:6px\"></span></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:880px;background:rgba(40,40,44,.97);padding-top:30px;z-index:22\"><div style=\"display:flex;justify-content:center;gap:14px;margin:0 0 26px\"><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">q</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">w</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">e</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">r</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">t</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">y</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">u</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">i</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">o</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">p</div></div><div style=\"display:flex;justify-content:center;gap:14px;margin:0 0 26px\"><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">a</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">s</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">d</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">f</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">g</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">h</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">j</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">k</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">l</div></div><div style=\"display:flex;justify-content:center;gap:14px;margin:0 0 26px\"><div style=\"width:130px;height:130px;border-radius:22px;background:#3A3A3C;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">⇧</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">z</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">x</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">c</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">v</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">b</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">n</div><div style=\"width:96px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">m</div><div style=\"width:130px;height:130px;border-radius:22px;background:#3A3A3C;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">⌫</div></div><div style=\"display:flex;justify-content:center;gap:14px\"><div style=\"width:200px;height:130px;border-radius:22px;background:#3A3A3C;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">123</div><div style=\"width:110px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">.</div><div style=\"width:110px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">/</div><div style=\"width:200px;height:130px;border-radius:22px;background:#5A5A5E;display:flex;align-items:center;justify-content:center;font:400 52px Inter\">.com</div><div data-l=\"go\" style=\"width:240px;height:130px;border-radius:22px;background:#0A84FF;display:flex;align-items:center;justify-content:center;font:500 48px Inter\">go</div></div></div>"
+  },
+  "reportproblem": {
+   "de": [
+    "safari@13",
+    "go"
+   ],
+   "nonav": true,
+   "bg": "#F5F5F7",
+   "html": "<div style=\"margin:-330px 0 0;background:#1D1D1F;padding:220px 60px 50px\"><div style=\"font:700 70px Inter;color:#fff\">Report a Problem</div><div style=\"font:400 40px Inter;color:#AEAEB2;margin-top:10px\">Signed in as walt@example.com</div></div><div style=\"padding:50px 60px\"><div style=\"font:600 52px Inter;color:#1D1D1F;margin-bottom:30px\">What can we help you with?</div><div style=\"border:3px solid #C7C7CC;border-radius:24px;padding:30px 40px;font:400 46px Inter;color:#1D1D1F;display:flex;justify-content:space-between;align-items:center;background:#fff\">I’d like to…<svg width=\"34\" height=\"22\" viewBox=\"0 0 15 10\"><path d=\"M2 2l5.5 5.5L13 2\" stroke=\"#6E6E73\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><div style=\"border:3px solid #C7C7CC;border-top:0;border-radius:0 0 24px 24px;margin-top:-12px;padding:10px 0;background:#fff\"><div data-l=\"Request a refund\" style=\"padding:24px 40px;font:400 44px Inter;color:#fff;background:#0071E3\">Request a refund</div><div style=\"padding:24px 40px;font:400 44px Inter;color:#1D1D1F;background:#fff\">Report a quality issue</div><div style=\"padding:24px 40px;font:400 44px Inter;color:#1D1D1F;background:#fff\">Report a scam or fraud</div><div style=\"padding:24px 40px;font:400 44px Inter;color:#1D1D1F;background:#fff\">Find an item I purchased</div></div><div style=\"font:600 52px Inter;color:#1D1D1F;margin:60px 0 30px\">Tell us more…</div><div data-l=\"Choose reason\" style=\"border:3px solid #C7C7CC;border-radius:24px;padding:30px 40px;font:400 46px Inter;color:#1D1D1F;display:flex;justify-content:space-between;align-items:center;background:#fff\">Choose reason<svg width=\"34\" height=\"22\" viewBox=\"0 0 15 10\"><path d=\"M2 2l5.5 5.5L13 2\" stroke=\"#6E6E73\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><div style=\"border:3px solid #C7C7CC;border-top:0;border-radius:0 0 24px 24px;margin-top:-12px;padding:10px 0;background:#fff\"><div style=\"padding:24px 40px;font:400 44px Inter;color:#1D1D1F;background:#fff\">My child/family member made this purchase without permission</div><div style=\"padding:24px 40px;font:400 44px Inter;color:#1D1D1F;background:#fff\">I didn’t intend to purchase this item</div><div style=\"padding:24px 40px;font:400 44px Inter;color:#1D1D1F;background:#fff\">Purchase doesn’t work as expected</div></div><div style=\"margin-top:40px;display:inline-block;padding:26px 70px;border-radius:50px;background:#0071E3;font:600 46px Inter;color:#fff\">Next</div><div style=\"font:600 52px Inter;color:#1D1D1F;margin:70px 0 10px\">Select the items you’d like a refund for</div><div style=\"display:flex;gap:30px;align-items:center;padding:30px 0;border-bottom:2px solid #E5E5EA\"><div style=\"flex:none;width:64px;height:64px;border-radius:14px;border:3px solid #0071E3;background:#0071E3;display:flex;align-items:center;justify-content:center\"><svg width=\"40\" height=\"32\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><div style=\"flex:none;width:110px;height:110px;border-radius:24px;background:#DC2626;display:flex;align-items:center;justify-content:center;font:800 50px Inter;color:#fff\">CC</div><div style=\"flex:1\"><div style=\"font:600 44px Inter;color:#1D1D1F\">Card Castle</div><div style=\"font:400 38px Inter;color:#6E6E73\">100 Coins · Nov 12</div></div><div style=\"font:500 44px Inter;color:#1D1D1F\">$0.99</div></div><div style=\"display:flex;gap:30px;align-items:center;padding:30px 0;border-bottom:2px solid #E5E5EA\"><div style=\"flex:none;width:64px;height:64px;border-radius:14px;border:3px solid #0071E3;background:#0071E3;display:flex;align-items:center;justify-content:center\"><svg width=\"40\" height=\"32\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><div style=\"flex:none;width:110px;height:110px;border-radius:24px;background:#DC2626;display:flex;align-items:center;justify-content:center;font:800 50px Inter;color:#fff\">CC</div><div style=\"flex:1\"><div style=\"font:600 44px Inter;color:#1D1D1F\">Card Castle</div><div style=\"font:400 38px Inter;color:#6E6E73\">100 Coins · Nov 10</div></div><div style=\"font:500 44px Inter;color:#1D1D1F\">$0.99</div></div><div style=\"display:flex;gap:30px;align-items:center;padding:30px 0;border-bottom:2px solid #E5E5EA\"><div style=\"flex:none;width:64px;height:64px;border-radius:14px;border:3px solid #C7C7CC;background:#fff;display:flex;align-items:center;justify-content:center\"></div><div style=\"flex:none;width:110px;height:110px;border-radius:24px;background:#7C3AED;display:flex;align-items:center;justify-content:center;font:800 50px Inter;color:#fff\">PE</div><div style=\"flex:1\"><div style=\"font:600 44px Inter;color:#1D1D1F\">PhotoPro Editor</div><div style=\"font:400 38px Inter;color:#6E6E73\">Pro · Monthly · Nov 18</div></div><div style=\"font:500 44px Inter;color:#1D1D1F\">$9.99</div></div><div data-l=\"Submit\" style=\"margin-top:50px;display:inline-block;padding:26px 70px;border-radius:50px;background:#0071E3;font:600 46px Inter;color:#fff\">Submit</div></div>",
+   "over": "<div style=\"position:absolute;left:44px;right:44px;bottom:80px;height:140px;border-radius:70px;background:rgba(60,60,64,.95);display:flex;align-items:center;justify-content:center;z-index:22;font:500 46px Inter\">reportaproblem.apple.com</div><div style=\"position:absolute;left:0;right:0;top:0;height:170px;background:#1D1D1F;z-index:21\"></div>"
+  },
+  "mail": {
+   "app": "Mail",
+   "title": "",
+   "html": "<div style=\"margin:0 60px\"><div style=\"display:flex;gap:34px;align-items:center\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#8E8E93;font:600 54px Inter;display:flex;align-items:center;justify-content:center\">AB</div><div style=\"flex:1;min-width:0\"><div style=\"font:600 48px Inter\">App Store Billing</div><div style=\"font:400 38px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">noreply@renewal-notice-center.net</div></div><div style=\"font:400 38px Inter;color:#8E8E93\">9:12 AM</div></div><div style=\"font:700 60px Inter;line-height:1.2;margin:50px 0 40px\">Your subscription renewed — $399.99</div><div style=\"background:#fff;color:#1D1D1F;border-radius:30px;padding:60px 54px;font:400 44px Inter;line-height:1.45\"><div style=\"font:700 52px Inter;margin-bottom:30px\">Payment Receipt</div>Dear Customer,<br><br>Your annual subscription has been renewed and <b>$399.99</b> was charged to your card on file.<br><br>If you did not authorize this charge, call us within 24 hours to cancel and get a full refund:<br><br><b style=\"font-size:54px\">+1 (888) 555-0142</b><br><br><div style=\"text-align:center;margin-top:20px\"><span style=\"display:inline-block;padding:30px 80px;border-radius:50px;background:#D92D20;color:#fff;font:700 48px Inter\">Call to cancel</span></div><div style=\"font:400 34px Inter;color:#6E6E73;margin-top:50px\">Order ID: MX8820K4LQ · Billing Support Team</div></div></div>"
+  },
+  "home": {
+   "tipo": "home",
+   "apps": [
+    [
+     "mail",
+     "Mail"
+    ],
+    [
+     "calendar",
+     "Calendar"
+    ],
+    [
+     "photos",
+     "Photos"
+    ],
+    [
+     "camera",
+     "Camera"
+    ],
+    [
+     "clock",
+     "Clock"
+    ],
+    [
+     "weather",
+     "Weather"
+    ],
+    [
+     "notes",
+     "Notes"
+    ],
+    [
+     "maps",
+     "Maps"
+    ],
+    [
+     "settings",
+     "Settings"
+    ],
+    [
+     "appstore",
+     "App Store"
+    ],
+    [
+     "magnifier",
+     "Magnifier"
+    ],
+    [
+     "translate",
+     "Translate"
+    ],
+    [
+     "health",
+     "Health"
+    ],
+    [
+     "walletapp",
+     "Wallet"
+    ],
+    [
+     "findmy",
+     "Find My"
+    ],
+    [
+     "passwords",
+     "Passwords"
+    ]
+   ],
+   "dock": [
+    [
+     "phone",
+     "Phone"
+    ],
+    [
+     "safari",
+     "Safari"
+    ],
+    [
+     "messages",
+     "Messages"
+    ],
+    [
+     "music",
+     "Music"
+    ]
+   ]
+  },
+  "magnifier": {
+   "title": "",
+   "nonav": true,
+   "app": "Magnifier",
+   "cstyle": "padding:0;height:2532px",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0;height:1900px;overflow:hidden;background:radial-gradient(120% 80% at 50% 40%,#f3ead2,#cdbf98)\"><div style=\"position:absolute;left:-80px;top:380px;width:1400px;transform:rotate(-3deg);color:#1d1d1d\"><div style=\"font:800 150px Inter;letter-spacing:-2px\">TAKE 1 TABLET</div><div style=\"font:700 130px Inter;letter-spacing:-1px;margin-top:20px\">BY MOUTH TWICE</div><div style=\"font:700 130px Inter;letter-spacing:-1px;margin-top:20px\">DAILY WITH FOOD</div><div style=\"height:10px;background:#1d1d1d;margin:60px 0 50px;width:1100px\"></div><div style=\"font:600 96px Inter\">Qty: 60 · Refills: 2</div><div style=\"font:600 96px Inter;margin-top:30px\">Dr. A. Bennett</div></div></div><div style=\"position:absolute;left:0;right:0;top:1900px;bottom:0;background:#0b0b0c\"></div><div style=\"position:absolute;left:120px;right:120px;top:1990px;height:10px;border-radius:5px;background:#48484A\"><div style=\"position:absolute;left:0;top:0;width:62%;height:10px;border-radius:5px;background:#FFD60A\"></div><div style=\"position:absolute;left:62%;top:-30px;width:70px;height:70px;margin-left:-35px;border-radius:35px;background:#fff\"></div></div><div style=\"position:absolute;left:0;right:0;top:2050px;text-align:center;font:600 40px Inter;color:#FFD60A\">6.2×</div><div data-l=\"Flashlight\" style=\"position:absolute;left:130px;top:2160px;width:160px;height:160px;border-radius:80.0px;background:rgba(120,120,128,.4);display:flex;align-items:center;justify-content:center\"><svg width=\"50\" height=\"80\" viewBox=\"0 0 14 24\"><path d=\"M2 1h10v5l-2 3v14H4V9L2 6z\" fill=\"#fff\"/><rect x=\"6\" y=\"11\" width=\"2\" height=\"5\" rx=\"1\" fill=\"#000\"/></svg></div><div  style=\"position:absolute;left:490px;top:2140px;width:190px;height:190px;border-radius:95.0px;background:transparent;border:8px solid #fff;display:flex;align-items:center;justify-content:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:#fff\"></div></div><div  style=\"position:absolute;left:880px;top:2160px;width:160px;height:160px;border-radius:80.0px;background:rgba(120,120,128,.4);display:flex;align-items:center;justify-content:center\"><svg width=\"70\" height=\"70\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"9\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M12 3a9 9 0 0 1 0 18z\" fill=\"#fff\"/></svg></div>",
+   "over": "<div data-l=\"Double Tap\" style=\"position:absolute;left:0;top:3200px;width:10px;height:10px\"></div>"
+  },
+  "accessibility": {
+   "title": "Accessibility",
+   "de": [
+    "settings",
+    "Accessibility"
+   ],
+   "hero": {
+    "ic": "accessibility",
+    "t": "Accessibility",
+    "d": "Personalize iPhone in ways that work best for you, with features for vision, hearing, mobility, speech, and cognition."
+   },
+   "groups": [
+    {
+     "h": "Vision",
+     "rows": [
+      {
+       "l": "VoiceOver",
+       "v": "Off",
+       "ic": "voiceover"
+      },
+      {
+       "l": "Zoom",
+       "v": "Off",
+       "ic": "zoom"
+      },
+      {
+       "l": "Display & Text Size",
+       "ic": "textsize"
+      },
+      {
+       "l": "Motion",
+       "ic": "motion_a"
+      },
+      {
+       "l": "Read & Speak",
+       "ic": "readspeak"
+      },
+      {
+       "l": "Audio Descriptions",
+       "v": "Off",
+       "ic": "audiodesc"
+      }
+     ]
+    },
+    {
+     "h": "Physical and Motor",
+     "rows": [
+      {
+       "l": "Touch",
+       "go": "touch",
+       "ic": "touch"
+      },
+      {
+       "l": "Face ID & Attention",
+       "ic": "faceid"
+      },
+      {
+       "l": "Switch Control",
+       "v": "Off",
+       "ic": "switchctl"
+      },
+      {
+       "l": "Voice Control",
+       "v": "Off",
+       "ic": "voicectl"
+      },
+      {
+       "l": "Eye Tracking",
+       "v": "Off",
+       "ic": "L:◎:#0A84FF"
+      },
+      {
+       "l": "Side Button",
+       "ic": "sidebutton"
+      },
+      {
+       "l": "Apple Watch Mirroring",
+       "ic": "watchmirror"
+      },
+      {
+       "l": "Control Nearby Devices",
+       "ic": "nearbydev"
+      },
+      {
+       "l": "Apple TV Remote",
+       "ic": "L:▮:#8E8E93"
+      },
+      {
+       "l": "Keyboards & Typing",
+       "ic": "keyboards_a"
+      }
+     ]
+    },
+    {
+     "h": "Hearing",
+     "rows": [
+      {
+       "l": "Hearing Devices",
+       "ic": "hearing"
+      },
+      {
+       "l": "Hearing Control Center",
+       "ic": "hearingcc"
+      },
+      {
+       "l": "Sound Recognition",
+       "v": "Off",
+       "ic": "soundrec"
+      },
+      {
+       "l": "Audio & Visual",
+       "ic": "audiovisual"
+      },
+      {
+       "l": "Subtitles & Captioning",
+       "ic": "subtitles"
+      },
+      {
+       "l": "Live Captions",
+       "ic": "captions"
+      },
+      {
+       "l": "Music Haptics",
+       "v": "Off",
+       "ic": "L:♫:#FF2D55"
+      }
+     ]
+    },
+    {
+     "h": "Speech",
+     "rows": [
+      {
+       "l": "Live Speech",
+       "v": "Off",
+       "ic": "L:💬:#0A84FF"
+      },
+      {
+       "l": "Vocal Shortcuts",
+       "v": "Off",
+       "ic": "L:⌁:#0A84FF"
+      },
+      {
+       "l": "Personal Voice",
+       "ic": "L:◉:#0A84FF"
+      }
+     ]
+    },
+    {
+     "h": "General",
+     "rows": [
+      {
+       "l": "Guided Access",
+       "v": "Off",
+       "ic": "guidedaccess"
+      },
+      {
+       "l": "Assistive Access",
+       "ic": "L:☺:#0A84FF"
+      },
+      {
+       "l": "Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Accessibility Shortcut",
+       "v": "Off",
+       "ic": "a11yshortcut"
+      },
+      {
+       "l": "Per-App Settings",
+       "ic": "L:⚙:#0A84FF"
+      }
+     ]
+    }
+   ]
+  },
+  "touch": {
+   "title": "Touch",
+   "de": [
+    "accessibility",
+    "Touch"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "AssistiveTouch",
+       "v": "Off",
+       "go": "assistivetouch"
+      }
+     ],
+     "f": "AssistiveTouch allows you to use your iPhone if you have difficulty touching the screen or if you require an adaptive accessory."
+    },
+    {
+     "rows": [
+      {
+       "l": "Reachability",
+       "tog": 1
+      }
+     ],
+     "f": "Swipe down on the bottom edge of the screen to bring the top into reach."
+    },
+    {
+     "rows": [
+      {
+       "l": "Haptic Touch"
+      },
+      {
+       "l": "Touch Accommodations",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Tap or Swipe to Wake",
+       "tog": 1
+      }
+     ],
+     "f": "Wake the screen when you tap on the display or swipe up from the bottom."
+    },
+    {
+     "rows": [
+      {
+       "l": "Shake to Undo",
+       "tog": 1
+      }
+     ],
+     "f": "If you tend to shake your iPhone by accident, you can disable Shake to Undo to prevent the Undo alert from appearing."
+    },
+    {
+     "rows": [
+      {
+       "l": "Vibration",
+       "tog": 1
+      }
+     ],
+     "f": "When this switch is off, all vibration on your iPhone will be disabled, including those for earthquake, tsunami, and other emergency alerts."
+    },
+    {
+     "rows": [
+      {
+       "l": "Prevent Lock to End Call",
+       "tog": 0
+      }
+     ],
+     "f": "Prevent the side button from ending the current call."
+    },
+    {
+     "rows": [
+      {
+       "l": "Call Audio Routing",
+       "v": "Automatic"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Back Tap",
+       "v": "Off",
+       "go": "backtap"
+      }
+     ],
+     "f": "Double or triple tap on the back of your iPhone to perform actions quickly."
+    }
+   ]
+  },
+  "backtap": {
+   "title": "Back Tap",
+   "de": [
+    "touch",
+    "Back Tap"
+   ],
+   "html": "<style>#s-backtap .row .v:after{font-size:51px}#views:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]) #s-backtap .row[data-l=\"Double Tap\"] .v{font-size:0}#views:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]) #s-backtap .row[data-l=\"Double Tap\"] .v:after{content:\"Magnifier\"}#views:has(.chk[data-c=\"backtaplist|Screenshot\"][style*=\"visible\"]) #s-backtap .row[data-l=\"Triple Tap\"] .v{font-size:0}#views:has(.chk[data-c=\"backtaplist|Screenshot\"][style*=\"visible\"]) #s-backtap .row[data-l=\"Triple Tap\"] .v:after{content:\"Screenshot\"}</style>",
+   "over": "<div data-l=\"Choose Action\" style=\"position:absolute;left:0;top:3200px;width:10px;height:10px\"></div>",
+   "groups": [
+    {
+     "l": "Back Tap",
+     "rows": [
+      {
+       "l": "Double Tap",
+       "v": "None",
+       "go": "backtaplist"
+      },
+      {
+       "l": "Triple Tap",
+       "v": "None"
+      }
+     ],
+     "f": "Double or triple tap on the back of your iPhone to perform actions quickly."
+    }
+   ]
+  },
+  "backtaplist": {
+   "title": "<span class=\"t1\">Double Tap</span><span class=\"t2\">Triple Tap</span>",
+   "de": [
+    "backtap",
+    "Choose Action"
+   ],
+   "html": "<style>#s-backtaplist .t2{display:none}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]):not(:has(.content[style*=\"translateY(-2746px)\"])) .t1{display:none}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]):not(:has(.content[style*=\"translateY(-2746px)\"])) .t2{display:inline}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]) .chk[data-c=\"backtaplist|None\"]{visibility:hidden!important}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]):not(:has(.content[style*=\"translateY(-2746px)\"])):not(:has(.chk[data-c=\"backtaplist|Screenshot\"][style*=\"visible\"])) .chk[data-c=\"backtaplist|None\"]{visibility:visible!important}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]):not(:has(.content[style*=\"translateY(-2746px)\"])) .chk[data-c=\"backtaplist|Magnifier\"]{visibility:hidden!important}</style>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "None",
+       "ck": 1
+      }
+     ]
+    },
+    {
+     "h": "System",
+     "rows": [
+      {
+       "l": "App Switcher",
+       "ck": 0
+      },
+      {
+       "l": "Camera",
+       "ck": 0
+      },
+      {
+       "l": "Control Center",
+       "ck": 0
+      },
+      {
+       "l": "Home",
+       "ck": 0
+      },
+      {
+       "l": "Lock Rotation",
+       "ck": 0
+      },
+      {
+       "l": "Lock Screen",
+       "ck": 0
+      },
+      {
+       "l": "Mute",
+       "ck": 0
+      },
+      {
+       "l": "Notification Center",
+       "ck": 0
+      },
+      {
+       "l": "Reachability",
+       "ck": 0
+      },
+      {
+       "l": "Screenshot",
+       "ck": 0
+      },
+      {
+       "l": "Shake",
+       "ck": 0
+      },
+      {
+       "l": "Siri",
+       "ck": 0
+      },
+      {
+       "l": "Spotlight",
+       "ck": 0
+      },
+      {
+       "l": "Volume Down",
+       "ck": 0
+      },
+      {
+       "l": "Volume Up",
+       "ck": 0
+      }
+     ]
+    },
+    {
+     "h": "Accessibility",
+     "rows": [
+      {
+       "l": "AssistiveTouch",
+       "ck": 0
+      },
+      {
+       "l": "Background Sounds",
+       "ck": 0
+      },
+      {
+       "l": "Classic Invert",
+       "ck": 0
+      },
+      {
+       "l": "Color Filters",
+       "ck": 0
+      },
+      {
+       "l": "Magnifier",
+       "ck": 0
+      },
+      {
+       "l": "Reduce White Point",
+       "ck": 0
+      },
+      {
+       "l": "Smart Invert",
+       "ck": 0
+      },
+      {
+       "l": "Speak Screen",
+       "ck": 0
+      },
+      {
+       "l": "VoiceOver",
+       "ck": 0
+      },
+      {
+       "l": "Zoom",
+       "ck": 0
+      }
+     ]
+    },
+    {
+     "h": "Scroll Gestures",
+     "rows": [
+      {
+       "l": "Scroll Down",
+       "ck": 0
+      },
+      {
+       "l": "Scroll Up",
+       "ck": 0
+      }
+     ]
+    }
+   ]
+  },
+  "actionbutton": {
+   "title": "Action Button",
+   "de": [
+    "settings",
+    "Action Button"
+   ],
+   "cstyle": "padding-top:300px;height:2532px",
+   "html": "<div style=\"position:relative;height:1300px\"><div style=\"position:absolute;left:390px;top:80px;width:520px;height:1100px;border-radius:110px;border:16px solid #3a3a3e;background:linear-gradient(160deg,#1a1a1d,#0c0c0e)\"><div style=\"position:absolute;left:150px;top:420px\"><svg width=\"190\" height=\"320\" viewBox=\"0 0 14 24\"><path d=\"M2 1h10v5l-2 3v14H4V9L2 6z\" fill=\"#fff\"/><rect x=\"6\" y=\"11\" width=\"2\" height=\"5\" rx=\"1\" fill=\"#1a1a1d\"/></svg></div></div><div style=\"position:absolute;left:356px;top:330px;width:26px;height:120px;border-radius:13px;background:#FFD60A;box-shadow:0 0 40px 10px rgba(255,214,10,.6)\"></div><div style=\"position:absolute;left:350px;top:500px;width:20px;height:150px;border-radius:10px;background:#3a3a3e\"></div><div style=\"position:absolute;left:350px;top:680px;width:20px;height:150px;border-radius:10px;background:#3a3a3e\"></div></div><div style=\"text-align:center\"><div data-l=\"Flashlight\" style=\"display:inline-block;font:700 80px Inter;letter-spacing:-.5px;padding:0 30px\">Flashlight</div><div style=\"font:400 46px Inter;color:#98989F;margin:22px 120px 0;line-height:1.35\">Turn on extra light when you need it.</div></div><div style=\"display:flex;justify-content:center;align-items:center;gap:0;margin-top:70px\"><div data-l=\"Silent Mode\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Focus\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Camera\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Visual Intelligence\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Flashlight\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:34px;height:22px;border-radius:11px;background:#fff\"></div></div><div data-l=\"Voice Memo\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Recognize Music\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Translate\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Magnifier\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Controls\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Shortcut\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"Accessibility\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div><div data-l=\"No Action\" style=\"width:64px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center\"><div style=\"width:22px;height:22px;border-radius:11px;background:#636366\"></div></div></div>"
+  },
+  "controlcenter": {
+   "title": "",
+   "nonav": true,
+   "abre": "show",
+   "bg": "linear-gradient(#2b3150,#12142a)",
+   "cstyle": "padding:0;height:2532px",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0;bottom:0;background:rgba(0,0,0,.25)\"></div><div data-l=\"Brightness\" style=\"position:absolute;left:385px;top:520px;width:400px;height:1150px;border-radius:120px;background:rgba(90,90,100,.55);overflow:hidden\"><div style=\"position:absolute;left:0;right:0;bottom:0;height:68%;background:#fff\"></div><div style=\"position:absolute;left:0;right:0;bottom:90px;display:flex;justify-content:center\"><svg width=\"80\" height=\"130\" viewBox=\"0 0 14 24\"><path d=\"M2 1h10v5l-2 3v14H4V9L2 6z\" fill=\"#1c1c1e\"/><rect x=\"6\" y=\"11\" width=\"2\" height=\"5\" rx=\"1\" fill=\"#fff\"/></svg></div></div><div style=\"position:absolute;left:0;right:0;top:1760px;text-align:center;font:600 50px Inter\">Flashlight</div><div style=\"position:absolute;left:0;right:0;top:1830px;text-align:center;font:400 42px Inter;color:#cfcfd4\">On</div>"
+  },
+  "messages": {
+   "title": "",
+   "nonav": true,
+   "app": "Messages",
+   "cstyle": "padding:0;height:2532px",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0;height:330px;background:#000\"></div><div style=\"position:absolute;left:44px;top:150px;width:132px;height:132px;border-radius:66.0px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;\"><svg width=\"44\" height=\"56\" viewBox=\"0 0 11 18\"><path d=\"M9 2L2 9l7 7\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:0;right:0;top:140px;display:flex;flex-direction:column;align-items:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 60px Inter;display:flex;align-items:center;justify-content:center\">M</div><div style=\"font:500 38px Inter;margin-top:12px\">Mary ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Today 4:12 PM</div><div class=\"bub in\">Are we still on for lunch this week?</div><div class=\"bub out\">Yes! Which day works for you?</div><div class=\"bub in\">Thursday is perfect 😊</div></div><div style=\"position:absolute;left:150px;right:40px;top:1530px;min-height:130px;border-radius:65px;border:3px solid #3A3A3C;padding:30px 44px;font:400 50px Inter;line-height:1.3\">See you on Tursday at the diner<span style=\"display:inline-block;width:5px;height:60px;background:#0A84FF;vertical-align:-10px;margin-left:2px\"></span></div><div style=\"position:absolute;left:36px;top:1540px;width:100px;height:100px;border-radius:50px;background:#2C2C2E;font:300 76px Inter;line-height:92px;text-align:center;color:#ccc\">+</div><div style=\"position:absolute;left:0;right:0;top:1710px;height:822px;background:#1E1E20\"><div style=\"position:absolute;left:22.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">q</div><div style=\"position:absolute;left:136.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">w</div><div style=\"position:absolute;left:250.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">e</div><div style=\"position:absolute;left:364.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">r</div><div style=\"position:absolute;left:478.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">t</div><div style=\"position:absolute;left:592.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">y</div><div style=\"position:absolute;left:706.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">u</div><div style=\"position:absolute;left:820.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">i</div><div style=\"position:absolute;left:934.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">o</div><div style=\"position:absolute;left:1048.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">p</div><div style=\"position:absolute;left:79.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">a</div><div style=\"position:absolute;left:193.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">s</div><div style=\"position:absolute;left:307.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">d</div><div style=\"position:absolute;left:421.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">f</div><div style=\"position:absolute;left:535.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">g</div><div style=\"position:absolute;left:649.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">h</div><div style=\"position:absolute;left:763.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">j</div><div style=\"position:absolute;left:877.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">k</div><div style=\"position:absolute;left:991.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">l</div><div style=\"position:absolute;left:193.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">z</div><div style=\"position:absolute;left:307.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">x</div><div style=\"position:absolute;left:421.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">c</div><div style=\"position:absolute;left:535.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">v</div><div style=\"position:absolute;left:649.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">b</div><div style=\"position:absolute;left:763.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">n</div><div style=\"position:absolute;left:877.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">m</div><div style=\"position:absolute;left:12px;top:340px;width:135px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 54px Inter;line-height:126px;text-align:center\">⇧</div><div style=\"position:absolute;left:1023px;top:340px;width:135px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 54px Inter;line-height:126px;text-align:center\">⌫</div><div style=\"position:absolute;left:12px;top:498px;width:250px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 50px Inter;line-height:126px;text-align:center\">123</div><div data-l=\"Space\" style=\"position:absolute;left:280px;top:498px;width:610px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 50px Inter;line-height:126px;text-align:center\">space</div><div style=\"position:absolute;left:908px;top:498px;width:250px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 50px Inter;line-height:126px;text-align:center\">return</div><svg style=\"position:absolute;left:80px;top:674px\" width=\"70\" height=\"70\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/></svg><svg style=\"position:absolute;right:80px;top:670px\" width=\"56\" height=\"80\" viewBox=\"0 0 14 20\"><rect x=\"4\" y=\"1\" width=\"6\" height=\"11\" rx=\"3\" fill=\"#fff\"/><path d=\"M1.5 9a5.5 5.5 0 0 0 11 0M7 14.5V19\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/></svg></div>"
+  },
+  "trackpad": {
+   "title": "",
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0;height:330px;background:#000\"></div><div style=\"position:absolute;left:44px;top:150px;width:132px;height:132px;border-radius:66.0px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;\"><svg width=\"44\" height=\"56\" viewBox=\"0 0 11 18\"><path d=\"M9 2L2 9l7 7\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:0;right:0;top:140px;display:flex;flex-direction:column;align-items:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 60px Inter;display:flex;align-items:center;justify-content:center\">M</div><div style=\"font:500 38px Inter;margin-top:12px\">Mary ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Today 4:12 PM</div><div class=\"bub in\">Are we still on for lunch this week?</div><div class=\"bub out\">Yes! Which day works for you?</div><div class=\"bub in\">Thursday is perfect 😊</div></div><div style=\"position:absolute;left:150px;right:40px;top:1530px;min-height:130px;border-radius:65px;border:3px solid #3A3A3C;padding:30px 44px;font:400 50px Inter;line-height:1.3\">See you on <span data-l=\"Cursor\" style=\"position:relative\">Tursday<span style=\"display:inline-block;width:5px;height:60px;background:#0A84FF;vertical-align:-10px;margin-left:2px\"></span></span> at the diner</div><div style=\"position:absolute;left:36px;top:1540px;width:100px;height:100px;border-radius:50px;background:#2C2C2E;font:300 76px Inter;line-height:92px;text-align:center;color:#ccc\">+</div><div style=\"position:absolute;left:0;right:0;top:1710px;height:822px;background:#1E1E20\"><div style=\"position:absolute;left:22.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:136.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:250.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:364.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:478.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:592.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:706.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:820.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:934.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:1048.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:79.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:193.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:307.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:421.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:535.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:649.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:763.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:877.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:991.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:193.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:307.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:421.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:535.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:649.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:763.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:877.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:12px;top:340px;width:135px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 54px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:1023px;top:340px;width:135px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 54px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:12px;top:498px;width:250px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 50px Inter;line-height:126px;text-align:center\"></div><div data-l=\"Space\" style=\"position:absolute;left:280px;top:498px;width:610px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 50px Inter;line-height:126px;text-align:center\"></div><div style=\"position:absolute;left:908px;top:498px;width:250px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 50px Inter;line-height:126px;text-align:center\"></div><svg style=\"position:absolute;left:80px;top:674px\" width=\"70\" height=\"70\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/></svg><svg style=\"position:absolute;right:80px;top:670px\" width=\"56\" height=\"80\" viewBox=\"0 0 14 20\"><rect x=\"4\" y=\"1\" width=\"6\" height=\"11\" rx=\"3\" fill=\"#fff\"/><path d=\"M1.5 9a5.5 5.5 0 0 0 11 0M7 14.5V19\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/></svg></div>"
+  },
+  "assistivetouch": {
+   "title": "AssistiveTouch",
+   "de": [
+    "touch",
+    "AssistiveTouch"
+   ],
+   "over": "<div class=\"atbtn\" style=\"position:absolute;right:30px;top:1500px;width:180px;height:180px;border-radius:44px;background:rgba(40,40,44,.75);display:flex;align-items:center;justify-content:center;z-index:25\"><div style=\"width:120px;height:120px;border-radius:60px;background:rgba(255,255,255,.35)\"><div style=\"margin:18px;width:84px;height:84px;border-radius:42px;background:rgba(255,255,255,.6)\"></div></div></div><style>#s-assistivetouch .atbtn{display:none!important}#s-assistivetouch:has(.tog[data-k=\"assistivetouch|AssistiveTouch\"][style*=\"52, 199, 89\"]) .atbtn{display:flex!important}</style>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "AssistiveTouch",
+       "tog": 0,
+       "vk_on": {
+        "touch|AssistiveTouch": "On"
+       },
+       "vk_off": {
+        "touch|AssistiveTouch": "Off"
+       }
+      }
+     ],
+     "f": "AssistiveTouch allows you to use your iPhone if you have difficulty touching the screen or if you require an adaptive accessory."
+    },
+    {
+     "rows": [
+      {
+       "l": "Customize Top Level Menu"
+      }
+     ]
+    },
+    {
+     "h": "Custom Actions",
+     "rows": [
+      {
+       "l": "Single-Tap",
+       "v": "Open Menu"
+      },
+      {
+       "l": "Double-Tap",
+       "v": "None"
+      },
+      {
+       "l": "Long Press",
+       "v": "None"
+      }
+     ],
+     "f": "Custom actions allow you to interact directly with the AssistiveTouch icon without opening the menu."
+    },
+    {
+     "h": "Custom Gestures",
+     "rows": [
+      {
+       "l": "Create New Gesture…"
+      }
+     ],
+     "f": "Custom gestures allow you to record gestures that can be activated from Custom in the Menu."
+    },
+    {
+     "rows": [
+      {
+       "l": "Idle Opacity",
+       "v": "40%"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "call": {
+   "tipo": "msgs",
+   "titulo": "1:00 · The call connects",
+   "msgs": [
+    {
+     "de": "Emergency call · 1:02",
+     "txt": "Where you are. What happened. Is the front door locked?<br><b>Can’t talk? Stay on the line.</b>",
+     "lado": "ntf"
+    },
+    {
+     "de": "To: Mary Harper, Ruth Miller · sent by your iPhone",
+     "txt": "Emergency SOS: Walt Harper called emergency services. You are receiving this message because Walt listed you as an emergency contact.",
+     "lado": "out"
+    },
+    {
+     "txt": "📍 Walt’s current location · updates if it changes",
+     "lado": "out"
+    }
+   ],
+   "rod": "Sent by itself when the call ends, only if emergency contacts are set up."
+  },
+  "medicalid": {
+   "tipo": "html",
+   "html": "<h3>10:00 · Help arrives</h3><div style=\"position:absolute;left:50%;top:380px;margin-left:-560px;width:1120px;border-radius:70px;background:#000;padding:60px 70px;box-shadow:0 40px 100px rgba(0,0,0,.55);color:#fff\"><div style=\"display:flex;align-items:center;gap:20px;font:700 64px Inter\"><span style=\"color:#FF3B30\">✱</span> Medical ID</div><div style=\"display:flex;align-items:center;gap:36px;margin-top:40px\"><div style=\"width:170px;height:170px;border-radius:85px;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 70px Inter;display:flex;align-items:center;justify-content:center\">WH</div><div><div style=\"font:700 60px Inter\">Walt Harper</div><div style=\"font:400 42px Inter;color:#8E8E93\">Age 74</div></div></div><div style=\"margin-top:34px\"><div style=\"font:600 36px Inter;color:#FF453A\">Medical Conditions</div><div style=\"font:400 48px Inter;margin-top:4px\">High blood pressure</div></div><div style=\"margin-top:34px\"><div style=\"font:600 36px Inter;color:#FF453A\">Medications</div><div style=\"font:400 48px Inter;margin-top:4px\">Lisinopril 10 mg, once a day</div></div><div style=\"margin-top:34px\"><div style=\"font:600 36px Inter;color:#FF453A\">Allergies & Reactions</div><div style=\"font:400 48px Inter;margin-top:4px\">Penicillin</div></div><div style=\"margin-top:34px\"><div style=\"font:600 36px Inter;color:#FF453A\">Emergency Contacts</div><div style=\"font:400 48px Inter;margin-top:4px\">Mary Harper (daughter)<br>Ruth Miller (neighbor)</div></div></div><div style=\"position:absolute;left:0;right:0;top:1680px;text-align:center\"><span style=\"display:inline-block;padding:24px 50px;border-radius:999px;background:rgba(48,209,88,.16);box-shadow:0 0 0 6px #30D158 inset;font:700 56px Inter;color:#7fe09a\">Show When Locked: ON</span></div><div class=\"rod\">Paramedics can see it from your locked iPhone.</div>"
+  },
+  "checkin": {
+   "tipo": "lista",
+   "titulo": "Check In",
+   "sub": "Messages › your person › + › Check In",
+   "num": false,
+   "itens": [
+    [
+     "When I Arrive",
+     "pick Home"
+    ],
+    [
+     "or After a Timer",
+     "for example, 1 hour"
+    ],
+    [
+     "You get home",
+     "she’s told by itself"
+    ],
+    [
+     "You don’t, and don’t answer",
+     "she gets an alert, and sees where you are"
+    ]
+   ]
+  },
+  "crash": {
+   "tipo": "lista",
+   "titulo": "Crash Detection",
+   "sub": "iPhone 14 and newer · Call After Severe Crash",
+   "itens": [
+    [
+     "Severe crash",
+     "alarm and a message on screen"
+    ],
+    [
+     "No answer?",
+     "a countdown starts"
+    ],
+    [
+     "It calls emergency services",
+     ""
+    ],
+    [
+     "It texts your emergency contacts",
+     "with your location"
+    ]
+   ],
+   "rod": "Fine? Tap Cancel. A false alarm beats a silent phone."
+  },
+  "satellite": {
+   "tipo": "lista",
+   "titulo": "Emergency SOS via satellite",
+   "sub": "iPhone 14 and newer · US and some other countries",
+   "itens": [
+    [
+     "No bars, no Wi-Fi",
+     "call 911, and your phone offers satellite"
+    ],
+    [
+     "Go outside, open sky",
+     "trees and tall buildings get in the way"
+    ],
+    [
+     "Answer a few quick questions",
+     ""
+    ],
+    [
+     "Point the phone where it shows you",
+     ""
+    ]
+   ],
+   "rod": "911 always comes first. Practice demo: link in the description."
+  },
+  "practice": {
+   "tipo": "html",
+   "html": "<h3>Practice the squeeze</h3><div style=\"position:absolute;left:50%;top:360px;margin-left:-520px;width:1040px;height:1260px;border-radius:70px;background:linear-gradient(#2a2d3a,#15161d);box-shadow:0 40px 100px rgba(0,0,0,.55)\"><div style=\"position:absolute;left:70px;right:70px;top:90px;height:150px;border-radius:75px;background:rgba(255,255,255,.16);display:flex;align-items:center\"><span style=\"width:134px;height:134px;margin-left:8px;border-radius:67px;background:#fff;display:flex;align-items:center;justify-content:center;font:800 40px Inter;color:#FF3B30\">⏻</span><span style=\"flex:1;text-align:center;font:500 48px Inter;color:#fff;margin-right:60px\">slide to power off</span></div><div style=\"position:absolute;left:70px;right:70px;top:330px;height:150px;border-radius:75px;background:rgba(255,255,255,.16);display:flex;align-items:center\"><span style=\"width:134px;height:134px;margin-left:8px;border-radius:67px;background:#fff;display:flex;align-items:center;justify-content:center;font:800 40px Inter;color:#FF3B30\">✱</span><span style=\"flex:1;text-align:center;font:500 48px Inter;color:#fff;margin-right:60px\">Medical ID</span></div><div style=\"position:absolute;left:70px;right:70px;top:570px;height:150px;border-radius:75px;background:rgba(255,255,255,.16);display:flex;align-items:center\"><span style=\"width:134px;height:134px;margin-left:8px;border-radius:67px;background:#FF3B30;display:flex;align-items:center;justify-content:center;font:800 40px Inter;color:#fff\">SOS</span><span style=\"flex:1;text-align:center;font:500 48px Inter;color:#fff;margin-right:60px\">Emergency Call</span></div><div style=\"position:absolute;left:50%;top:960px;margin-left:-90px;width:180px;height:180px;border-radius:90px;background:rgba(255,255,255,.2);box-shadow:0 0 0 12px #FFD60A,0 0 60px 14px rgba(255,214,10,.5);display:flex;align-items:center;justify-content:center\"><svg width=\"70\" height=\"70\" viewBox=\"0 0 20 20\"><path d=\"M4 4l12 12M16 4L4 16\" stroke=\"#fff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg></div></div><div class=\"corpo\" style=\"top:1700px;font-size:52px\">Hold only until the screen changes, then let go.<br><b>Don’t slide anything.</b> Tap the X.</div><div class=\"rod\" style=\"bottom:90px\">Called by accident? Don’t hang up. Tell them you’re okay. · Practice on the 1st of the month.</div>"
+  },
+  "summary": {
+   "tipo": "html",
+   "revelar": 1,
+   "html": "<h3>That Tuesday</h3><div class=\"sh\"><span style=\"display:inline-block;margin:0 8px 14px;padding:12px 30px;border-radius:999px;background:rgba(245,184,46,.18);box-shadow:0 0 0 4px #F5B82E inset;color:#FFE4A3;font:700 46px Inter\">Squeeze</span><span style=\"display:inline-block;margin:0 8px 14px;padding:12px 30px;border-radius:999px;background:rgba(245,184,46,.18);box-shadow:0 0 0 4px #F5B82E inset;color:#FFE4A3;font:700 46px Inter\">Countdown</span><span style=\"display:inline-block;margin:0 8px 14px;padding:12px 30px;border-radius:999px;background:rgba(245,184,46,.18);box-shadow:0 0 0 4px #F5B82E inset;color:#FFE4A3;font:700 46px Inter\">Call</span><span style=\"display:inline-block;margin:0 8px 14px;padding:12px 30px;border-radius:999px;background:rgba(245,184,46,.18);box-shadow:0 0 0 4px #F5B82E inset;color:#FFE4A3;font:700 46px Inter\">Texts to family</span><span style=\"display:inline-block;margin:0 8px 14px;padding:12px 30px;border-radius:999px;background:rgba(245,184,46,.18);box-shadow:0 0 0 4px #F5B82E inset;color:#FFE4A3;font:700 46px Inter\">Help at the door</span></div><ol style=\"top:560px\"><li data-k=\"1\"><span>1</span>Call with Hold and Release<em>ON</em></li><li data-k=\"2\"><span>2</span>Call with 5 Button Presses<em>ON</em></li><li data-k=\"3\"><span>3</span>Emergency Contacts (in Medical ID)<em>Added</em></li><li data-k=\"4\"><span>4</span>Crash Detection (Call After Severe Crash)<em>ON</em></li><li data-k=\"5\"><span>5</span>Check In in Messages<em>Use it</em></li></ol>"
+  },
+  "round1": {
+   "tipo": "html",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:110px;text-align:center;font:900 92px 'Playfair Display',serif;color:#fff\">Round 1</div><div style=\"position:absolute;left:0;right:0;top:250px;text-align:center;font:800 64px Inter\"><span style=\"color:#30D158\">REAL?</span> <span style=\"color:#cfd8e6\">or</span> <span style=\"color:#FF453A\">FAKE?</span></div><div style=\"position:absolute;left:50%;top:420px;margin-left:-560px;width:1120px;height:1360px;border-radius:70px;overflow:hidden;background:#f4f6f3;box-shadow:0 40px 100px rgba(0,0,0,.55)\"><div style=\"height:230px;background:#1f7a4a;display:flex;align-items:center;gap:30px;padding:0 70px\"><svg width=\"110\" height=\"110\" viewBox=\"0 0 40 40\"><circle cx=\"20\" cy=\"20\" r=\"19\" fill=\"#fff\"/><path d=\"M20 8c8 4 10 14 0 24C10 22 12 12 20 8z\" fill=\"#1f7a4a\"/><path d=\"M20 12v18\" stroke=\"#fff\" stroke-width=\"2\"/></svg><span style=\"font:800 66px Inter;color:#fff\">Willow Creek Bank</span></div><div style=\"padding:70px 80px;color:#1c1c1e\"><div style=\"font:700 64px Inter\">Sign In</div><div style=\"font:500 38px Inter;color:#6b6b70;margin-top:44px\">Username</div><div style=\"height:120px;border:3px solid #c8cbc6;border-radius:24px;margin-top:12px;background:#fff\"></div><div style=\"font:500 38px Inter;color:#6b6b70;margin-top:36px\">Password</div><div style=\"height:120px;border:3px solid #c8cbc6;border-radius:24px;margin-top:12px;background:#fff\"></div><div style=\"height:130px;border-radius:65px;margin-top:60px;background:#1f7a4a;color:#fff;font:700 50px Inter;line-height:130px;text-align:center\">Sign In</div><div style=\"font:500 36px Inter;color:#1f7a4a;margin-top:40px;text-align:center\">Forgot username or password?</div></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:200px;background:#e6e8e4\"></div><div style=\"position:absolute;left:90px;right:90px;bottom:40px;height:120px;border-radius:60px;background:rgba(120,120,128,.25);display:flex;align-items:center;justify-content:center;gap:18px;font:500 44px Inter;color:#1c1c1e\"><svg width=\"26\" height=\"36\" viewBox=\"0 0 15 20\"><rect x=\"1\" y=\"8.5\" width=\"13\" height=\"10.5\" rx=\"2.4\" fill=\"#1c1c1e\"/><path d=\"M4 8.5V6a3.5 3.5 0 0 1 7 0v2.5\" stroke=\"#1c1c1e\" stroke-width=\"2\" fill=\"none\"/></svg><span>willowcreekbank.com</span></div></div>"
+  },
+  "round2": {
+   "tipo": "html",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:110px;text-align:center;font:900 92px 'Playfair Display',serif;color:#fff\">Round 2</div><div style=\"position:absolute;left:0;right:0;top:250px;text-align:center;font:800 64px Inter\"><span style=\"color:#30D158\">REAL?</span> <span style=\"color:#cfd8e6\">or</span> <span style=\"color:#FF453A\">FAKE?</span></div><div style=\"position:absolute;left:50%;top:400px;margin-left:-830px;width:620px;z-index:2\"><div style=\"font:600 34px Inter;color:#AEAEB2;margin-bottom:12px\">Text Message · now</div><div style=\"background:#26252A;border-radius:50px;padding:36px 44px;font:400 44px Inter;line-height:1.32;color:#fff\">Willow Creek Bank: Your account is locked. Tap here to verify now: willowcreekbank-secure-login.co</div></div><div style=\"position:absolute;left:50%;top:420px;margin-left:-150px;width:990px;height:1360px;border-radius:70px;overflow:hidden;background:#f4f6f3;box-shadow:0 40px 100px rgba(0,0,0,.55)\"><div style=\"height:230px;background:#1f7a4a;display:flex;align-items:center;gap:30px;padding:0 70px\"><svg width=\"110\" height=\"110\" viewBox=\"0 0 40 40\"><circle cx=\"20\" cy=\"20\" r=\"19\" fill=\"#fff\"/><path d=\"M20 8c8 4 10 14 0 24C10 22 12 12 20 8z\" fill=\"#1f7a4a\"/><path d=\"M20 12v18\" stroke=\"#fff\" stroke-width=\"2\"/></svg><span style=\"font:800 66px Inter;color:#fff\">Willow Creek Bank</span></div><div style=\"padding:70px 80px;color:#1c1c1e\"><div style=\"font:700 64px Inter\">Sign In</div><div style=\"font:500 38px Inter;color:#6b6b70;margin-top:44px\">Username</div><div style=\"height:120px;border:3px solid #c8cbc6;border-radius:24px;margin-top:12px;background:#fff\"></div><div style=\"font:500 38px Inter;color:#6b6b70;margin-top:36px\">Password</div><div style=\"height:120px;border:3px solid #c8cbc6;border-radius:24px;margin-top:12px;background:#fff\"></div><div style=\"height:130px;border-radius:65px;margin-top:60px;background:#1f7a4a;color:#fff;font:700 50px Inter;line-height:130px;text-align:center\">Sign In</div><div style=\"font:500 36px Inter;color:#1f7a4a;margin-top:40px;text-align:center\">Forgot username or password?</div></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:200px;background:#e6e8e4\"></div><div style=\"position:absolute;left:90px;right:90px;bottom:40px;height:120px;border-radius:60px;background:rgba(120,120,128,.25);display:flex;align-items:center;justify-content:center;gap:18px;font:500 44px Inter;color:#1c1c1e\"><svg width=\"26\" height=\"36\" viewBox=\"0 0 15 20\"><rect x=\"1\" y=\"8.5\" width=\"13\" height=\"10.5\" rx=\"2.4\" fill=\"#1c1c1e\"/><path d=\"M4 8.5V6a3.5 3.5 0 0 1 7 0v2.5\" stroke=\"#1c1c1e\" stroke-width=\"2\" fill=\"none\"/></svg><span>willowcreekbank-secure-login.co</span></div></div>"
+  },
+  "round3": {
+   "tipo": "html",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:110px;text-align:center;font:900 92px 'Playfair Display',serif;color:#fff\">Round 3</div><div style=\"position:absolute;left:0;right:0;top:250px;text-align:center;font:800 64px Inter\"><span style=\"color:#30D158\">REAL?</span> <span style=\"color:#cfd8e6\">or</span> <span style=\"color:#FF453A\">FAKE?</span></div><div style=\"position:absolute;left:50%;top:420px;margin-left:-560px;width:1120px;height:1360px;border-radius:70px;overflow:hidden;background:#C62828;box-shadow:0 40px 100px rgba(0,0,0,.55)\"><div style=\"position:absolute;left:70px;right:70px;top:160px;text-align:center;color:#fff\"><div style=\"font-size:200px;line-height:1\">⚠️</div><div style=\"font:900 92px Inter;margin-top:50px;line-height:1.1\">WARNING!</div><div style=\"font:700 66px Inter;margin-top:26px;line-height:1.2\">Your iPhone has a virus!</div><div style=\"font:500 46px Inter;margin-top:50px;line-height:1.35\">Your personal data is at risk. Do not close this page.</div><div style=\"background:#fff;color:#C62828;border-radius:40px;padding:40px;margin-top:60px;font:800 52px Inter;line-height:1.3\">Call Apple Support now:<br>1-800-000-0000</div></div></div>"
+  },
+  "round4": {
+   "tipo": "html",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:110px;text-align:center;font:900 92px 'Playfair Display',serif;color:#fff\">Round 4</div><div style=\"position:absolute;left:0;right:0;top:250px;text-align:center;font:800 64px Inter\"><span style=\"color:#30D158\">REAL?</span> <span style=\"color:#cfd8e6\">or</span> <span style=\"color:#FF453A\">FAKE?</span></div><div style=\"position:absolute;left:50%;top:420px;margin-left:-560px;width:1120px;height:1360px;border-radius:70px;overflow:hidden;background:#C9302C;box-shadow:0 40px 100px rgba(0,0,0,.55)\"><div style=\"position:absolute;left:90px;right:90px;top:170px;color:#fff\"><svg width=\"170\" height=\"150\" viewBox=\"0 0 34 30\"><path d=\"M17 2L32 28H2z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><path d=\"M17 11v8\" stroke=\"#fff\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"17\" cy=\"23.2\" r=\"1.6\" fill=\"#fff\"/></svg><div style=\"font:700 72px Inter;margin-top:50px;line-height:1.15\">Deceptive Website Warning</div><div style=\"font:400 46px Inter;margin-top:36px;line-height:1.38\">This website may try to trick you into doing something dangerous, like installing software or disclosing personal or financial information, like passwords, phone numbers or credit cards.</div><div style=\"display:flex;gap:30px;margin-top:70px\"><div style=\"flex:1;height:130px;border-radius:65px;background:#fff;color:#C9302C;font:700 48px Inter;line-height:130px;text-align:center\">Go Back</div><div style=\"flex:1;height:130px;border-radius:65px;border:4px solid rgba(255,255,255,.8);font:600 48px Inter;line-height:122px;text-align:center\">Show Details</div></div></div></div>"
+  },
+  "bankcall": {
+   "tipo": "html",
+   "html": "<h3>Call the number on your card</h3><div style=\"position:absolute;left:50%;top:430px;margin-left:-640px;width:1280px;height:800px;border-radius:60px;background:linear-gradient(150deg,#2c3e50,#1b2631);box-shadow:0 40px 100px rgba(0,0,0,.55);overflow:hidden\"><div style=\"position:absolute;left:0;right:0;top:90px;height:160px;background:#111\"></div><div style=\"position:absolute;left:80px;top:330px;width:700px;height:110px;background:repeating-linear-gradient(90deg,#f1ede2 0 22px,#e2dccd 22px 44px);border-radius:10px\"></div><div style=\"position:absolute;left:800px;top:340px;font:600 48px Inter;color:#cfd8e6\">123</div><div style=\"position:absolute;left:80px;right:80px;top:520px;font:500 42px Inter;color:#cfd8e6\">Questions about your account? Call us:</div><div style=\"position:absolute;left:66px;top:590px;padding:16px 30px;border-radius:24px;background:rgba(255,214,10,.16);box-shadow:0 0 0 6px #FFD60A inset;font:800 72px Inter;color:#FFD60A\">1-800-555-0100</div></div><div class=\"corpo\" style=\"top:1360px\">Not from a text. <b>Not from a pop-up.</b></div>"
+  },
+  "summary@17": {
+   "tipo": "html",
+   "revelar": 1,
+   "html": "<h3>Pop quiz</h3><div style=\"position:absolute;left:110px;right:110px;top:420px;display:flex;flex-direction:column;gap:30px\"><div style=\"background:rgba(255,255,255,.08);border-radius:40px;padding:34px 46px 34px 150px;position:relative\"><span style=\"position:absolute;left:44px;top:34px;width:80px;height:80px;border-radius:40px;background:#F5B82E;color:#14213d;font:800 50px Inter;display:flex;align-items:center;justify-content:center\">1</span><div style=\"font:600 50px Inter;line-height:1.22;color:#F6F0E4\">Which switch shows the red warning page?</div><li data-k=\"1\" style=\"list-style:none;background:none;padding:0;margin:12px 0 0;font:600 48px Inter;color:#7fe09a;border-radius:0;box-shadow:none\">→ Fraudulent Website Warning: ON</li></div><div style=\"background:rgba(255,255,255,.08);border-radius:40px;padding:34px 46px 34px 150px;position:relative\"><span style=\"position:absolute;left:44px;top:34px;width:80px;height:80px;border-radius:40px;background:#F5B82E;color:#14213d;font:800 50px Inter;display:flex;align-items:center;justify-content:center\">2</span><div style=\"font:600 50px Inter;line-height:1.22;color:#F6F0E4\">Which one stops the fake virus windows?</div><li data-k=\"2\" style=\"list-style:none;background:none;padding:0;margin:12px 0 0;font:600 48px Inter;color:#7fe09a;border-radius:0;box-shadow:none\">→ Block Pop-ups: ON</li></div><div style=\"background:rgba(255,255,255,.08);border-radius:40px;padding:34px 46px 34px 150px;position:relative\"><span style=\"position:absolute;left:44px;top:34px;width:80px;height:80px;border-radius:40px;background:#F5B82E;color:#14213d;font:800 50px Inter;display:flex;align-items:center;justify-content:center\">3</span><div style=\"font:600 50px Inter;line-height:1.22;color:#F6F0E4\">What keeps strangers from following you?</div><li data-k=\"3\" style=\"list-style:none;background:none;padding:0;margin:12px 0 0;font:600 48px Inter;color:#7fe09a;border-radius:0;box-shadow:none\">→ Prevent Cross-Site Tracking + Hide IP Address</li></div><div style=\"background:rgba(255,255,255,.08);border-radius:40px;padding:34px 46px 34px 150px;position:relative\"><span style=\"position:absolute;left:44px;top:34px;width:80px;height:80px;border-radius:40px;background:#F5B82E;color:#14213d;font:800 50px Inter;display:flex;align-items:center;justify-content:center\">4</span><div style=\"font:600 50px Inter;line-height:1.22;color:#F6F0E4\">And the nosy fingerprinters?</div><li data-k=\"4\" style=\"list-style:none;background:none;padding:0;margin:12px 0 0;font:600 48px Inter;color:#7fe09a;border-radius:0;box-shadow:none\">→ Fingerprinting Protection: All Browsing</li></div><div style=\"background:rgba(255,255,255,.08);border-radius:40px;padding:34px 46px 34px 150px;position:relative\"><span style=\"position:absolute;left:44px;top:34px;width:80px;height:80px;border-radius:40px;background:#F5B82E;color:#14213d;font:800 50px Inter;display:flex;align-items:center;justify-content:center\">5</span><div style=\"font:600 50px Inter;line-height:1.22;color:#F6F0E4\">And now and then?</div><li data-k=\"5\" style=\"list-style:none;background:none;padding:0;margin:12px 0 0;font:600 48px Inter;color:#7fe09a;border-radius:0;box-shadow:none\">→ Clear History and Website Data</li></div></div>"
+  },
+  "refund": {
+   "tipo": "lista",
+   "titulo": "Place 3: money back",
+   "itens": [
+    [
+     "reportaproblem.apple.com",
+     "Sign in with your Apple Account"
+    ],
+    [
+     "I’d like to… › Request a refund",
+     "Tap the box, pick the option"
+    ],
+    [
+     "Choose reason › Submit",
+     "Tick the purchase, then Submit"
+    ]
+   ],
+   "rod": "Check back in a day or two"
+  },
+  "receipt": {
+   "tipo": "html",
+   "html": "<h3>Our example: before and after</h3><div style=\"position:absolute;left:50%;margin-left:-560px;top:400px;width:1120px;background:#FBF8F1;color:#222;padding:70px 80px 90px;box-shadow:0 30px 90px rgba(0,0,0,.55);clip-path:polygon(0 0,100% 0,100% 97%,95% 100%,90% 97%,85% 100%,80% 97%,75% 100%,70% 97%,65% 100%,60% 97%,55% 100%,50% 97%,45% 100%,40% 97%,35% 100%,30% 97%,25% 100%,20% 97%,15% 100%,10% 97%,5% 100%,0 97%)\"><div style=\"text-align:center;font:700 56px 'Courier New',monospace;letter-spacing:4px\">MONTHLY CHARGES</div><div style=\"border-top:4px dashed #999;margin:30px 0\"></div><div style=\"display:flex;justify-content:space-between;font:500 54px 'Courier New',monospace;padding:14px 0;text-decoration:line-through;text-decoration-color:#D62828;text-decoration-thickness:7px;color:#777\"><span>PhotoPro Editor</span><span>9.99</span></div><div style=\"display:flex;justify-content:space-between;font:500 54px 'Courier New',monospace;padding:14px 0;text-decoration:line-through;text-decoration-color:#D62828;text-decoration-thickness:7px;color:#777\"><span>Weather Plus</span><span>4.99</span></div><div style=\"display:flex;justify-content:space-between;font:500 54px 'Courier New',monospace;padding:14px 0;\"><span>iCloud+</span><span>2.99</span></div><div style=\"display:flex;justify-content:space-between;font:500 54px 'Courier New',monospace;padding:14px 0;text-decoration:line-through;text-decoration-color:#D62828;text-decoration-thickness:7px;color:#777\"><span>Word Puzzle (yearly)</span><span>≈3.33</span></div><div style=\"border-top:4px dashed #999;margin:30px 0\"></div><div style=\"display:flex;justify-content:space-between;font:700 56px 'Courier New',monospace;color:#777;text-decoration:line-through;text-decoration-color:#D62828;text-decoration-thickness:7px\"><span>BEFORE</span><span>≈ $21.30</span></div><div style=\"display:flex;justify-content:space-between;align-items:center;font:800 70px 'Courier New',monospace;margin-top:40px\"><span>NOW</span><span data-l=\"Total\" style=\"border:8px solid #D62828;border-radius:50%;padding:14px 40px\">$2.99</span></div><div style=\"text-align:center;font:500 44px Inter;color:#444;margin-top:60px\">Saved: about $18 a month, $200+ a year (example)</div></div>"
+  },
+  "summary@13": {
+   "tipo": "html",
+   "revelar": 1,
+   "html": "<h3>Pop quiz</h3><div style=\"position:absolute;left:110px;right:110px;top:400px\"><div style=\"position:relative;background:rgba(255,255,255,.08);border-radius:40px;padding:40px 50px 40px 150px;margin-bottom:40px;min-height:210px\"><span style=\"position:absolute;left:44px;top:40px;width:80px;height:80px;border-radius:40px;background:#F5B82E;color:#14213d;font:800 50px Inter;display:flex;align-items:center;justify-content:center\">1</span><div style=\"font:600 56px Inter;line-height:1.2\">Where are all your subscriptions?</div><li data-k=\"1\" style=\"list-style:none;display:block;position:static;background:none;padding:0;margin:14px 0 0;font:600 50px Inter;color:#7fe09a;border-radius:0\">Settings › your name › Subscriptions</li></div><div style=\"position:relative;background:rgba(255,255,255,.08);border-radius:40px;padding:40px 50px 40px 150px;margin-bottom:40px;min-height:210px\"><span style=\"position:absolute;left:44px;top:40px;width:80px;height:80px;border-radius:40px;background:#F5B82E;color:#14213d;font:800 50px Inter;display:flex;align-items:center;justify-content:center\">2</span><div style=\"font:600 56px Inter;line-height:1.2\">Every charge, even game coins?</div><li data-k=\"2\" style=\"list-style:none;display:block;position:static;background:none;padding:0;margin:14px 0 0;font:600 50px Inter;color:#7fe09a;border-radius:0\">App Store › your picture › Purchase History</li></div><div style=\"position:relative;background:rgba(255,255,255,.08);border-radius:40px;padding:40px 50px 40px 150px;margin-bottom:40px;min-height:210px\"><span style=\"position:absolute;left:44px;top:40px;width:80px;height:80px;border-radius:40px;background:#F5B82E;color:#14213d;font:800 50px Inter;display:flex;align-items:center;justify-content:center\">3</span><div style=\"font:600 56px Inter;line-height:1.2\">When do you cancel a free trial?</div><li data-k=\"3\" style=\"list-style:none;display:block;position:static;background:none;padding:0;margin:14px 0 0;font:600 50px Inter;color:#7fe09a;border-radius:0\">2 days before it ends</li></div><div style=\"position:relative;background:rgba(255,255,255,.08);border-radius:40px;padding:40px 50px 40px 150px;margin-bottom:40px;min-height:210px\"><span style=\"position:absolute;left:44px;top:40px;width:80px;height:80px;border-radius:40px;background:#F5B82E;color:#14213d;font:800 50px Inter;display:flex;align-items:center;justify-content:center\">4</span><div style=\"font:600 56px Inter;line-height:1.2\">Where do you ask for money back?</div><li data-k=\"4\" style=\"list-style:none;display:block;position:static;background:none;padding:0;margin:14px 0 0;font:600 50px Inter;color:#7fe09a;border-radius:0\">reportaproblem.apple.com</li></div><div style=\"position:relative;background:rgba(255,255,255,.08);border-radius:40px;padding:40px 50px 40px 150px;margin-bottom:40px;min-height:210px\"><span style=\"position:absolute;left:44px;top:40px;width:80px;height:80px;border-radius:40px;background:#F5B82E;color:#14213d;font:800 50px Inter;display:flex;align-items:center;justify-content:center\">5</span><div style=\"font:600 56px Inter;line-height:1.2\">What stops anyone buying on your phone?</div><li data-k=\"5\" style=\"list-style:none;display:block;position:static;background:none;padding:0;margin:14px 0 0;font:600 50px Inter;color:#7fe09a;border-radius:0\">Face ID for purchases ON</li></div></div>"
+  },
+  "summary@23": {
+   "tipo": "html",
+   "revelar": 1,
+   "html": "<style>\n#card-summary .tt{position:absolute;left:90px;right:90px;top:140px;text-align:center;font:900 92px 'Playfair Display',serif;color:#fff;line-height:1.08}\n#card-summary .st{position:absolute;left:120px;right:120px;top:270px;text-align:center;font:500 50px Inter;color:#cfd8e6;line-height:1.3}\n#card-summary li{all:unset;display:block}\n#card-summary .q{position:relative;display:grid;grid-template-columns:90px 1fr 520px;align-items:center;background:rgba(255,255,255,.08);border-radius:40px;padding:50px 40px;margin-bottom:44px;min-height:220px}#card-summary .q .n{width:76px;height:76px;border-radius:38px;background:#F5B82E;color:#14213d;font:800 46px Inter;display:flex;align-items:center;justify-content:center}#card-summary .q .t{font:600 58px Inter;line-height:1.2;padding-right:20px}#card-summary .q .a{position:relative;height:96px}#card-summary .q .cv{position:absolute;inset:0;border-radius:24px;background:repeating-linear-gradient(135deg,#3b4a66 0 22px,#33415a 22px 44px)}#card-summary .q li{position:absolute;inset:0;border-radius:24px;background:#30D158;color:#06210f;font:800 50px Inter;letter-spacing:2px;display:flex;align-items:center;justify-content:center}</style><div class=\"tt\">Pop quiz</div><div class=\"st\">No peeking</div><div style=\"position:absolute;left:100px;right:100px;top:460px\"><div class=\"q\"><div class=\"n\">1</div><div class=\"t\">Knock twice on the back?</div><div class=\"a\"><div class=\"cv\"></div><li data-k=\"1\">MAGNIFIER</li></div></div><div class=\"q\"><div class=\"n\">2</div><div class=\"t\">Knock three times?</div><div class=\"a\"><div class=\"cv\"></div><li data-k=\"2\">SCREENSHOT</li></div></div><div class=\"q\"><div class=\"n\">3</div><div class=\"t\">Hold the Action Button?</div><div class=\"a\"><div class=\"cv\"></div><li data-k=\"3\">FLASHLIGHT</li></div></div><div class=\"q\"><div class=\"n\">4</div><div class=\"t\">Hold the flashlight in Control Center?</div><div class=\"a\"><div class=\"cv\"></div><li data-k=\"4\">DIMMER</li></div></div><div class=\"q\"><div class=\"n\">5</div><div class=\"t\">Hold the space bar?</div><div class=\"a\"><div class=\"cv\"></div><li data-k=\"5\">MOUSE PAD</li></div></div></div>"
+  }
+ },
+ "remendos": {
+  "facepass": {
+   "iTunes & App Store": {
+    "tog": 0
+   }
+  }
+ }
+}

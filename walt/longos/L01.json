@@ -1,0 +1,98 @@
+{
+ "num": 60,
+ "titulo": "7 iPhone Settings You Need To Turn Off Now (Seniors Edition)",
+ "abertura": [
+  "[w: NOVA] Right now, your iPhone keeps a list of the places you go most. Your home, your church, your doctor. With dates and times.",
+  "[w: NOVA] That's one of the settings we'll turn off today. And it's not the scariest one.",
+  "[w: NOVA] This is the complete version. Four parts, about half an hour. You can stop anytime and come back. The chapters are in the description.",
+  "[w: NOVA] Part one, the seven settings everybody should turn off. Part two, the apps that can see your pictures and your address book.",
+  "[w: NOVA] Part three, a hidden screen with twenty switches. And part four, the emails that tell the sender when you opened them.",
+  "[w: NOVA] Get your phone, and maybe a cup of coffee. Let's start with the seven."
+ ],
+ "partes": [
+  {
+   "v": 49,
+   "cortar": [
+    "1-4",
+    "64-66",
+    "74-76"
+   ],
+   "depois": [
+    "[w: NOVA] That's part one. If you stop here, you're already ahead of most people with an iPhone.",
+    "[w: NOVA] But part two is the one that surprised me most. It's about who can see your photo album."
+   ]
+  },
+  {
+   "v": 57,
+   "cortar": [
+    "1-3",
+    "5",
+    "26-27",
+    "42-43",
+    "66-68"
+   ],
+   "trocar": {
+    "44": "[w: NOVA] Now number five. Your phone may be telling people nearby that you're close, and you'd never know."
+   },
+   "antes": [
+    "[w: NOVA] Part two. A free flashlight app may be able to see every picture you've ever taken. Every grandchild. Every doctor's letter you photographed.",
+    "[w: NOVA] Not because it's hacking you. Because one day, years ago, a box popped up, and you tapped Allow. Six fixes."
+   ],
+   "depois": [
+    "[w: NOVA] That's part two. Halfway there. Stretch your legs if you need to. I'll be right here.",
+    "[w: NOVA] Part three is a screen most people never see in their whole life. Twenty switches, and all of them use your location."
+   ]
+  },
+  {
+   "v": 56,
+   "cortar": [
+    "1-4",
+    "20-22",
+    "28-29",
+    "64-66"
+   ],
+   "trocar": {
+    "19": "[a: off Significant Locations & Routes] Significant Locations and Routes. We turned that one off in part one, from a different door. If yours still says On, turn it off now, and Clear History.",
+    "51": "[w: NOVA] One last thing in this part. Not a switch to turn off. One to turn on."
+   },
+   "antes": [
+    "[w: NOVA] Part three. It's called System Services. Some of these switches can save your life. Others just report where you go.",
+    "[w: NOVA] I'll tell you which ones to turn off, which ones to leave alone, and why."
+   ],
+   "depois": [
+    "[w: NOVA] That's part three. Your location is a lot more private now. One more part, and it's a sneaky one."
+   ]
+  },
+  {
+   "v": 26,
+   "cortar": [
+    "1-2",
+    "4",
+    "15-16",
+    "31-33",
+    "70-71"
+   ],
+   "trocar": {
+    "3": "[w: NOVA] I'll show you how the trick works with a plain paper letter. Then four fixes on your iPhone that shut it down."
+   },
+   "antes": [
+    "[w: NOVA] Part four. Some emails tell the sender the exact moment you open them."
+   ]
+  }
+ ],
+ "final": [
+  "[w: NOVA] And that's everything. Seven settings, six privacy fixes, the hidden switches, and your email. You did the whole thing.",
+  "[w: NOVA] If you'd like all of it on paper, every step is in my printable workbook. The link is at the top of the description.",
+  "[w: NOVA] Tell me below. Which part surprised you the most? I read every comment.",
+  "[w: NOVA] [end] Talk soon. I'm Walt. Take good care of yourself."
+ ],
+ "nomes_partes": [
+  "7 settings to turn off now",
+  "Who can see your photos and contacts",
+  "System Services, the hidden screen",
+  "Emails that spy on you"
+ ],
+ "cap0": "Your iPhone's diary",
+ "thumb": "p01 (walt/parasita/thumbs/p01*.jpg), recriação da thumb do original vO0QRxgAOP4",
+ "descricao": "The complete guide, in four parts. The 7 iPhone settings to turn off now, the privacy settings that let apps see your photos and contacts, the hidden System Services screen, and the emails that tell the sender when you opened them. Slowly, one screen at a time, for iPhone users over 60. Nothing here breaks your phone, and you can switch anything back."
+}
