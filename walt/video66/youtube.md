@@ -1,4 +1,4 @@
-# Vídeo 66 (longo, 37:42) — YouTube
+# Vídeo 66 (longo, 33:17) — YouTube
 
 Partes: 54, 24, 44, 38, 43. Montado por walt/longos/montar_longo.py (L07.json).
 
@@ -16,51 +16,51 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ⏱️ Chapters
 0:00 15 signs someone is tracking you
-1:24 Sign 1: A dot you didn't turn on
-1:43 Sign 2: Apps that always see you
-2:32 Sign 3: Share My Location
-3:31 Sign 4: Item Found Moving With You
-4:17 Sign 5: A device you don't own
-4:45 Sign 6: A phone number that isn't yours
-5:33 Sign 7: A profile you didn't install
-5:57 Sign 8: Messages going somewhere else
-6:20 Sign 9: A Bluetooth device you don't know
-6:56 Sign 10: An app you didn't install
-7:15 Sign 11: Battery draining fast
-7:40 Sign 12: Codes you didn't ask for
-8:11 Sign 13: Data you didn't use
-8:39 Sign 14: Sharing you didn't set up
-9:03 Sign 15: Safety Check
-10:37 Recap: 15 signs
-11:05 PART 2: Your iPhone as a hearing helper
-11:46 Round 1: Phone calls › Live Captions
-13:49 Round 2: Noisy restaurant › Live Listen
-15:42 Round 3: Tuned to your ears
-17:13 Round 4: One weaker ear › Mono Audio
-18:38 Round 5: AirPods Pro › Hearing Assistance
-20:27 Bonus: So they can hear you
-21:15 PART 3: My iPhone health report card
-22:01 Subject 1: Walking
-22:33 Subject 2: Walking steadiness
-23:32 Subject 3: Medications
-24:33 Subject 4: Keeping the family posted
-25:11 Subject 5: The emergency card
-25:43 Recap: My report card
-26:15 PART 4: Slow, frozen iPhone? 5 fixes
-26:57 Patient 1: One app is stuck
-27:43 Patient 2: The whole phone is frozen
-28:40 Patient 3: Storage almost full
-29:52 Patient 4: It's been a while
-30:35 Patient 5: Is it just too old?
-31:30 Recap: The phone doctor
-32:04 PART 5: A road trip with no signal
-32:50 Before we leave: The kitchen table
-33:31 Stop 1: Download the map
-34:07 Stop 2: Pulling out of the driveway
-34:46 Stop 3: Gas, and a restroom
-35:20 Stop 4: The hills
-35:49 Stop 5: Where did I park?
-36:29 Recap: The road trip
+1:19 Sign 1: A dot you didn't turn on
+1:38 Sign 2: Apps that always see you
+2:27 Sign 3: Share My Location
+3:20 Sign 4: Item Found Moving With You
+4:06 Sign 5: A device you don't own
+4:30 Sign 6: A phone number that isn't yours
+5:12 Sign 7: A profile you didn't install
+5:32 Sign 8: Messages going somewhere else
+5:56 Sign 9: A Bluetooth device you don't know
+6:27 Sign 10: An app you didn't install
+6:44 Sign 11: Battery draining fast
+7:07 Sign 12: Codes you didn't ask for
+7:40 Sign 13: Data you didn't use
+8:05 Sign 14: Sharing you didn't set up
+8:26 Sign 15: Safety Check
+9:49 Recap: 15 signs
+10:12 Part 2: Your iPhone as a hearing helper
+10:46 Round 1: Phone calls › Live Captions
+12:31 Round 2: Noisy restaurant › Live Listen
+14:03 Round 3: Tuned to your ears
+15:25 Round 4: One weaker ear › Mono Audio
+16:42 Round 5: AirPods Pro › Hearing Assistance
+18:17 Bonus: So they can hear you
+18:58 Part 3: My iPhone health report card
+19:37 Subject 1: Walking
+20:05 Subject 2: Walking steadiness
+20:54 Subject 3: Medications
+21:46 Subject 4: Keeping the family posted
+22:23 Subject 5: The emergency card
+22:50 Recap: My report card
+23:21 Part 4: Slow, frozen iPhone? 5 fixes
+23:55 Patient 1: One app is stuck
+24:34 Patient 2: The whole phone is frozen
+25:22 Patient 3: Storage almost full
+26:24 Patient 4: It's been a while
+27:09 Patient 5: Is it just too old?
+27:56 Recap: The phone doctor
+28:23 Part 5: A road trip with no signal
+29:08 Before we leave: The kitchen table
+29:49 Stop 1: Download the map
+30:21 Stop 2: Pulling out of the driveway
+30:55 Stop 3: Gas, and a restroom
+31:23 Stop 4: The hills
+31:47 Stop 5: Where did I park?
+32:20 Recap: The road trip
 
 📚 Sources
 - National Domestic Violence Hotline (US): https://www.thehotline.org
@@ -91,6 +91,10 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 - Download offline maps: https://support.apple.com/guide/iphone/download-offline-maps-iphcfb5f5bc6/ios
 - Share your estimated time of arrival: https://support.apple.com/guide/iphone/share-your-estimated-time-of-arrival-iph65c86df8c/ios
 - Get directions to your parked car: https://support.apple.com/guide/iphone/get-directions-to-your-parked-car-ipha13ef1c2e/ios
+
+Music: "I Can Feel it Coming" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
 
 Archival footage: Prelinger Archives, archive.org (public domain).
 Walt's stories are told by the channel's presenter character.
