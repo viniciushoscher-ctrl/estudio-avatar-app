@@ -1774,6 +1774,28 @@
    ],
    "rod": "Settings › Apps › Phone",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#2d1b3d,#0e0814)"
+  },
+  "portas": {
+   "tipo": "lista",
+   "titulo": "Four doors to close today",
+   "itens": [
+    [
+     "The microphone",
+     "who can listen"
+    ],
+    [
+     "Your address book",
+     "and your photos"
+    ],
+    [
+     "Trackers",
+     "your first 5 minutes"
+    ],
+    [
+     "Scam calls",
+     "your phone answers first"
+    ]
+   ]
   }
  },
  "remendos": {

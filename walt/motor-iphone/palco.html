@@ -10,6 +10,7 @@ html,body{width:1920px;height:2160px;overflow:hidden;background:#000}
 #stage{position:absolute;inset:0;background:var(--fundo,radial-gradient(120% 90% at 50% 35%,#6a3fb5 0%,#4a2687 45%,#2a1352 100%));overflow:hidden}
 #stage:after{content:'';position:absolute;inset:0;background:radial-gradient(70% 60% at 50% 50%,transparent 55%,rgba(0,0,0,.35) 100%);pointer-events:none}
 #pill{position:absolute;left:50%;top:18px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;z-index:5}
+#stage.plano:after{display:none}
 #pill .a{font:800 60px Inter;color:#fff;background:rgba(0,0,0,.42);border:2px solid rgba(255,255,255,.18);padding:12px 44px;border-radius:999px;white-space:nowrap;letter-spacing:-.5px}
 #pill .a b{color:#FFD60A}
 #pill .c{font:600 38px Inter;color:#fff;background:rgba(10,132,255,.88);padding:8px 30px;border-radius:999px;white-space:nowrap}
@@ -349,6 +350,7 @@ window.imagens=()=>Promise.all([...document.images].map(i=>i.complete&&i.natural
 window.iniciar=(D)=>{
   EV=D.eventos; SUM=D.resumo||[]; T=D.telas; CARDS=D.cartoes||{}; ICONES=new Set(D.icones||[]); APPS=new Set(D.apps||[]);
   if(D.fundo) document.getElementById('stage').style.setProperty('--fundo',D.fundo);
+  if(D.plano) document.getElementById('stage').classList.add('plano');   // fundo contínuo em 16:9: sem vinheta
   if(D.card) document.getElementById('stage').style.setProperty('--card',D.card);
   for(const k in T) EL[k]=build(k,T[k]);
   buildCards();

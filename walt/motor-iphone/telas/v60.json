@@ -709,7 +709,7 @@
       {
        "l": "Flashlight Pro",
        "ic": "L:FL:#F5A623",
-       "v": "None"
+       "v": "Full Access"
       },
       {
        "l": "Pharmacy Plus",
@@ -2010,6 +2010,28 @@
    "tipo": "html",
    "revelar": 1,
    "html": "<h3 style=\"top:150px\">Quick quiz</h3><div class=\"sh\" style=\"top:380px\">Answer out loud</div><style>#card-summary .q4{position:absolute;width:800px;height:700px;border-radius:50px;background:rgba(255,255,255,.07);font:900 300px 'Playfair Display',serif;color:rgba(245,184,46,.5);text-align:center;line-height:700px}#card-summary .q4 li{position:absolute;inset:0;margin:0;padding:120px 50px 0;border-radius:50px;background:#F3EAD7;color:#1d3557;list-style:none;font:800 64px Inter;line-height:1.2;text-align:center}#card-summary .q4 li em{display:block;font:600 48px Inter;color:#2f7d4f;margin-top:40px;line-height:1.3}#card-summary .q4 li b{display:block;font:800 44px Inter;color:#b3412e;letter-spacing:3px;margin-bottom:40px}</style><div class=\"q4\" style=\"left:120px;top:540px\">?<li data-k=\"1\"><b>Q1</b>Protect Mail Activity<em>ON</em></li></div><div class=\"q4\" style=\"left:1000px;top:540px\">?<li data-k=\"2\"><b>Q2</b>Block All Remote Content<em>+ Hide IP Address, the strict way</em></li></div><div class=\"q4\" style=\"left:120px;top:1320px\">?<li data-k=\"3\"><b>Q3</b>Hide My Email<em>one address per store</em></li></div><div class=\"q4\" style=\"left:1000px;top:1320px\">?<li data-k=\"4\"><b>Q4</b>Scary email<em>tap the name, then Block or Junk</em></li></div>"
+  },
+  "partes": {
+   "tipo": "lista",
+   "titulo": "Four parts, one step at a time",
+   "itens": [
+    [
+     "7 settings",
+     "to turn off now"
+    ],
+    [
+     "Your photos",
+     "and who can see them"
+    ],
+    [
+     "System Services",
+     "the hidden screen"
+    ],
+    [
+     "Emails",
+     "that spy on you"
+    ]
+   ]
   }
  },
  "remendos": {
