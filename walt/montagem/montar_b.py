@@ -98,7 +98,8 @@ def audio():
     alvo = 0.08
     for p in tl:
         if p["tipo"] == "linha":
-            a, _ = sf.read(voz(p["linha"]), dtype="float32"); por(a, p["fala"], alvo / rms(a))
+            a, _ = sf.read(voz(p["linha"]), dtype="float32"); a = a.copy()
+            g = int(0.015 * SR); a[:g] *= np.linspace(0, 1, g); a[-3 * g:] *= np.linspace(1, 0, 3 * g); por(a, p["fala"], alvo / rms(a))
             if p["sfx"]:
                 e, sr = sf.read(SFX / f"{p['sfx']}.wav", dtype="float32")
                 if e.ndim > 1: e = e.mean(1)
@@ -106,6 +107,10 @@ def audio():
         else:
             a, _ = sf.read(wav_walt(p["clipe"]), dtype="float32"); a = a[int(p["de"] * SR): int((p["de"] + p["dur"]) * SR)].copy()
             g = int(0.02 * SR); a[:g] *= np.linspace(0, 1, g); a[-g:] *= np.linspace(1, 0, g); por(a, p["ini"], alvo / rms(a))
+    # ar da sala bem baixo o vídeo inteiro: sem ele, cada pausa vira silêncio digital e a voz parece cortada
+    ruido = np.random.default_rng(7).standard_normal(20 * SR).astype(np.float32); f = np.fft.rfft(ruido); hz = np.fft.rfftfreq(len(ruido), 1 / SR)
+    f *= 1 / np.sqrt(1 + (hz / 250) ** 2) * (hz > 40); ruido = np.fft.irfft(f).astype(np.float32); ruido *= 0.0007 / ruido.std()
+    y += np.resize(ruido, len(y))
     pk = np.max(np.abs(y)); y = y / pk * 0.89 if pk > 0.89 else y
     sf.write(OUT / f"trilha-v{V}.wav", y, SR)
     # legenda (inglês)
@@ -213,9 +218,11 @@ def video():
             ff("-loop", "1", "-r", str(FPS), "-i", str(fundo_img), "-ss", f"{off:.3f}", "-i", str(TMP / f"painel-{k:02d}.mp4"),
                "-filter_complex", "[1]setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=1[p];[0][p]overlay=(W-w)/2:0", "-t", f"{d:.3f}", *ENC, "-frames:v", str(N), str(s))
     (TMP / "lista.txt").write_text("".join(f"file '{x}'\n" for x in lista))
+    med = subprocess.run(["ffmpeg", "-i", str(OUT / f"trilha-v{V}.wav"), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+    ganho = -16 - float(re.findall(r"I:\s+(-[\d.]+) LUFS", med)[-1])      # ganho fixo + limitador: o loudnorm de uma passada sobe o ruído nas pausas
     final = OUT / f"walt-v{V}-4k.mp4"
     ff("-f", "concat", "-safe", "0", "-i", str(TMP / "lista.txt"), "-i", str(OUT / f"trilha-v{V}.wav"),
-       "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-shortest", "-movflags", "+faststart", str(final))
+       "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-af", f"volume={ganho:.2f}dB,alimiter=limit=0.84:attack=3:release=60:level=false", "-shortest", "-movflags", "+faststart", str(final))
     print("pronto:", final, f"{dur(final) / 60:.1f} min")
 
 {"audio": audio, "painel": painel, "video": video, "fundo": fundo_oficina}[ETAPA]()
