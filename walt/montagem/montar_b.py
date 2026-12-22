@@ -22,10 +22,11 @@ import numpy as np, soundfile as sf
 W = Path(__file__).resolve().parent.parent
 V, ETAPA = sys.argv[1], sys.argv[2]
 PJ = Path(os.environ.get("PROJ", "/mnt/project-files/canal-walt"))
-LINHAS = Path(os.environ.get("LINHAS", PJ / f"narracao/v{V}/linhas"))
+PROD = PJ / f"producao/video{V}"
+LINHAS = Path(os.environ.get("LINHAS", PROD / "linhas" if (PROD / "linhas").exists() else PJ / f"narracao/v{V}/linhas"))
 CLIPES = PJ / "walt-clipes-videos-4-a-8"; SFX = PJ / "sfx"
 TMP = Path(os.environ.get("TMP_MONT", f"/home/user/mont{V}")); TMP.mkdir(parents=True, exist_ok=True)
-OUT = PJ / f"narracao/v{V}"
+OUT = LINHAS.parent
 SR, FPS, GAP = 48000, 30, 0.45
 R = W / f"video{V}"
 L = [l for l in (R / "roteiro.txt").read_text(encoding="utf-8").splitlines() if l.strip()]
@@ -63,8 +64,9 @@ def audio():
             frases.append(dict(n=n, ini=round(ini_linha, 3), fim=round(t, 3))); continue
         d = dur(voz(n))
         s = re.search(r"\[sfx:\s*([\w-]+)", l)
-        tl.append(dict(tipo="linha", linha=n, ini=round(t, 3), dur=round(d + GAP + pz, 3), voz=round(d, 3), sfx=s.group(1) if s else None))
-        frases.append(dict(n=n, ini=round(t, 3), fim=round(t + d, 3))); t += d + GAP + pz
+        # [pausa: N] é silêncio ANTES da fala (como no painel.py): "pare e faça agora" está na linha anterior
+        tl.append(dict(tipo="linha", linha=n, ini=round(t, 3), fala=round(t + pz, 3), dur=round(d + GAP + pz, 3), voz=round(d, 3), sfx=s.group(1) if s else None))
+        frases.append(dict(n=n, ini=round(t + pz, 3), fim=round(t + pz + d, 3))); t += d + GAP + pz
     total = t + 1.0
     (R / "pecas.json").write_text(json.dumps(dict(frases=frases, duracao=round(total, 3)), indent=0))
     (TMP / "linha_do_tempo.json").write_text(json.dumps(tl, indent=0))
@@ -76,11 +78,11 @@ def audio():
     alvo = 0.08
     for p in tl:
         if p["tipo"] == "linha":
-            a, _ = sf.read(voz(p["linha"]), dtype="float32"); por(a, p["ini"], alvo / rms(a))
+            a, _ = sf.read(voz(p["linha"]), dtype="float32"); por(a, p["fala"], alvo / rms(a))
             if p["sfx"]:
                 e, sr = sf.read(SFX / f"{p['sfx']}.wav", dtype="float32")
                 if e.ndim > 1: e = e.mean(1)
-                por(e, max(0, p["ini"] - 0.15), 0.35)
+                por(e, max(0, p["fala"] - 0.15), 0.35)
         else:
             w = TMP / "walt" / (p["clipe"].replace("/", "-") + ".wav"); w.parent.mkdir(exist_ok=True)
             if not w.exists(): ff("-i", str(clipe(p["clipe"])), "-vn", "-ac", "1", "-ar", str(SR), str(w))
@@ -97,8 +99,8 @@ def audio():
     for p in tl:
         frase = re.sub(r"\[[^\]]*\]", "", L[p["linha"] - 1]).strip() if p["tipo"] == "linha" else txt.get(p["clipe"], "")
         if not frase: continue
-        fim = p["ini"] + (p["voz"] if p["tipo"] == "linha" else p["dur"])
-        srt.append(f"{k}\n{ts(p['ini'])} --> {ts(fim)}\n{frase}\n"); k += 1
+        ini = p.get("fala", p["ini"]); fim = ini + (p["voz"] if p["tipo"] == "linha" else p["dur"])
+        srt.append(f"{k}\n{ts(ini)} --> {ts(fim)}\n{frase}\n"); k += 1
     (OUT / f"v{V}.srt").write_text("\n".join(srt), encoding="utf-8")
     print(f"trilha {total / 60:.1f} min, {len(tl)} peças, pecas.json gravado")
 
@@ -127,6 +129,47 @@ def painel():
            "--ate", f"{b + 0.2:.2f}", "--partes", os.environ.get("PARTES", "2"), "--fps", str(FPS), "--saida", str(s))
     (TMP / "painel.json").write_text(json.dumps(trechos))
 
+def laterais(tl):
+    """Formato de aula (montagem.json: "laterais": {"total": N}): o iPhone fica no meio e as laterais, antes vazias, mostram em letra
+    grande a lição (esquerda) e o caminho ou o progresso (direita). Devolve {linha: png 3840x2160}."""
+    cfg = PLANO.get("laterais")
+    if not cfg: return {}
+    por_linha, uniq, esq, dirp, cartao = {}, {}, ("", ""), None, False
+    for n, l in enumerate(L, 1):
+        novo = False
+        for v in re.findall(r"\[p:\s*([^\]]*)\]", l):
+            if "›" in v and "  " not in v: dirp, novo = [x.strip() for x in v.split("›")], True
+            else:
+                a, _, b = v.partition("  "); esq, dirp, novo = (a.strip(), b.strip()), None, True
+        ac = re.findall(r"\[a:\s*(\w+)", l)
+        if ac: cartao = ac[-1] in ("card", "reveal")
+        ch = json.dumps([None if cartao else [esq, dirp]]); por_linha[n] = uniq.setdefault(ch, len(uniq))
+    (TMP / "lat").mkdir(exist_ok=True)
+    esc = lambda x: x.replace("&", "&amp;").replace("<", "&lt;")
+    pag = []
+    for ch, k in uniq.items():
+        e = json.loads(ch)[0]; h = ""
+        if e:
+            (a, b), d = e
+            m = re.search(r"\d+", a)
+            if a: h += f'<div class="e"><div class="a">{esc(a)}</div><div class="b">{esc(b)}</div></div>'
+            if d: h += '<div class="d"><div class="w">Where to tap</div>' + "".join(f'<div class="s{" u" if i == len(d) - 1 else ""}"><i>{i + 1}</i><span>{esc(x)}</span></div>' for i, x in enumerate(d)) + "</div>"
+            elif m: h += f'<div class="d c"><div class="n">{m.group(0)}</div><div class="o">of {cfg["total"]}</div><div class="t"><u style="width:{100 * int(m.group(0)) / cfg["total"]:.1f}%"></u></div></div>'
+        pag.append((k, h))
+    css = f"""*{{margin:0;box-sizing:border-box}}body{{width:3840px;height:2160px;background:{PLANO["fundo_painel"]};font-family:Inter;color:#fff;overflow:hidden}}
+    .e,.d{{position:absolute;top:0;height:2160px;display:flex;flex-direction:column;justify-content:center}}.e{{left:80px;width:850px}}.d{{left:2940px;width:840px}}
+    .a{{font:800 84px/1.1 Inter;color:#FFD60A}}.b{{font:800 108px/1.14 Inter;margin-top:36px;letter-spacing:-2px}}
+    .w{{font:700 60px Inter;color:#FFD60A;margin-bottom:50px}}.s{{display:flex;gap:34px;align-items:center;margin-bottom:46px;font:700 68px/1.15 Inter}}
+    .s i{{flex:none;width:104px;height:104px;border-radius:52px;background:rgba(255,255,255,.16);font:800 58px/104px Inter;text-align:center}}.s.u i{{background:#FFD60A;color:#111}}
+    .c{{align-items:center}}.n{{font:800 420px/1 Inter;letter-spacing:-14px}}.o{{font:700 92px Inter;color:rgba(255,255,255,.75)}}.t{{width:640px;height:26px;border-radius:13px;background:rgba(255,255,255,.18);margin-top:60px;overflow:hidden}}.t u{{display:block;height:26px;border-radius:13px;background:#FFD60A}}"""
+    (TMP / "lat/p.json").write_text(json.dumps(dict(css=css, pag=pag)))
+    (TMP / "lat/r.js").write_text("""const{chromium}=require('playwright');const fs=require('fs');(async()=>{const d=JSON.parse(fs.readFileSync(__dirname+'/p.json'));
+    const b=await chromium.launch();const p=await b.newPage({viewport:{width:3840,height:2160}});
+    await p.setContent('<link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800&display=block" rel="stylesheet"><style>'+d.css+'</style><body></body>');
+    for(const[k,h]of d.pag){await p.evaluate(h=>{document.body.innerHTML=h},h);await p.evaluate(()=>document.fonts.ready);if(k<2)await p.waitForTimeout(800);await p.screenshot({path:__dirname+'/'+k+'.png'})}await b.close()})()""")
+    subprocess.run(["node", str(TMP / "lat/r.js")], check=True, env={**os.environ, "NODE_PATH": os.environ.get("NODE_PATH", "/opt/node22/lib/node_modules")})
+    return {n: TMP / f"lat/{k}.png" for n, k in por_linha.items()}
+
 def video():
     tl = json.loads((TMP / "linha_do_tempo.json").read_text()); pl = palco_linhas()
     trechos = json.loads((TMP / "painel.json").read_text()) if (TMP / "painel.json").exists() else []
@@ -136,7 +179,7 @@ def video():
     seg_dir = TMP / "seg"; seg_dir.mkdir(exist_ok=True); lista = []
     ENC = ["-c:v", "libx264", "-preset", os.environ.get("PRESET", "veryfast"), "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(FPS), "-an"]
     FULL = "scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160,setsar=1"
-    zoom = 0
+    zoom = 0; LAT = laterais(tl)
     usados = {}
     for i, p in enumerate(tl):
         s = seg_dir / f"{i:04d}.mp4"; lista.append(s); d = p["dur"] if p["tipo"] == "walt" else p["dur"]
@@ -170,7 +213,8 @@ def video():
         else:   # painel 1920x2160 no meio, fundo da cor do vídeo
             k = next(j for j, (a, b) in enumerate(trechos) if a - 0.01 <= p["ini"] <= b)
             off = p["ini"] - (trechos[k][0] - 0.2)
-            ff("-f", "lavfi", "-i", f"color=c={fundo}:s=3840x2160:r={FPS}", "-ss", f"{off:.3f}", "-i", str(TMP / f"painel-{k:02d}.mp4"),
+            base = ["-loop", "1", "-framerate", str(FPS), "-i", str(LAT[n])] if LAT else ["-f", "lavfi", "-i", f"color=c={fundo}:s=3840x2160:r={FPS}"]
+            ff(*base, "-ss", f"{off:.3f}", "-i", str(TMP / f"painel-{k:02d}.mp4"),
                "-filter_complex", "[0][1]overlay=(W-w)/2:0:shortest=1", "-t", f"{d:.3f}", *ENC, str(s))
     (TMP / "lista.txt").write_text("".join(f"file '{x}'\n" for x in lista))
     final = OUT / f"walt-v{V}-4k.mp4"

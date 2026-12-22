@@ -349,6 +349,7 @@ window.imagens=()=>Promise.all([...document.images].map(i=>i.complete&&i.natural
 window.iniciar=(D)=>{
   EV=D.eventos; SUM=D.resumo||[]; T=D.telas; CARDS=D.cartoes||{}; ICONES=new Set(D.icones||[]); APPS=new Set(D.apps||[]);
   if(D.fundo) document.getElementById('stage').style.setProperty('--fundo',D.fundo);
+  if(D.liso) document.head.insertAdjacentHTML('beforeend','<style>#stage:after,#pill{display:none!important}</style>');  // laterais do vídeo mostram a lição e o caminho
   if(D.card) document.getElementById('stage').style.setProperty('--card',D.card);
   for(const k in T) EL[k]=build(k,T[k]);
   buildCards();
