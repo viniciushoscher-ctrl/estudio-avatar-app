@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, espantado, segurando a própria foto; à esquerda, iPhone grande com uma foto de família aberta e o mapa embaixo dela, com o pino vermelho numa casa circulado com seta. Texto: "YOUR HOUSE?".
 
-**Duração estimada:** 31:17 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 30:43 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -20,25 +20,25 @@ Settings names were checked for iOS 27. If your iPhone has an older version, a f
 
 0:00 The map inside your pictures
 0:53 First things first: See the map in your picture
-5:45 Lesson 1: Open the camera in one second
-7:04 Lesson 2: Hold it like a pro
-9:04 Lesson 3: Sharp and bright, every time
-10:16 Lesson 4: Take it without shaking
-11:24 Lesson 5: Zoom the right way
-12:21 Lesson 6: Portraits and selfies
-13:28 Lesson 7: Live Photos and the perfect moment
-14:29 Lesson 8: Two helpers in Settings
-15:38 Lesson 9: Videos the family will actually watch
-16:55 Lesson 10: Your photo library
-18:01 Lesson 11: Find any picture in seconds
-19:39 Lesson 12: Keep the best ones close
-20:16 Lesson 13: Fix a bad picture
-21:40 Lesson 14: The switch that stops the map
-22:47 Lesson 15: One album for the whole family
-23:48 Lesson 16: Clean up, and never lose a picture
-25:59 Bonus: Your photos can read
-27:05 Bonus: The magnifying glass
-29:07 Recap: Camera and Photos class
+5:10 Lesson 1: Open the camera in one second
+6:30 Lesson 2: Hold it like a pro
+8:30 Lesson 3: Sharp and bright, every time
+9:42 Lesson 4: Take it without shaking
+10:49 Lesson 5: Zoom the right way
+11:47 Lesson 6: Portraits and selfies
+12:54 Lesson 7: Live Photos and the perfect moment
+13:55 Lesson 8: Two helpers in Settings
+15:04 Lesson 9: Videos the family will actually watch
+16:21 Lesson 10: Your photo library
+17:27 Lesson 11: Find any picture in seconds
+19:04 Lesson 12: Keep the best ones close
+19:42 Lesson 13: Fix a bad picture
+21:06 Lesson 14: The switch that stops the map
+22:13 Lesson 15: One album for the whole family
+23:13 Lesson 16: Clean up, and never lose a picture
+25:25 Bonus: Your photos can read
+26:31 Bonus: The magnifying glass
+28:33 Recap: Camera and Photos class
 
 ## 📚 Sources
 
