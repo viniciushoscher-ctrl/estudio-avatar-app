@@ -1,4 +1,4 @@
-# Vídeo 60 (longo, 33:49) — YouTube
+# Vídeo 60 (longo, 34:13) — YouTube
 
 Partes: 49, 57, 56, 26. Montado por walt/longos/montar_longo.py (L01.json).
 
@@ -18,31 +18,31 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 0:00 Your iPhone's diary
 1:02 PART 1: 7 settings to turn off now
 2:46 #2 Personalized Ads
-3:33 #3 Allow Apps to Request to Track
-4:59 #4 Significant Locations & Routes
-6:21 #5 Show Previews
-7:17 #6 Precise Location
-8:26 #7 Siri When Locked
-9:18 Recap 7 settings to turn off
-9:53 PART 2: Who can see your photos and contacts
-10:22 #1 Apps that see all your photos
-11:52 #2 Apps that copied your address book
-12:52 #3 Apps that read what you copy
-13:55 #4 Apps that map your house
-14:46 #5 Discoverable by Others
-15:48 #6 See what apps really do
-16:57 Recap 6 scary privacy settings
-17:24 PART 3: System Services, the hidden screen
-19:17 Pile 1 Safe to turn off
-20:36 Pile 2 Leave these ON
-22:21 Pile 3 It depends
-23:29 Bonus Status Bar Icon
-24:20 Recap System Services
-24:59 PART 4: Emails that spy on you
-26:36 Fix 1 Protect Mail Activity - ON
-27:35 Fix 2 Block All Remote Content
-28:39 Fix 3 Hide My Email
-30:14 Fix 4 Read the real address
+3:38 #3 Allow Apps to Request to Track
+5:04 #4 Significant Locations & Routes
+6:32 #5 Show Previews
+7:28 #6 Precise Location
+8:36 #7 Siri When Locked
+9:28 Recap 7 settings to turn off
+10:03 PART 2: Who can see your photos and contacts
+10:33 #1 Apps that see all your photos
+12:10 #2 Apps that copied your address book
+13:10 #3 Apps that read what you copy
+14:13 #4 Apps that map your house
+15:04 #5 Discoverable by Others
+16:06 #6 See what apps really do
+17:15 Recap 6 scary privacy settings
+17:42 PART 3: System Services, the hidden screen
+19:35 Pile 1 Safe to turn off
+20:54 Pile 2 Leave these ON
+22:38 Pile 3 It depends
+23:47 Bonus Status Bar Icon
+24:44 Recap System Services
+25:23 PART 4: Emails that spy on you
+27:00 Fix 1 Protect Mail Activity - ON
+27:59 Fix 2 Block All Remote Content
+29:03 Fix 3 Hide My Email
+30:38 Fix 4 Read the real address
 
 📚 Sources
 - Analytics & Privacy: https://www.apple.com/legal/privacy/data/en/device-analytics/

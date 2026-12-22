@@ -1,4 +1,4 @@
-# Vídeo 62 (longo, 36:28) — YouTube
+# Vídeo 62 (longo, 34:14) — YouTube
 
 Partes: 51, 25, 21, 35. Montado por walt/longos/montar_longo.py (L03.json).
 
@@ -16,32 +16,33 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ⏱️ Chapters
 0:00 Your phone is listening
-1:13 PART 1: Your phone is listening
+0:59 PART 1: Turn off the listening
 2:34 #2 Recordings sent to Apple
-3:58 #3 Apps with your microphone
-5:53 #4 Speech Recognition
-6:35 #5 The orange dot
-8:04 Bonus Excluded Apps
-8:51 Recap Your phone is listening
-9:16 PART 2: Take your address book back from the apps
-9:57 Room 1 Contacts
-11:34 Room 2 Photos
-13:09 Room 3 Local Network
-14:31 Room 4 Bluetooth
-16:12 Room 5 Calendars
-19:06 PART 3: A tracker is following you: your first 5 minutes
-19:47 5:00 Minute one Read it, then tap it
-20:31 4:00 Minute two Play Sound
-21:29 3:00 Minute three Is it harmless?
-22:24 2:00 Minute four Read the tracker
-23:39 1:00 Minute five Get safe, get help
-24:53 Before it happens Tracking Notifications
-28:41 PART 4: Make your iPhone answer scam calls first
-29:28 Call 1 A number you don't know
-31:46 Call 2 On hold for forty minutes
-33:29 Call 3 You're in the garden
-35:09 Bonus Calls that hang up
-35:36 Recap Three calls
+3:59 #3 Apps with your microphone
+6:00 #4 Speech Recognition
+6:40 #5 The orange dot
+7:58 Bonus Excluded Apps
+8:44 Recap Your phone is listening
+9:11 PART 2: Take your address book back from the apps
+9:51 Room 1 Contacts
+11:22 Room 2 Photos
+12:45 Room 3 Local Network
+13:59 Room 4 Bluetooth
+15:31 Room 5 Calendars
+16:30 The back door Settings › Apps › (app name)
+18:09 PART 3: A tracker is following you: your first 5 minutes
+18:44 5:00 Minute one Read it, then tap it
+19:23 4:00 Minute two Play Sound
+20:17 3:00 Minute three Is it harmless?
+21:07 2:00 Minute four Read the tracker
+22:12 1:00 Minute five Get safe, get help
+23:13 Before it happens Tracking Notifications
+26:43 PART 4: Make your iPhone answer scam calls first
+27:26 Call 1 A number you don't know
+29:43 Call 2 On hold for forty minutes
+31:15 Call 3 You're in the garden
+32:52 Bonus Calls that hang up
+33:20 Recap Three calls
 
 📚 Sources
 - Northeastern University study (17,000+ apps tested, no secret microphone recording found), via Gizmodo: https://gizmodo.com/these-academics-spent-the-last-year-testing-whether-you-1826961188
