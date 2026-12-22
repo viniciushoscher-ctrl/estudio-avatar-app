@@ -1,5 +1,6 @@
 <!doctype html><meta charset=utf-8><style>*{margin:0;padding:0;box-sizing:border-box}:root{--a:#FFD21F}html,body{width:3840px;height:2160px;background:transparent;overflow:hidden;font-family:'Inter Display'}
 u{display:inline-block;text-decoration:none;font:800 .42em/1.2 Inter;letter-spacing:8px;color:#fff;border-radius:40px;padding:14px 48px 16px;margin:0 0 26px;text-shadow:none}u.s{background:#1f9d4d}u.c{background:#d98200}u.l{background:#5b6672}u.f{background:#d3261f}
+.du{position:absolute;inset:330px 260px 330px;display:flex;gap:90px}.du div{flex:1;border-radius:110px;text-align:center;box-shadow:0 40px 120px rgba(0,0,0,.55)}.du .x{background:rgba(150,24,20,.9)}.du .y{background:rgba(24,122,62,.92)}.du h2{font:900 190px Inter;letter-spacing:-2px;margin-top:130px}.du b{display:block;color:#fff;font-size:760px;line-height:.98;letter-spacing:-20px}
 #r{position:absolute;inset:0;color:#fff}b{color:var(--a);font-weight:900}
 .t{position:absolute;font-weight:900;line-height:1.04;letter-spacing:-6px;text-shadow:0 6px 10px rgba(0,0,0,.55),0 10px 60px rgba(0,0,0,.75)}.t small{display:block;font:600 100px/1.2 Inter;letter-spacing:-1px;margin-top:26px}
 .dir{left:2090px;top:0;bottom:0;width:1690px;display:flex;flex-direction:column;justify-content:center}.esq{left:190px;top:0;bottom:0;width:1700px;display:flex;flex-direction:column;justify-content:center}.be{left:190px;bottom:190px}
@@ -16,6 +17,7 @@ if(o.k==='t')h=`<div class="t ${o.pos}" style="font-size:${o.pos==='be'?250:235}
 if(o.k==='l')h=`<div class="t be" style="font-size:300px"><span class=lk>${o.rot||'LESSON'} ${o.n}</span><div>${o.tit}</div></div>`;
 if(o.k==='s')h=`<div class=ps>${o.itens.map((x,i)=>`<div class="${i===o.n?'on':i>o.n?'of':''}"><i>${i+1}</i><span>${E(x)}</span></div>`).join('')}</div>`;
 if(o.k==='p')h=`<h1>${o.tit}</h1><div class=pl>${Array.from({length:o.tot},(_,i)=>i+1).map(i=>`<div class="${i<=o.n?'on':i===o.al?'al':''}">${i}<svg viewBox="0 0 24 24" fill=none stroke="#fff" stroke-width=2.8 stroke-linecap=round stroke-linejoin=round>${i<=o.n?'<path d="M4 13l5.500 5.500L20 7"/>':'<rect x=4 y=4 width=16 height=16 rx=3 opacity=.6 />'}</svg></div>`).join('')}</div>`;
+if(o.k==='d')h=`<div class=du><div class=x><h2>${o.de[0]}</h2><b>${o.v[0]}</b></div><div class=y><h2>${o.de[1]}</h2><b>${o.v[1]}</b></div></div>`;
 if(o.k==='li')h=`<h1 style="top:150px;font-size:210px">${o.tit}</h1><div class=li>${o.itens.map((x,i)=>`<div><i>${i+1}</i><span>${E(x[0])}${x[1]?`<small>${E(x[1])}</small>`:''}</span></div>`).join('')}</div>`;
 if(o.k==='i')h=`<div class=it><i>${o.n}</i><div>${E(o.it[0])}${o.it[1]?`<small>${E(o.it[1])}</small>`:''}</div></div>`;
 r.innerHTML=h;for(const s of r.querySelectorAll('.li span')){let f=100;while(s.scrollHeight>180&&f>60){f-=4;s.parentNode.style.fontSize=f+'px'}}}</script>

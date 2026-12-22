@@ -1,6 +1,6 @@
 """plano_l.py NN (na pasta amNN): plano.txt + tempos.json + roteiro -> shots.json. Linhas sem plano = iPhone, com câmera escolhida sozinha.
 Segmento: [@palavra[#k][+s]] tipo[:args] ["texto"(@palavra|+s)]  separados por ' ; '.
- i:foto[,mov[,zoom]] | f[:cam[,gesto]] | h:estado | p:n[,"título"] | L:n,foto,"título"[,zoom] | R lista | r:n,foto | c apostila | q QR | w Walt | steps"""
+ i:foto[,mov[,zoom]] | f[:cam[,gesto]] | h:estado | p:n[,"título"] | d:a,b (duelo) | L:n,foto,"título"[,zoom] | R lista | r:n,foto | c apostila | q QR | w Walt | steps"""
 import json,re,sys
 from pathlib import Path
 R=Path(__file__).resolve().parents[1];V=sys.argv[1];T=json.load(open('tempos.json'));FPS=25
@@ -10,7 +10,7 @@ for l in open('plano.txt'):
     if l.strip() and l[0].isdigit(): n,s=l.split('|',1);PL[int(n)]=[x.strip() for x in s.split(' ; ')]
 lim=lambda p:p.strip('.,?!:;“”"').lower().replace('’',"'")
 def pal(n):   # palavras da fala narrada (não a do clipe inserido antes)
-    D=[d for d in T.values() if d['n']==n];return D,[x for d in D if d['chave'][0]=='n' or len(D)==1 for x in d['pal']]
+    D=[d for d in T.values() if d['n']==n];return D,[x for d in D if d['chave'][0]=='n' or all(q['chave'][0]=='w' for q in D) for x in d['pal']]
 AV=[]
 def quando(n,a):
     D,P=pal(n);d=0.
@@ -59,6 +59,7 @@ for n in range(1,len(L)+1):
         elif k=='h': x.update(tipo='hw',est=ar[0])
         elif k=='p': x.update(tipo='placar',k=int(ar[0]),tit=tit)
         elif k=='L': x.update(tipo='img',src=ar[1],mov='in',z0=z,licao=int(ar[0]),tit=tit)
+        elif k=='d': x.update(tipo='placar',k=int(ar[1]),duelo=[int(ar[0]),int(ar[1])],tit=None)
         elif k=='R': x.update(tipo='lista')
         elif k=='r': x.update(tipo='img',src=ar[1],mov='in',z0=1.05,item=int(ar[0]))
         elif k=='c': x.update(tipo='capa')

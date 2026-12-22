@@ -1,0 +1,139 @@
+1| i:g01_rouba "Gone: <b>60 seconds</b>"@sixty ; @this+-.1 i:g02_anda "<b>His</b> next step"@next ; @and+-.1 i:g06_corrida "<b>Yours</b>"@first
+2| i:g02_anda,in,1.1 "He <b>isn't running</b>"+.2 ; @he's+-.1 i:g01_rouba,dir,1.2 ; @looking+-.1 i:g02_anda,dir,1.2
+3| i:g37_botoes "One <b>saves you</b>"@save ; @and+-.1 i:g37_botoes,dir,1.3 "One <b>helps him</b>"@thief's
+4| i:g04_escreve ; @he's+-.1 f:abre "He <b>writes<br>to you</b>"@write
+5| i:g05_relogios "<b>Two</b> clocks"@two ; @his+-.1 i:g02_anda,esq,1.25 ; @yours+-.1 i:g06_corrida,dir,1.15 ; @and+-.1 i:g05_relogios,dir,1.25
+6| i:g06_corrida,in,1.25 "<b>Race</b> him"@race ; @i'm+-.1 i:g32_radar ; @and#1+-.1 i:g04_escreve,dir,1.15 "He'll need<br><b>your help</b>"@help ; @you're+-.1 i:g80_gaveta,lento ; @i'll+-.1 i:g04_escreve,in,1.3
+7| w ; @nobody's+-.05 i:g25_cafe ; @sit+-.1 i:g08_moedas,lento "This is <b>Dorothy</b>"@friend
+8| i:g08_moedas "<u class=l>10:14</u><br>Dorothy, <b>71</b>"@name's ; @she+-.1 i:g08_moedas,dir,1.2 ; @she#1+-.1 i:g01_rouba,lento,1.15 ; @she#2+-.1 i:g08b_anel "<b>No phone</b>"@no
+9| i:g05_relogios,in,1.15 "Was it<br><b>locked?</b>"@locked ; @if+-.1 i:g09_peso "Locked:<br><b>a paperweight</b>"@paperweight ; @if#1+-.1 i:g09b_carteira "Open:<br><b>her wallet</b>"@wallet ; @that's+-.1 f:meio
+10| f ; @it+-.1 f:abre "<b>30 seconds</b>"@thirty ; @that's+-.1 f:meio ; @thirty#1+-.1 f:abre "Auto-Lock:<br><b>30 seconds</b>"+.1
+11| h:direita "Put it down<br><b>locked</b>"@locked ; @it's+-.1 i:g11_porta ; @you+-.1 h:apaga "<b>Click</b>"+.1
+12| d:1,1 ; @keep+-.1 i:g06_corrida,esq,1.15
+13| i:g13b_porta "Run <b>after him?</b>"@run ; @it's+-.1 i:g13_casacos "<b>No</b>"+.05 ; @and+-.1 i:g05_relogios,esq,1.3
+14| i:g02_anda,lento,1.2 "<u class=f>HIS CLOCK</u><br><b>10:14</b>"+.4 ; @he#1+-.1 i:g13_casacos,dir,1.15 ; @for+-.1 i:g15_vaso,lento "<b>2 minutes</b>:<br>nothing"@two ; @those+-.1 i:g05_relogios,in,1.3 "A <b>gift</b>"@gift
+15| i:g15_vaso ; @if+-.1 i:g15_vaso,dir,1.2 ; @so+-.1 i:g02_anda,in,1.35 "Let him<br><b>feel safe</b>"@safe#1
+16| i:g03_ajuda "<u class=s>HER CLOCK</u><br><b>10:16</b>"+.3 ; @my+-.1 i:g03_ajuda,dir,1.15 "“May I<br><b>borrow yours?</b>”"@borrow ; @or+-.1 i:g24_biblio,lento,1.3 ; @it+-.1 f:abre "<b>Any</b> phone"+.2
+17| i:g17_pede ; @people+-.1 i:g17_pede,dir,1.15 ; @my#1+-.1 i:g36_tenta "“<b>5 minutes</b>.<br>Watch me.”"@five
+18| f:abre "<b>icloud.com<br>/find</b>"@cloud ; @that's+-.1 f:abre "<b>icloud.com<br>/find</b>"+.02 ; @you+-.1 i:g18_cartao
+19| f:meio ; @not#1+-.1 i:g36_tenta,dir,1.15 "<b>No app</b>"+.1 ; @you+-.1 f:abre "<b>icloud.com<br>/find</b>"+.5
+20| i:g36_tenta,esq,1.1 "Save password?<br><b>No</b>"@no ; @and+-.1 f:abre "Then<br><b>sign out</b>"@sign ; @you're+-.1 i:g20_capacho "You're <b>a guest</b>"@guest
+21| i:g21_pensa ; @it+-.1 f:meio ; @and+-.1 i:g01_rouba,esq,1.25 "The code goes<br><b>to him?</b>"+.8 ; @that's+-.1 i:g21_pensa,dir,1.15
+22| i:g36_tenta,in,1.2 "This page:<br><b>no code</b>"@code ; @your+-.1 f:abre "Email +<br><b>password</b>"@password ; @the+-.1 f:meio ; @they+-.1 i:g22_ladodoor "A <b>side door</b>"@side
+23| i:g23_coracao "Do you know<br><b>the password?</b>"@password ; @most+-.1 i:g23_coracao,dir,1.2 ; @and#1+-.1 i:g23_coracao,in,1.35 "The race is lost<br><b>here</b>"@lost
+24| i:g24_biblio "<b>40 minutes</b><br>of guessing"@forty ; @the#1+-.1 i:g24_biblio,dir,1.15 ; @by+-.1 i:g05_relogios,lento,1.2 "Trail: <b>cold</b>"@cold
+25| f ; @settings+-.1 f ; @four+-.1 f:abre "<b>4 or 5</b><br>odd words"+.1 ; @then#2+-.1 i:g25_cafe,dir,1.1
+26| i:g26_vao "<u class=f>HIS CLOCK</u><br><b>10:17</b>"@ten ; @he#1+-.1 i:g26_vao,dir,1.2 ; @he#4+-.1 i:g32_radar,dir,1.1 "Off <b>the map</b>"@map
+27| i:g27_canto ; @on+-.1 f ; @and#1+-.1 f:meio ; @one+-.1 i:g27_canto,dir,1.2 "<b>2 seconds</b>"@two
+28| f ; @and+-.1 f:abre "Take it<br><b>away from him</b>"@away
+29| f ; @and+-.1 f:abre "Control Center:<br><b>off</b>"@off ; @now+-.1 i:g27_canto,esq,1.25 "<b>Nothing</b><br>happens"@nothing ; @you+-.1 f:meio
+30| f:meio ; @wallet+-.1 f ; @every+-.1 f:meio ; @if+-.1 f:abre "Don't need it?<br><b>Turn it off</b>"@turn
+31| i:g31_neta ; @so+-.1 i:g27_canto,in,1.3 ; @now+-.1 i:g31b_irrita "It's <b>shouting</b>"@shouting ; @he#2+-.1 h:lados
+32| i:g31b_irrita,dir,1.15 "Off = can't<br><b>be found?</b>"@found ; @it's+-.1 f ; @it+-.1 i:g32_radar,in,1.15 "It still<br><b>whispers</b>"@whispering ; @they#1+-.1 i:g32_radar,dir,1.3 ; @the+-.1 f:meio
+33| i:g33_onibus ; @hers+-.1 i:g33_onibus,dir,1.2 ; @it#2+-.1 f:meio ; @and+-.1 i:g06_corrida,in,1.15 "Only <b>Dorothy</b><br>can read it"@dorothy
+34| f ; @you'll+-.1 f:abre "All <b>three</b><br>green"@three ; @the+-.1 f ; @go+-.1 f:abre "<b>I'll wait</b>"@wait
+35| w ; @point+-.1 q
+36| i:g36_tenta,dir,1.25 "<u class=s>HER CLOCK</u><br><b>10:19</b>"+.2 ; @and+-.1 f ; @her#2+-.1 f:meio ; @market+-.1 f:abre "<b>Market Street</b><small>3 minutes ago</small>"+.1
+37| f ; @and#0+-.1 i:g37_botoes,in,1.1 "Go <b>slowly</b>"@slowly ; @up+-.1 f:abre "<b>Mark As Lost</b>"@mark ; @and#1+-.1 f:abre "Remove<br><b>This Device</b>"@remove ; @when+-.1 i:g37_botoes,esq,1.3 "<b>Opposites</b>"@opposites
+38| i:g38_cadeado "<b>Mark As Lost</b><br>= your lock"+.2 ; @remove+-.1 f:abre "<b>Remove</b> =<br>it's his"@isn't ; @and+-.1 i:g04_escreve,lento,1.15 ; @that's+-.1 i:g38_cadeado,dir,1.2 "<b>Don't</b> hand<br>it over"@don't
+39| f ; @it+-.1 f:meio ; @this+-.1 i:g40b_taxista,lento ; @it's+-.1 i:g40_taxi "A <b>cab driver</b>"@cab
+40| i:g40_taxi,dir ; @i'd+-.1 i:g33_onibus,esq,1.15 ; @the#1+-.1 i:g40b_taxista,dir,1.15
+41| f:meio ; @lost+-.1 f:abre "“Lost phone.<br><b>Please call.</b>”"+.1 ; @not+-.1 f:abre "No address.<br><b>No last name.</b>"+.1 ; @and#2+-.1 i:g40b_taxista,in,1.25
+42| f ; @the+-.1 i:g38_cadeado,in,1.15 "<b>Locked</b>"@locked ; @and#1+-.1 f:meio ; @the#2+-.1 i:g61_cartao,lento ; @it's+-.1 i:g31b_irrita,esq,1.2 "His cards<br><b>died</b>"@died
+43| f:meio ; @so+-.1 f:abre "Do it<br><b>early</b>"@early ; @you+-.1 i:g06_corrida,lento,1.2 "You can<br><b>take it back</b>"@take
+44| d:1,3 ; @and+-.1 i:g08_moedas,esq,1.1 ; @the#1+-.1 i:g44_muffin "A <b>muffin</b>"@muffin
+45| i:g45_amiga ; @they+-.1 f ; @it+-.1 f:meio
+46| i:g31_neta,dir,1.1 ; @your#1+-.1 f ; @honey+-.1 i:g31_neta,in,1.2 "“Mark it<br><b>as lost</b>”"@mark
+47| i:g47_fio "<u class=s>HER CLOCK</u><br><b>10:35</b>"+.2 ; @because+-.1 i:g51_casa,lento ; @and+-.1 f:abre "Codes come<br><b>to your number</b>"@codes
+48| i:g62_cafe "<b>3</b> sentences"@three ; @my+-.1 i:g47_fio,dir,1.15 "1. <b>Suspend</b><br>my line"@suspend ; @please#1+-.1 i:g38_cadeado,esq,1.2 "2. <b>Block</b><br>the phone"@block ; @and+-.1 i:g18_cartao,dir,1.15 "3. A <b>note</b><br>on my account"@note ; @then+-.1 i:g48_guarda
+49| i:g49_finge ; @and+-.1 i:g49_finge,dir,1.15 "“I'm <b>her</b>”"@you ; @if#1+-.1 i:g62_cafe,dir,1.2 "He hates<br><b>questions</b>"@questions
+50| i:g47_fio,in,1.2 "Why <b>second?</b>"@second ; @when+-.1 f:meio ; @so+-.1 i:g05_relogios,dir,1.1 "1. <b>Lost</b><br>2. <b>Line</b>"@lost ; @then+-.1 i:g47_fio,esq,1.3
+51| i:g51_casa "It's still<br><b>your number</b>"@yours ; @when+-.1 i:g96_volta,lento ; @you've+-.1 i:g51_casa,dir,1.2
+52| i:g26_vao,esq,1.15 "<u class=f>HIS CLOCK</u><br><b>10:40</b>"+.1 ; @he's+-.1 f:meio ; @now+-.1 i:g53_ombro "Did he<br><b>see you type?</b>"@see
+53| i:g53_ombro,dir,1.15 ; @they+-.1 i:g53_ombro,in,1.35 "They <b>watch</b><br>first"@watch ; @and#1+-.1 i:g01_rouba,in,1.2 ; @and#2+-.1 i:g31b_irrita,lento,1.25 "Phone <b>+ code</b>"@code
+54| f:meio ; @and#1+-.1 i:g54_mao "<b>Cover</b> your hand"@hand ; @it+-.1 i:g54_mao,dir,1.15
+55| i:g55_caixa "No code?<br><b>A locked box</b>"@box ; @a#1+-.1 f:meio ; @you've+-.1 i:g62_cafe,lento,1.1 "<b>Breathe</b>"@breathe ; @if#1+-.1 f:abre "Code too?<br><b>Account first</b>"@account
+56| f ; @if+-.1 i:g11_porta,dir,1.2 ; @whoever+-.1 f:abre "First one<br><b>keeps the pictures</b>"@keeps
+57| f ; @there's+-.1 f:meio ; @if+-.1 f:abre "Never seen it?<br><b>Take it off</b>"@never ; @not+-.1 f ; @i+-.1 i:g15_vaso,in,1.2
+58| f ; @settings+-.1 f ; @if+-.1 f:abre "Not the code.<br><b>Your face.</b>"@face
+59| f:meio ; @to#1+-.1 f:abre "Face,<br><b>1 hour</b>, face"@hour ; @he+-.1 i:g60_espera "No face.<br><b>No hour.</b>"@hour#1
+60| i:g60_espera,dir,1.15 ; @the#1+-.1 i:g32_radar,lento,1.2 ; @somewhere+-.1 i:g62_cafe,in,1.15 ; @an+-.1 i:g60_espera,in,1.35 "A <b>very</b> long time"@very
+61| i:g61_cartao "<u class=s>HER CLOCK</u><br><b>11:05</b>"+.2 ; @and+-.1 i:g61_cartao,dir,1.2 "The number<br><b>on the card</b>"@number ; @when+-.1 i:g89_voz,lento
+62| i:g62_cafe,esq,1.15 ; @please+-.1 f:meio ; @please#1+-.1 i:g48_guarda,dir,1.1 ; @a+-.1 i:g44_muffin,dir,1.2 "$2.75: <b>hers</b>"@her
+63| f ; @the#1+-.1 f:abre "Stolen phone,<br><b>not stolen card</b>"@stolen ; @she#1+-.1 i:g61_cartao,in,1.3 "Just <b>watch it</b>"@watch
+64| i:g09b_carteira,dir,1.1 "Apps that<br><b>send money</b>"@send ; @ask+-.1 i:g62_cafe,dir,1.3 ; @because+-.1 i:g09b_carteira,in,1.3 ; @a#1+-.1 i:g61_cartao,esq,1.1
+65| i:g65_carta "Most forget:<br><b>email</b>"@email ; @if+-.1 f ; @so+-.1 f:abre "New password,<br><b>sign out everywhere</b>"@sign
+66| f ; @it's+-.1 f:abre "<b>Recovery<br>Contact</b>"@recovery ; @they+-.1 i:g31_neta,esq,1.15
+67| i:g67_almoco "<u class=l>12:10</u><br><b>Lunch</b>"@lunch ; @you've+-.1 i:g67_almoco,dir,1.15 ; @have+-.1 i:g67_almoco,in,1.3 ; @and#1+-.1 i:g44_muffin,esq,1.1 "Tap<br><b>subscribe</b>"@subscribe
+68| i:g68_policia "<u class=s>HER CLOCK</u><br><b>12:45</b>"+.2 ; @not+-.1 i:g68_policia,dir,1.15 "Not hurt?<br><b>Regular number</b>"@regular ; @for+-.1 i:g08b_anel,dir,1.15
+69| i:g68_policia,in,1.2 "<b>Where. When.</b>"@where ; @they'll#1+-.1 f:abre "<b>Serial</b><br>number"@serial ; @and+-.1 i:g32_radar,esq,1.15 ; @ask+-.1 i:g68_policia,esq,1.1 "The report<br><b>number</b>"@number#1
+70| i:g48_guarda,in,1.15 "Write down<br><b>the times</b>"@times ; @if+-.1 i:g21_pensa,esq,1.15 ; @you've+-.1 i:g48_guarda,dir,1.35 "A <b>napkin</b>"@napkin#1
+71| f ; @tap+-.1 f ; @it's#1+-.1 i:g71_caixas "Or <b>the box</b>"@box
+72| i:g71_caixas,dir,1.15 ; @so+-.1 i:g62_cafe,lento,1.35 ; @the+-.1 i:g18_cartao,in,1.15 "The card<br>is <b>faster</b>"@faster
+73| i:g73_casa ; @if+-.1 i:g73_casa,dir,1.15 "<b>Do not go</b>"@not ; @not#1+-.1 i:g73b_uma ; @you#2+-.1 i:g68_policia,lento,1.15 ; @there's+-.1 i:g73b_uma,dir,1.15 "Only <b>one</b> of you"@one
+74| d:1,6 ; @the#2+-.1 f:meio ; @she's+-.1 i:g74_ganha "She's <b>winning</b>"@winning
+75| i:g75_loja "<u class=f>HIS CLOCK</u><br><b>3:00 PM</b>"+.3 ; @he+-.1 i:g75_loja,dir,1.15 ; @there's+-.1 f:abre "“Lost phone.<br><b>Please call.</b>”"@lost ; @and#2+-.1 i:g75b_empurra
+76| f ; @it+-.1 f:meio "<b>Activation<br>Lock</b>"+.2 ; @it#1+-.1 f:abre "It asks for<br><b>her password</b>"@password ; @without+-.1 i:g76_copo "A <b>coaster</b>"@coaster
+77| i:g77_pecas "For <b>parts</b>"@parts ; @so+-.1 i:g75b_empurra,dir,1.15 ; @and+-.1 i:g77_pecas,dir,1.2
+78| i:g76_copo,dir,1.15 "Not <b>the end</b>"@end ; @because+-.1 f:meio ; @and+-.1 i:g06_corrida,esq,1.3 "Only <b>her</b>"@her ; @so+-.1 i:g04_escreve,esq,1.15 "He needs<br><b>her help</b>"@help
+79| i:g79_noite "<u class=l>THAT NIGHT</u>"+.1 ; @people+-.1 i:g79_noite,dir,1.15 ; @if+-.1 i:g100_fila,lento,1.1 "<b>Call someone</b>"@someone ; @the+-.1 i:g79_noite,in,1.3 "You haven't.<br><b>Yet.</b>"@yet
+80| i:g80_gaveta "<u class=f>9:02 AM</u><br><b>He writes</b>"+.3 ; @good+-.1 f:abre "“<b>Good news!</b>”"+.1 ; @sign+-.1 f
+81| i:g04_escreve,dir,1.3 ; @and+-.1 f:meio ; @that+-.1 i:g40b_taxista,esq,1.1 ; @you+-.1 i:g04_escreve,in,1.15 "Who else<br><b>might call?</b>"@else
+82| i:g80_gaveta,dir,1.15 ; @it's+-.1 f:meio "The <b>nicest</b><br>message"@nicest ; @we+-.1 i:g80_gaveta,in,1.25 "Nobody warns us<br>about <b>good news</b>"@good
+83| i:g83_lupa ; @it+-.1 f:meio ; @but+-.1 i:g04_escreve,lento,1.35 ; @so+-.1 f:abre "Look for<br><b>the link</b>"@link
+84| f ; @it+-.1 f:meio ; @and#1+-.1 i:g04_escreve,dir,1.15 ; @unlocks+-.1 i:g76_copo,in,1.2 "<b>Unlocked</b>"+.2 ; @all+-.1 f:abre "All <b>undone</b>"@undone
+85| f:abre "Apple <b>won't text<br>you a link</b>"@link ; @if+-.1 f:meio ; @you#2+-.1 f:abre "<b>icloud.com<br>/find</b>"@cloud ; @if#1+-.1 f
+86| i:g04_escreve,in,1.35 "The <b>sour</b> one"@sour ; @i+-.1 f:meio ; @some+-.1 i:g79_noite,esq,1.15
+87| f:abre "It says<br>“<b>please</b>”"@please ; @if+-.1 i:g55_caixa,dir,1.15 ; @a+-.1 i:g87_jardim "He <b>can't<br>get in</b>"@can't
+88| f:meio "Answer?<br><b>Nothing</b>"@thing ; @the+-.1 i:g83_lupa,dir,1.15 ; @take+-.1 f:meio ; @and+-.1 i:g88_plantas "Water <b>your plants</b>"@water
+89| i:g89_voz "“This is <b>Apple</b>”"@apple ; @that+-.1 i:g89_voz,dir,1.15 "<b>Never</b> give<br>the code"@code's ; @you+-.1 i:g51_casa,in,1.2 "<b>Hang up</b>"@hang
+90| f ; @then+-.1 f ; @if#1+-.1 f:meio ; @he'll+-.1 i:g88_plantas,dir,1.15
+91| i:g91_guarda "<b>Insurance</b>"@insurance ; @some+-.1 f:meio ; @so+-.1 f:abre "Ask <b>before</b><br>you remove"@remove
+92| f ; @that's+-.1 f:meio ; @it#1+-.1 f ; @but+-.1 i:g05_relogios,in,1.35 "Not in the<br><b>first hour</b>"@hour ; @mark+-.1 i:g32_radar,in,1.3
+93| i:g96_volta,dir,1.1 "My <b>pictures?</b>"@pictures ; @if#1+-.1 f:meio ; @the#1+-.1 f:abre "The copy<br>is <b>up there</b>"@copy's ; @if#2+-.1 f
+94| i:g94_gelo "<b>Freeze</b> your<br>credit"@freeze ; @it's+-.1 i:g94_gelo,dir,1.2 "It's <b>free</b>"+.1 ; @it+-.1 i:g15_vaso,esq,1.2 ; @you+-.1 i:g94_gelo,in,1.35
+95| i:g05_relogios,lento,1.1 "<u class=l>10:14, WEDNESDAY</u><br><b>24 hours</b>"@twenty ; @let's+-.1 d:1,8 ; @he's+-.1 i:g76_copo,esq,1.2 ; @she's+-.1 i:g74_ganha,dir,1.15
+96| i:g96_volta "It all<br><b>came back</b>"@back ; @the+-.1 f:meio ; @because+-.1 i:g96_volta,in,1.2
+97| i:g97_carro,lento ; @but+-.1 i:g71_caixas,in,1.25 "A <b>receipt</b>"@receipt ; @because+-.1 i:g97_carro,dir,1.15 "Too <b>cheap?</b>"@nothing
+98| f:meio
+99| f ; @if+-.1 f:abre "“Hello” =<br><b>good</b>"@hello ; @if#1+-.1 i:g75b_empurra,esq,1.15 "“Locked” =<br><b>hand it back</b>"@locked ; @nobody+-.1 i:g76_copo,in,1.3
+100| i:g100_fila ; @she#1+-.1 i:g08_moedas,in,1.35 ; @if+-.1 i:g100_fila,dir,1.15 "<b>Tell</b> somebody"@tell ; @go+-.1 i:g137_bar,lento ; @and+-.1 i:g45_amiga,dir,1.15
+101| i:g113_ima,dir,1.1 "Once <b>a year</b>"@year ; @people+-.1 i:g18_cartao,esq,1.15 ; @and#1+-.1 i:g03_ajuda,in,1.25
+102| i:g102_timer "Make it<br><b>a game</b>"@fun ; @then+-.1 f:meio ; @the+-.1 i:g102_timer,dir,1.15 "<b>11 minutes</b>"@eleven
+103| i:g102_timer,in,1.3 "Now: <b>3</b>"@three ; @just+-.1 f:meio
+104| i:g08_moedas,dir,1.3 "When did<br><b>she win?</b>"@win ; @but+-.1 i:g31_neta,in,1.05 "At <b>Easter</b>"@easter ; @by+-.1 i:g01_rouba,lento,1.3 "Already <b>over</b>"@over
+105| f:abre "<b>5</b> switches<br>tonight"+.3 ; @stolen+-.1 f:abre "1. Stolen Device<br><b>Protection</b>"+.1 ; @find+-.1 f:abre "2. <b>Find My</b><br>all three"+.1 ; @control+-.1 f:abre "3. Control Center<br>locked: <b>off</b>"+.1 ; @auto+-.1 f:abre "4. Auto-Lock:<br><b>30 seconds</b>"+.1 ; @and+-.1 f:abre "5. Last<br><b>backup</b>"@backup
+106| i:g106_dois "Not an <b>iPhone?</b>"@isn't ; @it's+-.1 i:g106_dois,in,1.2 "<b>android.com<br>/find</b>"@android ; @you+-.1 i:g32_radar,dir,1.15 ; @so+-.1 i:g18_cartao,lento,1.2
+107| i:g107_chaves "The <b>whole purse?</b>"@purse ; @the#1+-.1 i:g107_chaves,dir,1.15 ; @because+-.1 i:g11_porta,esq,1.15 "Keys <b>+ address</b>"@address
+108| i:g108_chaveiro ; @and+-.1 i:g25_cafe,esq,1.1
+109| i:g61_cartao,dir,1.35 ; @and+-.1 i:g62_cafe,in,1.35 "Medicare card?<br><b>Call Medicare</b>"@medicare
+110| i:g113_ima,lento,1.15 ; @the+-.1 i:g113_ima,in,1.3 "Leave it<br><b>at home</b>"@home
+111| i:g107_chaves,in,1.1 "<b>Dump it out</b>"@dump ; @and+-.1 i:g107_chaves,esq,1.3 ; @is+-.1 i:g18_cartao,dir,1.3
+112| i:g107_chaves,lento,1.2 ; @then+-.1 i:g18_cartao,in,1.35 "Make <b>a list</b>"@list
+113| i:g18_cartao,lento,1.05 "<b>One</b> index card"@one#1 ; @the+-.1 f:abre "<b>icloud.com<br>/find</b>"@cloud ; @the#2+-.1 i:g18_cartao,dir,1.2 "<b>Phone company</b><br>bank"@company's ; @somebody+-.1 i:g31_neta,lento,1.15 "Someone who<br><b>loves you</b>"@loves
+114| f:meio "Settings ›<br><b>General › About</b>"@general ; @and+-.1 i:g18_cartao,esq,1.35 "<b>Never</b> the<br>password"@don't ; @the#1+-.1 i:g21_pensa,in,1.15
+115| i:g113_ima "Make <b>two</b>"@two ; @and#1+-.1 i:g25_cafe,in,1.15 ; @i+-.1 i:g113_ima,dir,1.25 "“For a <b>Tuesday</b>”"@tuesday
+116| i:g32_radar,in,1.05 "How it<br><b>goes missing</b>"@missing ; @and+-.1 i:g13_casacos,esq,1.1 "Only <b>4</b> ways"@four
+117| i:g117_mapa "1. <b>The table</b>"+.4 ; @and+-.1 i:g117_mapa,dir,1.15 ; @so+-.1 i:g117_mapa,in,1.3 "Hand <b>on your phone</b>"@hand
+118| i:g118_bolsa "2. Pocket,<br><b>open purse</b>"@pocket ; @so+-.1 i:g54_mao,esq,1.2 ; @and#1+-.1 i:g118_bolsa,dir,1.15 "Hung up<br><b>for him</b>"@hung
+119| i:g119_bici "3. <b>The street</b>"@street ; @and+-.1 i:g119_bici,dir,1.2 ; @so+-.1 i:g54_mao,in,1.25 "Back to <b>a wall</b><br>both hands"@building
+120| i:g120_educado "4. He <b>asks</b>"@asks ; @his+-.1 i:g120_educado,dir,1.15 "Lovely <b>manners</b>"+.1
+121| i:g121_viva "<b>You</b> dial"@dial ; @if+-.1 i:g121_viva,dir,1.15 "<b>You</b> hold it"+.2
+122| i:g45_amiga,in,1.2 ; @if+-.1 i:g13b_porta,dir,1.15 ; @you+-.1 i:g45_amiga,esq,1.1 ; @and#1+-.1 i:g36_tenta,lento,1.35 "“I <b>won't look</b>”"@look
+123| i:g25_cafe,lento,1.05 "The <b>drill</b>"@drill ; @i'm+-.1 i:g03_ajuda,lento,1.1 "What do you<br><b>type first?</b>"@first
+124| f:abre "<b>icloud.com<br>/find</b>"+.05 ; @and+-.1 i:g37_botoes,lento,1.1 "Which <b>button?</b>"@button
+125| i:g38_cadeado,lento,1.1 "<b>Mark As Lost</b>"+.05 ; @now+-.1 i:g62_cafe,lento,1.05 "Who's <b>second?</b>"@second
+126| i:g47_fio,lento,1.1 "The <b>phone company</b>"+.1 ; @then+-.1 i:g61_cartao,lento,1.1 ; @and+-.1 i:g80_gaveta,esq,1.1 "“It's been<br><b>found!</b>”"@found
+127| i:g88_plantas,in,1.15 "<b>Nothing</b>"+.05 ; @if+-.1 i:g25_cafe,dir,1.2 "You <b>beat him</b>"@beat
+128| R ; @or+-.1 i:g18_cartao,in,1.2 "<b>Write it down</b>"@write
+129| r:1,g03_ajuda
+130| r:2,g38_cadeado
+131| r:3,g47_fio
+132| r:4,g61_cartao
+133| r:5,g65_carta
+134| r:6,g68_policia
+135| r:7,g37_botoes
+136| r:8,g80_gaveta ; @text+.7 R
+137| i:g137_bar ; @she+-.1 i:g08_moedas,lento,1.1 ; @the+-.1 i:g137_bar,dir,1.15
+138| i:g113_ima,in,1.1 "Who's on<br><b>your card?</b>"@card ; @i+-.1 i:g44_muffin,lento,1.15
+139| w ; @write+-.05 i:g18_cartao,lento,1.3 "Write it<br><b>tonight</b>"@tonight ; @and+-.1 i:g137_bar,in,1.25
