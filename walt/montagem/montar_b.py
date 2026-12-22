@@ -31,6 +31,7 @@ R = W / f"video{V}"
 L = [l for l in (R / "roteiro.txt").read_text(encoding="utf-8").splitlines() if l.strip()]
 if os.environ.get("ATE"): L = L[: int(os.environ["ATE"])]   # teste curto
 PLANO = json.loads((R / "montagem.json").read_text(encoding="utf-8"))
+CONFERE = json.loads((OUT / "confere.json").read_text()) if (OUT / "confere.json").exists() else {}
 sh = lambda *a: subprocess.run(a, check=True)
 
 def ff(*a): sh("ffmpeg", "-loglevel", "error", "-y", *a)
@@ -39,11 +40,14 @@ def dur(p): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entrie
                                         capture_output=True, text=True).stdout)
 
 def voz(n):
-    """fala-NNN.wav crua -> 48 kHz, tom -0,7 st, ritmo 0,88 (como no canal)."""
+    """fala-NNN.wav crua -> 48 kHz, tom -0,7 st, ritmo 0,88 (como no canal). Linha que saiu mais de 1 st fora do tom do Walt
+    (confere.json do narrar_lote) volta para perto dele, no máximo 1,5 st, para a voz não oscilar de uma frase para outra."""
     o = TMP / "voz" / f"{n:03d}.wav"; o.parent.mkdir(exist_ok=True)
-    if not o.exists():
-        P = 2 ** (-0.7 / 12)
-        ff("-i", str(LINHAS / f"fala-{n:03d}.wav"), "-af", f"rubberband=pitch={P}:tempo=0.88:formant=preserved:pitchq=quality:window=standard",
+    cru = LINHAS / f"fala-{n:03d}.wav"
+    if not o.exists() or o.stat().st_mtime < cru.stat().st_mtime:
+        st = CONFERE.get(str(n), {}).get("st", 0.0); acerto = -np.sign(st) * min(1.5, max(0.0, abs(st) - 1.0))
+        P = 2 ** ((-0.7 + acerto) / 12)
+        ff("-i", str(cru), "-af", f"rubberband=pitch={P}:tempo=0.88:formant=preserved:pitchq=quality:window=standard",
            "-ar", str(SR), "-ac", "1", str(o))
     return o
 
@@ -76,8 +80,10 @@ def audio():
             frases.append(dict(n=n, ini=round(ini_linha, 3), fim=round(t, 3))); continue
         d = dur(voz(n))
         s = re.search(r"\[sfx:\s*([\w-]+)", l)
-        tl.append(dict(tipo="linha", linha=n, ini=round(t, 3), dur=round(d + GAP + pz, 3), voz=round(d, 3), sfx=s.group(1) if s else None))
-        frases.append(dict(n=n, ini=round(t, 3), fim=round(t + d, 3))); t += d + GAP + pz
+        # a pausa vem antes da fala (dá tempo de fazer o que a linha anterior mandou), menos em "Pause here / Take your time"
+        antes_pz = 0.0 if re.match(r"(\[[^\]]*\]\s*)*(Pause here|Take your time)", l) else pz
+        tl.append(dict(tipo="linha", linha=n, ini=round(t, 3), fala=round(t + antes_pz, 3), dur=round(d + GAP + pz, 3), voz=round(d, 3), sfx=s.group(1) if s else None))
+        frases.append(dict(n=n, ini=round(t + antes_pz, 3), fim=round(t + antes_pz + d, 3))); t += d + GAP + pz
     total = t + 1.0
     if os.environ.get("ATE"):   # teste curto: o painel exige o roteiro inteiro, o resto entra com tempo de mentira
         todas = [l for l in (R / "roteiro.txt").read_text(encoding="utf-8").splitlines() if l.strip()]
@@ -92,11 +98,11 @@ def audio():
     alvo = 0.08
     for p in tl:
         if p["tipo"] == "linha":
-            a, _ = sf.read(voz(p["linha"]), dtype="float32"); por(a, p["ini"], alvo / rms(a))
+            a, _ = sf.read(voz(p["linha"]), dtype="float32"); por(a, p["fala"], alvo / rms(a))
             if p["sfx"]:
                 e, sr = sf.read(SFX / f"{p['sfx']}.wav", dtype="float32")
                 if e.ndim > 1: e = e.mean(1)
-                por(e, max(0, p["ini"] - 0.15), 0.35)
+                por(e, max(0, p["fala"] - 0.15), 0.35)
         else:
             a, _ = sf.read(wav_walt(p["clipe"]), dtype="float32"); a = a[int(p["de"] * SR): int((p["de"] + p["dur"]) * SR)].copy()
             g = int(0.02 * SR); a[:g] *= np.linspace(0, 1, g); a[-g:] *= np.linspace(1, 0, g); por(a, p["ini"], alvo / rms(a))
@@ -112,8 +118,8 @@ def audio():
     for p in tl:
         frase = re.sub(r"\[[^\]]*\]", "", L[p["linha"] - 1]).strip() if p["tipo"] == "linha" else txt.get(p["clipe"], "")
         if not frase: continue
-        fim = p["ini"] + (p["voz"] if p["tipo"] == "linha" else p["dur"])
-        srt.append(f"{k}\n{ts(p['ini'])} --> {ts(fim)}\n{frase}\n"); k += 1
+        ini = p.get("fala", p["ini"]); fim = ini + (p["voz"] if p["tipo"] == "linha" else p["dur"])
+        srt.append(f"{k}\n{ts(ini)} --> {ts(fim)}\n{frase}\n"); k += 1
     (OUT / f"v{V}.srt").write_text("\n".join(srt), encoding="utf-8")
     print(f"trilha {total / 60:.1f} min, {len(tl)} peças, pecas.json gravado")
 
@@ -184,7 +190,7 @@ def video():
         if tipo == "filme":      # filme antigo de domínio público numa moldura, com zoom lento, sobre a oficina desfocada
             arq, de = PLANO["filmes"][str(n)]; c = PLANO.get("filmes_corte", {}).get(arq, "crop=iw*0.94:ih*0.92")
             ff("-loop", "1", "-r", str(FPS), "-i", str(fundo_img), "-ss", str(de), "-t", f"{d + 1:.3f}", "-i", str(PJ / f"producao/cenas-arquivo/{arq}.mp4"),
-               "-filter_complex", f"[1]{c},fps={FPS},setsar=1,scale=2520:1890:flags=lanczos,zoompan=z='1+0.05*on/{N}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=2520x1890:fps={FPS},"
+               "-filter_complex", f"[1]setpts=PTS-STARTPTS,{c},fps={FPS},setsar=1,scale=2520:1890:flags=lanczos,zoompan=z='1+0.05*on/{N}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=2520x1890:fps={FPS},"
                f"noise=alls=5:allf=t,vignette=PI/5,pad=2580:1950:30:30:0xf3ead8,tpad=stop_mode=clone:stop_duration=1[f];[0][f]overlay=(W-w)/2:(H-h)/2,setsar=1", *ENC, "-frames:v", str(N), str(s)); continue
         if tipo in ("broll", "extra"):
             cand = (broll.get(n, {}).get("clipes", []) if tipo == "broll" else []) + [dict(arquivo=a) for a in extra.get(n, [])]
@@ -205,7 +211,7 @@ def video():
             k = next(j for j, (a, b) in enumerate(trechos) if a - 0.01 <= p["ini"] <= b)
             off = p["ini"] - (trechos[k][0] - 0.2)
             ff("-loop", "1", "-r", str(FPS), "-i", str(fundo_img), "-ss", f"{off:.3f}", "-i", str(TMP / f"painel-{k:02d}.mp4"),
-               "-filter_complex", "[1]tpad=stop_mode=clone:stop_duration=1[p];[0][p]overlay=(W-w)/2:0", "-t", f"{d:.3f}", *ENC, "-frames:v", str(N), str(s))
+               "-filter_complex", "[1]setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=1[p];[0][p]overlay=(W-w)/2:0", "-t", f"{d:.3f}", *ENC, "-frames:v", str(N), str(s))
     (TMP / "lista.txt").write_text("".join(f"file '{x}'\n" for x in lista))
     final = OUT / f"walt-v{V}-4k.mp4"
     ff("-f", "concat", "-safe", "0", "-i", str(TMP / "lista.txt"), "-i", str(OUT / f"trilha-v{V}.wav"),
