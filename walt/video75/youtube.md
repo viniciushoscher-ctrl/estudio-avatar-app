@@ -63,4 +63,4 @@ Scammers are calling, texting and knocking on doors every day, and most of them 
 • Justice Department, National Elder Fraud Hotline: https://www.ovc.ojp.gov/program/stop-elder-fraud/providing-help-restoring-hope
 • Apple, Screen Unknown Senders in Messages: https://support.apple.com/en-us/125068
 
-Stock footage: Mixkit (free license). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+Archive footage: public domain and free licenses (list the files used here). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.

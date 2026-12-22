@@ -36,4 +36,4 @@ The numbers on Walt's scale are an example. Yours will be different.
 • Apple, back up with iCloud: https://support.apple.com/en-us/108366
 • Apple, recognize phishing messages: https://support.apple.com/en-us/102568
 
-Stock footage: Mixkit (free license). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+Archive footage: public domain and free licenses (list the files used here). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.

@@ -38,4 +38,4 @@ The exact words in each menu can change with your iPhone model, your apps and yo
 • Apple, open and close tabs in Safari: https://support.apple.com/guide/iphone/open-and-close-tabs-iph489b9313f/ios
 • Apple, recognize social engineering schemes: https://support.apple.com/en-us/102568
 
-Stock footage: Mixkit (free license). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+Archive footage: public domain and free licenses (list the files used here). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.

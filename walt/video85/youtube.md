@@ -36,4 +36,4 @@ The messages, names, prices and stories in this video are made-up examples, writ
 • Federal Trade Commission, what to do if you were scammed: https://consumer.ftc.gov/articles/what-do-if-you-were-scammed
 • AARP Fraud Watch Network Helpline, 877-908-3360: https://www.aarp.org/money/scams-fraud/helpline/
 
-Stock footage: Mixkit (free license). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+Archive footage: public domain and free licenses (list the files used here). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.

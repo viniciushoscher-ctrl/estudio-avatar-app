@@ -42,4 +42,4 @@ The call in this video is a dramatization, put together from what the FTC and th
 • FTC, what to do if you were scammed: https://consumer.ftc.gov/articles/what-do-if-you-were-scammed
 • Apple, screen and block calls on iPhone: https://support.apple.com/guide/iphone/block-filter-and-report-calls-iph3c4de2dbe/ios
 
-Stock footage: Mixkit (free license). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+Archive footage: public domain and free licenses (list the files used here). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.

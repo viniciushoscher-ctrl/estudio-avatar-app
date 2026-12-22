@@ -43,4 +43,4 @@ The conversation is a dramatization, put together from what the FBI and the FTC 
 • USA.gov, how to freeze your credit for free: https://www.usa.gov/credit-freeze
 • Apple, screen and filter messages from unknown senders: https://support.apple.com/en-us/125068
 
-Stock footage: Mixkit (free license). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+Archive footage: public domain and free licenses (list the files used here). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.

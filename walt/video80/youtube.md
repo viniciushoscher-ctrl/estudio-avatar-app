@@ -41,4 +41,4 @@ The person in the example is invented. We don't show or recommend any people-sea
 • National Do Not Call Registry: https://www.donotcall.gov
 • USA.gov, how to freeze your credit for free: https://www.usa.gov/credit-freeze
 
-Stock footage: Mixkit (free license). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+Archive footage: public domain and free licenses (list the files used here). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.

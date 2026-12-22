@@ -16,6 +16,7 @@ Formato da fonte
   ## comentário
   o resto: uma linha = uma fala, com as marcas do roteiro no começo. Atalhos:
     [v: hit | tipo | o que vira]  ->  [sfx: hit] [virada: tipo | o que vira]
+    [c: 👵 ☕ 📱 | frase com <b>destaque</b>]       ilustração desenhada (no lugar de cena filmada); vira um cartão il1, il2...
     [walt: lugar c1 c2*] / [walt: antes c1]       clipes prontos do Walt (vXX/fala-NNN); * = cartão do QR
 Uso: python3 walt/roteiros/fechar.py 77 78 ...
 """
@@ -60,6 +61,23 @@ def cartao(corpo, avisos):
     else: avisos.append(f"cartão {cid}: tipo '{tipo}' desconhecido")
     if cid == "summary": c["revelar"] = 0
     return cid, c
+
+TONS = ("#5a3a12,#1c1006", "#123f4a,#06161c", "#4a1f2e,#190a10", "#2c4718,#0d1707", "#33285e,#0f0b20", "#5b4a1a,#1b1607")
+
+def ilustra(n, emo, frase, avisos):
+    """Cena desenhada: até 4 figuras grandes num chão iluminado e uma frase curta. Quatro composições que se alternam, com cores diferentes."""
+    fig = emo.split()
+    if len(fig) > 4: avisos.append(f"ilustração {n}: {len(fig)} figuras (máximo 4)")
+    tam = {1: 620, 2: 480, 3: 370}.get(len(fig), 290); modo = n % 4; q = f"#card-il{n}"; claro = modo == 2
+    tom = "radial-gradient(90% 60% at 50% 62%,{0})".format(TONS[n % len(TONS)]) if not claro else "linear-gradient(180deg,#f6ecd6,#dcc9a3)"
+    letras = len(re.sub(r"<[^>]*>", "", frase)); f = 150 if letras < 28 else 126 if letras < 48 else 106
+    topo_f, topo_t = ((380, 1290), (1010, 300), (430, 1330), (960, 330))[modo]
+    css = (f"{q} .emo{{left:0;width:100%;margin:0;top:{topo_f}px;height:760px;line-height:760px;font-size:{tam}px;word-spacing:-50px;white-space:nowrap;"
+           f"filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}}"
+           f"{q} .corpo{{top:{topo_t}px;left:130px;right:130px;font:{'700' if modo % 2 else '600'} {f}px {'Georgia,serif' if modo in (1, 2) else 'Inter'};line-height:1.24;color:{'#3a2a12' if claro else '#fff'}}}"
+           f"{q} .corpo b{{color:{'#a3260f' if claro else '#FFD60A'};font-weight:800}}"
+           f"{q} .rod{{bottom:100px;font-size:46px;opacity:.7;{'color:#5a4420' if claro else ''}}}")
+    return dict(tipo="texto", titulo=f"<style>{css}</style>", emo=" ".join(fig), corpo=frase, fundo=tom)
 
 def estilo(cid, c):
     """Letra grande para o público 65+ e listas que cabem na tela (2160 px de altura), sem mexer no palco.html."""
@@ -142,6 +160,10 @@ def fecha(v):
             else: H[m.group(1)] = m.group(2)
             continue
         x = re.sub(r"\[v:\s*(\w+)\s*\|\s*([^|\]]+?)\s*\|\s*([^\]]+)\]", r"[sfx: \1] [virada: \2 | \3]", x)
+        def il(m):
+            k = f"il{sum(c.startswith('il') for c in cards) + 1}"
+            cards[k] = ilustra(int(k[2:]), m.group(1).strip(), m.group(2).strip(), av); return f"[a: card {k}]"
+        x = re.sub(r"\[c:\s*([^|\]]+)\|([^\]]+)\]", il, x)
         linhas.append(x)
     R = W / f"video{v}"; R.mkdir(exist_ok=True)
     (R / "roteiro.txt").write_text("\n".join(linhas) + "\n", encoding="utf-8")
@@ -157,7 +179,8 @@ def fecha(v):
     grad = "radial-gradient(110% 90% at 50% 25%,{0},#05070c)".format(H.get("FUNDO", "#0d1a2a"))
     for c in cards.values():
         c.setdefault("fundo", grad); c.setdefault("rod", "Walter Harper Tips")
-    for k, c in cards.items(): estilo(k, c)
+    for k, c in cards.items():
+        if not re.fullmatch(r'il\d+', k): estilo(k, c)
     (M / f"telas/v{v}.json").write_text(json.dumps(dict(telas=T, cartoes=cards, fundo=grad), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     # tempos, capítulos, cenas
     t, cap, cenas, ini = 0.0, [(0, H.get("H", "The hook"))], [], []
@@ -168,7 +191,7 @@ def fecha(v):
         b = re.search(r"\[b:\s*([^|\]]+)\|\s*([^\]]+)\]", l)
         if b: cenas.append(f"| {n} | {mmss(t)} | {round(dur(l))} s | {b.group(1).strip()} | {b.group(2).strip()} |")
         t += dur(l)
-    (R / "broll.md").write_text(f"# Vídeo {v}: cenas em vídeo (b-roll)\n\nBusca na Mixkit (licença grátis, uso comercial e YouTube), por walt/broll/pool.py.\n\n"
+    (R / "broll.md").write_text(f"# Vídeo {v}: cenas em vídeo (b-roll)\n\nSó fontes livres: filme antigo em domínio público (archive.org) ou licença livre (Wikimedia Commons, com crédito na descrição). Não baixar por script da Mixkit nem da Coverr. Sem cena boa, a linha pode ficar com a ilustração ou tela anterior.\n\n"
         "| Linha | Começa em | Dura | Cena | Busca |\n|---|---|---|---|---|\n" + "\n".join(cenas) + "\n", encoding="utf-8")
     fontes = "\n".join("• " + ": ".join(p.strip() for p in s.rsplit("|", 1)) for s in S)
     (R / "youtube.md").write_text(f"""# Vídeo {v} · {H.get('FORMATO', '')}
@@ -194,7 +217,7 @@ def fecha(v):
 
 {fontes}
 
-{"Stock footage: Mixkit (free license). " if cenas else ""}Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+{"Archive footage: public domain and free licenses (list the files used here). " if cenas else ""}Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
 """, encoding="utf-8")
     # conferências
     if t < MINIMO: av.append(f"duração {mmss(t)}: menos de 30 min (faltam ~{int((MINIMO - t) / RITMO)} palavras)")

@@ -36,4 +36,4 @@ No password shown in this video is real. Please don't use them.
 • Apple, about passkeys: https://support.apple.com/en-us/102195
 • Apple, share passwords with people you trust: https://support.apple.com/guide/iphone/share-passwords-iphe6b2b7043/ios
 
-Stock footage: Mixkit (free license). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+Archive footage: public domain and free licenses (list the files used here). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.

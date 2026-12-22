@@ -40,4 +40,4 @@ We say clearly what is confirmed by the FCC and the FTC, and what is only the mo
 • National Do Not Call Registry: https://www.donotcall.gov
 • Apple, screen, block and filter calls: https://support.apple.com/guide/iphone/block-filter-and-report-calls-iph3c4de2dbe/ios
 
-Stock footage: Mixkit (free license). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+Archive footage: public domain and free licenses (list the files used here). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
