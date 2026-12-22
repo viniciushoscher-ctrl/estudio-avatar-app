@@ -1,0 +1,213 @@
+1: i a02 in "Reset your iPhone~*the safe way*" / before@ i a01 lento
+2: i a03 lento / photos@ i b11 in "*Gone* for good"
+3: i a04 in / brick@ i a21 in "A *brick*"
+4: f alvo "One *gray date*" / tells@ i b04 lento / survive@ i b01 in
+5: i a07 in / with@ i a05 in / messages@ f C "" / And@ i a06 lento "They *swore*~they reset it"
+6: i a08 dir / they#1@ i a09 in / One@ f R "One screen~*still waiting*" / almost@ i a31 esq / Hold@ i a09 lento "It’s *number 4*"
+7: p gift 0 "The *gift box* rule" / only@ i a01 in / Big@ i bg6 dir "One step~at a time" 
+8: i a10 in "<i>NUMBER 1</i>Back up" / Open@ f L
+11: f
+12: t "Settings|Your name|iCloud|iCloud Backup|*Back Up Now*"
+13: i a11 in "Write it *down*"
+14: i a12 in "*Plug it in*" / tap@ f alvo / It@ f L "Last backup:~*just now*"
+15: f alvo "Look at the~*date*" / If@ i a13 in / and@ i a14 dir
+16: i a13 lento / Now@ p gift 1 "Keep *score*" / At@ i a32 in "Take a *picture*~at the end"
+17: f R "Not yet!" / It's@ f alvo "The *very last*~button" / Once@ i a09 lento "No *undo*"
+18: i a14 in "A little *secret*" / The@ i a14 dir / Apple@ i a31 in "*Quick Start*" / You#1@ i bg1 in "Hold them~*close*"
+19: i b04 in / Usually@ i b07 in "iCloud is *full*" / Don't@ f L "Don’t *pay*~yet" / A@ i a15 dir / or@ i a16 in / The@ i a10 lento "No copy?~*Don’t erase*"
+20: b 1 "*45 methods*~to print at home"
+21: i a17 in "<i>NUMBER 2</i>Your wrist" / It's@ i a18 dir
+22: i a18 in / open@ i a17 dir "Watch app~*All Watches*" / tap#1@ i bg4 in "Tap the *ⓘ*~then *Unpair*"
+23: f L / You@ f alvo "Settings~General~*AppleCare*"
+25: f alvo / If@ i a19 in "Call *Apple*" / they@ i a15 lento
+26: i bg2 in "Take your *time*" / When@ p gift 2 "*2* out of the box"
+27: i a21 in "<i>NUMBER 3</i>Your Apple Account" / This@ f R "" 
+30: t "Settings|Your name|Scroll down|*Sign Out*"
+32: i a31 lento "Leaving for *good*?" / choose@ f alvo / If#1@ f L "Erase~*tomorrow*?" / Both@ i a08 lento
+34: i a21 lento "Still *locked*~to you" / While@ i a04 dir / Activation@ i a21 dir "*Activation Lock*"
+35: f alvo / That#1@ i a22 in / your#1@ i a22 dir "Your old phone,~*across town*" / And@ i a09 in "Next:~*number 4*" 
+36: i a20 in "A *clean* phone" / instead@ i a04 lento / Three@ p gift 3 "*3* out of the box"
+37: b 0 "The Phone~*Security Guide*"
+39: b 2 "Link in the~*first comment*"
+40: i a09 in "<i>NUMBER 4</i>The hidden step" / People@ i a06 dir / They're@ f R ""
+41: f C "" / They're@ i a24 in "*Sweep* them out" / Tap@ f L
+45: t "Settings|General|Transfer or Reset iPhone|*Erase All Content and Settings*"
+47: f L / The@ i a25 in / and#1@ f alvo ""
+48: i a26 in / Don't@ i a12 lento "Don’t *unplug* it" / A@ i a15 lento "Slow is *normal*"
+49: i a27 in "*Brand new*" / Four@ p gift 4 "*4* out of the box"
+50: i a28 in "One *warning*" / Sign@ t "Sign out *first*|Then *erase*"
+51: i a21 dir / If@ i a04 in / Signing@ f R "*Sign out* first"
+52: i a14 lento "<i>NUMBER 5</i>On the *new* phone" / and@ i a27 dir
+55: f alvo
+57: t "Settings|Your name|Your old iPhone|*Remove from Account*"
+58: f alvo / If@ i b04 dir / this@ i a13 dir "Codes come~to *you*"
+59: p gift 5 "*All 5* out!" / Now@ i a01 in
+60: i a30 in "The *SIM* card" / Most@ i a15 dir "New iPhones:~*eSIM*"
+61: i a31 dir "Going to~*Android*?" / Turn@ i bg3 in "Settings › Apps~› Messages~iMessage *OFF*" / Otherwise@ i b04 lento
+62: p gift 1 "*Back Up Now*" / and@ i b03 lento
+63: p gift 2 "Unpair the *watch*" / Number#1@ p gift 3 "*Sign Out*"
+64: p gift 4 "*Erase All Content*" / Then@ i a27 in
+65: p gift 5 "Off your *list*"
+66: i a20 lento "That’s the *reset*" / Now@ i a03 in / And@ i b04 in "Most people~*don’t have one*"
+67: i b15 dir "A *1-minute* test" / tells@ i b01 lento
+68: i bg3 in "<i>PART 2</i>The Backup Test"
+69: i b02 in "*Grab* your iPhone" / We're@ f alvo ""
+70: f R "" / slipped@ i b01 in
+71: i b05 in "*Yesterday*" / Some#1@ i b03 in "*Years* ago" / And@ i a03 dir "*Nothing*"
+72: i b04 dir "Which one~is *you*?" / Then@ i a16 dir
+74: f R / It@ i a11 dir
+77: t "Settings|Your name|iCloud|*iCloud Backup*"
+78: i a11 lento
+80: i b05 lento "*Found it?*" / Here's@ f C ""
+81: i b05 dir "Today / yesterday~*You pass*" / Stay@ i bg3 dir "*2 more* checks"
+82: i b03 dir "Weeks or months:~*something’s wrong*" / but@ i b04 lento
+83: i a03 in "No date:~*no copy*" / Don't@ i a16 lento "*3 fixes* next"
+84: i a16 in / let's@ f R ""
+86: i a12 dir "1. *Plugged in*" / connected@ i b06 dir "2. On *Wi-Fi*" / and@ i a25 lento "3. *Locked*" / All@ i b06 in
+87: i b06 lento "*Bedtime* is easiest"
+88: f alvo / A#0@ f L "" / The@ i a26 dir "The first one~is *slow*"
+89: i b07 in "Third *fix*" / Go@ f R
+90: f alvo / Every@ i b07 dir "*5 GB* free"
+91: f L "More space:~*monthly fee*" / Whether@ i a19 lento / But@ i a03 lento "Full iCloud =~*no backup*"
+93: f L "Sign in to~*your iPhone*" / Nothing@ i a21 in / Tap@ f R "" / And#1@ i b13 in "Check *3*~catches the most"
+94: i b09 in "*Tomorrow* morning" / If@ i b05 in "Last night?~*Fixed*"
+95: i b03 lento / Two@ i bg1 dir "*2 more* checks"
+97: f L / Newer@ f alvo
+98: t "Settings|Your name|iCloud|*Photos*"
+99: i a11 dir
+100: f alvo / Every@ i c14 in / Gray@ f R ""
+101: i a14 dir / your@ i b12 in "Your pictures~*come back*"
+102: f L "" / your@ i d01 in / So@ i a13 lento "Smaller backup?~*That’s fine*"
+103: i b10 in "*Not* a spare copy" / It's@ i b10 dir "One album,~*two places*"
+104: i b11 in "Deleted here~= *deleted there*" / It@ f alvo "*30 days*" / After@ i a03 lento / So@ i d17 lento
+106: f L / When@ i b12 dir
+107: i b13 in "Check *3*" / Back@ f R
+109: t "Settings|Your name|iCloud|See All|*Contacts*"
+110: i a11 in
+111: f alvo / If#1@ f L "Choose *Merge*" / That@ i b13 lento
+112: i b14 in "From *memory*?" / Your#1@ i d09 in / Your#2@ i b14 dir
+113: i b13 dir / Lose@ i b01 lento / The@ i b16 in / the#2@ i b15 in
+114: f alvo / Green@ i b22 lento
+115: f alvo / so@ i a31 in
+116: i b18 in "A *second* copy" / Like@ i b17 in "Like a~*spare key*"
+117: i b18 dir "On a *Mac*" / open@ i a16 dir "*Finder* ›~your iPhone"
+118: i b22 in "On *Windows*" / get@ i b18 lento "Free app:~*Apple Devices*"
+119: f L "Tap *Trust*" / Only@ i a16 in "Only *your*~computer"
+120: i b18 in "*Back Up Now*" / The@ i a26 in
+121: i b19 in "*Encrypt* backup" / write@ i a11 in "Password on *paper*" / Without@ i d21 in
+122: i b03 in "Every *few months*" / and@ i a02 lento
+123: i b20 in "“Pay or lose~your *photos*”" / that's@ i b20 dir "*SCAM*" / Hang@ i b21 in "*Hang up*" / You@ f R "" / And#1@ i bg6 lento "*Subscribe*"
+124: i b22 dir / go@ i b12 lento "*icloud.com*" / Sign@ i b23 lento
+125: i b23 dir "Pictures there?~*Safe*" / If#1@ f L "" / Your@ i b13 lento
+126: i b09 dir "*Once a month*"
+127: i b23 in
+128: p score 1 "Score your *phone*"
+129: p score 3 "*3* checks"
+130: i b24 in "3 out of 3!" / Fewer@ i a11 lento
+131: p score 4 "Bonus *point*" / That's@ i b17 dir
+132: i b24 lento / Now@ i c01 in / Your#1@ i c03 in
+133: i c01 dir "<i>PART 3</i>Before the grandkids~grab your iPhone"
+134: i c17 in / and@ i c02 in "“Can I play~a *game*?”"
+135: i c16 lento / Ten@ i c03 in "*10 minutes* later" / your@ f C ""
+136: i c04 in "They tap *everything*" / So@ i c05 in
+137: i c15 in "*5 minutes*" / Four@ p locks 0 "*4* little locks" / And@ i c06 in
+138: f L "<i>MINUTE 1</i>Home Screen" / Find@ i c07 in / Messages@ f alvo
+141: t "Hold the app|Require Face ID|*Confirm*"
+142: i a11 dir
+143: i c08 in / The@ f C "" / Not@ i c08 lento "Not *his* face" / Yours@ i c10 in "*Yours*"
+144: i c10 lento "No previews.~No *search*."
+145: i c07 dir "Email. Bank.~*Doctor*."
+146: i c04 lento / Hold@ f alvo / Look@ f R "*Hide App*"
+147: f L "Nothing is~*deleted*" / at@ f alvo
+148: i b15 lento "Only apps *you*~downloaded"
+149: i c15 dir "<i>MINUTE 2</i>Your photos" / Open@ f L
+152: t "Settings|Apps|Photos|*Use Face ID*"
+153: i a11 lento
+154: f alvo / But@ i c04 dir
+155: i c03 dir "*Why* bother?" / two@ i c09 in "*2* folders"
+156: f alvo / A@ i b11 lento "Waits *30 days*"
+157: f alvo / Without@ i c04 in
+158: f L / It@ i c09 lento "Still yours.~Just *out of sight*"
+160: f R / There's@ i c10 dir / Next@ i c11 in "Next: *one game*,~nothing else"
+161: p locks 2 "*2* minutes done" / Now@ i c11 lento
+162: i c11 dir "<i>MINUTES 3 & 4</i>The game lock" / In@ f L
+166: t "Settings|Accessibility|*Guided Access*"
+167: i a11 in
+168: i c11 in / Then@ i c12 in "Side button~*3 times*" / That's@ i c12 dir
+171: i c15 lento "*20 minutes*" / and#0@ f alvo / You#0@ i c16 in
+172: i c13 in / Now@ i c02 lento "*Hand it over*" / No@ f C "" / No#2@ i c11 lento
+173: i c16 dir / look@ i c10 in / Or@ f R
+174: i c13 dir "One *toy*…" / instead@ i c21 in "…not the~*whole house*"
+175: i c20 in "*Emergency* calls~may not work" / So@ f R "" 
+176: f L / Now@ i c14 in "Aunt Linda~can’t *swipe*"
+177: p locks 3 "*4 minutes* in" / Your@ i c01 lento
+178: i c07 lento "A small *bonus*" / Open@ f L / Find@ i c07 in
+180: f alvo / So@ i d14 in "“Bills,” not~*“Bank Password”*"
+181: b 0 "The Phone~*Security Guide*"
+183: b 3 "*45 methods*,~with boxes to tick"
+184: b 2 "Link in the~*description*" / Alright@ i c15 in
+185: i c06 dir "<i>MINUTE 5</i>The games" / In@ f L
+188: t "Settings|Screen Time|App Limits|*Add Limit*"
+189: i a11 dir
+190: i c03 lento "Grandkids are~*clever*" / Go@ f alvo / Choose@ f L "A *different*~code" / Keep@ i b19 lento
+192: f alvo / Only@ i c10 lento / You're@ i c16 in / The@ i c08 dir "Blame the~*phone*"
+193: f L "Your calls~*still work*" / Calls@ i b14 lento
+194: f alvo / It's@ i c17 dir
+195: i c06 lento / The@ i c08 in
+196: p locks 2 "Before the~*doorbell*" / Photo@ i c05 dir
+197: p locks 4 "*Ready*!"
+198: i a11 lento / Then@ i c19 in / so@ i c05 lento
+199: i d19 in "One more *part*" / and@ i d01 lento
+200: i d05 in "<i>PART 4</i>Who opens your photos~when you’re gone?"
+201: i d01 in / My@ i d03 in / A#1@ i d02 in "*1971*"
+202: i d04 in / No@ i d04 lento "No *password*~needed"
+203: i d05 lento / Years@ f C "" / and@ i d05 dir
+204: i d19 dir / Let's@ i d06 lento
+208: t "Settings|Your name|Sign-In & Security|*Legacy Contact*"
+209: i d17 in
+211: i d06 in "Someone you *trust*"
+212: i d01 dir "Photos. Videos.~*Notes*." / Even@ i d07 in / birthday@ i d08 in / The@ i d07 lento
+213: i d10 in "While you’re here:~*nobody* gets in" / The@ i d21 lento / and#1@ i d10 dir
+214: i d09 in "Like a *spare key*" / Only@ i d10 lento
+215: i d19 lento / Now@ i d13 in "Choose *your person*"
+216: f alvo / Then@ f L "Read, then tap~*again*"
+217: f R / If@ i d11 lento
+218: i d11 in "Who keeps~the *folders*?" / and@ i d11 dir
+219: i d12 in / They@ i d26 in "At least *13*"
+220: f L "Add *more than one*" / so@ i d12 dir / If@ i d13 lento / But@ i d26 lento
+221: f R "Not the *recovery*~contact" / A#0@ i c10 dir / A#1@ i d10 in
+222: f alvo "The *access key*" / It's@ i d10 dir / It#1@ i d21 dir
+223: f alvo / When@ i d26 dir
+224: f alvo / You@ i d15 in
+225: i d15 dir "Do *both*" / Then@ i d14 in "Next to~your *will*"
+226: i d21 in "Apple *can’t*~replace it" / A#0@ i d14 lento
+227: i d16 lento / You@ i d16 in "*Tell them*"
+228: i d23 in / I've@ i d16 dir "“You’re my~*legacy contact*”" / The@ i d14 dir "“Blue folder,~*in the desk*”" / That@ i d06 dir
+229: i d17 lento / Which@ i d01 lento / Who's@ i d18 in "Who’s in *this* one?" / Those@ i d04 dir
+230: f alvo / Tap@ f R "Change it~*anytime*" / And#1@ i d20 in "What stays~*locked*"
+231: i d19 in
+232: i d24 in "What they’ll *find*" / and@ i d21 in "…and what they *won’t*"
+233: i d01 dir "*Photos*, notes, mail" / contacts@ i b13 in "*Contacts*,~calendars" / messages@ f C "" / Also@ i d24 dir "Your *iCloud backup*"
+234: i d20 in / So@ i d20 dir "Trust them with~your *diary*"
+235: i d22 in "Movies, music,~books: *no*" / Subscriptions@ i d21 lento "Cards, passwords:~*no*" / Other@ i a19 dir
+236: i b10 lento "One *quiet* check" / there's@ i a03 dir / So@ f R
+238: t "Settings|Your name|iCloud|*Photos*"
+239: i c09 dir "Those *passwords*" / it's@ i d23 dir
+244: i d17 dir "Or on *paper*" / Not@ i a22 lento "Not in your~*wallet*"
+245: i d16 lento / It's@ i d24 lento
+247: i d24 in "Or any *computer*" / digital@ i d28 in "digital-legacy~*.apple.com*" / They'll@ i d10 lento "Access *key*~+ certificate" / If@ i d28 dir
+248: i d25 in "It takes *time*"
+249: i d28 lento / Once@ i d24 dir "*Approved*"
+250: i a27 lento "The old phone~*unlocks*" / Maybe@ i d26 in
+251: i d25 dir / That@ i d25 lento "*3 years*,~then it closes"
+252: i d04 lento "*Save* the pictures~early" / Not@ i d27 dir "*Soon*"
+253: i d27 in "Share them *now*"
+254: f L / Invite@ i d31 in "Up to *5* people"
+255: f alvo / Like@ i d01 in "A *shared* shoebox"
+256: i d27 dir / You'll@ i d27 lento
+257: p keys 1 "Just *one* thing~tonight"
+258: p keys 2 "*Print* the key" / and@ i d32 in / tell@ p keys 3 "*Tell* them"
+259: i d32 dir / Everything@ i d29 in
+260: p all 4 "The *whole* guide" / and@ i d10 in
+261: b 1 "*45 methods*~to print at home"
+262: i a02 dir "Where is *your* old~phone going?" / I@ i bg6 in "Tell me *below*"
