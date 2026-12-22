@@ -26,9 +26,9 @@ async function trabalhador(b) {
   await pg.evaluate(e => window.iniciar(e), ev); await pg.evaluate(() => window.imagens());
   while (fila.length) {
     const t = fila.shift(), tmp = t.saida.replace(/\.mp4$/, '.parcial.mp4');
-    const ff = spawn('ffmpeg', ['-loglevel', 'error', '-y', '-loop', '1', '-framerate', String(FPS), '-i', fundo,
+    const ff = spawn('ffmpeg', ['-loglevel', 'error', '-y', '-framerate', String(FPS), '-i', fundo,
       '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
-      '-filter_complex', '[1]scale=in_range=pc:out_range=tv[p];[0]format=yuv420p[f];[f][p]overlay=960:0:shortest=1,format=yuv420p', '-frames:v', String(t.n),
+      '-filter_complex', `[1]scale=in_range=pc:out_range=tv[p];[0]format=yuv420p,loop=-1:1:0,setpts=N/${FPS}/TB[f];[f][p]overlay=960:0:shortest=1,format=yuv420p`, '-frames:v', String(t.n),
       '-c:v', 'libx264', '-preset', 'veryfast', '-crf', CRF, '-threads', '2', '-r', String(FPS), '-video_track_timescale', '12800', tmp],
       { stdio: ['pipe', 'inherit', 'inherit'] });
     ff.stdin.on('error', () => {});
