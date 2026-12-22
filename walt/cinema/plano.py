@@ -35,6 +35,7 @@ def rotulo_auto(t0, t1):
             if e["op"] == "tap": return "Tap~*" + e["l"] + "*", max(.15, e["t"] - t0)
     return None, 0
 def quebra(s):
+    s = s.replace("Walt Harper", "your name").replace("*Walt's Old iPhone*", "your~*old iPhone*") if s.startswith("Tap") else s
     if "~" in s or len(s) < 17: return s
     a = s.strip("*"); p = a.split(); r, l = [], ""
     for w in p:
@@ -101,7 +102,8 @@ for s in OUT:
         b = dict(x, ini=t); x = dict(x, fim=t); R.append(x)
         if b["tipo"] == "img": b.update(txt=[], z0=1.0 if x.get("z0", 1) > 1 else 1.28, mov={"in": "esq", "lento": "dir", "dir": "lento", "esq": "in"}[x["mov"]])
         if b["tipo"] == "fone": b.update(cam="C" if x.get("cam") == "alvo" else None, let="" if "chat" in b or "saldo" in b else None, pronto=1)
-        if b["tipo"] in ("papel", "filme"): b.update(txt=[])
+        if b["tipo"] == "papel": b.update(txt=[dict(q, at=-1) for q in b["txt"]])
+        if b["tipo"] == "filme": b.update(txt=[], de=b["de"] + t - x["ini"])
         fila.insert(0, b)
 ant = None; CAMS = ["L", "alvo", "R", "alvoR"]
 for i, s in enumerate(R):
@@ -111,13 +113,14 @@ for i, s in enumerate(R):
             s["cam"] = CAMS[cont["cam"] % 4]; cont["cam"] += 1
             if s["cam"] == ant: s["cam"] = CAMS[cont["cam"] % 4]; cont["cam"] += 1
         elif s["cam"] == "alvo" and cont["cam"] % 2: s["cam"] = "alvoR"
-        elif s["cam"] == ant == "C": s["cam"] = "L"
-        cont["cam"] += s["cam"].startswith("alvo"); ant = s["cam"]; let = s.pop("let"); at = .25
+        cont["cam"] += s["cam"].startswith("alvo"); let = s.pop("let"); at = .25
         if let is None: let, at = rotulo_auto(s["ini"], s["fim"]); let = quebra(let) if let else None
         s["txt"] = [dict(html=html(let), at=round(at, 2), pos="esq" if s["cam"] in ("R", "alvoR") else "dir")] if let and s["cam"] != "C" else []
         if "chat" in s:
             q = len(s["chat"]); D = s["fim"] - s["ini"]; s["passo"] = [0] * q if s.get("pronto") else [round(.12 + j * max(.4, (D - 1.2) / q), 2) for j in range(q)]
-        if not s["txt"] and s["cam"] in ("L", "R"): s["cam"] = "C2" if ant != "C" else "C"
+        if not s["txt"]: s["cam"] = "C"
+        if s["cam"] == "C" and ant == "C": s["cam"] = "C2"
+        ant = s["cam"]
     if s["tipo"] in ("fone", "papel", "placar", "trilha"):
         g = bgs(s["n"]); s["bg"] = g[s["n"] % len(g)]
     if s["tipo"] == "trilha":
