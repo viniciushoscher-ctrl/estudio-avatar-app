@@ -1,0 +1,215 @@
+#!/usr/bin/env python3
+"""Fecha um roteiro escrito em walt/roteiros/fonte/vNN.txt (vídeos 75 em diante, sem falas novas do Walt na câmera).
+
+Lê a fonte e gera, em walt/videoNN/: roteiro.txt, youtube.md, montagem.json e broll.md; e walt/motor-iphone/telas/vNN.json
+(telas buscadas nos vídeos anteriores + cartões da fonte). Depois confere tudo.
+
+Formato da fonte
+  #T título   #B título B   #TH thumb   #D descrição (várias)   #S fonte | url (várias)   #H nome do 1º capítulo
+  #FORMATO x  #FUNDO #rrggbb (cor atrás do painel do iPhone)
+  %card id | lista  | Título | subtítulo | item; detalhe | item; detalhe ... | rod: rodapé
+  %card id | msgs   | Título | etiqueta  | De > texto | ntf > texto | out > texto ... | rod: rodapé
+  %card id | compara| Título | FAKE: a; b; c | REAL: a; b; c | rod: rodapé
+  %card id | texto  | Título | emoji | corpo | rod: rodapé
+  %card summary | lista | ...                     (a lista do resumo revela item a item)
+  %tela id | {json}                               (tela própria do vídeo)
+  ## comentário
+  o resto: uma linha = uma fala, com as marcas do roteiro no começo. Atalhos:
+    [v: hit | tipo | o que vira]  ->  [sfx: hit] [virada: tipo | o que vira]
+    [walt: lugar c1 c2*] / [walt: antes c1]       clipes prontos do Walt (vXX/fala-NNN); * = cartão do QR
+Uso: python3 walt/roteiros/fechar.py 77 78 ...
+"""
+import collections, copy, glob, json, os, re, subprocess, sys
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent; W = AQUI.parent; M = W / "motor-iphone"
+sys.path.insert(0, str(M))
+import painel as P
+# ritmo REAL da voz (medido em 98 linhas do vídeo 74, 22/12): 0,354 s por palavra + 0,45 s entre falas.
+# O viradas.py usa 0,384, que dá uns 8% a mais.
+RITMO, GAP, MINIMO = 0.354, 0.45, 1800
+CLIPE = 5.8                       # duração média de um clipe pronto do Walt
+LIVRO = "https://phonesecurityguide.gumroad.com/l/phone-security-guide"
+fala = lambda l: re.sub(r"\[[^\]]*\]", "", l).strip()
+pausa = lambda l: sum(float(x) for x in re.findall(r"\[pausa:\s*([\d.]+)\]", l))
+mmss = lambda t: f"{int(t // 60)}:{int(t % 60):02d}"
+
+def dur(l):
+    m = re.search(r"\[walt:\s*(lugar|antes)\s+([^\]]+)\]", l)
+    c = len(m.group(2).split()) * (CLIPE + 0.25) if m else 0
+    if m and m.group(1) == "lugar": return c
+    return c + len(fala(l).split()) * RITMO + GAP + pausa(l)
+
+def cartao(corpo, avisos):
+    f = [x.strip() for x in corpo.split("|")]; cid, tipo, tit = f[:3]; r = f[3:]; c = dict(titulo=tit)
+    if r and r[-1].startswith("rod:"): c["rod"] = r.pop()[4:].strip()
+    par = lambda s: [x.strip() for x in s.split(";")]
+    if tipo == "lista":
+        c.update(tipo="lista", num=not cid.startswith("m-"), itens=[par(x) + ([""] if ";" not in x else []) for x in r[1:]])
+        if r[0]: c["sub"] = r[0]
+        if len(c["itens"]) > 8: avisos.append(f"cartão {cid}: {len(c['itens'])} itens (máximo 8)")
+    elif tipo == "msgs":
+        c.update(tipo="msgs", tag=r[0], msgs=[])
+        for x in r[1:]:
+            de, _, t = x.partition(" > ")
+            c["msgs"].append(dict(txt=t, lado=de) if de in ("out", "ntf") else dict(de=de, txt=t))
+    elif tipo == "compara":
+        lado = lambda s, cls: dict(t=s.partition(":")[0].strip(), itens=par(s.partition(":")[2]), cls=cls)
+        c.update(tipo="compara", esq=lado(r[0], "bad"), dir=lado(r[1], "good"))
+    elif tipo == "texto": c.update(emo=r[0], corpo=r[1])
+    else: avisos.append(f"cartão {cid}: tipo '{tipo}' desconhecido")
+    if cid == "summary": c["revelar"] = 0
+    return cid, c
+
+def biblioteca(v):
+    """id da tela -> [(arquivo, tela)] dos outros vídeos, do mais novo para o mais velho."""
+    B = collections.defaultdict(list)
+    for a in sorted(glob.glob(str(M / "telas/v??.json")), reverse=True):
+        if Path(a).stem == f"v{v}" or int(Path(a).stem[1:]) > 75: continue
+        for k, s in json.loads(Path(a).read_text(encoding="utf-8")).get("telas", {}).items(): B[k.split("@")[0]].append((Path(a).stem, k, s))
+    for k, s in json.loads((M / "telas/comum.json").read_text(encoding="utf-8"))["telas"].items(): B[k].append(("comum", k, s))
+    return B
+
+def telas(v, linhas, proprias):
+    """Escolhe, para cada tela citada, a versão que tem os rótulos usados, e traz junto as telas-mãe."""
+    B, quer, atual = biblioteca(v), collections.OrderedDict(), None
+    quer["settings"] = set(); inicial = {}
+    for l in linhas:
+        for verbo, arg in re.findall(r"\[a:\s*(\w+)\s*([^\]]*)\]", l):
+            arg = arg.strip()
+            if verbo == "go": atual = arg; quer.setdefault(atual, set())
+            elif verbo == "root": atual = "settings"
+            elif verbo == "home": atual = "home"; quer.setdefault("home", set())
+            elif verbo in ("hl", "on", "off", "check", "tap", "hold") and atual:
+                quer[atual].add(arg)
+                if verbo in ("on", "off"): inicial.setdefault((atual, arg), 0 if verbo == "on" else 1)
+    out, fila = dict(proprias), [k for k in quer]
+    sem = lambda x: x.split("@")[0]
+    while fila:
+        k = fila.pop(0)
+        if k in out: continue
+        cand = B.get(sem(k), [])
+        if not cand: continue
+        cand = sorted(cand, key=lambda c: -len(quer.get(k, set()) & set(P.rotulos(c[2]))))
+        orig = cand[0][0]; s = copy.deepcopy(cand[0][2]); out[k] = s
+        if s.get("de"):
+            de = s["de"]; lst = de if isinstance(de[0], list) else [de]
+            lst = [[sem(a), b] for a, b in lst]; s["de"] = lst if isinstance(de[0], list) else lst[0]
+            for mae, rot in lst[:1] if not isinstance(de[0], list) else lst: quer.setdefault(mae, set()).add(rot); fila.append(mae)
+        if s.get("alias"): s["alias"] = sem(s["alias"]); fila.append(s["alias"])
+        if s.get("app"): quer.setdefault("home", set()).add(s["app"]); fila.append("home")
+        for g in s.get("groups", []):
+            for r in g.get("rows", []):
+                if r.get("go"):
+                    r["go"] = sem(r["go"])
+                    if r["go"] not in quer and r["go"] not in out and not any(sem(x[1]) == r["go"] for x in B.get(r["go"], [])): r.pop("go")
+                    elif r["l"] in quer.get(k, set()): quer.setdefault(r["go"], set()); fila.append(r["go"])
+                    elif r["go"] not in quer: r.pop("go")
+    for (k, rot), ini in inicial.items():
+        for g in out.get(k, {}).get("groups", []):
+            for r in g.get("rows", []):
+                if r["l"] == rot and "tog" in r: r["tog"] = ini
+    # a tela-mãe comum serve se ela tiver a linha; senão fica a do vídeo
+    return out
+
+def fecha(v):
+    av, H, D, S, cards, prop, linhas = [], {}, [], [], {}, {}, []
+    for x in (AQUI / f"fonte/v{v}.txt").read_text(encoding="utf-8").splitlines():
+        x = x.strip()
+        if not x or x.startswith("## "): continue
+        if x.startswith("%card "): k, c = cartao(x[6:], av); cards[k] = c; continue
+        if x.startswith("%tela "): k, _, j = x[6:].partition("|"); prop[k.strip()] = json.loads(j); continue
+        m = re.match(r"#([A-Z]+) (.*)", x)
+        if m:
+            if m.group(1) == "D": D.append(m.group(2))
+            elif m.group(1) == "S": S.append(m.group(2))
+            else: H[m.group(1)] = m.group(2)
+            continue
+        x = re.sub(r"\[v:\s*(\w+)\s*\|\s*([^|\]]+?)\s*\|\s*([^\]]+)\]", r"[sfx: \1] [virada: \2 | \3]", x)
+        linhas.append(x)
+    R = W / f"video{v}"; R.mkdir(exist_ok=True)
+    (R / "roteiro.txt").write_text("\n".join(linhas) + "\n", encoding="utf-8")
+    # plano dos clipes prontos do Walt
+    plano = dict(_doc="Gerado por walt/roteiros/fechar.py a partir das marcas [walt: ...] do roteiro. antes = toca antes da linha; no_lugar = substitui a narração da linha.",
+                 antes={}, no_lugar={}, qr_em=[], fundo_painel=H.get("FUNDO", "#0d1a2a"), cenas_busca={}, cenas_extra={})
+    for n, l in enumerate(linhas, 1):
+        for modo, cs in re.findall(r"\[walt:\s*(lugar|antes)\s+([^\]]+)\]", l):
+            c = cs.split(); plano["no_lugar" if modo == "lugar" else "antes"][str(n)] = [x.rstrip("*") for x in c]
+            plano["qr_em"] += [x.rstrip("*") for x in c if x.endswith("*")]
+    (R / "montagem.json").write_text(json.dumps(plano, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    T = telas(v, linhas, prop)
+    grad = "radial-gradient(110% 90% at 50% 25%,{0},#05070c)".format(H.get("FUNDO", "#0d1a2a"))
+    for c in cards.values(): c.setdefault("fundo", grad); c.setdefault("rod", "Walter Harper Tips")
+    (M / f"telas/v{v}.json").write_text(json.dumps(dict(telas=T, cartoes=cards, fundo=grad), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    # tempos, capítulos, cenas
+    t, cap, cenas, ini = 0.0, [(0, H.get("H", "The hook"))], [], []
+    for n, l in enumerate(linhas, 1):
+        ini.append(t)
+        m = re.search(r"\[p:\s*([^\]]+?)\s{2,}([^\]]+)\]", l)
+        if m and t > 20: cap.append((t, f"{m.group(1)}: {m.group(2)}"))
+        b = re.search(r"\[b:\s*([^|\]]+)\|\s*([^\]]+)\]", l)
+        if b: cenas.append(f"| {n} | {mmss(t)} | {round(dur(l))} s | {b.group(1).strip()} | {b.group(2).strip()} |")
+        t += dur(l)
+    (R / "broll.md").write_text(f"# Vídeo {v}: cenas em vídeo (b-roll)\n\nBusca na Mixkit (licença grátis, uso comercial e YouTube), por walt/broll/pool.py.\n\n"
+        "| Linha | Começa em | Dura | Cena | Busca |\n|---|---|---|---|---|\n" + "\n".join(cenas) + "\n", encoding="utf-8")
+    fontes = "\n".join("• " + ": ".join(p.strip() for p in s.rsplit("|", 1)) for s in S)
+    (R / "youtube.md").write_text(f"""# Vídeo {v} · {H.get('FORMATO', '')}
+
+**Título:** {H['T']}
+
+**Título B (teste):** {H['B']}
+
+**Thumb:** {H['TH']}
+
+**Duração estimada:** {mmss(t)} (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+
+## Descrição
+
+{chr(10).join(x + chr(10) for x in D)}
+📘 Every step is in my printable workbook, The Phone Security Guide. You print it at home, in big letters: {LIVRO}
+
+## Chapters
+
+{chr(10).join(f"{mmss(a)} {b}" for a, b in cap)}
+
+## 📚 Sources
+
+{fontes}
+
+{"Stock footage: Mixkit (free license). " if cenas else ""}Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+""", encoding="utf-8")
+    # conferências
+    if t < MINIMO: av.append(f"duração {mmss(t)}: menos de 30 min (faltam ~{int((MINIMO - t) / RITMO)} palavras)")
+    com_a = [i for i, l in enumerate(linhas) if "[a:" in l]; vistos = {}
+    for i, l in enumerate(linhas):
+        f = fala(l); n = i + 1
+        if not f: av.append(f"linha {n}: sem fala")
+        if not ("[b:" in l or "[walt: lugar" in l or (com_a and com_a[0] <= i <= com_a[-1])): av.append(f"linha {n}: sem imagem")
+        if "[" in re.sub(r"^(\s*\[[^\]]*\])+", "", l): av.append(f"linha {n}: marca no meio da fala")
+        if re.search(r"[&%/→*_#@$]|\d", f): av.append(f"linha {n}: símbolo ou algarismo na fala: {re.search(r'[&%/→*_#@$]|[0-9]+', f).group()}")
+        if len(f.split()) > 68: av.append(f"linha {n}: {len(f.split())} palavras (máximo 68)")
+        if re.search(r"\be-?books?\b", f, re.I): av.append(f"linha {n}: 'ebook'")
+        if f in vistos and len(f) > 25: av.append(f"linha {n}: repete a linha {vistos[f]}")
+        vistos[f] = n
+    usados = set(re.findall(r"\[a: card ([\w-]+)", "\n".join(linhas)))
+    for c in set(cards) - usados: av.append(f"cartão '{c}' não é usado")
+    vir = [ini[i] for i, l in enumerate(linhas) if "[virada:" in l]
+    marcos = [x for x in vir if x > 180]; ant = 180
+    for x in marcos + [t]:
+        if x - ant > 330: av.append(f"{mmss(ant)} a {mmss(x)}: mais de 5 min sem virada")
+        ant = x
+    if len(H["T"]) > 100 or len(H["B"]) > 100: av.append("título com mais de 100 letras")
+    walt = [n for n, l in enumerate(linhas, 1) if "[walt:" in l]
+    print(f"\n=== {v}  {len(linhas)} linhas, {sum(len(fala(l).split()) for l in linhas)} palavras, {mmss(t)}, {len(cenas)} cenas, {len(cards)} cartões, {len(T)} telas, Walt em {len(walt)} pontos, {len(vir)} viradas")
+    for a in av: print("  AVISO", a)
+    ok = not av
+    for cmd, cwd in (([sys.executable, "painel.py", str(v)], M), ([sys.executable, str(W / "retencao/viradas.py"), str(v)], W)):
+        r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True)
+        for x in (r.stdout + r.stderr).splitlines():
+            if "AVISO" in x and not (av and "ícone" in x) or "Error" in x: print(" ", x.strip()); ok = False
+    return ok
+
+if __name__ == "__main__":
+    res = {v: fecha(v) for v in sys.argv[1:]}
+    print("\nSEM AVISO:", " ".join(k for k, r in res.items() if r) or "nenhum", "| COM AVISO:", " ".join(k for k, r in res.items() if not r) or "nenhum")
+    sys.exit(0 if all(res.values()) else 1)
