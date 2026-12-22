@@ -352,7 +352,7 @@ window.iniciar=(D)=>{
   EV=D.eventos; SUM=D.resumo||[]; T=D.telas; CARDS=D.cartoes||{}; ICONES=new Set(D.icones||[]); APPS=new Set(D.apps||[]);
   if(D.fundo) document.getElementById('stage').style.setProperty('--fundo',D.fundo);
   if((D.fundo||'').startsWith('url')){ const x=document.createElement('style');   // painel emendado no fundo 4K: sem vinheta nem cor própria, senão aparece a borda
-    x.textContent='#stage:after{display:none}#card-guide{background:var(--card)}'; document.head.appendChild(x); }
+    x.textContent='#phone{box-shadow:0 0 0 4px #0c0c0d inset,0 0 0 3px rgba(0,0,0,.35)}#stage:after{display:none}#card-guide{background:var(--card)}'; document.head.appendChild(x); }
   if(D.card) document.getElementById('stage').style.setProperty('--card',D.card);
   for(const k in T) EL[k]=build(k,T[k]);
   buildCards();

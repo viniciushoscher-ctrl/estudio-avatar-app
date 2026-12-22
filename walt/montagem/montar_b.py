@@ -194,9 +194,9 @@ def video():
         if m: titulo = re.sub(r"\s{2,}", " · ", m.group(1).strip())
         if tipo == "filme":      # filme antigo de domínio público numa moldura, com zoom lento, sobre a oficina desfocada
             arq, de = PLANO["filmes"][str(n)]; c = PLANO.get("filmes_corte", {}).get(arq, "crop=iw*0.94:ih*0.92")
-            ff("-loop", "1", "-r", str(FPS), "-i", str(fundo_img), "-ss", str(de), "-t", f"{d + 1:.3f}", "-i", str(PJ / f"producao/cenas-arquivo/{arq}.mp4"),
+            ff("-framerate", str(FPS), "-i", str(fundo_img), "-ss", str(de), "-t", f"{d + 1:.3f}", "-i", str(PJ / f"producao/cenas-arquivo/{arq}.mp4"),
                "-filter_complex", f"[1]setpts=PTS-STARTPTS,{c},fps={FPS},setsar=1,scale=2520:1890:flags=lanczos,zoompan=z='1+0.05*on/{N}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=2520x1890:fps={FPS},"
-               f"noise=alls=5:allf=t,vignette=PI/5,pad=2580:1950:30:30:0xf3ead8,tpad=stop_mode=clone:stop_duration=1[f];[0][f]overlay=(W-w)/2:(H-h)/2,setsar=1", *ENC, "-frames:v", str(N), str(s)); continue
+               f"noise=alls=5:allf=t,vignette=PI/5,pad=2580:1950:30:30:0xf3ead8,tpad=stop_mode=clone:stop_duration=1[f];[0]format=yuv420p,loop=loop=-1:size=1:start=0[b];[b][f]overlay=(W-w)/2:(H-h)/2:format=yuv420,setsar=1", *ENC, "-frames:v", str(N), str(s)); continue
         if tipo in ("broll", "extra"):
             cand = (broll.get(n, {}).get("clipes", []) if tipo == "broll" else []) + [dict(arquivo=a) for a in extra.get(n, [])]
             cand = [c for c in cand if c.get("arquivo") and (R / c["arquivo"]).exists()]
@@ -215,8 +215,8 @@ def video():
         else:   # painel 1920x2160 no meio, fundo da cor do vídeo
             k = next(j for j, (a, b) in enumerate(trechos) if a - 0.01 <= p["ini"] <= b)
             off = p["ini"] - (trechos[k][0] - 0.2)
-            ff("-loop", "1", "-r", str(FPS), "-i", str(fundo_img), "-ss", f"{off:.3f}", "-i", str(TMP / f"painel-{k:02d}.mp4"),
-               "-filter_complex", "[1]setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=1[p];[0][p]overlay=(W-w)/2:0", "-t", f"{d:.3f}", *ENC, "-frames:v", str(N), str(s))
+            ff("-framerate", str(FPS), "-i", str(fundo_img), "-ss", f"{off:.3f}", "-i", str(TMP / f"painel-{k:02d}.mp4"),
+               "-filter_complex", "[1]setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=1[p];[0]format=yuv420p,loop=loop=-1:size=1:start=0[b];[b][p]overlay=(W-w)/2:0:format=yuv420", "-t", f"{d:.3f}", *ENC, "-frames:v", str(N), str(s))
     (TMP / "lista.txt").write_text("".join(f"file '{x}'\n" for x in lista))
     med = subprocess.run(["ffmpeg", "-i", str(OUT / f"trilha-v{V}.wav"), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
     ganho = -16 - float(re.findall(r"I:\s+(-[\d.]+) LUFS", med)[-1])      # ganho fixo + limitador: o loudnorm de uma passada sobe o ruído nas pausas
