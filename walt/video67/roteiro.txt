@@ -1,24 +1,27 @@
-[w: fala-1485] Your iPhone knows where you sleep, where you shop, and what time you leave for church on Sunday morning. That part, most people already suspect, and they're right.
-[w: fala-1486] What most people don't suspect is the next part. Some of the apps on your phone know it too. The weather app. A game. A coupon app. And they don't always keep it to themselves.
-[sfx: cash @0:25] [virada: dinheiro | localização de apps é vendida (casos da FTC)] [w: fala-1487] Some of it gets sold. The Federal Trade Commission has gone after companies for selling location data that could show who visited a doctor's office, or a place of worship.
-[w: fala-1488] It's not a spy movie. It's a handful of settings that came turned on, and permissions you tapped yes to years ago. Today we'll turn off six of them. Four about tracking, two about listening.
-[sfx: shutter @0:50] [virada: foto delatora | a foto enviada pode levar o local exato] [w: fala-1489] And stay for number four. Every picture you send can carry a little note that says exactly where you were standing when you took it. Your front porch included.
-[w: fala-1845] After the six, three more parts. Who can see where you are right now. The bedtime charging mistake that ages your phone.
-[w: fala-1846] And a tour of your Photos app, room by room. About half an hour, chapters in the description. Let's open your phone's diary.
+[sfx: hit @0:00] [virada: promessa do título | rastreando e ouvindo: o que desligar] Your iPhone is tracking you, and some of your apps can listen. Here's exactly what to turn off.
+[sfx: whoosh @0:07] [virada: cold open 1 | a lista dos lugares] Your iPhone may be keeping a list of the places you go most. Your home. Your doctor. Your church.
+[sfx: whoosh @0:15] [virada: cold open 2 | falou e virou anúncio] You talked about something out loud, and the next day, there it was in an ad. I know that feeling.
+[sfx: whoosh @0:23] [virada: cold open 3 | foto entrega o endereço] One picture of your front porch can hand a stranger your address.
+[sfx: whoosh @0:28] [virada: cold open 4 | app de receita com localização sempre] And a recipe app that wants to know where you are, day and night.
+[sfx: riser @0:34] [virada: dinheiro | localização é vendida (casos da FTC)] Now here's the part that made me put my coffee down. Some of it gets sold. The Federal Trade Commission has gone after companies for selling location data that could show who visited a doctor's office, or a place of worship.
+[sfx: shutter @0:50] [virada: loop aberto | a número quatro está dentro das fotos] [pausa: 0.5] It's not a spy movie. It's a handful of settings that came turned on, and permissions you tapped yes to years ago. The sneakiest one is number four. It hides inside the pictures you send to other people.
+[sfx: swell @1:05] [virada: quem fala e o que você ganha | seis chaves, um passo por vez] I'm Walt. Today we turn off six of them, four about tracking and two about listening, one step at a time. Then, who can see where you are right now, the bedtime charging mistake that ages your phone, and a tour of your Photos app. About half an hour, chapters in the description.
+Ready? Let's go find that list.
 [a: root] [p: #1  Your phone's diary] Number one. Open Settings. That's the gray icon with the gear. Tap Privacy and Security, then Location Services.
 [a: go locservices] Scroll all the way down, and tap System Services.
 [a: go systemservices] Near the bottom, tap Significant Locations and Routes. Use your face or passcode.
-[sfx: ding @1:37] [virada: o diário | casa 200 vezes, igreja, mercado, médico] [a: go sigloc] This is the list. Home, two hundred times. Church. The grocery store. The doctor. Your phone learned your routine.
+[sfx: ding @1:46] [virada: o diário | casa 200 vezes, igreja, mercado, médico] [a: go sigloc] This is the list. Home, two hundred times. Church. The grocery store. The doctor. Your phone learned your routine.
 [a: hl Doctor's Office] Look at this one. The doctor's office. Every visit, with the time you arrived and the time you left. That's not something I'd want on a phone that might get lost at the pharmacy.
-[sfx: whoosh @1:58] [virada: os dois lados | a Apple não lê, mas quem tem sua senha lê] [a: hl Summary] To be fair, Apple says this list is encrypted, and Apple can't read it. But anyone who has your passcode can. And you never asked for a diary in the first place.
+[sfx: whoosh @2:07] [virada: os dois lados | a Apple não lê, mas quem tem sua senha lê] [a: hl Summary] To be fair, Apple says this list is encrypted, and Apple can't read it. But anyone who has your passcode can. And you never asked for a diary in the first place.
 [a: off Significant Locations & Routes] Turn it off. Then tap Clear History at the bottom, to erase what it already wrote down.
 [p: Settings › Privacy & Security › Location Services › System Services › Significant Locations & Routes] Settings. Privacy and Security. Location Services. System Services. Significant Locations and Routes. Pause here, and do it with me.
 [pausa: 5] Take your time. I'll wait.
 [w: fala-1490] There you go. The diary is closed, and the pages are gone.
+[sfx: tick @2:47] [virada: placar | quantas das seis estavam ligadas; compara no fim] Count with me. There are six switches today, and that was the first. Write down how many of yours were on, and we'll compare at the end of the six.
 [a: root] [a: go locservices] [a: go systemservices] While we're on that screen, two more switches near the bottom. iPhone Analytics, and Improve Maps.
-[sfx: tick @2:45] [virada: relatório com mapa | o relatório diário inclui onde o celular esteve] [a: off iPhone Analytics] iPhone Analytics sends Apple where your phone was, along with its daily report. Off.
+[sfx: tick @3:05] [virada: relatório com mapa | o relatório diário inclui onde o celular esteve] [a: off iPhone Analytics] iPhone Analytics sends Apple where your phone was, along with its daily report. Off.
 [a: hl Improve Maps] Improve Maps shares your trips to help Apple fix its maps. Nice of you, but not required. If it's on, turn it off. Your maps keep working exactly the same.
-[sfx: lock @3:02] [virada: o que NÃO desligar | SOS e Buscar iPhone ficam ligados] [a: hl Emergency Calls & SOS] And leave Emergency Calls and SOS, and Find My iPhone, turned on. Those help you on your worst day. Never turn those off.
+[sfx: lock @3:23] [virada: contraintuitivo: o que NÃO desligar | SOS e Buscar iPhone ficam ligados] [a: hl Emergency Calls & SOS] You'd think the safest thing is to turn off everything on this screen. It isn't. Leave Emergency Calls and SOS, and Find My iPhone, turned on. Those help you on your worst day.
 [a: root] [p: #2  Apps that always see you] Number two. Back to Location Services. This time, look at the list of apps.
 [a: go locservices] Each app says Never, Ask, While Using, or Always. Always means the app knows where you are, even when you're not using it.
 [a: go loc-weather] Tap any app that says Always. Unless it's something like Find My, pick While Using the App.
@@ -31,8 +34,8 @@ Here's a tip from my neighbor Frank. Once a month, while the coffee brews, open 
 [w: fala-1492] So where does that location go? Some apps sell it to companies called data brokers. They package it, and resell it.
 [w: fala-1493] The government has gone after some of these companies for selling where people went. Doctor's offices, churches, shelters.
 [w: fala-1494] You can't call every data broker in America. But you can stop the app from collecting it. That's what we just did.
-[w: fala-1495] [qr] All six of these, with a box to check for each, are in a workbook you print at home. Point your camera at this square.
-[w: fala-1496] Take your time with the camera. It's in the description too. Number three.
+[w: fala-1495] [qr] All six of today's switches are in there, with a box to check for each. Point your camera at this square.
+[w: fala-1496] It's in the description too. Number three.
 [a: root] [p: #3  Apps that scan around you] Number three. Settings, Privacy and Security, Bluetooth.
 [a: go bluetooth-priv] These apps can use Bluetooth. Your hearing aids and your car need it. But some apps use Bluetooth to notice which stores and beacons you walk past. That's tracking too.
 [a: off Coupon Hunter] A coupon app with Bluetooth? Off.
@@ -63,7 +66,7 @@ Next door, in Speech Recognition, use the same rule. If you don't talk to the ap
 [a: check Off] You can still use Siri. Just hold the side button.
 [a: hl Press Side Button for Siri] Make sure Press Side Button for Siri stays on. Siri listens only when you press. Not while you're telling your wife about the new truck you want.
 [p: Settings › Siri › Requests] Settings. Siri. Requests. Off. On older software, it's called Listen for, under Apple Intelligence and Siri.
-[w: fala-1500] That's all six. Your phone still knows what it needs. It just stopped knowing what it doesn't.
+[w: fala-1500] That's all six. So, how many did you have to turn off? If it was all six, don't feel bad. That's how these phones usually come. Yours still knows what it needs. It just stopped knowing what it doesn't.
 [w: fala-1501] And none of this was hard. No apps to buy, nothing to download. Just a few switches, in the right places.
 [w: fala-1502] Share this with one friend who has an iPhone. Sit with them, and do it together. That's how I learned half of what I know.
 [a: card summary] [p: Recap  Tracking & listening] Here's the whole list. Take a picture of your screen.
@@ -107,9 +110,9 @@ For example, a weather app needs your location to tell you if rain is coming. A 
 Ask yourself one question for each app. Does a card game really need every picture of my grandchildren? If not, tap the app, and choose Limited Access, or None.
 [a: go cameraperm] One more place to peek, while you're in there. Go back one screen, tap Camera, and look at that list too. If an app you never use can open your camera, switch it off.
 Your camera still takes pictures. Your photos stay right where they are. You're only closing a window that was left open.
-[w: fala-416] [a: card guide] Quick word. Every screen we've opened today is written down in The Phone Security Guide, a workbook you print.
-[w: fala-417] [quadro] It works for iPhone, and for Android too. Each step has a little box you tick with a pen.
-[w: fala-418] [quadro] You'll find the link pinned in the first comment, and again up top in the description. Now, question three.
+[w: fala-416] [a: card guide] Quick word. We've opened a lot of screens today, and nobody remembers them all. So I wrote them down, in The Phone Security Guide, a workbook you print at home.
+[w: fala-417] [quadro] Every switch from today is in there, with the full path, and a little box to tick. So in a few months, you take it out, grab a pen, and check that nothing came back on.
+[w: fala-418] [quadro] You'll find the link at the top of the description. Now, question three.
 [a: go settings] [p: Question 3  Which phones are signed in as you?] Back to Settings. This time, tap your own name, at the very top of the screen.
 [a: go appleacct@19] Scroll down, past all the buttons. At the bottom, you'll find a list of every device signed in with your Apple Account. The phone in your hand comes first.
 [p: Settings › (your name) › your devices] Settings. Your name. Then scroll down to the devices. Jot that one down if you like.
@@ -233,5 +236,5 @@ A charging port only needs to give you power. It never needs your photos or your
 [a: reveal 6] Room six. Recently Deleted. Thirty days to change your mind.
 [w: fala-1850] That's everything. Tracking, listening, who can see you, a healthier battery, and your photos, safe and easy to find.
 [w: fala-1851] Every step from today is in my printable workbook, with a box to tick. The link is at the top of the description.
-[w: fala-1852] Tell me below. Which app surprised you most? I read every comment.
-[w: fala-1853] [end] Talk soon. I'm Walt. Take good care of yourself.
+[w: fala-1852] Which of these surprised you the most? Let me know below. I read every comment.
+[w: fala-1853] [end] That's it for today. Your phone knows a little less about you now. I'm Walt. Be well.

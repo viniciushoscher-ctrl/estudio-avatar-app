@@ -9,7 +9,7 @@ Partes: 54, 24, 44, 38, 43. Montado por walt/longos/montar_longo.py (L07.json).
 06-video66-15-signs.jpg (pasta do projeto canal-walt/videos/thumbs-walt-22-12/; refeitas em 22/12, substituem as p01–p10)
 
 ## Descrição
-15 signs someone is tracking your iPhone and how to stop each one, then a full iPhone checkup: hearing help built into your iPhone, the Health app report card, 5 fixes for a slow or frozen iPhone, and maps that work with no signal. For iPhone users over 60.
+15 signs someone is tracking your iPhone and how to stop each one, then a full iPhone checkup: hearing help built into your iPhone, the Health app report card, 5 fixes for a slow or frozen iPhone, and maps that work with no signal. For iPhone users 65 and over.
 
 📘 The Phone Security Guide, my printable workbook (big letters, a box to check for every step):
 https://phonesecurityguide.gumroad.com/l/phone-security-guide

@@ -7,7 +7,7 @@ import numpy as np, librosa, torch
 from faster_whisper import WhisperModel
 from speechbrain.inference.speaker import EncoderClassifier
 W = Path(__file__).resolve().parent.parent; V = sys.argv[1]
-PJ = Path("/mnt/project-files/canal-walt"); LIN = PJ / f"narracao/v{V}/linhas"
+PJ = Path("/mnt/project-files/canal-walt"); LIN = Path(os.environ.get("LINHAS_DIR", PJ / f"narracao/v{V}/linhas"))
 L = [l for l in (W / f"video{V}/roteiro.txt").read_text().splitlines() if l.strip()]
 so = [int(x) for x in sys.argv[2:]] or range(1, len(L) + 1)
 wm = WhisperModel("small.en", device="cpu", compute_type="int8", cpu_threads=int(os.environ.get("NT", "2")))
@@ -17,7 +17,7 @@ def emb(y):
     return v / np.linalg.norm(v)
 ref = emb(librosa.load(os.environ.get("REF", "/mnt/project-files/canal-walt/producao/vozes/walt-aprovada-longa.wav"), sr=16000)[0])
 norm = lambda t: re.sub(r"[^a-z0-9 ]", "", t.lower().replace("-", " ")).split()
-saida = PJ / f"narracao/v{V}/confere.json"
+saida = Path(os.environ.get("CONFERE", PJ / f"narracao/v{V}/confere.json"))
 res = json.loads(saida.read_text()) if saida.exists() else {}
 for n in so:
     f = LIN / f"fala-{n:03d}.wav"
