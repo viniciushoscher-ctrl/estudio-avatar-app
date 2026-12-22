@@ -44,4 +44,4 @@ The conversation is a dramatization, put together from what the FBI and the FTC 
 • USA.gov, how to freeze your credit for free: https://www.usa.gov/credit-freeze
 • Apple, screen and filter messages from unknown senders: https://support.apple.com/en-us/125068
 
-Archive footage: public domain and free licenses (list the files used here). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+Archive footage: public domain films from the Prelinger Archives at archive.org, including A Place to Live, A Date with Your Family, A Day of Thanksgiving, Dinner Party, Life Insurance Occupations, Office Etiquette, Banks and Credit, Your Permit to Drive, Story Without End and The Town and the Telephone. Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.

@@ -16,6 +16,7 @@ Passos (cada um pula o que já existe, para retomar se a máquina parar):
   python montar_b.py 74 video     -> segmentos 4K e o MP4 final
 """
 import json, os, re, subprocess, sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import numpy as np, soundfile as sf
 
@@ -216,6 +217,10 @@ def video():
     vazio = next((LAT[k].stem for k in LAT if json.loads((TMP / "lat/p.json").read_text())["pag"][int(LAT[k].stem)][1] == ""), None)
     LARG = 1320   # com letreiro ao lado só o miolo do painel (o celular, mesmo com o zoom do foco) cobre o fundo: a letra pode ser bem maior
     usados = {}
+    fila = []   # segmentos em paralelo; grava com outro nome e só renomeia no fim, para um corte no meio não deixar pedaço quebrado
+    def faz(*a): fila.append(a)
+    def roda(a):
+        t = a[-1][:-4] + ".tmp.mp4"; ff(*a[:-1], t); os.replace(t, a[-1])
     for i, p in enumerate(tl):
         s = seg_dir / f"{i:04d}.mp4"; lista.append(s); d = p["dur"] if p["tipo"] == "walt" else p["dur"]
         # quadros contados pelo relógio da trilha: sem isso cada pedaço arredonda para cima e a imagem atrasa da voz
@@ -225,10 +230,10 @@ def video():
         titulo = None
         if p["tipo"] == "walt":
             if p["clipe"] in PLANO.get("qr_em", []):
-                ff("-loop", "1", "-t", f"{d:.3f}", "-i", str(PJ / "qr-card-4k.png"), "-vf", "setsar=1", *ENC, *NQ, str(s)); continue
+                faz("-loop", "1", "-t", f"{d:.3f}", "-i", str(PJ / "qr-card-4k.png"), "-vf", "setsar=1", *ENC, *NQ, str(s)); continue
             zoom ^= 1
             vf = FULL if not zoom else "scale=4300:-2:flags=lanczos,crop=3840:2160:(iw-3840)/2:(ih-2160)/3,setsar=1"
-            ff("-ss", f"{p['de']:.3f}", "-i", str(clipe(p["clipe"])), "-vf", vf + f",fps={FPS},tpad=stop_mode=clone:stop_duration=2", *ENC, *NQ, str(s)); continue
+            faz("-ss", f"{p['de']:.3f}", "-i", str(clipe(p["clipe"])), "-vf", vf + f",fps={FPS},tpad=stop_mode=clone:stop_duration=2", *ENC, *NQ, str(s)); continue
         n = p["linha"]; l = L[n - 1]; tipo = visual_de(n, pl)
         m = re.search(r"\[p:\s*(PART[^\]]*)\]", l)
         if m: titulo = re.sub(r"\s{2,}", " · ", m.group(1).strip())
@@ -244,7 +249,7 @@ def video():
                 fc += (f"[{j + 1}]setpts=PTS-STARTPTS,{c},fps={FPS},setsar=1,scale=2520:1890:flags=lanczos,zoompan=z='1+0.05*on/{k}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=2520x1890:fps={FPS},"
                        f"format=yuv420p,tpad=stop_mode=clone:stop_duration=30,trim=end_frame={k},setpts=PTS-STARTPTS[f{j}];")
             fc += "".join(f"[f{j}]" for j in range(len(q))) + f"concat=n={len(q)}:v=1,noise=alls=5:allf=t,vignette=PI/5,pad=2580:1950:30:30:0xf3ead8[f];[b][f]overlay=(W-w)/2:(H-h)/2,setsar=1"
-            ff("-framerate", str(FPS), "-i", str(LAT[n]), *ins, "-filter_complex", fc, *ENC, *NQ, str(s)); continue
+            faz("-framerate", str(FPS), "-i", str(LAT[n]), *ins, "-filter_complex", fc, *ENC, *NQ, str(s)); continue
         if tipo in ("broll", "extra"):
             cand = (broll.get(n, {}).get("clipes", []) if tipo == "broll" else []) + [dict(arquivo=a) for a in extra.get(n, [])]
             cand = [c for c in cand if c.get("arquivo") and (R / c["arquivo"]).exists()]
@@ -259,15 +264,18 @@ def video():
                 vf += (f",drawbox=x=0:y=1720:w=iw:h=280:color=black@0.6:t=fill:enable='lt(t,4)',"
                        f"drawtext=fontfile=/root/.fonts/ArchivoBlack-Regular.ttf:textfile={tf}:"
                        f"fontcolor=white:fontsize=110:x=160:y=1800:enable='lt(t,4)'")
-            ff(*ins, "-t", f"{d:.3f}", "-vf", vf, *ENC, *NQ, str(s))
+            faz(*ins, "-t", f"{d:.3f}", "-vf", vf, *ENC, *NQ, str(s))
         else:   # painel 1920x2160 no meio, fundo da cor do vídeo
             k = next(j for j, (a, b) in enumerate(trechos) if a - 0.01 <= p["ini"] <= b)
             off = p["ini"] - (trechos[k][0] - 0.2)
             base = ["-framerate", str(FPS), "-i", str(LAT[n])] if LAT else ["-f", "lavfi", "-i", f"color=c={fundo}:s=3840x2160:r={FPS}"]
             T = f"(t+{p['ini']:.3f})"   # deriva leve do celular (nunca parado), contínua entre os pedaços
             mov = "(W-w)/2:0" if PLANO.get("fundo_tom") else f"x='(W-w)/2+14*sin({T}*0.449+1.3)':y='10*sin({T}*0.661)'" if LAT else "(W-w)/2:0"
-            ff(*base, "-ss", f"{off:.3f}", "-i", str(TMP / f"painel-{k:02d}.mp4"),
+            faz(*base, "-ss", f"{off:.3f}", "-i", str(TMP / f"painel-{k:02d}.mp4"),
                "-filter_complex", ("[0]format=yuv420p,loop=-1:1:0[b];" + f"[1]setpts=PTS-STARTPTS,crop={LARG if LAT[n].stem != vazio else 1920}:2160[c];[b][c]" if LAT else "[1]setpts=PTS-STARTPTS[c];[0][c]") + f"overlay={mov}:eof_action=repeat", *ENC, *NQ, str(s))
+    with ThreadPoolExecutor(int(os.environ.get("JUNTOS", "3"))) as ex:
+        for k, _ in enumerate(ex.map(roda, fila), 1):
+            if k % 20 == 0: print(f"{k}/{len(fila)} segmentos", flush=True)
     (TMP / "lista.txt").write_text("".join(f"file '{x}'\n" for x in lista))
     final = OUT / f"walt-v{V}-4k.mp4"
     ff("-f", "concat", "-safe", "0", "-i", str(TMP / "lista.txt"), "-i", str(OUT / f"trilha-v{V}.wav"),
