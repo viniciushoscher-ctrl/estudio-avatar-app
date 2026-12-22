@@ -19,7 +19,7 @@ def fecha():
     esc = {n: min(t.values(), key=nota) for n, t in res.items() if t}
     (BASE / "tons.json").write_text(json.dumps({n: m["tom"] for n, m in esc.items()}))
     print("refazer:", *sorted(int(n) for n, m in esc.items() if not ok(m)))
-def vozmin(m): return 0.72 if m["palavras"] >= 12 else 0.68      # frase curta mede menos
+def vozmin(m): return 0.72 if m["palavras"] >= 12 else 0.68 if m["palavras"] >= 8 else 0.58      # frase curta mede menos (menos de 2 s de voz)
 def ok(m): return m["texto"] >= 0.9 and m["voz"] >= vozmin(m) and abs(m["tom"]) <= 3 and m["buraco"] <= 1.0
 def nota(m): return 20 * (1 - m["texto"]) + 30 * max(0, 0.80 - m["voz"]) + 0.6 * max(0, abs(m["tom"]) - 1) + 4 * max(0, m["buraco"] - 0.7)
 if PARTES > 1 and PARTE is None:     # reparte as linhas, junta os resultados
@@ -41,7 +41,16 @@ def emb(y):
     return v / np.linalg.norm(v)
 R = emb(librosa.load(os.environ.get("REF", "/mnt/project-files/canal-walt/producao/vozes/walt-aprovada-longa.wav"), sr=16000)[0])
 ALVO = 145.4 * 2 ** (-0.7 / 12)      # tom mediano aprovado, já com o -0,7
-norm = lambda t: re.sub(r"[^a-z0-9 ]", "", t.lower().replace("-", " ")).split()
+UN = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+DZ = "twenty thirty forty fifty sixty seventy eighty ninety".split()
+NUM = {w: str(i) for i, w in enumerate(UN)} | {w: str(20 + 10 * i) for i, w in enumerate(DZ)}   # o whisper escreve "Part 2", o roteiro "Part two"
+def norm(t):
+    o = []
+    for w in re.sub(r"[^a-z0-9 ]", "", t.lower().replace("-", " ")).split():
+        w = NUM.get(w, w)
+        if w != "number" and o and w in "123456789" and re.fullmatch(r"[2-9]0", o[-1]): o[-1] = str(int(o[-1]) + int(w))
+        elif w != "number": o.append(w)
+    return o
 AF = f"rubberband=pitch={2 ** (-0.7 / 12)}:tempo=0.88:formant=preserved:pitchq=quality:window=standard"
 def mede(f, n):
     raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(f), "-af", AF, "-ar", "16000", "-ac", "1", "-f", "f32le", "-"], capture_output=True, check=True).stdout

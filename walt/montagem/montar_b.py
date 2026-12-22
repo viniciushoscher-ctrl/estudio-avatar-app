@@ -233,10 +233,18 @@ def video():
         m = re.search(r"\[p:\s*(PART[^\]]*)\]", l)
         if m: titulo = re.sub(r"\s{2,}", " · ", m.group(1).strip())
         if tipo == "filme":   # filme antigo de domínio público numa moldura, com zoom lento, sobre o fundo do vídeo
-            arq, de = PLANO["filmes"][str(n)]; c = PLANO.get("filmes_corte", {}).get(arq, "crop=iw*0.92:ih*0.90")
-            ff("-framerate", str(FPS), "-i", str(LAT[n]), "-ss", str(de), "-t", f"{d + 1:.3f}", "-i", str(PJ / f"producao/cenas-arquivo/{arq}.mp4"),
-               "-filter_complex", f"[0]format=yuv420p,loop=-1:1:0[b];[1]setpts=PTS-STARTPTS,{c},fps={FPS},setsar=1,scale=2520:1890:flags=lanczos,zoompan=z='1+0.05*on/{nq}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=2520x1890:fps={FPS},"
-               f"noise=alls=5:allf=t,vignette=PI/5,pad=2580:1950:30:30:0xf3ead8,tpad=stop_mode=clone:stop_duration=2[f];[b][f]overlay=(W-w)/2:(H-h)/2,setsar=1", *ENC, *NQ, str(s)); continue
+            # filmes[linha] = [arquivo, início] ou uma lista de tomadas [[arquivo, início, segundos], ...] (a última estica até o fim da fala)
+            x = PLANO["filmes"][str(n)]; tom = [[*x, 0]] if isinstance(x[0], str) else x
+            q = [max(1, round(k[2] * FPS)) for k in tom[:-1]]
+            while sum(q) >= nq - FPS and q: q.pop()          # fala curta: corta as tomadas que não cabem
+            q.append(nq - sum(q)); ins, fc = [], "[0]format=yuv420p,loop=-1:1:0[b];"
+            for j, k in enumerate(q):
+                arq, de = tom[j][:2]; c = PLANO.get("filmes_corte", {}).get(arq, "crop=iw*0.92:ih*0.90")
+                ins += ["-ss", str(de), "-t", f"{k / FPS + 1:.3f}", "-i", str(PJ / f"producao/cenas-arquivo/{arq}.mp4")]
+                fc += (f"[{j + 1}]setpts=PTS-STARTPTS,{c},fps={FPS},setsar=1,scale=2520:1890:flags=lanczos,zoompan=z='1+0.05*on/{k}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=2520x1890:fps={FPS},"
+                       f"format=yuv420p,tpad=stop_mode=clone:stop_duration=30,trim=end_frame={k},setpts=PTS-STARTPTS[f{j}];")
+            fc += "".join(f"[f{j}]" for j in range(len(q))) + f"concat=n={len(q)}:v=1,noise=alls=5:allf=t,vignette=PI/5,pad=2580:1950:30:30:0xf3ead8[f];[b][f]overlay=(W-w)/2:(H-h)/2,setsar=1"
+            ff("-framerate", str(FPS), "-i", str(LAT[n]), *ins, "-filter_complex", fc, *ENC, *NQ, str(s)); continue
         if tipo in ("broll", "extra"):
             cand = (broll.get(n, {}).get("clipes", []) if tipo == "broll" else []) + [dict(arquivo=a) for a in extra.get(n, [])]
             cand = [c for c in cand if c.get("arquivo") and (R / c["arquivo"]).exists()]

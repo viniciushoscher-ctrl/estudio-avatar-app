@@ -1,4 +1,4 @@
-# Vídeo 64 (longo, 40:10) — YouTube
+# Vídeo 64 (longo, 40:48) — YouTube
 
 Partes: 31, 29, 28, 30. Montado por walt/longos/montar_longo.py (L05.json).
 
@@ -16,28 +16,31 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ⏱️ Chapters
 0:00 Before your old iPhone leaves the house
-1:06 PART 1: Reset your old iPhone the safe way
-3:12 #2 Your watch and your plan
-8:02 #5 Your list of trusted devices
-9:27 Recap The gift box rule
-10:11 PART 2: The backup test: will your photos survive?
-10:41 The test Find your backup date
-12:18 Fix 1 Back Up This iPhone - ON
-12:49 Fix 2 Back Up Now
-13:02 Fix 3 Not enough iCloud storage
-14:18 Check 2 Are your photos syncing?
-16:07 Check 3 Are your contacts saved?
-17:31 Extra A copy on your computer
-18:48 Extra Peek at icloud.com
-20:01 PART 3: Before the grandkids grab your iPhone
-20:35 Minute 1 Lock your private apps
-22:15 Minute 2 Lock the photo albums
-24:10 Minutes 3 and 4 Guided Access
-26:50 Bonus Lock a private note
-27:55 Minute 5 A game time limit
-30:07 PART 4: Who will open your photos when you're gone
-33:19 Send an iMessage or Print a Copy
-37:19 For your family Request Access
+0:48 The gift box rule: five things stay home
+1:06 #1 Your photos and contacts: a fresh backup
+3:32 #2 Your watch and your plan
+4:14 #3 Sign out of your Apple Account
+6:10 #4 Erase All Content and Settings
+8:17 #5 Your list of trusted devices
+9:42 Recap: the gift box rule
+10:27 PART 2: The backup test: would your photos survive?
+10:57 Find your backup date
+12:30 Fix 1: Turn on Back Up This iPhone
+13:01 Fix 2: Back Up Now
+13:13 Fix 3: Not enough iCloud storage
+14:31 Check 2: Are your photos syncing?
+16:23 Check 3: Are your contacts saved?
+17:49 A copy on your computer
+19:12 Peek at icloud.com
+20:24 PART 3: Before the grandkids grab your iPhone
+21:00 Minute 1: Lock your private apps
+22:43 Minute 2: Lock the photo albums
+24:43 Minutes 3 and 4: Guided Access
+27:23 Bonus: Lock a private note
+28:28 Minute 5: A game time limit
+30:45 PART 4: Who will open your photos when you're gone
+34:04 Send an iMessage or Print a Copy
+37:59 For your family: Request Access
 
 📚 Sources
 - Sell, give away, or trade in your iPhone (iPhone User Guide): https://support.apple.com/guide/iphone/sell-give-away-or-trade-in-your-iphone-iph415eb3fe5/ios
