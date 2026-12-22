@@ -1,0 +1,19 @@
+{
+ "_doc": "Plano do 69: clipes genéricos do Walt (vídeos 4-8). antes = toca antes da linha; no_lugar = substitui a narração da linha. Cenas em cenas.json (Coverr).",
+ "antes": {
+  "9": ["v08/fala-095"],
+  "17": ["v08/fala-097"],
+  "47": ["v05/fala-034"],
+  "56": ["v05/fala-043", "v05/fala-044"],
+  "81": ["v07/fala-080", "v07/fala-081"]
+ },
+ "no_lugar": {
+  "94": ["v07/fala-082"],
+  "95": ["v07/fala-083"],
+  "163": ["v05/fala-045"],
+  "164": ["v05/fala-046"]
+ },
+ "qr_em": ["v08/fala-097"],
+ "fundo_painel": "#0d1a2a",
+ "cenas_extra": {}
+}
