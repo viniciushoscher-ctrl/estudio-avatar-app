@@ -3,6 +3,7 @@
 Mede cada tentativa DEPOIS do tom -0,7 e do ritmo 0,88 (é assim que vai ao ar; medir a crua dá ~0,2 a menos no ECAPA):
 transcrição (faster-whisper) contra o roteiro, semelhança com a voz aprovada (ECAPA) e tom mediano contra o alvo.
   BASE=.../producao/video64 python escolher_takes.py 64     guarda BASE/takes/, deixa a melhor em BASE/linhas/, imprime "refazer:"
+  PARTES=4 mede em 4 processos (só quando a narração NÃO está rodando: a memória não dá para os dois).
 Depois: SEMENTE=2 python narrar_cpu.py 64 <linhas> e rode este de novo. Resultado em BASE/confere.json."""
 import difflib, hashlib, json, os, re, shutil, subprocess, sys
 from pathlib import Path
@@ -12,6 +13,26 @@ from speechbrain.inference.speaker import EncoderClassifier
 W = Path(__file__).resolve().parent.parent; V = sys.argv[1]; BASE = Path(os.environ["BASE"])
 LIN, TK = BASE / "linhas", BASE / "takes"; TK.mkdir(exist_ok=True)
 L = [l for l in (W / f"video{V}/roteiro.txt").read_text(encoding="utf-8").splitlines() if l.strip()]
+PARTES, PARTE = int(os.environ.get("PARTES", "1")), os.environ.get("PARTE")
+arq = BASE / "confere.json"; res = json.loads(arq.read_text()) if arq.exists() else {}
+def fecha():
+    esc = {n: min(t.values(), key=nota) for n, t in res.items() if t}
+    (BASE / "tons.json").write_text(json.dumps({n: m["tom"] for n, m in esc.items()}))
+    print("refazer:", *sorted(int(n) for n, m in esc.items() if not ok(m)))
+def vozmin(m): return 0.72 if m["palavras"] >= 12 else 0.68      # frase curta mede menos
+def ok(m): return m["texto"] >= 0.9 and m["voz"] >= vozmin(m) and abs(m["tom"]) <= 3 and m["buraco"] <= 1.0
+def nota(m): return 20 * (1 - m["texto"]) + 30 * max(0, 0.80 - m["voz"]) + 0.6 * max(0, abs(m["tom"]) - 1) + 4 * max(0, m["buraco"] - 0.7)
+if PARTES > 1 and PARTE is None:     # reparte as linhas, junta os resultados
+    fs = [subprocess.Popen([sys.executable, *sys.argv], env={**os.environ, "PARTE": str(i), "NT": "1", "OMP_NUM_THREADS": "1"}) for i in range(PARTES)]
+    erro = any([f.wait() for f in fs])
+    for i in range(PARTES):
+        a = BASE / f"confere-p{i}.json"
+        if a.exists(): res.update({n: t for n, t in json.loads(a.read_text()).items() if int(n) % PARTES == i})
+    arq.write_text(json.dumps(res, ensure_ascii=False, indent=1)); fecha(); sys.exit(1 if erro else 0)
+if PARTE is not None:
+    arq = BASE / f"confere-p{PARTE}.json"
+    if arq.exists(): res.update(json.loads(arq.read_text()))
+    res = {n: t for n, t in res.items() if int(n) % PARTES == int(PARTE)}
 NT = int(os.environ.get("NT", "2")); torch.set_num_threads(NT)
 wm = WhisperModel("small.en", device="cpu", compute_type="int8", cpu_threads=NT)
 ec = EncoderClassifier.from_hparams(source="speechbrain/spkrec-ecapa-voxceleb", savedir="/tmp/ecapa", run_opts={"device": "cpu"})
@@ -22,7 +43,6 @@ R = emb(librosa.load(os.environ.get("REF", "/mnt/project-files/canal-walt/produc
 ALVO = 145.4 * 2 ** (-0.7 / 12)      # tom mediano aprovado, já com o -0,7
 norm = lambda t: re.sub(r"[^a-z0-9 ]", "", t.lower().replace("-", " ")).split()
 AF = f"rubberband=pitch={2 ** (-0.7 / 12)}:tempo=0.88:formant=preserved:pitchq=quality:window=standard"
-arq = BASE / "confere.json"; res = json.loads(arq.read_text()) if arq.exists() else {}
 def mede(f, n):
     raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(f), "-af", AF, "-ar", "16000", "-ac", "1", "-f", "f32le", "-"], capture_output=True, check=True).stdout
     y = np.frombuffer(raw, np.float32).copy(); txt = re.sub(r"\[[^\]]*\]", "", L[n - 1]).strip()
@@ -31,18 +51,14 @@ def mede(f, n):
     voz = e > np.percentile(e, 40); hz = float(np.median(f0[voz])); on = np.where(e > 0.1 * e.max())[0]
     return dict(texto=round(difflib.SequenceMatcher(None, norm(txt), norm(ouv)).ratio(), 3), voz=round(float(emb(y) @ R), 3),
                 tom=round(12 * np.log2(hz / ALVO), 1), buraco=round(float(np.diff(on).max() * 0.02) if len(on) > 1 else 0, 2), palavras=len(norm(txt)), ouvido=ouv)
-def vozmin(m): return 0.72 if m["palavras"] >= 12 else 0.68      # frase curta mede menos
-def ok(m): return m["texto"] >= 0.9 and m["voz"] >= vozmin(m) and abs(m["tom"]) <= 3 and m["buraco"] <= 1.0
-def nota(m): return 20 * (1 - m["texto"]) + 30 * max(0, 0.80 - m["voz"]) + 0.6 * max(0, abs(m["tom"]) - 1) + 4 * max(0, m["buraco"] - 0.7)
 for f in sorted(LIN.glob("fala-*.wav")):
-    n = int(f.stem[5:]); feitos = res.setdefault(str(n), {}); tam = hashlib.md5(f.read_bytes()).hexdigest()
+    n = int(f.stem[5:])
+    if PARTE is not None and n % PARTES != int(PARTE): continue
+    feitos = res.setdefault(str(n), {}); tam = hashlib.md5(f.read_bytes()).hexdigest()
     if any(m.get("id") == tam for m in feitos.values()): continue
     k = f"t{len(feitos) + 1}"; shutil.copy2(f, TK / f"fala-{n:03d}-{k}.wav"); feitos[k] = dict(mede(f, n), id=tam)
     melhor = min(feitos, key=lambda x: nota(feitos[x]))
     if melhor != k: shutil.copy2(TK / f"fala-{n:03d}-{melhor}.wav", f)
     arq.write_text(json.dumps(res, ensure_ascii=False, indent=1)); m = feitos[k]
     print(n, k, "ok" if ok(m) else "RUIM", m["texto"], m["voz"], m["tom"], m["buraco"], flush=True)
-esc = {n: min(t.values(), key=nota) for n, t in res.items()}
-(BASE / "tons.json").write_text(json.dumps({n: m["tom"] for n, m in esc.items()}))
-ruins = sorted(int(n) for n, t in res.items() if not ok(min(t.values(), key=nota)))
-print("refazer:", *ruins)
+if PARTE is None: fecha()

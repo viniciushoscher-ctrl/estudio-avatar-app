@@ -9,7 +9,7 @@ iPhone 17 - First 13 Things To Do! (Seniors Edition)
 05-video65-iphone17.jpg (pasta do projeto canal-walt/videos/thumbs-walt-22-12/; refeitas em 22/12, substituem as p01–p10)
 
 ## Descrição
-The first 13 things to do on a new iPhone 17, then four parts to keep it safe for years: leaked passwords, the setting thieves use to hide a stolen iPhone, a 10-minute Sunday routine, and paying with your iPhone at the store. For iPhone users over 60.
+The first 13 things to do on a new iPhone 17, then four parts to keep it safe for years: leaked passwords, the setting thieves use to hide a stolen iPhone, a 10-minute Sunday routine, and paying with your iPhone at the store. For iPhone users 65 and over.
 
 📘 The Phone Security Guide, my printable workbook (45 methods for your phone, big letters, boxes to tick):
 https://phonesecurityguide.gumroad.com/l/phone-security-guide
