@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, uma sobrancelha levantada, apontando; à esquerda, iPhone com um vídeo de um "médico" sorridente e o rosto rachado como máscara. Texto: "REAL?".
 
-**Duração estimada:** 31:16 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 30:11 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -19,12 +19,12 @@ The six videos, the doctor, the product and the people in the stories are made-u
 ## Chapters
 
 0:00 The first trick
-2:51 Trick 1: The kind doctor
-7:24 Trick 2: The generous star
-10:37 Trick 3: The bear on the trampoline
-14:05 Trick 4: The breaking news
-17:36 Trick 5: The face on the call
-20:34 Trick 6: The whale
+2:24 Trick 1: The kind doctor
+6:08 Trick 2: The generous star
+8:47 Trick 3: The bear on the trampoline
+11:37 Trick 4: The breaking news
+14:29 Trick 5: The face on the call
+16:55 Trick 6: The whale
 
 ## 📚 Sources
 

@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, segurando um caderninho, cara de "opa"; à esquerda, iPhone grande com o aviso "This password has appeared in a data leak" circulado em vermelho com seta. Texto: "LEAKED!".
 
-**Duração estimada:** 30:37 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 30:42 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -19,16 +19,17 @@ No password shown in this video is real. Please don't use them.
 ## Chapters
 
 0:00 Where your old password has been
-1:04 The trip: Where Fluffy went
-5:04 Lesson 1: Has yours leaked?
-7:42 Lesson 2: The three big ones
-9:35 Lesson 3: Four words that don't belong together
-13:08 Lesson 4: Let the phone remember
-17:47 Lesson 5: The second lock
-21:39 Lesson 6: The notebook
+0:57 The trip: Where Fluffy went
+4:15 Lesson 1: Has yours leaked?
+6:26 Lesson 2: The three big ones
+7:59 Lesson 3: Four words that don't belong together
+10:56 Lesson 4: Let the phone remember
+14:45 Lesson 5: The second lock
+17:56 Lesson 6: The notebook
 
 ## 📚 Sources
 
+• FTC, credit freezes and fraud alerts: https://consumer.ftc.gov/articles/what-know-about-credit-freezes-and-fraud-alerts
 • NIST, digital identity guidelines on passwords (SP 800-63B-4): https://pages.nist.gov/800-63-4/sp800-63b.html
 • FTC, how to recover your hacked email or social media account: https://consumer.ftc.gov/articles/how-recover-your-hacked-email-or-social-media-account
 • Apple, change weak or compromised passwords: https://support.apple.com/guide/iphone/change-weak-or-compromised-passwords-iphd5d8daf4f/ios

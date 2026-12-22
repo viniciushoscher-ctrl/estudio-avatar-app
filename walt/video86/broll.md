@@ -4,6 +4,6 @@ Só fontes livres: filme antigo em domínio público (archive.org) ou licença l
 
 | Linha | Começa em | Dura | Cena | Busca |
 |---|---|---|---|---|
-| 6 | 0:50 | 10 s | doctor's waiting room or doctor's office, vintage film | office, senior |
-| 50 | 14:17 | 18 s | letters or paper burning in a fireplace, vintage film | home, hands |
-| 114 | 32:03 | 19 s | person watering a garden, vintage film | home, senior |
+| 6 | 0:44 | 9 s | doctor's waiting room or doctor's office, vintage film | office, senior |
+| 50 | 11:46 | 15 s | letters or paper burning in a fireplace, vintage film | home, hands |
+| 128 | 29:39 | 15 s | person watering a garden, vintage film | home, senior |

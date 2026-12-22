@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, olhos arregalados, apontando para um relógio de cozinha vermelho; à esquerda, iPhone na mão de alguém de luva, tela "Enter Passcode". Texto: "60 SECONDS!".
 
-**Duração estimada:** 31:06 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 30:45 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -19,20 +19,21 @@ Dorothy, her sister and the thief are a dramatization, written to show the steps
 ## Chapters
 
 0:00 Sixty seconds ago
-1:03 10:14: The coffee counter
-3:15 10:16: Borrow any phone
-6:11 10:17: What he does first
-8:57 10:19: The page that saves you
-12:13 10:35: Cut the line
-13:38 10:40: Did he see you type?
-16:25 11:05: The bank
-18:17 12:10: Lunch
-18:33 12:45: The report
-20:40 3:00: What it's worth to him
-22:09 9:02 the next day: He writes to you
+0:56 10:14: The coffee counter
+2:45 10:16: Borrow any phone
+5:10 10:17: What he does first
+7:29 10:19: The page that saves you
+10:09 10:35: Cut the line
+11:19 10:40: Did he see you type?
+13:35 11:05: The bank
+15:07 12:10: Lunch
+15:20 12:45: The report
+17:04 3:00: What it's worth to him
+18:17 9:02 the next day: He writes to you
 
 ## 📚 Sources
 
+• Google, find, secure or erase a lost Android device: https://support.google.com/android/answer/6160491
 • Apple, if your iPhone or iPad was stolen: https://support.apple.com/en-us/101593
 • Apple, about Stolen Device Protection for iPhone: https://support.apple.com/en-us/120340
 • Apple, Activation Lock for iPhone and iPad: https://support.apple.com/en-us/108794

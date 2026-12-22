@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, mão espalmada de "pare"; à esquerda, iPhone com um aviso vermelho enorme "13 VIRUSES FOUND" e o dedo quase tocando. Texto: "DON'T TOUCH!".
 
-**Duração estimada:** 31:28 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 30:14 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -19,13 +19,13 @@ The messages, names, prices and stories in this video are made-up examples, writ
 ## Chapters
 
 0:00 The jury is you
-1:37 Case 1: The red page
-5:21 Case 2: The calendar
-8:33 Case 3: The renewal
-11:20 Case 4: The friendly caller
-15:08 Case 5: The cleaner app
-17:41 Case 6: The refund
-21:54 Case 7: The quiet one
+1:24 Case 1: The red page
+4:29 Case 2: The calendar
+7:09 Case 3: The renewal
+9:26 Case 4: The friendly caller
+12:33 Case 5: The cleaner app
+14:38 Case 6: The refund
+18:04 Case 7: The quiet one
 
 ## 📚 Sources
 

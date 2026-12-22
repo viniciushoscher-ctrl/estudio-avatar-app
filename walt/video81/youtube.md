@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, sorrindo surpreso, dedo indicador esticado; à esquerda, iPhone grande com o ícone da Câmera pressionado e o menu escondido aberto, circulado em vermelho com seta. Texto: "PRESS & HOLD!".
 
-**Duração estimada:** 30:23 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 30:25 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -19,14 +19,14 @@ The exact words in each menu can change with your iPhone model, your apps and yo
 ## Chapters
 
 0:00 The second menu under every app
-0:53 Room 1: Your apps
-8:23 Room 2: Links
-11:10 Room 3: Messages
-13:52 Room 4: The keyboard
-16:25 Room 5: Pictures
-17:51 Room 6: Safari and Mail
-19:37 Room 7: Control Center and the Lock Screen
-24:21 Practice: Tap, or hold?
+0:49 Room 1: Your apps
+7:00 Room 2: Links
+9:20 Room 3: Messages
+11:32 Room 4: The keyboard
+13:39 Room 5: Pictures
+14:49 Room 6: Safari and Mail
+16:16 Room 7: Control Center and the Lock Screen
+20:14 Practice: Tap, or hold?
 
 ## 📚 Sources
 

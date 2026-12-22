@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, dedo nos lábios pedindo silêncio; à esquerda, iPhone bloqueado na mesa de um restaurante com avisos à vista (banco, farmácia, código). Texto: "IT'S TALKING!".
 
-**Duração estimada:** 31:51 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 30:27 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -19,19 +19,20 @@ The ten strangers, the messages and the names on the phone screens are made up f
 ## Chapters
 
 0:00 Ten strangers, one phone
-2:36 Stranger 1: The waiter
-4:50 Stranger 2: Seat 14B
-6:45 Stranger 3: The line at the pharmacy
-8:33 Stranger 4: The waiting room
-11:45 Stranger 5: The one who reads codes
-13:53 Stranger 6: The one who swipes
-16:10 Stranger 7: The one who talks to it
-17:57 Stranger 8: The repairman
-20:05 Stranger 9: The one with all night
-22:45 Stranger 10: The paramedic
+2:11 Stranger 1: The waiter
+4:01 Stranger 2: Seat 14B
+5:37 Stranger 3: The line at the pharmacy
+7:05 Stranger 4: The waiting room
+9:44 Stranger 5: The one who reads codes
+11:29 Stranger 6: The one who swipes
+13:21 Stranger 7: The one who talks to it
+14:49 Stranger 8: The repairman
+16:34 Stranger 9: The one with all night
+18:45 Stranger 10: The paramedic
 
 ## 📚 Sources
 
+• Apple, use StandBy on iPhone: https://support.apple.com/guide/iphone/use-standby-iph878d77632/ios
 • Apple, control access to information on the iPhone Lock Screen: https://support.apple.com/guide/iphone/control-access-information-lock-screen-iph9a2a69136/ios
 • Apple, change notification settings on iPhone: https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/ios
 • Apple, set a passcode on iPhone (Erase Data): https://support.apple.com/guide/iphone/set-a-passcode-iph14a867ae/ios

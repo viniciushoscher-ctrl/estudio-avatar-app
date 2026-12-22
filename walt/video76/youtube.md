@@ -42,7 +42,7 @@ Settings names were checked for iOS 27. If your iPhone has an older version, a f
 
 ## 📚 Sources
 
-• Apple, hide photos on iPhone: https://support.apple.com/en-us/108385
+• Apple, hide photos on iPhone: https://support.apple.com/guide/personal-safety/ipsb4de8251c/web
 • Apple, manage location metadata in Photos: https://support.apple.com/guide/personal-safety/manage-location-metadata-in-photos-ips0d7a5df82/web
 • Apple, set up your shot (timer, grid, level, focus): https://support.apple.com/guide/iphone/set-up-your-shot-iph3dc593597/ios
 • Apple, see photo and video information: https://support.apple.com/guide/iphone/see-photo-and-video-information-iph0edb9c18f/ios

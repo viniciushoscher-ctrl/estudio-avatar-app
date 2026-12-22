@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, mãos na cabeça; à esquerda, iPhone grande com a barra de armazenamento toda vermelha "iPhone Storage Full" circulada com seta. Texto: "STILL FULL?!".
 
-**Duração estimada:** 30:17 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 30:21 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -19,15 +19,16 @@ The numbers on Walt's scale are an example. Yours will be different.
 ## Chapters
 
 0:00 Why deleting didn't help
-3:28 Box 1: The trash you never emptied
-9:12 Box 2: The same picture twice
-10:33 Box 3: Videos of the floor
-13:27 Box 4: The one where you delete nothing
-16:01 Box 5: Apps you never open
-18:35 Box 6: Your messages are heavy
+2:56 Box 1: The trash you never emptied
+7:42 Box 2: The same picture twice
+8:49 Box 3: Videos of the floor
+11:12 Box 4: The one where you delete nothing
+13:19 Box 5: Apps you never open
+15:26 Box 6: Your messages are heavy
 
 ## 📚 Sources
 
+• Apple, connect external storage devices to iPhone: https://support.apple.com/guide/iphone/external-storage-devices-iph95baac91f/ios
 • Apple, check the storage on your iPhone: https://support.apple.com/en-us/108429
 • Apple, manage storage on iPhone: https://support.apple.com/guide/iphone/manage-storage-on-iphone-iph47c931112/ios
 • Apple, set up and use iCloud Photos (Optimize iPhone Storage): https://support.apple.com/en-us/108782
