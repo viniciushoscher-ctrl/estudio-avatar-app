@@ -12,7 +12,7 @@
 
 If something happened to you tonight, could your family get into your phone? For most people the answer is no. In this video I walk you through what really happens to an iPhone, a photo library, an email account and the bank apps when someone passes, and the 15 minutes of setup that spares your family months of paperwork: Legacy Contact, Recovery Contact, iCloud Backup, Medical ID, Google's Inactive Account Manager, Facebook's legacy contact, the envelope, and the scams that follow a funeral.
 
-📘 Every step, plus a page to list your accounts, is in my printable workbook, The Phone Security Guide: https://phonesecurityguide.gumroad.com/l/phone-security-guide
+📘 My printable workbook, The Phone Security Guide, has 45 methods for your phone, with boxes to tick, plus a page for your phone notes: https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 This video is general information, not legal advice. Talk to your lawyer about your own will.
 

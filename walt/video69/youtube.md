@@ -12,7 +12,7 @@
 
 Somewhere right now, a scam office is working through a list of names, ages and phone numbers. In this video I'll show you how that list is made, the three buttons every scam pushes, where they ask you to send the money, the six calls you're most likely to get this year, and exactly what to do in the first hour if it ever happens to you. Plus three iPhone settings that make you much harder to reach.
 
-📘 Every step of this video, plus the first-hour checklist, is in my printable workbook, The Phone Security Guide: https://phonesecurityguide.gumroad.com/l/phone-security-guide
+📘 My printable workbook, The Phone Security Guide, has 45 methods for your phone, with boxes to tick, plus a full plan for spam calls and texts: https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 Free help if it happens to you:
 • Report fraud to the FTC: https://reportfraud.ftc.gov
