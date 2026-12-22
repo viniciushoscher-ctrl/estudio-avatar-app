@@ -70,11 +70,18 @@ def audio():
     antes = {int(k): v for k, v in PLANO.get("antes", {}).items()}      # linha -> [clipes] tocados antes dela
     lugar = {int(k): v for k, v in PLANO.get("no_lugar", {}).items()}   # linha -> [clipes] que substituem a linha
     t, tl, frases = 0.0, [], []
+    respiro = PLANO.get("respiro", GAP); de_r = PLANO.get("respiro_de", 16)   # abertura mais ágil; depois, tempo para o público 65+ acompanhar
+    if "respiro" not in PLANO and not os.environ.get("ATE"):   # regra dos 30 min: se faltar pouco, o respiro entre falas cresce até 0,80 s; mais que isso é falta de conteúdo
+        base = sum(dur(voz(n)) + GAP + sum(float(x) for x in re.findall(r"\[pausa:\s*([\d.]+)\]", l)) for n, l in enumerate(L, 1) if n not in lugar)
+        base += sum(aparo(c)[1] + 0.12 for v in list(antes.values()) + list(lugar.values()) for c in v); k = sum(1 for n in range(1, len(L) + 1) if n > de_r and n not in lugar)
+        respiro = max(0.55, GAP + (1816 - base) / k)
+        if respiro > 0.80: sys.exit(f"CURTO: {base / 60:.1f} min com respiro {GAP}; escreva mais conteúdo")
+        print(f"respiro {respiro:.2f} s")
     for n, l in enumerate(L, 1):
         ini_linha = t
         for c in antes.get(n, []) + lugar.get(n, []):
             i0, d = aparo(c); tl.append(dict(tipo="walt", clipe=c, ini=round(t, 3), dur=round(d, 3), de=i0, linha=n)); t += d + 0.12
-        gap = PLANO.get("respiro", GAP) if n > PLANO.get("respiro_de", 16) else GAP   # abertura mais ágil; depois, tempo para o público 65+ acompanhar
+        gap = respiro if n > de_r else GAP
         pz = sum(float(x) for x in re.findall(r"\[pausa:\s*([\d.]+)\]", l))
         if n in lugar:
             frases.append(dict(n=n, ini=round(ini_linha, 3), fim=round(t, 3))); continue
@@ -152,17 +159,19 @@ def laterais(tl):
     if cfg is None: return {}
     por_linha, uniq, esq, dirp, cartao = {}, {}, ("", ""), None, False
     for n, l in enumerate(L, 1):
-        novo = False
+        novo, so = False, None
         for v in re.findall(r"\[p:\s*([^\]]*)\]", l):
             if "›" in v and "  " not in v: dirp, novo = [x.strip() for x in v.split("›")], True
             else:
                 a, _, b = v.partition("  "); esq, dirp, novo = (a.strip(), b.strip().lstrip("· ")), None, True
         for v in re.findall(r"\[t:\s*([^\]]*)\]", l):   # [t: linha 1 | linha 2 | direita]: letreiro lateral que não vira capítulo (abertura)
-            q = [x.strip() for x in v.split("|")] + ["", ""]; esq, dirp = (q[0], q[1]), q[2] or None
+            q = [x.strip() for x in v.split("|")] + ["", ""]; so = [(q[0], q[1]), q[2] or None]   # vale só nesta fala
         ac = re.findall(r"\[a:\s*(\w+)", l)
+        alvo = [x.strip() for x in re.findall(r"\[a:\s*\w+\s*([^\]]*)\]", l)]
+        if isinstance(dirp, list) and ac and not novo and dirp[-1] not in alvo: dirp = None   # saiu daquele ajuste: o caminho some
         if ac: cartao = ac[-1] in ("card", "reveal")
         if str(n) in PLANO.get("filmes", {}): por_linha[n] = uniq.setdefault("[null]", len(uniq)); continue
-        ch = json.dumps([None if cartao else [esq, dirp]]); por_linha[n] = uniq.setdefault(ch, len(uniq))
+        ch = json.dumps([None if cartao else so or [esq, dirp]]); por_linha[n] = uniq.setdefault(ch, len(uniq))
     (TMP / "lat").mkdir(exist_ok=True)
     esc = lambda x: x.replace("&", "&amp;").replace("<", "&lt;")
     pag = []
@@ -229,7 +238,7 @@ def video():
                        f"trim=end_frame={b - a},setpts=PTS-STARTPTS,format=yuv420p[t{q}];")
             ff("-framerate", str(FPS), "-i", str(LAT[n]), *ent, "-filter_complex", "[0]format=yuv420p,loop=-1:1:0[b];" + fx + "".join(f"[t{q}]" for q in range(len(tr)))
                + f"concat=n={len(tr)}:v=1:a=0,zoompan=z='1+0.05*on/{nq}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=2520x1890:fps={FPS},"
-               "noise=alls=5:allf=t,vignette=PI/5,pad=2580:1950:30:30:0xf3ead8[f];[b][f]overlay=(W-w)/2:(H-h)/2:eof_action=repeat,setsar=1", *ENC, *NQ, str(s)); continue
+               "vignette=PI/5,pad=2580:1950:30:30:0xf3ead8[f];[b][f]overlay=(W-w)/2:(H-h)/2:eof_action=repeat,setsar=1", *ENC, *NQ, str(s)); continue
         if tipo in ("broll", "extra"):
             cand = (broll.get(n, {}).get("clipes", []) if tipo == "broll" else []) + [dict(arquivo=a) for a in extra.get(n, [])]
             cand = [c for c in cand if c.get("arquivo") and (R / c["arquivo"]).exists()]

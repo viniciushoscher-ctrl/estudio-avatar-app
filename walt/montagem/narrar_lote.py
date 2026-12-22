@@ -57,7 +57,8 @@ def nota(wav, sr, alvo):
     r = librosa.feature.rms(y=y, frame_length=1024, hop_length=320)[0]; on = np.where(r > 0.06 * r.max())[0]
     buraco = float(np.diff(on).max() * 0.02) if len(on) > 1 else 9.0
     ritmo = len(y) / 16000 / max(len(alvo.split()), 1)
-    prob = max(0, 0.93 - texto) * 10 + max(0, 0.72 - sim) * 10 + max(0, buraco - 1.3) * 2
+    w = len(alvo.split()); lim = 0.72 if w > 12 else 0.65 if w > 6 else 0.55 if w > 3 else 0.30   # a medida de voz não funciona em áudio curto ("Mail." dá 0,36 com a voz certa)
+    prob = max(0, 0.93 - texto) * 10 + max(0, lim - sim) * 10 + max(0, buraco - 1.3) * 2
     if len(alvo.split()) > 8: prob += max(0, ritmo - 0.50) * 10 + max(0, 0.26 - ritmo) * 20
     return prob, dict(texto=round(texto, 3), voz=round(sim, 3), buraco=round(buraco, 2), seg_palavra=round(ritmo, 3), ouvido=ouvido)
 
