@@ -67,3 +67,6 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 - Merge duplicate photos and videos: https://support.apple.com/guide/iphone/merge-duplicate-photos-and-videos-iph1978d9c23/ios
 - Edit photos and videos: https://support.apple.com/guide/iphone/edit-photos-and-videos-iphb08064d57/ios
 - Delete or hide photos and videos (Recently Deleted): https://support.apple.com/guide/iphone/delete-or-hide-photos-and-videos-iphb4defbde9/ios
+
+Archival footage: Prelinger Archives, archive.org (public domain).
+Walt's stories are told by the channel's presenter character.
