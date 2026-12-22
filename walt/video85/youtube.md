@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, mão espalmada de "pare"; à esquerda, iPhone com um aviso vermelho enorme "13 VIRUSES FOUND" e o dedo quase tocando. Texto: "DON'T TOUCH!".
 
-**Duração estimada:** 35:41 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 35:44 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -25,7 +25,7 @@ The messages, names, prices and stories in this video are made-up examples, writ
 11:08 Case 4: The friendly caller
 14:48 Case 5: The cleaner app
 17:16 Case 6: The refund
-21:20 Case 7: The quiet one
+21:22 Case 7: The quiet one
 
 ## 📚 Sources
 
