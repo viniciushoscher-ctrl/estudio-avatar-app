@@ -9,7 +9,7 @@ iPhone Users Over 60: Turn This OFF Immediately! (your phone is listening)
 03-video62-listening.jpg (pasta do projeto canal-walt/videos/thumbs-walt-22-12/; refeitas em 22/12, substituem as p01–p10)
 
 ## Descrição
-Turn off the iPhone settings that let your phone and your apps listen, then take your address book back from the apps that copied it, learn the first 5 minutes when your iPhone says a tracker is moving with you, and make your iPhone answer scam calls first. For iPhone users over 60.
+Turn off the iPhone settings that let your phone and your apps listen, then take your address book back from the apps that copied it, learn the first 5 minutes when your iPhone says a tracker is moving with you, and make your iPhone answer scam calls first. For iPhone users 65 and over.
 
 📘 The Phone Security Guide, my printable workbook (45 methods for your phone, in big letters, with boxes to tick):
 https://phonesecurityguide.gumroad.com/l/phone-security-guide
@@ -61,5 +61,7 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 - Check voicemail on iPhone (Live Voicemail): https://support.apple.com/guide/iphone/check-voicemail-iph003dae603/ios
 - Change voicemail greeting and settings: https://support.apple.com/guide/iphone/change-voicemail-greeting-and-settings-ipha113f4a15/ios
 - Recognize and avoid social engineering schemes: https://support.apple.com/en-us/102568
+
+Walt's stories are told by the channel's presenter character.
 
 🎞️ Vintage footage: Prelinger Archives, archive.org (public domain): A Day of Thanksgiving (1951); A Place to Live (1948); American Thrift, Part II (1962); Century 21 Calling (1964); How to Listen to New Dimensions in Sound (1957); How to Use the Dial Phone (1927); I Am a Doctor (1960s); Office Etiquette (1950); Photography (1946); Shopping Can Be Fun (1957); The Nation at Your Fingertips (1951); The Relaxed Wife (1957); This Is Coffee (1961); Your Permit to Drive (1951).
