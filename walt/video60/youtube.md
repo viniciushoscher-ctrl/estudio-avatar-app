@@ -11,7 +11,7 @@ Partes: 49, 57, 56, 26. Montado por walt/longos/montar_longo.py (L01.json).
 ## Descrição
 The complete guide, in four parts. The 7 iPhone settings to turn off now, the privacy settings that let apps see your photos and contacts, the hidden System Services screen, and the emails that tell the sender when you opened them. Slowly, one screen at a time, for iPhone users over 60. Nothing here breaks your phone, and you can switch anything back.
 
-📘 The Phone Security Guide, my printable workbook (big letters, a box to check for every step):
+📘 The Phone Security Guide, my printable workbook (45 methods for your phone, in big letters, with boxes to tick):
 https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ⏱️ Chapters

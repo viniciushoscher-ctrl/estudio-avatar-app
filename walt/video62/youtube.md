@@ -11,7 +11,7 @@ iPhone Users Over 60: Turn This OFF Immediately! (your phone is listening)
 ## Descrição
 Turn off the iPhone settings that let your phone and your apps listen, then take your address book back from the apps that copied it, learn the first 5 minutes when your iPhone says a tracker is moving with you, and make your iPhone answer scam calls first. For iPhone users over 60.
 
-📘 The Phone Security Guide, my printable workbook (big letters, a box to check for every step):
+📘 The Phone Security Guide, my printable workbook (45 methods for your phone, in big letters, with boxes to tick):
 https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ⏱️ Chapters

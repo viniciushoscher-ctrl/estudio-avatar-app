@@ -6,6 +6,8 @@
 cenas.json: {"linha": ["nome-da-cena", ...]} (1 a 3 por linha). Só aceita cena que não é Premium nem feita por IA.
 Usa o mapa do site (a busca ?q= é vedada no robots.txt) e uma página a cada PAUSA segundos (4). A licença proíbe baixar
 a biblioteca em massa e repassar os arquivos: baixe só o que o vídeo usa. Os clipes ficam em CENAS e não vão para o repo."""
+# AVISO (22/12/2026): os termos do site (coverr.co/terms, seção 3, vii e viii) proíbem acesso por ferramenta automática.
+# Não usar "acha" nem "baixa" para buscar cenas novas; preferir domínio público (archive.org, Prelinger).
 import html, json, os, re, subprocess, sys, time
 from pathlib import Path
 W = Path(__file__).resolve().parent.parent
