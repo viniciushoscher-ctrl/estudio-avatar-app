@@ -1,9 +1,9 @@
-1| i:e01_chao ; @would+-.1 i:e06_sozinha "Would it<br><b>call for help?</b>"@help ; @by+-.1 i:e59_abraco
+1| i:w_tapete ; @would+-.1 i:e06_sozinha "Would it<br><b>call for help?</b>"@help ; @by+-.1 i:e59_abraco
 2| f ; @without+-.1 i:e02_aperta "Without<br><b>unlocking it</b>"@unlocking ; @and+-.1 f:meio
 3| f:pe ; @thieves+-.1 i:e03_ladrao "Thieves have<br><b>one too</b>"@one
 4| i:e04_moedas ; @$21+-.1 f:abre "<b>$21</b><br>a month"+.1
 5| i:e07_sol ; @your+-.1 i:e05_tapete ; @your#1+-.1 i:e06_sozinha,lento,1.2 ; @the#3+-.1 i:e05b_bolso ; @surely+-.1 i:e01_chao,dir,1.2 "Surely it<br><b>knows?</b>"@knows
-6| i:e06_sozinha,in,1.4 "It <b>doesn't</b>"+.1 ; @your+-.1 f:meio ; @it#1+-.1 i:e02_aperta,dir,1.15 "One <b>move</b>"@move
+6| i:e06_sozinha,in,1.4 "It <b>doesn't</b>"+.1 ; @your+-.1 f:meio ; @it#1+-.1 i:w_aperta,dir,1.15 "One <b>move</b>"@move
 7| i:e26_central ; @the#1+-.1 i:e28_filha ; @most+-.1 i:e34_vizinha ; @we'll+-.1 i:e59_abraco,dir,1.1
 8| w ; @first+-.05 p:0,"First, <b>five things</b> to set up" ; @then+-.1 i:e61_gemeas "A <b>fake</b> bank"@fake ; @what+-.1 i:e177_pote "The <b>real cost</b>"@costs ; @and+-.1 i:e186_batida "A <b>hidden</b> button"@hidden
 9| i:e02_aperta,in,1.2 "The <b>squeeze</b>"@squeeze ; @open+-.1 f

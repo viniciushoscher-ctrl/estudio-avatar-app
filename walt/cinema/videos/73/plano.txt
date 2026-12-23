@@ -1,8 +1,8 @@
-1| i:d11_painel ; @in+-.1 f:abre,up "In <b>plain English</b>"@plain ; @what+-.1 i:d01_corredor "Change it, or<br><b>leave it alone</b>"@leave
+1| i:w_corredor ; @in+-.1 f:abre,up "In <b>plain English</b>"@plain ; @what+-.1 i:d01_corredor "Change it, or<br><b>leave it alone</b>"@leave
 2| i:d02_silencio "Stopped<br><b>ringing?</b>"@ringing ; @it+-.1 f:zoom
 3| i:d03_cupom ; @need+-.1 f:abre "Why the<br><b>microphone?</b>"@microphone
 4| f:zoom ; @never+-.1 i:d04_apaga "<b>Never</b> tap it<br>for a caller"@never
-5| i:d05_assusta ; @i#1+-.1 f:meio,up ; @and#1+-.1 f:abre,up ; @i#4+-.1 i:d05_assusta,dir,1.2 "Closed it for<br><b>a year</b>"@year ; @i#5+-.1 f:meio,up
+5| i:w_perdido ; @i#1+-.1 f:meio,up ; @and#1+-.1 f:abre,up ; @i#4+-.1 i:d05_assusta,dir,1.2 "Closed it for<br><b>a year</b>"@year ; @i#5+-.1 f:meio,up
 6| i:d06_alivio ; @of+-.1 f:abre "Only <b>10</b><br>matter today"@ten ; @the+-.1 i:d01_corredor,dir "Ignore <b>the rest</b>"@ignore ; @i'll+-.1 p:0,"I'll tell you <b>which is which</b>"
 7| i:d07_porta "The most important<br>switch <b>in the phone</b>"@most ; @most#1+-.1 f:meio ; @we'll+-.1 i:d07_porta,in,1.25 "Near <b>the end</b>"@end
 8| w ; @we're+-.05 p:0,"<b>23 stops</b>, top to bottom" ; @if+-.1 f:meio,up ; @apple+-.1 i:d01_corredor,esq,1.1

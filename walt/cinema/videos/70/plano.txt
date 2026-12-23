@@ -1,11 +1,11 @@
-1| i:c08_natal "iPhone for<br><b>beginners</b>"+.3 ; @19+-.1 f:abre "<b>19</b> short<br>lessons"
+1| i:w_presente "iPhone for<br><b>beginners</b>"+.3 ; @19+-.1 f:abre "<b>19</b> short<br>lessons"
 2| i:c02_ops ; @you+-.1 f:abre "<b>2 minutes</b><br>to take it back"@two
 3| i:c03_trava ; @two+-.1 h:frozen "Frozen?<br><b>3 presses</b>"@presses
 4| i:c04_letras ; @you+-.1 f:zoom ; @you#1+-.1 i:c84_fala "Just <b>talk</b>"@talk
-5| i:c05_acucar,dir ; @my#1+-.1 i:c06_filho ; @i#1+-.2 i:c06b_medo "Two <b>whole days</b>"@two ; @it#3+-.1 i:c05_acucar,in,1.2
+5| i:c05_acucar,dir ; @my#1+-.1 i:c06_filho ; @i#1+-.2 i:w_medo "Two <b>whole days</b>"@two ; @it#3+-.1 i:c05_acucar,in,1.2
 6| i:c07_toque "You couldn't<br><b>break it</b>"@broken ; @almost+-.1 h:lados ; @handful+-.4 f:meio,up ; @learn+-.1 i:c25_pratica
 7| i:c03_trava,dir,1.15 "<b>5 moments</b><br>it looks broken"@five ; @everybody+-.1 i:c165_torto ; @i#0+-.1 p:0,"Stay for <b>number 19</b>"
-8| w ; @and+-.05 i:c10_aula "The class<br><b>I wish I'd had</b>"@wish ; @if+-.1 i:c01_caixa ; @keep+-.1 f:abre "Keep it<br><b>in your hand</b>"@hand
+8| w ; @and+-.05 i:c10_aula "The class<br><b>I wish I'd had</b>"@wish ; @if+-.1 i:c08_natal ; @keep+-.1 f:abre "Keep it<br><b>in your hand</b>"@hand
 10| L:1,c07_toque,"The buttons<br>and the moves",1.2 ; @your+-.1 h:lados
 11| h:direita "The <b>side button</b>"@side ; @press+-.1 h:apaga "Once: <b>dark</b>"@dark ; @press#1+-.1 h:direita "Again: <b>awake</b>"@again
 12| h:cima "Top: <b>louder</b>"@louder ; @below+-.1 h:baixo "Below: <b>softer</b>"@softer ; @newer+-.3 h:acao "<b>Action button</b><small>iPhone 15 Pro and newer</small>"@action
