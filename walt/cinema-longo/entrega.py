@@ -1,5 +1,5 @@
-"""python entrega.py NN pasta destino: confere o video.mp4 pronto (duração, volume, quadros pretos ou parados) e grava no destino
-walt-vNN-4k-parteK.mp4 (cada uma abaixo de 500 MB, limite da pasta do projeto; juntar com concat -c copy), walt-vNN-1080p.mp4, a legenda e juntar.txt."""
+"""python entrega.py NN pasta destino [4k]: confere o video.mp4 pronto (duração, volume, quadros pretos ou parados) e grava no destino
+walt-vNN-1080p.mp4 e a legenda. Só com "4k" no fim (vídeo já aprovado) grava também walt-vNN-4k-parteK.mp4 (cada uma abaixo de 500 MB, limite da pasta do projeto; juntar com concat -c copy) e juntar.txt."""
 import sys, json, subprocess, shutil, re
 from pathlib import Path
 nn, D, O = sys.argv[1], Path(sys.argv[2]), Path(sys.argv[3]); O.mkdir(parents=True, exist_ok=True); V = D / "video.mp4"; T = D / "entrega"; T.mkdir(exist_ok=True)
@@ -11,6 +11,9 @@ if not P.exists():
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "1750k", "-bufsize", "6M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(t)], capture_output=True, text=True)
     assert r.returncode == 0, r.stderr[-600:]
     e = r.stderr; print("pretos:", re.findall(r"black_start:\S+ black_end:\S+", e)[:9], "parados:", re.findall(r"freeze_start: \S+", e)[:9]); print(re.sub(r"\s+", " ", e[e.rindex("Integrated loudness"):][:500])); t.rename(P)
+if "4k" not in sys.argv[4:]:
+    for f in (P, D / f"v{nn}.srt"): shutil.copyfile(f, O / f.name); print(f.name, f.stat().st_size // 1_000_000, "MB")
+    sys.exit()
 n = -(-V.stat().st_size // 440_000_000); cortes = ",".join(f"{dv * k / n:.2f}" for k in range(1, n)); [f.unlink() for f in T.glob("*parte*")]
 sh("ffmpeg", "-v", "error", "-y", "-i", str(V), "-c", "copy", "-map", "0", "-f", "segment", "-segment_times", cortes, "-segment_start_number", "1", "-reset_timestamps", "1", str(T / f"walt-v{nn}-4k-parte%d.mp4")) if n > 1 else shutil.copy(V, T / f"walt-v{nn}-4k-parte1.mp4")
 F = sorted(T.glob("walt-*.mp4"), key=lambda f: f.name); assert all(f.stat().st_size < 499_000_000 for f in F), [(f.name, f.stat().st_size) for f in F]

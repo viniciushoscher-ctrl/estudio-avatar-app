@@ -126,7 +126,7 @@ if os.environ.get("QUADROS"):
         if pr: pr.kill()
 else:
     e = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", os.environ.get("PRE", "veryfast"),
-        "-crf", os.environ.get("CRF", "20"), "-maxrate", os.environ.get("TETO", "18M"), "-bufsize", "36M", "-pix_fmt", "yuv420p", "-threads", "3", SAI], stdin=subprocess.PIPE)
+        "-crf", os.environ.get("CRF", "20"), "-maxrate", os.environ.get("TETO", "9M"), "-bufsize", "27M", "-pix_fmt", "yuv420p", "-threads", "3", SAI], stdin=subprocess.PIPE)
     for c in L[a:b + 1]:
         cap, pr = walt(c) if c["tipo"] in ("walt", "qr") else (None, None)
         for i in range(round((c["fim"] - c["ini"]) * FPS)): e.stdin.write(quadro(c, i, cap).tobytes())
