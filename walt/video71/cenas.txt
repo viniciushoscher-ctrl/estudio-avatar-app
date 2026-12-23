@@ -635,3 +635,82 @@ familia = <b>Family</b> | FaceTime the grandkids | “Show me. Let me do it.”
 fotos = Your <b>pictures</b> | Back it up, today | Recently Deleted: 30 days
 seguranca = <b>Safety</b> | Real passcode, Stolen Device Protection | Emergency SOS, Medical ID | Find My | Automatic updates | Apple password on paper | Legacy Contact
 ajuda = Little <b>helpers</b> | The flashlight | The Magnifier | Siri reminders | Quiet nights | Charging without worry
+
+[sons]
+# imagem = som volume(dB) [amb = fica a cena toda]
+w_varanda = passaros -39 amb
+varanda = passaros -36 amb
+cadeiras = grilos -40 amb
+por_do_sol = lago -37 amb
+telefone_toca = telefone_velho -30
+cafe_serve = xicara -27
+cafe_mesa = cafe -30
+w_telefone = relogio -38 amb
+carro_parte = carro -30
+criado_mudo = relogio -38 amb
+criado_brilha = relogio -37 amb
+w_madrugada = grilos -42 amb
+lua = grilos -38 amb
+w_mesa_noite = grilos -42 amb
+caneta_papel = lapis -28
+caderno71 = cursiva -29
+escreve_papel = cursiva -27
+calendario71 = papel -28
+oculos_corda = passaros -41 amb
+estrada_longa = estrada -38 amb
+parada = estrada -38 amb
+w_pneu = estrada -39 amb
+moedas_pote = moeda -25
+notas20 = papel -30
+desliga71 = porta -30
+porta_fechada71 = porta -27
+chave_porta = chaves -28
+molho_chaves = chaves -29
+maos_chave = chaves -31
+sala_golpe = conversa -36 amb
+familia_mesa71 = conversa -39 amb
+jantar71 = conversa -38 amb
+silencio_sala = miau -31
+teclado_bunda = teclado -26
+poquer = riso -29
+ray_cachorro = latido -30
+filhote = latido -31
+vulcao = aplauso -32
+recital = aplauso -31
+lago = lago -36 amb
+barco = lago -35 amb
+agua_escura = lago -37 amb
+amigo_igreja = sinos -35
+chuva_janela = chuva -36 amb
+pacote = chuva -36 amb
+cafeteria71 = conversa -37 amb
+gorjeta = moeda -27
+filha_gaveta = gaveta -27
+gaveta71 = gaveta -25
+martelo_mesa = martelo -31
+loja_ferragens = martelo -33
+torneira = torneira -32
+velho_carro = motor -29
+biscoitos = fritar -36
+cafe_manha71 = fritar -34 amb
+relogio71 = relogio -34 amb
+foto_tela = camera -26
+album = papel -31
+conta_papel = papel -30
+anzol71 = lago -40 amb
+gelo = vento -38 amb
+w_caido = vento -38 amb
+neto_mexe = teclado -31
+w_chega_casa = porta -31
+
+[musicas]
+Americana -18
+Laid_Back_Guitars -18
+Bass_Walker -19
+Backed_Vibes_Clean -18
+George_Street_Shuffle -19
+Smooth_Lovin -19
+Dreamer -18
+Bittersweet -17
+Fireflies_and_Stardust -18
+At_Rest -18
