@@ -1,4 +1,4 @@
-# Vídeo 62 (longo, 34:14) — YouTube
+# Vídeo 62 (longo, 33:03) — YouTube
 
 Partes: 51, 25, 21, 35. Montado por walt/longos/montar_longo.py (L03.json).
 
@@ -16,33 +16,33 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ⏱️ Chapters
 0:00 Your phone is listening
-0:59 PART 1: Turn off the listening
-2:34 #2 Recordings sent to Apple
-3:59 #3 Apps with your microphone
-6:00 #4 Speech Recognition
-6:40 #5 The orange dot
-7:58 Bonus Excluded Apps
-8:44 Recap Your phone is listening
-9:11 PART 2: Take your address book back from the apps
-9:51 Room 1 Contacts
-11:22 Room 2 Photos
-12:45 Room 3 Local Network
-13:59 Room 4 Bluetooth
-15:31 Room 5 Calendars
-16:30 The back door Settings › Apps › (app name)
-18:09 PART 3: A tracker is following you: your first 5 minutes
-18:44 5:00 Minute one Read it, then tap it
-19:23 4:00 Minute two Play Sound
-20:17 3:00 Minute three Is it harmless?
-21:07 2:00 Minute four Read the tracker
-22:12 1:00 Minute five Get safe, get help
-23:13 Before it happens Tracking Notifications
-26:43 PART 4: Make your iPhone answer scam calls first
-27:26 Call 1 A number you don't know
-29:43 Call 2 On hold for forty minutes
-31:15 Call 3 You're in the garden
-32:52 Bonus Calls that hang up
-33:20 Recap Three calls
+0:56 PART 1: Turn off the listening
+2:27 Recordings sent to Apple
+3:48 Apps with your microphone
+5:42 Speech Recognition
+6:19 What the orange dot means
+7:33 Bonus: Excluded Apps
+8:20 Recap: the listening settings
+8:46 PART 2: Take your address book back
+9:25 Room 1: Contacts
+10:57 Room 2: Photos
+12:15 Room 3: Local Network
+13:30 Room 4: Bluetooth
+15:00 Room 5: Calendars
+15:56 The back door: each app's own page
+17:29 PART 3: A tracker is moving with you
+18:02 Minute one: read it, then tap it
+18:40 Minute two: Play Sound
+19:32 Minute three: is it harmless?
+20:19 Minute four: read the tracker
+21:21 Minute five: get safe, get help
+22:19 Before it happens: Tracking Notifications
+25:48 PART 4: Your iPhone answers scam calls first
+26:30 Call 1: a number you don't know
+28:41 Call 2: on hold for forty minutes
+29:59 The Phone Security Guide
+31:40 Bonus: calls that hang up
+32:11 Recap: three calls
 
 📚 Sources
 - Northeastern University study (17,000+ apps tested, no secret microphone recording found), via Gizmodo: https://gizmodo.com/these-academics-spent-the-last-year-testing-whether-you-1826961188
@@ -65,4 +65,4 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 Walt's stories are told by the channel's presenter character.
 
-🎞️ Vintage footage: Prelinger Archives, archive.org (public domain): A Day of Thanksgiving (1951); A Place to Live (1948); American Thrift, Part II (1962); Century 21 Calling (1964); How to Listen to New Dimensions in Sound (1957); How to Use the Dial Phone (1927); I Am a Doctor (1960s); Office Etiquette (1950); Photography (1946); Shopping Can Be Fun (1957); The Nation at Your Fingertips (1951); The Relaxed Wife (1957); This Is Coffee (1961); Your Permit to Drive (1951).
+🎵 Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, http://creativecommons.org/licenses/by/4.0/ : Private Reflection; Clean Soul; Investigations; Thinking Music; Perspectives; Backbay Lounge; Dreamy Flashback; Long Road Ahead; Easy Lemon; Morning; Wholesome.
