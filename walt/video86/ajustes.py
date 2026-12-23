@@ -13,3 +13,10 @@ for i in (70, 72, 73, 82, 83, 87, 90, 92, 105, 106, 133, 147, 148, 151, 161, 174
 for s in S:
     if s['tipo'] == 'placar': s['tit'] = s['tit'].replace('<br>', ' ')
 json.dump(S, open(p, 'w'), ensure_ascii=False)
+
+# exame 5: a marca amarela acompanha a palavra "Reply-to address" (o roteiro só aceita uma marca por fala)
+import json as _j, pathlib as _p
+_a = _p.Path(__file__).resolve().parent.parent / 'motor-iphone' / 'eventos-v86.json'; _e = _j.loads(_a.read_text())
+if not any(x.get('l') == 'Reply-to address' for x in _e['eventos']):
+    _e['eventos'].append({'t': 906.3, 'op': 'hl', 'l': 'Reply-to address'}); _e['eventos'].sort(key=lambda x: x['t'])
+    _a.write_text(_j.dumps(_e, ensure_ascii=False))
