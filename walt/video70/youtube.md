@@ -45,14 +45,14 @@ Walt's stories are told by the channel's presenter character.
 • Apple, iPhone User Guide: https://support.apple.com/guide/iphone/welcome/ios
 • Apple, adjust text size and Display Zoom: https://support.apple.com/en-us/102453
 • Apple, iPhone battery and charging limit: https://support.apple.com/en-us/108055
-• Apple, screen unknown callers and Live Voicemail: https://support.apple.com/guide/iphone/iph3c99490c5/ios
-• Apple, unsend and edit messages: https://support.apple.com/en-us/102551
-• Apple, use Control Center: https://support.apple.com/en-us/102500
+• Apple, screen and block calls: https://support.apple.com/guide/iphone/screen-and-block-calls-iphe4b3f7823/ios
+• Apple, unsend and edit messages: https://support.apple.com/guide/iphone/unsend-or-edit-messages-iphe67195653/ios
+• Apple, use Control Center: https://support.apple.com/guide/iphone/use-and-customize-control-center-iph59095ec58/ios
 • Apple, update your iPhone: https://support.apple.com/en-us/118575
 • Apple, back up with iCloud: https://support.apple.com/en-us/108366
 • Apple, Stolen Device Protection: https://support.apple.com/en-us/120340
 • Apple, Emergency SOS: https://support.apple.com/en-us/104992
-• Apple, Medical ID: https://support.apple.com/en-us/105036
+• Apple, Medical ID: https://support.apple.com/guide/iphone/set-up-and-view-your-medical-id-iph08022b192/ios
 • Apple, force restart iPhone: https://support.apple.com/guide/iphone/iph8903c3ee6/ios
 
 ## 🎵 Music

@@ -55,15 +55,15 @@ Walt's stories are told by the channel's presenter character.
 • Apple, AirDrop: https://support.apple.com/en-us/119857
 • Apple, Text Replacement: https://support.apple.com/guide/iphone/iph6d01d862/ios
 • Apple, adjust text size and Display Zoom: https://support.apple.com/en-us/102453
-• Apple, Focus and Sleep: https://support.apple.com/en-us/108385
-• Apple, Screen Time and Screen Distance: https://support.apple.com/en-us/108806
+• Apple, set up a Focus: https://support.apple.com/guide/iphone/set-up-a-focus-iphd6288a67f/ios
+• Apple, Screen Time for yourself: https://support.apple.com/guide/iphone/set-up-screen-time-for-yourself-iphbfa595995/ios
 • Apple, Stolen Device Protection: https://support.apple.com/en-us/120340
 • Apple, Emergency SOS: https://support.apple.com/en-us/104992
 • Apple, Safety Check: https://support.apple.com/guide/personal-safety/ips2aad835e1/web
 • Apple, Mail Privacy Protection: https://support.apple.com/guide/iphone/iphf084865c7/ios
 • Apple, view or cancel subscriptions: https://support.apple.com/en-us/118428
 • Apple, back up with iCloud: https://support.apple.com/en-us/108366
-• Apple, screen unknown callers and Live Voicemail: https://support.apple.com/guide/iphone/iph3c99490c5/ios
+• Apple, screen and block calls: https://support.apple.com/guide/iphone/screen-and-block-calls-iphe4b3f7823/ios
 
 ## 🎵 Music
 
