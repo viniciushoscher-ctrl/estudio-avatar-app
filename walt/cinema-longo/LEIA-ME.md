@@ -8,13 +8,15 @@ O bloco `[estilo]` muda a cara do vídeo inteiro; `[imagens]`, `[listas]`, `[son
 Ordem (T = pasta de trabalho fora do repositório, KIT = pasta com sfx/ e mus/):
 
 1. `python3 plano.py NN` confere tudo; `python3 gatilhos.py NN` acerta as palavras repetidas.
-2. `python gera.py NN T/img`: imagens com FLUX.2-klein (Apache 2.0) na CPU, ~100 s cada, ~130 s as do Walt. Retoma sozinho. Não rodar com narração.
+2. `./imagens.sh NN T/img`: imagens com FLUX.2-klein (Apache 2.0) na CPU, 1 a 2 min cada. Retoma sozinho. Com `vert_` no nome sai em pé. Não rodar com narração.
 3. `python som.py NN T`: tempos de cada palavra, voz final, legenda .srt.
-4. `python telas.py NN T` e `node telas.js T 0 1`: telas do iPhone.
+4. O bloco `[fotos]` do cenas.txt põe fotos nas telas (FaceTime, foto aberta). `python telas.py NN T` e `node telas.js T k 4` (k de 0 a 3, juntos): telas do iPhone.
 5. `python grafs.py NN T` e `node grafs.js T`: letreiros. Refaz só o que mudou.
 6. `python prof.py T`: profundidade das imagens, para o movimento de câmera.
 7. `python mix.py NN T KIT`: voz, ambiente, efeitos e música, a -14 LUFS.
-8. Conferir quadros: `QUADROS=.6 python cinema.py T 540 T/q 0 20`. Final: `python cinema.py T 2160 saida.mp4 id0 id1`, em partes.
+8. Conferir quadros: `QUADROS=.6 python cinema.py T 540 T/q 0 20`. Olhe TODAS as cenas antes do final.
+9. `python rende.py T 4`: 4K em pedaços, continua de onde parou. `python entrega.py NN T destino`: confere, faz a cópia 1080p e corta o 4K em partes de menos de 500 MB. `python creditos.py NN`: crédito das músicas.
+10. Capítulos: `TEMPOS=T/tempos.json DURACAO=seg python ../montagem/capitulos_partes.py NN --gravar`.
 
 Sons: FSD50K, só os CC0. Músicas: Kevin MacLeod (incompetech.com), CC BY 4.0, com crédito na descrição.
 Mídia não entra no repositório. `capa.png` é a capa da apostila, copiada da pasta do projeto.
