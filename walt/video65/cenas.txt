@@ -230,7 +230,7 @@
 230: f R "*Done*" / without@ i k05 lento
 231: i k08 in "<i>CHECKOUT 3</i>*Online*" / because@ i k07 in
 232: i k08 dir / I@ f alvo
-233: f alvo / I@ i e29 lento "Side button~*twice*" / and#0@ f R ""
+233: f alvo / I@ i e29 lento "Side button~*twice*" / it’s@ f R ""
 234: i k08 lento "*No* card number" / That's@ f R ""
 235: i k04 lento "The store *never*~sees your card" / Apple@ i f14 in "A *one-time* code"
 236: i s19_rosto in "Your face.~Your *finger*." / If@ i k09 in "A stolen *card*?~Yes." / My@ i e10 in "Your phone? *No.*"
