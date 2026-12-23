@@ -11,7 +11,7 @@
 11| f ; @and+-.1 f:abre "<b>System Data?</b><br>Leave it be"+.8 ; @it+-.1 f:meio
 12| i:f12_papel "Write down<br><b>your guess</b>"@guess ; @photos+-.1 f ; @most+-.1 i:f12_papel,dir,1.2 ; @it+-.1 f:meio
 13| i:f06_balanca,in,1.1 "June: <b>1 GB</b><br>free"+2.6 ; @that's#1+-.1 i:f13_june ; @she+-.1 i:f13_june,dir,1.2
-14| i:f14_meianoite,esq,1.1 ; @three+-.1 i:f05_joga,dir,1.15 "<b>300</b> pictures"+.1 ; @and+-.1 f:abre "Still <b>full</b>"@full
+14| i:f14_meianoite,esq,1.1 ; @300+-.1 i:f05_joga,dir,1.15 "<b>300</b> pictures"+.1 ; @and+-.1 f:abre "Still <b>full</b>"@full
 15| i:f05_joga,esq,1.2 ; @it's+-.1 f:meio ; @your#1+-.1 i:f02_caixafotos,dir "They're not<br><b>the mess</b>"@mess ; @we're+-.1 i:f08_cozinha,dir,1.1
 16| i:f16_lata ; @when+-.1 i:f16_lata,dir,1.2 ; @we're+-.1 i:f16_lata,in,1.3 "Throw out<br><b>the cookies</b>"@cookies#1
 17| L:1,f17_lixo,"The trash you<br>never emptied" ; @open+-.1 f ; @when+-.1 f ; @it#1+-.1 f:abre "It waits<br><b>30 days</b>"+.9
@@ -21,14 +21,14 @@
 21| i:f21_cadeado ; @it's+-.1 i:f78_porta,lento ; @if+-.1 i:f21_cadeado,dir,1.2 "It isn't<br><b>broken</b>"@broken
 22| i:f22_cao ; @if+-.1 i:f22_cao,in,1.2 ; @so+-.1 f:abre "Look at<br><b>every face</b>"@every
 23| i:f06_balanca,dir "<b>6 GB</b> free"+1.2 ; @we+-.1 p:1 ; @that's+-.1 i:f13_june,esq,1.15
-24| i:f24_sopa ; @she#1+-.1 i:f24_sopa,in,1.2
+24| i:f24_sopa ; @i+-.1 i:f07_escada,esq,1.15 ; @she#1+-.1 i:f24_sopa,in,1.2
 25| i:f25_armarios "<b>Two</b> closets"@two ; @iphone+-.1 f:meio ; @they're+-.1 i:f25_armarios,dir,1.2
 26| f:abre "<b>iPhone</b>:<br>inside the phone"+.2 ; @icloud+-.1 i:f26_aluga "<b>iCloud</b>:<br>rented"+.4 ; @you#1+-.1 i:f25_armarios,esq,1.1
 27| i:f27_carteira ; @and+-.1 i:f27_carteira,dir,1.2 "The <b>same</b><br>problem"@same
 28| f:abre "Read it <b>slowly</b>"@slowly ; @then+-.1 i:f07_escada,dir ; @does#1+-.1 i:f26_aluga,dir,1.1 "iCloud = the<br><b>rented one</b>"@rented ; @the+-.1 f:meio
 29| f ; @two+-.1 i:f25_armarios,in,1.25 "Which <b>one?</b>"@which
 30| i:f03_espelho,in ; @if+-.1 f:meio ; @it's+-.1 i:f03_espelho,dir,1.15 "A <b>mirror</b>"@mirror ; @you+-.1 i:f31_tablet,dir,1.1 "All <b>at once</b>"@once
-31| i:f14_meianoite,lento,1.15 ; @so+-.1 i:f05_joga,lento,1.1 "<b>4,000</b> pictures"+.5 ; @and+-.1 i:f31_tablet,in,1.15 ; @they#1+-.1 f:meio
+31| i:f14_meianoite,lento,1.15 ; @so+-.1 i:f05_joga,lento,1.1 "<b>4,000</b> pictures"+.5 ; @and+-.1 i:f31_tablet,in,1.15 ; @thank+-.1 f:meio ; @she#1+-.1 i:f14_meianoite,dir,1.2
 32| i:f03_espelho,esq,1.2 "Not <b>a copy</b>"@copy ; @if+-.1 i:f32_bigode ; @but+-.1 i:f32_bigode,dir,1.15
 33| i:f51_netos "Don't delete<br><b>good pictures</b>"@good ; @and+-.1 f:meio
 34| f ; @see+-.1 f ; @if+-.1 f:meio ; @if#1+-.1 i:f34_tomada ; @and#1+-.1 f:abre "<b>Back Up Now</b>"@back
@@ -37,10 +37,10 @@
 37| w ; @point+-.1 q
 38| L:2,f38_meias,"The same<br>picture twice" ; @same+-.1 f ; @the+-.1 f ; @like+-.1 i:f38_meias,in,1.3 "Like <b>socks</b>"@socks
 39| f ; @not+-.1 f:meio ; @if+-.1 f ; @june+-.1 i:f39_cacarola "<b>3</b> casseroles"@casserole
-40| f ; @so+-.1 i:f76_carta ; @and#1+-.1 f:meio
+40| f ; @so+-.1 i:f76_carta ; @and+-.1 f:meio
 41| i:f41_peru ; @then+-.1 i:f41_peru,dir,1.15 ; @by+-.1 i:f41_peru,in,1.3 "The <b>same turkey</b>"@turkey
 42| f:meio ; @so+-.1 f ; @nine+-.1 i:f06_balanca,esq,1.1 "<b>9 GB</b> free"+.05 ; @you'll+-.1 p:2
-43| L:3,f43_sapatos,"Videos<br>of the floor" ; @one+-.1 i:f43_sapatos,dir "1 minute =<br><b>50 photos</b>"@fifty ; @and#1+-.1 i:f43_sapatos,in,1.3 "“Is it <b>on?</b>”"@is
+43| L:3,f43_sapatos,"Videos<br>of the floor" ; @one+-.1 i:f43_sapatos,dir "1 minute =<br><b>50 photos</b>"@50 ; @and#1+-.1 i:f43_sapatos,in,1.3 "“Is it <b>on?</b>”"@is
 44| f ; @look+-.1 f ; @four+-.1 i:f43_sapatos,esq,1.15 ; @a+-.1 i:f44_concerto "Behind a<br><b>tall man</b>"@tall
 45| i:f44_concerto,dir,1.15 ; @open+-.1 f:abre "<b>Trim</b> it"@edit ; @then+-.1 f:meio ; @you've+-.1 i:f46_piada,lento
 46| i:f46_piada ; @i'd+-.1 i:f46_piada,dir,1.2 ; @but+-.1 i:f43_sapatos,lento,1.2 "Can't tell?<br><b>Let it go</b>"@let
@@ -49,7 +49,7 @@
 49| i:f12_papel,esq,1.15 ; @and+-.1 i:f49_cartao "Passwords, cards:<br><b>today</b>"@today
 50| f ; @then+-.1 f:abre "Then <b>empty<br>the trash</b>"@empty ; @you+-.1 i:f24_sopa,esq,1.15
 51| i:f06_balanca,in,1.2 "<b>17 GB</b> free"+1 ; @and+-.1 p:3 ; @when+-.1 i:f51_netos,dir,1.1 ; @it#1+-.1 i:f43_sapatos,in,1.2 "It was <b>the floor</b>"@floor
-52| i:f52_vela "<b>20</b> pictures,<br>one candle"@twenty ; @open+-.1 f:meio ; @yes+-.1 i:f52_vela,dir,1.15
+52| i:f52_vela "<b>20</b> pictures,<br>one candle"@20 ; @open+-.1 f:meio ; @yes+-.1 i:f52_vela,dir,1.15
 53| L:4,f54_miniatura,"The one where you<br>delete nothing" ; @we're+-.1 i:f90_limpo,dir ; @we're#1+-.1 i:f54_miniatura,dir,1.2 "Small copy <b>here</b>,<br>big copy <b>there</b>"@big
 54| f ; @if+-.1 f
 55| f ; @now+-.1 i:f54_miniatura,in,1.15 ; @when+-.1 f:abre "It comes down<br><b>by itself</b>"@itself
@@ -70,15 +70,15 @@
 70| i:f70_chamine ; @ready+-.1 i:f70_chamine,dir,1.2 ; @and#1+-.1 i:f90_limpo,esq,1.1 "Takes up<br><b>no room</b>"@room
 71| L:6,f71_gato,"Your messages<br>are heavy" ; @every+-.1 f ; @every#2+-.1 i:f71_gato,in,1.25 "Since <b>2016</b>"+2 ; @they're+-.1 i:f08_cozinha,esq,1.1
 72| f ; @top+-.1 f:abre "Review Large<br><b>Attachments</b>"@review ; @tap#1+-.1 f
-73| f ; @and+-.1 f:meio ; @june+-.1 i:f73_coral ; @fourteen+-.1 i:f73_coral,dir,1.15 "<b>14</b> ladies,<br>14 videos"+.2
+73| f ; @and+-.1 f:meio ; @june+-.1 i:f73_coral ; @14+-.1 i:f73_coral,dir,1.15 "<b>14</b> ladies,<br>14 videos"+.2
 74| i:f73_coral,in,1.25 ; @you+-.1 f:meio ; @you're+-.1 i:f74_tijolo "Take out<br><b>the brick</b>"@brick
 75| i:f76_carta,dir,1.1 "The <b>only copy?</b>"@only ; @so+-.1 f:meio
 76| f ; @then+-.1 f:abre "<b>Save Image</b>"@save#1 ; @now+-.1 i:f66_album,dir,1.1
 77| f ; @same+-.1 f ; @tap+-.1 f ; @that's+-.1 i:f17_lixo,dir,1.15 "<b>Two</b> trash cans"@two
-78| i:f78_porta "Door <b>open</b>"@door ; @now+-.1 f:meio
+78| i:f18_corredor,lento,1.1 ; @if+-.1 i:f49_cartao,in,1.2 ; @it+-.1 i:f78_porta "Door <b>open</b>"@door ; @now+-.1 f:meio
 79| f ; @you+-.1 f ; @if+-.1 f:abre "They don't<br><b>come back</b>"@back ; @i've+-.1 i:f119_saudade "Mine says<br><b>Forever</b>"@forever#1
 80| i:f80_amigos ; @i'm+-.1 i:f80_amigos,dir,1.15 ; @so+-.1 i:f80_amigos,in,1.25 "Got an <b>Earl?</b>"@earl
-81| i:f06_balanca,in,1.3 "<b>43 GB</b> free"+.1 ; @now+-.1 i:f12_papel,in,1.15 ; @which+-.1 f ; @eleven+-.1 i:f46_piada,esq,1.1 "<b>11 years</b><br>of jokes"+.1
+81| i:f06_balanca,in,1.3 "<b>43 GB</b> free"+.1 ; @now+-.1 i:f12_papel,in,1.15 ; @which+-.1 f ; @11+-.1 i:f46_piada,esq,1.1 "<b>11 years</b><br>of jokes"+.1
 82| f ; @a+-.1 f:meio ; @it's+-.1 i:f68_chaves,dir,1.15 "You're the<br><b>landlord</b>"@landlord
 83| p:6,"<b>3 small boxes</b> left" ; @number+-.1 L:7,f83_aviao,"Downloads" ; @look+-.1 f
 84| i:f83_aviao,dir,1.1 ; @she+-.1 i:f83_aviao,in,1.25 "Slept <b>the whole way</b>"@whole
@@ -87,30 +87,30 @@
 87| f ; @it#1+-.1 f:abre "Passwords<br><b>stay</b>"+.1 ; @it#2+-.1 i:f86_migalhas,dir,1.15 ; @and#1+-.1 f:meio
 88| L:9,f89_esquilo,"Smaller videos" ; @settings+-.1 f ; @if+-.1 f ; @choose+-.1 f:abre "<b>1080p</b><br>is plenty"+.1
 89| i:f139_casamento,lento "Wedding?<br><b>4K</b>"@wedding ; @the+-.1 i:f89_esquilo,in,1.1 ; @i've+-.1 i:f89_esquilo,dir,1.25 "Still <b>guilty</b>"+.1
-90| p:9 ; @forty+-.1 i:f06_balanca,dir,1.25 "<b>47 GB</b> free"+.1 ; @we+-.1 i:f90_limpo,in,1.1 ; @she+-.1 i:f51_netos,esq,1.1
+90| p:9 ; @47+-.1 i:f06_balanca,dir,1.25 "<b>47 GB</b> free"+.1 ; @we+-.1 i:f90_limpo,in,1.1 ; @she+-.1 i:f51_netos,esq,1.1
 91| i:f04_ladrao,dir "The <b>fake</b> email"@email ; @your+-.1 i:f91_relogio,dir "“Deleted<br><b>tonight!</b>”"@tonight ; @it+-.1 i:f49_cartao,esq,1.1
-92| i:f04_ladrao,in,1.2 ; @because+-.1 i:f04_ladrao,esq,1.3 "Sent to <b>millions</b>"@million ; @they#2+-.1 i:f94_ladraonoite,dir,1.15 ; @they#4+-.1 i:f04_ladrao,lento,1.1 "Just <b>guessing</b>"@guessing
+92| i:f04_ladrao,in,1.2 ; @because+-.1 i:f04_ladrao,esq,1.3 "Sent to <b>millions</b>"@million ; @and#1+-.1 f:meio ; @they#2+-.1 i:f94_ladraonoite,dir,1.15 ; @they#3+-.1 i:f04_ladrao,lento,1.1 "Just <b>guessing</b>"@guessing
 93| i:f91_relogio,in,1.2 ; @the+-.1 f:abre "The real one is<br><b>in Settings</b>"@settings ; @it+-.1 f:meio
 94| i:f91_relogio,esq,1.15 "“<b>Tonight</b>”"@tonight ; @apple+-.1 i:f94_ladraonoite ; @when+-.1 i:f26_aluga,lento,1.1 ; @it#0+-.1 f:meio
 95| f ; @settings+-.1 f ; @if+-.1 f:abre "Room left?<br><b>It's a lie</b>"@room ; @if#1+-.1 f
-96| i:f04_ladrao,lento,1.2 ; @the+-.1 f:abre "<b>reportphishing</b><br>@apple.com"@reportphishing ; @but+-.1 i:f96_pedra "A stone in<br><b>their shoe</b>"@stone
+96| i:f04_ladrao,lento,1.2 ; @the+-.1 f:abre "<b>reportphishing</b><br>@apple.com"@address ; @but+-.1 i:f96_pedra "A stone in<br><b>their shoe</b>"@stone
 97| i:f97_telefone "Clicked? Call<br><b>your card</b>"@call ; @if+-.1 f:meio ; @then+-.1 i:f97_telefone,dir,1.15
 98| i:f98_abraco ; @you+-.1 i:f98_abraco,dir,1.15 "That's <b>love</b>"@love
-99| i:f04_ladrao,dir,1.35 "<b>Cleaner</b> apps"@apps ; @three+-.1 i:f27_carteira,in,1.1 "<b>Every week</b>"@week ; @you+-.1 i:f99_vassoura
-100| i:f99_vassoura,dir ; @you'd+-.1 i:f68_chaves,in,1.2 "The key <b>to the attic</b>"@attic ; @no+-.1 i:f18_corredor,dir,1.15
+99| i:f04_ladrao,dir,1.35 "<b>Cleaner</b> apps"@apps ; @340+-.1 i:f27_carteira,in,1.1 "<b>Every week</b>"@week ; @you+-.1 i:f99_vassoura
+100| i:f99_vassoura,dir ; @a+-.1 f:meio ; @you'd+-.1 i:f68_chaves,in,1.2 "The key <b>to the attic</b>"@attic ; @no+-.1 i:f18_corredor,dir,1.15
 101| f ; @if#1+-.1 f ; @taking+-.1 f:abre "This stops<br><b>the bill</b>"@bill
 102| i:f08_cozinha,in,1.15 "The <b>gray</b> box"@gray ; @system+-.1 f:meio ; @so+-.1 f ; @it's#4+-.1 i:f102_bancada "The phone's<br><b>workbench</b>"@workbench
 103| i:f102_bancada,dir,1.15 ; @mostly+-.1 f:meio ; @what+-.1 h:direita "<b>Off</b>, and<br>on again"@off
 104| f:meio ; @then+-.1 i:f102_bancada,esq,1.25 "Then <b>wait</b>"@alone
 105| f:meio ; @if+-.1 i:f07_escada,esq,1.15 ; @and#1+-.1 i:f105_fechadura "Updates fix<br><b>the locks</b>"@locks ; @so+-.1 i:f105_fechadura,dir,1.15
-106| i:f08_cozinha,lento,1.2 ; @if+-.1 f:meio ; @it+-.1 f ; @i+-.1 i:f106_tomate "<b>60 hours</b><br>of tomatoes"@sixty
+106| i:f08_cozinha,lento,1.2 ; @if+-.1 f:meio ; @it+-.1 f ; @i+-.1 i:f106_tomate "<b>60 hours</b><br>of tomatoes"@60
 107| i:f122_sofa,lento ; @they've+-.1 f:meio ; @you+-.1 i:f51_netos,in,1.2 "Faces <b>first</b>"@faces
 108| i:f108_drive "A copy <b>in<br>your hand</b>"@hand ; @if+-.1 f:meio ; @it's+-.1 i:f108_drive,dir,1.2
 109| i:f108_drive,esq,1.1 ; @then+-.1 f:meio ; @do+-.1 i:f110_gaveta,lento "A few <b>first</b>"@first
-110| i:f110_gaveta "Write <b>the year</b>"@year ; @and#2+-.1 i:f110_gaveta,dir,1.2 ; @if+-.1 i:f98_abraco,lento,1.15
+110| i:f110_gaveta "Write <b>the year</b>"@year ; @and#2+-.1 i:f110_gaveta,dir,1.2 ; @because+-.1 i:f36_disco,in,1.15 ; @if+-.1 i:f98_abraco,lento,1.15
 111| i:f111_mudanca ; @but+-.1 i:f111_mudanca,dir,1.2 "They copy<br><b>your whole attic</b>"@attic
 112| i:f48_captura,in,1.15 ; @and#1+-.1 i:f106_tomate,dir,1.15 ; @you'll+-.1 i:f111_mudanca,in,1.3 "Paying to<br><b>move junk</b>"@junk
-113| i:f99_vassoura,in,1.15 "<b>Clean</b> it first"@clean ; @june+-.1 i:f49_cartao,in,1.2 ; @and#3+-.1 f:abre "One step above<br><b>the smallest</b>"@smallest
+113| i:f99_vassoura,in,1.15 "<b>Clean</b> it first"@clean ; @and+-.1 i:f27_carteira,dir,1.15 ; @june+-.1 i:f49_cartao,in,1.2 ; @if+-.1 f:abre "One step above<br><b>the smallest</b>"@smallest
 114| i:f114_velho "An old one<br><b>in a drawer?</b>"@drawer ; @so+-.1 i:f114_velho,dir,1.2 ; @i+-.1 i:f02_caixafotos,in,1.15 "A whole<br><b>Christmas</b>"@christmas
 115| i:f111_mudanca,esq,1.1 ; @settings+-.1 f:meio "Sign out,<br><b>then erase</b>"+.1
 116| i:f02_caixafotos,esq,1.1 "Keep it, or<br><b>let it go?</b>"@keep ; @i'll+-.1 i:f07_escada,lento,1.1 ; @a#1+-.1 i:f116_borrado
@@ -120,11 +120,11 @@
 120| i:f119_saudade,dir,1.15 "<u class=s>KEEP IT</u>"+.05 ; @then+-.1 i:f98_abraco,in,1.1 "In <b>two houses</b>"@two ; @we+-.1 i:f90_limpo,dir,1.2
 121| i:f24_sopa,lento,1.1 "Four out <b>of four?</b>"@four ; @if#1+-.1 i:f117_estac,in,1.25
 122| i:f122_sofa "Don't do it<br><b>alone</b>"@alone ; @and+-.1 i:f122_sofa,dir,1.15
-123| i:f122_sofa,in,1.25 "<b>2 hours</b>,<br>40 pictures"@two
+123| i:f122_sofa,in,1.25 "<b>2 hours</b>,<br>40 pictures"@two ; @it's+-.1 i:f51_netos,dir,1.2
 124| i:f124_lago ; @open+-.1 f:meio ; @aunt+-.1 i:f124_lago,in,1.2 "“Aunt Pearl,<br><b>at the lake</b>”"+.1 ; @your+-.1 i:f51_netos,lento,1.15
-125| i:f26_aluga,dir,1.2 "One plan,<br><b>whole family</b>"@whole ; @and+-.1 i:f21_cadeado,in,1.15 "Still <b>private</b>"@locker
+125| i:f26_aluga,dir,1.2 ; @if#1+-.1 i:f51_netos,esq,1.15 "One plan,<br><b>whole family</b>"@whole ; @and+-.1 i:f21_cadeado,in,1.15 "Still <b>private</b>"@locker ; @it#1+-.1 i:f27_carteira,lento,1.2
 126| i:f126_chaleira "<b>Three</b> a night"@three ; @the#1+-.1 i:f43_sapatos,dir,1.2 ; @it's+-.1 i:f126_chaleira,dir,1.15 "<b>1,000</b> a year"@thousand
-127| i:f127_quarto "Keep <b>5 to 10 GB</b><br>free"@five ; @that's+-.1 i:f52_vela,in,1.15 ; @it's+-.1 i:f127_quarto,in,1.2
+127| i:f127_quarto "Keep <b>5 to 10 GB</b><br>free"@5 ; @that's+-.1 i:f52_vela,in,1.15 ; @it's+-.1 i:f127_quarto,in,1.2
 128| i:f128_panqueca "First <b>Saturday</b>"@saturday ; @i+-.1 f:meio ; @five+-.1 i:f128_panqueca,dir,1.2 "<b>5 minutes</b>"+.05
 129| i:f122_sofa,esq,1.1 ; @do+-.1 p:2,"Just <b>box 1</b> and <b>box 2</b>" ; @you+-.1 i:f128_panqueca,in,1.3
 130| R
