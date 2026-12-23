@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo creme; à esquerda, iPhone com a tela Google Workspace smart features e a segunda chave, "Smart features in other Google products", circulada em vermelho com seta; Walt à direita, segurando um envelope de papel aberto, desconfiado. Texto: "still ON!". A chave circulada só é explicada na última parada.
 
-**Duração estimada:** 30:12 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 30:22
 
 ## Descrição
 
@@ -21,14 +21,14 @@ Steps are for the Gmail app on iPhone. Google moves its menus now and then, and 
 ## Chapters
 
 0:00 One letter, and everywhere it goes
-0:56 Stop 1: The gate
-6:13 Stop 2: The porch
-8:10 Stop 3: The kitchen table
-11:43 Stop 4: The helper
-17:10 Stop 5: The answer
-20:04 Stop 6: The carbon copies
-26:10 Stop 7: The second door
-29:09 Recap: One letter, seven stops
+0:49 Stop 1: The gate
+6:31 Stop 2: The porch
+8:31 Stop 3: The kitchen table
+12:00 Stop 4: The helper
+17:05 Stop 5: The answer
+19:55 Stop 6: The carbon copies
+26:21 Stop 7: The second door
+29:29 Recap: One letter, seven stops
 
 ## 📚 Sources
 
@@ -59,3 +59,6 @@ Steps are for the Gmail app on iPhone. Google moves its menus now and then, and 
 • Gemini Help, Personal Intelligence and Connected Apps: https://support.google.com/gemini/answer/16836988
 
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+
+Music: "Backbay Lounge", "Easy Lemon", "Almost in F", "Windswept", "Enchanted Journey", "At Rest" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+Sound effects: FSD50K (CC0).
