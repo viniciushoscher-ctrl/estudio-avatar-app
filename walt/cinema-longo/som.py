@@ -83,6 +83,15 @@ def clipe(c, folga):
     if len(c["arg"]) > 1:
         alvo = [norm(z) for z in c["arg"][1:]]; i = next(q for q in range(len(P)) if [norm(z) for z in P[q:q + len(alvo)]] == alvo); j = i + len(alvo)
     ini, w, src = poe(k, i, j, 9, folga); CEN.append(dict(c, ini=ini, src=src)); return ini
+def inscricao(c):
+    """pedido de inscrição pronto (pasta/ins/NOME.mp4, NOME.srt, NOME-voz.wav, NOME-clique.wav): entra inteiro, num quadro exato"""
+    global t
+    k = D / "ins" / c["arg"][0]; x, _ = sf.read(f"{k}-voz.wav", dtype="float32"); x = x * (.08 / np.sqrt(np.mean(x[np.abs(x) > .01] ** 2)))
+    t = np.ceil((t + .35) * 25) / 25; pedacos.append((t, x)); CEN.append(dict(c, ini=t + .02, src=0))
+    s = lambda h: sum(float(a) * b for a, b in zip(h.replace(",", ".").split(":"), (3600, 60, 1))); w = []
+    for b in Path(f"{k}.srt").read_text().strip().split("\n\n"):
+        _, h, *tx = b.splitlines(); a, z = map(s, h.split(" --> ")); p = " ".join(tx).split(); w += [(q, round(t + a + (z - a) * i / len(p), 3)) for i, q in enumerate(p)]
+    t += len(x) / SR; LEG.append((t, w))
 for n, l in enumerate(L, 1):
     cs = [c for c in C if c["linha"] == n and not c["mais"]]; P = limpa(l).split(); k = f"{n:03d}"
     pt = tags(l, "p"); cab = bool(pt) and "  " in pt[0]
@@ -98,6 +107,7 @@ for n, l in enumerate(L, 1):
         if cs[z - 1]["tipo"] == "pausa": t += 3.2
         q = z; folga = .22
     for c in [c for c in C if c["linha"] == n and c["mais"]]:
+        if c["tipo"] == "sub": inscricao(c); continue
         clipe(c, .35)
         if c["tipo"] == "qr": t += 2.6
 fim = t + 1.6; v = np.zeros(int(fim * SR) + SR, np.float32)

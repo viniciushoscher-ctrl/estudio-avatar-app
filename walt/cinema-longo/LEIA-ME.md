@@ -18,3 +18,12 @@ Ordem (T = pasta de trabalho fora do repositório, KIT = pasta com sfx/ e mus/):
 
 Sons: FSD50K, só os CC0. Músicas: Kevin MacLeod (incompetech.com), CC BY 4.0, com crédito na descrição.
 Mídia não entra no repositório. `capa.png` é a capa da apostila, copiada da pasta do projeto.
+
+## Pedido de inscrição (perto de 5:00)
+Copie `sub-N.mp4`, `sub-N.srt`, `sub-N-voz.wav` e `sub-N-clique.wav` (pasta producao/ferramentas/pedido-inscricao) para `pasta/ins/` e ponha no cenas.txt, depois de uma fala que fecha um assunto: `23+ . sub sub-3`. O clipe entra inteiro num quadro exato; voz, clique, legenda e tempos seguintes se ajustam sozinhos.
+
+## QR
+Usar sempre com "+" (`13+ . qr v05/fala-029`): sem o "+" ele fica pouco mais de 1 s na tela.
+
+## Tela do iPhone certa para a fala
+O celular fica na última tela aberta. Toda fala com `fone` precisa abrir a sua: `[a: go tela]` no começo e `[a: corta tela @palavra]` para trocar no meio (corte seco). Conferir todas as cenas `fone` em folha antes do 4K.
