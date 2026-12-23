@@ -45,7 +45,7 @@ for nome in T:
         if tipo=='i':
             s=dict(tipo='img',src=k[1],mov=k[2] if len(k)>2 else 'in',z0=1.0,txt=txt)
             us=sum(x.get('src')==k[1] for x in S);s['z0']=[1.0,1.16,1.3,1.1][us%4]
-            if tit and not jap and '›' not in tit and not txt: x,_,b=tit.partition('  ');s['txt']=[dict(html=f'<i>{x}</i>{b or x}',at=.1,pos='be',tam=.95 if len(b)<26 else .8)];jap=True
+            if tit and not jap and '›' not in tit and not txt: x,_,b=tit.partition('  ');s['txt']=[dict(html=f'<i>{x}</i>{b}' if b else x,at=.1,pos='be',tam=.95 if len(b)<26 else .8)];jap=True
         elif tipo=='a': s=dict(tipo='film',src=k[1],s=k[2],txt=txt)
         elif tipo=='f':
             cam=k[1];nf+=1;bg=bgs[nf%len(bgs)]
@@ -53,7 +53,7 @@ for nome in T:
                 cam='lado';ps=[x.strip() for x in tit.split('›')];jap=True
                 txt=[dict(html='<div class=cam>'+''.join(f'<p>{"<em>›</em>" if z else ""}{x}</p>' for z,x in enumerate(ps))+'</div>',at=.1,pos='dir',tam=.78 if max(map(len,ps))<20 else .62)]
             elif cam=='frente' and not txt:
-                if tit and not jap and '›' not in tit: x,_,b=tit.partition('  ');txt=[dict(html=f'<i>{x}</i>{b or x}',at=.1,pos='dir',tam=.8)];jap=True;cam=['lado','frente'][nf%2]
+                if tit and not jap and '›' not in tit: x,_,b=tit.partition('  ');txt=[dict(html=f'<i>{x}</i>{b}' if b else x,at=.1,pos='dir',tam=.8)];jap=True;cam=['lado','frente'][nf%2]
                 else: cam=['meio','meio2','alto'][nf%3]
             elif cam=='perto': cam='zoom2'
             elif cam=='meio': cam='meio2'
