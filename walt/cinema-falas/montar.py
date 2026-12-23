@@ -45,7 +45,7 @@ def camada(f):
     """letreiro/placar de tela cheia: recorte já pré-multiplicado e a posição dele"""
     def faz():
         im = cv2.imread(f, cv2.IMREAD_UNCHANGED); im = im if H == 2160 else cv2.resize(im, (LW, H), interpolation=cv2.INTER_AREA)
-        x, y, w, h = cv2.boundingRect(im[..., 3]); return pre(im[y:y + h, x:x + w]).copy(), x, y
+        x, y, w, h = cv2.boundingRect(im[..., 3]); w, h = max(w, 1), max(h, 1); return pre(im[y:y + h, x:x + w]).copy(), x, y
     return guarda(_g, f, faz, 8)
 def cola(f, c, op=1.0, dy=0, z=1.0):
     s, x, y = c
