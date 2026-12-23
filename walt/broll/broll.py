@@ -18,16 +18,27 @@ from pathlib import Path
 W = Path(__file__).resolve().parent.parent
 UA = "Mozilla/5.0"
 
-PAUSA = 4.0          # segundos entre páginas: a Mixkit bloqueia quem pede rápido demais
+import hashlib, os
+PAUSA = float(os.environ.get("PAUSA", "10"))   # segundos entre páginas: a Mixkit bloqueia quem pede rápido demais
+CACHE = Path(os.environ.get("CACHE_MIXKIT", "/tmp/mixkit-cache")); CACHE.mkdir(exist_ok=True)
 
 def get(url):
-    for i in range(3):
+    """Página da Mixkit, guardada em cache (retomar não pede de novo). Se a Mixkit pedir verificação
+    de navegador, espera 20 min e tenta de novo (até 3 vezes): nunca tenta passar pela verificação."""
+    c = CACHE / hashlib.md5(url.encode()).hexdigest()
+    if c.exists(): return c.read_text()
+    esperas = 0
+    for i in range(6):
         time.sleep(PAUSA)
         r = subprocess.run(["curl", "-s", "-m", "25", "-A", UA, url], capture_output=True, text=True)
         if "Just a moment" in r.stdout[:600]:
-            sys.exit("A Mixkit pediu verificação de navegador (pedidos demais deste endereço). "
-                     "Rode de novo mais tarde, ou em outra máquina (o pod da RunPod ou o PC).")
-        if r.returncode == 0 and r.stdout: return r.stdout
+            esperas += 1
+            if esperas > int(os.environ.get("ESPERAS", "3")):
+                sys.exit("A Mixkit pediu verificação de navegador (pedidos demais deste endereço). "
+                         "Rode de novo mais tarde, ou em outra máquina (o pod da RunPod ou o PC).")
+            print(f"Mixkit pediu verificação; esperando {os.environ.get('ESPERA', '1200')} s ({esperas})", flush=True); time.sleep(int(os.environ.get("ESPERA", "1200"))); continue
+        if r.returncode == 0 and r.stdout:
+            c.write_text(r.stdout); return r.stdout
         time.sleep(5 * (i + 1))
     return ""
 

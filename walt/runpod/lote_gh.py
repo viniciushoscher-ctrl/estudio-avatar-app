@@ -15,7 +15,7 @@ import json, os, shutil, subprocess, sys, time, urllib.error, urllib.parse, urll
 from pathlib import Path
 
 V = sys.argv[1]
-REPO = os.environ.get("GITHUB_REPOSITORY", "viniciushoscher-ctrl/estudio-avatar")
+REPO = os.environ.get("GITHUB_REPOSITORY", "viniciushoscher-ctrl/estudio-avatar-app")
 RAW9 = f"https://raw.githubusercontent.com/{REPO}/claude/walt-video9"
 BOOT = f"https://raw.githubusercontent.com/{REPO}/claude/project-thread-t6i83m/walt/runpod/boot_encadeado.sh"   # blocos em sequência, do último quadro
 IMG = "runpod/pytorch:2.2.0-cu1290-torch291-ubuntu2404"

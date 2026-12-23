@@ -314,7 +314,7 @@ def main():
                 ic = r.get("ic")
                 if ic and not ic.startswith("L:") and not (M / "icones" / f"{ic}.png").exists() and not (M / "apps" / f"{ic}.png").exists() \
                         and ic not in DESENHADOS: G.avisos.append(f"tela {k}: ícone '{ic}' não existe")
-    dados = dict(eventos=ev, telas=telas, cartoes=cartoes, resumo=resumo, fundo=extra.get("fundo"), card=extra.get("card"),
+    dados = dict(eventos=ev, telas=telas, cartoes=cartoes, resumo=resumo, fundo=extra.get("fundo"), liso=extra.get("liso"), card=extra.get("card"),
                  icones=sorted(p.stem for p in (M / "icones").glob("*.png")), apps=sorted(p.stem for p in (M / "apps").glob("*.png")),
                  palco_ini=round(G.ini, 3), palco_fim=round(G.fim, 3), tempos="pecas.json" if pecas else "estimados")
     arq = M / f"eventos-v{v}.json"; arq.write_text(json.dumps(dados, ensure_ascii=False), encoding="utf-8")

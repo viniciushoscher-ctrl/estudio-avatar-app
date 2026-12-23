@@ -3,7 +3,8 @@
 # blocos EM SEQUÊNCIA, cada um partindo do último quadro do anterior (fila_encadeada.py). Precisa de VOZ_ZIP.
 # Uso (dockerArgs): bash -c 'curl -fsSL .../boot_encadeado.sh | bash -s NN'
 V=$1; RAW9=https://raw.githubusercontent.com/viniciushoscher-ctrl/estudio-avatar/claude/walt-video9
-RAWT=https://raw.githubusercontent.com/viniciushoscher-ctrl/estudio-avatar/claude/project-thread-t6i83m/walt/runpod
+# ATENÇÃO (22/12): RAW9 aponta para o repo antigo, bloqueado. setup_pod.sh, comfy.py e a foto do Walt não estão neste repo (a foto é mídia: fica na pasta do projeto). O Walt agora usa clipes prontos, sem LongCat; este script só volta a servir se isso mudar.
+RAWT=https://raw.githubusercontent.com/viniciushoscher-ctrl/estudio-avatar-app/main/walt/runpod
 W=/workspace; mkdir -p $W/st $W/v$V && cd $W
 (nohup python3 -m http.server 8000 -d $W/st >/dev/null 2>&1 &)
 { nvidia-smi --query-gpu=name,memory.total --format=csv,noheader; echo "$(nproc) vCPU"; free -g | awk '/Mem/{print $2" GB RAM"}'; } > st/gpu.txt 2>&1

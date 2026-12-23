@@ -6,7 +6,7 @@
 
 **Thumb:** Walt à direita, olhar de alerta; à esquerda, foto de bar com um homem desfocado olhando por cima do ombro para um iPhone; seta vermelha no código. Texto: "HE SAW YOUR CODE".
 
-**Duração estimada:** 30:12
+**Duração estimada:** 30:52
 
 ## Descrição
 
@@ -17,22 +17,22 @@ Thieves watch people type their iPhone passcode in bars and restaurants, then st
 ## Chapters
 
 0:00 The man two stools down
-1:05 Part 1: The watcher
-4:33 Part 2: Stolen Device Protection
-6:10 Step 2: A better passcode
-6:54 Step 3: Lock the remote control
-7:47 Part 3: The grab
-10:12 Part 4: Find My and Activation Lock
-12:45 Part 5: The text that follows
-15:05 Part 6: Traveling with your phone
-16:25 Part 7: Stealing your number
-19:39 Step 4: A recovery contact
-19:57 Part 8: Lock your money apps
-21:39 Part 9: The first hour
-23:40 Part 10: Protect the whole family
-24:59 Part 11: Myths about phone theft
-26:43 Part 12: Where stolen phones go
-28:29 Recap on one screen
+1:18 Part 1: The watcher
+5:12 Part 2: Stolen Device Protection
+6:49 Step 2: A better passcode
+7:33 Step 3: Lock the remote control
+8:26 Part 3: The grab
+10:51 Part 4: Find My and Activation Lock
+13:24 Part 5: The text that follows
+15:44 Part 6: Traveling with your phone
+17:04 Part 7: Stealing your number
+20:18 Step 4: A recovery contact
+20:36 Part 8: Lock your money apps
+22:18 Part 9: The first hour
+24:19 Part 10: Protect the whole family
+25:38 Part 11: Myths about phone theft
+27:22 Part 12: Where stolen phones go
+29:08 Recap on one screen
 
 ## 📚 Sources
 

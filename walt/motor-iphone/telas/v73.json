@@ -1313,7 +1313,7 @@
     {
      "cls": "pull",
      "l": "Last successful backup",
-     "f": "<span class=\"last\">Last successful backup: March 14, 2024 at 2:14 AM</span><span class=\"bar\"><span style=\"display:block;height:16px;border-radius:8px;background:#38383A;margin:6px 0 16px;overflow:hidden\"><i style=\"display:block;width:12%;height:100%;background:#0A84FF\"></i></span><span data-vk=\"bk|prog\"></span></span>"
+     "f": "<span class=\"last\">Last successful backup: December 22, 2026 at 2:14 AM</span><span class=\"bar\"><span style=\"display:block;height:16px;border-radius:8px;background:#38383A;margin:6px 0 16px;overflow:hidden\"><i style=\"display:block;width:12%;height:100%;background:#0A84FF\"></i></span><span data-vk=\"bk|prog\"></span></span>"
     },
     {
      "h": "All Device Backups",
@@ -2975,8 +2975,21 @@
     ]
    ],
    "rod": "Walter Harper Tips",
-   "fundo": "radial-gradient(110% 90% at 50% 25%,#1b2c45,#060b14)"
+   "fundo": "radial-gradient(60% 85% at 50% 42%,#21406b,#0a1220) center/3840px 2160px"
+  },
+  "labels": {
+   "tipo": "html",
+   "html": "<h3>Three labels</h3><div style=\"position:absolute;left:0;right:0;top:360px\"><div style=\"margin:0 130px 70px;height:400px;border-radius:70px;background:rgba(255,255,255,.08);display:flex;align-items:center;gap:70px;padding:0 70px\"><div style=\"flex:none;width:560px;height:190px;border-radius:95px;background:#34C759;color:#111;font:800 92px/190px Inter;text-align:center\">SET IT</div><div style=\"font:600 74px/1.25 Inter;color:#fff\">Do something<br>today</div></div><div style=\"margin:0 130px 70px;height:400px;border-radius:70px;background:rgba(255,255,255,.08);display:flex;align-items:center;gap:70px;padding:0 70px\"><div style=\"flex:none;width:560px;height:190px;border-radius:95px;background:#FFD60A;color:#111;font:800 92px/190px Inter;text-align:center\">CHECK IT</div><div style=\"font:600 74px/1.25 Inter;color:#fff\">Just take<br>a look</div></div><div style=\"margin:0 130px 70px;height:400px;border-radius:70px;background:rgba(255,255,255,.08);display:flex;align-items:center;gap:70px;padding:0 70px\"><div style=\"flex:none;width:560px;height:190px;border-radius:95px;background:#B8BCC6;color:#111;font:800 92px/190px Inter;text-align:center\">LEAVE IT</div><div style=\"font:600 74px/1.25 Inter;color:#fff\">Don't give it<br>another thought</div></div></div>",
+   "fundo": "radial-gradient(60% 85% at 50% 42%,#21406b,#0a1220) center/3840px 2160px"
   }
  },
- "fundo": "radial-gradient(110% 90% at 50% 25%,#1b2c45,#060b14)"
+ "fundo": "radial-gradient(60% 85% at 50% 42%,#21406b,#0a1220) center/3840px 2160px",
+ "liso": 1,
+ "remendos": {
+  "settings": {
+   "Apple Intelligence & Siri": {
+    "l": "Siri"
+   }
+  }
+ }
 }

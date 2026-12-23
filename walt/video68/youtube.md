@@ -1,4 +1,4 @@
-# Vídeo 68 (longo, 39:52) — YouTube
+# Vídeo 68 (longo, 38:20) — YouTube
 
 Partes: 18, 17, 13, 23. Montado por walt/longos/montar_longo.py (L09.json).
 
@@ -11,39 +11,44 @@ If You Fell Right Now, Would Your iPhone Get You Help in Time?
 ## Descrição
 Get your iPhone ready to call for help if you fall, then spot a fake bank website before it gets your password, add up what your iPhone really costs each month, and use the hidden Back Tap button. For iPhone users over 60.
 
-📘 The Phone Security Guide, my printable workbook (big letters, a box to check for every step):
+📘 The Phone Security Guide, my printable workbook with 45 methods for your phone (saving money, scam calls, privacy, bigger text, emergencies), with boxes to tick:
 https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ⏱️ Chapters
 0:00 If you fell right now
-0:54 PART 1: If you fell right now
-2:40 0:10 The countdown
-3:23 1:00 The call connects
-5:11 10:00 Help arrives
-5:48 What if · on your evening walk
-7:18 What if · in the car
-8:04 What if · no signal at all
-8:57 Practice · the safe squeeze
-10:01 PART 2: Spot the fake bank website
-10:41 Before we play · find the address bar
-11:17 Round 1 · Real or fake?
-12:20 Round 2 · Real or fake?
-13:25 Round 3 · Real or fake?
-14:24 Round 4 · Real or fake?
-15:46 Guard · Fraudulent Website Warning - ON
-16:16 Guard · Block Pop-ups - ON
-16:49 Guard · Prevent Cross-Site Tracking - ON
-20:18 PART 3: What your iPhone really costs each month
-20:58 Place 1 Your subscriptions list
-22:25 Cut Cancel what you don't use
-23:45 Place 2 Your purchase history
-25:27 Lock it Face ID for purchases
-26:20 Place 3 reportaproblem.apple.com
-27:58 Careful Fake renewal emails
-28:42 Our example before and after
-29:48 PART 4: Knock twice on the back of your iPhone
-37:11 Extra The space bar trick
-38:00 Extra AssistiveTouch
+1:06 The squeeze: calling for help from the floor
+3:01 The countdown
+3:44 When the call connects
+5:33 When help arrives
+6:10 What if you fall on your evening walk
+7:28 What if it happens in the car
+8:14 What if there's no signal
+9:00 Practice it safely
+10:47 Real or fake? Find the address bar
+11:18 Fake website, round 1
+12:14 Fake website, round 2
+13:20 Fake website, round 3
+14:18 Fake website, round 4
+15:33 Switch on the fake website warning
+16:11 Block pop-ups
+16:40 Stop websites from following you
+20:13 What your iPhone really costs each month
+20:47 Place 1: your subscriptions
+22:15 Cancel what you don't use
+23:30 Place 2: your purchase history
+25:15 Face ID for purchases
+25:59 Place 3: ask Apple for your money back
+27:25 Watch out for fake renewal emails
+28:09 Adding it all up
+29:13 The hidden button on the back
+29:51 Turn on Back Tap
+31:06 Read tiny print with a double tap
+32:23 Save proof of a scary pop-up
+33:48 Light up a dark parking lot
+35:55 The space bar trick
+36:36 The floating button (AssistiveTouch)
+
+Walt's stories are told by the channel's presenter character.
 
 📚 Sources
 - Use Emergency SOS on your iPhone (Hold and Release, 5 presses, emergency contacts): https://support.apple.com/en-us/104992
@@ -67,3 +72,10 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 - Use AssistiveTouch on iPhone (iOS 26): https://support.apple.com/guide/iphone/use-assistivetouch-iph96b21954/26/ios
 - Use AssistiveTouch on your iPhone, iPad, or iPod touch: https://support.apple.com/111794
 - iPhone User Guide (typing and editing text with the onscreen keyboard): https://support.apple.com/guide/iphone/welcome/ios
+
+## 🎵 Music
+
+"Bossa Antigua", "Carefree", "Daily Beetle", "Dreamy Flashback", "Easy Lemon", "Fluffing a Duck", "Investigations", "Laid Back Guitars", "Life of Riley", "Local Forecast - Elevator", "Porch Swing Days - slower", "Sneaky Snitch", "Somewhere Sunny", "Wholesome", "Windswept"
+Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+https://creativecommons.org/licenses/by/4.0/
