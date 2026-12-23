@@ -272,7 +272,8 @@
 104 . lista bonus 3
 104 :Social img cadeado dir z1.1 "Your name + your<br><b>Social Security</b>"
 104 :he img ladrao_ri dir z1.2 "He files<br><b>before you do</b>"
-104 :So numero 000000 "A <b>secret number</b>, new every year"
+104 :So numero 6 digits "A <b>secret number</b>, new every year"
+104 :And#4 img cadeado esq z1.25 "Without it,<br><b>nobody files</b>"
 105 . img cadeado in z1.2 "An <b>Identity<br>Protection PIN</b>"
 105 :And#1 img calendario80 esq z1.1 "Closed until<br><b>mid January</b>"
 106 . img w_nao in z1.2 "Never give it<br><b>to a caller</b>"

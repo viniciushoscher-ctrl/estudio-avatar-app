@@ -33,8 +33,8 @@ def lst(bg,nome,n):
     return G(bg,(0,o),som='toques')
 def marcas(bg,n): return G(bg,(0,dict(k='marcas',tit='Your <b>points</b> today',tot=10,on=list(range(1,n+1)))),som='toques')
 def gt(bg,num,sub):
-    f=560 if len(num)<=4 else 430 if len(num)<=7 else 300
-    return G(bg,(0,dict(k='gt',tam=f,html=f'<b>{num}</b><div style="font-size:{170/f:.2f}em;letter-spacing:-4px;margin-top:.25em;font-weight:800;color:#fff">{re.sub("</?b>","",sub)}</div>')),som='grave')
+    f=820 if len(num)<=2 else 720 if len(num)<=4 else 560 if len(num)<=8 else 400
+    return G(bg,(0,dict(k='gt',tam=f,html=f'<b>{num}</b><div style="font-size:{215/f:.2f}em;letter-spacing:-4px;margin-top:.25em;font-weight:800;color:#fff">{re.sub("</?b>","",sub)}</div>')),som='grave')
 FUNDO={**{n:'margaret' for n in range(8,16)},34:'folha_papel',35:'folha_papel',36:'folha_papel',37:'clube_jardim',38:'placa_estrada',**{n:'cafe_manha' for n in range(52,57)},**{n:'caminho_correio' for n in range(59,64)},68:'sapataria',85:'porao',1:'casa_margaret'}
 CE=[]
 for l in open('/home/user/c80/cenas.txt',encoding='utf-8').read().split('[imagens]')[0].splitlines():
