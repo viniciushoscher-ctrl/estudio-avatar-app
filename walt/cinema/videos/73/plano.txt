@@ -12,7 +12,7 @@
 12| f:meio,down ; @type+-.1 f:abre "Type <b>a word</b>"@type ; @i+-.1 i:d12_lupa,dir
 13| i:d13_dedos "Hear “set it”?<br><b>Hold up a finger</b>"@finger ; @at+-.1 R
 14| c "<b>45 methods</b><br>boxes to tick"@methods
-15| q
+15| @+-1.0 q
 16| i:d16_escudo ; @it's+-.1 i:d16_escudo,dir,1.2 "Some switches<br><b>protect you</b>"@protecting ; @that's+-.1 f:meio
 17| L:1,d17_aviao,"Airplane Mode<br><u class=l>LEAVE IT</u>" ; @it+-.1 f
 18| i:d02_silencio,dir,1.1 ; @look+-.1 f:zoom ; @a+-.1 f:abre "Orange plane?<br><b>Tap it off</b>"@tap
