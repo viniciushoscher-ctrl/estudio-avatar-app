@@ -23,7 +23,7 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 6:30 #5 Show Previews
 7:24 #6 Precise Location
 8:28 #7 Siri When Locked
-9:17 Recap 7 settings to turn off
+9:17 Recap: 7 settings to turn off
 9:51 PART 2: Who can see your photos and contacts
 10:19 #1 Apps that see all your photos
 11:51 #2 Apps that copied your address book
@@ -31,19 +31,19 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 13:48 #4 Apps that map your house
 14:41 #5 Discoverable by Others
 15:40 #6 See what apps really do
-16:45 Recap 6 scary privacy settings
+16:45 Recap: 6 scary privacy settings
 17:16 PART 3: System Services, the hidden screen
 17:35 Getting there
-19:07 Pile 1 Safe to turn off
-20:20 Pile 2 Leave these ON
-22:03 Pile 3 It depends
-23:06 Bonus Status Bar Icon
-24:02 Recap System Services
+19:07 Pile 1: Safe to turn off
+20:20 Pile 2: Leave these ON
+22:03 Pile 3: It depends
+23:06 Bonus: Status Bar Icon
+24:02 Recap: System Services
 24:40 PART 4: Emails that spy on you
-26:12 Fix 1 Protect Mail Activity - ON
-27:09 Fix 2 Block All Remote Content
-28:08 Fix 3 Hide My Email
-29:46 Fix 4 Read the real address
+26:12 Fix 1: Protect Mail Activity - ON
+27:09 Fix 2: Block All Remote Content
+28:08 Fix 3: Hide My Email
+29:46 Fix 4: Read the real address
 
 📚 Sources
 - Analytics & Privacy: https://www.apple.com/legal/privacy/data/en/device-analytics/
