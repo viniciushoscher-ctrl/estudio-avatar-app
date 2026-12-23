@@ -15,6 +15,9 @@ if falta:
         E[P[k]]=r[0].clone(); print('emb',k,round(time.time()-t,1),flush=True)
     torch.save(E,emb);del p;gc.collect()
 p=Flux2KleinPipeline.from_pretrained(M,text_encoder=None,tokenizer=None,torch_dtype=torch.bfloat16)
+# pesos copiados para páginas grandes de memória, em vez do arquivo mapeado: passo bem mais rápido
+with torch.no_grad():
+    for q in p.transformer.parameters(): q.data=q.data.clone()
 # VAE em channels_last: decodifica em 5 s em vez de 17 s, mesma imagem
 p.vae.to(memory_format=torch.channels_last);_d=p.vae.decode;p.vae.decode=lambda z,*a,**k:_d(z.contiguous(memory_format=torch.channels_last),*a,**k)
 # cenas w_*: o próprio Walt, com a foto oficial dele como referência
