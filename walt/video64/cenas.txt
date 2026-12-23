@@ -154,7 +154,7 @@
 193: f L "Your calls~*still work*" / Calls@ i b14 lento
 194: f alvo / It's@ i c17 dir
 195: i c06 lento / The@ i c08 in
-196: p locks 2 "Before the~*doorbell*" / Photo@ i c05 dir
+196: p locks 2 "Before the *bell*" / Photo@ i c05 dir
 197: p locks 4 "*Ready*!"
 198: i a11 lento / Then@ i c19 in / so@ i c05 lento
 199: i d19 in "One more *part*" / and@ i d01 lento
@@ -205,7 +205,7 @@
 254: f L / Invite@ i d31 in "Up to *5* people"
 255: f alvo / Like@ i d01 in "A *shared* shoebox"
 256: i d27 dir / You'll@ i d27 lento
-257: p keys 1 "Just *one* thing~tonight"
+257: p keys 1 "Just *one* tonight"
 258: p keys 2 "*Print* the key" / and@ i d32 in / tell@ p keys 3 "*Tell* them"
 259: i d32 dir / Everything@ i d29 in
 260: p all 4 "The *whole* guide" / and@ i d10 in

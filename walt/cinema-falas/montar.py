@@ -121,6 +121,7 @@ def quadro(s, i, cap=None):
         if q > 0:
             if x["pos"] == "be": f = sombra_texto(f, ez(q))
             f = cola(f, camada("fr/" + arq), ez(q), (1 - ez(q)) * 46 * K, 1 + .012 * p)
+    if s["id"] == L[-1]["id"] and N - i < 32: f = cv2.convertScaleAbs(f, alpha=max(0, (N - i - 3) / 29))   # o vídeo termina escurecendo
     return f
 def leitor(s):
     if s["tipo"] == "walt": arq = CLIPES / f"{s['clipe']}-4k.mp4"; de = s["src"] + s["ini"] - s["base"]; vf = f"fps=25,scale={LW}:{H}:flags=area"
