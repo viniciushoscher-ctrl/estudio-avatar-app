@@ -252,14 +252,17 @@ class Linha:
                 m = re.search(r"\s*@([\w'-]+)(?:#(\d+))?$", arg); sinc = False
                 if m:
                     arg = arg[:m.start()]; q = [w for p0, w in self.PAL.get(n, []) if p0 == m.group(1).lower()][int(m.group(2) or 0):]
-                    if q: sinc = True; t = max(t, q[0] - {"tap": 1.1, "hl": 0.3, "on": 1.5, "off": 1.5, "check": 1.5, "hold": 0.4}.get(verbo, 0.2))
+                    if q: sinc = True; t = max(t, q[0] - {"tap": 1.1, "hl": 0.3, "on": 1.5, "off": 1.5, "check": 1.5, "hold": 0.4, "corta": 0.12}.get(verbo, 0.2))
                     else: self.aviso(n, f"palavra '{m.group(1)}' não está na fala")
                 if verbo == "hl" and self.card and not self.acha(arg):
                     continue                             # destaque de algo do cartão aberto: o cartão fica
                 if verbo not in ("card", "reveal", "stamp") and self.card:
                     self.ev(ini - 0.2, "card", c=None); self.card = None
-                if verbo == "go" and n in self.CORTE and (k, v) == acoes[0] and arg in self.T and not self.T[arg].get("alias"):
+                if verbo == "go" and n in self.CORTE and (k, v) == next((x for x in acoes if not x[1].startswith("card ")), None) and arg in self.T and not self.T[arg].get("alias"):
                     self.mostra(ini - 0.4, arg)            # o celular entra num corte: já na tela certa, sem mostrar o caminho
+                elif verbo == "corta":                       # corte seco para a tela, sem mostrar o caminho
+                    if arg in self.T: self.mostra(t, arg)
+                    else: self.aviso(n, f"tela '{arg}' não existe")
                 elif verbo == "go": t = self.vai(t, arg, n)
                 elif verbo == "root" and n in self.CORTE: self.mostra(ini - 0.4, "settings")      # o celular entra num corte: já na lista de Ajustes
                 elif verbo == "root":

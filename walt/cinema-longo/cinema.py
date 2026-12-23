@@ -100,8 +100,9 @@ def quadro(c, i, cap=None):
         if QRI is None: QRI = cv2.resize(cv2.imread(QR), (W, H), interpolation=cv2.INTER_AREA)
         z = 1 + .035 * min(1, (t - .9) / 7) + .05 * (1 - ez((t - .9) / .4)); return cv2.warpAffine(QRI, np.float32([[z, 0, W / 2 * (1 - z)], [0, z, H / 2 * (1 - z)]]), (W, H), flags=cv2.INTER_LINEAR)
     else:
-        f = cap(i); corte = N > 105 and i > N * .52; z = (1.0 if id % 2 else 1.1) * (1.17 if corte else 1) * (1 + .03 * p)   # fala longa: corta para mais perto
+        f = cap(i); corte = N > 105 and i > N * .52; z = 1 if tp == "sub" else (1.0 if id % 2 else 1.1) * (1.17 if corte else 1) * (1 + .03 * p)   # fala longa: corta para mais perto
         if z > 1: h, w = f.shape[:2]; f = cv2.warpAffine(f, np.float32([[z, 0, -(w - w / z) / 2 * z], [0, z, -(h - h / z) * .22 * z]]), (W, H), flags=cv2.INTER_LINEAR)
+    if tp == "sub": return f
     f = fin(f, i, tp not in ("walt", "qr"))
     for x in c["letras"]:
         if t < x["at"] or (x.get("ate") and t >= x["ate"]): continue
@@ -110,7 +111,7 @@ def quadro(c, i, cap=None):
         f = cola(f, x["png"], e, (1 - e) * 46 * K, 1 + (.03 * max(0, 1 - (t - x["at"]) / .16) if x.get("seco") and pos == "p" else 0) + (.5 * (1 - e) if x.get("bate") else 0))
     return f
 def walt(c):
-    p = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", f"{max(0, c['src']):.3f}", "-i", CL + c["arg"][0] + "-4k.mp4", "-vf", f"scale={W}:{H}:flags=area", "-f", "rawvideo", "-pix_fmt", "bgr24", "-"], stdout=subprocess.PIPE); st = {"f": np.zeros((H, W, 3), np.uint8)}
+    p = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", f"{max(0, c['src']):.3f}", "-i", str(D / f"ins/{c['arg'][0]}.mp4") if c["tipo"] == "sub" else CL + c["arg"][0] + "-4k.mp4", "-vf", f"scale={W}:{H}:flags=area", "-f", "rawvideo", "-pix_fmt", "bgr24", "-"], stdout=subprocess.PIPE); st = {"f": np.zeros((H, W, 3), np.uint8)}
     def cap(_):
         x = p.stdout.read(W * H * 3)
         if len(x) == W * H * 3: st["f"] = np.frombuffer(x, np.uint8).reshape(H, W, 3)
@@ -119,7 +120,7 @@ def walt(c):
 if os.environ.get("QUADROS"):
     os.makedirs(SAI, exist_ok=True)
     for c in L[a:b + 1]:
-        N = round((c["fim"] - c["ini"]) * FPS); i = min(N - 1, int(N * float(os.environ["QUADROS"]))); cap, pr = walt(c) if c["tipo"] in ("walt", "qr") else (None, None)
+        N = round((c["fim"] - c["ini"]) * FPS); i = min(N - 1, int(N * float(os.environ["QUADROS"]))); cap, pr = walt(c) if c["tipo"] in ("walt", "qr", "sub") else (None, None)
         if cap:
             for _ in range(min(i, 40)): cap(0)
         cv2.imwrite(f"{SAI}/{c['id']:04d}.jpg", quadro(c, i, cap), [1, 88])
@@ -129,7 +130,7 @@ else:
         "-crf", os.environ.get("CRF", "20"), "-maxrate", os.environ.get("TETO", "9M"), "-bufsize", "27M", "-pix_fmt", "yuv420p", "-threads", "3", SAI] + ([] if not os.environ.get("LEVE") else   # cópia leve 1080p para aprovação, junto com o 4K
         ["-vf", "scale=1920:-2:flags=area,hqdn3d=2:1.5:4:4", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "1750k", "-bufsize", "6M", "-pix_fmt", "yuv420p", os.environ["LEVE"]]), stdin=subprocess.PIPE)
     for c in L[a:b + 1]:
-        cap, pr = walt(c) if c["tipo"] in ("walt", "qr") else (None, None)
+        cap, pr = walt(c) if c["tipo"] in ("walt", "qr", "sub") else (None, None)
         for i in range(round((c["fim"] - c["ini"]) * FPS)): e.stdin.write(quadro(c, i, cap).tobytes())
         if pr: pr.kill()
     e.stdin.close(); sys.exit(e.wait())
