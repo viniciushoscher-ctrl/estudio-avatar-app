@@ -20,3 +20,11 @@ _a = _p.Path(__file__).resolve().parent.parent / 'motor-iphone' / 'eventos-v86.j
 if not any(x.get('l') == 'Reply-to address' for x in _e['eventos']):
     _e['eventos'].append({'t': 906.3, 'op': 'hl', 'l': 'Reply-to address'}); _e['eventos'].sort(key=lambda x: x['t'])
     _a.write_text(_j.dumps(_e, ensure_ascii=False))
+
+# conferência marca amarela x fala: ligar a marca e o letreiro à palavra certa
+_L = _e['eventos'] = [x for x in _e['eventos'] if not (x['op'] == 'hl' and x.get('l') == 'Recovery email changed' and x['t'] == 407.17)]
+if not any(x['t'] == 408.9 for x in _L):
+    _L += [{'t': 406.75, 'op': 'hl', 'l': 'New sign-in'}, {'t': 408.9, 'op': 'hl', 'l': 'Recovery email changed'}, {'t': 1324.95, 'op': 'hl', 'l': None}]
+    _L.sort(key=lambda x: x['t']); _a.write_text(_j.dumps(_e, ensure_ascii=False))
+S = json.load(open(p)); S[385]['txt'] = []; S[387]['txt'] = [dict(html='6. The<br><b>second lock</b>', at=.2, pos='be')]
+json.dump(S, open(p, 'w'), ensure_ascii=False)
