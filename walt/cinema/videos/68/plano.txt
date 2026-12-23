@@ -2,7 +2,7 @@
 2| f ; @without+-.1 i:e02_aperta "Without<br><b>unlocking it</b>"@unlocking ; @and+-.1 f:meio
 3| f:pe ; @thieves+-.1 i:e03_ladrao "Thieves have<br><b>one too</b>"@one
 4| i:e04_moedas ; @$21+-.1 f:abre "<b>$21</b><br>a month"+.1
-5| i:e07_sol ; @your+-.1 i:e05_tapete ; @your#1+-.1 i:e06_sozinha,lento,1.2 ; @the#3+-.1 i:e05b_bolso ; @surely+-.1 i:e01_chao,dir,1.2 "Surely it<br><b>knows?</b>"@knows
+5| i:e07_sol ; @your+-.1 i:e05_tapete ; @your#1+-.1 i:e06_sozinha,lento,1.2 ; @the#2+-.1 i:e05b_bolso ; @surely+-.1 i:e01_chao,dir,1.2 "Surely it<br><b>knows?</b>"@knows
 6| i:e06_sozinha,in,1.4 "It <b>doesn't</b>"+.1 ; @your+-.1 f:meio ; @it#1+-.1 i:w_aperta,dir,1.15 "One <b>move</b>"@move
 7| i:e26_central ; @the#1+-.1 i:e28_filha ; @most+-.1 i:e34_vizinha ; @we'll+-.1 i:e59_abraco,dir,1.1
 8| w ; @first+-.05 p:0,"First, <b>five things</b> to set up" ; @then+-.1 i:e61_gemeas "A <b>fake</b> bank"@fake ; @what+-.1 i:e177_pote "The <b>real cost</b>"@costs ; @and+-.1 i:e186_batida "A <b>hidden</b> button"@hidden
@@ -11,7 +11,7 @@
 12| f
 13| i:e01_chao,esq,1.15 ; @you+-.1 h:sos "Side button +<br><b>volume button</b>"@volume ; @both+-.2 h:lados
 14| i:e02_aperta,lento,1.25 ; @the+-.1 f ; @when+-.1 f:abre "<b>Let go</b>,<br>it calls"@go ; @you#2+-.1 f:meio
-15| f ; @then+-.1 h:direita "Side button<br><b>5 times</b>"@five#1
+15| f ; @then+-.1 h:direita "Side button<br><b>5 times</b>"@5#1
 16| i:e16_treme "Why <b>both?</b>"+.1 ; @on+-.1 i:e14_segura,dir,1.1
 17| f:meio
 18| i:e18_mao ; @hold+-.1 p:2,"<b>2</b> ready, 3 to go"
@@ -127,7 +127,7 @@
 130| f
 131| i:e122_envelope,lento,1.1 "Let's <b>add</b>"@math ; @i'll+-.1 f:meio
 132| f ; @$9+-.1 f:abre "<b>$9.99</b>"+.1
-133| i:e133_chuva ; @4+-.1 f ; @that+-.1 f:abre "<b>$14.98</b>"+.6
+133| i:e133_chuva ; @$4+-.1 f ; @that+-.1 f:abre "<b>$14.98</b>"+.6
 134| i:e141_fotos ; @$2+-.1 f ; @add+-.1 f:abre "<b>$17.97</b>"+.7
 135| f ; @when+-.1 f:abre "<b>$39.99</b><br>a year"+.7
 136| i:e04_moedas,in,1.1 ; @so+-.1 i:e123_conta,in,1.15 "<b>$21.30</b><br>every month"+.6
@@ -168,7 +168,7 @@
 174| f ; @and+-.1 i:e117_cartao,esq,1.15
 175| i:e122_envelope,in,1.3 "We started at<br><b>$21.30</b>"@started
 176| i:e137_poeira,dir ; @we#1+-.1 f:meio ; @we#2+-.1 i:e141_fotos,esq "Now:<br><b>$2.99</b>"@that's
-177| i:e177_pote,in "<b>$18</b> a month<br>back"@pocket ; @over+-.1 i:e177_pote,dir,1.2 "<b>$200+</b><br>a year"@200
+177| i:e177_pote,in "<b>$18</b> a month<br>back"@pocket ; @over+-.1 i:e177_pote,dir,1.2 "<b>$200+</b><br>a year"@$200
 178| i:e122_envelope,esq,1.2 ; @but+-.1 f:meio
 179| i:e64_jogo,dir,1.1 "Quick <b>quiz</b>"@quiz ; @where+-.1 i:e123_conta,lento
 180| f:abre "<b>Settings</b><br>your name<br>Subscriptions"+.1

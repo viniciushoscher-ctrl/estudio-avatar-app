@@ -1,9 +1,9 @@
 #!/bin/bash
-# render_l.sh NN [ALTURA] (na pasta amNN): 4 partes em paralelo, por quadros iguais; junta com o som em final-NN.mp4. Parte pronta é pulada.
+# render_l.sh NN [ALTURA] (na pasta amNN): 24 partes, 4 em paralelo, por quadros iguais (um desligamento custa pouco); junta com o som em final-NN.mp4. Parte pronta é pulada.
 V=$1; H=${2:-2160}; PY=${PY:-/home/user/venv/bin/python}; mkdir -p partes
-$PY - <<'P' > partes/faixas.txt
+[ -s partes/faixas.txt ] || $PY - <<'P' > partes/faixas.txt
 import json
-L=json.load(open('shots.json'));d=[s['fim']-s['ini'] for s in L];T=sum(d);N=8;a=0;ac=0;k=1
+L=json.load(open('shots.json'));d=[s['fim']-s['ini'] for s in L];T=sum(d);N=24;a=0;ac=0;k=1
 for i,x in enumerate(d):
     ac+=x
     if ac>=T*k/N or i==len(d)-1: print(k-1,a,i);a=i+1;k+=1
