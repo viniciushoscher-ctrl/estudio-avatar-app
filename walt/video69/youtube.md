@@ -6,7 +6,7 @@
 
 **Thumb:** Walt à direita, sério, apontando para uma parede de monitores escura com uma lista de nomes; um nome circulado em vermelho. Texto grande: "YOUR NAME IS ON THIS LIST".
 
-**Duração:** 32:35
+**Duração:** 30:15
 
 ## Descrição
 
@@ -23,17 +23,17 @@ Free help if it happens to you:
 ## Chapters
 
 0:00 Why your name is on a list
-1:14 Part 1: Inside a scam office
-6:54 iPhone wall #1: Screen Unknown Callers
-8:27 Part 2: The three buttons
-15:02 iPhone wall #2: Report Junk
-16:16 Part 3: Follow the money
-19:09 iPhone wall #3: Stolen Device Protection
-20:09 Part 4: Give them less
-23:21 Part 5: Six calls you'll get this year
-27:06 Part 6: The first hour
-27:59 Who to call: Free help
-30:36 Recap: Off the list
+1:09 Part 1: Inside a scam office
+6:23 iPhone wall #1: Screen Unknown Callers
+7:46 Part 2: The three buttons
+13:47 iPhone wall #2: Report Junk
+15:15 Part 3: Follow the money
+17:54 iPhone wall #3: Stolen Device Protection
+18:54 Part 4: Give them less
+21:52 Part 5: Six calls you'll get this year
+25:13 Part 6: The first hour
+26:06 Who to call: Free help
+28:31 Recap: Off the list
 
 ## 📚 Sources
 
@@ -50,4 +50,5 @@ Free help if it happens to you:
 • Apple, screen unknown callers and Live Voicemail: https://support.apple.com/guide/iphone/iph3c99490c5/ios
 • FTC, younger adults report losing money more often, older adults lose more: https://consumer.ftc.gov/consumer-alerts/2026/11/new-report-ftcs-work-protect-older-adults
 
-Archival footage: Prelinger Archives, archive.org (public domain).
+Music: "I Can Feel it Coming", "Lightless Dawn", "Ossuary 6 - Air", "Long Note Two", "Dark Times" and "Echoes of Time v2" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+Sound effects: FSD50K (CC0).

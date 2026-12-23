@@ -6,7 +6,7 @@
 
 **Thumb:** Walt sério à direita, segurando um iPhone com cadeado vermelho enorme na tela; à esquerda, um porta-retrato de família desfocado. Texto: "LOCKED FOREVER?".
 
-**Duração estimada:** 30:04
+**Duração:** 30:09
 
 ## Descrição
 
@@ -19,21 +19,21 @@ This video is general information, not legal advice. Talk to your lawyer about y
 ## Chapters
 
 0:00 Could your family get into your phone?
-1:00 Part 1: The locked phone
-3:32 Step 1: Legacy Contact
-6:05 Step 2: Recovery Contact
-7:00 Step 3: Make sure there's a copy
-7:52 Step 4: The old phones in the drawer
-8:46 Part 2: Email, Google, and Facebook
-10:57 Part 3: The envelope
-13:45 Part 4: A will for your digital life
-15:20 Part 5: Keep the phone number alive
-17:20 Part 6: Share the photos now
-19:28 Part 7: The scams that follow a funeral
-21:26 Part 8: How to bring it up
-23:01 Step 5: Medical ID
-24:23 Part 9: If you're the family
-27:48 Recap on one screen
+1:14 Part 1: The locked phone
+4:03 Step 1: Legacy Contact
+6:41 Step 2: Recovery Contact
+7:34 Step 3: Make sure there's a copy
+8:23 Step 4: The old phones in the drawer
+9:15 Part 2: Email, Google, and Facebook
+11:30 Part 3: The envelope
+14:34 Part 4: A will for your digital life
+15:57 Part 5: Keep the phone number alive
+17:40 Part 6: Share the photos now
+19:34 Part 7: The scams that follow a funeral
+21:39 Part 8: How to bring it up
+23:16 Step 5: Medical ID
+24:33 Part 9: If you're the family
+27:55 Recap: A love letter in advance
 
 ## 📚 Sources
 
@@ -50,4 +50,7 @@ This video is general information, not legal advice. Talk to your lawyer about y
 • California Attorney General, identity theft and the deceased (credit bureaus): https://www.oag.ca.gov/idtheft/facts/deceased
 • University of Manitoba Digital Death Directory (Google): https://digitaldeathdirectory.cs.umanitoba.ca/platforms/google
 
-Archival footage: Prelinger Archives, archive.org (public domain). Walt's stories are told by the channel's presenter character.
+Walt's stories are told by the channel's presenter character.
+
+Music: "At Rest", "Heartbreaking", "Meditation Impromptu 02", "Bittersweet", "Sincerely", "Peaceful Desolation" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+Sound effects: FSD50K (CC0).

@@ -111,7 +111,7 @@ def norm(x): r=np.sqrt((x**2).mean());return x*(db(-20)/r)
 while p<N:
     m=norm(filt(ler(f'{C}mus/{MUS[i%len(MUS)]}.mp3'),45));usadas.append((MUS[i%len(MUS)],p/SR));i+=1
     e=np.sqrt((m**2).mean(1));vivo=np.where(np.convolve(e[::480],np.ones(50)/50,'same')>db(-45))[0];m=m[vivo[0]*480:vivo[-1]*480]
-    m=env(m,1.5,3.5)[:N-p];mus[p:p+len(m)]+=m;p+=max(1,len(m)-3*SR)
+    m=env(m,1.5,3.5)[:N-p];mus[p:p+len(m)]+=m;p=N if p+len(m)>=N else p+max(SR,len(m)-3*SR)
 g=np.ones(N,np.float32)*db(-13)
 def corta(t0,t1,volta=.9):
     a,b,c,d=[max(0,min(N,int(x*SR))) for x in (t0-.35,t0,t1,t1+volta)];g[a:b]*=np.linspace(1,0,b-a);g[b:c]=0;g[c:d]*=np.linspace(0,1,d-c)

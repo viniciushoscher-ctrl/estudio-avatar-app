@@ -2,14 +2,14 @@ import sys,json,re,os;sys.path.insert(0,'/home/user/cine');os.chdir('/home/user/
 import audio2;from lib import *
 NN='72'
 LN=[l for l in open(f'/home/user/prod/walt/video{NN}/roteiro.txt',encoding='utf-8').read().splitlines() if l.strip()]
-ANTES={1:['v08/fala-093'],8:['v08/fala-113'],9:['v04/fala-005'],15:['v05/fala-029'],33:['v08/fala-103'],40:['v05/fala-033'],75:['v06/fala-059'],104:['v07/fala-080'],111:['v04/fala-012']}
+ANTES={1:['v08/fala-093'],8:['v08/fala-113'],9:['v04/fala-005'],15:['v05/fala-029'],33:['v08/fala-103'],40:['v05/fala-033'],75:['v06/fala-059'],104:['v07/fala-080','v07/fala-081'],111:['v04/fala-012'],144:['v04/fala-013']}
 LUGAR={73:['v06/fala-060'],74:['v06/fala-061'],148:['v04/fala-022']}
 CORTE={'v08/fala-093':("it's",None),'v08/fala-113':("I'm",'Walt.')}
 W=audio2.W
 def seq():
     S=[]
     for n,l in enumerate(LN,1):
-        g=.5 if '[p:' in l else .36
+        g=.8 if '[p:' in l else .64
         if n==7: g=.6
         for c in ANTES.get(n,[]):
             i,j=0,None
@@ -22,7 +22,7 @@ def seq():
         i=2 if n==8 else 0
         S.append((f'{n:03d}',f'{n:03d}',i,None,g,{26:4.5,38:3.5,116:3.5,141:4.0}.get(n,0)))
     return S
-T=audio2.monta(seq());P=Plano(T);A=P.add
+T=audio2.monta(seq(),maxs=.55);P=Plano(T);A=P.add
 def liga(nome,sub='mobile',**k): return dict(tela='liga',nome=nome,sub=sub,**k)
 def sms(de,html,**k): return dict(tela='sms',de=de,html=html,**k)
 def emc(nome,**k): return dict(tela='emc',nome=nome,**k)
@@ -146,6 +146,7 @@ A(101,I('carta_divida','in',tx('<i>SCAM 2</i>The fake <b>debt</b>',.2)),("Here's
 A(102,I('telefonema','in'),('send it',G('telefonema',(0,gt('“Send it to me<br><b>in writing</b>.”',400)),som='ding')),('A real',I('documento' if 0 else 'carta_divida','lento')),('A scammer',F(emc('Collections',fim=.6,s0=44),'telefonema','frente','He <b>hangs up</b>')))
 A(103,I('heranca','in',tx('<i>SCAM 3</i>The surprise<br><b>inheritance</b>',.2)),('Nobody anywhere',I('heranca','lento',tx('<b>Never</b> pay<br>to inherit',1.0),z0=1.15)),('That one',I('criminoso','lento',z0=1.2)))
 A('v07/fala-080',WL(1.0))
+A('v07/fala-081',WL(1.12))
 A(104,F(liga('Unknown Caller'),'meses','frente','Two weeks<br><b>after</b>'),('He was',I('criminoso','in',z0=1.2)),('He wanted',I('cartao','lento')),('I said',I('homem_janela','lento',tx('“Send it to<br><b>my lawyer</b>.”',.2))),('He hung',F(emc('Unknown Caller',fim=.1,s0=71),'meses','texto2')),('There was',G('meses',(0,gt('There was<br><b>never any bill</b>',420)),som='grave')))
 A(105,I('domingo','in',parte(8,'How to<br>bring it up')),('Now the',I('domingo','lento')),('Nobody wants',I('mae_filha','in',tx('The hardest part:<br><b>the talk</b>',.3))))
 A(106,I('ceia','dir',tx('No <b>big speech</b>',.2)),('At Sunday',I('domingo','dir')),('I need',G('domingo',(0,gt('“I need one of you to<br><b>keep a code</b> for me.”',340)),som='ding')))
@@ -186,6 +187,7 @@ for n in range(134,142):
     A(n,G('envelope',(0,rc(n-133)),som='toques'),*x)
 A(142,I('gaveta','in',tx('What my wife<br><b>left behind</b>',.3)),('It was',I('caderneta','in',tx('A <b>$1</b> notebook',.3))),('with every',I('caderneta','lento',z0=1.2)),('I teased',I('varanda','lento')),('When she',I('meses','lento')),('that notebook',I('caderneta','dir')),("She'd done",I('envelope','in',tx('<b>Her</b> envelope',.4))))
 A(143,I('quarto','dir'),('Once it\'s',I('paz','in',tx('You <b>stop worrying</b>',.5))),('You did',I('familia_fotos','lento')))
+A('v04/fala-013',WL(1.0))
 A(144,I('caderno_casa','dir',tx('<b>45 methods</b><br>with boxes to tick',1.2)),('The link',I('caderno_casa','in',tx('Link in the<br><b>description</b>',.1),z0=1.15)))
 A(145,I('amigas','in',tx('Tell me <b>below</b>',.1)),('Or did',I('fone_mao','in')),('Your story',I('mae_filha','lento')))
 A(146,I('chave','in',tx('<b>One</b> step<br>this week',.2)),('Legacy Contact',G('chave',(0,gt('<b>Legacy Contact</b><br>5 minutes',400)),som='ding')))
