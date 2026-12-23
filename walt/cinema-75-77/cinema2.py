@@ -27,15 +27,15 @@ def foto(nome):
         _c[nome]=(im,d.astype(np.float32)/255)
     return _c[nome]
 MV={'in':(0,0,1.0,0,0,1.085),'lento':(0,0,1.03,.004,0,1.085),'dir':(-.016,0,1.07,.016,-.003,1.09),'esq':(.018,0,1.07,-.018,0,1.09)}
-_fc={}
+_fc={};_tp={}
 def foco(nome,d):   # onde está o assunto (parte mais perto da câmera), para o corte fechado
     if nome not in _fc:
-        q=cv2.resize(d,(96,54));m=q>np.quantile(q,.72);y,x=np.nonzero(m);_fc[nome]=(float(np.median(x))/96-.5,float(np.median(y))/54-.5-.06)
+        q=cv2.resize(d,(96,54));m=q>np.quantile(q,.72);y,x=np.nonzero(m);_fc[nome]=(float(np.median(x))/96-.5,float(np.median(y))/54-.5-.06);_tp[nome]=float(np.percentile(np.nonzero(q>np.quantile(q,.6))[0],3))/54-.5
     return _fc[nome]
 def camera(nome,mov,p,t,z0=1.0,par=.011):
     im,d=foto(nome);h,w=im.shape[:2];m=MV[mov];e=p*.75+.25*(p*p*(3-2*p))
     x=m[0]+(m[3]-m[0])*e;y=m[1]+(m[4]-m[1])*e;z=(m[2]+(m[5]-m[2])*e)*z0
-    if z0>1.05: fx,fy=foco(nome,d);lm=.5-.5/z0;x+=float(np.clip(fx*.55,-lm,lm))/.6*.9;y+=float(np.clip(fy*.55,-lm,lm))*.9
+    if z0>1.05: fx,fy=foco(nome,d);lm=.5-.5/z0;x+=float(np.clip(fx*.55,-lm,lm))/.6*.9;y=max(-lm,min(y+float(np.clip(fy*.55,-lm,lm))*.9,_tp[nome]-.06+.5/z0))   # não corta a cabeça
     x+=.0016*np.sin(t*1.7+.4)+.0009*np.sin(t*3.9);y+=.0014*np.sin(t*2.1+1)+.0008*np.sin(t*4.3)   # mão na câmera
     qh,qw=H//12,W//12;v,u=np.mgrid[0:qh,0:qw].astype(np.float32);u=(u+.5)/qw-.5;v=(v+.5)/qh-.5
     dd=cv2.resize(d,(qw,qh),interpolation=cv2.INTER_AREA);dd=cv2.GaussianBlur(dd,(0,0),1.6)-.5
@@ -165,7 +165,7 @@ if SO:
             cv2.imwrite(f'{SAI}/{t:06.2f}.jpg',f,[1,88])
         if pr: pr.kill()
 else:
-    e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset',os.environ.get('PRE','veryfast'),'-crf',os.environ.get('CRF','19'),'-maxrate','16M','-bufsize','32M','-pix_fmt','yuv420p','-threads','3',SAI],stdin=subprocess.PIPE)
+    e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset',os.environ.get('PRE','veryfast'),'-crf',os.environ.get('CRF','19'),'-maxrate','9M','-bufsize','18M','-pix_fmt','yuv420p','-threads','3',SAI],stdin=subprocess.PIPE)
     for s in L[a:b+1]:
         cap,pr=walt(s) if s['tipo']=='walt' else (None,None)
         for i in range(round((s['fim']-s['ini'])*FPS)): e.stdin.write(quadro(s,i,cap).tobytes())
