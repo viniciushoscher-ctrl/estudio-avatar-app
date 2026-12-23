@@ -101,9 +101,9 @@
 102: l "x|0>Report it~*ReportFraud.ftc.gov*" / And#1@ i remedios "Don't start or stop~*on your own*" >own / Call@ i farmaceutico2 "A *2-minute* call" >two-minute
 103: i secretaria "Only~*a voice*" >voice / So@ i igreja_tel "*Call the office*~and ask" >office
 104: i fotos_neto "A picture and~*a little voice*" >picture
-105: i b_poltronas "I know~*how that sounds*" >sounds / But@ i fotos_neto "*Friends only*" >friends
+105: i b_poltronas "The *easy* part" >easy / You@ i fotos_neto "*Friends only*" >friends
 106: i coelho "The machine~*isn't bad*" >bad / There's@ i foto_rasgada "One *torn picture*" >torn / and#1@ i foto_nova "It *mended* it" >mended
-107: i berco "A saw can~*build a crib*" >crib / The@ i etiqueta "The trick is~*not telling you*" >telling
+107: i berco "A saw can~*build a crib*" >crib / Ask@ i mao_pede "What does~*he want*?" >wants
 108: i familia_cel "It isn't~*the crooks*" >crooks / It's@ i primo "It's your~*cousin Pete*" >Pete / So@ i poe_celular "Do I *know this*?~Or just *saw it*?" >know
 109: i primo "“Ha! *Is it real?*”" >real / It@ i familia_cel "Nobody's~*the fool*" >fool
 110: i ri_mensagem "“It *got me*”" >got / And#1@ i irma "“*It got me, too*”" >too
