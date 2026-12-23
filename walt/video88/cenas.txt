@@ -3,7 +3,7 @@
 3: i neto_tela "His *face*.~His *voice*." >face / He@ i neto_cama "He was~*asleep*" >asleep
 4: i urso "Everybody *loved*~the bear" >loved
 5: i lupa "I won't teach you~*to spot them*" >spot / I'm@ i cortina "Something that~*still works*" >still
-6: p truques 0 "*Six* videos" / After@ i plateia_maos "*Real*, or *made*?" >real / One@ i porto "*One* of them~is real" >One
+6: p truques 0 "*Six* videos" / After@ i plateia_maos "*Real*, or *made*?" >real / One@ i porto "*One* of them~is real" >One / And#2@ i cortina "*Three more*~before the curtain falls" >three
 7: i cortina / I#1@ i w_plateia "I only want to know~*I'm at the theater*" >theater
 8: i celular_jardim "First,~*the trick*" >First / Then@ i fios "Then,~*the wires*" >wires
 9: i papel "*Write one to six*" >one / Put@ i escreve "*R* for real~*M* for made" >Put / I@ i dedos "I got *two wrong*" >two
@@ -122,7 +122,7 @@
 123: l "The *four* questions|0>Who’s showing me this?|0>What do they want me to do?|0>Is it in a hurry?|Who>Who else is saying it?"
 124: i farmaceutico "A doctor? Ask~your *own pharmacist*"
 125: i telefone_mesa "A face on a call?~*Hang up. Call back.*"
-126: i etiqueta "*No label?*~It proves nothing."
+126: i etiqueta "*No label?*~It proves nothing." / paper@ b 3 "*45 methods*,~with boxes to tick"
 127: i neto_tela "The *cat* did it" >cat / But@ i galo_inteiro "A word that~*crows*" >crows
-128: i plateia_maos "How many~*out of six*?" >six / And#1@ i baleia3 "Did you miss~*the whale*?" >whale
+128: i plateia_maos "How many~*out of six*?" >six / And#1@ i baleia3 "Did you miss~*the whale*?" >whale / And#2@ i b_poltronas "Come and~*sit with me*" >sit
 129: Ask@ i quatro "Ask your~*four questions*" >four / And@ i baleia2 "When it's a whale,~*enjoy it*" >enjoy
