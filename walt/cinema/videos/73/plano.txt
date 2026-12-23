@@ -131,7 +131,7 @@
 132| f
 133| f ; @if+-.1 i:d129_seguido,esq,1.2 ; @this+-.1 f:abre "Who can see<br><b>what?</b>"@seeing
 134| f ; @i+-.1 f:meio ; @and+-.1 i:d07_porta,dir,1.2 "Under<br><b>your own name</b>"@name
-135| L:21,d135_farmacia,"Wallet & Apple Pay<br><u class=l>LEAVE IT</u>" ; @it's+-.1 f ; @label+-.1 f:meio
+135| L:21,d135_farmacia,"Wallet & Apple Pay<br><u class=c>YOUR CHOICE</u>" ; @it's+-.1 f ; @label+-.1 f:meio
 136| f ; @if+-.1 f:meio
 137| i:d135_farmacia,dir,1.15 ; @hold+-.1 f ; @most+-.1 i:d135_farmacia,in,1.25 "That <b>easy</b>"@easy
 138| L:22,d07_porta,"Your name<br><u class=s>SET IT</u>",1.15 ; @i+-.1 f:meio
