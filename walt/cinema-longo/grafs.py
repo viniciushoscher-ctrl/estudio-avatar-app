@@ -1,6 +1,6 @@
 """python grafs.py NN pasta: completa as cenas (letreiros, passos do caminho, listas, lado e câmera do celular).
 Grava pasta/plano.json (para cinema.py) e pasta/grafs.json (para grafs.js). Rodar depois do telas.js."""
-import sys, json, re, math, cv2
+import sys, os, json, re, math, cv2
 from pathlib import Path
 from plano import roteiro, tags, norm
 nn, D = sys.argv[1], Path(sys.argv[2]); W = Path(__file__).resolve().parent.parent
@@ -38,7 +38,7 @@ for i, c in enumerate(C):
         for v in tags(L[n - 1], "a"):
             if v.startswith("card "): lst = v[5:].strip(); feito = 0
     if c["tipo"] == "img": fundo = c["arg"][0]; c["mov"] = c["arg"][1]; c["z0"] = float(c["arg"][2][1:]) if len(c["arg"]) > 2 else 1.0
-    c["bg"] = c["arg"][0] if c["tipo"] in ("img", "pausa") else fundo or next(z["arg"][0] for z in C if z["tipo"] == "img")
+    c["bg"] = c["arg"][0] if c["tipo"] in ("img", "pausa") else fundo or os.environ.get("FUNDO") or next(z["arg"][0] for z in C if z["tipo"] == "img")
     if c["tipo"] in ("img", "walt", "pausa"):
         for k, (h, at) in enumerate(c["txt"]): T.append(dict(png=graf(f"t{c['id']}_{k}", k="t", html=h, pos="be"), at=at, pos="be"))
     if c["tipo"] == "fone":
