@@ -36,3 +36,6 @@ Kevin MacLeod (incompetech.com), CC BY 4.0, com crédito obrigatório na descri�
 
 ## QR perto dos 2 minutos (regra)
 O cartão do QR entra entre 2:00 e 2:30 e fica de 6 a 8 s. Já escreva o roteiro assim. Num vídeo com o som pronto, `python muda_qr.py P A B [QR0]` move a fala e o cartão para o instante P sem gerar nada de novo (ver o cabeçalho). Depois rode mix.py, entrega.py, render.py (só refaz os blocos mudados) e leve.sh. Não rode plano.py nem audio.py de novo depois dele sem repetir a mudança.
+
+## Encaixar um trecho num vídeo já montado
+`python insere.py T0 trecho.wav trecho.mp4|planos.json "texto"` abre espaço em T0 (início de um plano) e encaixa um trecho pronto, como o pedido de inscrição de ferramentas/pedido-inscricao, ou uma fala nova sobre imagens que já existem. Só o bloco cortado e o novo são renderizados. Com vários trechos, comece pelo mais tarde. Depois: quadros.js com os ids novos (se houver letreiro), mix.py, entrega.py, render.py e leve.sh.

@@ -118,6 +118,7 @@ def quadro(s,i,cap=None):
     elif s['tipo']=='carta':
         f=fundo(s['bg'],p,t,.5,5);e=1 if s.get('cont') else ez(t/.25);f=cola(f,png(f"fr/c{s['id']}.png"),e,(1-(1 if s.get('cont') else ez(t/.3)))*40*K,1+.018*p)
     elif s['tipo']=='film': f=cap(i)
+    elif s['tipo']=='seq': return cap(i)
     elif s['tipo']=='placar' and t<s.get('foto_ate',0): f=camera(s['bg'],'esq',t/s['foto_ate'],t,1.12)
     elif s['tipo']=='placar':
         t-=s.get('foto_ate',0)
@@ -134,6 +135,13 @@ def quadro(s,i,cap=None):
     if s.get('flash') and s['fim']-s['ini']>3.4 and 0<=t-3.35<.22: f=cv2.addWeighted(f,1-(1-(t-3.35)/.22)*.75,np.full_like(f,255),(1-(t-3.35)/.22)*.75,0)
     return f
 def walt(s):
+    if s['tipo']=='seq':                 # trecho pronto em mp4 (insere.py)
+        p=subprocess.Popen(['ffmpeg','-v','error','-i',s['src'],'-vf',f'scale={W}:{H}','-f','rawvideo','-pix_fmt','bgr24','-'],stdout=subprocess.PIPE);st={'f':np.zeros((H,W,3),np.uint8)}
+        def cap(i):
+            x=p.stdout.read(W*H*3)
+            if len(x)==W*H*3: st['f']=np.frombuffer(x,np.uint8).reshape(H,W,3)
+            return st['f'].copy()
+        return cap,p
     if s['tipo']=='film':                # filme de domínio público em tela cheia, cortado em 16:9, 25 q/s
         p=subprocess.Popen(['ffmpeg','-v','error','-ss',str(s['s']),'-i',ARQ+s['src']+'.mp4','-vf',f"fps=25,crop='min(iw,ih*16/9)':'min(ih,iw*9/16)':(iw-ow)/2:(ih-oh)*.35,hqdn3d=3:2:4:3,scale={W}:{H}:flags=lanczos,unsharp=5:5:.6,eq=gamma=1.12:contrast=1.06",'-f','rawvideo','-pix_fmt','bgr24','-'],stdout=subprocess.PIPE);st={'f':np.zeros((H,W,3),np.uint8)}
         def cap(i):
@@ -156,7 +164,7 @@ if SO:
         t=np.ceil(s['ini']/passo)*passo;N=round((s['fim']-s['ini'])*FPS);tt=[]
         while t<s['fim']-.02: tt.append(t);t+=passo
         if not tt and os.environ.get('TODOS'): tt=[(s['ini']+s['fim'])/2+.2]
-        cap,pr=walt(s) if s['tipo'] in('walt','film') else (None,None);cur=-1
+        cap,pr=walt(s) if s['tipo'] in('walt','film','seq') else (None,None);cur=-1
         for t in tt:
             i=min(N-1,round((t-s['ini'])*FPS))
             if cap: 
@@ -168,7 +176,7 @@ if SO:
 else:
     e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset',os.environ.get('PRE','veryfast'),'-crf',os.environ.get('CRF','24'),'-maxrate','14M','-bufsize','28M','-pix_fmt','yuv420p','-threads','2',SAI],stdin=subprocess.PIPE)
     for s in L[a:b+1]:
-        cap,pr=walt(s) if s['tipo'] in('walt','film') else (None,None)
+        cap,pr=walt(s) if s['tipo'] in('walt','film','seq') else (None,None)
         for i in range(round((s['fim']-s['ini'])*FPS)): e.stdin.write(quadro(s,i,cap).tobytes())
         if pr: pr.kill()
         print(s['id'],flush=True)

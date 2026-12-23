@@ -7,6 +7,7 @@ NU=os.path.dirname(os.path.abspath(__file__));L=json.load(open('shots.json'));D=
 def dur(f):
     r=subprocess.run(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=nb_frames','-of','csv=p=0',f],capture_output=True,text=True).stdout.strip();return int(r) if r.isdigit() else 0
 B=[(i,min(i+17,len(L)-1)) for i in range(0,len(L),18)]
+if os.path.exists('blocos.json'): B=[tuple(b) for b in json.load(open('blocos.json'))]   # depois de insere.py
 nq=lambda a,b:sum(round((s['fim']-s['ini'])*25) for s in L[a:b+1])
 def faz(b):
     f=f'{D}/{b[0]:04d}.mp4'
