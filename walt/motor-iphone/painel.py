@@ -258,7 +258,9 @@ class Linha:
                     continue                             # destaque de algo do cartão aberto: o cartão fica
                 if verbo not in ("card", "reveal", "stamp") and self.card:
                     self.ev(ini - 0.2, "card", c=None); self.card = None
-                if verbo == "go": t = self.vai(t, arg, n)
+                if verbo == "go" and n in self.CORTE and (k, v) == acoes[0] and arg in self.T and not self.T[arg].get("alias"):
+                    self.mostra(ini - 0.4, arg)            # o celular entra num corte: já na tela certa, sem mostrar o caminho
+                elif verbo == "go": t = self.vai(t, arg, n)
                 elif verbo == "root" and n in self.CORTE: self.mostra(ini - 0.4, "settings")      # o celular entra num corte: já na lista de Ajustes
                 elif verbo == "root":
                     if "settings" in self.pilha: self.pop_ate(t, "settings"); self.ev(t + 0.5, "scroll", y=0, d=0.8); t += 1.3

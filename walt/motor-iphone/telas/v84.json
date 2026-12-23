@@ -267,8 +267,14 @@
   "signin": {
    "title": "Sign-In & Security",
    "de": [
-    "acct",
-    "Sign-In & Security"
+    [
+     "appleacct",
+     "Sign-In & Security"
+    ],
+    [
+     "acct",
+     "Sign-In & Security"
+    ]
    ],
    "groups": [
     {
@@ -670,8 +676,14 @@
   "device": {
    "title": "Old iPhone",
    "de": [
-    "acct",
-    "Old iPhone"
+    [
+     "appleacct",
+     "Walt's Old iPhone"
+    ],
+    [
+     "acct",
+     "Old iPhone"
+    ]
    ],
    "html": "<div style=\"text-align:center;margin:10px 0 70px\"><svg width=\"200\" height=\"360\" viewBox=\"0 0 40 72\"><rect x=\"2\" y=\"2\" width=\"36\" height=\"68\" rx=\"8\" fill=\"#1C1C1E\" stroke=\"#8E8E93\" stroke-width=\"2\"/><rect x=\"14\" y=\"6\" width=\"12\" height=\"3\" rx=\"1.5\" fill=\"#8E8E93\"/></svg><div style=\"font:700 72px Inter;color:#fff;margin-top:30px\">Old iPhone</div><div style=\"font:400 46px Inter;color:#8E8E93;margin-top:8px\">iPhone 11</div></div>",
    "groups": [
@@ -727,8 +739,14 @@
   "icloud": {
    "title": "iCloud",
    "de": [
-    "appleacct",
-    "iCloud"
+    [
+     "appleacct",
+     "iCloud"
+    ],
+    [
+     "acct",
+     "iCloud"
+    ]
    ],
    "html": "<div class=\"grp\" data-l=\"iCloud storage\" style=\"padding:44px 52px 46px\"><div style=\"display:flex;justify-content:space-between;align-items:baseline\"><span style=\"font:600 51px Inter\">iCloud</span><span style=\"font:400 44px Inter;color:#8E8E93\">4.9 GB of 5 GB used</span></div><div style=\"display:flex;height:34px;border-radius:10px;overflow:hidden;background:#38383A;margin-top:30px\"><i style=\"width:61%;background:#FFD60A\"></i><i style=\"width:27%;background:#BF5AF2\"></i><i style=\"width:7%;background:#FF9F0A\"></i><i style=\"width:3%;background:#0A84FF\"></i></div><div style=\"display:flex;gap:34px;font:400 36px Inter;color:#8E8E93;margin-top:22px\"><span><b style=\"color:#FFD60A\">●</b> Photos</span><span><b style=\"color:#BF5AF2\">●</b> Backups</span><span><b style=\"color:#FF9F0A\">●</b> Documents</span><span><b style=\"color:#0A84FF\">●</b> Mail</span></div><div style=\"border-top:2px solid #38383A;margin-top:34px;padding-top:30px;display:flex;gap:26px;align-items:flex-start\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 20 20\" style=\"flex:none;margin-top:4px\"><path d=\"M10 1L19 18H1z\" fill=\"#FF9F0A\"/><path d=\"M10 7v5\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"10\" cy=\"15\" r=\"1.2\" fill=\"#000\"/></svg><div><div style=\"font:600 46px Inter\">Not Enough Storage</div><div style=\"font:400 40px Inter;color:#8E8E93;margin-top:6px;line-height:1.3\">This iPhone cannot be backed up because there is not enough iCloud storage available.</div></div></div></div><div class=\"gap\" style=\"height:40px\"></div>",
    "groups": [
@@ -1067,8 +1085,14 @@
   "findmy": {
    "title": "Find My",
    "de": [
-    "appleacct",
-    "Find My"
+    [
+     "appleacct",
+     "Find My"
+    ],
+    [
+     "acct",
+     "Find My"
+    ]
    ],
    "groups": [
     {
