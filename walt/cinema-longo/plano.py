@@ -1,9 +1,10 @@
 """Lê walt/videoNN/cenas.txt + roteiro.txt. Formato de cada cena:
   LINHA GATILHO TIPO argumentos "letreiro"@atraso
+  O atraso pode ser uma palavra da fala: "letreiro"@:palavra#k (entra quando ela é dita).
   LINHA: número da fala; "20+" = depois da fala 20 (clipe do Walt que entra a mais).
   GATILHO: "." começo | ":palavra" | ":palavra#2" (3ª vez que aparece)
   TIPO: img nome [in|lento|dir|esq] [z1.2] | fone | walt vXX/fala-NNN [só estas palavras] | qr clipe | numero 11 |
-        placar feitos/total | carimbo KEEP | mapa k | lista [nome k] | guia | pausa img
+        placar feitos/total | duelo a b | carimbo KEEP | mapa k | lista [nome k] | guia | pausa img
   Um walt no meio da fala toma o lugar das palavras até a próxima cena da mesma fala."""
 import re
 from pathlib import Path
@@ -17,8 +18,8 @@ def cenas(nn):
     for l in (W / f"video{nn}/cenas.txt").read_text(encoding="utf-8").split("[imagens]")[0].splitlines():
         l = l.split("# ")[0].strip() if l.startswith("#") else l.strip()
         if not l or l.startswith("#"): continue
-        txt = [(m.group(1), float(m.group(2) or .15)) for m in re.finditer(r'"([^"]*)"(?:\s*@([\d.]+))?', l)]
-        p = re.sub(r'"[^"]*"(\s*@[\d.]+)?', "", l).split()
+        txt = [(m.group(1), m.group(2) if (m.group(2) or "")[:1] == ":" else float(m.group(2) or .15)) for m in re.finditer(r'"([^"]*)"(?:\s*@(:\S+|[\d.]+))?', l)]
+        p = re.sub(r'"[^"]*"(\s*@(:\S+|[\d.]+))?', "", l).split()
         out.append(dict(linha=int(p[0].rstrip("+")), mais=p[0].endswith("+"), gat=p[1], tipo=p[2], arg=p[3:], txt=txt))
     return out
 def indice(palavras, gat):
@@ -41,6 +42,10 @@ if __name__ == "__main__":
                 if i <= ult: print("fala", n, "ordem", c["gat"]); erro = 1
                 ult = i
             except ValueError as e: print("fala", n, e); erro = 1
+            for h, at in c["txt"]:
+                if isinstance(at, str):
+                    try: indice(limpa(L[n - 1]).split(), at)
+                    except ValueError as e: print("fala", n, "letreiro", e); erro = 1
             if c["tipo"] in ("img", "pausa") and c["arg"][0] not in imgs: print("fala", n, "imagem", c["arg"][0]); erro = 1
     us = {c["arg"][0] for c in C if c["tipo"] in ("img", "pausa")}
     print("sem uso:", set(imgs) - us, "| cenas", len(C), "| ok" if not erro else "| COM ERRO")

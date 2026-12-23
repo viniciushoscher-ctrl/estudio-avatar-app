@@ -1,0 +1,688 @@
+# 84 "O relógio do ladrão": a corrida entre os dois relógios, manhã fria de outono na cidade. Plano original da thread 70/73/68, convertido.
+1 . img w_bolso in "Gone: <b>60 seconds</b>"@:sixty
+1 :This img g02_anda in "<b>His</b> next step"@:next
+1 :and img g06_corrida in "<b>Yours</b>"@:first
+2 . img g02_anda in z1.1 "He <b>isn't running</b>"@.2
+2 :He's img g01_rouba dir z1.2
+2 :looking img g02_anda dir z1.2
+3 . img g37_botoes in "One <b>saves you</b>"@:save
+3 :And img g37_botoes dir z1.3 "One <b>helps him</b>"@:thief's
+4 . img g04_escreve in
+4 :he's fone "He <b>writes<br>to you</b>"@:write
+5 . img g05_relogios in "<b>Two</b> clocks"@:two
+5 :His img t05_esquina esq
+5 :yours img d05_decidida dir
+5 :And#1 img g05_relogios dir z1.25
+6 . img g06_corrida in z1.25 "<b>Race</b> him"@:race
+6 :I'm img w_cronometro in
+6 :And#1 img g04_escreve dir z1.15 "He'll need<br><b>your help</b>"@:help
+6 :You're img d06_celular lento
+6 :I'll#1 img t06_espera in
+7 . walt v07/fala-090 I'm Walt
+7 :Nobody's img g25_cafe in
+7 :Sit img g08_moedas lento "This is <b>Dorothy</b>"@:friend
+8 . img g08_moedas in "<u class=l>10:14</u><br>Dorothy, <b>71</b>"@:name's
+8 :She img d08_bolsa dir
+8 :She#1 img g01_rouba lento z1.15
+8 :She#2 img g08b_anel in "<b>No phone</b>"@:no
+9 . img b09_cronometro in "Was it<br><b>locked?</b>"@:locked
+9 :If img g09_peso in "Locked:<br><b>a paperweight</b>"@:paperweight
+9 :If#1 img g09b_carteira in "Open:<br><b>her wallet</b>"@:wallet
+9 :That's fone
+9+ . walt v04/fala-005
+10 . fone
+10 :It fone "<b>30 seconds</b>"@:thirty
+10 :That's fone
+10 :Thirty#1 fone "Auto-Lock:<br><b>30 seconds</b>"@.1
+11 . img g11_aperta in "Put it down<br><b>locked</b>"@:locked
+11 :It's img g11_porta in
+11 :you#1 img g11_aperta dir z1.2 "<b>Click</b>"@.1
+12 . duelo 1 1
+12 :Keep img d12_balcao esq
+13 . walt v05/fala-036
+13 :Point qr v05/fala-029
+14 . img g13b_porta in "Run <b>after him?</b>"@:run
+14 :It's img g13_casacos in "<b>No</b>"@.05
+14 :And img d13_multidao esq
+15 . img g02_anda lento z1.2 "<u class=f>HIS CLOCK</u><br><b>10:14</b>"@.4
+15 :He#1 img g13_casacos dir z1.15
+15 :For img g15_vaso lento "<b>2 minutes</b>:<br>nothing"@:two
+15 :Those img b14_presente in "A <b>gift</b>"@:gift
+16 . img g15_vaso in
+16 :If img g15_vaso dir z1.2
+16 :So img t15_vitrine in "Let him<br><b>feel safe</b>"@:safe#1
+17 . img g03_ajuda in "<u class=s>HER CLOCK</u><br><b>10:16</b>"@.3
+17 :my img g03_ajuda dir z1.15 "“May I<br><b>borrow yours?</b>”"@:borrow
+17 :Or img b16_computador lento
+17 :It fone "<b>Any</b> phone"@.2
+18 . img g17_pede in
+18 :People img g17_pede dir z1.15
+18 :My#1 img g36_tenta in "“<b>5 minutes</b>.<br>Watch me.”"@:five
+18+ . walt v07/fala-080
+19 . fone "<b>icloud.com<br>/find</b>"@:cloud
+19 :That's fone "<b>icloud.com<br>/find</b>"@.02
+19 :you#1 img b18_carteira in
+20 . fone
+20 :Not#1 img g36_tenta dir z1.15 "<b>No app</b>"@.1
+20 :You fone "<b>icloud.com<br>/find</b>"@.5
+21 . img g36_tenta esq z1.1 "Save password?<br><b>No</b>"@:no
+21 :And fone "Then<br><b>sign out</b>"@:sign
+21 :You're img g20_capacho in "You're <b>a guest</b>"@:guest
+22 . img g21_pensa in
+22 :it fone
+22 :And img g01_rouba esq z1.25 "The code goes<br><b>to him?</b>"@.8
+22 :That's img g21_pensa dir z1.15
+23 . img g36_tenta in z1.2 "This page:<br><b>no code</b>"@:code
+23 :Your fone "Email +<br><b>password</b>"@:password
+23 :rest fone
+23 :They img g22_ladodoor in "A <b>side door</b>"@:side
+24 . img g23_coracao in "Do you know<br><b>the password?</b>"@:password
+24 :Most img g23_coracao dir z1.2
+24 :And#1 img g23_coracao in z1.35 "The race is lost<br><b>here</b>"@:lost
+25 . img g24_biblio in "<b>40 minutes</b><br>of guessing"@:forty
+25 :The#1 img g24_biblio dir z1.15
+25 :By img b24_pegadas lento "Trail: <b>cold</b>"@:cold
+26 . fone
+26 :Settings fone
+26 :Four fone "<b>4 or 5</b><br>odd words"@.1
+26 :Then#2 img b25_torrada dir
+27 . img g26_vao in "<u class=f>HIS CLOCK</u><br><b>10:17</b>"@:Ten
+27 :He#1 img g26_vao dir z1.2
+27 :He#4 img b26_mapa dir "Off <b>the map</b>"@:map
+28 . img g27_canto in
+28 :On fone
+28 :And#1 fone
+28 :One img g27_canto dir z1.2 "<b>2 seconds</b>"@:two
+28+ . walt v08/fala-103
+29 . fone
+29 :And fone "Take it<br><b>away from him</b>"@:away
+30 . fone
+30 :there fone "Control Center:<br><b>off</b>"@:off
+30 :Now img g27_canto esq z1.25 "<b>Nothing</b><br>happens"@:nothing
+30 :You#1 fone
+30+ . walt v05/fala-033
+31 . fone
+31 :Wallet fone
+31 :Every fone
+31 :If fone "Don't need it?<br><b>Turn it off</b>"@:turn
+32 . img g31_neta in
+32 :So img g27_canto in z1.3
+32 :Now img g31b_irrita in "It's <b>shouting</b>"@:shouting
+32 :He#2 img g31c_desliga in
+33 . img g31b_irrita dir z1.15 "Off = can't<br><b>be found?</b>"@:found
+33 :It's fone
+33 :it#1 img g32_radar in z1.15 "It still<br><b>whispers</b>"@:whispering
+33 :They img g32_radar dir z1.3
+33 :The fone
+34 . img g33_onibus in
+34 :Hers img g33_onibus dir z1.2
+34 :It#2 fone
+34 :and#1 img d33_le in "Only <b>Dorothy</b><br>can read it"@:Dorothy
+35 . fone
+35 :You'll fone "All <b>three</b><br>green"@:three
+35 :The fone
+35 :Go fone "<b>I'll wait</b>"@:wait
+36 . img g36_tenta dir z1.25 "<u class=s>HER CLOCK</u><br><b>10:19</b>"@.2
+36 :And fone
+36 :Her#2 fone
+36 :Market fone "<b>Market Street</b><small>3 minutes ago</small>"@.1
+37 . fone
+37 :And img g37_botoes in z1.1 "Go <b>slowly</b>"@:slowly
+37 :Up fone "<b>Mark As Lost</b>"@:Mark
+37 :And#1 fone "Remove<br><b>This Device</b>"@:Remove
+37 :When img g37_botoes esq z1.3 "<b>Opposites</b>"@:opposites
+38 . img g38_cadeado in "<b>Mark As Lost</b><br>= your lock"@.2
+38 :Remove fone "<b>Remove</b> =<br>it's his"@:isn't
+38 :And#1 img g04_escreve lento z1.15
+38 :That's img g38_cadeado dir z1.2 "<b>Don't</b> hand<br>it over"@:Don't
+39 . fone
+39 :It fone
+39 :This img g40b_taxista lento
+39 :It's img g40_taxi in "A <b>cab driver</b>"@:cab
+40 . img g40_taxi dir
+40 :I'd img b40_jornal esq
+40 :driver img b40_janta dir
+41 . fone
+41 :Lost fone "“Lost phone.<br><b>Please call.</b>”"@.1
+41 :Not fone "No address.<br><b>No last name.</b>"@.1
+41 :And#2 img b41_luz in
+42 . fone
+42 :The img g38_cadeado in z1.15 "<b>Locked</b>"@:locked
+42 :And#1 fone
+42 :The#2 img b42_carteira lento
+42 :It's img g31b_irrita esq z1.2 "His cards<br><b>died</b>"@:died
+43 . fone
+43 :So fone "Do it<br><b>early</b>"@:early
+43 :take img b43_guardanapo lento "You can<br><b>take it back</b>"@:take
+44 . duelo 1 3
+44 :And img b44_vapor esq
+44 :girl img g44_muffin in "A <b>muffin</b>"@:muffin
+44+ . walt v06/fala-059
+45 . img g45_amiga in
+45 :They fone
+45 :it fone
+46 . img g31_neta dir z1.1
+46 :phone's fone
+46 :Honey img g31_neta in z1.2 "“Mark it<br><b>as lost</b>”"@:Mark
+47 . img g47_fio in "<u class=s>HER CLOCK</u><br><b>10:35</b>"@.2
+47 :Because img g51_casa lento
+47 :And fone "Codes come<br><b>to your number</b>"@:codes
+48 . img g62_cafe in "<b>3</b> sentences"@:three
+48 :My img g47_fio dir z1.15 "1. <b>Suspend</b><br>my line"@:suspend
+48 :Please#1 img b48_corrente esq "2. <b>Block</b><br>the phone"@:block
+48 :And img b48_papel dir "3. A <b>note</b><br>on my account"@:note
+48 :Then img g48_guarda in
+49 . img g49_finge in
+49 :and img g49_finge dir z1.15 "“I'm <b>her</b>”"@:you
+49 :If#1 img b49_atendente dir "He hates<br><b>questions</b>"@:questions
+50 . img g47_fio in z1.2 "Why <b>second?</b>"@:second
+50 :When fone
+50 :So img b50_escada dir "1. <b>Lost</b><br>2. <b>Line</b>"@:lost
+50 :Then img g47_fio esq z1.3
+51 . img g51_casa in "It's still<br><b>your number</b>"@:yours
+51 :When img b51_amigas lento
+51 :You've img g51_casa dir z1.2
+52 . img g26_vao esq z1.15 "<u class=f>HIS CLOCK</u><br><b>10:40</b>"@.1
+52 :He's fone
+52 :Now img g53_ombro in "Did he<br><b>see you type?</b>"@:see
+53 . img g53_ombro dir z1.15
+53 :They img g53_ombro in z1.35 "They <b>watch</b><br>first"@:watch
+53 :And#1 img t53_mao in
+53 :And#2 img g31b_irrita lento z1.25 "Phone <b>+ code</b>"@:code
+54 . fone
+54 :And#1 img g54_mao in "<b>Cover</b> your hand"@:hand
+54 :feels img g54_mao dir z1.15
+55 . img g55_caixa in "No code?<br><b>A locked box</b>"@:box
+55 :A#1 fone
+55 :You've img d55_respira lento "<b>Breathe</b>"@:breathe
+55 :If#1 fone "Code too?<br><b>Account first</b>"@:account
+56 . fone
+56 :If img g11_porta dir z1.2
+56 :Whoever fone "First one<br><b>keeps the pictures</b>"@:keeps
+57 . fone
+57 :There's fone
+57 :If fone "Never seen it?<br><b>Take it off</b>"@:never
+57 :Not fone
+57 :I img b57_estranho in
+58 . fone
+58 :Settings fone
+58 :If fone "Not the code.<br><b>Your face.</b>"@:face#1
+58+ . walt v05/fala-031
+59 . fone
+59 :To#1 fone "Face,<br><b>1 hour</b>, face"@:hour
+59 :He img g60_espera in "No face.<br><b>No hour.</b>"@:hour#1
+60 . img g60_espera dir z1.15
+60 :the#1 img b60_sinal lento
+60 :Somewhere img d60_muffin in
+60 :An img g60_espera in z1.35 "A <b>very</b> long time"@:very
+61 . img g61_cartao in "<u class=s>HER CLOCK</u><br><b>11:05</b>"@.2
+61 :And img g61_cartao dir z1.2 "The number<br><b>on the card</b>"@:number
+61 :When img g89_voz lento
+62 . img g62_cafe esq z1.15
+62 :Please fone
+62 :please#1 img b62_banco dir
+62 :A img g44_muffin dir z1.2 "$2.75: <b>hers</b>"@:her
+63 . fone
+63 :The#1 fone "Stolen phone,<br><b>not stolen card</b>"@:stolen
+63 :She#1 img g61_cartao in z1.3 "Just <b>watch it</b>"@:watch
+64 . img g09b_carteira dir z1.1 "Apps that<br><b>send money</b>"@:send
+64 :Ask img b64_dinheiro dir
+64 :Because img g09b_carteira in z1.3
+64 :A#1 img b64_recibo esq
+64+ . walt v05/fala-043
+65 . img b65_correio in "Most forget:<br><b>email</b>"@:email
+65 :If fone
+65 :So fone "New password,<br><b>sign out everywhere</b>"@:sign
+66 . fone
+66 :It's fone "<b>Recovery<br>Contact</b>"@:Recovery
+66 :They img b66_ajuda esq
+67 . img g67_almoco in "<u class=l>12:10</u><br><b>Lunch</b>"@:lunch
+67 :You've img g67_almoco dir z1.15
+67 :Have img g67_almoco in z1.3
+67 :And#1 img g44_muffin esq z1.1 "Tap<br><b>subscribe</b>"@:subscribe
+68 . img g68_policia in "<u class=s>HER CLOCK</u><br><b>12:45</b>"@.2
+68 :Not img g68_policia dir z1.15 "Not hurt?<br><b>Regular number</b>"@:regular
+68 :For img g08b_anel dir z1.15
+69 . img g68_policia in z1.2 "<b>Where. When.</b>"@:where
+69 :They'll#1 fone "<b>Serial</b><br>number"@:serial
+69 :And#1 img b69_alfinete esq
+69 :Ask#2 img g68_policia esq z1.1 "The report<br><b>number</b>"@:number#2
+70 . img g48_guarda in z1.15 "Write down<br><b>the times</b>"@:times
+70 :If img b70_confuso esq
+70 :You've img g48_guarda dir z1.35 "A <b>napkin</b>"@:napkin
+71 . fone
+71 :Tap fone
+71 :It's#1 img g71_caixas in "Or <b>the box</b>"@:box
+72 . img g71_caixas dir z1.15
+72 :So img b72_musica lento
+72 :The#2 img b72_caixa in "The card<br>is <b>faster</b>"@:faster
+73 . img g73_casa in
+73 :If img g73_casa dir z1.15 "<b>Do not go</b>"@:not
+73 :Not#1 img g73b_uma in
+73 :You#2 img b73_viatura lento
+73 :There's img g73b_uma dir z1.15 "Only <b>one</b> of you"@:one
+74 . duelo 1 6
+74 :The#2 fone
+74 :She's img g74_ganha in "She's <b>winning</b>"@:winning
+75 . img g75_loja in "<u class=f>HIS CLOCK</u><br><b>3:00 PM</b>"@.3
+75 :He img g75_loja dir z1.15
+75 :There's fone "“Lost phone.<br><b>Please call.</b>”"@:Lost
+75 :And#3 img g75b_empurra in
+75+ . walt v08/fala-111
+76 . fone
+76 :It fone "<b>Activation<br>Lock</b>"@.2
+76 :It#1 fone "It asks for<br><b>her password</b>"@:password
+76 :Without img g76_copo in "A <b>coaster</b>"@:coaster
+77 . img g77_pecas in "For <b>parts</b>"@:parts
+77 :So img g75b_empurra dir z1.15
+77 :And img g77_pecas dir z1.2
+78 . img g76_copo dir z1.15 "Not <b>the end</b>"@:end
+78 :Because fone
+78 :And img g06_corrida esq z1.3 "Only <b>her</b>"@:her
+78 :So img g04_escreve esq z1.15 "He needs<br><b>her help</b>"@:help
+79 . img g79_noite in "<u class=l>THAT NIGHT</u>"@.1
+79 :People img g79_noite dir z1.15
+79 :If img g100_fila lento z1.1 "<b>Call someone</b>"@:someone
+79 :handled img g79_noite in z1.3 "You haven't.<br><b>Yet.</b>"@:yet
+80 . img g80_gaveta in "<u class=f>9:02 AM</u><br><b>He writes</b>"@.3
+80 :Good fone "“<b>Good news!</b>”"@.1
+80 :Sign fone
+81 . img g04_escreve dir z1.3
+81 :And fone
+81 :That img b81_telefone esq
+81 :You img t81_ri in "Who else<br><b>might call?</b>"@:else
+81+ . walt v07/fala-070
+82 . img g80_gaveta dir z1.15
+82 :It's fone "The <b>nicest</b><br>message"@:nicest
+82 :We img g80_gaveta in z1.25 "Nobody warns us<br>about <b>good news</b>"@:good
+83 . img g83_lupa in
+83 :It fone
+83 :But img t83_capricha lento
+83 :So fone "Look for<br><b>the link</b>"@:link
+84 . fone
+84 :It fone
+84 :And#1 img b84_pagina dir
+84 :unlocks img g76_copo in z1.2 "<b>Unlocked</b>"@.2
+84 :All fone "All <b>undone</b>"@:undone
+84+ . walt v07/fala-088
+85 . fone "Apple <b>won't text<br>you a link</b>"@:link
+85 :If fone
+85 :type fone "<b>icloud.com<br>/find</b>"@:cloud
+85 :If#1 fone
+86 . img t86_bravo in "The <b>sour</b> one"@:sour
+86 :I fone
+86 :Some img g79_noite esq z1.15
+87 . fone "It says<br>“<b>please</b>”"@:please
+87 :If img g55_caixa dir z1.15
+87 :A img g87_jardim in "He <b>can't<br>get in</b>"@:can't
+88 . fone "Answer?<br><b>Nothing</b>"@:thing
+88 :The img g83_lupa dir z1.15
+88 :Take fone
+88 :and img g88_plantas in "Water <b>your plants</b>"@:water
+88+ . walt v07/fala-081
+89 . img g89_voz in "“This is <b>Apple</b>”"@:Apple
+89 :That img g89_voz dir z1.15 "<b>Never</b> give<br>the code"@:code's
+89 :can img g51_casa in z1.2 "<b>Hang up</b>"@:hang
+90 . fone
+90 :Then fone
+90 :If#1 fone
+90 :He'll img g88_plantas dir z1.15
+91 . img g91_guarda in "<b>Insurance</b>"@:insurance
+91 :Some fone
+91 :So fone "Ask <b>before</b><br>you remove"@:Remove
+92 . fone
+92 :That's fone
+92 :It#1 fone
+92 :But img g05_relogios in z1.35 "Not in the<br><b>first hour</b>"@:hour
+92 :Mark img g32_radar in z1.3
+93 . img g96_volta dir z1.1 "My <b>pictures?</b>"@:pictures
+93 :If#1 fone
+93 :The#1 fone "The copy<br>is <b>up there</b>"@:copy's
+93 :If#2 fone
+94 . img g94_gelo in "<b>Freeze</b> your<br>credit"@:Freeze
+94 :It's img g94_gelo dir z1.2 "It's <b>free</b>"@.1
+94 :It img t94_banco esq
+94 :You img g94_gelo in z1.35
+95 . img g05_relogios lento z1.1 "<u class=l>10:14, WEDNESDAY</u><br><b>24 hours</b>"@:Twentyfour
+95 :Let's duelo 1 8
+95 :He's img g76_copo esq z1.2
+95 :She's img g74_ganha dir z1.15
+96 . img g96_volta in "It all<br><b>came back</b>"@:back
+96 :The fone
+96 :Because img g96_volta in z1.2
+97 . img g97_carro lento
+97 :But img g71_caixas in z1.25 "A <b>receipt</b>"@:receipt
+97 :Because img g97_carro dir z1.15 "Too <b>cheap?</b>"@:nothing
+98 . fone
+99 . fone
+99 :If fone "“Hello” =<br><b>good</b>"@:Hello
+99 :If#1 img g75b_empurra esq z1.15 "“Locked” =<br><b>hand it back</b>"@:Locked
+99 :Nobody img g76_copo in z1.3
+100 . img g100_fila in
+100 :She#1 img d100_olha in
+100 :If img g100_fila dir z1.15 "<b>Tell</b> somebody"@:tell
+100 :Go img g137_bar lento
+100 :take img b100_mesa dir
+101 . img g113_ima dir z1.1 "Once <b>a year</b>"@:year
+101 :change img b101_alarme esq
+101 :And#1 img g03_ajuda in z1.25
+102 . img g102_timer in "Make it<br><b>a game</b>"@:fun
+102 :Then fone
+102 :first img g102_timer dir z1.15 "<b>11 minutes</b>"@:eleven
+103 . img g102_timer in z1.3 "Now: <b>3</b>"@:three
+103 :Just fone
+104 . img b104_pascoa dir "When did<br><b>she win?</b>"@:win
+104 :But img g31_neta in z1.05 "At <b>Easter</b>"@:Easter
+104 :By img g01_rouba lento z1.3 "Already <b>over</b>"@:over
+104+ . walt v04/fala-012
+105 . fone "<b>5</b> switches<br>tonight"@.3
+105 :Stolen fone "1. Stolen Device<br><b>Protection</b>"@.1
+105 :Find fone "2. <b>Find My</b><br>all three"@.1
+105 :Control fone "3. Control Center<br>locked: <b>off</b>"@.1
+105 :AutoLock fone "4. Auto-Lock:<br><b>30 seconds</b>"@.1
+105 :And fone "5. Last<br><b>backup</b>"@:backup
+106 . img g106_dois in "Not an <b>iPhone?</b>"@:isn't
+106 :It's img g106_dois in z1.2 "<b>android.com<br>/find</b>"@:android
+106 :You img b106_parque dir
+106 :So img b106_letra lento
+107 . img g107_chaves in "The <b>whole purse?</b>"@:purse
+107 :The#1 img g107_chaves dir z1.15
+107 :Because img g11_porta esq z1.15 "Keys <b>+ address</b>"@:address
+108 . img g108_chaveiro in
+108 :And img b108_vizinho esq
+109 . img b109_balcao dir
+109 :And#1 img b109_cartao in "Medicare card?<br><b>Call Medicare</b>"@:Medicare
+110 . img g113_ima lento z1.15
+110 :the img g113_ima in z1.3 "Leave it<br><b>at home</b>"@:home
+111 . img g107_chaves in z1.1 "<b>Dump it out</b>"@:Dump
+111 :And img g107_chaves esq z1.3
+111 :Is img b111_leite dir
+112 . img g107_chaves lento z1.2
+112 :Then img b112_lista in "Make <b>a list</b>"@:list
+113 . img g18_cartao lento z1.05 "<b>One</b> index card"@:One#1
+113 :The fone "<b>icloud.com<br>/find</b>"@:cloud
+113 :The#2 img g18_cartao dir z1.2 "<b>Phone company</b><br>bank"@:company's
+113 :Somebody img b113_abraco lento "Someone who<br><b>loves you</b>"@:loves
+114 . fone "Settings ›<br><b>General › About</b>"@:General
+114 :And img b114_tranca esq "<b>Never</b> the<br>password"@:don't
+114 :lives img b114_gaveta in
+115 . img g113_ima in "Make <b>two</b>"@:two
+115 :And#1 img b115_irmaos in
+115 :it's img g113_ima dir z1.25 "“For a <b>Tuesday</b>”"@:Tuesday
+116 . img g32_radar in z1.05 "How it<br><b>goes missing</b>"@:missing
+116 :And#1 img g13_casacos esq z1.1 "Only <b>4</b> ways"@:four
+117 . img g117_mapa in "1. <b>The table</b>"@.4
+117 :And img g117_mapa dir z1.15
+117 :So img g117_mapa in z1.3 "Hand <b>on your phone</b>"@:hand
+118 . img g118_bolsa in "2. Pocket,<br><b>open purse</b>"@:pocket
+118 :So img g54_mao esq z1.2
+118 :And#1 img g118_bolsa dir z1.15 "Hung up<br><b>for him</b>"@:hung
+119 . img g119_bici in "3. <b>The street</b>"@:street
+119 :And img g119_bici dir z1.2
+119 :So img g54_mao in z1.25 "Back to <b>a wall</b><br>both hands"@:building
+120 . img g120_educado in "4. He <b>asks</b>"@:asks
+120 :His img g120_educado dir z1.15 "Lovely <b>manners</b>"@.1
+121 . img g121_viva in "<b>You</b> dial"@:dial
+121 :If img g121_viva dir z1.15 "<b>You</b> hold it"@.2
+122 . img g45_amiga in z1.2
+122 :If img g13b_porta dir z1.15
+122 :open img g45_amiga esq z1.1
+122 :type img g36_tenta lento z1.35 "“I <b>won't look</b>”"@:look
+123 . img g25_cafe lento z1.05 "The <b>drill</b>"@:drill
+123 :I'm img g03_ajuda lento z1.1 "What do you<br><b>type first?</b>"@:first
+124 . fone "<b>icloud.com<br>/find</b>"@.05
+124 :And img g37_botoes lento z1.1 "Which <b>button?</b>"@:button
+125 . img g38_cadeado lento z1.1 "<b>Mark As Lost</b>"@.05
+125 :Now img g62_cafe lento z1.05 "Who's <b>second?</b>"@:second
+126 . img g47_fio lento z1.1 "The <b>phone company</b>"@.1
+126 :Then img b126_banco lento
+126 :And img b126_manha esq "“It's been<br><b>found!</b>”"@:found
+127 . img g88_plantas in z1.15 "<b>Nothing</b>"@.05
+127 :If img b127_vence dir "You <b>beat him</b>"@:beat
+128 . lista dia 0
+128 :or img g18_cartao in z1.2 "<b>Write it down</b>"@:write
+129 . lista dia 1 g03_ajuda
+130 . lista dia 2 g38_cadeado
+131 . lista dia 3 g47_fio
+132 . lista dia 4 g61_cartao
+133 . lista dia 5 g65_carta
+134 . lista dia 6 g68_policia
+135 . lista dia 7 g37_botoes
+136 . lista dia 8 g80_gaveta
+136 :text lista dia 8
+137 . img g137_bar in
+137 :She img b137_moedas lento
+137 :phone img g137_bar dir z1.15
+137+ . walt v08/fala-112
+138 . img g113_ima in z1.1 "Who's on<br><b>your card?</b>"@:card
+138 :I img g44_muffin lento z1.15
+139 . walt v05/fala-046 I'm Walt
+139 :Write img b139_noite lento "Write it<br><b>tonight</b>"@:tonight
+139 :And img g137_bar in z1.25
+
+[imagens]
+w_bolso = He stands on a busy city sidewalk outside a coffee shop, both hands patting his empty jacket pockets, alarmed face looking at the camera, people blurred behind.
+w_cronometro = Close waist-up shot at a wooden desk at night, he holds up one round silver stopwatch in his hand, determined look at the camera, dark room with a warm lamp.
+g01_rouba = a man in his thirties with a gray jacket and a dark beanie slides a smartphone from a cafe counter into his sleeve, close-up of the hand, blurred cups.
+g02_anda = a man in his thirties with a gray jacket and a dark beanie walks calmly on a busy city sidewalk past shop windows, seen from the front, other pedestrians blurred.
+g03_ajuda = a young barista woman with curly dark hair and a green apron hands her smartphone across a coffee counter to a slim white American woman in her early seventies with a white ponytail, a red wool coat and a blue scarf.
+g04_escreve = a man in his thirties with a gray jacket and a dark beanie sits in a dim room and types on a cheap phone with a sly smile.
+g05_relogios = Two old pocket watches lie side by side on a dark table, dramatic side light. Nobody in the picture.
+g06_corrida = a slim white American woman in her early seventies with a white ponytail, a red wool coat and a blue scarf looks determined straight into the camera on a city street, arms crossed.
+g08_moedas = a slim white American woman in her early seventies with a white ponytail, a red wool coat and a blue scarf at a coffee shop counter searches for coins in a small purse, a paper cup in front of her.
+g08b_anel = A wet ring from a coffee cup on an empty wooden cafe counter, two quarters next to it. Nobody in the picture.
+g09_peso = A black smartphone lies on a stack of papers on a desk like a paperweight. Nobody in the picture.
+g09b_carteira = An open leather wallet with dollar bills lies on a park bench. Nobody in the picture.
+g11_porta = Close-up of a hand pulling a green front door shut, brass doorknob.
+g13_casacos = A crowded city street full of people in gray jackets seen from behind.
+g13b_porta = a slim white American woman in her early seventies with a white ponytail, a red wool coat and a blue scarf stands in the open door of a coffee shop and looks up and down the street, desperate.
+g15_vaso = A concrete street planter with shrubs next to a building corner, a man in a gray jacket stands next to it and listens.
+g17_pede = a slim white American woman in her early seventies with a white ponytail, a red wool coat and a blue scarf with a hand on her heart asks a young man with a laptop in a cafe for help, he nods.
+g18_cartao = Close-up of an older hand writing with a pen on a small white index card on a wooden table.
+g20_capacho = Muddy shoes being wiped on a doormat in front of an open door, close-up.
+g21_pensa = A bald older man with a beard sits at a kitchen table and scratches his head, puzzled.
+g22_ladodoor = A small green side door in an old brick wall, slightly open with warm light. Nobody in the picture.
+g23_coracao = a slim white American woman in her early seventies with a white ponytail, a red wool coat and a blue scarf at a cafe table stares at a smartphone, hand on her forehead, trying to remember.
+g24_biblio = A tired older man with a cap sits in front of a computer in a library, his face in his hands.
+g25_cafe = An older couple at breakfast, she says something with a raised finger, he laughs with a coffee cup.
+g26_vao = a man in his thirties with a gray jacket and a dark beanie leans in a dark doorway of an old brick building and looks down at a smartphone.
+g27_canto = Close-up of a thumb touching the top right corner of a black smartphone screen in a dark doorway.
+g31_neta = A teenage granddaughter and her white-haired grandmother in a red cardigan look at a smartphone on a sofa, spring flowers on the table.
+g31b_irrita = a man in his thirties with a gray jacket and a dark beanie in a doorway looks nervously over his shoulder with a smartphone in his hand.
+g32_radar = People walk across a big city square seen from high above, long shadows.
+g33_onibus = A woman with glasses in a city bus solves a crossword puzzle in a newspaper, a man in a gray jacket sits two rows in front of her.
+g36_tenta = a young barista woman with curly dark hair and a green apron and a slim white American woman in her early seventies with a white ponytail, a red wool coat and a blue scarf lean together over a smartphone on a cafe counter, concentrated.
+g37_botoes = Two identical big round buttons on a wall, one green and one red, no text. Nobody in the picture.
+g38_cadeado = A heavy steel chain with a big padlock around a red bicycle at a street post. Nobody in the picture.
+g40_taxi = A yellow New York taxi drives through a rainy street with reflections. Nobody in the picture.
+g40b_taxista = A friendly taxi driver with a gray beard holds a smartphone out of the car window and smiles.
+g44_muffin = A blueberry muffin on a small plate next to a steaming coffee cup on a cafe counter. Nobody in the picture.
+g45_amiga = Two older women, one of them in a red wool coat, sit on a park bench and look together at a smartphone.
+g47_fio = Close-up of scissors cutting a red telephone cord on a dark background.
+g48_guarda = An older hand writes with a ballpoint pen on a paper napkin next to a coffee cup.
+g49_finge = a man in his thirties with a gray jacket and a dark beanie speaks on a phone and pinches his nose to disguise his voice, funny.
+g51_casa = An old rotary telephone on a small table in a cozy hallway. Nobody in the picture.
+g53_ombro = In a queue a man in a dark beanie looks over the shoulder of an older woman who types on her smartphone, tense.
+g54_mao = a slim white American woman in her early seventies with a white ponytail, a red wool coat and a blue scarf covers her smartphone with one hand while typing with the other, turned to a wall.
+g55_caixa = A locked small steel strongbox on a table in a dark room, scratches around the keyhole. Nobody in the picture.
+g60_espera = a man in his thirties with a gray jacket and a dark beanie looks at his wristwatch in a dark doorway, impatient, rain.
+g61_cartao = An older hand turns over a plain bank card without text next to a landline telephone.
+g62_cafe = a slim white American woman in her early seventies with a white ponytail, a red wool coat and a blue scarf on the phone in a coffee shop speaks calmly and looks at a paper napkin.
+g65_carta = A stack of paper envelopes tied with string next to a laptop on a desk by the window. Nobody in the picture.
+g67_almoco = a slim white American woman in her early seventies with a white ponytail, a red wool coat and a blue scarf bites into a big sandwich in a diner booth, relieved.
+g68_policia = An American police officer at a front desk writes a report, friendly face, badge without readable text.
+g71_caixas = Shelves in a garage full of neatly stacked empty product boxes without text. Nobody in the picture.
+g73_casa = A gloomy house at the end of a street at dusk, curtains closed, one window lit. Nobody in the picture.
+g73b_uma = a slim white American woman in her early seventies with a white ponytail, a red wool coat and a blue scarf stands on a sidewalk and shakes her head firmly, one hand raised to stop.
+g74_ganha = a slim white American woman in her early seventies with a white ponytail, a red wool coat and a blue scarf with a small mustard stain on her sleeve makes a proud fist in a diner.
+g75_loja = A messy counter of a second hand electronics shop, a bald man with a magnifier inspects a smartphone.
+g75b_empurra = A bald shop owner pushes a smartphone back across a counter and shakes his head.
+g76_copo = A coffee mug stands on top of a black smartphone used as a coaster, funny. Nobody in the picture.
+g77_pecas = A disassembled smartphone with tiny parts spread out on a workbench, seen from above. Nobody in the picture.
+g79_noite = A white-haired woman lies awake in bed at night and looks at the ceiling, moonlight.
+g80_gaveta = A white-haired woman in a red cardigan at breakfast looks at an old smartphone with a delighted face.
+g83_lupa = An older hand holds a magnifying glass over a smartphone with a black screen on a table.
+g87_jardim = a man in his thirties with a gray jacket and a dark beanie stands at night on the lawn of a house and shouts toward a lit window, seen from inside the dark.
+g88_plantas = A white-haired woman in a red cardigan calmly waters her plants on a windowsill.
+g89_voz = A man with a headset and a tie smiles falsely into the camera in a dim office.
+g91_guarda = A big black umbrella shelters a small house model on a table from falling water drops. Nobody in the picture.
+g94_gelo = A plain bank card frozen inside a clear block of ice on a table. Nobody in the picture.
+g96_volta = A white-haired woman in a red cardigan on a sofa smiles at a new smartphone, family photos on the wall.
+g97_carro = A shady man opens the trunk of an old car in a parking lot and shows several smartphones in a box.
+g100_fila = a slim white American woman in her early seventies with a white ponytail, a red wool coat and a blue scarf stands in a coffee shop queue with a woman friend who puts an arm around her shoulders.
+g102_timer = A red round kitchen timer without text on a kitchen counter, smartphone hidden behind a fruit bowl. Nobody in the picture.
+g106_dois = Two different black smartphones lie side by side on a table next to an index card. Nobody in the picture.
+g107_chaves = A brown handbag tipped over on a table, keys, wallet, lipstick and glasses spill out. Nobody in the picture.
+g108_chaveiro = A locksmith in blue overalls works on a front door lock, close-up.
+g113_ima = A blank index card held on a green refrigerator by a magnet shaped like a trout. Nobody in the picture.
+g117_mapa = On a cafe table a man's hands put a big paper map on top of a smartphone next to a sugar bowl.
+g118_bolsa = An open handbag hangs over the back of a restaurant chair, a hand reaches toward it.
+g119_bici = A cyclist in dark clothes snatches a smartphone from the raised hand of a pedestrian on a street corner, motion blur.
+g120_educado = A well dressed smiling man with a hand on his heart asks an older woman on a sidewalk, a broken down car with open hood behind him.
+g121_viva = An older woman holds her smartphone herself on loudspeaker toward a polite man on a sidewalk.
+g137_bar = a young barista woman with curly dark hair and a green apron serves a coffee and a muffin to a slim white American woman in her early seventies with a white ponytail, a red wool coat and a blue scarf at a coffee shop counter, both laugh.
+t05_esquina = The man in his thirties with a gray jacket and a dark beanie turns a corner of a brick building with one hand in his jacket pocket, seen from behind.
+d05_decidida = The slim white American woman in her early seventies with a white ponytail, a red wool coat and a blue scarf walks fast on a sidewalk with a determined face, seen from the front.
+d06_celular = Close view of the slim white American woman in her early seventies with a white ponytail, a red wool coat and a blue scarf holding an old smartphone in both hands, unsure face, morning light.
+t06_espera = The man in his thirties with a gray jacket and a dark beanie sits on a park bench and stares at a stolen smartphone in his hand, thinking.
+d08_bolsa = Close view of older hands searching a small leather coin purse on a cafe counter, a red coat sleeve.
+b09_cronometro = A round silver stopwatch hanging on a hook on a dark wall, dramatic light. Nobody in the picture.
+d12_balcao = The slim white American woman in her early seventies with a white ponytail, a red wool coat and a blue scarf stands at a cafe counter with her chin up, calm and proud, warm light.
+d13_multidao = The slim white American woman in her early seventies with a white ponytail, a red wool coat and a blue scarf stands lost in the middle of a crowded sidewalk, looking around, gray coats passing blurred.
+b14_presente = A small box wrapped in brown paper with a green ribbon on a cafe table, morning light. Nobody in the picture.
+t15_vitrine = The man in his thirties with a gray jacket and a dark beanie looks calmly at shoes in a shop window, his reflection in the glass.
+b16_computador = An old computer on a small desk in the back office of a coffee shop, screen blurred, boxes of cups around. Nobody in the picture.
+b18_carteira = A small blank white card half inside a brown leather wallet, macro photograph. Nobody in the picture.
+b24_pegadas = Footprints ending in fresh snow in an empty city park, cold light. Nobody in the picture.
+b25_torrada = Two plates with toast and jam and two cups of coffee on a breakfast table in sunlight. Nobody in the picture.
+b26_mapa = A folded paper city map blowing away in the wind on an empty street. Nobody in the picture.
+d33_le = The slim white American woman in her early seventies with a white ponytail, a red wool coat and a blue scarf looks down at a glowing blurred laptop screen in a cafe back room, relieved.
+b40_jornal = A tall man on a bus stop bench reads a large newspaper that hides his face, humorous.
+b40_janta = A telephone rings on a kitchen wall beside a table set for supper, warm evening light. Nobody in the picture.
+b41_luz = A yellow taxi parked at the curb at dusk with its door open, warm light inside. Nobody in the picture.
+b42_carteira = A plain green bank card and a plain blue bank card in an open red purse, macro photograph. Nobody in the picture.
+b43_guardanapo = A black smartphone half hidden under a pile of white paper napkins on a cafe table. Nobody in the picture.
+b44_vapor = Steam rises from a white coffee cup on a wooden counter in morning sun, macro photograph. Nobody in the picture.
+b48_corrente = A thick rope barrier with a red velvet cover closing a dark corridor. Nobody in the picture.
+b48_papel = A yellow sticky note without any text on the edge of a computer monitor in a call center. Nobody in the picture.
+b49_atendente = A woman with a headset in a bright call center raises one hand, skeptical look.
+b50_escada = Two stone steps in front of an old wooden door, low sunlight. Nobody in the picture.
+b51_amigas = Two white-haired women laugh together on the phone in two armchairs, cozy living room.
+t53_mao = Close view of a man's hand in a gray sleeve reaching toward a smartphone on a table, tense.
+d55_respira = The slim white American woman in her early seventies with a white ponytail, a red wool coat and a blue scarf closes her eyes and breathes in deeply beside a cafe window, calm light.
+b57_estranho = An unknown man in a dark coat stands outside a lit window of a house in the evening, seen from inside.
+b60_sinal = A tall radio tower with a red light on top against a dusk sky. Nobody in the picture.
+d60_muffin = The slim white American woman in her early seventies with a white ponytail, a red wool coat and a blue scarf holds a phone to her ear and a half eaten muffin in the other hand, busy and focused, cafe.
+b62_banco = A friendly bank clerk with glasses reads from a paper beside a telephone, bright office.
+b64_dinheiro = Dollar bills blow away from an open window into the wind, humorous. Nobody in the picture.
+b64_recibo = An older hand points with a pen at a long paper bill, print out of focus.
+b65_correio = An old wooden pigeonhole mail shelf full of envelopes, one key in a small door. Nobody in the picture.
+b66_ajuda = A teenage girl helps her white-haired grandmother over a small garden gate, hand in hand, sunlight.
+b69_alfinete = One red pin in a paper city map on a police station desk, labels out of focus. Nobody in the picture.
+b70_confuso = An older man in a cardigan looks at the ceiling and counts on his fingers, humorous, kitchen.
+b72_musica = An older woman waits bored with a telephone at her ear, drumming her fingers on a table.
+b72_caixa = A small open wooden box with blank index cards on a kitchen shelf. Nobody in the picture.
+b73_viatura = Two police officers walk up to a house beside a patrol car at dusk, no text.
+b81_telefone = A paper label on the back of a phone case with blurred handwriting, macro photograph. Nobody in the picture.
+t81_ri = The man in his thirties with a gray jacket and a dark beanie grins at a cheap phone in a dark parking garage.
+t83_capricha = Close view of a man's fingers in a dim room typing on a cheap phone, blurred glow.
+b84_pagina = A theater stage with a painted false house front held up by wooden beams, seen from the side. Nobody in the picture.
+t86_bravo = The man in his thirties with a gray jacket and a dark beanie shouts angrily at a cheap phone in a dim room.
+t94_banco = The man in his thirties with a gray jacket and a dark beanie stands in front of a closed bank window with a rolled down shutter, disappointed.
+d100_olha = The slim white American woman in her early seventies with a white ponytail, a red wool coat and a blue scarf in a line at a coffee shop looks suspiciously at the people behind her.
+b100_mesa = Two older women share a cake at a cafe window table and laugh, one in a red coat.
+b101_alarme = An older hand changes a battery in a white smoke alarm on a ceiling.
+b104_pascoa = Colorful Easter eggs in a basket beside a smartphone on a sofa table, spring light. Nobody in the picture.
+b106_parque = Two old friends on a park bench each hold a different smartphone, autumn leaves.
+b106_letra = An older hand writes with a green marker on a blank white card, macro photograph, letters out of focus.
+b108_vizinho = A friendly older neighbor with a dog looks over a garden fence toward a house.
+b109_balcao = A clerk behind a glass window of a government office stamps a paper, no text.
+b109_cartao = A plain white paper card in a clear plastic sleeve on a kitchen table beside a telephone. Nobody in the picture.
+b111_leite = A bottle of milk and one dollar coin on a kitchen counter, simple. Nobody in the picture.
+b112_lista = An older hand makes a blank list with a pencil on lined paper beside four plain bank cards, text out of focus.
+b113_abraco = A daughter in her forties hugs her white-haired mother from behind in a kitchen, both smile.
+b114_gaveta = An open wooden bedside drawer with a folded paper and an old key, warm lamp. Nobody in the picture.
+b114_tranca = One small brass padlock lying on a blank white card, macro photograph. Nobody in the picture.
+b115_irmaos = Two brothers in their seventies at a kitchen table, one holds up a small blank card and laughs.
+b126_banco = A small brick bank building with columns in autumn light, no text. Nobody in the picture.
+b126_manha = A smartphone glows blurred beside a breakfast plate, morning light. Nobody in the picture.
+b127_vence = An older woman in a kitchen raises both arms in victory, laughing, coffee on the table.
+b137_moedas = Exact coins lined up in a neat row on a kitchen table, an older finger counts them, macro photograph.
+b139_noite = A finished blank white card and a pen under a warm desk lamp at night. Nobody in the picture.
+g11_aperta = Close view of an older thumb pressing the side button of a black smartphone with a dark screen, macro photograph.
+g31c_desliga = Close view of a man's hand in a gray sleeve squeezing the sides of a black smartphone in a dark doorway.
+
+[estilo]
+Candid documentary photograph of a cool autumn morning in an American city, slate blue shadows and warm cafe light, 35mm film look, shallow depth of field, natural skin texture, true-to-life colors.
+
+[cor]
+#D0B0FF
+
+[duelo]
+THIEF | DOROTHY
+
+[listas]
+dia = The first day, <b>in order</b> | Borrow a phone;any phone | icloud.com/find;Mark As Lost | The phone company;stop the line | The bank;number on your card | Apple password;and your email’s | The police report;serial number | Don’t remove it;from your account | The happy text;don’t answer it
+
+[sons]
+g02_anda = 425077 -38 amb
+t05_esquina = 425077 -38 amb
+d05_decidida = 425077 -38 amb
+g13_casacos = 425077 -36 amb
+d13_multidao = 425077 -35 amb
+g13b_porta = 425077 -38 amb
+g08_moedas = conversa -37 amb
+d08_bolsa = moeda -26
+g03_ajuda = conversa -38 amb
+g36_tenta = conversa -39 amb
+g62_cafe = conversa -38 amb
+g67_almoco = conversa -38 amb
+g137_bar = conversa -37 amb
+g100_fila = conversa -37 amb
+g44_muffin = cafe -31
+b44_vapor = xicara -31
+g05_relogios = relogio -29 amb
+b09_cronometro = relogio -28 amb
+g11_porta = porta -27
+b16_computador = teclado -30
+g24_biblio = teclado -31
+g18_cartao = lapis -29
+g48_guarda = lapis -29
+b106_letra = lapis -30
+b112_lista = lapis -29
+g33_onibus = carro -35 amb
+g40_taxi = chuva -36 amb
+b40_janta = telefone_velho -31
+g51_casa = telefone_velho -34
+g38_cadeado = chaves -31
+g79_noite = grilos -40 amb
+g80_gaveta = gaveta -30
+g77_pecas = martelo -36
+g88_plantas = torneira -34
+g87_jardim = grilos -39 amb
+g102_timer = relogio -30 amb
+g107_chaves = chaves -28
+g108_chaveiro = chaves -30
+b108_vizinho = latido -33
+b64_dinheiro = vento -36 amb
+b24_pegadas = vento -36 amb
+b26_mapa = vento -36 amb
+g60_espera = chuva -36 amb
+b65_correio = papel -30
+g117_mapa = papel -29
+g119_bici = carro -33
+b137_moedas = moeda -27
+d100_olha = conversa -38 amb
+b100_mesa = riso -34
+
+[musicas]
+Sneaky_Snitch -19
+Dreamy_Flashback -18
+Bossa_Antigua -19
+Local_Forecast_-_Elevator -20
+Life_of_Riley -20
+Daily_Beetle -19
+Porch_Swing_Days_-_slower -19
+Wholesome -19
+Carefree -20
+Windswept -18

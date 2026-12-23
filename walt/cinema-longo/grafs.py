@@ -13,7 +13,7 @@ G = []; esc = lambda s: s.replace("&", "&amp;")
 def graf(nome, **k): G.append(dict(arq=nome, **k)); return nome
 def auto(n):
     for v in reversed(tags(L[n - 1], "a")):
-        verbo, _, a = v.partition(" "); a = esc(a)
+        verbo, _, a = v.partition(" "); a = esc(a.split(" @")[0])
         if len(a) > 27: continue
         if verbo in ("on", "off"): return f"{a}<br><b>{verbo.upper()}</b>"
         if verbo == "check": return f"Pick<br><b>{a}</b>"
@@ -28,6 +28,7 @@ def conteudo(id, k):
         r = [y for y in range(14, 200) if int(q[y].max()) - int(q[y].min()) > 45]; _ct[(id, k)] = (r[0] + r[-1]) * 5. if r and r[-1] < 160 else None
     return _ct[(id, k)]
 lado, fundo, lst, feito, run, est, ang, ant, titulo = "dir", None, None, 0, 0.0, None, 1, None, None
+duelo = (0, 0)
 VAR = [(-11, -1.5, 1.0), (9, 1.5, 1.08), (-7, 1, 1.14), (12, -1, 1.03)]
 for i, c in enumerate(C):
     n, d = c["linha"], c["fim"] - c["ini"]; T = []; prim = c["gat"] == "." and not c["mais"]; pt = tags(L[n - 1], "p"); cab = bool(pt) and "  " in pt[0]
@@ -84,10 +85,15 @@ for i, c in enumerate(C):
     if c["tipo"] == "placar":
         a, b = map(int, c["arg"][0].split("/")); pq = min(.45, d * .2); ps = min(.11, (d - pq - .5) / max(1, a))   # cena curta: marca mais depressa
         for k in range(a + 1): T.append(dict(png=graf(f"t{c['id']}_{k}", k="placar", total=b, n=k, tit=c["txt"][0][0]), at=0 if k == 0 else round(pq + ps * k, 2), ate=round(pq + ps * (k + 1), 2) if k < a else None, pos="p", seco=k > 0))
+    if c["tipo"] == "duelo":   # placar de dois: "duelo a b"; os nomes vêm do bloco [duelo] (NOME A | NOME B)
+        a, b = map(int, c["arg"][:2]); no = [z.strip() for z in arq.split("[duelo]")[1].split("\n[")[0].strip().split("|")]; a0, b0 = duelo; duelo = (a, b)
+        P2 = [(a0, b0)] + [(k, b0) for k in range(a0 + 1, a + 1)] + [(a, k) for k in range(b0 + 1, b + 1)]; ps = min(.5, (d - 1) / max(1, len(P2)))
+        for k, (u, w) in enumerate(P2): T.append(dict(png=graf(f"t{c['id']}_{k}", k="duelo", a=u, b=w, nomes=no), at=0 if k == 0 else round(.4 + ps * (k - 1), 2), ate=round(.4 + ps * k, 2) if k < len(P2) - 1 else None, pos="p", seco=k > 0))
     if c["tipo"] == "mapa":
         k = int(c["arg"][0]); it = [[esc(z[0]), ""] for z in X["map"]["itens"]]
         T.append(dict(png=graf(f"t{c['id']}_0", k="lista", itens=it, n=k + 1, hot=[k + 1, k + 1]), at=0 if k == 0 else -1, pos="p"))
     if c["tipo"] == "lista":
+        if len(c["arg"]) > 2: c["bg"] = c["arg"][2]   # imagem de fundo própria
         if c["arg"]:                     # "lista NOME k": lista por nome ([listas] ou cartão), acesa até o item k
             if lst != c["arg"][0]: feito = 0
             lst = c["arg"][0]
@@ -106,4 +112,5 @@ for i, c in enumerate(C):
     if c["tipo"] == "guia": T.append(dict(png=graf(f"t{c['id']}_0", k="guia"), at=0, pos="p"))
     c["letras"] = T
 json.dump(C, open(D / "plano.json", "w"), ensure_ascii=False); json.dump(G, open(D / "grafs.json", "w"), ensure_ascii=False)
+(D / "cor.txt").write_text(arq.split("[cor]")[1].split("\n[")[0].strip() if "[cor]" in arq else "#FFD21F")   # [cor]: cor de destaque dos letreiros
 print(len(C), "cenas,", len(G), "letreiros")

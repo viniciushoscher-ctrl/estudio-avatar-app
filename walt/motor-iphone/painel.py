@@ -61,6 +61,7 @@ def tempos(v, linhas, pecas):
     return F, t
 
 class Linha:
+    PAL, CORTE, livre = {}, set(), 0      # fala: [(palavra, segundo)]; falas em que o celular entra num corte (pecas.json do cinema-longo)
     def __init__(self, v, linhas, F, telas, extra):
         self.v, self.L, self.F, self.T, self.X = v, linhas, F, telas, extra
         self.EV, self.avisos = [], []
@@ -185,10 +186,14 @@ class Linha:
         scr = self.acha(l)
         if not scr: self.aviso(n, f"tap '{l}' não está na tela '{self.scr}'"); return
         self.rola(t0, l, 0.8); self.ev(t0 + 0.5, "hl", l=l); self.ev(t0 + 1.3, "tap", l=l, d=0.6); self.ev(t0 + 1.5, "hl", l=None)
+        if self.fechar and self.fechar[0] == "menu": self.ev(t0 + 1.6, "menu", v=None); self.fechar = None
         r = self.row(scr, l) or {}
         if not r:
             m = re.search(r'data-l="' + re.escape(l) + r'"[^>]*data-go="([^"]+)"', self.T[scr].get("html", "") + self.T[scr].get("over", ""))
             if m: r = {"go": m.group(1)}
+        if not r.get("go"):                    # linha sem "go": a tela que diz ser filha dela
+            f = next((k for k, ps in self.pais.items() if (scr, l) in [tuple(p) for p in ps] and k in self.T), None)
+            if f: r = dict(r, go=f)
         acao = r.get("tapa") or (self.T[scr].get("tapa") or {}).get(l)
         if r.get("go"):
             if r["go"] in self.T and not self.T[r["go"]].get("alias") and r["go"] not in self.pilha: self.push(t0 + 1.6, r["go"])
@@ -222,7 +227,8 @@ class Linha:
             l = L[n - 1]; ini, fim = F[n]; a0 = ini + 0.3; D = fim - ini
             tags = re.findall(r"\[(\w+):\s*([^\]]*)\]|\[(qr|quadro|end)\]", l)
             acoes = [(k, v.strip()) for k, v, s in tags if k == "a"]
-            if self.fechar and (acoes or n > com_a[-1]):
+            segue = self.fechar and self.fechar[0] == "menu" and acoes and acoes[0][1].startswith("tap ")     # toca num item do menu aberto na fala anterior
+            if self.fechar and (acoes or n > com_a[-1]) and not segue:
                 self.ev(ini, self.fechar[0], v=None); self.fechar = None
             # faixa de título
             for k, v, s in tags:
@@ -239,15 +245,24 @@ class Linha:
             if n == com_a[0] and not any(k in ("go", "home", "root", "lockdemo", "corte") or (k == "a" and v.split()[0] in ("go", "home", "root", "lockdemo", "corte")) for k, v in acoes):
                 self.mostra(ini - 0.4, "settings")
             if n > com_a[-1]: continue
-            t = a0
+            t = max(a0, self.livre)
             for k, v in acoes:
                 verbo, _, arg = v.partition(" "); arg = arg.strip()
+                # "tap General @General#1 (a 2ª vez, como nos gatilhos)": o toque cai na palavra dita (precisa das palavras no pecas.json); as ações ficam em fila
+                m = re.search(r"\s*@([\w'-]+)(?:#(\d+))?$", arg); sinc = False
+                if m:
+                    arg = arg[:m.start()]; q = [w for p0, w in self.PAL.get(n, []) if p0 == m.group(1).lower()][int(m.group(2) or 0):]
+                    if q: sinc = True; t = max(t, q[0] - {"tap": 1.1, "hl": 0.3, "on": 1.5, "off": 1.5, "check": 1.5, "hold": 0.4}.get(verbo, 0.2))
+                    else: self.aviso(n, f"palavra '{m.group(1)}' não está na fala")
                 if verbo == "hl" and self.card and not self.acha(arg):
                     continue                             # destaque de algo do cartão aberto: o cartão fica
                 if verbo not in ("card", "reveal", "stamp") and self.card:
                     self.ev(ini - 0.2, "card", c=None); self.card = None
-                if verbo == "go": t = self.vai(t, arg, n)
+                if verbo == "go" and n in self.CORTE and (k, v) == acoes[0] and arg in self.T and not self.T[arg].get("alias"):
+                    self.mostra(ini - 0.4, arg)            # o celular entra num corte: já na tela certa, sem mostrar o caminho
+                elif verbo == "go": t = self.vai(t, arg, n)
                 elif verbo == "corte": self.mostra(ini - 0.1, arg); t = a0      # corte seco para a tela (abertura), sem navegar
+                elif verbo == "root" and n in self.CORTE: self.mostra(ini - 0.4, "settings")      # o celular entra num corte: já na lista de Ajustes
                 elif verbo == "root":
                     if "settings" in self.pilha: self.pop_ate(t, "settings"); self.ev(t + 0.5, "scroll", y=0, d=0.8); t += 1.3
                     else: self.mostra(t, "settings"); t += 0.3
@@ -288,6 +303,7 @@ class Linha:
                         if volta: self.mostra(fim + 0.3, volta, top=False)
                     else: self.aviso(n, f"'{verbo} {arg}' precisa de uma tela '{nome}' em telas/v{self.v}.json")
                 else: self.aviso(n, f"ação desconhecida '{v}'")
+                if sinc: t += {"tap": 1.7, "hl": 0.9, "on": 2.4, "off": 2.4, "check": 2.4, "hold": 1.6}.get(verbo, 0); self.livre = t
         if self.card: self.ev(self.fim, "card", c=None)
         self.EV.sort(key=lambda e: e["t"])
         return self.EV
@@ -305,6 +321,10 @@ def main():
             if c.exists(): pecas = str(c); break
     linhas = [l for l in (W / f"video{v}" / "roteiro.txt").read_text(encoding="utf-8").splitlines() if l.strip()]
     F, dur = tempos(v, linhas, pecas)
+    if pecas:
+        for f in json.loads(Path(pecas).read_text(encoding="utf-8"))["frases"]:
+            Linha.PAL[f["n"]] = [(re.sub(r"[^\w'-]", "", p).lower(), t) for p, t in f.get("pal", [])]
+            if f.get("corte"): Linha.CORTE.add(f["n"])
     telas, extra = carregar_telas(v)
     G = Linha(v, linhas, F, telas, extra); ev = G.gerar()
     resumo_arq = W / f"video{v}" / "resumo.json"
