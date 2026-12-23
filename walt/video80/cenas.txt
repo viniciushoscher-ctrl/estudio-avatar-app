@@ -1,6 +1,7 @@
 # mesma linguagem do 61 (ver walt/cinema-longo/plano.py); abertura: casa à venda numa página, estranho lendo; tom de tarde de outono, café e torta
-1 . img casa_margaret in "Your address is<br><b>for sale</b>"
-1 :and img criancas_foto in "So are your<br><b>children’s names</b>"
+1 . walt v08/fala-100 There it is. Look at that.
+1 :Your#1 img casa_margaret in "Your address is<br><b>for sale</b>"
+1 :and#1 img criancas_foto in "So are your<br><b>children’s names</b>"
 1 :I'm fone "Take it down.<br><b>For free.</b>"
 2 . img maos_teclado in "No password.<br><b>No hacking.</b>"
 2 :Four img casa_margaret dir z1.2 "4 minutes: what<br>her house is <b>worth</b>"
@@ -15,6 +16,7 @@
 7 . walt v06/fala-068 I'm Walt "Walt Harper<small>Walter Harper Tips</small>"
 7 :Make img bule in "Make <b>coffee</b>"
 7 :You'll img folha_papel in "Get <b>paper</b>"
+7+ . walt v05/fala-027 We'll go slow. I'll say every step twice.
 8 . fone
 8 :I've img margaret in "Meet<br><b>“Margaret”</b>"
 8 :You fone
@@ -28,6 +30,8 @@
 11 . img margaret dir z1.15 "What did she<br>do <b>wrong</b>?"
 11 :Nothing. numero 0 "She did <b>nothing</b> wrong"
 11 :She img urna in "She bought a house.<br>She <b>voted</b>."
+11+ . walt v05/fala-035
+11+ . qr v05/fala-029
 12 . img homem_liga dir z1.15 "“I’m calling about<br>your son <b>Daniel</b>”"
 12 :Her img margaret_susto dir z1.15 "Her heart’s<br>in her <b>throat</b>"
 12 :He img cardapio in "He <b>read it</b>,<br>like a menu"
@@ -50,6 +54,7 @@
 18 . img casal_foto in "Do it for your<br><b>husband or wife</b> too"
 18 :But img casa_margaret esq z1.1 "Old pages keep<br>it <b>alive</b>"
 18 :One img vento_folhas in "A <b>kind</b><br>little chore"
+18+ . walt v08/fala-101 Now, I don't want to scare you.
 19 . img vento_folhas in "It gave me<br>a <b>chill</b> too"
 19 :This img calendario80 in "It was there<br><b>last Tuesday</b>"
 19 :The img lapis80 in "Now you’ve<br>got a <b>pencil</b>"
@@ -111,6 +116,7 @@
 38 :It's img placa_estrada in "The <b>sign</b> is gone.<br>The house isn’t."
 39 . pausa bule "Google:<br><b>Results about you</b>"
 40 . placar 2/10 "That’s <b>one more point</b>"
+40+ . walt v08/fala-093 Still, it's your life, and you should be the one who decides.
 41 . img carta_aprovado in "“You’ve been<br><b>approved</b>!”"
 41 :They img caixas_listas esq z1.1 "Credit bureaus<br><b>sell lists</b>"
 41 :And img w_nao in "You can say<br><b>“not me”</b>"
@@ -137,16 +143,17 @@
 50 . img supermercado dir z1.2 "They insist?"
 50 :In img casa_antiga in "Use a number from<br>an <b>old house</b>"
 50 :Better img supermercado in "It’s only<br><b>a dollar</b>"
-51 . walt v07/fala-082
-51+ . qr v07/fala-075
+51 . walt v05/fala-034 Scammers change their tricks all the time, so one switch is never the whole plan.
 52 . fone
 53 . fone
+53+ . walt v05/fala-031
 54 . fone
 54 :some img cafe_manha in "Some <b>busy</b><br>morning…"
 54 :Turn fone "Turn those<br><b>off</b> too"
 55 . fone
 55 :I've img outdoor in "I can live without<br>a <b>billboard’s</b> love"
 56 . fone
+56+ . walt v08/fala-091
 57 . img igreja80 in "Which <b>church</b>"
 57 :Which#1 img enfermeira_real in "Which<br><b>doctor’s office</b>"
 57 :Your img bolsa_banco in "In your purse,<br>in a <b>pew</b>"
@@ -164,6 +171,7 @@
 62 :A#1 img cartas_jogo in "A game needs<br><b>none</b> of them"
 63 . fone
 64 . pausa cafe_manha "Take your<br><b>time</b>"
+64+ . walt v06/fala-059
 65 . placar 6/10 "<b>6 points</b> already"
 65 :Now img caminho_correio in "Now: a little<br><b>patience</b>"
 66 . img caminho_correio in "Walk to<br>the <b>mailbox</b>"
@@ -171,6 +179,7 @@
 67 . lista jobs2 2
 67 :For#1 img sapataria in "For the lady at<br>the <b>shoe store</b>"
 67 :It's img caixas_correio dir z1.2 "One for <b>friends</b>.<br>One for strangers."
+67+ . walt v05/fala-032 Now, this next one sounds technical, but it's just two taps.
 68 . fone "Hide<br><b>My Email</b>"
 68 :Apple fone "A <b>new address</b><br>for every store"
 68 :If#1 img interruptor80 in "They sell it?<br>Turn <b>that one</b> off"
@@ -220,9 +229,11 @@
 84 :They img corredor_portas in "One at<br><b>a time</b>"
 85 . fone
 85 :It's img porao in "They’d put it in<br>the <b>basement</b>"
+85+ . walt v08/fala-099
 86 . img botoes_coloridos in "Not the <b>big</b>,<br>cheerful buttons"
 86 :You#2 img pedra_cinza in "The <b>dullest</b><br>little link"
 87 . lista opt 3
+87 :Touch img maos_teclado esq z1.1 "Touch it. <b>Copy.</b><br>Paste."
 87 :Then lista opt 4
 87 :Then#1 img carta_abre esq z1.1 "Open that link or<br>it <b>doesn’t count</b>"
 88 . carimbo STOP "They want your <b>license</b>?"
@@ -250,6 +261,7 @@
 96 . img adolescente in "Ask<br><b>a teenager</b>"
 96 :Offer img torta in "<b>$20</b><br>and lunch"
 96 :They're img semaforo dir z1.2 "Not afraid of<br><b>traffic lights</b>"
+96+ . walt v04/fala-012 Let me catch my breath for a second. You're doing great.
 97 . placar 10/10 "That’s <b>all ten</b>!"
 97 :And lista bonus 0
 97 :But img corredor_portas dir z1.2 "Doors most people<br><b>never see</b>"
@@ -261,6 +273,7 @@
 100 . img controle in "Settings ›<br><b>Privacy</b> or <b>Terms</b>"
 100 :You're img controle dir z1.2 "Look for<br><b>“viewing information”</b>"
 100 :Turn img tv_sala in z1.3 "It’ll stop<br><b>gossiping</b>"
+100+ . walt v08/fala-103
 101 . lista bonus 2
 101 :And#2 img lixo_calcada dir z1.2 "I threw it away<br>for <b>40 years</b>"
 101 :But img lupa80 dir z1.2 "“Can you <b>limit</b><br>this sharing?”"
@@ -269,8 +282,10 @@
 103 . img torre in "Your phone company<br><b>does it too</b>"
 103 :Say, img telefone_mesa esq z1.1 "“Please take me<br><b>off of it</b>”"
 104 . lista bonus 3
+104 :Social img cadeado dir z1.1 "Your name + your<br><b>Social Security</b>"
 104 :he img ladrao_ri dir z1.2 "He files<br><b>before you do</b>"
-104 :So numero 000000 "A <b>secret number</b>, new every year"
+104 :So numero 6 digits "A <b>secret number</b>, new every year"
+104 :And#4 img cadeado esq z1.25 "Without it,<br><b>nobody files</b>"
 105 . img cadeado in z1.2 "An <b>Identity<br>Protection PIN</b>"
 105 :And#1 img calendario80 esq z1.1 "Closed until<br><b>mid January</b>"
 106 . img w_nao in z1.2 "Never give it<br><b>to a caller</b>"
@@ -287,6 +302,7 @@
 110 :what img homem_liga esq z1.1 "What does<br>that <b>prove</b>?"
 111 . carimbo NOTHING "It proves he can <b>read</b>"
 111 :You img w_desliga dir z1.15 "“Anyone can<br><b>look that up</b>.”"
+111+ . walt v05/fala-043
 112 . img telefone_mesa in "Sounds like<br>a <b>threat</b>?"
 112 :Write img folha_papel esq z1.1 "Write it down.<br>Call <b>the police</b>."
 113 . img quadro_negro in "Let’s<br><b>practice</b>"
@@ -302,6 +318,7 @@
 116 :You img w_varanda80 in z1.25 "Trust isn’t<br><b>for trivia</b>"
 117 . img enfermeira_real in "The real one<br><b>understands</b>"
 117 :I'll img telefone_mesa dir z1.3 "“I’ll call <b>you</b><br>back.”"
+117+ . walt v05/fala-044
 118 . img cafeteria in "3 questions from<br>the <b>coffee shop</b>"
 118 :Walter, numero 1 "Get a <b>new number</b>?"
 119 . img w_segredo dir z1.15 "I <b>wouldn’t</b>"
@@ -370,8 +387,8 @@ w_carta = The man opens a handwritten letter by a mailbox on a street full of or
 casa_margaret = A small white house with a blue door, a porch and an orange maple tree in autumn. Nobody in the picture.
 criancas_foto = Two framed pictures of a smiling boy and girl on a mantelpiece, soft daylight. Nobody else in the picture.
 maos_teclado = Close-up of hands typing on a laptop keyboard, soft window light, screen not visible.
-homem_liga = A young man with a smug smile in a messy room talks on a cell phone while reading from a sheet of paper.
-margaret_susto = A woman in her mid seventies with short curly gray hair and a green cardigan holds a phone to her ear, frightened, hand at her throat, daylight kitchen.
+homem_liga = A young man with a smug smile in a messy room wears a headset and reads from a sheet of paper in his hands.
+margaret_susto = A woman in her mid seventies with short curly gray hair and a green cardigan listens to the receiver of a corded kitchen telephone, frightened, her free hand at her throat, seen from the side, daylight kitchen.
 margaret = A woman in her mid seventies with short curly gray hair and a green cardigan smiles gently in her garden in autumn.
 caixas_listas = Cardboard boxes full of paper index cards stacked in a dusty storage room. Nobody in the picture.
 vela_fim = A finish line ribbon across an empty country road covered with autumn leaves. Nobody in the picture.
@@ -381,7 +398,7 @@ garagem = An old man with suspenders waves from the open garage behind a house, 
 anzol_isca = A piece of free cheese on a toothpick held out toward the camera at a market stall.
 urna = A cardboard ballot box with a slot on a table in a school gym, a hand dropping a folded paper.
 cardapio = A man in a diner booth reads a tall menu, relaxed, daylight, seen from the side.
-irma_atende = A woman in her late seventies with white braided hair answers a red wall phone, curious look, sunny kitchen.
+irma_atende = A woman in her late seventies with white braided hair answers a red corded wall phone, the receiver at her ear, curious look, seen from the side, sunny kitchen.
 corredor_portas = A long hotel hallway with many identical doors, soft light. Nobody in the picture.
 neblina = A small town street disappearing in morning fog with autumn trees. Nobody in the picture.
 lupa80 = An older woman's eye enlarged by a magnifying glass, funny, daylight.
