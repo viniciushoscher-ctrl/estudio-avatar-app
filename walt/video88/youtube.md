@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, uma sobrancelha levantada, apontando; à esquerda, iPhone com um vídeo de um "médico" sorridente e o rosto rachado como máscara. Texto: "REAL?".
 
-**Duração estimada:** 35:48 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 30:35
 
 ## Descrição
 
@@ -19,12 +19,21 @@ The six videos, the doctor, the product and the people in the stories are made-u
 ## Chapters
 
 0:00 The first trick
-2:58 Trick 1: The kind doctor
-7:21 Trick 2: The generous star
-10:28 Trick 3: The bear on the trampoline
-13:48 Trick 4: The breaking news
-17:12 Trick 5: The face on the call
-20:08 Trick 6: The whale
+2:35 Trick 1: The kind doctor
+6:31 Trick 2: The generous star
+9:12 Trick 3: The bear on the trampoline
+11:08 YouTube's new label
+12:08 Trick 4: The breaking news
+15:09 Trick 5: The face on the call
+17:41 Trick 6: The whale
+19:22 The answers
+19:38 The encore: four fake pictures
+22:25 Find the first one
+23:50 Ask Gemini
+24:47 If you already bought it
+27:00 Before you pass it on
+28:01 Quick round
+29:34 The magic show, on one page
 
 ## 📚 Sources
 
@@ -38,3 +47,8 @@ The six videos, the doctor, the product and the people in the stories are made-u
 • Federal Trade Commission, what to do if you were scammed: https://consumer.ftc.gov/articles/what-do-if-you-were-scammed
 
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+
+Whale photos: iNaturalist, public domain (CC0).
+
+🎵 Music
+"Backbay Lounge", "Clean Soul", "Crinoline Dreams", "Easy Lemon", "Inspired", "Investigations", "Long Road Ahead", "Marty Gots a Plan", "Morning", "Perspectives", "Private Reflection", "Thinking Music", "Wholesome" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
