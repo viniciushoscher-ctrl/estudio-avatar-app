@@ -25,6 +25,7 @@ f=f'{W}/walt-v{NN}-720p.mp4'
 if not os.path.exists(f):
     vb=int(238*8*2**20/fim/1000-100)
     subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',W+'/lista.txt','-i','mix.wav','-map','0:v','-map','1:a','-vf','scale=1280:720:flags=area,hqdn3d=1.5:1:3:3','-c:v','libx264','-preset','fast','-b:v',f'{vb}k','-maxrate',f'{vb*2}k','-bufsize',f'{vb*5}k','-pix_fmt','yuv420p','-c:a','aac','-b:a','96k','-shortest','-movflags','+faststart',f+'.tmp.mp4'],check=True);os.replace(f+'.tmp.mp4',f)
+if os.path.exists('/home/user/pasta_cheia'): print('PASTA CHEIA: só a legenda foi copiada; 720p em',f); sys.exit()
 shutil.copy(f,P+'/final/')
 # para remontar: tempos e cenas em json, imagens em jpg (qualidade 96) num arquivo só
 os.makedirs(P+'/remontar',exist_ok=True)
