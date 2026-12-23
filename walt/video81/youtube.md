@@ -20,7 +20,7 @@ The exact words in each menu can change with your iPhone model, your apps and yo
 
 0:00 The second menu under every app
 0:48 Room 1: Your apps
-7:53 Room 2: Links
+8:05 Room 2: Links
 10:26 Room 3: Messages
 12:44 Room 4: The keyboard
 15:13 Room 5: Pictures

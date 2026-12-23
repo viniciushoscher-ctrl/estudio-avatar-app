@@ -33,3 +33,6 @@ Kevin MacLeod (incompetech.com), CC BY 4.0, com crédito obrigatório na descri�
 
 ## Do plano à cópia de aprovação, sem parar
 `bash cadeia.sh NN "imagem1 imagem2"` espera a fila de imagens, refaz as citadas, calcula a profundidade, renderiza o 4K e fecha a cópia 720p (`leve.sh`). Tudo retoma de onde parou. O 4K só sobe para a pasta (`partes.sh`) depois de aprovado. O QR code precisa ficar de 6 a 8 s seguidos: use `q` em trechos vizinhos (`cont` evita o piscar entre eles).
+
+## QR perto dos 2 minutos (regra)
+O cartão do QR entra entre 2:00 e 2:30 e fica de 6 a 8 s. Já escreva o roteiro assim. Num vídeo com o som pronto, `python muda_qr.py P A B [QR0]` move a fala e o cartão para o instante P sem gerar nada de novo (ver o cabeçalho). Depois rode mix.py, entrega.py, render.py (só refaz os blocos mudados) e leve.sh. Não rode plano.py nem audio.py de novo depois dele sem repetir a mudança.

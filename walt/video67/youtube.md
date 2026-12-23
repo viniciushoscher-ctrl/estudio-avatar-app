@@ -17,7 +17,7 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 ⏱️ Chapters
 0:00 Tracking and listening: 6 settings
 1:21 #1: Your phone's diary
-3:30 #2: Apps that always see you
+3:41 #2: Apps that always see you
 5:09 #3: Apps that scan around you
 5:45 #4: Where your photos were taken
 7:01 #5: Apps that can listen

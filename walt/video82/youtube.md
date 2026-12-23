@@ -20,9 +20,9 @@ No password shown in this video is real. Please don't use them.
 
 0:00 Where your old password has been
 0:54 The trip: Where Fluffy went
-4:17 Lesson 1: Has yours leaked?
-6:46 Lesson 2: The three big ones
-8:24 Lesson 3: Four words that don't belong together
+4:28 Lesson 1: Has yours leaked?
+6:56 Lesson 2: The three big ones
+8:35 Lesson 3: Four words that don't belong together
 11:42 Lesson 4: Let the phone remember
 15:50 Lesson 5: The second lock
 19:15 Lesson 6: The notebook

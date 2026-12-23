@@ -34,6 +34,7 @@ for nome,d in T.items():
     else:
         n=int(re.sub(r'\D','',nome));t=re.sub(r'\[[^\]]*\]\s*','',R[n-1]).strip()
         if str(n) in C.get('corta',{}): t=corta(t,str(C['corta'][str(n)]))
+    t=d.get('txt',t)          # fala dividida por muda_qr.py
     B=blocos(t);tot=sum(len(b.split()) for b in B);P=[x[1] for x in d['pal']];u=0
     for q,b in enumerate(B):
         a=d['ini'] if q==0 else P[min(len(P)-1,round(u/tot*len(P)))];S.append([a,d['fim'],b]);u+=len(b.split())
