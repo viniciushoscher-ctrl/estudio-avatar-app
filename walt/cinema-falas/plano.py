@@ -22,7 +22,10 @@ MJ = {k: list(v) for k, v in MJ.items()}
 def quando(n, a, apos):
     f = FAL[n]; a, _, k = a.partition("#"); c = [t for w, t in f["pal"] if norm(w) == norm(a)]
     if k: k = int(k)
-    else: c = [t for t in c if t > apos + .3] or c; k = 0
+    else:                                              # sem #k: a próxima depois da cena anterior, de preferência com a mesma maiúscula («And» começa frase, «and» não)
+        cru = lambda w: re.sub(r"[^\w']", "", w.replace("’", "'"))
+        d = [t for w, t in f["pal"] if cru(w) == cru(a) and t > apos + .3]
+        c = d or [t for t in c if t > apos + .3] or c; k = 0
     if k >= len(c):
         avisos.append(f"linha {n}: palavra '{a}#{k}' não achada"); return None
     return c[k]
