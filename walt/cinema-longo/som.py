@@ -1,7 +1,7 @@
 """Voz do vídeo longo no padrão cinema: python som.py NN pasta
 Pega a narração já tratada (tom e ritmo) de /home/user/montNN/voz, encurta silêncios, encaixa os clipes do Walt e grava
 pasta/voz.wav, pasta/tempos.json (hora de cada palavra de cada fala), pasta/cenas.json (cenas com início e fim) e a legenda."""
-import sys, json, re, subprocess, difflib, os
+import sys, json, re, subprocess, difflib, os, textwrap
 from pathlib import Path
 import numpy as np, soundfile as sf
 from plano import roteiro, limpa, tags, cenas, indice, norm
@@ -77,7 +77,7 @@ pedacos, CEN, LEG, INI, t = [], [], [], {}, 0.0
 def poe(k, i, j, maxs, folga):
     global t
     t += folga; y, w, src = trecho(k, i, j, maxs); pedacos.append((t, y)); ini = t; t += len(y) / SR
-    LEG.append((ini, t, " ".join(p for p, _ in w))); return ini, [(p, round(ini + q, 3)) for p, q in w], src
+    w = [(p, round(ini + q, 3)) for p, q in w]; LEG.append((t, w)); return ini, w, src
 def clipe(c, folga):
     k = c["arg"][0]; P = PAL[k]["txt"].split(); i, j = 0, len(P)
     if len(c["arg"]) > 1:
@@ -116,6 +116,13 @@ for c in CEN:   # letreiro preso a uma palavra ("@:palavra#k") vira atraso em se
 for i, c in enumerate(CEN): c["fim"] = CEN[i + 1]["ini"] if i + 1 < len(CEN) else round(fim * FPS) / FPS
 json.dump(CEN, open(D / "cenas.json", "w"), ensure_ascii=False, indent=0); json.dump(INI, open(D / "tempos.json", "w"))
 def ts(x): return f"{int(x // 3600):02d}:{int(x % 3600 // 60):02d}:{int(x % 60):02d},{int(x * 1000 % 1000):03d}"
-(D / f"v{nn}.srt").write_text("\n".join(f"{i}\n{ts(a)} --> {ts(b)}\n{x}\n" for i, (a, b, x) in enumerate(LEG, 1)), encoding="utf-8")
+BL = []       # legenda: blocos de até 2 linhas de 42 letras, cortados na pontuação, com o tempo de cada palavra
+for f, w in LEG:
+    at = []
+    for i, (p, q) in enumerate(w):
+        at.append((p, q)); x = " ".join(z for z, _ in at); prox = w[i + 1][0] if i + 1 < len(w) else None
+        if prox is None or (p[-1] in ".?!" and len(x) > 12) or (p[-1] in ",:" and len(x) > 45) or len(textwrap.wrap(x + " " + prox, 42)) > 2:
+            BL.append([at[0][1], w[i + 1][1] if prox else f, x]); at = []
+(D / f"v{nn}.srt").write_text("\n".join(f"{i}\n{ts(a)} --> {ts(max(b - .04, a + .3))}\n" + "\n".join(textwrap.wrap(x, 42)) + "\n" for i, (a, b, x) in enumerate(BL, 1)), encoding="utf-8")
 curtas = [(c["linha"], round(c["fim"] - c["ini"], 2)) for c in CEN if c["fim"] - c["ini"] < .9]; longas = [(c["linha"], c["tipo"], round(c["fim"] - c["ini"], 1)) for c in CEN if c["fim"] - c["ini"] > (9 if c["tipo"] != "fone" else 14)]
 print(f"{fim / 60:.2f} min, {len(CEN)} cenas; curtas {curtas}; longas {longas}")
