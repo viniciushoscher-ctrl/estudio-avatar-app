@@ -200,10 +200,6 @@
     {
      "rows": [
       {
-       "l": "Remind me when it’s bedtime",
-       "tog": 0
-      },
-      {
        "l": "Remind me to take a break",
        "tog": 0
       },
@@ -590,6 +586,84 @@
      "music",
      "Music"
     ]
+   ]
+  },
+  "ycast": {
+   "title": "Connect to a device",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "This iPhone",
+       "ck": 1
+      },
+      {
+       "l": "Living Room TV",
+       "ck": 0
+      },
+      {
+       "l": "Karen’s Den",
+       "ck": 0
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Link with TV code",
+       "blue": 1
+      }
+     ]
+    }
+   ]
+  },
+  "yon": {
+   "title": "Living Room TV",
+   "groups": [
+    {
+     "h": "Playing on TV",
+     "rows": [
+      {
+       "l": "How to stake tomatoes",
+       "v": "3:12"
+      },
+      {
+       "l": "Pause"
+      },
+      {
+       "l": "Skip ahead 10 seconds"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Disconnect",
+       "red": 1
+      }
+     ]
+    }
+   ]
+  },
+  "ygen": {
+   "title": "General",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Remind me when it’s bedtime",
+       "tog": 0
+      },
+      {
+       "l": "Appearance",
+       "v": "Device"
+      },
+      {
+       "l": "Location",
+       "v": "United States"
+      }
+     ]
+    }
    ]
   }
  },
