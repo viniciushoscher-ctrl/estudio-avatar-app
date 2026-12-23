@@ -4,7 +4,7 @@
 
 **Título B (teste):** I Followed One Letter Through Gmail. It Didn't Stop at My Inbox (Over 65)
 
-**Thumb:** (padrão thumbs-walt-22-12) fundo creme; à esquerda, iPhone com a tela Google Workspace smart features e a segunda chave, "Smart features in other Google products", circulada em vermelho com seta; Walt à direita, segurando um envelope de papel aberto, desconfiado. Texto vermelho: "WHO READS IT?". A chave circulada só é explicada na última parada.
+**Thumb:** (padrão thumbs-walt-22-12) fundo creme; à esquerda, iPhone com a tela Google Workspace smart features e a segunda chave, "Smart features in other Google products", circulada em vermelho com seta; Walt à direita, segurando um envelope de papel aberto, desconfiado. Texto: "still ON!". A chave circulada só é explicada na última parada.
 
 **Duração estimada:** 30:12 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
@@ -28,13 +28,13 @@ Steps are for the Gmail app on iPhone. Google moves its menus now and then, and 
 17:10 Stop 5: The answer
 20:04 Stop 6: The carbon copies
 26:10 Stop 7: The second door
-29:09 Recap: One letter, six stops
+29:09 Recap: One letter, seven stops
 
 ## 📚 Sources
 
 • Gmail Help, Smart features and Google Workspace smart features: https://support.google.com/mail/answer/15604322
 • Gmail Help, How Gmail ads work: https://support.google.com/mail/answer/6603
-• Google, Privacy in Gmail with Gemini: https://blog.google/products/workspace/privacy-in-gmail-with-gemini/
+• Google, Privacy in Gmail with Gemini: https://blog.google/products-and-platforms/products/gmail/privacy-in-gmail-with-gemini/
 • Gmail Help, Images in Gmail: https://support.google.com/mail/answer/145919
 • Gmail Help, Change Gmail notifications: https://support.google.com/mail/answer/1075549
 • Gmail Help, Manage your subscriptions: https://support.google.com/mail/answer/15621070
@@ -45,9 +45,17 @@ Steps are for the Gmail app on iPhone. Google moves its menus now and then, and 
 • Gmail Help, Inbox categories: https://support.google.com/mail/answer/3094499
 • Gmail Help, Undo Send: https://support.google.com/mail/answer/2819488
 • Gmail Help, Automatically forward messages: https://support.google.com/mail/answer/10957
+• Gmail Help, Smart Compose: https://support.google.com/mail/answer/9116836
+• Gmail Help, Smart Reply: https://support.google.com/mail/answer/17493601
+• Gmail Help, See a sender's contact details: https://support.google.com/mail/answer/9248680
+• Google Calendar Help, Manage invitations: https://support.google.com/calendar/answer/13159188
+• Google Account Help, Auto-delete your activity: https://support.google.com/accounts/answer/465
+• Google Account Help, Apps linked to your account: https://support.google.com/accounts/answer/13533235
 • Google Account Help, Contacts saved from people you interact with: https://support.google.com/accounts/answer/7345608
 • Google Account Help, Web & App Activity: https://support.google.com/accounts/answer/54068
 • Google Account Help, Inactive accounts: https://support.google.com/accounts/answer/12418290
+• Apple, Show or hide notification previews on iPhone: https://support.apple.com/guide/iphone/iph7c3d96bab/ios
+• Apple, Change the text size on iPhone: https://support.apple.com/guide/iphone/iphd6804774e/ios
 • Gemini Help, Personal Intelligence and Connected Apps: https://support.google.com/gemini/answer/16836988
 
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
