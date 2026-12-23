@@ -2,6 +2,7 @@
 D/final/walt-vNN-4k.mp4 (inteiro), partes de até 480 MB para a pasta do projeto e uma cópia 720p para aprovar no celular. Só junta se não faltar nenhuma cena."""
 from comum import *
 import subprocess
+ARGS = sys.argv[1:]  # "partes" no fim: corta o 4K para a pasta
 sys.argv = [sys.argv[0], V, "video", "2160"]
 from cinema import S, assina, H
 O, F = D / f"seg{H}", D / "final"; F.mkdir(exist_ok=True); falta = [s["id"] for s in S if not (O / f"{assina(s)}.mp4").exists()]
@@ -18,5 +19,5 @@ if all((P / f"{assina(s)}.mp4").exists() for s in S):          # as cópias 720p
     ff("-f", "concat", "-safe", "0", "-i", F / "lista720.txt", "-i", D / "mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", pq)
 else: ff("-i", saida, "-vf", "scale=1280:720:flags=area", "-c:v", "libx264", "-preset", "veryfast", "-crf", "25", "-maxrate", "1600k", "-bufsize", "3200k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", pq)
 for p in F.glob(f"walt-v{V}-4k.mp4.parte*"): p.unlink()
-subprocess.run(["split", "-b", "480M", "-d", "-a", "2", str(saida), str(saida) + ".parte"], check=True)
+if "partes" in ARGS: subprocess.run(["split", "-b", "480M", "-d", "-a", "2", str(saida), str(saida) + ".parte"], check=True)
 print("\n".join(f"{p.name} {p.stat().st_size / 1e6:.0f} MB" for p in sorted(F.iterdir())))
