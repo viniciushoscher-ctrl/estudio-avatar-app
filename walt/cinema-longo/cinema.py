@@ -142,6 +142,7 @@ if __name__ == "__main__":
         a, b = map(int, sys.argv[4].split("/")) if len(sys.argv) > 4 else (0, 1); O = D / f"seg{H}"; O.mkdir(exist_ok=True); fila = [s for s in S if not (O / f"{assina(s)}.mp4").exists()]; tot = len(fila)
         for j, s in enumerate(fila):
             o = O / f"{assina(s)}.mp4"; tr = o.with_suffix(".trava")
+            if o.exists(): continue                                   # outro processo já fez esta
             try: os.close(os.open(tr, os.O_CREAT | os.O_EXCL))         # cada processo pega a próxima cena livre
             except FileExistsError: continue
             N = round((s["fim"] - s["ini"]) * FPS); tmp = o.with_suffix(".parcial.mp4")
