@@ -366,15 +366,15 @@
 134 :Then img interruptor dir z1.2 "Change <b>one</b><br>setting. Count again."
 135 . img w_varanda78 in "One thing I<br><b>didn’t expect</b>"
 135 :What img w_ri78 in z1.2 "It rings,<br>and I’m <b>glad</b>"
-136 . lista summary 0
-137 . lista
-138 . lista
-139 . lista
-140 . lista
-141 . lista
-142 . lista
-143 . lista
-144 . lista
+136 . lista resumo 0
+137 . lista resumo 1
+138 . lista resumo 2
+139 . lista resumo 4
+140 . lista resumo 5
+141 . lista resumo 6
+142 . lista resumo 7
+143 . lista resumo 8
+144 . lista resumo 9
 145 . img w_detetive in z1.35 "If it matters, they’ll<br><b>leave a message</b>"
 145 :and#1 img caderneta in z1.35 "I’ll call the number<br>I <b>already have</b>"
 145 :That's img detetive_escritorio dir z1.15 "Case <b>closed</b>"
@@ -513,6 +513,7 @@ botao = What any button <b>tells them</b> | This number works | A person answere
 dificil = One call. <b>How many tricks?</b> | A number that looks local | Two calls in a row | Half a message, no company name | A clock: “within the hour”
 toque = Screen <b>Unknown Callers</b> | Never;every call rings | Silence;straight to voicemail
 bloco = Four things to <b>write down</b> | His name | The company | What he wants | How fast he wants it
+resumo = Nine calls, <b>one page</b> | One ring;never call back | Nobody there;hang up quietly | A number like yours;a mask | Your own number;a mask | Press one;press nothing | The sheriff, the bank;call them yourself | Two calls in a row;check your contacts | Half a voicemail;look up the number | Can you hear me?;hang up
 
 [estilo]
 Cinematic 1970s detective movie still, teal shadows and amber highlights, high contrast, main subject clearly lit, shallow depth of field, fine film grain, natural skin texture.
