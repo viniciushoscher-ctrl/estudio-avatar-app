@@ -1,5 +1,5 @@
 #!/bin/bash
-# finaliza.sh NN: completa o render, junta com o som e entrega em producao/videoNN: 4K em partes < 480 MB e um 1080p < 500 MB para aprovar
+# finaliza.sh NN: completa o render, junta com o som ; 4K em partes < 480 MB fica em saida/ (só vai para a pasta do projeto depois da aprovação, com ENVIA4K=1) e um 1080p leve (~250 MB) vai para aprovar
 set -e; NN=$1; D=$(cd "$(dirname "$0")"; pwd); T=${TRAB:-$HOME/am$NN}; O=${SAIDA:-/mnt/project-files/canal-walt/producao/video$NN}; cd $T
 for t in 1 2 3; do $D/render.sh $NN 4 12 | tee -a render.log; ls seg/*.tmp.mp4 >/dev/null 2>&1 || break; done
 python3 - <<P
@@ -23,5 +23,5 @@ P
 mkdir -p saida $O; LN=$(ffmpeg -hide_banner -nostats -i mix.wav -af ebur128=peak=true -f null - 2>&1 | grep -E "I:|Peak:" | tail -2 | tr -s ' '); echo "som: $LN"
 ffmpeg -v error -y -i mix.wav -c:a aac -b:a 256k -ar 48000 som.m4a
 while read i a d; do ffmpeg -v error -y -f concat -safe 0 -i parte$i.txt -ss $a -t $d -i som.m4a -map 0:v -map 1:a -c copy -movflags +faststart saida/walt-v$NN-4k-parte$i.mp4 </dev/null; done < partes.txt
-ffmpeg -v error -y -f concat -safe 0 -i tudo.txt -i mix.wav -map 0:v -map 1:a -vf scale=1920:1080:flags=area,hqdn3d=2:1.5:3:3 -c:v libx264 -preset fast -crf 21 -maxrate ${TETO1080:-1650}k -bufsize 6600k -pix_fmt yuv420p -c:a aac -b:a 160k -shortest -movflags +faststart saida/walt-v$NN-1080p.mp4 </dev/null
-ls -la saida; cp saida/* $O/; [ -f v$NN.srt ] && cp v$NN.srt $O/; cp $D/../video$NN/youtube.md $O/youtube-v$NN.md; ls -la $O; echo FIM $(date -u +%T)
+ffmpeg -v error -y -f concat -safe 0 -i tudo.txt -i mix.wav -map 0:v -map 1:a -vf scale=1920:1080:flags=area,hqdn3d=2:1.5:3:3 -c:v libx264 -preset medium -crf 22 -maxrate ${TETO1080:-960}k -bufsize 5000k -pix_fmt yuv420p -c:a aac -b:a 128k -shortest -movflags +faststart saida/walt-v$NN-1080p.mp4 </dev/null
+ls -la saida; cp saida/*1080p.mp4 $O/; [ "${ENVIA4K:-0}" = 1 ] && cp saida/*-4k-* $O/; mkdir -p $O/remontar; cp shots.json tempos.json pecas.json palavras.json prompts.json $O/remontar/; [ -f v$NN.srt ] && cp v$NN.srt $O/; cp $D/../video$NN/youtube.md $O/youtube-v$NN.md; ls -la $O; echo FIM $(date -u +%T)

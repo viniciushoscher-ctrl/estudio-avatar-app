@@ -141,7 +141,7 @@ if FOTOS:
         cv2.imwrite(f"{FOTOS}/{s['id']:04d}.jpg", quadro(s, i, cap), [1, 85]); pr and pr.kill()
 else:
     e = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{LW}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", os.environ.get("PRE", "veryfast"), "-crf", os.environ.get("CRF", "20"),
-        "-maxrate", os.environ.get("TETO", "14000") + "k", "-bufsize", "28000k", "-pix_fmt", "yuv420p", "-g", "50", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-threads", "3", SAI], stdin=subprocess.PIPE)
+        "-maxrate", os.environ.get("TETO", "9000") + "k", "-bufsize", "18000k", "-pix_fmt", "yuv420p", "-g", "50", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-threads", "3", SAI], stdin=subprocess.PIPE)
     for s in L[a:b + 1]:
         cap, pr = leitor(s) if s["tipo"] in ("walt", "filme") else (None, None)
         for i in range(round((s["fim"] - s["ini"]) * FPS)): e.stdin.write(quadro(s, i, cap).tobytes())
