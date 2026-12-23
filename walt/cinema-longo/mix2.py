@@ -8,6 +8,8 @@ v,_=sf.read('voz.wav',dtype='float32');N=int((L[-1]['fim']+.05)*SR);v=np.pad(v,(
 def ler(p,ini=0,d=None):
     c=['ffmpeg','-v','quiet','-ss',str(ini)]+(['-t',str(d)] if d else [])+['-i',p,'-ac','2','-ar','48000','-f','f32le','-'];return np.frombuffer(subprocess.run(c,capture_output=True).stdout,np.float32).reshape(-1,2).copy()
 db=lambda x:10**(x/20)
+def media(x,k):   # média móvel rápida (np.convolve leva horas em 30 min)
+    c=np.concatenate([[0.],np.cumsum(x,dtype=np.float64)]);n=len(x);i=np.arange(n);a=np.clip(i-k//2,0,n);b=np.clip(i-k//2+k,0,n);return ((c[b]-c[a])/k).astype(np.float32)
 def filt(x,lo=None,hi=None):
     if lo: x=sosfilt(butter(2,lo,'high',fs=SR,output='sos'),x,axis=0)
     if hi: x=sosfilt(butter(2,hi,'low',fs=SR,output='sos'),x,axis=0)
@@ -113,7 +115,7 @@ if os.path.exists('eventos.json'):
 # música: uma faixa por bloco, troca com fusão; some no gancho e nas viradas fortes
 mus=np.zeros((N,2),np.float32);p=0;i=0;usadas=[]
 def norm(x): r=np.sqrt((x**2).mean());return x*(db(-20)/r)
-while p<N:
+while p<N-4*SR:
     m=norm(filt(ler(f'{C}mus/{MUS[i%len(MUS)]}.mp3'),45));usadas.append((MUS[i%len(MUS)],p/SR));i+=1
     e=np.sqrt((m**2).mean(1));vivo=np.where(np.convolve(e[::480],np.ones(50)/50,'same')>db(-45))[0];m=m[vivo[0]*480:vivo[-1]*480]
     m=env(m,1.5,3.5)[:N-p];mus[p:p+len(m)]+=m;p+=max(1,len(m)-3*SR)
@@ -124,7 +126,7 @@ if G0: corta(G0-.1,G0+.15,.5);corta(T['006']['ini']-.55,T['006']['ini']+.05,.8)
 for n,l in enumerate(R,1):
     if re.search(r'\[sfx: (hit|heartbeat|swell)',l) and f'{n:03d}' in T and n>8: t=T[f'{n:03d}']['ini'];corta(t-.2,t+1.6,1.6)
 a=int(1.8*SR);g[-a:]*=np.linspace(1,0,a)
-e=np.sqrt(np.convolve(v**2,np.ones(9600)/9600,'same'));duck=1-.48*np.clip(e/db(-24),0,1);duck=np.convolve(duck,np.ones(7200)/7200,'same')
+e=np.sqrt(media(v**2,9600));duck=1-.48*np.clip(e/db(-24),0,1);duck=media(duck,7200)
 mus*=(g*duck)[:,None]
 vv=np.stack([v,v],1);mix=vv+fx+mus
 nivel=lambda x:round(20*np.log10(np.sqrt((x**2).mean())+1e-9),1)

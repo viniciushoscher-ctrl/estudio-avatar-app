@@ -151,4 +151,6 @@ porao_ouro="Small gold bars and coins on a dark cloth, dramatic light."+N,
 posto="A cash machine kiosk inside a gas station at night, neon light."+N,
 estrada="An empty road at night seen through a windshield, tail lights far away."+N,
 )
+import re # UMTEL: um telefone só, sem terceira mão
+P={k:(v+' Only one phone, held in one hand, the other arm relaxed and down.' if re.search(r'at (his|her) ear|on the phone|phone to her ear|phone call|answering (his|the) phone',v) and 'Nobody' not in v else v) for k,v in P.items()}
 json.dump({k:B+v for k,v in P.items()},open('/home/user/c77/p.json','w'),indent=0);print(len(P))

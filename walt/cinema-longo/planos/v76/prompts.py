@@ -142,4 +142,6 @@ amiga_recebe="An elderly woman alone in an armchair smiling with surprise at her
 viagem="An older couple hugging their daughter at an airport arrival gate.",
 ensina=f"{GM} sitting beside an elderly man on a porch, both looking at one smartphone, he looks amazed.",
 )
+import re # UMTEL: um telefone só, sem terceira mão
+P={k:(v+' Only one phone, held in one hand, the other arm relaxed and down.' if re.search(r'at (his|her) ear|on the phone|phone to her ear|phone call|answering (his|the) phone',v) and 'Nobody' not in v else v) for k,v in P.items()}
 json.dump({k:B+v for k,v in P.items()},open('p.json','w'),indent=0);print(len(P))

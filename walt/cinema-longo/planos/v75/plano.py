@@ -93,7 +93,7 @@ A(55,I('namoro','in',num(9,'The sweetheart<br>you’ve never met')),("He's a wid
 A(56,I('namoro','dir'),('A plane',I('hospital','in',tx('A ticket. A fee.<br><b>A hospital bill.</b>',.3))),('But' if 0 else "He'd never",I('golpista_flor','in')),("he can't",I('soldado','lento',tx('He can <b>never</b><br>video chat',.1),z0=1.2)))
 A(57,I('namoro_triste','in'),("They're kind",I('namoro_triste','lento',z0=1.25)),('and the scammer',I('golpista_flor','dir')),('The FTC',I('namoro_triste','esq',tx('Over <b>$1 billion</b><br>a year<small>Reported to the FTC</small>',1.0))))
 A(58,ficha('If we haven’t met in person, I don’t send money.','9','namoro'),('Not for a ticket',I('namoro','esq',z0=1.15)),('Someone who truly',I('outono','in')),('Someone who gets',I('furioso','lento',tx('Anger = <b>answer</b>',.8))))
-A(59,I('filha_mae','in'),("Don't start",I('filha_mae','lento',tx('✗ “You’re being<br>scammed.”',.3),z0=1.2)),('Start with',I('filha_mae','dir',tx('“Can we <b>video chat</b><br>with him?”',1.4))),("Let the",I('golpista_flor','lento',z0=1.2)))
+A(59,I('filha_mae','in'),("Don't start",I('filha_mae','lento',tx('✗ “You’re being<br>scammed.”',.3),z0=1.2)),("Start with I'd",I('filha_mae','dir',tx('“Can we <b>video chat</b><br>with him?”',1.4))),("Let the",I('golpista_flor','lento',z0=1.2)))
 wn=dict(tela='sms',de='+1 (555) 014-2277',html='Hi, is this Linda? We’re still on for golf Saturday?')
 A(60,I('golfe','in',num(10,'The “wrong”<br>number')),('A text',F(dict(wn,resp=[['@sorry','Sorry, wrong number!',0,1000],['@they','Oh, how embarrassing! You seem so nice.',1,1200]]),'gp_texto','frente')))
 A(61,I('gp_texto','in'),('Weeks later',I('app_ouro','in',tx('“I made <b>so much<br>money</b>...”',1.0))),('That wrong',I('golpista_flor','in',tx('It was <b>never</b><br>a mistake',.6))))
@@ -165,7 +165,7 @@ A(119,G('central',(0,cb(3)),som='toques'),('He gives',I('distintivo','in')),('An
 A(120,G('central',(0,cb(4)),som='toques'),("Ma'am",I('coitado','in',tx('“Please, I’ll be<br><b>in trouble</b>...”',.4))),("You don't",I('gm_susto','esq')),('If he\'s',I('porta_casa','lento',tx('You don’t <b>owe</b> him',.4))))
 A(121,G('central',(0,cb(5)),som='toques'),('He calls',I('furioso','in')),('It means',I('ensaio','in',tx('You did it<br><b>exactly right</b>',.8))),('A real',I('escritorio','dir')),("that's your",I('furioso','lento',tx('<b>That’s your proof</b>',.1),z0=1.2)))
 A(122,I('ensaio','lento'),('Say the',F(emc('Unknown Caller',fim='@click',s0=52),'desliga','frente','Say it <b>again</b>.<br>Hang up.')),('My mother',I('tel_parede','lento')))
-SE=[['Winter to April','Taxes · #8'],['Spring and storms','Asphalt, charities · #19, #20'],['Summer','Tolls, vacation rentals · #3, #17'],['Fall','Medicare · #6'],['December','Packages, prizes, gift cards · #4, #12, #13']]
+SE=[['Winter to April','Taxes · #8'],['Spring and storms','Asphalt, charities · #19, #20'],['Summer','Tolls, locked accounts · #3, #17'],['Fall','Medicare · #6'],['December','Packages, prizes, gift cards · #4, #12, #13']]
 se=lambda n:dict(k='lista',tit='The <b>scam calendar</b>',itens=[[a,b,'•'] for a,b in SE],n=n,h=n-1,tam=122)
 A(123,I('patos','in',tx('<i>THE CALENDAR</i>Scams have<br><b>seasons</b>',.1)),('So let',I('calendario','in')))
 A(124,I('imposto','dir'),("that's number",G('imposto',(0,se(1)),som='toques')),('In the spring',I('primavera','in')),('out come',I('asfalto','dir')),('And after',I('enchente','in')),("the charity",G('primavera',(0,se(2)),som='toques')))

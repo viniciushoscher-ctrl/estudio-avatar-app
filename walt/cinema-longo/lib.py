@@ -3,7 +3,7 @@ import json,re,cv2,numpy as np,os
 nz=lambda s:re.sub(r"[^a-z0-9]",'',s.lower())
 def tx(html,at=.15,pos='be',tam=1.0,**k): return dict(html=html,at=at,pos=pos,tam=tam,**k)
 def I(src,mov='in',*txt,**k): return dict(tipo='img',src=src,mov=mov,txt=[tx(t) if isinstance(t,str) else t for t in txt],**k)
-def F(tela,bg,cam,*txt,**k): return dict(tipo='fone',tela=tela if isinstance(tela,dict) else dict(tela=tela),bg=bg,cam=cam,txt=[tx(t,pos='dir') if isinstance(t,str) else t for t in txt],**k)
+def F(tela,bg,cam,*txt,**k): return dict(tipo='fone',tela=tela if isinstance(tela,dict) else dict(tela=tela),bg=bg,cam=cam,txt=[tx(t,pos="dir") if isinstance(t,str) else {**t,"pos":"dir"} for t in txt],**k)
 def S(bg,*txt,cam='segue',**k): return dict(tipo='fone',tela=dict(tela='palco'),palco=1,bg=bg,cam=cam,txt=[tx(t,pos='dir',tam=.8) if isinstance(t,str) else t for t in txt],**k)
 def WL(z=1.0,*txt): return dict(tipo='walt',z=z,txt=[tx(t) if isinstance(t,str) else t for t in txt])
 def G(bg,*est,**k):
