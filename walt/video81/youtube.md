@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, sorrindo surpreso, dedo indicador esticado; à esquerda, iPhone grande com o ícone da Câmera pressionado e o menu escondido aberto, circulado em vermelho com seta. Texto: "PRESS & HOLD!".
 
-**Duração:** 31:52
+**Duração:** 32:09
 
 ## Descrição
 
@@ -20,17 +20,17 @@ The exact words in each menu can change with your iPhone model, your apps and yo
 
 0:00 The second menu under every app
 0:48 Room 1: Your apps
-8:05 Room 2: Links
-10:26 Room 3: Messages
-12:44 Room 4: The keyboard
-15:13 Room 5: Pictures
-16:31 Room 6: Safari and Mail
-18:04 Room 7: Control Center and the Lock Screen
-20:13 The setting for shaky hands
-22:04 Practice: Tap, or hold?
-22:59 Bonus: The closet under the stairs
-26:20 One ordinary day
-29:51 The seven rooms on one page
+8:22 Room 2: Links
+10:42 Room 3: Messages
+13:00 Room 4: The keyboard
+15:29 Room 5: Pictures
+16:47 Room 6: Safari and Mail
+18:20 Room 7: Control Center and the Lock Screen
+20:30 The setting for shaky hands
+22:21 Practice: Tap, or hold?
+23:15 Bonus: The closet under the stairs
+26:36 One ordinary day
+30:07 The seven rooms on one page
 
 ## 📚 Sources
 
