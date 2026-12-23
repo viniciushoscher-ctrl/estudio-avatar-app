@@ -66,13 +66,16 @@ for i, it in enumerate(IT):
             if tp == "lista":
                 LST = G["lista"][ar]; fim_lista = LST["fim"]; q = LST["passos"].get(str(n), []); at = [max(.2, round(quando(it, w) - t1, 2)) for w in q]
                 s = cena(t1, tipo="graf", bg=LST["bg"][0], graf=dict(k="lista", tit=neg(LST["tit"]), itens=LST["itens"]), n0=0, passos=at); feito = len(q)
-            elif tp == "placar": N, f, tit = G["placar"][str(n)]; s = cena(t1, tipo="graf", bg=bgs[(fundo + 1) % len(bgs)], graf=dict(k="placar", N=N, tit=neg(tit)), n0=max(0, f - 1) if f else 0, passos=[.7] if f else [])
+            elif tp == "itens":                             # #itens nome 2,3 palavra,palavra : esses itens da lista, um por palavra
+                nome, qs, ws = ar.split(" "); LS = G["lista"][nome]; qs = [int(x) for x in qs.split(",")]
+                s = cena(t1, tipo="graf", bg=LS["bg"][(qs[0] - 1) % len(LS["bg"])], graf=dict(k="lista", tit=neg(LS["tit"]), itens=LS["itens"]), n0=qs[0] - 1, passos=[max(.2, round(quando(it, w) - t1 - .1, 2)) for w in ws.split(",")])
+            elif tp == "placar": N, f, tit = [int(x) if x.isdigit() else x for x in ar.split(" ", 2)] if ar else G["placar"][str(n)]; s = cena(t1, tipo="graf", bg=bgs[(fundo + 1) % len(bgs)], graf=dict(k="placar", N=N, tit=neg(tit)), n0=max(0, f - 1) if f else 0, passos=[.7] if f else [])
             elif tp == "mosaico": ms = G["mosaico"][str(n)]; s = cena(t1, tipo="graf", bg=ms[0][0], graf=dict(k="mosaico", itens=[m[:2] for m in ms]), n0=0, passos=[max(.05, round(quando(it, m[2]) - t1 - .1, 2)) if j else .05 for j, m in enumerate(ms)])
             elif tp == "t": s = cena(t1, tipo="graf", bg=bgs[fundo % len(bgs)], graf=dict(k="grande", html=neg(ar)), n0=0, passos=[.25])
             else: s = cena(t1, tipo="graf", bg=bgs[fundo % len(bgs)], graf=dict(k=tp, v=ar), n0=0, passos=[.9 if tp != "aviso" else .05])
             s["n"] = n
         else:
-            nm += 1; s = cena(t1, tipo="img", src=k, mov=MOVS[nm % 4]); s["n"] = n; texto(s, tx, at)
+            k, _, z = k.partition("~"); nm += 1; s = cena(t1, tipo="img", src=k, mov=MOVS[nm % 4]); s["n"] = n; s.update(z0=float(z)) if z else 0; texto(s, tx, at)
     if it.get("pausa"): s = fone(it["fim"] + .1, "lado"); s["n"] = n; s["graf"] = dict(k="conta", tot=int(it["pausa"])); s["passos"] = [.05 + j for j in range(int(it["pausa"]) + 1)]
 S.sort(key=lambda s: s["ini"]); 
 for i, s in enumerate(S):                                    # o QR cobre o começo da linha seguinte

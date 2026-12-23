@@ -1,0 +1,283 @@
+{
+"ambiente": {
+"casa_margaret": "passaros2",
+"margaret": "passaros",
+"vento_folhas": "vento",
+"neblina": "vento",
+"tribunal": "passaros2",
+"supermercado": "bar",
+"caminhao_areia": "rua",
+"correio_cheio": "rua",
+"clube_jardim": "passaros",
+"lixo_calcada": "rua",
+"outdoor": "rua",
+"igreja80": "passaros2",
+"carro_primeiro": "rua",
+"praia": "vento",
+"netos80": "passaros",
+"varrer": "passaros",
+"cafeteria": "bar",
+"semaforo": "rua",
+"w_varanda80": "passaros2",
+"caminho_correio": "passaros2",
+"caixas_correio": "passaros2",
+"correio_vazio": "passaros",
+"placa_estrada": "vento",
+"arvore_velha": "vento",
+"ervas": "passaros",
+"casa_antiga": "passaros2",
+"sapataria": "bar",
+"cachorro": "passaros",
+"caixa_moco": "bar",
+"california": "vento",
+"filha_ca": "passaros",
+"fantasma": "grilos",
+"garagem": "passaros2",
+"cardapio": "bar",
+"chaves_casa": "passaros2",
+"w_carta": "passaros2",
+"predio_vidro": "rua",
+"neto_liga": "rua",
+"torre": "vento",
+"faroeste": "vento",
+"flores": "estacao",
+"corredor_portas": "estacao",
+"anzol_isca": "bar",
+"w_segredo": "bar",
+"computador_janela": "rua",
+"vela_fim": "vento"
+},
+"efeito": {
+"maos_teclado": [
+"teclado",
+2,
+3,
+-29,
+0
+],
+"folha_papel": [
+"escreve",
+0,
+2.4,
+-23,
+0.2
+],
+"lapis80": [
+"escreve",
+0,
+2.4,
+-23,
+0.2
+],
+"caderno80": [
+"escreve",
+0,
+2.4,
+-23,
+0.2
+],
+"carta_escreve": [
+"escreve",
+0,
+2.4,
+-23,
+0.2
+],
+"adolescente": [
+"teclado",
+2,
+3,
+-29,
+0
+],
+"bule": [
+"fervura",
+0,
+4,
+-27,
+0
+],
+"carta_abre": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+],
+"senhor_carta": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+],
+"bilhetes": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+],
+"caixas_listas": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+],
+"jornal_flores": [
+"pagina",
+0,
+2,
+-23,
+0.15
+],
+"calendario80": [
+"pagina",
+0,
+2,
+-23,
+0.15
+],
+"arquivo_condado": [
+"pagina",
+0,
+2,
+-24,
+0.15
+],
+"picotador": [
+"impressora",
+0,
+3,
+-28,
+0
+],
+"supermercado": [
+"caixa",
+0,
+2.5,
+-27,
+0.2
+],
+"chaves_casa": [
+"400115",
+0,
+1.5,
+-24,
+0.2
+],
+"cadeado": [
+"metal",
+0,
+1.5,
+-25,
+0.05
+],
+"cadeado_gelo": [
+"metal",
+0,
+1.5,
+-25,
+0.05
+],
+"porta_ferro": [
+"metal",
+0,
+1.5,
+-24,
+0.05
+],
+"porta_vermelha": [
+"porta",
+0,
+2.3,
+-22,
+0.2
+],
+"telefone_mesa": [
+"relogio",
+0,
+4,
+-27,
+0
+],
+"gato_tel": [
+"relogio",
+0,
+4,
+-26,
+0
+],
+"casal_foto": [
+"relogio",
+2,
+4,
+-27,
+0
+],
+"cadeira_vazia": [
+"405705",
+0,
+1.2,
+-23,
+0
+],
+"torta": [
+"405705",
+0,
+1.2,
+-22,
+0.05
+],
+"cafe_manha": [
+"405705",
+0,
+1.2,
+-21,
+0.05
+],
+"centavos": [
+"400115",
+0,
+1.2,
+-25,
+0.1
+],
+"carteira": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+],
+"urna": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+],
+"igreja80": [
+"sino_igreja",
+0,
+4,
+-29,
+0
+],
+"presente": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+],
+"martelo": [
+"metal",
+0,
+1.0,
+-24,
+0.05
+]
+}
+}

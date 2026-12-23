@@ -7,7 +7,7 @@ WALT = Path(os.environ.get("WALT", "/home/user/estudio-avatar-app/walt"))
 PJ = Path("/mnt/project-files/canal-walt")
 D = Path(os.environ.get("CINE", f"/home/user/cine/v{V}")); D.mkdir(parents=True, exist_ok=True)
 REC = Path(os.environ.get("RECURSOS", "/home/user/cine"))      # pastas mus/ e sfx/ (também em producao/ferramentas/cinema-longo)
-R, LINHAS, CLIPES = WALT / f"video{V}", PJ / f"producao/video{V}/linhas", PJ / "walt-clipes-videos-4-a-8"
+R, CLIPES = WALT / f"video{V}", PJ / "walt-clipes-videos-4-a-8"; LINHAS = D / "linhas" if (D / "linhas").is_dir() else PJ / f"producao/video{V}/linhas"
 SR, FPS = 48000, 25
 L = [l for l in (R / "roteiro.txt").read_text(encoding="utf-8").splitlines() if l.strip()]
 M = json.loads((R / "montagem.json").read_text(encoding="utf-8"))

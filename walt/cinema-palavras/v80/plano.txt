@@ -1,0 +1,335 @@
+1||casa_margaret|Your address is/*for sale*@sale
+1|and|criancas_foto|So are your/*children’s names*@names
+1|i'm|@lado|Take it down./*For free.*@free
+2||maos_teclado|No password./*No hacking.*@hacking
+2|four|casa_margaret~1.2|4 minutes: what/her house is *worth*@worth
+3||homem_liga|“Hi, *Margaret*…”@margaret
+3|i'm|margaret_susto|“…about your son,/*Daniel*.”@daniel
+4||caixas_listas|They sold lists/to *the thieves*
+5||w_desliga|“How did he/*know that*?”@know
+5|this|maos_teclado~1.2|*This* is how
+6||w_cafe|One *afternoon*@afternoon
+6|ten|#placar 10 0 *10 small jobs*|
+6|and|vela_fim|*#10*: almost nobody/finishes it
+7|make|bule|Make *coffee*@coffee
+7|you'll|folha_papel|Get *paper*
+8||@|
+8|i've|margaret|Meet/*“Margaret”*@margaret
+8|you|@perto|
+9||@|
+9|the|@lado|*3* old/houses too
+9|related|@lado|Five/*relatives*
+9|and#2|garagem|…and the man who/rented *her garage*@her#6
+10||@|
+10|that's|anzol_isca|A little/for *free*…@free
+10|and#2|caixas_listas|…the rest/for *a few dollars*@few
+11||margaret~1.15|What did she/do *wrong*?@wrong
+11|nothing|#t *0*/She did *nothing* wrong|
+11|she|urna|She bought a house./She *voted*.@voted
+12||homem_liga~1.15|“I’m calling about/your son *Daniel*”@daniel
+12|her|margaret_susto~1.15|Her heart’s/in her *throat*@throat
+12|he|cardapio|He *read it*,/like a menu@read
+13||telefone_mesa|She hangs up?/He *keeps going*
+13|hi|irma_atende|He calls/her *sister*
+13|a|corredor_portas|Not a door./A *hallway*.@hallway
+14||#placar 10 0 *1 point* for every job|
+14|four|#placar 10 4 *4* and you’re harder to find|
+14|you're|neblina|…than you were/at *breakfast*@breakfast
+15||@lado|Buy the report/on *yourself*?@yourself
+15|don't|#t *DON’T*/You’d hand *them* your card|
+16||lupa80|*Job 1*/Just look
+16|open|#itens look 1,2,3 open,then#2,then#3|
+17||folha_papel~1.2|Write down/*the websites*@websites
+17|don't|maos_teclado~1.25|Don’t *sign up*/for anything@sign
+17|you're|caixas_correio|Just count/the *mailboxes*@mailboxes
+17|when|#t *9*/My sister. *No computer.*|
+18||casal_foto|Do it for your/*husband or wife* too@husband
+18|but|casa_margaret~1.1|Old pages keep/it *alive*@alive
+18|one|vento_folhas|A *kind*/little chore
+19||vento_folhas|It gave me/a *chill* too@chill
+19|this|calendario80|It was there/*last Tuesday*@last
+19|the|lapis80|Now you’ve/got a *pencil*@pencil
+20||arquivo_condado|Who *put it*/there?@put
+20|when|chaves_casa|You buy/*a house*@house
+20|when#2|urna~1.2|You register/*to vote*@vote
+20|those|#itens where 1 those|
+21||tribunal|It used to take/a *drive*@drive
+21|ask|doris|…and *Doris*
+21|doris|doris~1.2|“*Why* do you/want to know?”@why
+21|what's|cadeira_vazia|Now there’s/*no Doris*@doris#3
+22||tribunal~1.2|Open records/*protect you* too
+22|in|carta_abre|A *free notice*/if somebody files@free
+22|call|doris~1.3|Ask your/*county recorder*@county
+23||#itens where 2 then|
+23|the#2|torradeira|The *toaster*/warranty@toaster
+23|the#4|bilhetes|The/*sweepstakes*@sweepstakes
+23|a#2|caixas_listas~1.15|Names/get *sold*@sold
+24||supermercado|The *grocery*/card@grocery
+24|but|supermercado|They know/what *you eat*@eat
+24|decided|w_cafe~1.15|A *dollar* off?/Fair price.
+25||jornal_flores|*Obituaries*@obituaries
+25|she's|casal_foto|“Survived by her/daughter, *Susan*…”@susan
+25|but|arvore_velha|A *family tree*/with a date on it@family
+26||flores|Leave out/*a few things*@few
+26|just|placa_estrada|Street. Maiden names./*Birthday.*@birthday
+26|but|casa_vazia|An *empty house*,/with a time on it@empty
+27||retalhos|Copied. Matched./*Sold again.*@sold
+27|the|predio_vidro|They’re called/*data brokers*@data
+28||centavos|One name?/*Pennies.*@pennies
+28|so|caminhao_areia|One *grain*/in a truck@grain
+28|i|w_varanda80|Insulting./And *restful*.@restful
+29||martelo|The Justice Department/*wrote it down*@wrote
+29|a|#itens epsilon 1,2,3 a,sold,to#2|
+30||vidente|Fake *psychic*/letters@psychic
+30|aimed|senhor_carta|Aimed at/*older people*@older
+30|in|#t *$150M*/Epsilon agreed to *pay*|
+30|most|senhora_alivio|Most of it/for the *victims*@victims
+31||carta_ouro|“You’ve/*already won*!”@already
+31|just|centavos|“Just send/*$20*”
+31|and|correio_cheio|Now you’re on/a *better list*@better
+32||correio_cheio~1.2|Three in one week?/Not *luck*@luck
+32|it#3|caixas_listas~1.3|“People who/*answer the mail*”@answer
+33||senhor_carta~1.2|Don’t *scold* them@scold
+33|take|maos_ajuda|Take the stack/away *quietly*@quietly
+33|a#2|correio_cheio~1.1|It isn’t a flaw./It’s a *symptom*.@symptom
+34||bule~1.15|Coffee’s *ready*@ready
+34|job|presente|*Job 2*/is a gift
+34|google|@lado|Google:/*Results about you*@results
+35||@|
+35|i|porta_vermelha|You’re telling it/which door/to *close*@close
+36||@|
+36|tap|@lado|Tap it./Give a *reason*./Done.@reason
+37||@|
+37|she|clube_jardim|She just/*called the club*@called
+38||@lado|An *honest*/word@honest
+38|it's|placa_estrada|The *sign* is gone./The house isn’t.@sign
+39||@|
+40||#placar 10 2 That’s *one more point*|
+41||carta_aprovado|“You’ve been/*approved*!”@approved
+41|they|caixas_listas~1.1|Credit bureaus/*sell lists*@sell
+41|and|w_nao|You can say/*“not me”*@not
+42||#itens mail 1,2 there's,or|
+42|the#2|carta_abre~1.2|The FTC sends/*people there*@people
+43||#itens mail 3,4 you,or#2|
+43|and#2|cadeado|It asks for your/*Social Security*@social
+43|so#2|maos_teclado~1.1|Type it *yourself*./Never a link.@yourself
+44||caminho_correio|An *open*/invitation@open
+44|fewer|correio_vazio|Wonderfully/*boring*@boring
+45||picotador|Shred them/*small*@small
+45|a|lixo_calcada|Worth more than/the *cans*@cans
+46||telefone_mesa|*Job 4*/2 minutes
+46|do|#t *donotcall.gov*/Your number. *Your email.*|
+46|it|calendario80~1.2|It *never*/expires@never
+47||ladrao_ri|Crooks don’t/*read lists*@read
+47|a|vizinho_tel|Still selling?/*Not honest.*@honest#2
+48||dois_telefones|House phone./*Cell phone.*@phone
+48|i'd|#t *2004*/I’d been a *member* all along|
+49||formulario80|Look for the/*little star*@little
+49|if|caixa_moco|“*Not today.*”@not
+50||supermercado~1.2|They insist?
+50|in|casa_antiga|Use a number from/an *old house*@old
+50|better|supermercado|It’s only/*a dollar*@dollar
+52||@|
+53||@|
+54||@|
+54|some|cafe_manha|Some *busy*/morning…@busy
+54|turn|@lado|Turn those/*off* too@off
+55||@|
+55|i've|outdoor|I can live without/a *billboard’s* love
+56||@|
+57||igreja80|Which *church*
+57|which#2|enfermeira_real|Which/*doctor’s office*@doctor's
+57|your|bolsa_banco|In your purse,/in a *pew*@pew
+58||martelo~1.2|People could/be *followed*
+58|the#3|#t *STOPPED*/The companies *had to stop*|
+58|but|neblina~1.2|Quietly,/*for years*@years
+59||@|
+59|ask|@lado|Does it/*need to know*?@need
+60||@|
+60|a|interruptor80|A flashlight?/*Never.*@never
+61||@|
+61|it#2|w_varanda80|It rains/the *same*@same
+62||@|
+62|it's|caderneta80|Your doctor./Your *daughter*.@daughter
+62|a#2|cartas_jogo|A game needs/*none* of them
+63||@|
+64||@|
+65||#placar 10 6 *6 points* already|
+65|now|caminho_correio|Now: a little/*patience*@patience
+66||caminho_correio|Walk to/the *mailbox*@mailbox
+66|this|w_varanda80~1.15|I’ll be/*right here*@here
+67||#itens jobs2 2 job|
+67|for#2|sapataria|For the lady at/the *shoe store*@shoe
+67|it's|caixas_correio~1.2|One for *friends*./One for strangers.@friends
+68||@lado|Hide/*My Email*
+68|apple|@lado|A *new address*/for every store@address
+68|if#2|interruptor80|They sell it?/Turn *that one* off@that#2
+69||sapataria~1.2|Catch a/*tattletale*@tattletale
+69|one|vitaminas|Shoes… and now/*vitamins*?@vitamins
+69|i've|w_nao~1.15|I *told* them why
+70||caminho_correio~1.2|Save it/for *job 10*@job
+71||#itens jobs2 3 job|
+71|open|w_espelho|Look at it the way/*he* would
+72||#itens clean 1,2,3 your,where,and|
+72|you#2|placa_estrada~1.2|Just take down/*the signpost*@signpost
+73||porta_vermelha~1.2|Take off the *year*./The *town*.@year
+73|and|w_espelho|Or somebody makes/a *copy* of you@copy
+74||carro_primeiro|“What was your/*first car*?”
+74|what|professora|“Your *teacher’s*/name?”@teacher's
+74|they're|cadeado|Your *bank* asks/the same questions@bank
+75||#itens clean 4 and|
+75|two|praia|“Two weeks/in *Florida*!”@florida
+75|tell#2|pes_sofa|Tell them/*after*@after
+76||casa_margaret~1.3|The house number?/The *plate*?@plate
+76|three|#t *3*/pictures, *usually*|
+76|and#2|w_cafe~1.2|I won’t sell/*your* address
+77||#itens jobs2 4 job|
+77|some|neblina~1.1|You’ll never get/*all of it* back@all
+77|we#2|cadeado_gelo|We *freeze*/your credit@freeze
+78||cadeado_gelo~1.2|Nobody opens/a loan *as you*
+78|the|#t *LOCKED*/That’s *all* they see|
+79||porta_ferro|They can/*find* you…@find
+79|they#2|cachorro|…even your/*first dog*@first
+79|the#4|porta_ferro~1.2|The door still/*doesn’t open*@doesn't#2
+80||#t *$0*/It’s free. *That’s the law.*|
+80|equifax|#itens freeze 1,2,3 equifax,experian,and#2|
+80|they'll|vendedor80|Say: *“freeze”*./Nothing else.@freeze
+81||caderno80|Write down/*the password*@password
+81|and|casal_foto|One freeze for/*each person*@each
+82||carteira|Your cards/*keep working*@keep
+82|and|interruptor80~1.2|Lift it/*for a day*@day
+82|i've|#t *1*/time in *4 years*|
+83||netos80|Grandchildren/*under 16*?@under
+83|nobody|cofrinho|Nobody checks a/*7-year-old’s* credit
+84||#itens jobs2 5 and|
+84|the|vela_fim~1.2|Almost nobody/*finishes*@finishes
+84|they|corredor_portas|One at/*a time*@time
+85||@|
+85|it's|porao|They’d put it in/the *basement*@basement
+86||botoes_coloridos|Not the *big*,/cheerful buttons@big
+86|you#3|pedra_cinza|The *dullest*/little link@dullest
+87||#itens opt 3 usually|
+87|touch|maos_teclado~1.1|Touch it. *Copy.*/Paste.@copy
+87|then|#itens opt 4 then|
+87|then#2|carta_abre~1.1|Open that link or/it *doesn’t count*@doesn't
+88||#t *STOP*/They want your *license*?|
+88|if#2|carteira|Cover the/*number and photo*@number#2
+88|they#2|margaret~1.3|They only need/*which* Margaret@which
+89||semaforo|Is the *pole*/part of it?
+89|i've|w_confuso|Nobody/*knows*@knows
+90||w_segredo|The *trick*/I promised@trick
+90|do#2|#t *1*/a day, *with your coffee*|
+90|in|calendario80~1.3|Two weeks:/*all done*@done
+90|and#2|computador_janela|…and the computer/stays *inside*
+91||#itens paper 1,2,3 write,the,and|
+91|when|lapis80~1.2|Draw *a line*/through it@line
+92||ervas|You can/*come back*@come
+92|so#2|#itens paper 4 so#2|
+92|it's|ervas~1.2|It’s like/*weeding*@weeding
+93||faxina|Round 1:/*spring cleaning*@spring
+93|after|varrer|After that:/*sweeping* the porch@sweeping
+94||outdoor~1.2|“We’ll do it/*for you*”
+94|but|bule~1.3|Today’s jobs/are *free*@free
+95||predio_vidro~1.2|Hiring one?/*Look it up*@look
+95|and#3|homem_liga~1.3|And if *he*/calls *you*?
+96||adolescente|Ask/*a teenager*@teenager
+96|offer|torta|*$20*/and lunch
+96|they're|semaforo~1.2|Not afraid of/*traffic lights*@traffic
+97||#placar 10 10 That’s *all ten*!|
+97|and|bule~1.1|*3* extra jobs@three
+97|but|corredor_portas~1.2|Doors most people/*never see*
+98||#itens bonus 1 the|
+98|a|tv_sala|It keeps track of/*what you watch*@what
+98|the#5|#t *11M*/TVs in *one case*|
+99||tv_sala~1.2|Not a camera./*Simpler.*@simpler
+99|so|faroeste|It knows you/like *westerns*@westerns
+100||controle|Settings ›/*Privacy* or *Terms*@privacy
+100|you're|controle~1.2|Look for/*“viewing information”*@viewing
+100|turn|tv_sala~1.3|It’ll stop/*gossiping*@gossiping
+101||#itens bonus 2 the|
+101|and#3|lixo_calcada~1.2|I threw it away/for *40 years*@years
+101|but|lupa80~1.2|“Can you *limit*/this sharing?”@limit
+102||fala_banco|“I’d like to/*limit the sharing*”@limit
+102|they|cadeado~1.2|Not every bit./The *selling* part.@selling
+103||torre|Your phone company/*does it too*
+103|say|fala_banco~1.2|“Please take me/*off of it*”@off
+104||#itens bonus 3 and|
+104|social|cadeado~1.1|Your name + your/*Social Security*
+104|he|ladrao_ri~1.2|He files/*before you do*@before
+104|so|#t *6 digits*/A *secret number*, new every year|
+104|and#5|cadeado~1.25|Without it,/*nobody files*@nobody
+105||cadeado~1.2|An *Identity/Protection PIN*@identity
+105|now|calendario80~1.1|Closed for the holidays?/*Back in January.*@january
+106||w_nao~1.2|Never give it/*to a caller*
+106|if|homem_liga~1.3|He’s been reading/*that page*@that#2
+107||california|Live in/*California*?@california
+107|the#2|#t *DROP*/One form. *One time.*|
+107|more|#t *500+*/data brokers *have to obey*|
+108||filha_ca|Call her/*tonight*@tonight
+108|other|california~1.2|Other states/are *watching*@watching
+109||folha_papel~1.3|For the *rest*/of us…@rest
+109|type|maos_teclado~1.3|“*Delete my data*”/+ your state@delete
+109|ends|#t *.GOV*/Anything else is *selling*|
+110||margaret_escuta|He knows *your name*@name
+110|what|homem_liga~1.1|What does/that *prove*?@prove
+111||#t *NOTHING*/It proves he can *read*|
+111|you|margaret_firme|“Anyone can/*look that up*.”@look
+112||margaret_escuta~1.25|Sounds like/a *threat*?@threat
+112|write|folha_papel~1.1|Write it down./Call *the police*.@police
+113||quadro_negro|Let’s/*practice*@practice
+113|good|homem_liga~1.4|“This is your/*Medicare* office”@medicare
+113|does|placa_estrada~1.2|Does the street/prove *anything*?@anything
+114||#t *NO*/It’s *on the page*|
+114|ma'am|carteira~1.2|“The *last four*/numbers…”@last
+114|but|caixas_listas~1.2|Old cards/*leak*@leak
+115||neto_liga|“It’s your/*grandson*”@grandson
+115|he|cachorro~1.2|He knows/the *dog’s name*@dog's
+115|and#2|praia~1.2|…and *Florida*@florida
+116||#t *NO*/It’s all on *Facebook*|
+116|you|w_varanda80~1.25|Trust isn’t/*for trivia*@trivia
+117||enfermeira_real|The real one/*understands*
+117|i'll|margaret_firme|“I’ll call *you*/back.”
+118||cafeteria|3 questions from/the *coffee shop*@coffee
+118|walter|#t *1*/Get a *new number*?|
+119||w_segredo~1.15|I *wouldn’t*@wouldn't
+119|and|troca_telefone|It used to belong/to *somebody*@somebody
+119|you'd|ladrao_ri~1.25|Your crooks/for *his*@his
+120||#t *2*/A *P.O. box*?|
+120|now|caixas_correio|Good, if you/*sell things*@sell
+120|so|bule~1.1|Do the *free*/jobs first@free
+121||#t *3*/What about *my husband*?|
+121|he's|casal_foto~1.2|He still/*gets mail*@gets
+121|and#3|carta_escreve|Write to the/*three* companies@three
+122||carta_escreve~1.2|Mark his file/*“deceased”*@deceased
+123||maos_ajuda~1.2|Do it with/*somebody*@somebody
+123|but|casal_foto~1.3|A *kindness*/to him@kindness
+123|and#2|correio_vazio~1.2|The mail/*slows down*@slows
+124||w_cafe~1.3|Let me/be *fair*@fair
+124|the|tribunal~1.3|The county/*still knows*@still
+124|and#2|varrer~1.2|It won’t stay/done *by itself*@itself
+125||homem_liga~1.5|He’s *lazy*@lazy
+125|when|homem_desiste|He *moves on*@moves
+125|to#2|pedra_cinza~1.2|Be a *boring line*/on his list@boring
+126||gato_tel|The phone/was *quieter*@quieter
+126|mailbox|w_carta|A letter from/*my cousin*@cousin
+126|that's|correio_vazio~1.3|A mailbox with/*a letter in it*@letter#3
+127||#itens tally 1,2,3 so,four,eight|
+127|come|fantasma|Come *haunt*/my comments@haunt
+128||w_segredo~1.25|“What do you/*need that for*?”@need
+128|you'd|caixa_moco|“You know,/I don’t think *we do*.”
+129||bolo80|The doctor needs/your *birthday*@birthday
+129|place|sapataria~1.3|The shoe store/*doesn’t*@doesn't
+129|it|bolo80~1.2|*You* had/to have it
+130||calendario80|The one with/*the barns*@barns
+130|january|#itens quarter 1,2,3,4 january,april,july,october|
+130|search|lapis80~1.3|*“Search my name”*
+131||#lista summary|
+140||amigas80|“I’ve got nothing/*to hide*”@hide
+140|just|amigas80~1.2|Give it/*one minute*@one
+141||familia_torta|A *family*/afternoon@family
+141|one|torta|One’s in charge/of *the pie*@pie
+141|by|torta|Pie gone./*4 people* safer.@people
+142||margaret~1.4|What did/*they* know?@they
+142|i'd|torta~1.2|I’d bet/*a pie*@pie
+143||w_varanda80~1.4|*2 jobs* today@jobs
+143|and|folha_papel~1.2|
