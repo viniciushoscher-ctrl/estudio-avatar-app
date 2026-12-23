@@ -13,3 +13,9 @@ Uma pasta de trabalho por vídeo (`vNN/`), com `planoNN.py` e `promptsNN.py` cop
 7. `cinema2.py ALTURA saida ID0 ID1` renderiza um trecho.
 
 Gere as imagens sozinhas: narração ou render ao mesmo tempo deixa cada uma duas vezes mais lenta.
+
+## Encaixar falas novas num vídeo já montado
+1. Escreva `encaixes.py` na pasta do vídeo (exemplo: `encaixes89.py`): ponto de corte (início de uma cena), falas ou clipe pronto, e as cenas.
+2. Falas novas: grave com `narrar_lote.py` e trate com `voz_enc.py PASTA chave=arquivo.wav=texto`.
+3. `encaixa.py NN` anda tempos, cenas, som e eventos (os originais ficam em `base/`); depois `quadros2.js` só com os ids novos.
+4. `blocos.py NN` refaz só os blocos cortados e escreve a lista; depois `mix2.py`, `capitulos.py` e `entrega.py`.
