@@ -116,7 +116,7 @@ def quadro(s,i,cap=None):
             s['_m']=json.load(open(MK(s)+'.json'));y=[v for v in s['_m']['ys'][int(N*.25):] if v is not None];s['_y']=float(np.median(y))+38 if y else None
         m=s['_m']['m'];f=fundo(s['bg'],p,t);f=fone(f,png(f"{MK(s)}_{m[min(i,len(m)-1)]}.png"),s['cam'],p,t+s['id'],s['_y'])
     elif s['tipo']=='carta':
-        f=fundo(s['bg'],p,t,.5,5);f=cola(f,png(f"fr/c{s['id']}.png"),ez(t/.25),(1-ez(t/.3))*40*K,1+.018*p)
+        f=fundo(s['bg'],p,t,.5,5);e=1 if s.get('cont') else ez(t/.25);f=cola(f,png(f"fr/c{s['id']}.png"),e,(1-(1 if s.get('cont') else ez(t/.3)))*40*K,1+.018*p)
     elif s['tipo']=='film': f=cap(i)
     elif s['tipo']=='placar' and t<s.get('foto_ate',0): f=camera(s['bg'],'esq',t/s['foto_ate'],t,1.12)
     elif s['tipo']=='placar':
@@ -166,7 +166,7 @@ if SO:
             cv2.imwrite(f'{SAI}/{t:06.2f}.jpg',f,[1,88])
         if pr: pr.kill()
 else:
-    e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset',os.environ.get('PRE','veryfast'),'-crf',os.environ.get('CRF','22'),'-pix_fmt','yuv420p','-threads','2',SAI],stdin=subprocess.PIPE)
+    e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset',os.environ.get('PRE','veryfast'),'-crf',os.environ.get('CRF','24'),'-maxrate','14M','-bufsize','28M','-pix_fmt','yuv420p','-threads','2',SAI],stdin=subprocess.PIPE)
     for s in L[a:b+1]:
         cap,pr=walt(s) if s['tipo'] in('walt','film') else (None,None)
         for i in range(round((s['fim']-s['ini'])*FPS)): e.stdin.write(quadro(s,i,cap).tobytes())

@@ -33,7 +33,7 @@ W8 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
 34 | i data_room lento "Where does<br>it <b>go?</b>"@.2 ; sell: i brokers in "<b>Data brokers</b>"@.7 ; package: i package in ; resell: i money_map esq
 35 | i court esq ; doctor's: i clinic dir ; churches: i church dir ; shelters+0.0: i shelter in
 36 | i brokers esq ; stop: i faucet in "Close the <b>tap</b>"@.3
-37 | i tally lento ; forty: k "<b>45 methods</b><br>with boxes to tick"@.2>dir ; point: q
+37 | i tally lento ; forty: q
 38 | q ; number: i mall lento
 39 | i mall in ; settings: f frente ; bluetooth: f zoom
 40 | f zoom ; hearing: i car_dash in ; notice: i beacon in "This <b>notices</b> you"@.3 ; walk: i mall esq ; tracking: f frente

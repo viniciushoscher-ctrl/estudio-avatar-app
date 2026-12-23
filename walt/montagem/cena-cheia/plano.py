@@ -86,6 +86,12 @@ for i,s in enumerate(O):
     s['txt']=[x for x in s['txt'] if x['at']<d-.5] or [dict(x,at=.1) for x in s['txt'][:1]]
     if d>7.3: AV.append(f'longo {d:.1f}s id{i} t={s["ini"]:.0f} {s["tipo"]} {s.get("src","")}')
     if d<.9: AV.append(f'curto {d:.2f}s id{i} t={s["ini"]:.0f} {s["tipo"]} {s.get("src","")}')
+_N=json.load(open('config.json')).get('no_lugar',{})   # clipe que diz "aponte a câmera": mostra o QR na tela inteira
+for i,s in enumerate(O):
+    m=re.match(r'(\d+)([a-z]?)$',str(s.get('nome',''))) if s['tipo']=='walt' else None
+    if m and m[1] in _N:
+        c=_N[m[1]][ord(m[2])-97 if m[2] else 0].rstrip('*')
+        if c in('v08/fala-097','v06/fala-053'): O[i]=dict(tipo='carta',ini=s['ini'],fim=s['fim'],id=s['id'],g=dict(k='q'),bg=next(x['src'] for x in reversed(O[:i]) if x['tipo']=='img'),txt=[])
 json.dump(O,open('shots.json','w'))
 sys.argv=['x'];sys.path.insert(0,RA+'/motor-iphone');import painel
 from pathlib import Path

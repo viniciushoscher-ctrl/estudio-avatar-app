@@ -30,3 +30,6 @@ Kevin MacLeod (incompetech.com), CC BY 4.0, com crédito obrigatório na descri�
 3. `telas_extra.json` traz telas próprias do vídeo e substitui as de mesmo nome. Exemplo de gerador: `v81/telas81.py` (menus de segurar o dedo, Central de Controle, tela bloqueada, câmera, Safari).
 4. `node ../nucleo/ver_telas.js` fotografa todas as telas de `telas_extra.json` em /tmp/vt.
 5. Depois de mudar, tire de `fr/` os `m*` antigos, rode `plano.py`, `motor.js` e `quadros.js` de novo e confira as folhas.
+
+## Do plano à cópia de aprovação, sem parar
+`bash cadeia.sh NN "imagem1 imagem2"` espera a fila de imagens, refaz as citadas, calcula a profundidade, renderiza o 4K e fecha a cópia 720p (`leve.sh`). Tudo retoma de onde parou. O 4K só sobe para a pasta (`partes.sh`) depois de aprovado. O QR code precisa ficar de 6 a 8 s seguidos: use `q` em trechos vizinhos (`cont` evita o piscar entre eles).
