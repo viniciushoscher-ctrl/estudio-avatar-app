@@ -11,7 +11,7 @@ W5 | w "Every step. <b>Slowly.</b>"@.4
 9 | i tv_who_add in "<b>Add account</b>"@.6>al ; worth: i woman_couch esq ; remember: i tv_look in ; eating: i diner_menu in ; seen: i diner_same in
 11 | i tv_who_tyler in ; anybody: i thanksgiving in ; boyfriend: i stranger_couch in ; name: i tv_who_rem in "The gear,<br>then <b>Remove</b>"@.7>al
 12 | i tv_me lento ; coat: i coat_off in "His coat, <b>off your hook</b>"@.2 ; christmas: i xmas_door in ; hang: i coat_hook in
-13 | i kids_couch in ; guest: i tv_who_guest in "Visitors use <b>Guest</b>"@.2>al ; wrestling: i wrestlers in ; roses: i roses in "You keep<br><b>your roses</b>"@.1
+13 | i kids_couch in ; guest: i tv_who_guest in "Visitors use <b>Guest</b>"@.2>al ; suggest: i tv_me esq ; wrestling: i wrestlers in ; roses: i roses in "You keep<br><b>your roses</b>"@.1
 14 | i old_car in "Where did <b>you</b><br>sign in?"@.8 ; rental: i beach_house in ; hospital: i hospital_tv in ; son's: i sons_house in ; still: i sons_house esq "Still signed in<br><b>as you</b>"@.2
 W15 | w
 15 | i phone_drive in ; safari: f frente ; security: f zoom ; phone#1: f zoom2 ; list: i devices_table in "Every one<br>is <b>on the list</b>"@.1
@@ -20,7 +20,8 @@ W15 | w
 18 | i phone_bed in ; password: i type_addr in "New <b>password</b>"@.2 ; signing: i door_close in ; new: i lock_new in "That changes<br><b>the lock</b>"@.4
 W19 | w
 19 | i tv_code in ; code: i tv_code lento ; phone: i phone_drive esq ; type: i type_addr esq ; youtube's: i tv_code lento "No place<br>where you <b>pay</b>"@.8>al
-20 | i caller in ; fifty: i fifty in "<b>$50</b> to activate?"@.1 ; screen: i caller esq "He isn’t <b>YouTube</b>"@.6 ; hang: i hang_up in ; already: i relief esq
+20 | i caller in ; 50: i fifty in "<b>$50</b> to activate?"@.1 ; screen: i caller esq "He isn’t <b>YouTube</b>"@.6 ; hang: i hang_up in ; already: i relief esq
+W21 | w "<b>Not ever.</b>"@3.2
 21 | i mailman_fake in ; picture: i mailman_fake esq ; prize: i prize_box in "“You’ve won!”<br><b>No.</b>"@.3 ; me: i hang_up esq ; money: i fifty esq "I’ll <b>never</b> ask<br>for money"@.2
 22 | i kids_couch esq ; parent: i tv_parent in ; left: i tv_rail_set in ; four: i tv_parent lento "<b>4</b> numbers"@.1>dir ; remove: i tv_who_rem lento
 23 | i card_wallet in "Not your<br><b>bank code</b>"@.6 ; birthday: i birthday_cake in ; write: i cabinet_note in ; password: i gate_latch in "Only a <b>latch</b>"@1.4
@@ -38,101 +39,110 @@ W30 | w
 33 | i phone_drive lento ; shorts: i cat_box in "<b>Shorts</b>"@.1 ; themselves: i remote_coffee in ; cat: i cat_box esq ; paint: i boat_paint in "<b>40</b> minutes later"@.1
 34 | f frente ; gear: f zoom ; shorts: f zoom2 ; pick: i kitchen_timer in ; zero: i kitchen_timer esq "Even <b>zero</b>"@.05
 35 | f frente ; pops: i stretch in "<b>Stand up!</b>"@.3 ; doctor's: i doctor in
-36 | i clock7 lento ; what: i hand_ear in ; music's: i violins in ; somebody: i cover_ears in ; right: i couple_couch esq "You’re <b>both right</b>"@.1
-37 | i remote_coffee esq ; try: i tv_row in "Try it <b>on me</b>"@.2>al ; back: i remote_hand lento "Lost? Press <b>Back</b>"@.1
-W38 | w
-38 | i hand_ear esq ; voice: i tv_boost0 in ; easier: i violins_sit in "The voice, <b>up</b><br>The rest, <b>down</b>"@.4 ; turning: i violins esq
-39 | i tv_row in ; gear: i tv_gear in "The <b>gear</b>"@.1>al ; audio: i tv_menu in "<b>Audio</b>"@.05>al ; voice: i tv_boost in "<b>Voice boost</b>"@.05>al ; don't: i tv_look esq
-40 | i violins_sit in ; best: i violins_sit esq ; volume: i remote_hand esq "Volume, <b>down</b>"@.2 ; next: i next_room in
-41 | i hand_ear lento ; forty: i cover_ears esq "Up at <b>40</b>?"@.05 ; hearing: i hearing_test in ; nobody: i hearing_test esq ; sorry: i hearing_aid in
-42 | i tv_stable in ; quiet: i whisper_movie in ; loud: i explosion_movie in ; usually: i tv_boost0 lento ; turns: i tv_boost lento "One goes on,<br>the other <b>goes off</b>"@.2>al
-43 | i two_dishes in "Which one?"@.4 ; fellow: i tv_boost in "A man talking:<br><b>Voice boost</b>"@.1>al ; movie: i whisper_movie esq ; stable: i tv_stable in "An old movie:<br><b>Stable volume</b>"@.05>al ; ears: i hand_ear dir
-44 | i tv_capbig in ; pause: i remote_hand in ; button: i tv_cc in "<b>CC</b>"@.8>al ; english: i tv_capstyle in
-45 | i tv_capsmall in "Too <b>small</b>"@.8>al ; style: i tv_capstyle esq "<b>Bigger</b> letters"@.4>al ; snowstorm: i snow_words in ; set: i tv_capbig lento
-46 | i mystery in ; wife: i tea_tv esq ; neither: i couple_couch lento ; ten: i mystery esq "<b>10 years</b><br>of mumbling"@.1
-47 | i fast_talker in ; speed: i tv_speed in "<b>Speed</b>"@.05>al ; auctioneer: i auctioneer in ; lunch: i lunch_nap in ; push: i tv_speed lento ; yours: i chair_phone lento "Or on <b>your phone</b>"@.4
-48 | i tv_cc lento ; you: i woman_couch dir ; machine: i tv_clown in ; pie: i clowns_pie in "A pound of<br><b>clowns</b>"@.3
-W49 | w
-49 | i clock7 dir ; spell: i arrow_type in ; right: i arrow_type esq "Right. Right. Right.<br><b>Down.</b>"@.1 ; tomato: i tomato in ; winter: i winter_window in
-50 | i mic_remote in ; hold: i talk_remote in "Hold it. <b>Talk.</b>"@.3 ; decoration: i mic_remote esq "Not a <b>decoration</b>"@.1
-51 | i remote_coffee in "Put it <b>down</b>"@.3 ; phone: i phone_drive in ; wi: i router in ; open: f frente ; tap: f zoom2
-52 | i type_addr in "<b>Real letters</b>"@.5 ; microphone: i pocket_phone esq ; tomatoes: i tomato_stake in ; big: i tv_row lento ; never: i arrow_type lento
-53 | i chair_phone in ; pick: f frente ; rings: i phone_ring in ; pause#1: i phone_ring esq "Pause it <b>first</b>"@.1 ; miss: i mystery lento
-54 | f zoom2 ; dentist: i dentist in ; empty: i empty_chair lento ; dog: i dog_window in ; barked: i dog_tv in "<b>20 minutes</b>"@1 ; heard: i dog_window esq
-W55 | w
-55 | i phone_drive esq ; second: i tv_link in "<b>Link with TV code</b>"@1.6>be ; phone#1: f frente ; type: f zoom ; introducing: i introduce in
-56 | i router esq "The same <b>Wi-Fi</b>?"@.8 ; two: i upstairs in ; guests: i router lento ; put: i devices_table in "Both on <b>one name</b>"@.3
-57 | i many_hands in "Who’s <b>driving?</b>"@.4 ; grandchild: i grandson_game in ; cable: i many_hands esq ; midnight: i haunted in
-58 | i haunted esq "A <b>haunted</b> house?"@.8 ; three: i clock7 in "<b>3:30</b>"@.1 ; grandson: i grandson_game esq ; wrong: i grandson_game lento
-59 | i tv_unlink in "<b>Unlink all</b>"@2.6>al ; link: i phone_drive in ; wheel: i wheel in "<b>One hand</b><br>on the wheel"@.1
-60 | f frente ; shows: f zoom ; karen's: i karen_den in ; gardening: i breakfast in
-61 | i friends_tv in ; three: f frente ; queue: f zoom ; jukebox: i jukebox in ; argue: i friends_tv esq
-62 | f zoom ; afternoon: i kitchen_phone in ; eight: i tv_later in ; plate: i plate_oven in
-63 | i fast_talker esq ; where: i tv_row esq ; choose: i tv_desc in "<b>Description</b>"@.1>al ; phone: i pocket_phone in
-64 | i tv_ask in "<b>Ask</b>"@1.4>al ; flour: i flour in ; handy: i flour esq ; wrong: i pills in "Not about<br><b>your pills</b>"@.6
-65 | i tv_adphone in ; medicare: i salesmen in "Don’t call<br><b>from the couch</b>"@1.8 ; call#1: i card_wallet in "The number on<br><b>your own card</b>"@.4 ; paid: i salesmen esq
-66 | i tv_adphone in "This one’s <b>real</b>"@2.6>al ; look: i kitchen_phone esq ; accident: i shrug_remote in ; throw: i notice_trash in
-67 | i sad_song in ; causes: i sad_song esq ; never: i chair_tv esq "Never at <b>10 at night</b>"@.2 ; write: i morning_table in ; glasses: i morning_table esq
-68 | i clock7 esq ; same: i tv_knee in ; knee: i knee in ; nothing: i knees_wall in "You’re <b>a knee</b>"@.4
-69 | i doctor esq "Tell it <b>no</b>"@.6 ; phone: f frente ; interested: f zoom ; middle: i remote_hand in "On the TV:<br><b>hold</b> the middle button"@.1
-70 | f zoom ; man: i doomsday in ; world's: i sunny_street in "Still <b>here</b>"@.1 ; better: i relief lento
-71 | i relief in ; thumbs: i tv_row in ; subscriptions: i tv_rail_sub in ; picked: i tv_subs in "Only what<br><b>you picked</b>"@.1>be ; nights: i tea_tv lento
-W72 | w
-72 | i notebook_list in "<b>The notebook</b>"@.3 ; uses: f frente ; handy: i woman_couch esq ; ruin: i trains in
-73 | f frente ; gear: f zoom ; take: f zoom2 ; first: i tv_me in "That’s <b>you</b> again"@.4>be
-74 | f frente ; saving: f zoom ; leave: i airplanes esq ; sleep: i bed_lamp esq
-W75 | w
-75 | f frente ; delete: f zoom ; three: i spring_field in "<b>3 months</b>"@.05 ; see: i spring_field esq
-76 | f zoom2 ; guest: i good_guest in
-77 | i private_room in ; lawyer: i scales in ; trip: i suitcase in ; television: i tv_pause in "<b>Pause</b>"@1.4>be ; watch#1: i private_room esq ; write: i pen_down in "It didn’t<br><b>write it down</b>"@.1
-78 | i tv_who_guest esq "Or be a <b>Guest</b>"@1>al ; come: i tv_who lento ; wonder: i tv_kid esq
-W79 | w
-79 | i eraser in "The <b>big eraser</b>"@.4 ; clear: i tv_clear in ; everything: i eraser esq ; youtube: i blank_tv in ; died: i blank_tv esq "Dead? <b>No.</b> Empty."@.1
-80 | i bills in "Once a <b>month</b>"@.3 ; list: i notebook_list esq ; loud: i gold_yell esq ; five: i kitchen_timer in "<b>5</b> minutes"@.1 ; sweeping: i broom in
-81 | i clock7 in ; closer: i tv_big in ; box: i tv_big esq "The <b>box</b> itself"@.1 ; paid: i cable_bill in
-82 | i tv_big lento ; cheap: i tv_cheap in "Why so <b>cheap?</b>"@.1 ; sold: i tv_cheap esq ; eye: i eye_tv in "They <b>keep watching</b>"@.1
-83 | i courthouse in "<b>2017</b><small>Federal Trade Commission</small>"@.3 ; collected: i eye_tv esq ; eleven: i warehouse_tvs in "<b>11 million</b> TVs"@.1 ; consent: i warehouse_tvs esq
-84 | i eye_tv lento ; cable: i disc_movie in "Cable. Discs.<br><b>Everything.</b>"@.2 ; paid: i scales in "<b>$2.2 million</b>"@.3 ; asking: i door_close esq
-85 | i scales esq "To be <b>fair</b>"@.3 ; settled: i courthouse esq ; crook: i tv_big in ; no: i relief in "You get to<br>say <b>no</b>"@.1
-86 | i notes_shadow in ; vote: i vote in "How you <b>vote</b>"@.1 ; church: i church in ; hurts: i knee esq ; alone: i alone_window in ; ask: i notes_close esq "<b>Ask</b> first"@.1
-W87 | w
-87 | i new_tv in ; remember: i new_tv esq ; yes#1: i yes_yes in "Yes. Yes. <b>Yes.</b>"@.1 ; see: i yes_yes esq
-88 | i remote_hand esq "The <b>TV’s</b> remote"@.4 ; settings: i tv_priv_on in ; drawer: i drawers in ; viewing: i tv_priv_on esq "Look for <b>these words</b>"@.3>al
-W89 | w
-89 | i stick_tv in "A <b>second</b> machine"@2.4 ; privacy: i little_box esq ; mailboxes: i two_mailboxes in "<b>2</b> mailboxes"@.1
-90 | i tv_priv_off in "<b>Off</b>"@.3>al ; channels: i tv_me lento ; note: i pen_down esq ; find: i type_addr esq "Brand + “<b>turn off<br>viewing information</b>”"@1.4
-91 | i shout_tv esq ; bright: i tv_accept in ; gray: i tv_accept lento "Read the <b>gray</b> one"@.8>al ; time: i cable_bill esq
-92 | i sister in ; five: i sister esq "<b>5</b> minutes"@.1 ; didn't: i man_puzzled esq
-93 | i moon_house in ; asleep: i sleep_chair esq ; often: i yawn in "How <b>often?</b>"@.1
-94 | i phone_bed in ; gear: f frente ; pick: f zoom ; stops: i moon_house esq
-95 | f zoom2 ; sentence: i chair_phone in ; bridge: i bridge in
-96 | i tv_timer in "The TV’s own<br><b>sleep timer</b>"@.8>al ; turns: i lamp_dark in ; knives: i knives in
-97 | i tv_pic in ; store: i bright_store in ; movie: i tv_pic lento "<b>Movie</b> mode"@.1>al ; ten: i cinema in
-98 | i yawn esq ; general: f frente ; remind: f zoom ; shoulder: i tap_shoulder in ; ignore: i tablet_bed lento ; nice: i tap_shoulder esq
-99 | i alone_window in ; quiet: i house_quiet in ; timer: i alone_window esq ; read: i sleep_chair lento ; lamp: i lamp_off in
-100 | i chair_tv in ; money: i wallet_closed in "It costs<br><b>nothing</b>"@.6 ; paid: i wallet_closed esq
-101 | i old_tv in ; phone: i chair_phone in ; sleep: i old_tv esq ; who's: i tv_who in "<b>Who’s signed in</b>"@.2>al ; last: i light_switch in "And the <b>last one</b>"@.1
-102 | i cable_bill in "YouTube <b>TV</b>?"@1 ; paid: i cable_bill lento ; plain: i tv_me esq ; charging: i bills esq
-103 | i clock7 lento ; quiet: i house_quiet esq ; who: i notes_shadow lento "Who else is<br><b>in the room</b>"@.1
-W104 | w
-104 | i hearing_aid in ; kitchen: i kitchen_phone lento ; commercial: i tv_ad in ; another: i tv_ad lento ; company: i look_husband in ; how: i look_husband esq "How did <b>the TV</b> know?"@.1 ; didn't: i chair_phone in "It <b>didn’t</b>"@.1
-105 | i waiter in ; knee: i knee lento ; supper: i waiter_bus in ; cushion: i cushion in ; wondering: i waiter_whisper in "Who else<br>does he <b>tell?</b>"@.4
-106 | i devices_table lento "Same name.<br><b>Same notes.</b>"@.8 ; everywhere: i waiter_bus esq ; phone#1: f frente "<b>myadcenter</b><br>.google.com"@1.6>dir
-107 | f frente ; married: f zoom ; right: i woman_couch in ; laugh: i laugh_phone in ; jet: i jetski in "Me? <b>Jet skis?</b>"@.1
-108 | f frente ; history: f zoom ; areas: f zoom2 ; slow: i three_switches esq ; top: i light_switch esq "<b>One</b> does it all"@.3
-109 | i type_addr in "<b>You</b> typed it"@2.2 ; email: i caller esq ; commercial: i tv_adphone esq ; name: i tv_who in ; started: i clock7 in "That’s why<br>we <b>started there</b>"@.1
-110 | f frente ; see: f zoom ; switch: f zoom2 "<b>That’s the switch</b>"@.2>dir ; isn't: i tv_big esq ; you#1: i pocket_phone lento "It belongs<br>to <b>you</b>"@.1
-111 | f frente ; off: f zoom ; confirm: i light_switch in "<b>Off</b>"@.2 ; playing: i chair_tv dir ; history: i notebook_list lento ; age: i pen_down lento
-112 | f frente "<b>myadcenter</b><br>.google.com"@.1>dir ; top: f zoom2 ; wait: f frente
-W113 | w "It works <b>for you</b>"@.4
-113 | i tv_ad esq ; many: i salesmen lento "Just as <b>many</b>"@.1 ; stop: i salesmen dir "They just stop<br><b>knowing you</b>"@.1 ; middle: i three_switches lento ; sensitive: f frente
-114 | i notice_trash esq ; nothing: i relief esq ; change: i light_switch lento "On again,<br><b>whenever you like</b>"@.4
-115 | i two_phones in ; switch: i two_mugs lento "It goes with<br><b>the name</b>"@.4 ; he's: i sleep_chair dir ; hearing: i hearing_aid esq
-116 | f frente ; alcohol: f zoom ; fighting: i dice_glass in ; worth: i private_room lento
-117 | i woman_couch lento ; ad: i tv_adopt in "<b>Ad options</b>"@1.6>al ; surer: i chair_phone esq
-118 | i ballgame in ; own: i disc_movie esq ; hearing: i tv_ad lento ; waiter: i waiter_whisper esq "A different <b>waiter</b>"@.1
-119 | l 0 ; take: l 1 ; phone: i photo_page in "Take a <b>picture</b>"@.1 ; two: l 5
-W120 | w
-120 | i haunted lento "By <b>itself</b>?"@2.4 ; anybody: i dog_tv esq
-121 | i mail_night in ; mail: i mail_night esq ; buried: i buried_box in "Buried <b>deeper</b>"@.2 ; video: i mailbox_night in "<b>Gmail</b><small>Turn this off</small>"@.3 ; phone: i pocket_phone in
-122 | i printer in "<b>45 methods</b><br>on paper"@.4 ; walt: i relief lento ; lamp: i lamp_off esq ; television: i lamp_dark lento
+36 | f frente ; look: f zoom ; pocket: i pocket_phone esq ; gutters: i gutters in "<b>Gutters?</b>"@.1 ; leave: i relief esq "Keep <b>2 or 3</b>"@.2
+37 | i clock7 lento ; what: i hand_ear in ; music's: i violins in ; somebody: i cover_ears in ; right: i couple_couch esq "You’re <b>both right</b>"@.1
+38 | i remote_coffee esq ; try: i tv_row in "Try it <b>on me</b>"@.2>al ; back: i remote_hand lento "Lost? Press <b>Back</b>"@.1
+W39 | w
+39 | i hand_ear esq ; voice: i tv_boost0 in ; easier: i violins_sit in "The voice, <b>up</b><br>The rest, <b>down</b>"@.4 ; turning: i violins esq
+40 | i tv_row in ; gear: i tv_gear in "The <b>gear</b>"@.1>al ; audio: i tv_menu in "<b>Audio</b>"@.05>al ; voice: i tv_boost in "<b>Voice boost</b>"@.05>al ; don't: i tv_look esq
+41 | i violins_sit in ; best: i violins_sit esq ; volume: i remote_hand esq "Volume, <b>down</b>"@.2 ; next: i next_room in
+42 | i hand_ear lento ; forty: i cover_ears esq "Up at <b>40</b>?"@.05 ; hearing: i hearing_test in ; nobody: i hearing_test esq ; sorry: i hearing_aid in
+43 | i tv_stable in ; quiet: i whisper_movie in ; loud: i explosion_movie in ; usually: i tv_boost0 lento ; turns: i tv_boost lento "One goes on,<br>the other <b>goes off</b>"@.2>al
+44 | i two_dishes in "Which one?"@.4 ; fellow: i tv_boost in "A man talking:<br><b>Voice boost</b>"@.1>al ; movie: i whisper_movie esq ; stable: i tv_stable in "An old movie:<br><b>Stable volume</b>"@.05>al ; ears: i hand_ear dir
+45 | i tv_capbig in ; pause: i remote_hand in ; button: i tv_cc in "<b>CC</b>"@.8>al ; english: i tv_capstyle in
+46 | i tv_capsmall in "Too <b>small</b>"@.8>al ; style: i tv_capstyle esq "<b>Bigger</b> letters"@.4>al ; snowstorm: i snow_words in ; set: i tv_capbig lento
+47 | i mystery in ; wife: i tea_tv esq ; neither: i couple_couch lento ; ten: i mystery esq "<b>10 years</b><br>of mumbling"@.1
+48 | i fast_talker in ; speed: i tv_speed in "<b>Speed</b>"@.05>al ; auctioneer: i auctioneer in ; lunch: i lunch_nap in ; push: i tv_speed lento ; yours: i chair_phone lento "Or on <b>your phone</b>"@.4
+49 | i tv_cc lento ; you: i woman_couch dir ; machine: i tv_clown in ; pie: i clowns_pie in "A pound of<br><b>clowns</b>"@.3
+W50 | w
+50 | i clock7 dir ; spell: i arrow_type in ; right: i arrow_type esq "Right. Right. Right.<br><b>Down.</b>"@.1 ; tomato: i tomato in ; winter: i winter_window in
+51 | i mic_remote in ; hold: i talk_remote in "Hold it. <b>Talk.</b>"@.3 ; decoration: i mic_remote esq "Not a <b>decoration</b>"@.1
+52 | i remote_coffee in "Put it <b>down</b>"@.3 ; phone: i phone_drive in ; wi: i router in ; open: f frente ; tap: f zoom2
+53 | i type_addr in "<b>Real letters</b>"@.5 ; microphone: i pocket_phone esq ; tomatoes: i tomato_stake in ; big: i tv_row lento ; never: i arrow_type lento
+54 | i chair_phone in ; pick: f frente ; rings: i phone_ring in ; pause#1: i phone_ring esq "Pause it <b>first</b>"@.1 ; miss: i mystery lento
+55 | f zoom2 ; dentist: i dentist in ; empty: i empty_chair lento ; dog: i dog_window in ; barked: i dog_tv in "<b>20 minutes</b>"@1 ; heard: i dog_window esq
+W56 | w
+56 | i phone_drive esq ; second: i tv_link in "<b>Link with TV code</b>"@1.6>be ; phone#1: f frente ; type: f zoom ; introducing: i introduce in
+57 | i router esq "The same <b>Wi-Fi</b>?"@.8 ; two: i upstairs in ; guests: i router lento ; put: i devices_table in "Both on <b>one name</b>"@.3
+58 | i tv_wheel in "It <b>froze</b>"@.6>al ; you: i man_puzzled dir ; house: i router dir ; gear: i tv_gear lento ; quality: i tv_quality in "<b>Quality</b>"@.05>al ; softer: i tv_row lento
+59 | i cable_bill lento ; unplug: i unplug in "Unplug.<br>Count to <b>30</b>."@.3 ; tea: i tea_make in ; repair: i relief dir "Repair bill: <b>$0</b>"@.3
+60 | i many_hands in "Who’s <b>driving?</b>"@.4 ; grandchild: i grandson_game in ; cable: i many_hands esq ; midnight: i haunted in
+61 | i haunted esq "A <b>haunted</b> house?"@.8 ; three: i clock7 in "<b>3:30</b>"@.1 ; grandson: i grandson_game esq ; wrong: i grandson_game lento
+62 | i tv_unlink in "<b>Unlink all</b>"@2.6>al ; link: i phone_drive in ; wheel: i wheel in "<b>One hand</b><br>on the wheel"@.1
+63 | f frente ; shows: f zoom ; karen's: i karen_den in ; gardening: i breakfast in
+64 | i friends_tv in ; three: f frente ; add: f zoom ; jukebox: i jukebox in ; argue: i friends_tv esq
+65 | f zoom ; afternoon: i kitchen_phone in ; good: i pocket_phone esq ; then: i chair_tv esq ; library: i tv_later in ; plate: i plate_oven in
+66 | i fast_talker esq ; where: i tv_row esq ; choose: i tv_desc in "<b>Description</b>"@.1>al ; phone: i pocket_phone in
+67 | i tv_ask in "<b>Ask</b>"@1.4>al ; flour: i flour in ; handy: i flour esq ; wrong: i pills in "Not about<br><b>your pills</b>"@.6
+68 | i tv_adphone in ; medicare: i salesmen in "Don’t call<br><b>from the couch</b>"@1.8 ; call#1: i card_wallet in "The number on<br><b>your own card</b>"@.4 ; paid: i salesmen esq
+69 | i woman_couch dir ; doctor: i tv_fakedoc in "A face <b>you know</b>"@.2>al ; gummy: i gummies in ; federal: i courthouse in "The <b>FTC</b> warned us"@.2 ; never: i mask_man in "He <b>never said it</b>"@.1
+70 | i man_puzzled in "My <b>test</b>"@.3 ; what: i kitchen_timer esq "What does he want<br>in <b>5 minutes?</b>"@.2 ; buy: i gold_yell lento "Buy. Call. <b>Hurry.</b>"@.05 ; get#1: i water_glass in ; own: i doctor in
+71 | i tv_fakedoc lento ; gear: i tv_report in "<b>Report</b>"@.6>al ; people: i pen_down in ; ten: i two_couches in "<b>10</b> seconds"@.1
+72 | i tv_adphone in "This one’s <b>real</b>"@2.6>al ; look: i kitchen_phone esq ; accident: i shrug_remote in ; throw: i notice_trash in
+73 | i sad_song in ; causes: i sad_song esq ; never: i chair_tv esq "Never at <b>10 at night</b>"@.2 ; write: i morning_table in ; glasses: i morning_table esq
+74 | i clock7 esq ; same: i tv_knee in ; knee: i knee in ; nothing: i knees_wall in "You’re <b>a knee</b>"@.4
+75 | i doctor esq "Tell it <b>no</b>"@.6 ; phone: f frente ; interested: f zoom ; middle: i remote_hand in "On the TV:<br><b>hold</b> the middle button"@.1
+76 | f zoom ; man: i doomsday in ; world's: i sunny_street in "Still <b>here</b>"@.1 ; better: i relief lento
+77 | i relief in ; thumbs: i tv_row in ; subscriptions: i tv_rail_sub in ; picked: i tv_subs in "Only what<br><b>you picked</b>"@.1>be ; nights: i tea_tv lento
+W78 | w
+78 | i notebook_list in "<b>The notebook</b>"@.3 ; uses: f frente ; handy: i woman_couch esq ; ruin: i trains in
+79 | f frente ; gear: f zoom ; take: f zoom2 ; first: i tv_me in "That’s <b>you</b> again"@.4>be
+80 | f frente ; saving: f zoom ; leave: i airplanes esq ; sleep: i bed_lamp esq
+W81 | w
+81 | f frente ; delete: f zoom ; three: i spring_field in "<b>3 months</b>"@.05 ; see: i spring_field esq
+82 | f zoom2 ; guest: i good_guest in
+83 | i private_room in ; lawyer: i scales in ; trip: i suitcase in ; settings: i tv_pause in "<b>Pause</b>"@1.4>be ; watch#1: i private_room esq ; write: i pen_down in "It didn’t<br><b>write it down</b>"@.1
+84 | i tv_who_guest esq "Or be a <b>Guest</b>"@1>al ; come: i tv_who lento ; wonder: i tv_kid esq
+W85 | w
+85 | i eraser in "The <b>big eraser</b>"@.4 ; clear: i tv_clear in ; everything: i eraser esq ; youtube: i blank_tv in ; died: i blank_tv esq "Dead? <b>No.</b> Empty."@.1
+86 | i bills in "Once a <b>month</b>"@.3 ; list: i notebook_list esq ; loud: i gold_yell esq ; five: i kitchen_timer in "<b>5</b> minutes"@.1 ; sweeping: i broom in
+87 | i clock7 in ; closer: i tv_big in ; box: i tv_big esq "The <b>box</b> itself"@.1 ; paid: i cable_bill in
+88 | i tv_big lento ; cheap: i tv_cheap in "Why so <b>cheap?</b>"@.1 ; sold: i tv_cheap esq ; eye: i eye_tv in "They <b>keep watching</b>"@.1
+89 | i courthouse in "<b>2017</b><small>Federal Trade Commission</small>"@.3 ; collected: i eye_tv esq ; eleven: i warehouse_tvs in "<b>11 million</b> TVs"@.1 ; consent: i warehouse_tvs esq
+90 | i eye_tv lento ; cable: i disc_movie in "Cable. Discs.<br><b>Everything.</b>"@.2 ; paid: i scales in "<b>$2.2 million</b>"@.3 ; asking: i door_close esq
+91 | i scales esq "To be <b>fair</b>"@.3 ; settled: i courthouse esq ; crook: i tv_big in ; no: i relief in "You get to<br>say <b>no</b>"@.1
+92 | i notes_shadow in ; vote: i vote in "How you <b>vote</b>"@.1 ; church: i church in ; hurts: i knee esq ; alone: i alone_window in ; ask: i notes_close esq "<b>Ask</b> first"@.1
+W93 | w
+93 | i new_tv in ; remember: i new_tv esq ; yes#1: i yes_yes in "Yes. Yes. <b>Yes.</b>"@.1 ; see: i yes_yes esq
+94 | i remote_hand esq "The <b>TV’s</b> remote"@.4 ; settings: i tv_priv_on in ; drawer: i drawers in ; viewing: i tv_priv_on esq "Look for <b>these words</b>"@.3>al
+W95 | w
+95 | i stick_tv in ; second: i little_box in "A <b>second</b> machine"@.1 ; privacy: i tv_priv_on lento ; mailboxes: i two_mailboxes in "<b>2</b> mailboxes"@.1
+96 | i tv_priv_off in "<b>Off</b>"@.3>al ; channels: i tv_me lento ; note: i pen_down esq ; find: i type_addr esq "Brand + “<b>turn off<br>viewing information</b>”"@1.4 ; page: i tv_priv_off lento
+97 | i shout_tv esq ; bright: i tv_accept in ; gray: i tv_accept lento "Read the <b>gray</b> one"@.8>al ; time: i cable_bill esq
+98 | i sister in ; five: i sister esq "<b>5</b> minutes"@.1 ; didn't: i man_puzzled esq
+99 | i tv_curb in ; inside: i tv_curb esq "Are <b>you</b><br>still in there?"@.1 ; faces: i tv_who in ; settings: i tv_reset in "<b>Factory reset</b>"@1>al ; desk: i desk_letters in
+100 | i moon_house in ; asleep: i sleep_chair esq ; often: i yawn in "How <b>often?</b>"@.1
+101 | i phone_bed in ; gear: f frente ; pick: f zoom ; stops: i moon_house esq
+102 | f zoom2 ; sentence: i chair_phone in ; bridge: i bridge in
+103 | i tv_timer in "The TV’s own<br><b>sleep timer</b>"@.8>al ; turns: i lamp_dark in ; knives: i knives in
+104 | i tv_pic in ; store: i bright_store in ; movie: i tv_pic lento "<b>Movie</b> mode"@.1>al ; ten: i cinema in
+105 | i yawn esq ; general: f frente ; remind: f zoom ; shoulder: i tap_shoulder in ; ignore: i tablet_bed lento ; nice: i tap_shoulder esq
+106 | i alone_window in ; quiet: i house_quiet in ; timer: i alone_window esq ; read: i sleep_chair lento ; lamp: i lamp_off in
+107 | i asleep_beside in ; reading: i whisper_movie lento ; wireless: i headphones in "<b>Headphones</b>"@.1 ; settings: i tv_bt in ; morning: i breakfast_two in "Still <b>married</b>"@.6
+108 | i chair_tv in ; money: i wallet_closed in "It costs<br><b>nothing</b>"@.6 ; paid: i wallet_closed esq
+109 | i old_tv in ; phone: i chair_phone in ; sleep: i old_tv esq ; who's: i tv_who in "<b>Who’s signed in</b>"@.2>al ; last: i light_switch in "And the <b>last one</b>"@.1
+110 | i cable_bill in "YouTube <b>TV</b>?"@1 ; paid: i cable_bill lento ; plain: i tv_me esq ; charging: i bills esq
+111 | i broke_it lento "“What if<br>I <b>break it?</b>”"@1.6 ; won't: i relief in "You <b>won’t</b>"@.05 ; every: i three_switches in ; press: i light_switch lento "On. Off. <b>On.</b>"@.1 ; sister: i sister esq ; hurt: i chair_tv esq
+112 | i clock7 lento ; quiet: i house_quiet esq ; who: i notes_shadow lento "Who else is<br><b>in the room</b>"@.1
+W113 | w
+113 | i hearing_aid in ; kitchen: i kitchen_phone lento ; commercial: i tv_ad in ; another: i tv_ad lento ; company: i look_husband in ; how: i look_husband esq "How did <b>the TV</b> know?"@.1 ; didn't: i chair_phone in "It <b>didn’t</b>"@.1
+114 | i waiter in ; knee: i knee lento ; supper: i waiter_bus in ; cushion: i cushion in ; wondering: i waiter_whisper in "Who else<br>does he <b>tell?</b>"@.4
+115 | i devices_table lento "Same name.<br><b>Same notes.</b>"@.8 ; everywhere: i waiter_bus esq ; phone#1: f frente "<b>myadcenter</b><br>.google.com"@1.6>dir
+116 | f frente ; married: f zoom ; right: i woman_couch in ; laugh: i laugh_phone in ; jet: i jetski in "Me? <b>Jet skis?</b>"@.1
+117 | f frente ; history: f zoom ; areas: f zoom2 ; slow: i three_switches esq ; top: i light_switch esq "<b>One</b> does it all"@.3
+118 | i type_addr in "<b>You</b> typed it"@2.2 ; email: i caller esq ; commercial: i tv_adphone esq ; name: i tv_who in ; started: i clock7 in "That’s why<br>we <b>started there</b>"@.1
+119 | f frente ; see: f zoom ; switch: f zoom2 "<b>That’s the switch</b>"@.2>dir ; isn't: i tv_big esq ; you#1: i pocket_phone lento "It belongs<br>to <b>you</b>"@.1
+120 | f frente ; off: f zoom ; confirm: f frente ; then: i light_switch in "<b>Off</b>"@.2 ; playing: i chair_tv dir ; history: i notebook_list lento ; age: i pen_down lento
+121 | f frente "<b>myadcenter</b><br>.google.com"@.1>dir ; top: f zoom2 ; wait: f frente
+W122 | w "It works <b>for you</b>"@.4
+122 | i tv_ad esq ; many: i salesmen lento "Just as <b>many</b>"@.1 ; stop: i salesmen dir "They just stop<br><b>knowing you</b>"@.1 ; middle: i three_switches lento ; sensitive: f frente
+123 | i notice_trash esq ; nothing: i relief esq ; change: i light_switch lento "On again,<br><b>whenever you like</b>"@.4
+124 | i two_phones in ; switch: i two_mugs lento "It goes with<br><b>the name</b>"@.4 ; he's: i sleep_chair dir ; hearing: i hearing_aid esq
+125 | f frente ; alcohol: f zoom ; fighting: i dice_glass in ; worth: i private_room lento
+126 | i woman_couch lento ; ad: i tv_adopt in "<b>Ad options</b>"@1.6>al ; surer: i chair_phone esq
+127 | i ballgame in ; own: i disc_movie esq ; hearing: i tv_ad lento ; waiter: i waiter_whisper esq "A different <b>waiter</b>"@.1
+128 | l 0 ; take: l 1 ; phone: i photo_page in "Take a <b>picture</b>"@.1 ; two: l 5
+W129 | w
+129 | i haunted lento "By <b>itself</b>?"@2.4 ; anybody: i dog_tv esq
+130 | i mail_night in ; mail: i mail_night esq ; buried: i buried_box in "Buried <b>deeper</b>"@.2 ; video: i mailbox_night in "<b>Gmail</b><small>Turn this off</small>"@.3 ; phone: i pocket_phone in
+131 | i printer in "<b>45 methods</b><br>on paper"@.4 ; walt: i relief lento ; lamp: i lamp_off esq ; turn#1: i lamp_dark lento

@@ -39,3 +39,7 @@ O cartão do QR entra entre 2:00 e 2:30 e fica de 6 a 8 s. Já escreva o roteiro
 
 ## Encaixar um trecho num vídeo já montado
 `python insere.py T0 trecho.wav trecho.mp4|planos.json "texto"` abre espaço em T0 (início de um plano) e encaixa um trecho pronto, como o pedido de inscrição de ferramentas/pedido-inscricao, ou uma fala nova sobre imagens que já existem. Só o bloco cortado e o novo são renderizados. Com vários trechos, comece pelo mais tarde. Depois: quadros.js com os ids novos (se houver letreiro), mix.py, entrega.py, render.py e leve.sh.
+
+`python poe_linhas.py NN novas.json` acrescenta falas a um roteiro já narrado (lista de [linha anterior, "[tags] texto", "plano"]) e renumera roteiro, plano, listas e áudios. Depois: narrar só as novas, voz.py, audio.py e plano.py. Ritmo real da voz: cerca de 0,31 s por palavra, então 30 minutos pedem perto de 5.600 palavras.
+
+Pouco disco: o quadro com disco cheio some sem erro; confira se o número de fr/m*.png bate com os planos.
