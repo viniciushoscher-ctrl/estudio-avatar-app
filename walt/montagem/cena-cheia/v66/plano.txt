@@ -57,7 +57,7 @@ W9 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
 56 | f frente ; something: f zoom
 57 | f zoom ; if: i bill in "Look here <b>first</b>"@2.5
 58 | i album in ; shared: i family_table in ; apps: f frente
-59 | g 15 15 "The screen<br>I <b>promised</b>" ; it: i magnifier lento ; settings: f frente ; down: f zoom
+59 | g 15 15 "The <b>promised</b> screen" ; it: i magnifier lento ; settings: f frente ; down: f zoom
 60 | f zoom ; your: f frente
 61 | f zoom ; then: f frente ; just: f perto
 62 | i quick_exit esq ; emergency: f zoom ; quick: f frente ; someone: i quick_exit lento
@@ -136,10 +136,10 @@ W9 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
 136 | i phone_on_table in ; airpods: i earbud_in esq ; mild: r "Phone 3, hearing aid 1" 1TH1P
 137 | i report in "<i>PART 3</i>My <b>health</b><br>report card"@.1 ; got: i report esq "I got a <b>D</b>"@.1 ; here's: i steth in
 138 | i envelope in ; some: i classroom in
-139 | i classroom esq ; health: f frente ; year: i envelope lento
-140 | i report lento ; subject: i classroom lento ; fix: f meio
+139 | i classroom esq ; health: i steth lento "The <b>Health</b> app"@.3 ; year: i envelope lento
+140 | i report lento ; subject: i classroom lento ; fix: i bench lento
 141 | i report dir "One <b>D</b>"@1.2 ; fixing: i pills in
-142 | i walking in ; open: f frente
+142 | i walking in ; open: i phone_on_table lento ; white: i phone_on_table esq
 143 | f zoom ; pocket: i pocket in
 144 | f zoom ; doctor: i steth esq ; b: i report in "Walking: <b>B−</b>"@.1 ; tap: f frente ; hardware: i hardware in ; student: i walking esq
 145 | i steady in ; matters: i balance_ex in
@@ -210,7 +210,7 @@ W9 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
 210 | i drive_old esq ; six: i paper_map esq "<b>6</b> things"@.2 ; somebody: i cupholder in
 211 | i driveway in ; show: i farmstand in
 212 | i hills esq "Stop <b>5</b>:<br>no signal"@.4 ; lost: i pulled_over in ; didn't: i drive_old lento
-213 | i night_table in ; opened: f frente ; map: f zoom
+213 | i night_table in ; open: i paper_map in "Open <b>Maps</b>"@.2 ; little: i paper_map esq
 214 | f zoom ; tapped: f frente ; two: f perto
 215 | i highway in ; trucks: i highway esq ; tapped: f zoom ; avoid#1: f perto
 216 | i farmstand in ; tractor: i tractor in "<b>+20 minutes</b><br>Worth it"@.1
@@ -240,4 +240,4 @@ W9 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
 239 | l 5
 240 | l 6
 241 | g 15 15 "The <b>whole checkup</b>" ; better: i aid_conversation lento ; faster: i rescue esq ; maps: i farmstand esq
-242 | k "<b>45 methods</b><br>with boxes to tick"@.2>dir ; link: q
+242 | k "<b>45 methods</b><br>to tick"@.2>dir ; link: q

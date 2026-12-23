@@ -93,7 +93,8 @@ def fundo(nome,p,t,esc=.72,sig=8):
     if k not in _b:
         im,_=foto(nome);s=cv2.resize(im,(W//4,int(W//4*im.shape[0]/im.shape[1])),interpolation=cv2.INTER_AREA);s=cv2.GaussianBlur(s,(0,0),sig*K+.1);_b[k]=cv2.convertScaleAbs(s,alpha=esc)
     im=_b[k];h,w=im.shape[:2];z=(4.35+.22*p);M=np.float32([[z,0,W/2-w/2*z-22*K*4*(p-.5)],[0,z,H/2-h/2*z]])
-    return cv2.warpAffine(im,M,(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
+    M[:,:2]*=.5;M[:,2]=M[:,2]*.5-.25;q=cv2.warpAffine(im,M,(W//2,H//2),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)   # já é desfocado: metade do tamanho basta
+    return cv2.resize(q,(W,H),interpolation=cv2.INTER_LINEAR)
 SH=np.linspace(0,1,H,dtype=np.float32)
 def sombra_texto(f,pos,op):
     """escurece de leve o canto do texto, sem caixa"""
@@ -163,7 +164,7 @@ if SO:
             cv2.imwrite(f'{SAI}/{t:06.2f}.jpg',f,[1,88])
         if pr: pr.kill()
 else:
-    e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset',os.environ.get('PRE','veryfast'),'-crf',os.environ.get('CRF','19'),'-pix_fmt','yuv420p','-threads','3',SAI],stdin=subprocess.PIPE)
+    e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset',os.environ.get('PRE','veryfast'),'-crf',os.environ.get('CRF','22'),'-pix_fmt','yuv420p','-threads','3',SAI],stdin=subprocess.PIPE)
     for s in L[a:b+1]:
         cap,pr=walt(s) if s['tipo'] in('walt','film') else (None,None)
         for i in range(round((s['fim']-s['ini'])*FPS)): e.stdin.write(quadro(s,i,cap).tobytes())

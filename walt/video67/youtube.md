@@ -1,4 +1,4 @@
-# Vídeo 67 (longo, 34:20) — YouTube
+# Vídeo 67 (longo, 31:48) — YouTube
 
 Partes: 55, 19, 27, 37. Montado por walt/longos/montar_longo.py (L08.json).
 
@@ -16,32 +16,32 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ⏱️ Chapters
 0:00 Tracking and listening: 6 settings
-1:20 PART 1: Tracking and listening: 6 settings
-3:12 #2 Apps that always see you
-5:03 #3 Apps that scan around you
-5:42 #4 Where your photos were taken
-7:02 #5 Apps that can listen
-7:55 #6 Siri always waiting
-8:55 Recap Tracking & listening
-9:15 PART 2: Who can see where you are right now
-9:54 Question 1 Who sees where you are?
-12:24 Question 2 Who sees your photos?
-15:45 Question 3 Which phones are signed in as you?
-19:04 PART 3: The charging mistake aging your iPhone
-19:45 Habit 1 Stop short of full
-21:29 At 100% Optimized Battery Charging - ON
-22:59 Habit 2 Charge in open air
-24:30 Habit 3 A charger you trust
-25:56 Habit 4 Check Battery Health twice a year
-27:30 When you travel Don't Trust
-28:16 PART 4: A tour of your Photos app
-29:01 Room 1 The front hall
-29:33 Room 2 The librarian
-30:18 Room 3 The good shelf
-31:04 Room 4 The closet of doubles
-31:45 Room 5 The workshop
-32:25 Room 6 The room that saved Ruth
-33:26 Recap The Photos house tour
+1:21 #1: Your phone's diary
+3:30 #2: Apps that always see you
+5:09 #3: Apps that scan around you
+5:45 #4: Where your photos were taken
+7:01 #5: Apps that can listen
+8:06 #6: Siri always waiting
+9:16 Recap: Tracking & listening
+9:34 Part 2: Who can see where you are right now
+10:09 Question 1: Who sees where you are?
+12:12 Question 2: Who sees your photos?
+15:01 Question 3: Which phones are signed in as you?
+17:54 Part 3: The charging mistake aging your iPhone
+18:28 Habit 1: Stop short of full
+20:03 At 100%: Optimized Battery Charging → ON
+21:20 Habit 2: Charge in open air
+22:43 Habit 3: A charger you trust
+23:55 Habit 4: Check Battery Health twice a year
+25:27 When you travel: Don't Trust
+26:06 Part 4: A tour of your Photos app
+26:43 Room 1: The front hall
+27:15 Room 2: The librarian
+27:54 Room 3: The good shelf
+28:38 Room 4: The closet of doubles
+29:14 Room 5: The workshop
+29:48 Room 6: The room that saved Ruth
+30:48 Recap: The Photos house tour
 
 📚 Sources
 - FTC, order banning a data broker from selling sensitive location data (medical clinics, places of worship): https://www.ftc.gov/news-events/news/press-releases/2024/01/ftc-order-prohibits-data-broker-x-mode-social-outlogic-selling-sensitive-location-data
@@ -68,5 +68,8 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 - Edit photos and videos: https://support.apple.com/guide/iphone/edit-photos-and-videos-iphb08064d57/ios
 - Delete or hide photos and videos (Recently Deleted): https://support.apple.com/guide/iphone/delete-or-hide-photos-and-videos-iphb4defbde9/ios
 
-Archival footage: Prelinger Archives, archive.org (public domain).
+Music: "I Can Feel it Coming" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
+
 Walt's stories are told by the channel's presenter character.

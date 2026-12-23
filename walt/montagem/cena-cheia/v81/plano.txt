@@ -4,7 +4,7 @@ W1 | w "The <b>second menu</b>"@1.3
 3 | i face_lock in "Your <b>face</b><br>is the key"@.6 ; key: f zoom
 4 | i mouse_real in ; keyboard: f zoom
 5 | i no_sign in "<b>No sign</b> for it"@.2 ; phone: i finger_wait lento ; half: i half_house in "Most use <b>half</b>"@.2
-6 | i treasure in ; twenty: g 21 0 "<b>21</b> hiding places" ; seven: i house_front in "in <b>7 rooms</b>"@.2 ; shaky: i shaky in "The one for<br><b>shaky hands</b>"@.1 ; fixes: i shaky lento
+6 | i treasure in ; 21: g 21 0 "<b>21</b> hiding places" ; seven: i house_front in "in <b>7 rooms</b>"@.2 ; shaky: i shaky in "The one for<br><b>shaky hands</b>"@.1 ; fixes: i shaky lento
 W7 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
 7 | i hold_both in "Do it <b>with me</b>"@.4 ; one's: i treasure_map in
 8 | i house_front esq ; find: f frente ; rest: f zoom ; mississippi: i finger_wait in "<b>One Mississippi…</b>"@.1 ; bump: i bump in ; saying: f zoom2
@@ -23,13 +23,13 @@ W7 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
 21 | f frente ; send: f zoom ; daughter: i lot in "“Where are you,<br><b>Dad?</b>”"@.4 ; tap: f frente ; map: f zoom2
 22 | i bills in ; hold: f zoom ; copy: f frente ; total: i bills esq ; remembers: f zoom2
 23 | f zoom ; battery: f frente ; beat: i race in ; still: i race esq
-24 | f frente ; tap: f zoom ; choice: f frente ; every: i big_icons in "<b>Bigger</b> icons"@.2
+24 | f frente ; everything: f zoom ; tap: f zoom2 ; choice: f frente ; every: i big_icons in "<b>Bigger</b> icons"@.2
 25 | f zoom ; some: i big_icons esq ; don't: f frente ; drag: i furniture esq ; tap: f zoom
 26 | f frente ; ones: i moon in ; everything: i spoon in ; organize: i spoon esq "The <b>big spoon</b>"@1
 27 | i hold_both in ; pharmacy: i pharmacy in ; pockets: i pockets in ; can't: i finger_wait esq "You <b>can’t break</b> it"@.1 ; tap: i hold_both lento
 28 | i face_lock lento "Number <b>8</b>"@1 ; hold: f frente ; look: f zoom ; fingerprint: i finger_wait dir ; tap: f zoom2
 29 | i baby_pic in ; swipe: i swipe_stranger in ; bank: i swipe_stranger esq ; face: i face_lock in "It wants<br><b>your face</b>"@.2
-30 | i fence_talk in ; grandson: i car_kid in ; window: i maple in ; ninety: i car_kid esq "<b>90</b> pictures"@.1
+30 | i fence_talk in ; grandson: i car_kid in ; window: i maple in ; 90: i car_kid esq "<b>90</b> pictures"@.1
 31 | f frente ; ten: f zoom ; confirm: i face_lock esq ; same: f zoom2
 32 | f zoom ; game: i coins in ; hold: f frente ; gone: i coins esq "<b>Gone</b>"@.1 ; twice: f zoom2
 33 | f frente ; app#1: f zoom ; cloud: f zoom2 ; pay: i bills lento "You <b>don’t pay</b> twice"@.4
@@ -55,7 +55,7 @@ W7 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
 54 | i pencil_hunt lento ; poke: i poke in "Stop <b>poking</b>"@1.2 ; jumps: f frente ; again: i poke esq
 55 | f frente ; space: f zoom ; blank: f zoom2 ; slide: i glide in "Now <b>slide</b>"@.2 ; little: f frente ; exactly: f zoom
 56 | i mouse_real esq "It’s a <b>mouse</b>"@.1 ; schoolteacher: i teacher in ; years#1: i teacher esq "“All those years,<br><b>Walter</b>”"@.3
-57 | i hold_both esq ; while: i finger_wait esq ; patting: i pat_head in ; simple: i glide esq
+57 | i hold_both esq ; while: i finger_wait esq ; words: i word_book esq ; patting: i pat_head in ; simple: i glide esq
 58 | f frente ; notes: f zoom ; shoe: i shoes_try in ; bicycle: i bicycle in ; skin: i bicycle esq
 59 | i cafe in "Hold a <b>letter</b>"@.3 ; accents: i cafe esq "é  è  ê"@.1 ; zero: i sunset in "72<b>°</b>"@.2 ; dollar: i coins lento "$  €  £  ¥"@.2
 60 | i question esq "¿"@1.4 ; hold#1: i word_book esq ; dot: i hold_both in "<b>.com</b>  .org"@.1 ; hunting: i no_sign esq
@@ -87,7 +87,7 @@ W7 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
 86 | f zoom ; gives: i turtle in "<b>Slow</b> = more time"@.4 ; way: i stopwatch esq ; choose#1: f zoom2
 87 | f frente ; hold: f zoom ; day: i shoes_try esq ; shoes: i shoes_try lento
 88 | i friend_cup in ; smart: i friend_cup esq ; quick: i menu_jump lento "Too <b>quick</b>"@.1 ; changed: i friend_cup lento ; picture: i breakfast in
-89 | f path
+89 | f path ; pause: i breakfast in "Pause <b>here</b>"@.2
 90 | i turtle esq
 91 | f frente ; hands: i shaky dir ; ignore: f zoom ; company: i friend_cup dir
 92 | i question in ; ask: i friend_cup lento ; page: f frente ; every: i control lento "Every switch<br>goes <b>both ways</b>"@.3
@@ -100,14 +100,14 @@ W7 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
 99 | i closet in "The closet<br>under the <b>stairs</b>"@3 ; opens: i closet esq ; extra: i treasure esq
 100 | i hold_both lento ; globe: i finger_wait dir "Hold the <b>globe</b>"@.4 ; leaning: i lean in ; whole: i hold_both esq
 101 | i question in ; leaning: i lean esq "It’s <b>leaning</b>"@.1 ; stands: i hold_both dir ; genius: i genius in
-102 | i cafe lento ; period: i finger_wait in "Hold the <b>dot</b>"@.1 ; com: i word_book lento "<b>.com</b>  .org  .net"@.1 ; much: i finger_wait esq
+102 | i cafe lento ; period: i finger_wait in "Hold the <b>dot</b>"@.1 ; com: i word_book lento "<b>.com</b>  .org  .net"@.1 ; just: i cafe in ; much: i finger_wait esq
 103 | i closet lento ; nephew: i nephew in ; paste: i mailbox lento "<b>Paste and Go</b>"@.1 ; read: i link_fog dir
 104 | i dinner_six in ; thursday#1: i dinner_six esq "“<b>Thursday at six</b>”"@.2 ; calendar: i six_years esq ; house: i maple lento
 105 | i parcel esq ; numbers: i parcel lento "Hold the <b>number</b>"@.6 ; track: i mailbox in ; twenty: i pencil_hunt in
 106 | i word_book in ; hold: i finger_wait lento ; look: i word_book esq "<b>Look Up</b>"@.2 ; perspicacious: i genius esq ; closets: i closet dir
 107 | i desk_drafts in ; opens: i closet in ; mark: i desk_drafts dir ; envelope: i envelope_light in
 108 | i envelope_light esq "<b>Only look</b>"@1.6 ; pictures: i stop_hand lento ; says: i bank_shock in ; shut: i curtain lento ; front: i house_front lento
-109 | i balloons in ; hold: i finger_wait in "<b>Hold</b> the blue arrow"@.1 ; loud: i balloons esq ; fireworks: i fireworks in ; called: i fireworks esq
+109 | i balloons in ; tap: i finger_wait esq ; hold: i finger_wait in "<b>Hold</b> the blue arrow"@.1 ; loud: i balloons esq ; fireworks: i fireworks in ; called: i fireworks esq
 110 | i treasure_map lento ; change: i six_years lento ; learn: i question in "Learn the <b>question</b>"@.2 ; happens: i finger_wait in "What happens<br>if I <b>hold</b> this?"@.1
 111 | i breakfast esq "<b>7 AM</b>"@1.6 ; eggs: i eggs in ; hold: i eggs esq ; open: i breakfast lento
 112 | i shoe_repair in "<b>10 AM</b>"@.1 ; hold: i shoe_repair esq ; drive: i maple in ; hand: i stop_hand dir
@@ -116,10 +116,10 @@ W7 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
 115 | i slippers in "<b>2 AM</b>"@.1 ; hold: f zoom ; pie: i pie in ; five: i pie esq "<b>5</b> little menus"@.2
 116 | i spoon lento ; use: i hold_both in ; hunting: i pencil_hunt esq ; hold: i finger_wait esq ; there: i treasure lento
 117 | i question lento ; reasons: i bench_write lento "<b>3</b> reasons"@.1 ; older: i six_years in "1. An <b>old</b> phone"@.1 ; makes: i pockets esq "2. Nothing<br>to <b>show</b>"@.1
-118 | i finger_wait dir "3. Your <b>finger</b>"@.4 ; breathe: i hold_both in ; thick: i glasses_glass in
+118 | i finger_wait dir "3. Your <b>finger</b>"@.4 ; breathe: i hold_both in ; thick: i glasses_glass in ; bubble: i glasses_glass esq
 119 | i shoe_repair lento
 120 | i rainy_sunday in ; take: i rainy_sunday esq ; win: i race lento ; balloons: i balloons lento ; quiet: i rainy_sunday lento
-121 | i six_years dir "<b>One</b> a week"@.6 ; hold: i finger_wait in ; can't: i hold_both esq ; fifty: i house_front in "<b>52</b> little doors"@.2
+121 | i six_years dir "<b>One</b> a week"@.6 ; hold: i finger_wait in ; can't: i hold_both esq ; touch: i finger_wait lento ; 52: i house_front in "<b>52</b> little doors"@.2
 122 | i pharmacy esq ; bank: i pockets lento ; grocery: i pharmacy lento ; ready: i dentist lento
 123 | i diner in ; unlocked: i diner esq "<b>Unlocked?</b>"@.4 ; stranger: i swipe_stranger lento ; put: i side_button in "One <b>press</b>"@.3
 124 | i link_fog in ; trusting: i envelope in ; crook: i postman_hat in ; pushing: i crook_call esq ; money: i fishhook esq ; go: i mailbox dir "Your <b>own</b> door"@.2
@@ -133,9 +133,9 @@ W7 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
 132 | l 6
 133 | l 7
 134 | l 7
-135 | g 21 5 "How many did you <b>know</b>?" ; lucky: i presents in "0 to 5: <b>16 presents</b>"@.1 ; six: g 21 12 "6 to 12: <b>curious!</b>" ; thirteen: g 21 21 "13 or more: <b>expert</b>"
+135 | g 21 5 "How many did you <b>know</b>?" ; up: i presents esq ; lucky: i presents in "0 to 5: <b>16 presents</b>"@.1 ; 6: g 21 12 "6 to 12: <b>curious!</b>" ; been: i question esq ; 13: g 21 21 "13 or more: <b>expert</b>"
 136 | i treasure in "Take <b>3</b> home"@2.6 ; link: i link_fog esq "1. Hold a <b>link</b>"@.1 ; space: i mouse_real in "2. The <b>space bar</b>"@.1 ; app: i face_lock in "3. The <b>face lock</b>"@.1 ; only: i treasure esq
-137 | i sticky in ; refrigerator: i sticky esq ; weeks: i six_years in ; sticky: i sticky lento
+137 | i sticky in ; refrigerator: i sticky esq ; weeks: i six_years in ; throw: i sticky dir ; sticky#1: i sticky lento
 138 | i slide_show in ; take: i slide_show esq ; slide: i glide lento ; nine: i teacher lento
 139 | i coffee_table in ; empty: i coffee_table esq ; somebody: i church_talk esq ; coffee: i coffee_table lento
 140 | i mouse_real dir "Which <b>one</b><br>was it?"@.3

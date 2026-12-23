@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, sorrindo surpreso, dedo indicador esticado; à esquerda, iPhone grande com o ícone da Câmera pressionado e o menu escondido aberto, circulado em vermelho com seta. Texto: "PRESS & HOLD!".
 
-**Duração estimada:** 36:02 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 31:52
 
 ## Descrição
 
@@ -19,14 +19,18 @@ The exact words in each menu can change with your iPhone model, your apps and yo
 ## Chapters
 
 0:00 The second menu under every app
-0:58 Room 1: Your apps
-8:18 Room 2: Links
-11:01 Room 3: Messages
-13:38 Room 4: The keyboard
-16:08 Room 5: Pictures
-17:36 Room 6: Safari and Mail
-19:19 Room 7: Control Center and the Lock Screen
-24:00 Practice: Tap, or hold?
+0:48 Room 1: Your apps
+7:53 Room 2: Links
+10:26 Room 3: Messages
+12:44 Room 4: The keyboard
+15:13 Room 5: Pictures
+16:31 Room 6: Safari and Mail
+18:04 Room 7: Control Center and the Lock Screen
+20:13 The setting for shaky hands
+22:04 Practice: Tap, or hold?
+22:59 Bonus: The closet under the stairs
+26:20 One ordinary day
+29:51 The seven rooms on one page
 
 ## 📚 Sources
 
@@ -38,4 +42,8 @@ The exact words in each menu can change with your iPhone model, your apps and yo
 • Apple, open and close tabs in Safari: https://support.apple.com/guide/iphone/open-and-close-tabs-iph489b9313f/ios
 • Apple, recognize social engineering schemes: https://support.apple.com/en-us/102568
 
-Archival footage: Prelinger Archives, archive.org (public domain). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+Music: "I Can Feel it Coming" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
+
+Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.

@@ -9,17 +9,17 @@ W8 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
 10 | i diary in ; open: f frente ; tap: f zoom
 11 | f zoom
 12 | f zoom ; use: f frente
-13 | f frente ; church: i church esq ; grocery: i grocery in ; doctor: i clinic lento ; phone: f perto "It learned<br>your <b>routine</b>"@.3
+13 | f frente ; church: i church esq ; store: i grocery in ; doctor+0.35: i clinic lento ; phone: f perto "It learned<br>your <b>routine</b>"@.3
 14 | f zoom ; every: i clinic esq "The day.<br><b>The time.</b>"@.3 ; not: i lost_phone in ; pharmacy: i pharmacy in
 15 | i vault in "Encrypted"@.6 ; anyone: i stranger_look esq "But your <b>passcode</b><br>opens it"@.3 ; never: i diary dir
 16 | f zoom ; clear: f frente ; erase: i fireplace in "<b>Erased</b>"@.2
-17 | f path
+17 | f path ; pause: i diary in "Pause <b>here</b>"@.3
 18 | i wait_chair in
 19 | i diary_shut in "<b>1</b> down, 5 to go"@.6
 20 | g 6 1 "<b>6 switches</b> today" ; write: i tally esq ; compare: g 6 1 "How many were <b>on</b>?"
 21 | f frente ; analytics: f zoom
 22 | f zoom ; daily: i data_room esq
-23 | f zoom ; nice: i road_map in ; it's: f frente ; maps#1: i road_map esq
+23 | f zoom ; nice: i road_map in ; if: f frente ; your#1: i road_map esq
 24 | i switches lento "Turn off <b>everything</b>?"@.3 ; isn't: i ambulance in "<b>No.</b>"@.1 ; leave: f zoom ; find: f frente ; those: i lost_phone esq
 25 | i aerial_home esq ; back: f frente ; list: f zoom
 26 | f frente ; always: f zoom ; even: i watch_window esq
@@ -31,7 +31,7 @@ W8 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
 32 | f path ; number: i envelope_photo esq "<b>Number 4</b> is next door"@.2
 33 | i recipe esq ; meatloaf: i recipe lento
 34 | i data_room lento "Where does<br>it <b>go?</b>"@.2 ; sell: i brokers in "<b>Data brokers</b>"@.7 ; package: i package in ; resell: i money_map esq
-35 | i court esq ; doctor's: i clinic dir ; churches: i church dir ; shelters: i shelter in
+35 | i court esq ; doctor's: i clinic dir ; churches: i church dir ; shelters+0.0: i shelter in
 36 | i brokers esq ; stop: i faucet in "Close the <b>tap</b>"@.3
 37 | i tally lento ; forty: k "<b>45 methods</b><br>with boxes to tick"@.2>dir ; point: q
 38 | q ; number: i mall lento
@@ -64,8 +64,8 @@ W8 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
 65 | f zoom ; always: i siri_wait esq "<b>Always</b> waiting"@.2 ; never: f frente
 66 | f zoom
 67 | f zoom ; listens: f frente ; telling: i truck_dream in "Your talk stays<br><b>yours</b>"@1
-68 | f path
-69 | g 6 6 "All <b>6</b>. How many were on?" ; six: i tally dir ; usually: i friends_bench lento ; still: i switches dir
+68 | f path ; under: f zoom
+69 | g 6 6 "All <b>6</b>. How many were on?" ; many: i tally dir ; usually: i friends_bench lento ; still: i switches dir
 70 | i faucet esq ; few: i switches lento
 71 | i friends_bench in "Do it with<br><b>one friend</b>"@.3 ; sit: i share_friend in ; learned: i friends_bench esq
 72 | l 0
@@ -94,10 +94,10 @@ W8 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
 95 | i people_map dir "Question 1<br><b>Solved</b>"@.3 ; photos: i kids_photo esq
 96 | i kids_photo in ; open: f frente ; scroll: f zoom
 97 | f frente ; safety: f zoom
-98 | f path
+98 | f path ; take: i tally esq "<b>Copy</b> that down"@.3
 99 | f frente ; leave: f zoom ; second: f zoom2 ; may: f frente
 100 | i glass_door in "Nothing changes<br><b>unless you say so</b>"@.6 ; look: i window_open esq
-101 | f frente ; under: f zoom ; shared: i cruise in
+101 | f frente ; under: f zoom ; location: f zoom2 ; shared: i cruise in
 102 | f zoom ; review: f frente ; button: f perto
 103 | i cruise esq ; invited: i bus_trip esq ; new: i grandkids lento "They see<br><b>every new photo</b>"@.3
 104 | i apps_many esq ; these: f frente ; if: f zoom
@@ -113,7 +113,7 @@ W8 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
 115 | k "Link in the<br><b>description</b>"@.2>dir ; now: i old_ipad dir "Question <b>3</b>"@.2
 116 | i drawer_phone esq ; tap: f frente ; name: f zoom
 117 | f frente ; list: f zoom ; phone: f perto
-118 | f path
+118 | f path ; jot: i tally lento
 119 | i grandchild_pad in ; phone: i trade_in in ; computer: i pc_attic in "Whose is <b>this?</b>"@.8
 120 | f frente ; often: i pc_attic esq ; worth: i detective dir
 121 | i drawer_phone lento ; photos: i photo_box lento ; iphone: i aerial_home lento ; drawer: i drawer_phone in "From a drawer in<br><b>another state</b>"@.1
@@ -153,7 +153,7 @@ W8 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
 155 | f path ; same: f zoom
 156 | i sunrise_bed in ; learns: i alarm dir ; holds: i nightstand dir "Waits at <b>80%</b>"@.2 ; finishes: i sunrise_bed esq "<b>100%</b> when you wake"@.2
 157 | i coffee_brew esq ; charge: i nightstand in ; nightstand: i nightstand esq
-158 | t lockhold nightstand notif ; hurry: i leave_home esq ; touch: t lockhold2 nightstand notif "Touch and hold,<br><b>Charge Now</b>"@.2>dir
+158 | t lockhold nightstand notif ; charging: i leave_home esq ; touch: t lockhold2 nightstand notif "Touch and hold,<br><b>Charge Now</b>"@.2>dir
 159 | i clinic lento ; drive: i roadtrip esq ; full: i sunrise_bed lento
 160 | i friends_bench esq "Limit or <b>switch?</b>"@1.5 ; limit#1: f frente ; switch#1: f zoom ; never: i sleeping dir
 161 | g 4 1 "Habit <b>1</b>: don’t stop at full" ; iphone: i parking_spot lento
@@ -167,7 +167,7 @@ W8 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
 169 | i fridge in "<b>Not</b> the fridge"@.5 ; room: i fridge esq ; cold: i road_map lento ; recovers: i coffee_brew lento
 170 | i usb_macro in
 171 | i cheap_charger in ; hot: i hot_phone esq ; dangerous: i cheap_charger esq
-172 | i usb_macro esq "<b>USB-C</b><br>iPhone 15 and newer"@.6 ; older: i workshop2 esq "<b>Lightning</b><br>older iPhones"@.2
+172 | i usb_macro esq ; use: i usb_macro in "<b>USB-C</b><br>iPhone 15 and newer"@.2 ; older: i workshop2 esq "<b>Lightning</b><br>older iPhones"@.2
 173 | i detective in ; wider: i usb_macro lento "Wider, rounded:<br><b>USB-C</b>"@.1 ; thinner: i frayed lento "Thinner:<br><b>Lightning</b>"@.1
 174 | i cheap_charger lento "Look for<br><b>Made for iPhone</b>"@.8 ; brand: i trade_in lento "A brand<br>you <b>know</b>"@.2
 175 | i cheap_charger dir "<b>$3</b> charger? No."@.6 ; nightstand: i nightstand in
@@ -205,7 +205,8 @@ W8 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
 207 | i shelf in ; pictures: i shelf esq
 208 | f frente ; wedding: i wedding in ; grandchild: i grandkids in ; dog: i puppy in
 209 | f zoom
-210 | f frente ; only: f zoom ; sister: i share_friend esq ; forty: i parking_spot lento
+210 | f frente ; only: f zoom ; sister: i share_friend esq ; scrolling: i parking_spot lento
+211 | i three_doors dir "<b>3</b> rooms in"@.1 ; already: i shelf esq ; most: i friends_bench in
 212 | i twins lento "Free <b>space</b>"@1.2
 213 | i twins in ; same: i twins esq
 214 | f frente ; duplicates: f zoom
