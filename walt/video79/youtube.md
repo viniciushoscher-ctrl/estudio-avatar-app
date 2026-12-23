@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, apontando para a tela com cara séria; à esquerda, iPhone grande com um balão de mensagem de número desconhecido "Hi Linda! Golf Saturday?" circulado em vermelho com seta. Texto: "NOT A MISTAKE!".
 
-**Duração estimada:** 35:41 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 30:49
 
 ## Descrição
 
@@ -21,18 +21,22 @@ The conversation is a dramatization, put together from what the FBI and the FTC 
 ## Chapters
 
 0:00 The text that wasn't a mistake
-1:01 Day 1: Hi Linda
-3:43 Day 4: Good morning, Frank
-6:33 Day 9: Let's use another app
-8:58 Day 16: I don't like to talk about money
-10:28 Day 21: Only five hundred dollars
-11:51 Day 24: Take some out
-13:09 Day 38: If the bank asks
-14:51 Day 52: The first fee
-16:49 Day 58: The second fee
-17:38 Day 63: Not delivered
-19:29 What's new: The courier
-23:28 Practice: Is this a mistake?
+0:53 Day 1: Hi Linda
+3:22 Day 4: Good morning, Frank
+5:49 Day 9: Let's use another app
+8:00 Day 16: I don't like to talk about money
+9:23 Day 21: Only five hundred dollars
+10:35 Day 24: Take some out
+11:50 Day 38: If the bank asks
+13:16 Day 52: The first fee
+14:59 Day 58: The second fee
+15:40 Day 63: Not delivered
+17:21 What's new: The courier
+20:42 Practice: Is this a mistake?
+22:12 What to do with the text
+23:58 If a friend is inside one
+26:19 If money already went
+28:08 One page to keep
 
 ## 📚 Sources
 
@@ -45,3 +49,6 @@ The conversation is a dramatization, put together from what the FBI and the FTC 
 • Apple, screen and filter messages from unknown senders: https://support.apple.com/en-us/125068
 
 Archive footage: public domain films from the Prelinger Archives at archive.org, including A Place to Live, A Date with Your Family, A Day of Thanksgiving, Dinner Party, Life Insurance Occupations, Office Etiquette, Banks and Credit, Your Permit to Drive, Story Without End and The Town and the Telephone. Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+
+🎵 Music
+"Almost New", "Deliberate Thought", "Heartwarming", "I Can Feel it Coming", "Inspired", "Long Note Two", "Sincerely" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
