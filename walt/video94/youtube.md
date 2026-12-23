@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo creme; à esquerda, iPhone com a tela Google Workspace smart features e a segunda chave, "Smart features in other Google products", circulada em vermelho com seta; Walt à direita, segurando um envelope de papel aberto, desconfiado. Texto vermelho: "WHO READS IT?". A chave circulada só é explicada na última parada.
 
-**Duração estimada:** 30:12 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 30:14 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -22,13 +22,13 @@ Steps are for the Gmail app on iPhone. Google moves its menus now and then, and 
 
 0:00 One letter, and everywhere it goes
 0:56 Stop 1: The gate
-6:13 Stop 2: The porch
+6:14 Stop 2: The porch
 8:10 Stop 3: The kitchen table
-11:43 Stop 4: The helper
-17:10 Stop 5: The answer
-20:04 Stop 6: The carbon copies
-26:10 Stop 7: The second door
-29:09 Recap: One letter, six stops
+11:44 Stop 4: The helper
+17:12 Stop 5: The answer
+20:06 Stop 6: The carbon copies
+26:13 Stop 7: The second door
+29:12 Recap: One letter, six stops
 
 ## 📚 Sources
 

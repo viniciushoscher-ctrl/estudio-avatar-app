@@ -66,6 +66,9 @@ for e in E:
 a=w(116,'While Using');toca(a+.5,'While Using the App');poe(a+.65,'ck',k='loc-weather|While Using the App',off=['loc-weather|Always']);poe(w(117,None,-.1),'hl',l=None)
 import sys;sys.path.insert(0,'/home/user/cine');import cc
 T['cc']=cc.pagina(topo='Camera · Phone, recently')
+for g in T['settings']['groups']:    # iOS 27: Appearance fica logo acima de Camera
+    r=[x.get('l') for x in g['rows']]
+    if 'Camera' in r and 'Appearance' not in r: g['rows'].insert(r.index('Camera'),{'l':'Appearance','ic':'fonts'})
 # toda chave muda enquanto a tela está sendo vista: se cair fora da cena, puxa para dentro dela
 L=[s for s in json.load(open('shots.json')) if s.get('palco')]
 for e in E:

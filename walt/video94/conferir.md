@@ -5,3 +5,5 @@ Falta confirmar:
 2. Manage subscriptions no iPhone: o blog do Google confirma o menu no canto e a chegada ao iOS (blog.google/products/gmail/new-manage-subscriptions-unsubscribe), mas não em todos os países ao mesmo tempo. Conferir a aparência da tela.
 
 Confirmado em 23/12/2026 na ajuda do Google: convites da agenda no iPhone em Settings > General > Adding invitations (calendar/answer/13159188), Email notifications (mail/answer/1075549), Schedule send nos três pontinhos (mail/answer/9214606), Snooze nos três pontinhos (mail/answer/7622010).
+
+Corrigido em 23/12/2026 com a ajuda do Google: Inbox Customizations e Email Preferences ficam sob "Inbox" (não "General"), e as palavras cinza (Smart Compose) ficam sob "Compose and Reply" (mail/answer/9116836).
