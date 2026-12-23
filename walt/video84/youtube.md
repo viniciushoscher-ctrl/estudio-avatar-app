@@ -42,4 +42,6 @@ Dorothy, her sister and the thief are a dramatization, written to show the steps
 • Federal Trade Commission, what to do if you were scammed: https://consumer.ftc.gov/articles/what-do-if-you-were-scammed
 • USA.gov, credit freezes: https://www.usa.gov/credit-freeze
 
-Archive footage: public domain and free licenses (list the files used here). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/): "Sneaky Snitch", "Dreamy Flashback", "Bossa Antigua", "Local Forecast - Elevator", "Life of Riley", "Daily Beetle", "Porch Swing Days - slower", "Wholesome", "Carefree", "Windswept".
+
+Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.

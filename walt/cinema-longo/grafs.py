@@ -13,7 +13,7 @@ G = []; esc = lambda s: s.replace("&", "&amp;")
 def graf(nome, **k): G.append(dict(arq=nome, **k)); return nome
 def auto(n):
     for v in reversed(tags(L[n - 1], "a")):
-        verbo, _, a = v.partition(" "); a = esc(a)
+        verbo, _, a = v.partition(" "); a = esc(a.split(" @")[0])
         if len(a) > 27: continue
         if verbo in ("on", "off"): return f"{a}<br><b>{verbo.upper()}</b>"
         if verbo == "check": return f"Pick<br><b>{a}</b>"
