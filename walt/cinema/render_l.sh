@@ -10,4 +10,10 @@ for i,x in enumerate(d):
 P
 xargs -P4 -L1 bash -c '[ -e partes/ok$1 ] || { PRE=${PRE:-veryfast} '$PY' cinema_l.py '$H' partes/p$1.mp4 $2 $3 >partes/log$1 2>&1 && touch partes/ok$1; }' _ < partes/faixas.txt
 for i in $(cut -d' ' -f1 partes/faixas.txt); do [ -e partes/ok$i ] || { echo "falhou parte $i"; exit 1; }; echo "file 'p$i.mp4'"; done > partes/lista.txt
-ffmpeg -v error -y -f concat -safe 0 -i partes/lista.txt -i mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -ar 48000 -movflags +faststart final-$V.mp4 && echo PRONTO
+ffmpeg -v error -y -f concat -safe 0 -i partes/lista.txt -i mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -ar 48000 -movflags +faststart final-$V.mp4 || exit 1
+# cópia leve (720p) feita junto com cada parte, para aprovar
+if [ -z "$(cut -d" " -f1 partes/faixas.txt | while read i; do [ -e partes/leve-p$i.mp4 ] || echo falta; done)" ]; then
+  sed "s/'p/'leve-p/" partes/lista.txt > partes/lista-leve.txt
+  ffmpeg -v error -y -f concat -safe 0 -i partes/lista-leve.txt -i mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 160k -ar 48000 -movflags +faststart walt-$V-720p.mp4
+fi
+echo PRONTO

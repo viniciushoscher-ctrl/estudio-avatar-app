@@ -179,7 +179,7 @@ if SO:
             cv2.imwrite(f"{SAI}/{s['id']:04d}_{s['n']:03d}_{t:07.2f}.jpg",f,[1,86])
         if pr: pr.kill()
 else:
-    e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset',os.environ.get('PRE','veryfast'),'-crf',os.environ.get('CRF','21'),'-maxrate','15M','-bufsize','30M','-vf','scale=out_color_matrix=bt709:out_range=tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-color_range','tv','-pix_fmt','yuv420p','-g','50','-threads','2',SAI],stdin=subprocess.PIPE)
+    e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset',os.environ.get('PRE','veryfast'),'-crf',os.environ.get('CRF','21'),'-maxrate',os.environ.get('MAXR','10M'),'-bufsize','20M','-vf','scale=out_color_matrix=bt709:out_range=tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-color_range','tv','-pix_fmt','yuv420p','-g','50','-threads','2',SAI,'-vf','scale=1280:720:flags=area:out_color_matrix=bt709:out_range=tv','-c:v','libx264','-preset','veryfast','-crf','22','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-color_range','tv','-pix_fmt','yuv420p','-g','50','-threads','1',os.path.join(os.path.dirname(SAI),'leve-'+os.path.basename(SAI))],stdin=subprocess.PIPE)
     for s in L[a:b+1]:
         cap,pr=walt(s) if s['tipo']=='walt' else (None,None)
         for i in range(round((s['fim']-s['ini'])*FPS)): e.stdin.write(memoryview(np.ascontiguousarray(quadro(s,i,cap))).cast('B'))

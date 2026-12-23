@@ -6,7 +6,7 @@ V=$1; AQUI=$(cd "$(dirname "$0")" && pwd); D=/mnt/project-files/canal-walt/produ
 if [ "$2" != 4k ]; then
 /home/user/venv/bin/python "$AQUI/legenda_l.py" "$V"
 ffprobe -v error -show_entries stream=codec_type,width,height,r_frame_rate,duration -of csv=p=0 $F
-ffmpeg -v error -y -i $F -vf scale=1280:720:flags=lanczos -c:v libx264 -preset faster -crf 23 -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart walt-$V-720p.mp4
+[ walt-$V-720p.mp4 -nt $F ] || ffmpeg -v error -y -i $F -vf scale=1280:720:flags=lanczos -c:v libx264 -preset faster -crf 23 -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart walt-$V-720p.mp4
 cp walt-$V-720p.mp4 v$V.srt "$D/"; cp "$AQUI/../video$V/youtube.md" "$D/youtube-v$V.md"; ls -la "$D"
 echo ENTREGUE; exit 0
 fi
