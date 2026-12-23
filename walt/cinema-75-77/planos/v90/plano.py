@@ -3,6 +3,7 @@ import audio2;from lib import *
 LN=[l for l in open('/home/user/prod/walt/video90/roteiro.txt',encoding='utf-8').read().splitlines() if l.strip()]
 ANTES={1:['v04/fala-001'],5:['v04/fala-005'],12:['v04/fala-011'],15:['v05/fala-033'],22:['v08/fala-103'],31:['v08/fala-099'],34:['v06/fala-059'],65:['v05/fala-031'],82:['v04/fala-009'],83:['v04/fala-010'],117:['v04/fala-017'],122:['v08/fala-108'],129:['v08/fala-111'],132:['v04/fala-021'],134:['v04/fala-020']}
 LUGAR={11:['v05/fala-035','v05/fala-029']}
+DEPOIS={12:'x01',21:'x02',29:'x03',39:'x04',51:'x05',55:'x06',63:'x07',74:'x08',90:'x09',91:'x10',98:'x11',106:'x12',119:'x13'}
 W=audio2.W
 def seq():
     S=[]
@@ -13,6 +14,7 @@ def seq():
             for c in LUGAR[n]: S.append((c,c,0,None,.4,.1))
             continue
         S.append((f'{n:03d}',f'{n:03d}',0,None,g,4.0 if n==126 else 2.2 if n in(35,49) else 0))
+        if n in DEPOIS: S.append((DEPOIS[n],DEPOIS[n],0,None,.32,0))
     return S
 T=audio2.monta(seq());P=Plano(T);A=P.add
 IM='file:///home/user/c90/img/'
@@ -48,6 +50,7 @@ A(10,I('banco_extrato','in',tx('That little <b>deposit</b>?',.5)),('Apple said',
 A('v05/fala-035',WL(1.06));A('v05/fala-029',dict(tipo='qr',txt=[]))
 A('v04/fala-011',WL(1.14))
 A(12,I('vira_celular','in',tx('Turn it <b>face down</b>','Turn')),('Apple says',I('celular_mesa','in',tx('Siri <b>won’t answer</b>',.3))),('Face down one',I('celular_mesa','lento',tx('<b>One ear closed</b>',.2),z0=1.25)))
+A('x01',I('celular_mesa','in',tx('Catch it <b>guessing</b>',.2)),('and read it',I('frank_jornal','in',tx('Read it <b>the newspaper</b>',.1))),('Give it five',I('frank_jornal','lento',z0=1.2)),('If the screen',I('celular_mesa','dir')),("you've met ear",gt('cao_orelha','Ear <b>1</b>,<br>in person',400)))
 A(13,I('celular_bancada','in',ear(2,'Siri, <b>while locked</b>',.4)),('Go to Face ID',S('celular_bancada','Face ID<br><b>& Passcode</b>')))
 A(14,S('celular_bancada','Is <b>Siri</b><br>green?'),('Turn it off',S('celular_bancada','Lots of visitors?<br><b>Off</b>')))
 A('v05/fala-033',WL(1.0))
@@ -58,6 +61,7 @@ A(18,I('campainha','in',ear(3,'Sound Recognition')),('a siren',I('ambulancia','i
 A(19,I('aparelho_noite','in',tx('Hold on.<br>This one can <b>help</b>',.4)),('Apple does say',gt('fumaca','Not for<br><b>emergencies</b>',380)),('so you still',I('fumaca','lento',tx('Keep a <b>real alarm</b>',.2))))
 A(20,I('neto_mexe','in',tx('Somebody <b>poked around</b>?',.4)),('turn it off',S('sala_dia','<i>EAR 3</i><b>Off</b>')))
 A(21,S('sala_dia','Keeping it?<br>Tap <b>Sounds</b>'),('The smoke alarm',I('fumaca','esq')),("You don't need",I('cao_late','in')),('You feed him',I('cao_come','in',tx('You <b>know</b> there’s a dog',.05))))
+A('x02',I('casal_mesa','in',tx('Who should <b>keep it</b>',.3)),("My neighbor's wife",I('aparelho_noite','in')),('One night her',I('irma_chuva','in',tx('Ringing and <b>ringing</b>','ringing'))),('Now the phone',gt('campainha','<b>Doorbell</b><br>at the door',380)),("So I'm not",I('w_calma','in')),("I'm against",I('cercas','esq',tx('Ears you <b>didn’t pick</b>',.4))))
 A('v08/fala-103',WL(1.1))
 A(22,I('june_arrepio','in',ear(4,'It waits for <b>your name</b>',1.0)),('You teach',S('quintal_june','Name<br><b>Recognition</b>')),('Continuously',I('june_jardim','lento')))
 A(23,I('fones_cozinha','in'),('and the phone taps',I('fones_cozinha','dir',z0=1.2)),("But if you didn't",S('quintal_june','Didn’t set it up?<br><b>Off</b>')))
@@ -67,6 +71,7 @@ A(26,I('topo_tela','in',tx('The <b>honest corner</b>',1.6)),('The time',I('topo_
 A(27,S('sala_dia',E(6,'Voice<br>Control')),('For a person',I('maos_idosas','in',tx('For shaky hands,<br><b>wonderful</b>','wonderful'))))
 A(28,I('tv_sala','esq',tx('It obeys <b>the TV</b>',1.2)),('If your screen',I('frank_tv','in')),('look here',S('sala_dia','Look <b>here</b><br>first')))
 A(29,I('frank_susto','in',tx('“Somebody <b>broke in</b>!”',1.6)),('It was opening',I('frank_celular','in')),('It was the',I('beisebol','in',tx('It was <b>the ball game</b>',.05))),('The announcer',I('radio','lento')))
+A('x03',I('frank_celular','lento',tx('Don’t <b>wrestle</b> with it',.8)),('Hold the side',gt('frank_celular','“Turn off<br><b>Voice Control</b>”',380)),('Or just say',gt('celular_mesa','“Stop <b>listening</b>”',400)),("That's a real",I('june_fala_cel','lento')),('I tried it',I('cunhado','in',tx('Not on <b>brothers-in-law</b>','only'))))
 A(30,I('celular_bancada','esq',ear(7,'The <b>sneaky</b> one',.5)),('Accessibility',S('mesa_dia','Auto-Answer<br><b>Calls</b>')),("When it's on",F(dict(tela='liga',nome='Unknown',sub='mobile'),'cozinha_manha','frente','Picks up<br><b>by itself</b>')))
 A('v08/fala-099',WL(1.0))
 A(31,F(dict(tela='liga',nome='Unknown',sub='mobile'),'cozinha_manha','perto2'),('and it answers',F(dict(tela='emc',nome='Unknown',s0=0),'cozinha_manha','frente','They hear<br><b>your kitchen</b>')),("It's meant",I('maos_idosas','lento')),("If that isn't",S('mesa_dia','Not you?<br><b>Off</b>')))
@@ -79,6 +84,7 @@ A(36,I('june_susto','lento',tx('<b>Did you hear yourself?</b>',.1)),("It's calle
 A(37,I('june_ri','esq'),("nobody's a crook",I('fotos_mesa','lento')),("It's a nice",I('june_conta','esq',tx('Nobody <b>mentioned it</b>',1.2))))
 A(38,I('bolo','in',tx('The cake.<br>And <b>the conversation</b>',1.2)),('The new porch',I('varanda_nova','in')),('When you send',I('neta_celular','in',tx('They can <b>press and listen</b>','press'))),("I've heard some",I('w_ri','in')))
 A(39,I('casamento','in'),('And under',I('neta_celular','lento',z0=1.15)),('there was her',I('casal_cochicha','in',tx('“What does a dress<br>like that <b>cost</b>?”',1.6))),('It was a quiet',I('jantar_quieto','in',tx('A <b>quiet</b> Thanksgiving',.2))))
+A('x04',I('fotos_mesa','in',tx('Which ones <b>talk</b>?',.4)),('Open Photos',G('fotos_mesa',(0,dict(k='lista',tit='In <b>Photos</b>',itens=['Collections','Media Types','Live Photos'],n=3,h=2,tam=165)),som='toques')),("That's every",I('saleiro_foto','lento',tx('Every <b>talking picture</b>',.3))),('Pour a cup',I('cafe','in')),('Some of them',I('june_ri','esq')))
 A(40,S('mesa_dia','Camera ›<br><b>Live</b> › Off'))
 A(41,I('chave_volta','in',tx('It comes <b>back</b>',.4)),('Settings Camera',S('mesa_dia','<b>Preserve</b><br>Settings')),('That means',S('mesa_dia','“Remember<br>what <b>I chose</b>”')),("That's ear",G('caderno',(0,dict(k='pips',tit='Ear <b>8</b>, closed',n=8)),som='grave')))
 A(42,I('fotos_mesa','esq'),('Open the picture',F(cam('casal_foto'),'mesa_dia','base','<b>Edit</b> ›<br>Live › mute')),('Do it for',I('cunhado','lento')),('And do it before',gt('neta_celular','Before you send it.<br><b>Not after.</b>',290)))
@@ -91,10 +97,12 @@ A(48,I('neto_grava','esq'),('look at that',G('sala_dia',(0,dict(k='gt',html='<b 
 A(49,dots('celular_mesa','Orange','Green'),('If you see',I('mao_desliza','in',tx('Swipe down.<br>It tells you <b>who</b>',.6))))
 A(50,I('livro_visitas','in',tx('There’s a <b>guest book</b>','guest')),('Settings Privacy',S('escrivaninha','App Privacy<br><b>Report</b>')),('Turn it on',S('escrivaninha','Give it<br>a <b>few days</b>')))
 A(51,I('livro_visitas','lento',z0=1.15),('and the camera',S('escrivaninha','Who, what<br>and <b>when</b>')),('If a flashlight',I('lanterna','in',tx('<b>3 a.m.</b>, a flashlight app',.8))),('Hold your finger',I('june_apaga','in',tx('<b>Delete it</b>',1.2))))
+A('x05',I('livro_visitas','esq',tx('Long list? <b>Don’t worry</b>',.2)),('If you made',I('june_telefona','esq')),("You're looking",G('escrivaninha',(0,dict(k='lista',tit='Look for <b>2 things</b>',itens=['An app you never talk to','An hour you were asleep'],n=2,h=-1,tam=150)),som='toques')),('Anything else',I('june_pensativa','lento')))
 A(52,S('sala_dia',E(11,'Raise to<br>Listen')),("When it's on",I('june_orelha','in')),('Lower it',I('june_orelha','lento',tx('Now it <b>records you</b>','starts'),z0=1.12)))
 A(53,I('june_coca','in',tx('<b>Still</b> listening',1.6)),('Turn it off',S('sala_dia','<b>Off</b>')))
 A(54,I('restaurante','in',ear(12,'<b>Live Listen</b>',.2)),('The phone sits',I('celular_jantar','in')),('At a noisy',I('restaurante','lento',tx('A <b>blessing</b> here','blessing'))))
 A(55,I('celular_sofa','in',tx('You still <b>hear the couch</b>','you')),('It works in',I('celular_sofa','lento',z0=1.2)),('If somebody leaves',I('duas_conversam','in',tx('A phone <b>left behind</b>',.3))),('Now you know',I('celular_sofa','dir')))
+A('x06',I('duas_conversam','lento',tx('<b>Somebody else’s</b> phone?',.4)),('But you can',I('botas_porta','in',tx('Like <b>muddy boots</b>','muddy'))),("We've got a",I('cesta_celulares','in',tx('Phones in <b>the basket</b>','basket'))),("until the pie's",I('torta','in')),("Nobody's died",I('w_ri','dir')))
 A(56,S('sala_dia',E(13,'Live<br>Captions')),('I love this',I('w_tv','in',tx('I’d <b>keep</b> this one',.2))),('But if you',S('sala_dia','Words appear?<br><b>That’s it</b>')))
 A(57,pips('caderno','<b>Yard 2</b>, done',7,13,.2,.2),("How's your",I('lapis','esq')),('If you only',I('fotos_mesa','in',tx('Only one? <b>The photos</b>',.3))))
 A(58,I('fotografo_antigo','in'),('Tell everybody',I('familia_foto','in',tx('<b>Hush.</b> Then click.',.3))),('Even if',I('familia_ri','in')))
@@ -103,6 +111,7 @@ A(60,S('escrivaninha','Audio Call<br><b>Recording</b>'),('Your iPhone can',I('ju
 A(61,I('w_calma','in',tx('<b>Don’t panic</b>',.1)),('Somebody has',F(dict(tela='emc',nome='Paul',s0=42),'escrivaninha','frente','Somebody has to<br><b>press a button</b>')),('and then a voice',I('june_telefona','lento',tx('<b>Both</b> of you hear it',.8))))
 A(62,I('june_ouve_aviso','in',tx('You didn’t press it?<br><b>They did</b>','the')),("You're allowed",ficha('I don’t want to be recorded.',bg='june_ouve_aviso')),('That goes for',I('vendedor','in')),('and it goes for',I('sobrinho','in',tx('And your <b>nephew</b>',.2))))
 A(63,I('enfermeira','in',tx('When it <b>helps</b>',.3)),('three pills',I('remedios','in')),('So ask her',ficha('Do you mind if I record this?',bg='enfermeira')),("She'll hear",I('enfermeira','lento')))
+A('x07',I('june_telefona','lento',tx('First, <b>ask</b>','ask')),('In some states',gt('mapa_eua','Some states:<br><b>one person</b>',340)),('In others',gt('mapa_eua','Others:<br><b>everybody</b>',360)),("I'm not a",I('w_calma','dir')),('So just ask',I('june_ouve_aviso','lento',tx('Wait for <b>the yes</b>','wait'))))
 A(64,S('escrivaninha',E(14,'<b>Off</b>')))
 A('v05/fala-031',WL(1.0))
 A(65,S('escrivaninha','Notes › <b>Call<br>Recordings</b>'),("If there's something",I('june_apaga','lento',tx('Don’t need it? <b>Delete it</b>',.6))))
@@ -115,6 +124,7 @@ A(71,I('igreja_canto','in',ear(16,'<b>Voice Memos</b>',.1)),("or the doctor's",I
 A(72,S('escrivaninha','iCloud ›<br><b>Voice Memos</b>'),('But first',I('escuta_fone','in',tx('<b>Listen</b> first',.2))),('You may find',I('escuta_fone','lento',z0=1.15)),("Don't delete",I('porta_retrato','in')))
 A(73,I('viuvo_varanda','in'),('A friend of',I('viuvo_varanda','lento',tx('<b>11 seconds</b> of her voice',.6),z0=1.12)),("He wouldn't",I('camionete','in')),('So not every',I('viuvo_ri','in')))
 A(74,S('escrivaninha',E(17,'Voice<br>messages')),('They erase',S('escrivaninha','Gone in<br><b>2 minutes</b>')),('But the other',I('neta_celular','esq',tx('They can <b>keep theirs</b>',.3))),("So if you",I('secretaria','in')))
+A('x08',I('secretaria','lento',tx('<b>Voicemail</b>, too','voicemail')),('But look for',gt('secretaria','<b>Deleted</b><br>Messages',420)),("That's bad if",I('june_susto','in')),("And it's wonderful",I('menina_canta','in',tx('Happy <b>Birthday</b>','Happy'))),('Tap it',gt('menina_canta','Tap <b>Undelete</b>',420)),("and she's back",I('june_ri','lento')))
 A(75,I('june_ri','in',tx('A <b>red line</b> people love','red')),('Go to Settings',S('escrivaninha','Siri & Dictation<br><b>History</b>')),('One tap',S('escrivaninha','<b>One tap</b>')))
 A(76,I('predio_vidro','in',ear(18,'It’s at <b>Apple</b>',.4)),('Settings Privacy',S('escrivaninha','Analytics &<br><b>Improvements</b>')))
 A(77,S('escrivaninha','<b>Off</b>'),("Siri won't",I('june_celular','dir',tx('Siri <b>won’t sulk</b>',.1))))
@@ -123,7 +133,7 @@ A(79,G('caderno',(0,dict(k='pips',tit='<b>4</b> to go',n=18)),som='toques'),('An
 A(80,yard('cercas_noite',4,'The ears<br><b>you let in</b>'),('Nobody snuck',I('porta_aberta','in',tx('<b>You</b> opened the door',1.0))),('usually because',I('june_irritada','in')))
 A(81,S('sala_dia','Privacy ›<br><b>Microphone</b>'),('I did a',I('w_caderno','lento')),('For each one',gt('sala_dia','Do I <b>talk</b> to it?',430)))
 A('v04/fala-009',WL(1.1),('Every app with',S('sala_dia','<b>Green</b><br>can hear')))
-A(82,I('cupons','in',tx('Coupons? <b>No.</b>','No')),('Off',S('sala_dia','<b>Off</b>')),('A puzzle',I('quebra_cabeca','in',tx('A puzzle? <b>Off.</b>',.3))),('If one of',S('sala_dia','It has to<br><b>ask again</b>')),('Number nineteen',G('caderno',(0,dict(k='pips',tit='Ear <b>19</b>, done',n=19)),som='grave')))
+A(82,I('cupons','in',tx('A <b>coupon</b> app','coupon')),('Do I',S('sala_dia','Do I talk<br>to it? <b>No.</b>')),('puzzle Off',I('quebra_cabeca','in',tx('A puzzle? <b>Off.</b>',.3))),('If one of',S('sala_dia','It has to<br><b>ask again</b>')),('Number nineteen',G('caderno',(0,dict(k='pips',tit='Ear <b>19</b>, done',n=19)),som='grave')))
 A('v04/fala-010',WL(1.0))
 A(83,I('june_apaga','esq'),("don't turn it off",gt('june_apaga','Don’t turn it off.<br><b>Take it off.</b>',300)),("An app that isn't",I('celular_gaveta','in')),("That's the best",I('june_ri','lento')))
 A(84,I('porta_fundos','lento',ear(20,'<b>Websites</b>','Websites')),('A website can',S('escrivaninha','Safari ›<br><b>Microphone</b>')))
@@ -133,7 +143,9 @@ A(87,S('escrivaninha','<b>Camera</b><br>and <b>Location</b> too'),('Ask Ask',gt(
 A(88,I('silhueta_porta','lento',ear(21,'<b>A person</b>',.3)),('During a call',I('june_telefona','dir')),('On newer iPhones',I('filha_liga','esq')),('Your daughter',I('filha_ajuda','in',tx('Your daughter? <b>Wonderful</b>',.2))))
 A(89,I('golpista','in'),('No Not ever',gt('golpista','<b>No.</b> Not ever.',440)),('The bank already',I('banco_predio','in',tx('The bank has<br><b>its own computers</b>',.3))),('If a stranger',I('june_desliga','in',tx('<b>Hang up</b>','Hang'))),('and call the',I('cartao_banco','lento',tx('The number on<br><b>your card</b>',.3))))
 A(90,F(dict(tela='web',url='security-alert',fake=2.6),'sala_dia','frente','“You’ve been<br><b>hacked</b>”'),("The man's very",I('golpista','esq')),('He asks you',I('golpista_tela','in',tx('Not fixing it.<br><b>Reading it.</b>','fixing'))),('There was never',gt('golpista_tela','There was <b>never</b><br>any virus',330)))
+A('x09',I('cartao_papel','in',tx('A card <b>by the phone</b>',.3)),('Three lines',G('caderno',(0,dict(k='lista',tit='<b>Before</b> you help',itens=['Did I call them?','Do I know this face?','What if I hang up?'],n=3,h=-1,tam=160)),som='toques')),("Somebody who's really",I('filha_ajuda','lento',tx('Real help <b>can wait</b>','waiting'))),("Somebody who isn't",I('golpista','lento',tx('A crook says <b>hurry</b>','hurry'))))
 A(91,I('caixa_som','in',ear(22,'<b>Not</b> in your pocket',.3)),('the television remote',I('controle_tv','in')),('the tablet',I('neto_tablet','lento')),('Look for a',I('caixa_som_botao','in',tx('Press it when you want<br><b>the room to yourself</b>','Press'))))
+A('x10',I('caixa_som','lento',tx('Got an <b>Alexa</b>?',.2)),('Open the Alexa',G('caixa_som',(0,dict(k='lista',tit='Alexa <b>app</b>',itens=['More','Alexa Privacy','Voice history'],n=3,h=2,tam=165)),som='toques')),("It's a list",I('june_le','lento',tx('What it <b>thinks</b> it heard','thinks'))),('You can read',gt('june_le','Read it.<br><b>Erase it.</b>',430)),('I read mine',I('w_ri','esq')),('Apparently I',I('chuva_janela','lento')))
 A(92,I('controle_tv','lento',tx('The one people <b>forget</b>',.4)),('If your remote',I('controle_mao','in')),('But go through',I('tv_sala','lento',tx('Look for “<b>voice</b>”','look'))))
 A(93,I('june_pensativa','in',tx('It’s not about <b>ads</b>',.6)),("You're worried",I('june_pensativa','lento',z0=1.15)),('An ex',I('homem_celular_dela','in',tx('Somebody who<br><b>had your phone</b>','somebody'))),("That's a real",I('june_curiosa','lento')))
 A(94,S('escrivaninha','Safety<br><b>Check</b>'),('You can stop',S('escrivaninha','One person,<br>or <b>everybody</b>')))
@@ -142,6 +154,7 @@ QS=['My hearing aids?','Does my husband too?','Will it stay off?']
 A(96,I('grupo_amigos','in',tx('<b>3</b> quick questions',.3)),('First Walt',lst('grupo_amigos','You’re <b>thinking</b>…',QS,[0],180)),('Yes Hearing',I('aparelho_noite','lento',tx('They <b>still work</b>',.1))),('Just leave',I('aparelho_mao','in')))
 A(97,lst('grupo_amigos','You’re <b>thinking</b>…',QS,[0,.1],180),('He does',I('casal_mesa','in',tx('He <b>does</b>',.05))),('And the tablet',I('neto_tablet','esq')),('If yours',I('casal_mesa','lento',tx('Half <b>the door</b>','half'))))
 A(98,lst('grupo_amigos','You’re <b>thinking</b>…',QS,[0,.08,.16],180),('But a big',I('atualiza','in',tx('Updates bring <b>new ears</b>',.4))),('The one that',I('june_arrepio','esq')),('So once a',I('calendario','in',tx('<b>Once a year</b>, 5 minutes',.2))))
+A('x11',I('fita_rolo','in',tx('<b>Tape</b> on the microphone?','tape')),('Save your tape',gt('fita_rolo','Save your <b>tape</b>',400)),('The phone has',I('microfone','lento',tx('<b>More than one</b>','more'))),("and you'd only",I('frank_celular','esq',tx('“<b>What?</b>”',.6))),('A switch does',I('mao_botao','lento')))
 A(99,I('porta_fechada','lento',tx('The <b>oldest</b> answer',.5)),("to your lawyer",I('duas_conversam','lento')),('leave the phone',I('celular_gaveta','lento',tx('Phone in <b>another room</b>',.2))),('It worked in',I('mulher_1960','in',tx('<b>1960</b>',.4))))
 A(100,pips('caderno','All <b>22</b>',18,22,.2,.1),('Add up',I('june_conta','lento')),("And now you've",I('cercas','lento')),('Do you think',F(COL,'sala_dia','frente','Will the ads<br><b>stop</b>?')))
 A(101,gt('colchao','They <b>won’t.</b>',520),('And that\'s',I('june_irritada','lento')),('You can close',I('monge','in',tx('Live <b>like a monk</b>','live'))),('and tomorrow',F(COL,'cozinha_manha','perto2')),('So how does',I('june_curiosa','esq',tx('How does it <b>know</b>?',.05))))
@@ -150,6 +163,7 @@ A(103,gt('pesquisadora','Caught: <b>none</b>',480),('Not one',I('laboratorio','l
 A(104,I('pesquisadora_susto','in',tx('But they found<br><b>something else</b>',.2)),('A few of',gt('celulares_teste','Some recorded<br><b>the screen</b>',360)),('What you typed',I('june_digita','in')),('and sending',I('celulares_teste','lento')),('Nobody was',I('laboratorio','esq')))
 A(105,I('escritorio','in',tx('Google: it <b>might break</b><br>our rules','might')),("That's how",I('escritorio','lento')),('But it tells',I('june_curiosa','in',tx('Not the ears.<br><b>The eyes.</b>',1.0))))
 A(106,I('cercas','esq'),('But the thing',I('june_loja','in',tx('It never needed<br><b>to hear a word</b>','never'))),('It watches',gt('june_digita','It watches<br><b>what you do</b>',380)))
+A('x12',I('lojista','in',tx('Think like <b>a store</b>',.3)),('Would you pay',I('jantar_casal','dir',tx('<b>3 hours</b> of supper talk','three'))),('just to find',F(COL,'sala_dia','frente')),('Or would you',I('june_digita','lento',tx('Or <b>one list</b> of taps','list'))),('The list is',gt('lojista','The list<br>is <b>cheaper</b>',400)))
 A(107,I('outdoors','in',tx('<b>Hundreds</b> of ads a week','hundreds')),('Then one matches',I('jantar_casal','in',tx('<b>One</b> matches',.1))),('and you remember',I('jantar_casal','lento')),('The other two',I('jornais','in',tx('Nobody counts<br><b>the misses</b>',.8))))
 A(108,I('cartas_jogo','in',tx('They <b>play the odds</b>',.3)),('a mattress',F(COL,'sala_dia','frente')),('a hearing aid',F(feed('aparelho_mao','Hear every word','Hearing aids'),'sala_dia','frente')),('and a walk-in',F(feed('banheira','Step in. Sit down.','Walk-in tubs'),'sala_dia','frente')),("That isn't listening",I('bolo','lento',tx('That’s <b>your birthday</b>','your'))))
 A(109,I('cozinha_manha','in',tx('Try it <b>at home</b>',.2)),('Pick something',I('canoa','in')),('A saddle',I('sela','in')),('Talk about it',I('jantar_casal','esq',tx('Say it for <b>3 days</b>',.3))),("But don't type",gt('jantar_casal','Don’t type it.<br><b>Not even once.</b>',330)))
@@ -164,6 +178,7 @@ A('v04/fala-017',WL(1.1))
 A(117,S('mesa_dia','Apple<br><b>Advertising</b>'),('Turn off',S('mesa_dia','Personalized<br><b>Ads</b>')))
 A(118,S('mesa_dia','What they use<br><b>to pick</b>'),("It's like",I('boletim','in',tx('Your own <b>report card</b>',.3))))
 A(119,I('outdoors','lento',tx('<b>Just as many</b> ads','just')),("They just won't",S('mesa_dia','Not picked<br><b>for you</b>')),("I'd rather",I('w_ri','lento')))
+A('x13',I('june_busca','in',tx('Ads from <b>Google</b>','Google')),('On any browser',gt('mesa_dia','<b>myadcenter</b><br>.google.com',330)),('sign in',G('mesa_dia',(0,dict(k='gt',html='Personalized ads<br><b>Off</b>',tam=340)),som='toques')),('You do it',I('june_busca','lento',tx('<b>Once</b>','once'))),('The phone the',I('celulares_teste','lento')))
 A(120,G('cercas_noite',(0,dict(k='gt',html='The switch with<br><b>no microphone</b>',tam=350)),som='grave'),('Let me tell',I('june_curiosa','lento',z0=1.1)))
 A(121,I('june_loja','lento',tx('You <b>look</b>',.3)),('That app tells',G('sala_dia',(0,dict(k='gt',html='“This phone likes<br><b>mattresses</b>”',tam=320)),som='toques')),('Then you open',I('june_joga','in')),('and the same',G('june_joga',(0,dict(k='gt',html='“I <b>know</b><br>that phone”',tam=400)),som='toques')),("And there's your",F(COL,'cozinha_manha','frente')),('Nobody heard',I('etiqueta','in',tx('A <b>name tag</b>','name'))))
 A('v08/fala-108',WL(1.06))

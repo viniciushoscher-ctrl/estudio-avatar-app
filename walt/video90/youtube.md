@@ -46,6 +46,11 @@ Menus shown are for iOS 27. On an older iPhone some names or features may be dif
 • Apple, Control access to hardware features (orange dot): https://support.apple.com/guide/iphone/control-access-to-hardware-features-iph168c4bbd5/ios
 • Apple, Control app tracking permissions: https://support.apple.com/guide/iphone/control-app-tracking-permissions-iph4f4cbd242/ios
 • Apple, Control how Apple delivers advertising to you: https://support.apple.com/guide/iphone/control-how-apple-delivers-advertising-to-you-iphf60a6a256/ios
+• Apple, Find and edit your Live Photos: https://support.apple.com/en-us/104966
+• Apple, Check your voicemail and recover a deleted message: https://support.apple.com/guide/iphone/check-voicemail-iph003dae603/ios
+• Amazon, Delete voice history in the Alexa app: https://www.amazon.com/gp/help/customer/display.html?nodeId=GVLEU55A9NDZRWBU
+• Google, Control what data Google uses to show you ads: https://support.google.com/My-Ad-Center-Help/answer/12156161?hl=en
+• Justia, Recording phone calls, 50-state survey: https://www.justia.com/50-state-surveys/recording-phone-calls-and-conversations/
 • CBS News, the Siri settlement website and who could claim: https://www.cbsnews.com/news/lopez-voice-assistant-payout-settlement-website-lawsuit-apple-siri/
 • NBC, payments from the 95 million dollar Siri settlement: https://www.nbcchicago.com/news/tech/apple-settlement-95-million-payments/3897811/
 • eMarketer, 'Active Listening' pitch deck prompts questions (Cox Media Group, reporting by 404 Media): https://www.emarketer.com/content/cox-media-active-listening-pitch-deck-ad-targeting-privacy
