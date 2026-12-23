@@ -27,6 +27,11 @@ The porch swing, the seller and the amounts are a made-up example. Rules can dif
 15:45 Step 6: The payment app
 18:31 Step 7: The wire
 19:48 Step 8: The bottom
+22:32 The count
+22:50 Three more ways to pay
+24:43 If your money's already gone
+26:43 Your turn: how would you pay?
+29:10 The staircase on one page
 
 ## 📚 Sources
 

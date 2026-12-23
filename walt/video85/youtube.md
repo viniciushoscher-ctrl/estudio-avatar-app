@@ -26,6 +26,11 @@ The messages, names, prices and stories in this video are made-up examples, writ
 13:33 Case 5: The cleaner app
 15:38 Case 6: The refund
 19:11 Case 7: The quiet one
+22:22 Three late arrivals
+24:20 Do you need a cleaner program?
+26:08 If you already called the number
+29:39 The quick retrial
+30:29 The law, on one page
 
 ## 📚 Sources
 
