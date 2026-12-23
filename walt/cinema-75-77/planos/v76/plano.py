@@ -1,8 +1,8 @@
 import sys,json,re;sys.path.insert(0,'/home/user/cine')
 import audio2;from lib import *
 LN=[l for l in open('/home/user/prod/walt/video76/roteiro.txt',encoding='utf-8').read().splitlines() if l.strip()]
-ANTES={1:['v08/fala-101'],7:['v06/fala-068'],8:['v08/fala-095'],29:['v05/fala-033'],30:['v05/fala-030'],68:['v05/fala-032'],75:['v06/fala-059'],99:['v08/fala-099'],110:['v08/fala-111'],116:['v06/fala-057'],128:['v08/fala-103'],148:['v05/fala-031'],170:['v08/fala-112']}
-LUGAR={43:['v07/fala-082','v07/fala-075']}
+ANTES={1:['v08/fala-101'],7:['v06/fala-068'],8:['v08/fala-095'],14:['v07/fala-082','v07/fala-075'],49:['v05/fala-033'],30:['v05/fala-030'],68:['v05/fala-032'],75:['v06/fala-059'],99:['v08/fala-099'],110:['v08/fala-111'],116:['v06/fala-057'],128:['v08/fala-103'],148:['v05/fala-031'],170:['v08/fala-112']}
+LUGAR={43:[]}
 W=audio2.W
 def seq():
     S=[]
@@ -43,7 +43,8 @@ A(9,S('sofa_celular','Slide <b>up</b>,<br>or tap <b>ⓘ</b>'),('And there',S('ca
 A(10,S('casa_aerea',''if 0 else 'Your phone<br>wrote it <b>by itself</b>'),("It isn't a mistake",I('gp_emocao','dir')),("It's there",I('ferias','in',tx('Finds pictures<br><b>by place</b>',.6))))
 A(11,I('lampada','dir'),('A stranger',I('compradora','lento',tx('“Text me a few<br><b>more pictures?</b>”',.8))),('You take',I('foto_lampada','in')))
 A(12,I('casa_noite','in',tx('Which house<br><b>has the lamp</b>',1.6)),('And maybe',I('televisao','in')),('You never',I('foto_lampada','lento',z0=1.2)),('The picture',I('compradora','dir',tx('The picture<br><b>told her</b>',.2))))
-A(13,I('lapis','in',tx('Grab a <b>pencil</b>',.2)),('Every time',G('lapis',(0,dict(k='marcas',tit='Which ones do you <b>already know</b>?',tot=16)),(1.2,dict(k='marcas',tit='Which ones do you <b>already know</b>?',tot=16,on=[1])),(2.2,dict(k='marcas',tit='Which ones do you <b>already know</b>?',tot=16,on=[1,5])),(3.2,dict(k='marcas',tit='Which ones do you <b>already know</b>?',tot=16,on=[1,5,9])),som='toques')))
+A(13,I('lapis','in',tx('Grab a <b>pencil</b>',.2)),('Every time',G('lapis',(0,dict(k='marcas',tit='How many do you <b>know</b>?',tot=16)),(1.2,dict(k='marcas',tit='How many do you <b>know</b>?',tot=16,on=[1])),(2.2,dict(k='marcas',tit='How many do you <b>know</b>?',tot=16,on=[1,5])),(3.2,dict(k='marcas',tit='How many do you <b>know</b>?',tot=16,on=[1,5,9])),som='toques')))
+A('v07/fala-082',WL(1.12));A('v07/fala-075',WL(1.0),('at the code',dict(tipo='qr',txt=[])))
 A(14,S('casa_aerea','Turn off<br><b>all</b> location?'),("It's not",gt('sofa_celular','<b>No.</b>',tam=620)),('Then your',I('perdido_carro','in')),('You only',I('menino','esq',tx('Just clean the one<br>you’re <b>about to share</b>',.4))))
 A(15,S('sofa_celular','Tap <b>Share</b>'))
 A(16,S('sofa_celular','The small word<br><b>Options</b>'))
@@ -59,7 +60,6 @@ A(25,I('remedio','in',tx('Your name<br>and <b>your doctor</b>',.3)),('An envelop
 A(26,I('lampada','lento',z0=1.15),('turn off',S('encontro','Location <b>off</b>')),('and meet',I('encontro','in',tx('Public place,<br><b>in daylight</b>',.4))))
 A(27,S('sofa_celular','Photos › Share ›<br>Options ›<br><b>Location, off</b>'))
 A(28,S('sofa_celular','<b>Pause here</b><br>and try it'))
-A('v05/fala-033',WL(1.0))
 A(29,I('sofa_celular','dir'),('Now let\'s',I('neto_ri','in',tx('Now, pictures<br><b>worth sending</b>',.3))))
 A('v05/fala-030',WL(1.14))
 A(30,I('neto_ri','lento',les(1,'Open the camera<br>in <b>one second</b>')),('Most people',I('bolso','in')),('By then',I('neto_serio','in',tx('<b>Too late</b>',.6))))
@@ -75,12 +75,12 @@ A(39,I('limpa_lente','dir'),('If your',I('rua_borrada','in',tx('Streaks?<br><b>F
 A(40,F(cam('luz_rosto'),'luz_rosto','frente','One person:<br><b>upright</b>'),('For a group',I('grupo','in',tx('A group:<br><b>on its side</b>',.4))),('or the whole',I('mesa_acao','in')),('and it fills',I('tv_faixa','in')))
 A(41,I('janela','lento'),('If Grandma',I('contraluz','in',tx('Window <b>behind</b> her',.8))),('Turn around',I('luz_rosto','in',tx('Window <b>on her face</b>',.4))))
 A(42,I('janela','in',tx('The <b>cheapest studio</b><br>in the world',.4)),('Sit the',I('luz_rosto','lento',z0=1.2)),('Painters',I('pintura','in')),('and it still',I('luz_rosto','dir')))
-A('v07/fala-082',WL(1.12));A('v07/fala-075',WL(1.0),('at the code',dict(tipo='qr',txt=[])))
 A(44,I('borrada','in',les(3,'<b>Sharp</b> and bright,<br>every time')),('Before you',F(cam('foca_rosto',nit=[2.1,14],foco=[585,620,1.9]),'foca_rosto','frente','<b>Tap</b> the face')))
 A(45,F(cam('foca_rosto',foco=[585,620,.2]),'foca_rosto','frente','This is<br><b>what matters</b>'),('Ten years',I('borrada','esq')),('fixed with',I('foca_rosto','in',tx('Fixed with <b>one tap</b>',.1))))
 A(46,F(cam('velas',foco=[585,700,0],sol=[1.6,.75,1.45]),'velas','frente','Slide the<br><b>little sun</b>'),('Slide it down',F(cam('por_do_sol',foco=[585,700,0],sol=[.3,1.15,.62]),'por_do_sol','frente','Down =<br><b>darker</b>')),('Great for',I('velas','in')),('or a sunset',I('por_do_sol','in')))
 A(47,F(cam('foca_rosto',foco=[585,620,.4],trava='@locks the focus'),'foca_rosto','frente','<b>Hold</b> your finger<br>on the face'),('Now even',I('foca_rosto','lento')),('The screen',F(cam('foca_rosto',foco=[585,620,0],trava=.1),'foca_rosto','perto2','<b>Locked</b>')))
 A(48,I('flash','in',tx('The <b>flash</b>?',.3)),("Most of",I('flash','lento',z0=1.25)),('The flash only',I('flash','esq',tx('White faces,<br><b>black room</b>',1.6),z0=1.1)),('Hold still',I('sem_flash','in',tx('<b>Hold still</b> instead',.1))),('If you see',F(cam('sem_flash',lua=3),'sem_flash','topo2','<b>Yellow moon</b> =<br>hold 3 seconds')))
+A('v05/fala-033',WL(1.0))
 A(49,I('borrada','lento',les(4,'Take it<br><b>without shaking</b>'),z0=1.15),('Tapping',F(cam('neto_ri',treme=1,disparo=1.6),'borrada','frente','Tapping<br><b>shakes it</b>')))
 A(50,I('volume','in',tx('Press a<br><b>volume button</b>',.9)),("and it's",I('volume','lento',z0=1.25)))
 A(51,I('apoio','lento'),('Swipe up',F(cam('grupo',timer=3,t0=2.6),'apoio','frente','<b>Timer</b>:<br>3, 5 or 10')),('set the',I('apoio','in')),('and get',I('corre_foto','in')))
@@ -97,7 +97,7 @@ A(61,F(cam('selfie_alto',vira=1),'selfie_alto','base2','Tap to<br><b>flip</b>'),
 A(62,I('oculos','in',tx('Chin <b>down</b>, just a little',.8)),('Took me',I('selfie_alto','lento',tx('<b>40</b> selfies later...',.4))))
 A(63,I('olha_lente','in',tx('Look at the <b>lens</b>',.3)),('The lens is',F(cam('selfie_baixo'),'olha_lente','topo2','The small<br><b>dark dot</b>')),('Everybody looks',I('selfie_baixo','lento')))
 A(64,I('cao_bola','in',les(7,'The <b>perfect</b><br>moment')),('At the top',F(cam('piscou',live=1),'piscou','topo2','<b>Live Photo</b><br>is on')),('When it\'s',I('cao_bola','lento',tx('Records <b>1½ seconds</b><br>around it',.8))))
-A(65,I('piscou','in',tx('Somebody <b>blinked</b>?','Somebody')),('Open the',S('piscou','Edit › pick<br><b>another moment</b>') if 0 else I('piscou','lento',tx('<b>Edit</b> › pick<br>another moment',1.0),z0=1.3)),('Eyes open',I('grupo','lento',tx('Everybody <b>smiling</b>',.4))))
+A(65,I('piscou','in',tx('Somebody <b>blinked</b>?','Somebody')),('Open the',S('piscou','Edit › pick<br><b>another moment</b>') if 0 else I('piscou','esq',tx('<b>Edit</b> › pick<br>another moment',1.0))),('Eyes open',I('grupo','lento',tx('Everybody <b>smiling</b>',.4))))
 A(66,I('cao_bola','dir'),('Many iPhones',F(cam('cao_bola',disparo=.9),'cao_bola','base2','Slide <b>left</b><br>and hold')),('Or you',I('volume','dir')),('Then pick',I('cao_bola','lento',tx('Keep <b>the best one</b>',.2))))
 A(67,I('sofa_celular','lento',tx('<b>Press and hold</b><br>on it',1.2)),('I have one',I('mae_ri','in')),("I'd trade",I('mae_ri','lento',z0=1.25)))
 A('v05/fala-032',WL(1.0))
@@ -175,7 +175,7 @@ A(135,I('cardapio','lento'),('and I order',I('sobremesa','in',tx('<b>Dessert fir
 UG=['Where you parked','Your medicine','Model numbers','The fuse box','The rental car','Your suitcase','Inside the fridge']
 ug=lambda n:dict(k='lista',tit='The <b>ugly</b> pictures',itens=[*UG],n=n,h=n-1,tam=128)
 U=lambda n,bg:G(bg,(0,ug(n)),som='toques')
-A(136,I('fornalha','in',tx('The <b>ugly ones</b>',2.6)),("But I'll",I('gaveta','in')),('There are',G('gaveta',(0,ug(0)),som='grave')))
+A(136,I('fornalha','in',tx('The <b>ugly ones</b>',2.6)),("But I'll",I('gaveta','in')),('There are',gt('gaveta','<b>7</b> ugly pictures',tam=230)))
 A(137,U(1,'estacionamento'),('The big',I('estacionamento','in',tx('Purple, <b>level 4</b>',1.6))),("You won't",I('perdido_carro','in')),('and then turn',I('estacionamento','lento',tx('And <b>the door</b><br>you walked into',.8))),("It's which",I('perdido_carro','lento')))
 A(138,U(2,'remedios'),('Line them',I('remedios','in',tx('Labels <b>facing you</b>',.6))),("Now if you're",I('medico','in')),('You just',I('medico','lento',tx('Just <b>hand it over</b>',.1),z0=1.15)))
 A(139,U(3,'fornalha'),('And the one',I('fornalha','lento')),("he's going",I('deitado','in',tx('The <b>model number</b>',.8))),("You'll only",I('deitado','lento',z0=1.15)))
@@ -185,7 +185,7 @@ A(142,U(6,'mala_preta'),('Because if',I('mala_preta','in',tx('“It’s black.<b
 A(143,U(7,'geladeira'),("It's the",I('geladeira','in')),('And the light',I('lampadas','in')),("I haven't",I('lampadas','lento',tx('<b>Zero</b> wrong bulbs<br>in 3 years',.4),z0=1.15)))
 A(144,I('gaveta','dir',tx('Some are <b>private</b>',.4)),("You don't",I('primo','lento')),('So you can',S('gaveta','⋯ › <b>Hide</b>') if 0 else gt('gaveta','⋯ › <b>Hide</b>',tam=460,som='toques')))
 A(145,G('gaveta',(0,dict(k='lista',tit='The <b>Hidden</b> album',itens=['It’s locked: your face or passcode','Bottom of Photos, under Utilities','Not gone. Just in the drawer.'],n=1,h=0,tam=150)),("It's down",dict(k='lista',tit='The <b>Hidden</b> album',itens=['It’s locked: your face or passcode','Bottom of Photos, under Utilities','Not gone. Just in the drawer.'],n=2,h=1,tam=150)),("So it",dict(k='lista',tit='The <b>Hidden</b> album',itens=['It’s locked: your face or passcode','Bottom of Photos, under Utilities','Not gone. Just in the drawer.'],n=3,h=2,tam=150)),som='toques'),('So it',I('gaveta','in',tx('Not gone. <b>Just in the drawer.</b>',.6))),('And if',I('gaveta','lento')))
-A(146,I('senha_papel','in',tx('Passwords in photos?<br><b>Please don’t</b>',1.6)),('to type',S('senha_papel','He just types<br>“<b>password</b>”') if 0 else I('compradora','esq',tx('He just types<br>“<b>password</b>”',.6))),('Remember',S('senha_papel','It can <b>read</b><br>what’s in there') if 0 else I('senha_papel','lento',tx('It can <b>read</b> them',.2))))
+A(146,I('senha_papel','in',tx('Passwords in photos?<br><b>Please don’t</b>',1.6)),('to type',S('senha_papel','He just types<br>“<b>password</b>”') if 0 else I('compradora','esq',tx('Just types<br>“<b>password</b>”',.6))),('Remember',S('senha_papel','It can <b>read</b><br>what’s in there') if 0 else I('senha_papel','lento',tx('It can <b>read</b> them',.2))))
 A(147,I('mostra_foto','dir'),('He starts',I('primo','in',tx('He <b>swipes</b>',.1))),('So hold',I('mostra_foto','in',tx('<b>You</b> hold the phone',.2))))
 A('v05/fala-031',WL(1.14))
 DR=['Wipe the lens','Light on the cup','Swipe open, tap the cup','Slide the sun up','Elbows in, volume button','Share › Options › no map']
@@ -200,13 +200,13 @@ A(153,I('borrada','dir',tx('Blurry? <b>Again, slower</b>',.4)),('The usual',F(ca
 A(154,I('sofa_celular','in',z0=1.1))
 RC=[['The camera','Swipe left, two hands, clean lens'],['Sharp pictures','Tap the face, slide the sun'],['Better shots','Lens numbers, Portrait, Grid'],['Video','On its side, hold still'],['Finding pictures','Search what’s in it, hearts'],['Fixing pictures','Edit, Auto, Crop, Revert'],['Sharing safely','Options › Location off'],['Never lose one','Recently Deleted, iCloud']]
 rc=lambda n:dict(k='lista',tit='The <b>whole class</b>',itens=RC,n=n,h=n-1,tam=118)
-A(155,G('aula',(0,rc(0))))
+A(155,G('aula',(0,{**rc(8),'h':-1})))
 def recap(n,*im): A(155+n,G('aula',(0,rc(n)),som='toques'),*im)
 recap(1,('Two hands',I('bandeja','esq')));recap(2,('use the volume',I('volume','esq')));recap(3,('Portrait Live',I('retrato','esq')));recap(4);recap(5,("search by",I('praia','esq')));recap(6,('Revert brings',I('foto_clara','esq')));recap(7,('Shared albums',I('familia_longe','esq')));recap(8)
 MT=[['Up to 5','A brand new camera, free'],['6 to 11','Better than people half your age'],['12 or more','Teach this class']]
 mt=lambda n:dict(k='lista',tit='Your <b>number</b>',itens=[[a,b,'•'] for a,b in MT],n=n,h=n-1,tam=170)
 A(164,G('lapis',(0,mt(0)),('up to',mt(1)),('Six to',mt(2)),('Twelve',mt(3)),som='toques'),('teach this',I('ensina','dir')))
-A(165,I('aula','dir'),('Pick three',lst('sofa_celular','Pick <b>three</b>',['Swipe opens the camera','Tap the face','Location off in Options'],['the swipe','tapping the','and turning'],180)))
+A(165,I('aula','dir'),('Pick three',I('sofa_celular','in',tx('Pick <b>three</b>',.2))),('the swipe',lst('sofa_celular','Pick <b>three</b>',['Swipe opens the camera','Tap the face','Location off in Options'],[0,'tapping the','and turning'],180)))
 A(166,I('ensina','in',tx('Start with <b>the map</b>',2.0)),('open one',S('ensina','Slide it up.<br><b>Say nothing.</b>')),('Just let',I('casa_aerea','lento',tx('<b>Their own roof</b>',.6))),("You'll have",I('ensina','lento')))
 A(167,I('botao_lado','lento',tx('A <b>newer phone</b>?',1.0)),("If you wipe",I('limpa_lente','esq')),('and you get',I('luz_rosto','esq')),('Spend that',I('viagem','in')))
 A(168,I('mercado_foto','in',tx('<b>Print one</b> a month','print')),('Because a',I('pega_celular','dir')),('And the one',I('geladeira_foto','in',tx('Seen <b>every morning</b>',.8))),('And write',I('verso','in')))
@@ -218,7 +218,7 @@ A(171,I('limpa_lente','in'),('check those',I('cantos','dir')),('and go',I('retra
 L=P.lista()
 F0=[]
 for n in range(1,len(LN)+1):
-    ks=LUGAR[n] if n in LUGAR else [f'{n:03d}'];F0.append(dict(n=n,ini=T[ks[0]]['ini'],fim=T[ks[-1]]['fim']))
+    k=f'{n:03d}';F0.append(dict(n=n,ini=T[k]['ini'],fim=T[k]['fim']) if k in T else dict(n=n,ini=F0[-1]['fim']+.05,fim=F0[-1]['fim']+.2))
 json.dump(dict(frases=F0,duracao=L[-1]['fim']),open('pecas.json','w'))
 pj=set(json.load(open('p.json')));us={x for e in L for x in (e.get('src'),e.get('bg')) if x}|{re.sub(r'.*/|\.png','',e['tela'].get('img','')) for e in L if e['tipo']=='fone' and e['tela'].get('img')}
 print('sem imagem descrita:',sorted(us-pj));print('não usadas:',sorted(pj-us))

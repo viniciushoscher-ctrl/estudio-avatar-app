@@ -37,4 +37,18 @@ def troca(k,ini,n):
     T[k][c]=h[:a]+ab+'</div>'+h[p:]
 troca('photolookup','<div style="position:absolute;left:0;right:0;top:300px;height:1080px','hortensia')
 troca('photoedit','<div style="position:absolute;left:80px;right:80px;top:420px;height:1240px','foto_escura')
+# busca: cada fala com a sua pesquisa na tela
+TP=json.load(open('tempos.json'));BASE=T['photosearch']['html']
+def busca(nome,q,L,n,fala,pal,d=0):
+    h=BASE.replace('</span>dog<','</span>'+q+'<').replace('23 results',f'{n} results')
+    G='<div style="aspect-ratio:1;';a=h.index(G);pt=re.findall(r'<div style="aspect-ratio:1;[^>]*></div>',h);fim=a+sum(map(len,pt))
+    assert ''.join(pt)==h[a:fim]
+    h=h[:a]+''.join(re.sub(r"url\('[^']*'\)",f"url('{u(x)}')",pt[i]) for i,x in enumerate(L))+h[fim:]
+    T[nome]={**T['photosearch'],'html':h}
+    t=next(b for w,b in TP[fala]['pal'] if w.lower().strip('.,')==pal)+d
+    ev['eventos'].append({'t':round(t,2),'op':'show','s':nome,'top':1})
+busca('ps_natal','Mary Christmas',['selfie_alto','corre_foto','mesa_acao','torta','grupo','bandeja'],6,'089','mary')
+busca('ps_praia','Mary beach',['praia','selfie_alto','ferias'],3,'092','mary')
+busca('ps_carro','blue truck',['caminhao_azul','placa'],2,'093','blue')
+ev['eventos'].sort(key=lambda e:e['t'])
 json.dump(ev,open('eventos.json','w'))

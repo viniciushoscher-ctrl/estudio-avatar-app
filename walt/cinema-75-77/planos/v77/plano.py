@@ -2,8 +2,8 @@ import sys,json,re;sys.path.insert(0,'/home/user/cine')
 import audio2;from lib import *
 LN=[l for l in open('/home/user/prod/walt/video77/roteiro.txt',encoding='utf-8').read().splitlines() if l.strip()]
 # clipe: (nome, palavra inicial, palavra final) ; None = inteiro
-ANTES={1:[('v07/fala-081',0,'rush.')],8:[('v04/fala-005',0,None)],32:[('v05/fala-034',2,'time,')],50:[('v07/fala-080',0,None)],56:[('v05/fala-043',0,None)],69:[('v06/fala-059',0,None)],75:[('v05/fala-033',0,None)],76:[('v05/fala-030',0,'wait.')],89:[('v08/fala-111',0,None)],102:[('v05/fala-031',0,'difference.')],107:[('v08/fala-103',0,'here.')],115:[('v05/fala-044',0,None)],131:[('v05/fala-042',2,None)],135:[('v04/fala-012',0,'great.')],154:[('v05/fala-045',0,None)]}
-LUGAR={41:['v06/fala-060','v06/fala-053']}
+ANTES={1:[('v07/fala-081',0,'rush.')],14:[('v06/fala-060',0,None),('v06/fala-053',0,None)],8:[('v04/fala-005',0,None)],32:[('v05/fala-034',2,'time,')],50:[('v07/fala-080',0,None)],56:[('v05/fala-043',0,None)],69:[('v06/fala-059',0,None)],75:[('v05/fala-033',0,None)],76:[('v05/fala-030',0,'wait.')],89:[('v08/fala-111',0,None)],102:[('v05/fala-031',0,'difference.')],107:[('v08/fala-103',0,'here.')],115:[('v05/fala-044',0,None)],131:[('v05/fala-042',2,None)],135:[('v04/fala-012',0,'great.')],154:[('v05/fala-045',0,None)]}
+LUGAR={41:[]}
 W=audio2.W
 def seq():
     S=[]
@@ -14,7 +14,7 @@ def seq():
         if n==152: g=1.5
         for c,i,f in ANTES.get(n,[]):
             j=None if f is None else [p[0] for p in W[c]['p']].index(f)
-            S.append((c,c,i,j,0 if n==1 else .4,.05));g=.25
+            S.append((c,c,i,j,0 if n==1 else .4,1.7 if c=='v06/fala-053' else .05));g=.25
         if n in LUGAR:
             for c in LUGAR[n]: S.append((c,c,0,None,.4,.1))
             continue
@@ -54,6 +54,7 @@ A(10,V('golpista_chora','him','“Grandma? It’s <b style="color:#FFD21F">me</b
 A(11,I('fita','in',tx('<b>Hold on</b> to that moment',.1)),('Something',I('dedo_pausa','in')),('and most',I('ouvido','lento',tx('Most people <b>miss it</b>',.2))))
 A(12,I('batida','in',tx('“I was in an <b>accident</b>.”',.1)),('My nose',V('golpista_chora','him','“That’s why I sound <b style="color:#FFD21F">funny</b>.”')),("I'm at the",I('delegacia','in')),("Please don't",I('ruth_atende','lento',tx('“Please don’t <b>tell Mom.</b>”',.1))))
 A(13,G('lapis',(0,marcas('<b>7 tricks</b> are hiding in this call'))),('Grab a',I('lapis','in',tx('Make <b>a mark</b><br>each time',.8))),('At the end',I('lapis','lento',z0=1.2)))
+A('v06/fala-060',WL(1.12));A('v06/fala-053',dict(tipo='qr',txt=[]))
 A(14,I('porter','dir'),("Ma'am",V('porter','law','“I’ve been assigned to your grandson.”')),('The judge',I('martelo','in',tx('Bail: <b>$9,000</b>',.6))),("If it's",I('relogio','lento',tx('“If it’s paid <b>by five</b>...”',.1))))
 A(15,I('ruth_senta','in'),('She did',I('ruth_senta','lento',tx('She asked <b>9 questions</b>',.3))),('Every question',I('porter_anota','in',tx('Every answer<br><b>taught him</b> something',.4))))
 A(16,I('porter_anota','dir'),('Ruth had',V('ruth_atende','ruth','“But he has <b>exams</b> this week!”')),('She was',I('porter_frio','in',tx('<b>She</b> filled in the story',.2))))
@@ -82,7 +83,6 @@ A(37,V('golpista_chora','him','“Please don’t tell <b style="color:#FFD21F">M
 A(38,I('hospital','in'),('His mother',I('mae','in',tx('<b>His mother</b> first',.05))),('A real',I('delegacia','lento')),('none of',I('recepcao','in')),("It's for the thief",I('porter_frio','lento',tx('The secret is<br><b>for the thief</b>',.05))))
 A(39,G('vizinhas',(0,dict(k='gt',html='“Don’t tell anyone”<br>= <b>tell someone</b>',tam=290)),som='grave'),("I'd even",I('ruth_liga_mae','lento',tx('Pick up<br><b>another phone</b>',2.4))))
 A(40,I('vizinhas','in'),('A neighbor',I('igreja','in')),('the lady',I('biblioteca','in')),("My grandson's",I('vizinhas','lento',tx('Say it <b>out loud</b>',.2),z0=1.2)))
-A('v06/fala-060',WL(1.12));A('v06/fala-053',WL(1.0),('and the link',dict(tipo='qr',txt=[])))
 A(42,V('porter','law','“Ma’am, I’m his <b style="color:#FFD21F">attorney</b>.”'),('Stop the',trk(4,'A second voice<br>takes over','porter')),('The crying',I('golpista_chora','esq')),('Did you',I('relogio','dir',tx('Danny’s on the line<br><b>about a minute</b>',.6))))
 A(43,I('golpista_desliga','esq'),('So he',I('golpista_chora','lento')),('And you',I('porter','lento',tx('Somebody’s<br><b>in charge</b>',.8))))
 A(44,I('policial','dir'),("And he's nice",I('porter','in')),('This one says',V('porter','law','“Take your time, ma’am.”')),("Nice isn't",gt('porter_frio','Nice <b>isn’t</b><br>a credential',400)))
@@ -101,7 +101,7 @@ A(55,I('giftcard','in',tx('<b>Gift cards</b>',.4)),('Or a',I('sofa_celular2','in
 A('v05/fala-043',WL(1.0))
 A(56,I('tribunal','lento'),('sends a driver',gt('estranho','<b>Nobody real</b> sends<br>a driver for cash',290)),("If somebody's",I('olho_magico','in')),('Lock it',I('porta_tranca','in',tx('Lock it.<br><b>Call the police.</b>',.1))))
 A(57,I('olho_magico','dir'),("I've called",V('porta_fechada','ruth','“I’ve called the police.”','YOU')),("Don't try",I('estranho_sai','lento',tx('<b>Don’t</b> follow him',.8))),("Your porch",I('casa_ruth','lento')))
-A(58,G('gravador',(0,sete(0)),('You say the',sete(1)),('A reason',sete(2)),('The secret',sete(3)),('A second',sete(4)),('A deadline',sete(5)),('A script',sete(6)),('And cash',sete(7)),som='toques'))
+A(58,G('gravador',(0,{**sete(7),'h':-1}),('You say the',sete(1)),('A reason',sete(2)),('The secret',sete(3)),('A second',sete(4)),('A deadline',sete(5)),('A script',sete(6)),('And cash',sete(7)),som='toques'))
 A(59,G('lapis',(0,marcas('How many did <b>you</b> mark?')),(.8,marcas('How many did <b>you</b> mark?',[3])),(1.4,marcas('How many did <b>you</b> mark?',[3,5])),som='toques'),("and it's no",I('ruth_ri','dir')),('It throws',I('relogio','dir',tx('A new one every<br><b>30 seconds</b>',.3))),('so you never',I('ruth_atende','in')))
 A(60,I('lapis','in',tx('One = <b>maybe</b>',1.4)),('Two in',gt('ruth_desliga','Two = <b>hang up</b>',430)))
 A(61,fita('sala_sozinha','<b>Third time</b><br>You<br>answer it',1),('And this',I('sala_sozinha','in',tx('<b>Out loud</b>, please',.4))),('The dog',I('cachorro','in')),("I'll do",I('gravador','dir')),('You do',I('ruth_firme','in',tx('You’re Ruth.<br><b>Only smarter.</b>',.2))))
@@ -198,7 +198,7 @@ CD=['I’ll call you right back.','What’s our word?','Real family can wait fiv
 A(140,I('cartao_escreve','in',tx('Real <b>paper</b>',.8)),("I'll call",ficha(CD[0],'1','cartao_parede',tit='THE CARD') if 0 else ficha(CD[0],'','cartao_parede')),("What's our",ficha(CD[1],'','cartao_parede')),('And real',ficha(CD[2],'','cartao_parede')))
 A(141,I('cartao_escreve','dir',tx('Just the <b>question</b>',1.6)),('Tape it',I('cartao_parede','in',tx('Tape it <b>by the phone</b>',.1))),('When you\'re',I('ruth_atende','esq')),("You'll read",I('cartao_parede','lento',z0=1.2)))
 RS=['A voice proves nothing','“It’s me?” Ask “Who’s me?”','Hang up. Every time.','Call 3 numbers you have','No word, no money','Nothing to a stranger at the door','Hang up first, check second'];rs=lambda n:dict(k='lista',tit='<b>One page</b> to remember',itens=RS,n=n,h=n-1,tam=128)
-A(142,G('gravador',(0,rs(0)),som='toques'))
+A(142,G('gravador',(0,{**rs(7),'h':-1}),som='toques'))
 for i in range(7): A(143+i,G('gravador',(0,rs(i+1)),som='toques'))
 A(150,fita('casa_ruth','The way it<br><b>should</b><br>have gone',1),('A Tuesday',I('casa_ruth','lento',tx('<i>TUESDAY</i><b>2:15 PM</b>',.1))),('The phone rings',F(liga(),'ruth_toca','frente')))
 A(151,V('golpista_chora','him','“Grandma? It’s me.”'),("Who's me",V('ruth_firme','ruth','“<b>Who’s me?</b>”')),("It's your",V('golpista_chora','him','“Please don’t tell Mom.”')),('And Ruth',I('ruth_firme','in')),('takes a',I('cartao_parede','dir')),("honey what's",V('ruth_firme','ruth','“Honey, what’s <b>our word</b>?”')))
@@ -210,7 +210,7 @@ A(155,I('cozinha','lento'),('Pick your',I('crianca_ouvido','lento',tx('Pick your
 L=P.lista()
 F0=[]
 for n in range(1,len(LN)+1):
-    ks=LUGAR[n] if n in LUGAR else [f'{n:03d}'];F0.append(dict(n=n,ini=T[ks[0]]['ini'],fim=T[ks[-1]]['fim']))
+    k=f'{n:03d}';F0.append(dict(n=n,ini=T[k]['ini'],fim=T[k]['fim']) if k in T else dict(n=n,ini=F0[-1]['fim']+.05,fim=F0[-1]['fim']+.2))
 json.dump(dict(frases=F0,duracao=L[-1]['fim']),open('pecas.json','w'))
 pj=set(json.load(open('p.json')));us={x for e in L for x in (e.get('src'),e.get('bg')) if x}
 print('sem imagem descrita:',sorted(us-pj));print('não usadas:',sorted(pj-us))
