@@ -16,7 +16,7 @@
 16: f L "“*God bless you,*~Doctor.”" / There's@ i potes "Only *11 jars* left" >eleven
 17: l "x|0>*MADE*" / And@ i computador "A picture~*of a man*" >picture / And#1@ i boca "The computer~*moves his mouth*" >mouth / It@ i ovo "As long as~*boiling an egg*" >egg
 18: i computador "The same machine~*wrote those*" >machine / In@ i muletas "He *threw away*~his crutches" >crutches / He@ i vagao "He traveled~*with the wagon*" >wagon / So@ i muletas "A hundred happy people?~*Just the crutches.*" >hundred
-19: i medico_triste "Sometimes~*he's real*" >real / Their@ i farmaceutico2 "“But I *saw you*,~Doctor.”" >saw / It@ i diploma "30 years of~*a good name*" >thirty
+19: i medico_triste "Sometimes~*he's real*" >real / Their@ i telefone_mesa "“But I *saw you*,~Doctor.”" >saw / It@ i diploma "30 years of~*a good name*" >thirty
 20: i remedios "*Never stop a medicine*~because of a video" >never / You@ i farmaceutico "*Call the person*~who gave it to you" >call
 21: i dedao "Don't press~*the button*" >button / Call@ i farmaceutico2 "Call your~*own pharmacist*" >pharmacist / They've#1@ i farmaceutico2
 22: i hospital "*Look it up yourself*" >yourself / Ask@ i hospital "“Did he~*make a video*?”" >video
@@ -39,7 +39,7 @@
 40: i irma "*TRICK 3*~The bear" >third / It's@ i camera_varanda / And@ i urso "A bear.~*A trampoline.*" >trampoline / And#2@ i urso2 "3 rabbits,~*waiting their turn*" >rabbits
 41: i urso2 / It@ f L "*4 million* views" / So@ i plateia_maos "*Hands up*" >Hands
 42: l "x|0>*MADE*" / I@ i irma "I *wanted it*, too" >wanted / Why's@ i urso "Night. Fuzzy.~*It hides mistakes.*" >hides / We@ i camera_varanda "Bad, in just~*the right way*" >right
-43: i urso2 "A few *seconds*" >seconds / A#1@ i coelhos "One rabbit~*becomes two*" >rabbits / So@ i fios "That's where~*the wires came loose*" >wires
+43: i urso2 "A few *seconds*" >seconds / A#2@ i coelhos "One rabbit~*becomes two*" >rabbits / So@ i fios "That's where~*the wires came loose*" >wires
 44: i b_palco "*Too perfect*?" >perfect / Somebody@ i fumaca "Something to hide?~*Lights down.*" >lights / A@ i campo_dia "Not at *noon*,~in a field" >noon / He@ i dama_flutua
 45: i irma "*Laugh.*~Nobody's hurt." >laugh / It@ i urso "It gets you~*used to it*" >used / And#3@ i urso_jaleco "Then one wears~*a white coat*" >eleventh
 46: i coelho "Use the bears~*for practice*" >practice / When@ i natacao "Ask,~*just for fun*" >fun / You@ i barco_vira "Not on the day~*the boat goes over*" >boat
@@ -60,7 +60,7 @@
 61: i cartao_abajur "*Write them*~on a card" >write / My@ i jantar "“A card on~*every single thing*?”" >card#1
 62: i cortina "*TRICK 5*~The face on the call" >fifth / My@ i carol "*Carol's* phone rang" >Carol's / Her@ f L "“Grandma,~*it's me*…”" / Please@ i neto_tela "“*Don't tell Mom.*”" >Mom
 63: i foto_avo "His grandfather's~*ears*" >ears#1 / And@ i bolsa "She was already~*finding her purse*" >purse / Your@ i escada "Feet first.~*Head later.*" >feet
-64: l "x|0>*MADE*" / His@ i fotos_neto "His face:~*his own page*" >page / And#1@ i beisebol "His voice:~*a ballgame*" >ballgame / It's@ i fumaca "It's *the curtain*" >curtain / If@ i neto_tela "You fill in the rest,~*out of love*" >love
+64: l "x|0>*MADE*" / His@ i fotos_neto "His face:~*his own page*" >page / And@ i beisebol "His voice:~*a ballgame*" >ballgame / It's@ i fumaca "It's *the curtain*" >curtain / If@ i neto_tela "You fill in the rest,~*out of love*" >love
 65: i fotos_neto "*A few photos*~are enough" >photographs / Most@ i aniversario "A birthday video:~*a spare part*" >spare
 66: i carol "She *didn't look*~at his teeth" >teeth / She#1@ i galo "“What did you break~*in my kitchen*?”" >break / And#1@ i neto_tela "He went *quiet*" >quiet / Because@ i galo_inteiro "*The rooster*" >rooster
 67: i escada "She *hung up*" >hung / And#1@ i neto_cama "She called~*the real one*" >real
@@ -74,11 +74,11 @@
 75: i bracos "Believe *nothing*?" >nothing / But@ i tempestade "“*Probably~one of those videos*”" >probably / A@ i carro_malas "Doubting everything:~*just as easy to steer*" >steer
 76: l "The *whale*, checked|woman>Who? *A woman with a name*|Nothing>Wants? *Nothing*|No>Hurry? *No*|paper>Who else? *The paper, the coast guard*" / You@ i aplauso "You can~*clap*" >clap
 77: l "The *answers*|doctor>The doctor: *MADE*|movie>The movie star: *MADE*|bear>The bear: *MADE*|news>The news: *MADE*|grandson>The grandson: *MADE*|whale's>The whale: *REAL*" / If#1@ i baleia3 "Missed the whale?~*Good company.*" >company
-78: i bis "*The encore*" >encore / And@ i moldura "Tricks that~*just sit there*" >sit / And#1@ i fios "They walk in~*behind the videos*" >behind
+78: i bis "*The encore*" >encore / And@ i moldura "Tricks that~*just sit there*" >sit / And#2@ i fios "They walk in~*behind the videos*" >behind
 79: i filhote / Share@ f L "“*Share this*…”" / But@ i computador "He was~*never there*" >never / And#3@ i mao_pede "*“Donate”*" >donate
 80: i filhote "Money, *now*" >now / If@ i abrigo "Give it~*down the road*" >shelter
 81: i rosa_azul "As blue~*as the sky*" >blue / Or@ i morango "The size of~*your fist*" >fist / They'll@ i grama "They'll be~*grass*" >grass
-82: i casal_loja / After@ f L "“After *40 years*…”" / And#1@ i galpao "*There's no shop*" >shop#1 / There's#1@ i sueter "A very~*thin sweater*" >thin
+82: i casal_loja / After@ f L "“After *40 years*…”" / And#2@ i galpao "*There's no shop*" >shop#1 / There's#2@ i sueter "A very~*thin sweater*" >thin
 83: i casal_loja "*Who's* showing me this?" >who's / A@ i jornal "40 years leaves~*newspaper stories*" >newspaper / And@ i galpao "Every review~*this month*?" >reviews
 84: i casa_praia / They're@ i limoes "Always~*so clean*" >clean / And#2@ i casa_praia "“*Another family*~is asking”" >another / That's@ i relogio "It's in~*a hurry*" >hurry
 85: i mapa_casa "Look it up~*on the map*" >map / I@ i borracharia "It was~*a tire store*" >tire
@@ -90,9 +90,9 @@
 91: i torre_eiffel "Practice on~*the Eiffel Tower*" >Eiffel
 92: i neta "A perfect job for~*a grandchild*" >grandchild / She@ i calha "A commercial~*for gutters*" >gutters
 93: f L "Same man,~*same coat*" / And#1@ i lava_mao "*Washing~your hands*" >washing / You've@ i caixa_magica "You found~*the box*" >box
-94: f L / Google@ i carimbo_luz "An *invisible stamp*" >invisible / You#1@ f alvo
+94: f L / Google#1@ i carimbo_luz "An *invisible stamp*" >invisible / You#2@ f alvo
 95: f L "Tap *+*,~add the video" / If@ i poe_celular "Too much?~*Skip it.*" >skip / It's@ i b_poltronas "A helper.~*Not the lesson.*" >lesson
-96: f L "A mark?~*It's made.*" / If#1@ f L "No mark?~*It proves nothing.*" / There@ i chapeus "Plenty of~*other magicians*" >magicians
+96: i carimbo_luz "A mark?~*It's made.*" >made / If#1@ f L "No mark?~*It proves nothing.*" / There@ i chapeus "Plenty of~*other magicians*" >magicians
 97: i caneta_nota "Under *90 seconds*" >minute / But@ i quatro "*Four questions*~first" >four
 98: i pote_rosa "A jar of~*something pink*" >pink / First@ i liga_cartao "Call the number~*on your card*" >back / Say@ i liga_cartao "“I'd like to~*dispute it*”" >dispute
 99: i cartao "A *new card*,~a new number" >new / Because@ i leiteiro "Back every month,~*like the milkman*" >milkman / But@ i porta_fecha "It *shuts the door*" >shuts
@@ -106,13 +106,13 @@
 107: i berco "A saw can~*build a crib*" >crib / Ask@ i mao_pede "What does~*he want*?" >wants
 108: i familia_cel "It isn't~*the crooks*" >crooks / It's@ i primo "It's your~*cousin Pete*" >Pete / So@ i poe_celular "Do I *know this*?~Or just *saw it*?" >know
 109: i primo "“Ha! *Is it real?*”" >real / It@ i familia_cel "Nobody's~*the fool*" >fool
-110: i ri_mensagem "“It *got me*”" >got / And#1@ i irma "“*It got me, too*”" >too
+110: i ri_mensagem "“It *got me*”" >got / Two@ i irma "“*It got me, too*”" >too
 111: i cunhados "A *shark*,~on a highway" >shark / I#2@ i tubarao "I was right.~*We didn't talk*~until Easter." >Easter / So@ i tubarao "“Where'd it~*come from*?”" >come
 112: i quatro "*Quick round*" >quick / I'll@ i quatro "Which question~*first*?" >first / A@ i juiz "*One hour*~to claim your refund" >hour
 113: i juiz "*Is it in a hurry?*" >hurry / A@ i vovo_loja "*90% off*" >ninety
-114: f L "*Who's showing~me this?*" / There@ i vovo_loja "Maybe *no shop*" >shop#1 / A#1@ i lei "Your *pension*…" >pension
+114: i lupa "*Who's showing~me this?*" / There@ i vovo_loja "Maybe *no shop*" >shop#1 / A#2@ i lei "Your *pension*…" >pension
 115: i tv_antiga "*Who else~is saying it?*" >who / If@ i coelhos "You're *getting good*" >good
-116: i gatinho "One *free pass*~a week" >free / I#1@ i gatinho "Just *listen*" >listen
+116: i gatinho "One *free pass*~a week" >free / I#2@ i gatinho "Just *listen*" >listen
 117: i jantar "*Practice*~at supper" >supper / My@ i banco_caes "A bank~*for dogs*" >dogs
 118: l "x|0>The *magic show*,~on one page" / Take@ i botao_cel "*Take a picture*~of it"
 119: i olhos_fechados "Your eyes *can’t*~always tell"
@@ -122,7 +122,7 @@
 123: l "The *four* questions|0>Who’s showing me this?|0>What do they want me to do?|0>Is it in a hurry?|Who>Who else is saying it?"
 124: i farmaceutico "A doctor? Ask~your *own pharmacist*"
 125: i telefone_mesa "A face on a call?~*Hang up. Call back.*"
-126: i etiqueta "*No label?*~It proves nothing." / paper@ b 3 "*45 methods*,~with boxes to tick"
+126: i etiqueta "*No label?*~It proves nothing." / paper@ b 0 "*45 methods*,~with boxes to tick"
 127: i neto_tela "The *cat* did it" >cat / But@ i galo_inteiro "A word that~*crows*" >crows
 128: i plateia_maos "How many~*out of six*?" >six / And#1@ i baleia3 "Did you miss~*the whale*?" >whale / And#2@ i b_poltronas "Come and~*sit with me*" >sit
 129: Ask@ i quatro "Ask your~*four questions*" >four / And@ i baleia2 "When it's a whale,~*enjoy it*" >enjoy

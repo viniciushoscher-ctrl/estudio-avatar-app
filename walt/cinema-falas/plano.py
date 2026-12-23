@@ -116,6 +116,9 @@ for s in OUT:
         if b["tipo"] == "papel": b.update(txt=[dict(q, at=-1) for q in b["txt"]])
         if b["tipo"] == "filme": b.update(txt=[], de=b["de"] + t - x["ini"])
         fila.insert(0, b)
+for s in R:                                          # letreiro no fim da cena: entra antes, para ficar pelo menos 1,7 s (público 65+)
+    if s["tipo"] in ("img", "filme"):
+        for q in s.get("txt") or []: q["at"] = max(.2, min(q["at"], s["fim"] - s["ini"] - 1.7))
 ant = None; CAMS = ["L", "alvo", "R", "alvoR"]
 for i, s in enumerate(R):
     s["id"] = i; s["ini"], s["fim"] = q25(s["ini"]), q25(s["fim"])
