@@ -41,7 +41,7 @@ This video is general information, not legal advice. Talk to your lawyer about y
 • Apple, request access as a Legacy Contact (access key, death certificate, 3 years, what's included): https://support.apple.com/en-us/102678
 • Apple, Account Recovery Contact: https://support.apple.com/en-us/102641
 • Apple, back up with iCloud: https://support.apple.com/en-us/108366
-• Apple, Medical ID: https://support.apple.com/en-us/105036
+• Apple, Medical ID: https://support.apple.com/en-us/105072
 • Apple, remove Activation Lock after a Legacy Contact request: https://support.apple.com/en-us/102431
 • Google, Inactive Account Manager: https://support.google.com/accounts/answer/3036546
 • Google, inactive account policy: https://support.google.com/accounts/answer/12418290
