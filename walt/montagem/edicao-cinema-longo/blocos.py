@@ -8,7 +8,7 @@ def faz(p):
     if os.path.exists(f): return
     if p.get('clipe'):
         n=round((L[p['b']]['fim']-L[p['a']]['ini'])*25)
-        r=subprocess.run(['ffmpeg','-v','error','-y','-i',p['clipe'],'-an','-vf','fps=25,scale=3840:2160:flags=lanczos','-frames:v',str(n),'-c:v','libx264','-preset','veryfast','-crf','22','-maxrate','10M','-bufsize','24M','-pix_fmt','yuv420p','-threads','3',f+'.tmp.mp4'],capture_output=True,text=True)
+        r=subprocess.run(['ffmpeg','-v','error','-y','-i',p['clipe'],'-an','-vf','fps=25,scale=3840:2160:flags=lanczos','-frames:v',str(n),'-c:v','libx264','-preset','veryfast','-crf','22','-maxrate','10M','-bufsize','24M','-pix_fmt','yuv420p','-bsf:v','h264_metadata=colour_primaries=2:transfer_characteristics=2:matrix_coefficients=2','-threads','3',f+'.tmp.mp4'],capture_output=True,text=True)
     else: r=subprocess.run([sys.executable,'/home/user/cine/cinema2.py','2160',f+'.tmp.mp4',str(p['a']),str(p['b'])],capture_output=True,text=True,env=dict(os.environ,PRE='veryfast',CRF='24',MAXR='10M'))
     if r.returncode: raise SystemExit(r.stderr[-800:])
     os.replace(f+'.tmp.mp4',f);print('ok',p['f'],flush=True)
