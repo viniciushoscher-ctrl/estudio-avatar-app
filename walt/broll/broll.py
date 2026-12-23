@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# NÃO USAR (22/12/2026): os termos da Mixkit (item 9.10) proíbem baixar em massa por script. Mantido só como registro.
 """Cenas em vídeo (b-roll) do modelo "Walt ensina".
 
 Lê as linhas [b: descrição | tag1, tag2] de walt/videoNN/roteiro.txt, procura clipes
@@ -33,10 +34,10 @@ def get(url):
         r = subprocess.run(["curl", "-s", "-m", "25", "-A", UA, url], capture_output=True, text=True)
         if "Just a moment" in r.stdout[:600]:
             esperas += 1
-            if esperas > 3:
+            if esperas > int(os.environ.get("ESPERAS", "3")):
                 sys.exit("A Mixkit pediu verificação de navegador (pedidos demais deste endereço). "
                          "Rode de novo mais tarde, ou em outra máquina (o pod da RunPod ou o PC).")
-            print(f"Mixkit pediu verificação; esperando 20 min ({esperas}/3)", flush=True); time.sleep(1200); continue
+            print(f"Mixkit pediu verificação; esperando {os.environ.get('ESPERA', '1200')} s ({esperas})", flush=True); time.sleep(int(os.environ.get("ESPERA", "1200"))); continue
         if r.returncode == 0 and r.stdout:
             c.write_text(r.stdout); return r.stdout
         time.sleep(5 * (i + 1))
