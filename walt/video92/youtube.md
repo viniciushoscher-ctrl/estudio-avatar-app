@@ -40,7 +40,12 @@ Menus shown are for iOS 27. On an older iPhone some names or buttons may be diff
 • Apple, Rotate your iPhone screen: https://support.apple.com/guide/iphone/rotate-your-iphone-screen-iph3badf94ec/ios
 • Apple, Stream or mirror to a TV: https://support.apple.com/guide/iphone/wirelessly-stream-videos-photos-apple-tv-4k-iphd29858fd3/ios
 • Apple, Improve audio on calls (Voice Isolation): https://support.apple.com/guide/iphone/improve-audio-and-record-video-calls-iph8dc8a5c3c/ios
+• Apple, Share your internet connection (Personal Hotspot): https://support.apple.com/guide/iphone/share-your-internet-connection-iph45447ca6/ios
+• Apple, Allow or silence notifications for a Focus: https://support.apple.com/guide/iphone/allow-or-silence-notifications-for-a-focus-iph21d43af5b/ios
+• Apple, Camera controls on a FaceTime call: https://support.apple.com/guide/iphone/camera-controls-a-facetime-call-iphone-iphfb3d2a12b/ios
+• Apple, Force restart iPhone: https://support.apple.com/guide/iphone/force-restart-iphone-iph8903c3ee6/ios
 • Apple, Save battery life with Power Modes: https://support.apple.com/guide/iphone/save-battery-life-with-power-modes-on-iphone-iphcab9aecd1/ios
+• Apple, Understand iPhone battery usage and health: https://support.apple.com/guide/iphone/understand-iphone-battery-usage-health-iphd453d043a/ios
 • Apple, Magnifier: https://support.apple.com/guide/iphone/magnify-information-iphe867dc99c/ios
 • Apple, Scan a QR code: https://support.apple.com/guide/iphone/scan-a-qr-code-iphe8bda8762/ios
 • Apple, Identify what song is playing: https://support.apple.com/en-us/118570
