@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, sobrancelha erguida, dedo na boca pedindo silêncio; à esquerda, iPhone grande na tela Recents com uma chamada perdida "1 ring" circulada em vermelho com seta. Texto: "DON'T CALL BACK!".
 
-**Duração estimada:** 36:34 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração final:** 30:56
 
 ## Descrição
 
@@ -19,16 +19,27 @@ We say clearly what is confirmed by the FCC and the FTC, and what is only the mo
 ## Chapters
 
 0:00 The ring that wants you to call back
-0:57 #1: One ring, then nothing
-4:11 #2: You say hello, and nobody's there
-5:59 #3: A number that looks just like yours
-7:12 #4: Your own number is calling you
-8:46 #5: Press one to stop these calls
-10:29 #6: The sheriff on your screen
-12:03 #7: Two calls in a row
-13:23 #8: Half a voicemail
-15:51 #9: Can you hear me?
-17:26 Your turn: What did they want?
+0:48 #1: One ring, then nothing
+3:34 #2: You say hello, and nobody's there
+5:10 #3: A number that looks just like yours
+6:11 #4: Your own number is calling you
+7:36 #5: Press one to stop these calls
+9:07 #6: The sheriff on your screen
+10:24 #7: Two calls in a row
+11:32 #8: Half a voicemail
+13:36 #9: Can you hear me?
+15:02 Your turn: What did they want?
+16:43 The tenth call, not on this list
+17:44 The pad of paper by the phone
+18:32 Where the real number lives
+19:26 Strange calls you should answer
+20:48 The iPhone setting that quiets most of them
+23:12 Where they got your number
+24:05 Three free helpers
+25:13 What callers hear when you don't answer
+26:38 If you already gave something away
+27:32 How your family gets through
+29:05 All nine calls on one page
 
 ## 📚 Sources
 
