@@ -7,3 +7,7 @@ for k in('itens','cru','passo','bg'): s.pop(k)
 s.update(tipo='img',src='j06',mov='in')
 json.dump(S,open(p,'w'),ensure_ascii=False)
 print([(s['id'],s['passo'][:2],round(s['fim']-s['ini'],1)) for s in S if s['tipo']=='trilha'])
+# telas de Ajustes no meio do quadro: celular mais perto, letra maior
+S=json.load(open(p))
+for i in (411,412,413,417,418,422,428,432): assert S[i]['tipo']=='fone'; S[i]['cam']='Q'
+json.dump(S,open(p,'w'),ensure_ascii=False)
