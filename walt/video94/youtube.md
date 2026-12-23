@@ -1,0 +1,53 @@
+# Vídeo 94 · formato "a viagem de uma carta": um único e-mail, da prima Ruth, seguido parada por parada até a última porta; em cada parada, um ajuste
+
+**Título:** Gmail Users Over 65: Turn This OFF Immediately!
+
+**Título B (teste):** I Followed One Letter Through Gmail. It Didn't Stop at My Inbox (Over 65)
+
+**Thumb:** (padrão thumbs-walt-22-12) fundo creme; à esquerda, iPhone com a tela Google Workspace smart features e a segunda chave, "Smart features in other Google products", circulada em vermelho com seta; Walt à direita, segurando um envelope de papel aberto, desconfiado. Texto vermelho: "WHO READS IT?". A chave circulada só é explicada na última parada.
+
+**Duração estimada:** 30:12 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+
+## Descrição
+
+My cousin Ruth sends me one email, and in this video we follow it, stop by stop, the way you'd follow a letter through the post office: the porch where anybody can read it, the picture that tells the sender you opened it, the helper that reads it to be useful, the carbon copies, and one last door that has nothing to do with your inbox.
+
+I also tell you what Google says it does not do with your mail, because that matters, too.
+
+Steps are for the Gmail app on iPhone. Google moves its menus now and then, and some features aren't on every account.
+
+📘 My printable workbook, The Phone Security Guide, has 45 methods for your phone (iPhone and Android), in big letters, with boxes to tick: https://phonesecurityguide.gumroad.com/l/phone-security-guide
+
+## Chapters
+
+0:00 One letter, and everywhere it goes
+0:56 Stop 1: The gate
+6:13 Stop 2: The porch
+8:10 Stop 3: The kitchen table
+11:43 Stop 4: The helper
+17:10 Stop 5: The answer
+20:04 Stop 6: The carbon copies
+26:10 Stop 7: The second door
+29:09 Recap: One letter, six stops
+
+## 📚 Sources
+
+• Gmail Help, Smart features and Google Workspace smart features: https://support.google.com/mail/answer/15604322
+• Gmail Help, How Gmail ads work: https://support.google.com/mail/answer/6603
+• Google, Privacy in Gmail with Gemini: https://blog.google/products/workspace/privacy-in-gmail-with-gemini/
+• Gmail Help, Images in Gmail: https://support.google.com/mail/answer/145919
+• Gmail Help, Change Gmail notifications: https://support.google.com/mail/answer/1075549
+• Gmail Help, Manage your subscriptions: https://support.google.com/mail/answer/15621070
+• Gmail Help, Avoid and report phishing emails: https://support.google.com/mail/answer/8253
+• Gmail Help, Track your packages: https://support.google.com/mail/answer/13073650
+• Gmail Help, Send with confidential mode: https://support.google.com/mail/answer/7674059
+• Gmail Help, Nudges: https://support.google.com/mail/answer/6585
+• Gmail Help, Inbox categories: https://support.google.com/mail/answer/3094499
+• Gmail Help, Undo Send: https://support.google.com/mail/answer/2819488
+• Gmail Help, Automatically forward messages: https://support.google.com/mail/answer/10957
+• Google Account Help, Contacts saved from people you interact with: https://support.google.com/accounts/answer/7345608
+• Google Account Help, Web & App Activity: https://support.google.com/accounts/answer/54068
+• Google Account Help, Inactive accounts: https://support.google.com/accounts/answer/12418290
+• Gemini Help, Personal Intelligence and Connected Apps: https://support.google.com/gemini/answer/16836988
+
+Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.

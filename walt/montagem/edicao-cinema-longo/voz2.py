@@ -5,11 +5,14 @@ from faster_whisper import WhisperModel
 NN,WD=sys.argv[1:3];CL=[c for c in sys.argv[3].split(',') if c] if len(sys.argv)>3 else []
 PJ=Path('/mnt/project-files/canal-walt');os.makedirs(WD+'/voz',exist_ok=True)
 L=[l for l in open(f'/home/user/prod/walt/video{NN}/roteiro.txt',encoding='utf-8').read().splitlines() if l.strip()]
-CF=PJ/f'producao/video{NN}/confere.json';CF=json.loads(CF.read_text()) if CF.exists() else {}
+LI=Path(WD)/'linhas' if (Path(WD)/'linhas').exists() else PJ/f'producao/video{NN}/linhas'
+CF=LI.parent/'confere.json';CF=json.loads(CF.read_text()) if CF.exists() else {}
 FT=dict((a+'/'+b,c) for a,b,c in (x.split('\t')[:3] for x in open(PJ/'walt-clipes-videos-4-a-8/falas-texto.tsv',encoding='utf-8').read().splitlines() if x.count('\t')>=2))
+PULA=[int(x) for x in os.environ.get('PULA','').split()] # linhas trocadas por clipe pronto
 J=[]
 for n,l in enumerate(L,1):
-    t=re.sub(r'\[[^\]]*\]','',l).strip();p=PJ/f'producao/video{NN}/linhas/fala-{n:03d}.wav'
+    t=re.sub(r'\[[^\]]*\]','',l).strip();p=LI/f'fala-{n:03d}.wav'
+    if n in PULA: continue
     if '[walt: lugar' in l or not p.exists(): 
         if not p.exists() and '[walt: lugar' not in l: print('FALTA',n)
         continue
