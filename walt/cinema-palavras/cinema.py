@@ -67,10 +67,13 @@ def jpg(n, red):
     return cache(_j, (n, red), 4, faz)
 def segue(y, n):
     """altura do ponto em foco, suave: espera o destaque, vai até ele e fica."""
-    pr = next((v for v in y[:30] if v is not None), None); a = pr if pr is not None else .36; alvo, o, vel = a, [], 0.0
+    pr = next((v for v in y[:30] if v is not None), None); a = pr if pr is not None else .36; alvo, o, vel, sem = a, [], 0.0, 0
     for i in range(n):
         v = y[min(i, len(y) - 1)]
-        if v is not None: alvo = v
+        if v is not None: alvo, sem = v, 0
+        else:
+            sem += 1
+            if sem > 24: alvo = .36              # tela nova, sem destaque: volta para o alto da página
         vel += ((alvo - a) * 26 - vel * 10.2) / FPS; a += vel / FPS; o.append(a)
     return o
 def fone(f, s, i, p, t):
@@ -90,7 +93,7 @@ def fone(f, s, i, p, t):
 def fundo(nome, p, esc=.72, sig=8):
     def faz():
         im = cv2.imread(str(D / f"img/{nome}.png")); im = np.full((768, 1344, 3), 90, np.uint8) if im is None else im
-        s = cv2.resize(im, (W // 4, int(W // 4 * im.shape[0] / im.shape[1])), interpolation=cv2.INTER_AREA); return cv2.convertScaleAbs(cv2.GaussianBlur(s, (0, 0), sig * K + .1), alpha=esc)
+        s = cv2.resize(im, (W // 4, int(W // 4 * im.shape[0] / im.shape[1])), interpolation=cv2.INTER_AREA); g = min(2.8, max(1, 74 / max(1, s.mean()))); s = cv2.GaussianBlur(s, (0, 0), sig * K + .1); return cv2.convertScaleAbs(s, alpha=esc * g)   # foto noturna: clareia para não parecer tela vazia
     im = cache(_b, (nome, sig, esc), 3, faz); h, w = im.shape[:2]; z = 4.35 + .22 * p
     # fundo já desfocado: meia resolução e ampliação dão a mesma imagem na metade do tempo
     return cv2.resize(cv2.warpAffine(im, np.float32([[z / 2, 0, (W / 2 - w / 2 * z - 88 * K * (p - .5)) / 2], [0, z / 2, (H / 2 - h / 2 * z) / 2]]), (W // 2, H // 2), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT), (W, H))

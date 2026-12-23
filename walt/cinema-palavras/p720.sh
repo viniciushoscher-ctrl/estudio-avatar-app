@@ -1,0 +1,2 @@
+# cópia 720p de cenas já prontas em 4K, 4 por vez: bash p720.sh NN (as novas já saem junto com o render)
+cd /home/user/cine/v$1; mkdir -p seg720; ls seg2160/ | grep -v -E "parcial|trava" | while read f; do [ -f seg720/$f ] || echo $f; done | xargs -P4 -I{} sh -c 'ffmpeg -v error -y -threads 1 -i seg2160/{} -vf scale=1280:720:flags=area -c:v libx264 -preset veryfast -crf 24 -pix_fmt yuv420p -g 50 -threads 1 -video_track_timescale 12800 seg720/p_{} && mv seg720/p_{} seg720/{}'
