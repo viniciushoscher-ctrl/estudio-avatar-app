@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, olhos arregalados, apontando para um relógio de cozinha vermelho; à esquerda, iPhone na mão de alguém de luva, tela "Enter Passcode". Texto: "60 SECONDS!".
 
-**Duração estimada:** 36:26 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração real:** 31:58
 
 ## Descrição
 
@@ -19,17 +19,22 @@ Dorothy, her sister and the thief are a dramatization, written to show the steps
 ## Chapters
 
 0:00 Sixty seconds ago
-1:07 10:14: The coffee counter
-3:16 10:16: Borrow any phone
-6:08 10:17: What he does first
-8:50 10:19: The page that saves you
-11:59 10:35: Cut the line
-13:23 10:40: Did he see you type?
-16:04 11:05: The bank
-17:53 12:10: Lunch
-18:14 12:45: The report
-20:17 3:00: What it's worth to him
-21:43 9:02 the next day: He writes to you
+0:55 10:14, the coffee counter
+3:06 10:16, borrow any phone
+5:37 10:17, what he does first
+8:02 10:19, the page that saves you
+10:54 10:35, cut the line
+12:06 10:40, did he see you type?
+14:29 11:05, the bank
+16:24 12:45, the police report
+18:12 3:00, what it's worth to him
+19:31 The next day, he writes to you
+22:34 The insurance
+23:43 24 hours later, the final score
+26:08 Ten minutes tonight
+28:27 Four ways a phone gets stolen
+30:08 The kitchen drill
+30:55 The first day, in order
 
 ## 📚 Sources
 

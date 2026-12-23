@@ -39,89 +39,89 @@
 11 :you#1 img g11_aperta dir z1.2 "<b>Click</b>"@.1
 12 . duelo 1 1
 12 :Keep img d12_balcao esq
-13 . img g13b_porta in "Run <b>after him?</b>"@:run
-13 :It's img g13_casacos in "<b>No</b>"@.05
-13 :And img d13_multidao esq
-14 . img g02_anda lento z1.2 "<u class=f>HIS CLOCK</u><br><b>10:14</b>"@.4
-14 :He#1 img g13_casacos dir z1.15
-14 :For img g15_vaso lento "<b>2 minutes</b>:<br>nothing"@:two
-14 :Those img b14_presente in "A <b>gift</b>"@:gift
-15 . img g15_vaso in
-15 :If img g15_vaso dir z1.2
-15 :So img t15_vitrine in "Let him<br><b>feel safe</b>"@:safe#1
-16 . img g03_ajuda in "<u class=s>HER CLOCK</u><br><b>10:16</b>"@.3
-16 :my img g03_ajuda dir z1.15 "“May I<br><b>borrow yours?</b>”"@:borrow
-16 :Or img b16_computador lento
-16 :It fone "<b>Any</b> phone"@.2
-17 . img g17_pede in
-17 :People img g17_pede dir z1.15
-17 :My#1 img g36_tenta in "“<b>5 minutes</b>.<br>Watch me.”"@:five
-17+ . walt v07/fala-080
-18 . fone "<b>icloud.com<br>/find</b>"@:cloud
-18 :That's fone "<b>icloud.com<br>/find</b>"@.02
-18 :you#1 img b18_carteira in
-19 . fone
-19 :Not#1 img g36_tenta dir z1.15 "<b>No app</b>"@.1
-19 :You fone "<b>icloud.com<br>/find</b>"@.5
-20 . img g36_tenta esq z1.1 "Save password?<br><b>No</b>"@:no
-20 :And fone "Then<br><b>sign out</b>"@:sign
-20 :You're img g20_capacho in "You're <b>a guest</b>"@:guest
-21 . img g21_pensa in
-21 :it fone
-21 :And img g01_rouba esq z1.25 "The code goes<br><b>to him?</b>"@.8
-21 :That's img g21_pensa dir z1.15
-22 . img g36_tenta in z1.2 "This page:<br><b>no code</b>"@:code
-22 :Your fone "Email +<br><b>password</b>"@:password
-22 :rest fone
-22 :They img g22_ladodoor in "A <b>side door</b>"@:side
-23 . img g23_coracao in "Do you know<br><b>the password?</b>"@:password
-23 :Most img g23_coracao dir z1.2
-23 :And#1 img g23_coracao in z1.35 "The race is lost<br><b>here</b>"@:lost
-24 . img g24_biblio in "<b>40 minutes</b><br>of guessing"@:forty
-24 :The#1 img g24_biblio dir z1.15
-24 :By img b24_pegadas lento "Trail: <b>cold</b>"@:cold
-25 . fone
-25 :Settings fone
-25 :Four fone "<b>4 or 5</b><br>odd words"@.1
-25 :Then#2 img b25_torrada dir
-26 . img g26_vao in "<u class=f>HIS CLOCK</u><br><b>10:17</b>"@:Ten
-26 :He#1 img g26_vao dir z1.2
-26 :He#4 img b26_mapa dir "Off <b>the map</b>"@:map
-27 . img g27_canto in
-27 :On fone
-27 :And#1 fone
-27 :One img g27_canto dir z1.2 "<b>2 seconds</b>"@:two
-27+ . walt v08/fala-103
-28 . fone
-28 :And fone "Take it<br><b>away from him</b>"@:away
+13 . walt v05/fala-036
+13 :Point qr v05/fala-029
+14 . img g13b_porta in "Run <b>after him?</b>"@:run
+14 :It's img g13_casacos in "<b>No</b>"@.05
+14 :And img d13_multidao esq
+15 . img g02_anda lento z1.2 "<u class=f>HIS CLOCK</u><br><b>10:14</b>"@.4
+15 :He#1 img g13_casacos dir z1.15
+15 :For img g15_vaso lento "<b>2 minutes</b>:<br>nothing"@:two
+15 :Those img b14_presente in "A <b>gift</b>"@:gift
+16 . img g15_vaso in
+16 :If img g15_vaso dir z1.2
+16 :So img t15_vitrine in "Let him<br><b>feel safe</b>"@:safe#1
+17 . img g03_ajuda in "<u class=s>HER CLOCK</u><br><b>10:16</b>"@.3
+17 :my img g03_ajuda dir z1.15 "“May I<br><b>borrow yours?</b>”"@:borrow
+17 :Or img b16_computador lento
+17 :It fone "<b>Any</b> phone"@.2
+18 . img g17_pede in
+18 :People img g17_pede dir z1.15
+18 :My#1 img g36_tenta in "“<b>5 minutes</b>.<br>Watch me.”"@:five
+18+ . walt v07/fala-080
+19 . fone "<b>icloud.com<br>/find</b>"@:cloud
+19 :That's fone "<b>icloud.com<br>/find</b>"@.02
+19 :you#1 img b18_carteira in
+20 . fone
+20 :Not#1 img g36_tenta dir z1.15 "<b>No app</b>"@.1
+20 :You fone "<b>icloud.com<br>/find</b>"@.5
+21 . img g36_tenta esq z1.1 "Save password?<br><b>No</b>"@:no
+21 :And fone "Then<br><b>sign out</b>"@:sign
+21 :You're img g20_capacho in "You're <b>a guest</b>"@:guest
+22 . img g21_pensa in
+22 :it fone
+22 :And img g01_rouba esq z1.25 "The code goes<br><b>to him?</b>"@.8
+22 :That's img g21_pensa dir z1.15
+23 . img g36_tenta in z1.2 "This page:<br><b>no code</b>"@:code
+23 :Your fone "Email +<br><b>password</b>"@:password
+23 :rest fone
+23 :They img g22_ladodoor in "A <b>side door</b>"@:side
+24 . img g23_coracao in "Do you know<br><b>the password?</b>"@:password
+24 :Most img g23_coracao dir z1.2
+24 :And#1 img g23_coracao in z1.35 "The race is lost<br><b>here</b>"@:lost
+25 . img g24_biblio in "<b>40 minutes</b><br>of guessing"@:forty
+25 :The#1 img g24_biblio dir z1.15
+25 :By img b24_pegadas lento "Trail: <b>cold</b>"@:cold
+26 . fone
+26 :Settings fone
+26 :Four fone "<b>4 or 5</b><br>odd words"@.1
+26 :Then#2 img b25_torrada dir
+27 . img g26_vao in "<u class=f>HIS CLOCK</u><br><b>10:17</b>"@:Ten
+27 :He#1 img g26_vao dir z1.2
+27 :He#4 img b26_mapa dir "Off <b>the map</b>"@:map
+28 . img g27_canto in
+28 :On fone
+28 :And#1 fone
+28 :One img g27_canto dir z1.2 "<b>2 seconds</b>"@:two
+28+ . walt v08/fala-103
 29 . fone
-29 :there fone "Control Center:<br><b>off</b>"@:off
-29 :Now img g27_canto esq z1.25 "<b>Nothing</b><br>happens"@:nothing
-29 :You#1 fone
-29+ . walt v05/fala-033
+29 :And fone "Take it<br><b>away from him</b>"@:away
 30 . fone
-30 :Wallet fone
-30 :Every fone
-30 :If fone "Don't need it?<br><b>Turn it off</b>"@:turn
-31 . img g31_neta in
-31 :So img g27_canto in z1.3
-31 :Now img g31b_irrita in "It's <b>shouting</b>"@:shouting
-31 :He#2 img g31c_desliga in
-32 . img g31b_irrita dir z1.15 "Off = can't<br><b>be found?</b>"@:found
-32 :It's fone
-32 :it#1 img g32_radar in z1.15 "It still<br><b>whispers</b>"@:whispering
-32 :They img g32_radar dir z1.3
-32 :The fone
-33 . img g33_onibus in
-33 :Hers img g33_onibus dir z1.2
-33 :It#2 fone
-33 :and#1 img d33_le in "Only <b>Dorothy</b><br>can read it"@:Dorothy
-34 . fone
-34 :You'll fone "All <b>three</b><br>green"@:three
-34 :The fone
-34 :Go fone "<b>I'll wait</b>"@:wait
-35 . walt v05/fala-036
-35 :Point qr v05/fala-029
+30 :there fone "Control Center:<br><b>off</b>"@:off
+30 :Now img g27_canto esq z1.25 "<b>Nothing</b><br>happens"@:nothing
+30 :You#1 fone
+30+ . walt v05/fala-033
+31 . fone
+31 :Wallet fone
+31 :Every fone
+31 :If fone "Don't need it?<br><b>Turn it off</b>"@:turn
+32 . img g31_neta in
+32 :So img g27_canto in z1.3
+32 :Now img g31b_irrita in "It's <b>shouting</b>"@:shouting
+32 :He#2 img g31c_desliga in
+33 . img g31b_irrita dir z1.15 "Off = can't<br><b>be found?</b>"@:found
+33 :It's fone
+33 :it#1 img g32_radar in z1.15 "It still<br><b>whispers</b>"@:whispering
+33 :They img g32_radar dir z1.3
+33 :The fone
+34 . img g33_onibus in
+34 :Hers img g33_onibus dir z1.2
+34 :It#2 fone
+34 :and#1 img d33_le in "Only <b>Dorothy</b><br>can read it"@:Dorothy
+35 . fone
+35 :You'll fone "All <b>three</b><br>green"@:three
+35 :The fone
+35 :Go fone "<b>I'll wait</b>"@:wait
 36 . img g36_tenta dir z1.25 "<u class=s>HER CLOCK</u><br><b>10:19</b>"@.2
 36 :And fone
 36 :Her#2 fone

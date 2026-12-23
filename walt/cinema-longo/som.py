@@ -111,6 +111,7 @@ for i, c in enumerate(CEN):   # a cena entra um pouco antes da palavra; quadros 
 HORA = {}
 for c in CEN: HORA.setdefault(c["linha"], []).extend(c.get("pal", []))
 for c in CEN:   # letreiro preso a uma palavra ("@:palavra#k") vira atraso em segundos
+    c["txt"] = [list(x) for x in c["txt"]]
     for x in c["txt"]:
         if isinstance(x[1], str): w = HORA[c["linha"]]; x[1] = round(max(.05, w[indice([p for p, _ in w], x[1])][1] - .06 - c["ini"]), 2)
 for i, c in enumerate(CEN): c["fim"] = CEN[i + 1]["ini"] if i + 1 < len(CEN) else round(fim * FPS) / FPS
