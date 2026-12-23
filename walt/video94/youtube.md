@@ -4,7 +4,7 @@
 
 **Título B (teste):** I Followed One Letter Through Gmail. It Didn't Stop at My Inbox (Over 65)
 
-**Thumb:** (padrão thumbs-walt-22-12) fundo creme; à esquerda, iPhone com a tela Google Workspace smart features e a segunda chave, "Smart features in other Google products", circulada em vermelho com seta; Walt à direita, segurando um envelope de papel aberto, desconfiado. Texto: "still ON!". A chave circulada só é explicada na última parada.
+**Thumb:** pronta em producao/video94/thumb-v94.jpg: fundo azul claro, iPhone com o Gmail (Smart features desligada, Other products LIGADA e circulada em vermelho), Walt com a carta da Ruth rasgada e o carimbo PRIVATE. Texto: "still ON!".
 
 **Duração:** 30:22
 
@@ -54,6 +54,9 @@ Steps are for the Gmail app on iPhone. Google moves its menus now and then, and 
 • Google Account Help, Contacts saved from people you interact with: https://support.google.com/accounts/answer/7345608
 • Google Account Help, Web & App Activity: https://support.google.com/accounts/answer/54068
 • Google Account Help, Inactive accounts: https://support.google.com/accounts/answer/12418290
+• Google Account Help, 2-Step Verification: https://support.google.com/accounts/answer/185839
+• Google Account Help, Make your account more secure: https://support.google.com/accounts/answer/46526
+• Gmail Help, Archive messages and swipe actions: https://support.google.com/mail/answer/6576
 • Apple, Show or hide notification previews on iPhone: https://support.apple.com/guide/iphone/iph7c3d96bab/ios
 • Apple, Change the text size on iPhone: https://support.apple.com/guide/iphone/iphd6804774e/ios
 • Gemini Help, Personal Intelligence and Connected Apps: https://support.google.com/gemini/answer/16836988
