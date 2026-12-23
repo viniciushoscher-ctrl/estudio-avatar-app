@@ -147,7 +147,7 @@
 83 . fone
 83 :Then img laranja dir z1.25 "<b>Circle</b> him"
 84 . fone "He <b>disappeared</b>"
-84 :Just img lago in z1.15 "Just <b>her</b>"
+84 :Just img limpa in z1.15 "Just <b>her</b>"
 84 :printed img geladeira_foto in
 85 . fone
 85 :Verdict? carimbo KEEP "Keep, keep, <b>keep</b>"
@@ -552,3 +552,6 @@ Dewdrop_Fantasy -16
 Lobby_Time -18
 George_Street_Shuffle -19
 Local_Forecast_-_Elevator -18
+[fotos]
+cleanup = laranja
+cleandone = limpa

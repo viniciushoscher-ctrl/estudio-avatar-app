@@ -13,7 +13,7 @@ const { chromium } = require('playwright'), fs = require('fs'), path = require('
     for (const s of document.querySelectorAll('.scr')) { const id = s.id.replace(/^s-/, '');
       for (const e of s.querySelectorAll('div')) if ((e.getAttribute('style') || '').includes('linear-gradient(170deg')) {
         const nome = e.textContent.trim(), n = f[id + ':' + (nome || 'eu')] || f[nome || 'eu']; if (n) { [...e.children].forEach(x => { if (!x.textContent.trim() || f[id + ':' + nome]) x.remove(); }); poe(e, n); } }
-      if (f[id]) { const e = s.querySelector('[style*="overflow:hidden"]'); [...e.children].forEach(x => { if (!x.querySelector('svg')) x.remove(); }); poe(e, f[id]); } } },
+      if (f[id]) { const e = s.querySelector('[style*="overflow:hidden"]'); [...e.children].forEach(x => { if (!x.querySelector('svg') && !x.dataset.l) x.remove(); }); poe(e, f[id]); } } },
     [ev.fotos || {}, 'file://' + path.resolve(D) + '/']);
   await pg.evaluate(() => window.imagens()); await pg.waitForTimeout(800);
   if (+pa === 0) await pg.screenshot({ path: F + 'molde.png', omitBackground: true });

@@ -664,7 +664,7 @@
    "abre": "show",
    "app": "Photos",
    "cstyle": "padding:0;height:2532px;position:relative;background:#000",
-   "html": "<div style=\"position:absolute;left:0;right:0;top:420px;height:1500px;overflow:hidden;background:linear-gradient(180deg,#9cc9ec 0 40%,#3f7fae 40% 75%,#c9b48a 75%)\"><div style=\"position:absolute;left:0;right:0;top:36%;height:8%;background:linear-gradient(180deg,#5a8a4a,#3f6b35)\"></div><div style=\"position:absolute;left:22%;top:46%;width:22%;height:52%\"><div style=\"margin:0 auto;width:52%;aspect-ratio:1;border-radius:50%;background:#e8c4a0;box-shadow:0 -22px 0 6px #b0b0b8\"></div><div style=\"margin:-10px auto 0;width:100%;height:70%;border-radius:120px 120px 20px 20px;background:#2f6db0\"></div></div><div style=\"position:absolute;left:64%;top:40%;width:12%;height:34%\"><div style=\"margin:0 auto;width:55%;aspect-ratio:1;border-radius:50%;background:#d9a77a\"></div><div style=\"width:100%;height:70%;border-radius:60px 60px 10px 10px;background:#ff7a1a\"></div></div><div data-l=\"Clean Up\" style=\"position:absolute;left:58%;top:34%;width:26%;height:48%;border:8px dashed rgba(255,255,255,.9);border-radius:50%\"></div></div><div style=\"position:absolute;left:50px;right:50px;top:190px;display:flex;justify-content:space-between;font:500 46px Inter\"><span class=\"glass\" style=\"padding:20px 40px\">Cancel</span><span class=\"glass\" style=\"padding:20px 40px\">Clean Up</span><span data-l=\"Reset\" class=\"glass\" style=\"padding:20px 40px;color:#FFD60A\">Reset</span></div><div style=\"position:absolute;left:0;right:0;top:2040px;text-align:center;font:500 42px Inter;color:#ddd\">Tap, brush, or circle what you want to remove.</div>",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:836px;height:668px;overflow:hidden;background:#23323a\"><div data-l=\"Clean Up\" style=\"position:absolute;left:52%;top:2%;width:44%;height:95%;border:8px dashed rgba(255,255,255,.95);border-radius:50%\"></div></div><div style=\"position:absolute;left:50px;right:50px;top:190px;display:flex;justify-content:space-between;font:500 46px Inter\"><span class=\"glass\" style=\"padding:20px 40px\">Cancel</span><span class=\"glass\" style=\"padding:20px 40px\">Clean Up</span><span data-l=\"Reset\" class=\"glass\" style=\"padding:20px 40px;color:#FFD60A\">Reset</span></div><div style=\"position:absolute;left:0;right:0;top:1640px;text-align:center;font:500 42px Inter;color:#ddd\">Tap, brush, or circle what you want to remove.</div>",
    "tapa": {
     "Clean Up": {
      "go": "cleandone"
@@ -676,14 +676,14 @@
    "abre": "show",
    "app": "Photos",
    "cstyle": "padding:0;height:2532px;position:relative;background:#000",
-   "html": "<div style=\"position:absolute;left:0;right:0;top:420px;height:1500px;overflow:hidden;background:linear-gradient(180deg,#9cc9ec 0 40%,#3f7fae 40% 75%,#c9b48a 75%)\"><div style=\"position:absolute;left:0;right:0;top:36%;height:8%;background:linear-gradient(180deg,#5a8a4a,#3f6b35)\"></div><div style=\"position:absolute;left:22%;top:46%;width:22%;height:52%\"><div style=\"margin:0 auto;width:52%;aspect-ratio:1;border-radius:50%;background:#e8c4a0;box-shadow:0 -22px 0 6px #b0b0b8\"></div><div style=\"margin:-10px auto 0;width:100%;height:70%;border-radius:120px 120px 20px 20px;background:#2f6db0\"></div></div><div data-l=\"Clean Up\" style=\"position:absolute;left:58%;top:34%;width:26%;height:48%\"></div></div><div style=\"position:absolute;left:50px;right:50px;top:190px;display:flex;justify-content:space-between;font:500 46px Inter\"><span class=\"glass\" style=\"padding:20px 40px\">Cancel</span><span class=\"glass\" style=\"padding:20px 40px\">Clean Up</span><span data-l=\"Reset\" class=\"glass\" style=\"padding:20px 40px;color:#FFD60A\">Reset</span></div><div style=\"position:absolute;left:0;right:0;top:2040px;text-align:center;font:500 42px Inter;color:#ddd\">Tap, brush, or circle what you want to remove.</div>"
+   "html": "<div style=\"position:absolute;left:0;right:0;top:836px;height:668px;overflow:hidden;background:#23323a\"><div data-l=\"Clean Up\" style=\"position:absolute;left:52%;top:2%;width:44%;height:95%;\"></div></div><div style=\"position:absolute;left:50px;right:50px;top:190px;display:flex;justify-content:space-between;font:500 46px Inter\"><span class=\"glass\" style=\"padding:20px 40px\">Cancel</span><span class=\"glass\" style=\"padding:20px 40px\">Clean Up</span><span data-l=\"Reset\" class=\"glass\" style=\"padding:20px 40px;color:#FFD60A\">Reset</span></div><div style=\"position:absolute;left:0;right:0;top:1640px;text-align:center;font:500 42px Inter;color:#ddd\">Tap, brush, or circle what you want to remove.</div>"
   },
   "lockai": {
    "tipo": "lock",
    "notifs": [
     {
      "ic": "messages",
-     "t": "Sunday Dinner · 31 messages",
+     "t": "Sunday Dinner · 30 messages",
      "m": "✦ Mary, Tom and Ruth are planning Sunday dinner at 5; Ruth is bringing apple pie.",
      "q": "now",
      "l": "Summary"

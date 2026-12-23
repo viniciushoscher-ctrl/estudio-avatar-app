@@ -255,6 +255,8 @@ class Linha:
                         self.ev(t, "tap", x=110, y=216, d=0.6); self.pop_ate(t + 0.25, self.pilha[-2]); t += 0.8
                     else: self.aviso(n, "back sem tela anterior")
                 elif verbo == "home": self.casa = "home"; self.mostra(t - 0.1, "home"); t += 0.3
+                elif verbo == "desce": self.rola(t + 0.3, arg, 2.2)          # rola a tela aberta até o rótulo
+                elif verbo == "topo": self.ev(t + 1.6, "tap", x=190, y=92, d=0.9); self.ev(t + 2.0, "scroll", y=0, d=0.6)   # toque no relógio: volta ao topo
                 elif verbo == "hl": self.a_hl(n, arg, t, fim + 0.15)
                 elif verbo in ("on", "off"): self.a_tog(n, arg, 1 if verbo == "on" else 0, t, fim + 0.15)
                 elif verbo == "check": self.a_check(n, arg, t, fim + 0.15)

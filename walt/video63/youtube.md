@@ -1,4 +1,4 @@
-# Vídeo 63 (longo, 38:58) — YouTube
+# Vídeo 63 (longo, 33:45) — YouTube
 
 Partes: 52, 42, 36, 32, 33. Montado por walt/longos/montar_longo.py (L04.json).
 
@@ -16,48 +16,48 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ⏱️ Chapters
 0:00 iOS 27 settings to turn off
-1:20 PART 1: iOS 27 settings to turn off
-2:53 #2 Visited Places in Maps
-5:09 #3 Notification summaries
-6:29 #4 Improve Siri & Apple Intelligence
-7:17 #5 Siri learning from your bank
-8:09 #6 Siri suggestion pop-ups
-9:09 Recap 6 new settings to turn off
-9:27 PART 2: One week with Apple Intelligence
-10:13 Before Monday Do you have it?
-10:45 Monday The letter checker
-11:17 Tuesday The eraser
-12:12 Wednesday The short version
-12:44 Thursday Typing to Siri
-13:13 Friday The camera that reads
-14:06 Saturday A silly one
-14:35 Sunday The verdict
-15:09 Recap One week with Apple Intelligence
-15:35 PART 3: 10 iPhone tricks in 10 minutes
-16:10 Tip 1 of 10 The secret elevator
-16:41 Tip 2 of 10 Lost an app?
-17:17 Tip 3 of 10 Fix a wrong number
-17:52 Tip 4 of 10 The hidden trackpad
-18:23 Tip 5 of 10 Two taps, one period
-18:55 Tip 6 of 10 A picture of your screen
-19:31 Tip 7 of 10 The screen that goes dark
-20:18 Tip 8 of 10 Thicker letters
-20:44 Tip 9 of 10 Battery at ten percent
-21:18 Tip 10 of 10 Light in the dark
-21:45 Recap 10 tricks in 10 minutes
-22:21 PART 4: Silence your iPhone at night, still get family calls
-23:03 Question 1 How do I make it quiet at night?
-25:00 Question 2 What if my family calls at night?
-26:46 Question 3 What if it's an emergency?
-27:32 Question 4 Can one person always get through?
-29:03 Question 5 How do I turn it off?
-30:30 PART 5: Typing made easy, in 5 levels
-31:11 Level 1 Feel every key
-32:30 Level 2 The quick period
-33:52 Level 3 Let your voice type
-35:18 Level 4 Beat the autocorrect
-36:44 Level 5 Four letters, whole address
-38:05 Recap Five levels
+1:05 PART 1: iOS 27 settings to turn off
+2:50 #2 Visited Places in Maps
+4:43 #3 Notification summaries
+5:59 #4 Improve Siri & Apple Intelligence
+6:43 #5 Siri learning from your bank
+7:29 #6 Siri suggestion pop-ups
+8:27 Recap 6 new settings to turn off
+8:47 PART 2: One week with Apple Intelligence
+9:24 Before Monday Do you have it?
+9:54 Monday The letter checker
+10:20 Tuesday The eraser
+11:05 Wednesday The short version
+11:35 Thursday Typing to Siri
+12:00 Friday The camera that reads
+12:43 Saturday A silly one
+13:09 Sunday The verdict
+13:38 Recap One week with Apple Intelligence
+14:05 PART 3: 10 iPhone tricks in 10 minutes
+14:36 Tip 1 of 10 The secret elevator
+15:03 Tip 2 of 10 Lost an app?
+15:34 Tip 3 of 10 Fix a wrong number
+16:06 Tip 4 of 10 The hidden trackpad
+16:33 Tip 5 of 10 Two taps, one period
+17:02 Tip 6 of 10 A picture of your screen
+17:30 Tip 7 of 10 The screen that goes dark
+18:11 Tip 8 of 10 Thicker letters
+18:30 Tip 9 of 10 Battery at ten percent
+19:05 Tip 10 of 10 Light in the dark
+19:27 Recap 10 tricks in 10 minutes
+19:54 PART 4: Silence your iPhone at night, still get family calls
+20:27 Question 1 How do I make it quiet at night?
+21:59 Question 2 What if my family calls at night?
+23:24 Question 3 What if it's an emergency?
+24:01 Question 4 Can one person always get through?
+25:16 Question 5 How do I turn it off?
+26:30 PART 5: Typing made easy, in 5 levels
+27:04 Level 1 Feel every key
+28:07 Level 2 The quick period
+29:15 Level 3 Let your voice type
+30:32 Level 4 Beat the autocorrect
+31:42 Level 5 Four letters, whole address
+32:48 Recap Five levels
 
 🎵 Music: "Bossa Antigua", "Dewdrop Fantasy", "Lobby Time", "George Street Shuffle" and "Local Forecast - Elevator" by Kevin MacLeod (incompetech.com)
 Licensed under Creative Commons: By Attribution 4.0
