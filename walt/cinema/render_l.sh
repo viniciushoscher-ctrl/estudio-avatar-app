@@ -1,0 +1,13 @@
+#!/bin/bash
+# render_l.sh NN [ALTURA] (na pasta amNN): 4 partes em paralelo, por quadros iguais; junta com o som em final-NN.mp4. Parte pronta é pulada.
+V=$1; H=${2:-2160}; PY=${PY:-/home/user/venv/bin/python}; mkdir -p partes
+$PY - <<'P' > partes/faixas.txt
+import json
+L=json.load(open('shots.json'));d=[s['fim']-s['ini'] for s in L];T=sum(d);N=8;a=0;ac=0;k=1
+for i,x in enumerate(d):
+    ac+=x
+    if ac>=T*k/N or i==len(d)-1: print(k-1,a,i);a=i+1;k+=1
+P
+xargs -P4 -L1 bash -c '[ -e partes/ok$1 ] || { PRE=${PRE:-veryfast} '$PY' cinema_l.py '$H' partes/p$1.mp4 $2 $3 >partes/log$1 2>&1 && touch partes/ok$1; }' _ < partes/faixas.txt
+for i in $(cut -d' ' -f1 partes/faixas.txt); do [ -e partes/ok$i ] || { echo "falhou parte $i"; exit 1; }; echo "file 'p$i.mp4'"; done > partes/lista.txt
+ffmpeg -v error -y -f concat -safe 0 -i partes/lista.txt -i mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -ar 48000 -movflags +faststart final-$V.mp4 && echo PRONTO
