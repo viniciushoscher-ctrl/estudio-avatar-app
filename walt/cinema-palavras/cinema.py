@@ -109,12 +109,13 @@ def quadro(s, i, cap=None):
     elif tp == "graf": f = fundo(s["bg"], p, .5, 6)
     elif tp == "qr":
         q = cache(_p, "qr", 6, lambda: cv2.resize(cv2.imread(str(PJ / "qr-card-4k.png")), (W, H), interpolation=cv2.INTER_AREA)); z = 1 + .03 * p; f = cv2.warpAffine(q, np.float32([[z, 0, W / 2 * (1 - z)], [0, z, H / 2 * (1 - z)]]), (W, H), flags=cv2.INTER_LINEAR)
+    elif tp == "inscr": return cap(i)
     else:
         f = cap(i); z = s["z"] * (1 + .035 * p); h, w = f.shape[:2]; ch, cw = h / z, w / z; f = cv2.warpAffine(f, np.float32([[z, 0, -(w - cw) / 2 * z], [0, z, -(h - ch) * .22 * z]]), (W, H), flags=cv2.INTER_LINEAR)
     if s.get("graf"):
         n = sum(t >= x for x in s["passos"]); u = max([x for x in s["passos"] if t >= x], default=-9); cheio = s["graf"]["k"] == "mosaico"; e = 1 if cheio or s.get("n0") else ez(t / .3)
         f = cola(f, png(str(D / f"gr/g{s['id']}_{n}.png")), e, (1 - e) * 60 * K, 1 + (0 if cheio else .012 * max(0, 1 - (t - u) / .2)))
-    f = fin(f, i, tp not in ("walt", "qr"))
+    f = fin(f, i, tp not in ("walt", "qr", "inscr"))
     for k, x in enumerate(s.get("txt", [])):
         q = (t - x["at"]) / .28; so = s["txt"][k + 1]["at"] if k + 1 < len(s["txt"]) and s["txt"][k + 1]["pos"] == x["pos"] else 1e9
         if q > 0 and t < so:
@@ -122,7 +123,7 @@ def quadro(s, i, cap=None):
             f = cola(f, png(str(D / f"gr/t{s['id']}_{k}.png")), ez(q), (1 - ez(q)) * 46 * K, 1 + .012 * p)
     return f
 def walt(s, i0=0):
-    ini = s["src"] + (s["ini"] - s["t0"]) + i0 / FPS; pr = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", f"{max(0, ini):.3f}", "-i", str(clipe(s["nome"])), "-vf", f"fps={FPS},scale={W}:{H}:flags=area", "-f", "rawvideo", "-pix_fmt", "bgr24", "-threads", "1", "-"], stdout=subprocess.PIPE); st = {}
+    ini, arq = (i0 / FPS, REC / f"inscr/{s['src']}.mp4") if s["tipo"] == "inscr" else (s["src"] + (s["ini"] - s["t0"]) + i0 / FPS, clipe(s["nome"])); pr = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", f"{max(0, ini):.3f}", "-i", str(arq), "-vf", f"fps={FPS},scale={W}:{H}:flags=area", "-f", "rawvideo", "-pix_fmt", "bgr24", "-threads", "1", "-"], stdout=subprocess.PIPE); st = {}
     def cap(i):
         x = pr.stdout.read(W * H * 3)
         if len(x) == W * H * 3: st["f"] = np.frombuffer(x, np.uint8).reshape(H, W, 3)
@@ -141,7 +142,7 @@ if __name__ == "__main__":
         so = [int(x) for x in sys.argv[3].split(",")] if len(sys.argv) > 3 and "/" not in sys.argv[3] else None; a, b = map(int, sys.argv[3].split("/")) if len(sys.argv) > 3 and "/" in sys.argv[3] else (0, 1); (D / "fotos").mkdir(exist_ok=True)
         for s in S[a::b]:
             if so and s["id"] not in so: continue
-            N = round((s["fim"] - s["ini"]) * FPS); i = min(N - 1, int(N * .8)); cap, pr = walt(s, i) if s["tipo"] == "walt" else (None, None); cv2.imwrite(str(D / f"fotos/{s['id']:03d}.jpg"), quadro(s, i, cap), [1, 86]); pr and pr.kill()
+            N = round((s["fim"] - s["ini"]) * FPS); i = min(N - 1, int(N * .8)); cap, pr = walt(s, i) if s["tipo"] in ("walt", "inscr") else (None, None); cv2.imwrite(str(D / f"fotos/{s['id']:03d}.jpg"), quadro(s, i, cap), [1, 86]); pr and pr.kill()
     else:
         a, b = map(int, sys.argv[4].split("/")) if len(sys.argv) > 4 else (0, 1); O = D / f"seg{H}"; O.mkdir(exist_ok=True); fila = [s for s in S if not (O / f"{assina(s)}.mp4").exists()]; tot = len(fila)
         for j, s in enumerate(fila):
@@ -151,6 +152,6 @@ if __name__ == "__main__":
             except FileExistsError: continue
             N = round((s["fim"] - s["ini"]) * FPS); tmp = o.with_suffix(".parcial.mp4"); P = D / "seg720" / o.name; P.parent.mkdir(exist_ok=True)   # cópia 720p sai junto
             e = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "yuv420p", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", os.environ.get("PRE", "veryfast"), "-crf", os.environ.get("CRF", "21"), "-pix_fmt", "yuv420p", "-g", "50", "-threads", "2", "-video_track_timescale", "12800", str(tmp), "-vf", "scale=1280:720:flags=area", "-c:v", "libx264", "-preset", "veryfast", "-crf", "24", "-pix_fmt", "yuv420p", "-g", "50", "-threads", "1", "-video_track_timescale", "12800", str(P)], stdin=subprocess.PIPE)
-            cap, pr = walt(s) if s["tipo"] == "walt" else (None, None)
+            cap, pr = walt(s) if s["tipo"] in ("walt", "inscr") else (None, None)
             for i in range(N): e.stdin.write(cv2.cvtColor(quadro(s, i, cap), cv2.COLOR_BGR2YUV_I420).data)
             e.stdin.close(); assert e.wait() == 0; pr and pr.kill(); tmp.rename(o); tr.unlink(); print(f"{j + 1}/{tot} cena {s['id']} {s['tipo']} {N}q", flush=True)

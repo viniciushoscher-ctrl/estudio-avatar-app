@@ -13,6 +13,7 @@ L = [l for l in (R / "roteiro.txt").read_text(encoding="utf-8").splitlines() if 
 M = json.loads((R / "montagem.json").read_text(encoding="utf-8"))
 ANTES = {int(k): v for k, v in M.get("antes", {}).items()}
 LUGAR = {int(k): v for k, v in M.get("no_lugar", {}).items()}
+INS = {int(k): v for k, v in M.get("inscricao", {}).items()}      # {linha: "sub-5"}: clipe do kit pedido-inscricao (copiado para REC/inscr) antes dessa linha
 QR = set(M.get("qr_em", []))
 FALAS = {f"{a[0]}/{a[1]}": a[2] for a in (r.split("\t") for r in (CLIPES / "falas-texto.tsv").read_text(encoding="utf-8").splitlines()) if len(a) == 3}
 limpa = lambda l: re.sub(r"\[[^\]]*\]", "", l).strip()

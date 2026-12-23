@@ -41,6 +41,7 @@ def frases(it):
 fim_lista = 0
 for i, it in enumerate(IT):
     n, l, t0 = it["n"], L[it["n"] - 1], it["ini"] - (.08 if i else 0); prox = IT[i + 1]["ini"] if i + 1 < len(IT) else J["dur"]
+    if it["tipo"] == "inscr": s = cena(it["ini"], tipo="inscr", src=it["k"]); s["n"] = n; continue
     if it["tipo"] == "walt":
         s = cena(t0, tipo="walt", nome=it["k"], src=it["src"], t0=it["ini"], z=[1.0, 1.16][sum(x["tipo"] == "walt" for x in S) % 2]); s["n"] = n
         if sum(x["tipo"] == "walt" for x in S) == G.get("nome_em", 2): s["txt"].append(dict(html=f"{G['nome'][0]}<small>{G['nome'][1]}</small>", at=.1, pos="be"))

@@ -13,6 +13,8 @@ def nav(t,l,s): ad(t-1.0,'scroll',l=l,d=.8); tap(t,l); ad(t+.3,'push',s=s,d=.4)
 # 1, 9 e 10
 hl(8.6,'Remove my information'); ad(10.6,'hl',l=None); ad(49.6,'scroll',l='Name',d=.3)
 rm(62.5,62.6); hl(62.3,'Lives at',0); hl(63.5,'Age',0); hl(64.5,'Lived at',0); hl(68.3,'Related to',0); hl(81.0,'Home value'); ad(83.3,'hl',l=None)
+for e in L:
+    if e.get('s')=='gsearch80' and 430<e['t']<436: e['t']=427.2      # a tela do Google já aparece quando ele diz o nome dela
 # 15 já certo; 35: o que o Google procura
 rm(433.9,434.2,['hl']); hl(435.4,'Name',0); hl(436.3,'Home address',0); hl(437.3,'Phone number',0)
 tap(454.3,'Search page 1')

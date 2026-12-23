@@ -25,6 +25,10 @@ def trecho(k, i=0, j=None, encurta=True):
         if len(g) > 2 * f: g[:f] *= np.linspace(0, 1, f); g[-f:] *= np.linspace(1, 0, f)
         mp += [cur / SR + (z - n) / 100 for z in range(n, m)]; out.append(g); cur += len(g); n = m
     return np.concatenate(out), [[p, mp[min(len(mp) - 1, max(0, int(t * 100) - a))]] for p, t in w[i:j]], t0
+def inscricao(c):
+    """clipe pronto de pedido de inscrição: voz inteira (o clipe já tem as pausas), no volume das outras falas."""
+    x, _ = sf.read(REC / f"inscr/{c}-voz.wav", dtype="float32"); x = x if x.ndim == 1 else x.mean(1); on = np.abs(x) > .01
+    return x * (.115 / float(np.sqrt(np.mean(x[on] ** 2)))), [w[:2] for w in json.loads((REC / "inscr/palavras.json").read_text())[f"{int(c.split('-')[1]):03d}"]["p"]]
 t, itens, pe = .0, [], []; Q = lambda s: np.ceil(s * FPS - 1e-6) / FPS
 def poe(tipo, k, n, y, pw, extra=0, **m):
     global t
@@ -33,6 +37,7 @@ CI = {int(k): v for k, v in M.get("corta_inicio", {}).items()}; frases = []
 for n, l in enumerate(L, 1):
     tg = tags(l); nova = any(k == "p" and "  " in v for k, v in tg); ini0 = t
     if nova and n > 1: t = float(Q(t + .35))                    # respiro antes de cada parte
+    if n in INS: y, pw = inscricao(INS[n]); poe("inscr", INS[n], n, y, pw); ini0 = t      # pedido de inscrição, antes desta linha
     ini0 = t
     for c in ANTES.get(n, []) + LUGAR.get(n, []):
         nome, pal = parte(c); y, pw, src = trecho(chave(c), *(pal or (0, None)), encurta=False)

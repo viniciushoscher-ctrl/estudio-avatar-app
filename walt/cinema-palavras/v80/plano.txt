@@ -11,6 +11,7 @@
 6||w_cafe|One *afternoon*@afternoon
 6|ten|#placar 10 0 *10 small jobs*|
 6|and|vela_fim|*#10*: almost nobody/finishes it
+6|very|lupa80|At the end:/*one small question*@question
 7|make|bule|Make *coffee*@coffee
 7|you'll|folha_papel|Get *paper*
 8||@|
@@ -168,6 +169,8 @@
 69|one|vitaminas|Shoes… and now/*vitamins*?@vitamins
 69|i've|w_nao~1.15|I *told* them why
 70||caminho_correio~1.2|Save it/for *job 10*@job
+70|because|maos_teclado~1.2|
+70|one#2|placa_estrada~1.2|The one by/the *highway*@highway
 71||#itens jobs2 3 job|
 71|open|w_espelho|Look at it the way/*he* would
 72||#itens clean 1,2,3 your,where,and|
@@ -312,7 +315,7 @@
 125|to#2|pedra_cinza~1.2|Be a *boring line*/on his list@boring
 126||gato_tel|The phone/was *quieter*@quieter
 126|mailbox|w_carta|A letter from/*my cousin*@cousin
-126|that's|correio_vazio~1.3|A mailbox with/*a letter in it*@letter#3
+126|that's|correio_carta~1.3|A mailbox with/*a letter in it*@letter#3
 127||#itens tally 1,2,3 so,four,eight|
 127|come|fantasma|Come *haunt*/my comments@haunt
 128||w_segredo~1.25|“What do you/*need that for*?”@need
@@ -331,5 +334,7 @@
 141|by|torta|Pie gone./*4 people* safer.@people
 142||margaret~1.4|What did/*they* know?@they
 142|i'd|torta~1.2|I’d bet/*a pie*@pie
-143||w_varanda80~1.4|*2 jobs* today@jobs
-143|and|folha_papel~1.2|
+143||caderneta80~1.2|*45 methods*,/boxes to tick@methods
+143|and|w_cafe~1.2|A new one/*almost every morning*@almost
+143|walt|w_varanda80~1.4|*2 jobs* today@jobs
+143|one#2|folha_papel~1.2|

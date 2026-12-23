@@ -74,6 +74,7 @@ for i, a in enumerate(S[:-1]):                                 # fim da lista de
     if a.get("graf", {}).get("k") == "lista" and S[i + 1].get("graf", {}).get("k") != "lista": poe(filt(ler("398412"), 200), a["fim"] - .5, -23, "foto da tela")
 # --- viradas do modelo Foco, marcadas no roteiro com [sfx: ...]
 for it in IT:
+    if it["tipo"] == "inscr": poe(np.stack([sf.read(REC / f"inscr/{it['k']}-clique.wav", dtype="float32", always_2d=True)[0].mean(1)] * 2, 1), it["ini"], -13, "clique"); continue
     if it["tipo"] == "walt" and it["n"] not in LUGAR: continue
     m = re.search(r"\[sfx:\s*([\w-]+)", L[it["n"] - 1]); t = it["ini"]
     if not m: continue
@@ -88,7 +89,8 @@ for it in IT:
 # --- música: uma por trecho, some nas viradas fortes e abaixa sob a voz
 mus = np.zeros((N, 2), np.float32); cred = []
 ini_linha = {}
-for it in IT: ini_linha.setdefault(it["n"], it["ini"])
+for it in IT:
+    if it["tipo"] != "inscr": ini_linha.setdefault(it["n"], it["ini"])
 for j, (n, arq, tit, ganho) in enumerate(C):
     a = 0 if j == 0 else ini_linha[n]; b = ini_linha[C[j + 1][0]] if j + 1 < len(C) else N / SR; x = filt(ler(arq), 45); r = np.sqrt((x ** 2).mean()); x = x * (db(-33 + ganho) / r); n_ = int((b - a + 1.5) * SR); y = np.zeros((n_ + len(x), 2), np.float32); q = 0; h = int(2.5 * SR); x = env(x, .6 if j == 0 else 2.5, 2.5)
     while q < n_: y[q:q + len(x)] += x; q += len(x) - h

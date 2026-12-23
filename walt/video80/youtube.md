@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, chocado, apontando; à esquerda, iPhone grande com uma página de busca de pessoas (nome, idade, endereço, parentes) e o endereço circulado em vermelho com seta. Texto: "SOLD!".
 
-**Duração estimada:** 35:49 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** (longo, 31:38)
 
 ## Descrição
 
@@ -18,17 +18,29 @@ The person in the example is invented. We don't show or recommend any people-sea
 
 ## Chapters
 
-0:00 What a stranger can find in four minutes
-3:00 Job 1: See what's out there
-7:52 Job 2: Results about you
-9:32 Job 3: Stop the credit offers
-10:54 Job 4: The Do Not Call list
-12:30 Job 5: Stop the apps following you
-13:25 Job 6: Which apps know where you go
-15:50 Job 7: A spare email address
-16:56 Job 8: Clean up your own page
-18:34 Job 9: Freeze your credit
-20:31 Job 10: Ask the sites to remove you
+0:00 Your address is for sale
+0:52 What a stranger can find
+2:50 Job 1: See what's out there
+3:47 Where it comes from
+6:07 When the buyer is a thief
+7:20 Job 2: Results about you
+8:41 Job 3: Stop the credit offers
+9:59 Job 4: The Do Not Call list
+11:12 Job 5: Stop the apps following you
+12:06 Job 6: Which apps know where you go
+14:24 Job 7: A spare email address
+15:22 Job 8: Clean up your own page
+16:46 Job 9: Freeze your credit
+18:25 Job 10: Ask the sites to remove you
+20:56 Should you pay a service?
+21:38 Three extra jobs
+24:24 If you live in California
+25:08 When they already know your name
+26:59 Three questions I always get
+28:29 What this won't do
+29:24 The one small question
+29:55 Four times a year
+30:07 The whole afternoon on one page
 
 ## 📚 Sources
 
@@ -43,7 +55,6 @@ The person in the example is invented. We don't show or recommend any people-sea
 • National Do Not Call Registry: https://www.donotcall.gov
 • USA.gov, how to freeze your credit for free: https://www.usa.gov/credit-freeze
 
-🎵 Music: "Cheery Monday", "Lobby Time", "Carefree", "Bright Wish" and "Wholesome" by Kevin MacLeod (incompetech.com)
-Licensed under Creative Commons: By Attribution 4.0
-http://creativecommons.org/licenses/by/4.0/
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+
+🎵 Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, http://creativecommons.org/licenses/by/4.0/ : Investigations; Almost in F; Morning; Backbay Lounge; Private Reflection; Easy Lemon; Marty Gots a Plan; Inspired; Deliberate Thought; Wholesome; Crinoline Dreams; Thinking Music; Clean Soul.
