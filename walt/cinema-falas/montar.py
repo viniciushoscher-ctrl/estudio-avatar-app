@@ -59,7 +59,7 @@ def cola(f, c, op=1.0, dy=0, z=1.0):
 # câmera do celular: centro x,y (fração da tela), escala (1 = 2660 px em 4K), giro em y e z (graus): início -> fim
 CAM = {"L": ((.27, .59, .95, -13, -2), (.27, .57, 1.02, -6, -1)), "R": ((.73, .59, .95, 13, 2), (.73, .57, 1.02, 6, 1)),
        "alvo": ((.27, .5, 1.18, 11, 2), (.27, .5, 1.30, 5, 1)), "alvoR": ((.73, .5, 1.18, -11, -2), (.73, .5, 1.30, -5, -1)),
-       "C": ((.5, .58, .98, -11, -1.5), (.5, .56, 1.08, -4, -.5)), "C2": ((.5, .56, 1.16, 10, 1.5), (.5, .58, 1.05, 4, .5)), "papel": ((.29, .56, 1.0, -12, -4), (.29, .54, 1.09, -6, -2))}
+       "C": ((.5, .58, .98, -11, -1.5), (.5, .56, 1.08, -4, -.5)), "C2": ((.5, .56, 1.16, 10, 1.5), (.5, .58, 1.05, 4, .5)), "Q": ((.5, .87, 1.34, -9, -1.2), (.5, .85, 1.46, -3, -.4)), "papel": ((.29, .56, 1.0, -12, -4), (.29, .54, 1.09, -6, -2))}
 def fone(f, q, cam, p, t, alvo=None):
     c0, c1 = CAM[cam]; e = ez(p * 1.15) * .7 + p * .3; x, y, s, ry, rz = [u + (v - u) * e for u, v in zip(c0, c1)]; h, w = q.shape[:2]
     if alvo is not None:
@@ -104,6 +104,7 @@ def quadro(s, i, cap=None):
         q = g["q"][min(i, len(g["q"]) - 1)]; al = s.get("_al", 0)
         if al == 0: v = [x[1] for x in g["alvo"] if x]; al = s["_al"] = float(np.median(v)) if v else None
         cam = s["cam"] if al or not s["cam"].startswith("alvo") else {"alvo": "L", "alvoR": "R"}[s["cam"]]
+        if cam in ("C", "C2") and (s.get("chat") or s.get("saldo")): cam = "Q"       # conversa e saldo: celular bem perto, letra grande
         f = fone(fundo(s["bg"], p), guarda(_p, q, lambda: pre(cv2.imread("fr/" + q, cv2.IMREAD_UNCHANGED)), 8), cam, p, t + s["id"], al)
     elif k == "papel": f = fone(fundo(s["bg"], p), pagina(s["pag"]), "papel", p, t + s["id"])
     elif k in ("placar", "trilha"):
