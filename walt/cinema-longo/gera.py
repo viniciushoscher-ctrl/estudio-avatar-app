@@ -1,3 +1,4 @@
+"""python gera.py p.json img 1344 768. Rodar por gera.sh: as páginas grandes de memória deixam o dobro de rápido (dicas da thread dos vídeos 64/65)."""
 import sys;sys.path.insert(0,'/tmp/imgpkgs2')
 import torch,json,time,os,gc
 from diffusers import Flux2KleinPipeline
@@ -15,7 +16,10 @@ if falta:
         E[P[k]]=r[0].clone(); print('emb',k,round(time.time()-t,1),flush=True)
     torch.save(E,emb);del p;gc.collect()
 p=Flux2KleinPipeline.from_pretrained(M,text_encoder=None,tokenizer=None,torch_dtype=torch.bfloat16)
+p.vae.to(memory_format=torch.channels_last);_d=p.vae.decode;p.vae.decode=lambda z,*a,**k:_d(z.contiguous(memory_format=torch.channels_last),*a,**k)
+with torch.no_grad():
+    for q in p.transformer.parameters(): q.data=q.data.clone()   # pesos na memória com páginas grandes, não no arquivo mapeado
 for k,v in P.items():
     t=time.time()
-    im=p(prompt_embeds=E[v],height=H,width=W,num_inference_steps=4,guidance_scale=1.0,generator=torch.Generator().manual_seed(sum(map(ord,k)))).images[0]
+    im=p(prompt_embeds=E[v],height=H,width=W,num_inference_steps=int(os.environ.get("PASSOS","3")),guidance_scale=1.0,generator=torch.Generator().manual_seed(sum(map(ord,k)))).images[0]
     im.save(f'{out}/{k}.png');print(k,round(time.time()-t,1),flush=True)

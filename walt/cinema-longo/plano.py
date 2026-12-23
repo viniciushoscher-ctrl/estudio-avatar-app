@@ -114,7 +114,7 @@ for s in S:
     for x in s["txt"]: x["at"] = round(min(x["at"], max(.1, s["fim"] - s["ini"] - 1.0)), 2)
 for s in S:
     if G.get("cor"):
-        for x in s["txt"] + [s["graf"]] * ("graf" in s): x["cor"] = G["cor"]
+        for x in s["txt"] + ([s["graf"]] if "graf" in s else []): x["cor"] = G["cor"]
 (D / "shots.json").write_text(json.dumps(S, ensure_ascii=False, indent=0))
 (D / "fones.json").write_text(json.dumps([dict(id=s["id"], ini=s["ini"], n=round((s["fim"] - s["ini"]) * FPS)) for s in S if s["tipo"] == "fone"]))
 from collections import Counter
