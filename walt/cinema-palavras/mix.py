@@ -100,6 +100,6 @@ g[-int(1.4 * SR):] *= np.linspace(1, 0, int(1.4 * SR)); q = np.sqrt(np.convolve(
 duck = 1 - .45 * np.clip(q / db(-24), 0, 1); duck = fftconvolve(duck, np.ones(9600) / 9600, "same"); mus *= (g * duck)[:, None].astype(np.float32)
 mix = np.stack([v, v], 1) + fx + am + mus; niv = lambda x: round(20 * np.log10(np.sqrt((x ** 2).mean()) + 1e-9), 1); print("voz", niv(v), "| música", niv(mus), "| ambiente", niv(am), "| efeitos", niv(fx), "| pico", round(float(np.abs(mix).max()), 2), "|", len(LOG), "efeitos")
 sf.write(D / "mix_cru.wav", mix, SR, subtype="FLOAT")
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(D / "mix_cru.wav"), "-af", "volume=1.5dB,alimiter=limit=0.84:level=0:attack=3:release=60", "-ar", str(SR), str(D / "mix.wav")], check=True)
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(D / "mix_cru.wav"), "-af", "volume=4.2dB,alimiter=limit=0.84:level=0:attack=5:release=80", "-ar", str(SR), str(D / "mix.wav")], check=True)
 print(subprocess.run(f"ffmpeg -i {D}/mix.wav -af ebur128=peak=true -f null - 2>&1 | grep -E ' I:|LRA:|Peak:' | tail -3", shell=True, capture_output=True, text=True).stdout)
 (D / "creditos-musica.txt").write_text("\n".join(f'"{t}" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/' for t in dict.fromkeys(cred)) + "\n"); (D / "sons.log").write_text("\n".join(map(str, sorted(LOG))))

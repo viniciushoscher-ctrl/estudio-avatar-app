@@ -127,6 +127,7 @@ def walt(s, i0=0):
     return cap, pr
 def assina(s):
     x = {k: v for k, v in s.items() if k not in ("id", "fim", "ini", "n", "t0") and k[0] != "_"}; x["dur"] = round(s["fim"] - s["ini"], 2); x["H"] = H; x["v"] = 1
+    if s.get("graf", {}).get("k") == "mosaico": x["v"] = 2
     if s["tipo"] == "walt": x["src"] = round(s["src"] + s["ini"] - s["t0"], 3)
     if s["tipo"] == "fone": x["ini"] = s["ini"]
     for a in (s.get("src") if s["tipo"] == "img" else None, s.get("bg")):
@@ -145,8 +146,8 @@ if __name__ == "__main__":
             if o.exists(): continue                                   # outro processo já fez esta
             try: os.close(os.open(tr, os.O_CREAT | os.O_EXCL))         # cada processo pega a próxima cena livre
             except FileExistsError: continue
-            N = round((s["fim"] - s["ini"]) * FPS); tmp = o.with_suffix(".parcial.mp4")
-            e = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "yuv420p", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", os.environ.get("PRE", "veryfast"), "-crf", os.environ.get("CRF", "21"), "-pix_fmt", "yuv420p", "-g", "50", "-threads", "2", "-video_track_timescale", "12800", str(tmp)], stdin=subprocess.PIPE)
+            N = round((s["fim"] - s["ini"]) * FPS); tmp = o.with_suffix(".parcial.mp4"); P = D / "seg720" / o.name; P.parent.mkdir(exist_ok=True)   # cópia 720p sai junto
+            e = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "yuv420p", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", os.environ.get("PRE", "veryfast"), "-crf", os.environ.get("CRF", "21"), "-pix_fmt", "yuv420p", "-g", "50", "-threads", "2", "-video_track_timescale", "12800", str(tmp), "-vf", "scale=1280:720:flags=area", "-c:v", "libx264", "-preset", "veryfast", "-crf", "24", "-pix_fmt", "yuv420p", "-g", "50", "-threads", "1", "-video_track_timescale", "12800", str(P)], stdin=subprocess.PIPE)
             cap, pr = walt(s) if s["tipo"] == "walt" else (None, None)
             for i in range(N): e.stdin.write(cv2.cvtColor(quadro(s, i, cap), cv2.COLOR_BGR2YUV_I420).data)
             e.stdin.close(); assert e.wait() == 0; pr and pr.kill(); tmp.rename(o); tr.unlink(); print(f"{j + 1}/{tot} cena {s['id']} {s['tipo']} {N}q", flush=True)
