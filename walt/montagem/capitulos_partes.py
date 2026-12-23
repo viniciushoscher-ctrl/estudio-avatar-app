@@ -1,10 +1,12 @@
 """Capítulos do youtube.md com o tempo REAL da montagem (pecas.json), achando cada capítulo pela etiqueta [p: ...] do roteiro.
 Uso: python3 walt/montagem/capitulos.py NN        (mostra AVISO para capítulo que não achou linha)"""
-import json, re, sys
+import json, os, re, sys
 from pathlib import Path
 W = Path(__file__).resolve().parent.parent; v = sys.argv[1]; R = W / f"video{v}"
 L = [l for l in (R / "roteiro.txt").read_text(encoding="utf-8").splitlines() if l.strip()]
 P = json.loads((R / "pecas.json").read_text()); ini = {f["n"]: f["ini"] for f in P["frases"]}
+if "TEMPOS" in os.environ:  # montagem do cinema-longo: TEMPOS=pasta/tempos.json DURACAO=segundos
+    ini = {int(k): v for k, v in json.loads(Path(os.environ["TEMPOS"]).read_text()).items()}; P["duracao"] = float(os.environ["DURACAO"])
 norma = lambda s: re.sub(r"[^a-z0-9#]+", " ", s.lower()).strip()
 etiqueta = [(n, norma(m)) for n, l in enumerate(L, 1) for m in re.findall(r"\[p:\s*([^\]]*)\]", l)]
 fmt = lambda s: f"{int(s // 60)}:{int(s % 60):02d}"

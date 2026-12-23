@@ -1,5 +1,6 @@
 """Cenas do vídeo com FLUX.2-klein-4B (Apache 2.0) na CPU, ~90 s cada. Pare a narração antes.
-Lê a parte [imagens] de walt/videoNN/cenas.txt; as que começam com w_ usam a foto do Walt como referência.
+Lê a parte [imagens] de walt/videoNN/cenas.txt; as que começam com w_ usam a foto do Walt como referência; com vert_ no nome saem em pé (para dentro da tela do celular).
+Rodar com jemalloc (imagens.sh) e sozinho na máquina: ~1 min por imagem. 3 passos; 4 nas do Walt.
 Uso: python gera.py NN pasta [nome1,nome2]   (com nomes: refaz, com outra semente se SEMENTE for dado)"""
 import sys; sys.path.insert(0, "/tmp/imgpkgs2")
 import torch, time, os, gc
@@ -27,10 +28,11 @@ if falta:
         print("texto", k, round(time.time() - t, 1), flush=True)
     torch.save(E, arq); del p; gc.collect()
 p = Flux2KleinPipeline.from_pretrained(M, text_encoder=None, tokenizer=None, torch_dtype=torch.bfloat16)
+p.vae.to(memory_format=torch.channels_last); _d = p.vae.decode; p.vae.decode = lambda z, *a, **k: _d(z.contiguous(memory_format=torch.channels_last), *a, **k)   # 3x mais rápido
 ref = Image.open(os.environ.get("REF", "/mnt/project-files/canal-walt/walt-avatar/fotos-originais/walt-07.jpg")).convert("RGB")
 w, h = ref.size; ref = ref.resize((int(w * 512 / h) // 16 * 16, 512))
 for k in fazer:
     t = time.time(); a = dict(image=ref) if k.startswith("w_") else {}
-    im = p(prompt_embeds=E[prompt(k)], height=H, width=W, num_inference_steps=4, guidance_scale=1.0,
+    im = p(prompt_embeds=E[prompt(k)], height=W if "vert_" in k else H, width=H if "vert_" in k else W, num_inference_steps=int(os.environ.get("PASSOS", 4 if k.startswith("w_") else 3)), guidance_scale=1.0,
            generator=torch.Generator().manual_seed(sum(map(ord, k)) + S), **a).images[0]
     im.save(out / f"{k}.png"); print(k, round(time.time() - t, 1), flush=True)

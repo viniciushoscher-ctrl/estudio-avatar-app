@@ -13,4 +13,6 @@ P = D / "pecas.json"; P.write_text(json.dumps(dict(frases=fr, duracao=C[-1]["fim
 r = subprocess.run([sys.executable, "painel.py", nn, "--pecas", str(P.resolve())], cwd=W / "motor-iphone", capture_output=True, text=True); print(r.stdout[-1500:], r.stderr[-800:])
 E = json.loads((W / f"motor-iphone/eventos-v{nn}.json").read_text())
 E["eventos"] = [e for e in E["eventos"] if e["op"] not in ("card", "reveal", "stamp", "pill", "crumb", "focus")]
+A = (W / f"video{nn}/cenas.txt").read_text(encoding="utf-8")   # [fotos]: troca os desenhos da tela (rostos do FaceTime, foto aberta) por imagens
+E["fotos"] = {k.strip(): f"img/{v.strip()}.png" for k, v in (l.split(" = ") for l in A.split("[fotos]")[1].split("\n[")[0].splitlines() if " = " in l)} if "[fotos]" in A else {}
 (D / "eventos.json").write_text(json.dumps(E, ensure_ascii=False))

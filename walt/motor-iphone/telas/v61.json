@@ -948,8 +948,7 @@
     "touch",
     "Back Tap"
    ],
-   "html": "<style>#s-backtap .row .v:after{font-size:51px}#views:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]) #s-backtap .row[data-l=\"Double Tap\"] .v{font-size:0}#views:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]) #s-backtap .row[data-l=\"Double Tap\"] .v:after{content:\"Magnifier\"}#views:has(.chk[data-c=\"backtaplist|Screenshot\"][style*=\"visible\"]) #s-backtap .row[data-l=\"Triple Tap\"] .v{font-size:0}#views:has(.chk[data-c=\"backtaplist|Screenshot\"][style*=\"visible\"]) #s-backtap .row[data-l=\"Triple Tap\"] .v:after{content:\"Screenshot\"}</style>",
-   "over": "<div data-l=\"Choose Action\" style=\"position:absolute;left:0;top:3200px;width:10px;height:10px\"></div>",
+   "html": "<style>#s-backtap .row .v:after{font-size:51px}#views:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]) #s-backtap .row[data-l=\"Triple Tap\"] .v{font-size:0}#views:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]) #s-backtap .row[data-l=\"Triple Tap\"] .v:after{content:\"Magnifier\"}#views:has(.chk[data-c=\"backtaplist|Screenshot\"][style*=\"visible\"]) #s-backtap .row[data-l=\"Double Tap\"] .v{font-size:0}#views:has(.chk[data-c=\"backtaplist|Screenshot\"][style*=\"visible\"]) #s-backtap .row[data-l=\"Double Tap\"] .v:after{content:\"Screenshot\"}</style>",
    "groups": [
     {
      "l": "Back Tap",
@@ -972,7 +971,7 @@
    "title": "<span class=\"t1\">Double Tap</span><span class=\"t2\">Triple Tap</span>",
    "de": [
     "backtap",
-    "Choose Action"
+    "Double Tap"
    ],
    "html": "<style>#s-backtaplist .t2{display:none}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]):not(:has(.content[style*=\"translateY(-2746px)\"])) .t1{display:none}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]):not(:has(.content[style*=\"translateY(-2746px)\"])) .t2{display:inline}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]) .chk[data-c=\"backtaplist|None\"]{visibility:hidden!important}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]):not(:has(.content[style*=\"translateY(-2746px)\"])):not(:has(.chk[data-c=\"backtaplist|Screenshot\"][style*=\"visible\"])) .chk[data-c=\"backtaplist|None\"]{visibility:visible!important}#s-backtaplist:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]):not(:has(.content[style*=\"translateY(-2746px)\"])) .chk[data-c=\"backtaplist|Magnifier\"]{visibility:hidden!important}</style>",
    "groups": [
@@ -1632,8 +1631,7 @@
   },
   "co-backtap": {
    "title": "Back Tap",
-   "html": "<style>#s-co-backtap .row .v:after{font-size:51px}#views:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]) #s-co-backtap .row[data-l=\"Double Tap\"] .v{font-size:0}#views:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]) #s-co-backtap .row[data-l=\"Double Tap\"] .v:after{content:\"Magnifier\"}#views:has(.chk[data-c=\"backtaplist|Screenshot\"][style*=\"visible\"]) #s-co-backtap .row[data-l=\"Triple Tap\"] .v{font-size:0}#views:has(.chk[data-c=\"backtaplist|Screenshot\"][style*=\"visible\"]) #s-co-backtap .row[data-l=\"Triple Tap\"] .v:after{content:\"Screenshot\"}</style>",
-   "over": "<div data-l=\"Choose Action\" style=\"position:absolute;left:0;top:3200px;width:10px;height:10px\"></div>",
+   "html": "<style>#s-co-backtap .row .v:after{font-size:51px}#views:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]) #s-co-backtap .row[data-l=\"Triple Tap\"] .v{font-size:0}#views:has(.chk[data-c=\"backtaplist|Magnifier\"][style*=\"visible\"]) #s-co-backtap .row[data-l=\"Triple Tap\"] .v:after{content:\"Magnifier\"}#views:has(.chk[data-c=\"backtaplist|Screenshot\"][style*=\"visible\"]) #s-co-backtap .row[data-l=\"Double Tap\"] .v{font-size:0}#views:has(.chk[data-c=\"backtaplist|Screenshot\"][style*=\"visible\"]) #s-co-backtap .row[data-l=\"Double Tap\"] .v:after{content:\"Screenshot\"}</style>",
    "groups": [
     {
      "l": "Back Tap",

@@ -1,6 +1,6 @@
 """python grafs.py NN pasta: completa as cenas (letreiros, passos do caminho, listas, lado e câmera do celular).
 Grava pasta/plano.json (para cinema.py) e pasta/grafs.json (para grafs.js). Rodar depois do telas.js."""
-import sys, json, re, math
+import sys, json, re, math, cv2
 from pathlib import Path
 from plano import roteiro, tags, norm
 nn, D = sys.argv[1], Path(sys.argv[2]); W = Path(__file__).resolve().parent.parent
@@ -20,6 +20,13 @@ def auto(n):
         if verbo == "tap": return f"Tap<br><b>{'the + button' if a == '+' else a}</b>"
         if verbo == "hl": return f"<b>{a}</b>"
     return None
+_ct = {}
+def conteudo(id, k):
+    """meio do que está escrito na tela quando ele ocupa só uma parte dela (conversa curta, lista pequena); None se a tela está cheia"""
+    if (id, k) not in _ct:
+        q = cv2.resize(cv2.imread(str(D / f"fr/f{id}_{k}.jpg"), 0), (122, 258), interpolation=cv2.INTER_AREA)[:, 10:112]
+        r = [y for y in range(14, 200) if int(q[y].max()) - int(q[y].min()) > 45]; _ct[(id, k)] = (r[0] + r[-1]) * 5. if r and r[-1] < 125 else None
+    return _ct[(id, k)]
 lado, fundo, lst, feito, run, est, ang, ant, titulo = "dir", None, None, 0, 0.0, None, 1, None, None
 VAR = [(-11, -1.5, 1.0), (9, 1.5, 1.08), (-7, 1, 1.14), (12, -1, 1.03)]
 for i, c in enumerate(C):
@@ -36,7 +43,7 @@ for i, c in enumerate(C):
     if c["tipo"] == "fone":
         f = json.loads((D / f"fr/f{c['id']}.json").read_text()); N = len(f["m"]); viz = i and C[i - 1]["tipo"] == "fone"; html, passos = None, None
         if c["txt"]: html, at = c["txt"][0]
-        elif pt and not cab: passos = [esc(z.strip().strip("()")) for z in pt[0].split("›")]
+        elif pt and not cab: passos = [esc(re.sub(r"^\((.*)\)$", r"\1", z.strip())) for z in pt[0].split("›")]
         elif pt and cab and not any(z["tipo"] == "fone" and z["linha"] == n for z in C[:i]):
             a, b = pt[0].split("  ", 1); html, at = f"<i>{esc(a).replace('#', 'NUMBER ').upper()}</i>{esc(b.strip())}", .1
         else: html, at = auto(n), .5
@@ -60,6 +67,7 @@ for i, c in enumerate(C):
         cam = []
         for k in range(N):
             y = next((q for q in f["y"][k:k + 9] if q is not None), None)
+            if y is None: y = conteudo(c["id"], f["m"][k])
             s = (z if c["lado"] != "meio" else z * 1.02) if y is None else min(1.52, z * 1.42) if c["lado"] != "meio" else z * 1.62
             meio, alt = 1080.0, 1292 * s; cy = meio + 40 if y is None else meio - (y - 1292) * s
             cy = min(130 + alt, max(2030 - alt, cy)) if alt > 950 else meio
