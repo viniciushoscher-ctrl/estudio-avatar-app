@@ -82,6 +82,5 @@ Walt's stories are told by the channel's presenter character.
 - Allow or silence notifications for a Focus (people, calls, repeated calls): https://support.apple.com/guide/iphone/allow-or-silence-notifications-for-a-focus-iph21d43af5b/ios
 - Turn Sleep Focus on or off on iPhone: https://support.apple.com/guide/iphone/turn-sleep-focus-on-or-off-iph7cdb86325/ios
 - Edit contacts on iPhone (Ringtone, Emergency Bypass): https://support.apple.com/guide/iphone/edit-contacts-iph89a9c71d8/ios
-- Dictate text on iPhone: https://support.apple.com/guide/iphone/dictate-text-iph2c0651d2/ios
 - Commands for dictating text (punctuation): https://support.apple.com/guide/iphone/commands-for-dictating-text-iph3bf19d7b9/ios
 - Change typing assistance options (Text Replacement, Auto-Correction): https://support.apple.com/guide/iphone/change-typing-assistance-options-iph6e86c4826/ios
