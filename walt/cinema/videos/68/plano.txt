@@ -110,7 +110,7 @@
 112| i:e114_vassoura "The last one:<br><b>a sweep</b>"@sweep ; @on+-.1 f
 113| f ; @if+-.1 f:abre "<b>All History</b>"@all#1
 114| i:e114_vassoura,dir,1.15 ; @including+-.1 f
-115| f:meio "Passwords<br><b>stay</b>"@stay ; @but+-.1 f ; @once+-.1 i:e58_calend,dir,1.15 "Every <b>few months</b>"@few
+115| f:abre "Passwords<br><b>stay</b>"@stay ; @but+-.1 f ; @once+-.1 i:e58_calend,dir,1.15 "Every <b>few months</b>"@few
 116| w
 117| i:e117_cartao "Only <b>this</b> number"@one ; @not+-.1 i:e82_grito,esq,1.2
 118| i:e64_jogo,lento,1.1 "Pop <b>quiz</b>"@quiz ; @which+-.1 f:meio ; @fraudulent+-.1 i:e86_cao,lento,1.1 "<b>Fraudulent</b><br>Website Warning"+.05
