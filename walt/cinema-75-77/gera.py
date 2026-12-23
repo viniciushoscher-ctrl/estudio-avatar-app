@@ -16,7 +16,10 @@ if falta:
     torch.save(E,emb);del p;gc.collect()
 p=Flux2KleinPipeline.from_pretrained(M,text_encoder=None,tokenizer=None,torch_dtype=torch.bfloat16)
 p.vae.to(memory_format=torch.channels_last);_d=p.vae.decode;p.vae.decode=lambda z,*a,**k:_d(z.contiguous(memory_format=torch.channels_last),*a,**k)
+from PIL import Image
+ref=Image.open('/mnt/project-files/canal-walt/walt-avatar/fotos-originais/walt-07.jpg').convert('RGB');ref=ref.resize((int(ref.width*512/ref.height)//16*16,512))
 for k,v in P.items():
     t=time.time()
-    im=p(prompt_embeds=E[v],height=H,width=W,num_inference_steps=int(os.environ.get("PASSOS","3")),guidance_scale=1.0,generator=torch.Generator().manual_seed(sum(map(ord,k)))).images[0]
+    w=k.startswith('w_');a=dict(image=ref) if w else {}      # w_* = o Walt, com a foto oficial como referência
+    im=p(prompt_embeds=E[v],height=H,width=W,num_inference_steps=int(os.environ.get('PASSOS',4 if w else 3)),**a,guidance_scale=1.0,generator=torch.Generator().manual_seed(sum(map(ord,k)))).images[0]
     im.save(f'{out}/{k}.png');print(k,round(time.time()-t,1),flush=True)
