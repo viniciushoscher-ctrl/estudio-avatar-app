@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, mãos na cabeça; à esquerda, iPhone grande com a barra de armazenamento toda vermelha "iPhone Storage Full" circulada com seta. Texto: "STILL FULL?!".
 
-**Duração estimada:** 35:58 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 34:02
 
 ## Descrição
 
@@ -19,12 +19,28 @@ The numbers on Walt's scale are an example. Yours will be different.
 ## Chapters
 
 0:00 Why deleting didn't help
-3:29 Box 1: The trash you never emptied
-9:06 Box 2: The same picture twice
-10:25 Box 3: Videos of the floor
-13:15 Box 4: The one where you delete nothing
-15:45 Box 5: Apps you never open
-18:20 Box 6: Your messages are heavy
+1:11 Weigh your phone first
+3:37 Box 1: The trash you never emptied
+5:35 iPhone storage is not iCloud storage
+6:54 The mistake that erases a picture everywhere
+7:53 Make a real copy first
+8:56 Box 2: The same picture twice
+10:09 Box 3: Videos of the floor
+12:48 Box 4: The one where you delete nothing
+15:06 Box 5: Apps you never open
+17:47 Box 6: Your messages are heavy
+21:11 Box 7: Downloads
+22:00 Box 8: Safari's crumbs
+22:35 Box 9: Smaller new videos
+23:25 The "storage full" email that isn't from Apple
+25:30 Cleaner apps and the weekly bill
+26:18 The gray box: System Data
+27:57 A copy you can hold in your hand
+28:49 Should you just buy a bigger phone?
+29:48 Quiz: keep it, or let it go?
+30:55 The nicest way to sort pictures
+32:26 First Saturday of the month
+33:01 The whole attic on one page
 
 ## 📚 Sources
 
@@ -37,4 +53,11 @@ The numbers on Walt's scale are an example. Yours will be different.
 • Apple, back up with iCloud: https://support.apple.com/en-us/108366
 • Apple, recognize phishing messages: https://support.apple.com/en-us/102568
 
-Archive footage: public domain and free licenses (list the files used here). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+
+## 🎵 Music
+
+"Bossa Antigua", "Carefree", "Daily Beetle", "Dreamy Flashback", "Easy Lemon", "Fluffing a Duck", "Laid Back Guitars", "Life of Riley", "Local Forecast - Elevator", "Porch Swing Days - slower", "Sneaky Snitch", "Wholesome", "Windswept"
+Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+https://creativecommons.org/licenses/by/4.0/
