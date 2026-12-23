@@ -55,7 +55,7 @@ for i, it in enumerate(IT):
     if not ps or ps[0][0]:
         alvo.append(("", "@", ""))
     for a, k, t in alvo + ps:
-        t1 = quando(it, a) - (.1 if a else 0) if a else t0; tx, _, w = t.rpartition("@"); at = max(.1, quando(it, w) - t1 - .1) if w else .2
+        t1 = quando(it, a) - (.1 if a else 0) if a else t0; tx, _, w = t.rpartition("@") if "@" in t else (t, "", ""); at = max(.1, quando(it, w) - t1 - .1) if w else .2
         if k[0] == "@":
             cam = k.strip("@") or None; auto = not tx and k == "@"
             s = fone(t1, cam, bool(tx)); s["n"] = n
