@@ -6,7 +6,7 @@
 
 **Thumb:** Walt à esquerda apontando para uma tela do Ajustes enorme com três selos coloridos: verde "SET IT", amarelo "CHECK IT", cinza "LEAVE IT". Texto: "EVERY SETTING".
 
-**Duração estimada:** 30:13
+**Duração:** 30:39
 
 ## Descrição
 
@@ -17,31 +17,32 @@ The Settings app is a long list, and most people never touch 90% of it. In this 
 ## Chapters
 
 0:00 How this tour works
-1:41 1. Airplane Mode (Leave it)
-2:38 2. Wi-Fi (Set it once)
-3:50 3. Bluetooth (Check it)
-4:36 4. Cellular (Check it)
-5:27 5. Personal Hotspot (Leave it)
-5:38 6. Battery (Set it)
-6:41 7. General (Some to set)
-10:17 8. Accessibility (Worth a visit)
-11:25 9. Action Button (Set it, if you have one)
-11:59 10. Siri (Set it your way)
-13:10 Bonus: Camera
-13:47 11. Control Center (Check it)
-14:20 12. Display & Brightness (Set it)
-15:32 13. Home Screen, StandBy, Wallpaper (Leave it)
-16:39 14. Notifications (Set it)
-17:24 15. Sounds & Haptics (Check it)
-18:07 16. Focus (Set Sleep)
-18:43 17. Screen Time (Check it)
-19:21 18. Face ID & Passcode (Set it)
-20:19 19. Emergency SOS (Set it)
-21:12 20. Privacy & Security (Check it)
-23:05 21. Wallet & Apple Pay (Your choice)
-23:32 22. Your name (Set it)
-25:18 23. Apps (One to set)
-28:49 The 10 settings that matter
+1:20 The control room
+2:27 1. Airplane Mode (Leave it)
+3:12 2. Wi-Fi (Set it once)
+4:13 3. Bluetooth (Check it)
+4:59 4. Cellular (Check it)
+5:42 5. Personal Hotspot (Leave it)
+5:53 6. Battery (Set it)
+6:55 7. General (Some to set)
+10:38 8. Accessibility (Worth a visit)
+11:47 9. Action Button (Set it, if you have one)
+12:25 10. Siri (Set it your way)
+13:39 Bonus: Camera (Check it)
+14:14 11. Control Center (Check it)
+14:52 12. Display & Brightness (Set it)
+16:03 13. Home Screen, StandBy, Wallpaper (Leave it)
+17:01 14. Notifications (Set it)
+17:49 15. Sounds & Haptics (Check it)
+18:50 16. Focus (Set Sleep)
+19:27 17. Screen Time (Check it)
+20:01 18. Face ID & Passcode (Set it)
+21:09 19. Emergency SOS (Set it)
+21:56 20. Privacy & Security (Check it)
+23:49 21. Wallet & Apple Pay (Your choice)
+24:26 22. Your name (Set it)
+26:14 23. Apps (One to set)
+29:22 Recap: The settings that matter
 
 Walt's stories are told by the channel's presenter character.
 
@@ -63,3 +64,10 @@ Walt's stories are told by the channel's presenter character.
 • Apple, view or cancel subscriptions: https://support.apple.com/en-us/118428
 • Apple, back up with iCloud: https://support.apple.com/en-us/108366
 • Apple, screen unknown callers and Live Voicemail: https://support.apple.com/guide/iphone/iph3c99490c5/ios
+
+## 🎵 Music
+
+"Bossa Antigua", "Carefree", "Dreamy Flashback", "Easy Lemon", "I Can Feel it Coming", "Investigations", "Laid Back Guitars", "Life of Riley", "Local Forecast - Elevator", "Porch Swing Days - slower", "Somewhere Sunny", "Wholesome"
+Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+https://creativecommons.org/licenses/by/4.0/

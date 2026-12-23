@@ -2,7 +2,7 @@
 import re,subprocess,sys,glob,os
 from pathlib import Path
 V=sys.argv[1];W=Path(__file__).resolve().parents[1];R=W/f'video{V}'
-subprocess.run([sys.executable,str(W/'montagem/capitulos.py'),V],check=True)
+if '--sem-capitulos' not in sys.argv: subprocess.run([sys.executable,str(W/'montagem/capitulos.py'),V],check=True)
 cfg=Path('visual.json').read_text();us=[m for m in sorted(os.path.splitext(os.path.basename(f))[0] for f in glob.glob('mus/*')) if m in cfg]
 assert us,'nenhuma música do visual.json encontrada em mus/'
 nome=lambda s:s.replace('_-_',' - ').replace('_',' ')
