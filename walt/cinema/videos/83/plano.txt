@@ -10,7 +10,7 @@
 10| f ; @every+-.1 f:meio ; @this+-.1 i:f10_pesa "It doesn't guess.<br>It <b>weighs</b>"@weighs ; @so+-.1 f
 11| f ; @and+-.1 f:abre "<b>System Data?</b><br>Leave it be"+.8 ; @it+-.1 f:meio
 12| i:f12_papel "Write down<br><b>your guess</b>"@guess ; @photos+-.1 f ; @most+-.1 i:f12_papel,dir,1.2 ; @it+-.1 f:meio
-13| i:f06_balanca,in,1.1 "June: <b>1 GB</b><br>free"+2.6 ; @that's#1+-.1 i:f13_june ; @she+-.1 i:f13_june,dir,1.2
+13| w ; @+0.7 q ; @and+-.1 i:f06_balanca,in,1.1 "June: <b>1 GB</b><br>free"+2.6 ; @that's#1+-.1 i:f13_june ; @she+-.1 i:f13_june,dir,1.2
 14| i:f14_meianoite,esq,1.1 ; @300+-.1 i:f05_joga,dir,1.15 "<b>300</b> pictures"+.1 ; @and+-.1 f:abre "Still <b>full</b>"@full
 15| i:f05_joga,esq,1.2 ; @it's+-.1 f:meio ; @your#1+-.1 i:f02_caixafotos,dir "They're not<br><b>the mess</b>"@mess ; @we're+-.1 i:f08_cozinha,dir,1.1
 16| i:f16_lata ; @when+-.1 i:f16_lata,dir,1.2 ; @we're+-.1 i:f16_lata,in,1.3 "Throw out<br><b>the cookies</b>"@cookies#1
@@ -107,12 +107,12 @@
 107| i:f122_sofa,lento ; @they've+-.1 f:meio ; @you+-.1 i:f51_netos,in,1.2 "Faces <b>first</b>"@faces
 108| i:f108_drive "A copy <b>in<br>your hand</b>"@hand ; @if+-.1 f:meio ; @it's+-.1 i:f108_drive,dir,1.2
 109| i:f108_drive,esq,1.1 ; @then+-.1 f:meio ; @do+-.1 i:f110_gaveta,lento "A few <b>first</b>"@first
-110| i:f110_gaveta "Write <b>the year</b>"@year ; @and#2+-.1 i:f110_gaveta,dir,1.2 ; @because+-.1 i:f36_disco,in,1.15 ; @if+-.1 i:f98_abraco,lento,1.15
+110| i:f110_gaveta "Write <b>the year</b>"@year ; @and#2+-.1 i:f110_gaveta,dir,1.2 ; @because+-.1 i:f108_drive,in,1.2 ; @if+-.1 i:f98_abraco,lento,1.15
 111| i:f111_mudanca ; @but+-.1 i:f111_mudanca,dir,1.2 "They copy<br><b>your whole attic</b>"@attic
 112| i:f48_captura,in,1.15 ; @and#1+-.1 i:f106_tomate,dir,1.15 ; @you'll+-.1 i:f111_mudanca,in,1.3 "Paying to<br><b>move junk</b>"@junk
 113| i:f99_vassoura,in,1.15 "<b>Clean</b> it first"@clean ; @and+-.1 i:f27_carteira,dir,1.15 ; @june+-.1 i:f49_cartao,in,1.2 ; @if+-.1 f:abre "One step above<br><b>the smallest</b>"@smallest
 114| i:f114_velho "An old one<br><b>in a drawer?</b>"@drawer ; @so+-.1 i:f114_velho,dir,1.2 ; @i+-.1 i:f02_caixafotos,in,1.15 "A whole<br><b>Christmas</b>"@christmas
-115| i:f111_mudanca,esq,1.1 ; @settings+-.1 f:meio "Sign out,<br><b>then erase</b>"+.1
+115| i:f111_mudanca,esq,1.1 ; @settings+-.1 f:abre "Sign out,<br><b>then erase</b>"+.1
 116| i:f02_caixafotos,esq,1.1 "Keep it, or<br><b>let it go?</b>"@keep ; @i'll+-.1 i:f07_escada,lento,1.1 ; @a#1+-.1 i:f116_borrado
 117| i:f116_borrado,in,1.2 "<u class=s>KEEP IT</u>"+.05 ; @next+-.1 i:f117_estac
 118| i:f117_estac,dir,1.15 "<u class=f>LET IT GO</u>"+.05 ; @next+-.1 i:f127_quarto,lento,1.1
