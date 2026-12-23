@@ -13,9 +13,13 @@ rng=np.random.default_rng(1);GR=[cv2.resize(rng.normal(0,1,(H//2,W//2)).astype(n
 GP=[np.clip(g*2.6,0,255).astype(np.uint8)[...,None].repeat(3,2) for g in GR];GN=[np.clip(-g*2.6,0,255).astype(np.uint8)[...,None].repeat(3,2) for g in GR];del GR
 yy,xx=np.mgrid[0:H//4,0:W//4].astype(np.float32);rr=((xx/(W/4)-.5)**2*1.1+(yy/(H/4)-.5)**2*1.3)
 VG8=(cv2.resize(np.clip(1.04-.55*rr,.6,1),(W,H))*255).astype(np.uint8)[...,None].repeat(3,2)
+# o fundo desfocado é calculado em meia resolução e só cresce no fim (sem diferença visível, metade do tempo)
+cheio=lambda f: f if f.shape[0]==H else cv2.resize(f,(W,H),interpolation=cv2.INTER_LINEAR)
+BGR=lambda g: cv2.cvtColor(g,cv2.COLOR_GRAY2BGR)
 def fin(f,n,vin=True):
-    if vin: f=cv2.multiply(f,VG8,scale=1/255)
-    return cv2.subtract(cv2.add(f,GP[n%5]),GN[n%5])
+    f=cheio(f)
+    if vin: cv2.multiply(f,VG8,f,scale=1/255)
+    cv2.add(f,GP[n%5],f);cv2.subtract(f,GN[n%5],f);return f
 _c={}
 def foto(nome):
     if nome not in _c:
@@ -84,7 +88,7 @@ def perspectiva(f,q,s,tx,ty,px,py,ry,rz):
     D=np.stack([X*s*K+px*W,Y*s*K+py*H],1).astype(np.float32);S=np.float32([[0,0],[w,0],[w,h],[0,h]]);sc=s*K;im=q
     if sc<.6: im=cv2.resize(q,None,fx=sc*1.15,fy=sc*1.15,interpolation=cv2.INTER_AREA);S=S*(sc*1.15)
     m=cv2.getPerspectiveTransform(S,D);R=8;m8=np.diag([1/R,1/R,1.])@np.array([[1,0,46*K],[0,1,70*K],[0,0,1.]])@m
-    sh=cv2.warpPerspective(im[...,3],m8,(W//R,H//R),flags=cv2.INTER_AREA);sh=cv2.GaussianBlur(sh,(0,0),64*K/R+.5);sh=cv2.resize(sh,(W,H));f=cv2.multiply(f,255-cv2.convertScaleAbs(sh,alpha=.66)[...,None].repeat(3,2),scale=1/255)
+    sh=cv2.warpPerspective(im[...,3],m8,(W//R,H//R),flags=cv2.INTER_AREA);sh=cv2.GaussianBlur(sh,(0,0),64*K/R+.5);sh=cv2.resize(sh,(f.shape[1],f.shape[0]));f=cheio(cv2.multiply(f,BGR(255-cv2.convertScaleAbs(sh,alpha=.66)),scale=1/255))
     x0,y0=np.maximum(np.floor(D.min(0)).astype(int)-2,0);x1,y1=np.ceil(D.max(0)).astype(int)+2;x1,y1=min(W,x1),min(H,y1)
     if x1<=x0 or y1<=y0: return f
     o=cv2.warpPerspective(im,np.array([[1,0,-x0],[0,1,-y0],[0,0,1.]])@m,(x1-x0,y1-y0),flags=cv2.INTER_LINEAR);r=f[y0:y1,x0:x1]
@@ -113,12 +117,12 @@ def fundo(nome,p,esc=.78,sig=8):
     if k not in _b:
         if len(_b)>6: _b.pop(next(iter(_b)))
         im,_=foto(nome);s=cv2.resize(im,(W//4,int(W//4*im.shape[0]/im.shape[1])),interpolation=cv2.INTER_AREA);_b[k]=cv2.convertScaleAbs(cv2.GaussianBlur(s,(0,0),sig*K+.1),alpha=esc)
-    im=_b[k];h,w=im.shape[:2];z=(4.35+.22*p);return cv2.warpAffine(im,np.float32([[z,0,W/2-w/2*z-22*K*4*(p-.5)],[0,z,H/2-h/2*z]]),(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
+    im=_b[k];h,w=im.shape[:2];z=(4.35+.22*p);return cv2.warpAffine(im,np.float32([[z/2,0,(W/2-w/2*z-22*K*4*(p-.5))/2],[0,z/2,(H/2-h/2*z)/2]]),(W//2,H//2),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
 _s={}
 def sombra(f,pos,op):
     if pos not in _s:
         g={'be':np.clip((yy/(H/4)-.38)/.62,0,1)*np.clip(1.3-xx/(W/4)*.8,0,1)*.68,'pe':np.clip((yy/(H/4)-.3)/.7,0,1)*.75}[pos];_s[pos]=cv2.resize(g,(W,H))
-    return cv2.multiply(f,(255*(1-_s[pos]*op)).astype(np.uint8)[...,None].repeat(3,2),scale=1/255)
+    return cv2.multiply(f,BGR(cv2.convertScaleAbs(_s[pos],alpha=-255*op,beta=255)),f,scale=1/255)
 HW={'direita':(1.42,1.52,1150,1000,(.38,.5)),'apaga':(1.42,1.52,1150,1000,(.38,.5)),'cima':(1.5,1.6,250,980,(.66,.5)),'baixo':(1.5,1.6,250,1080,(.66,.5)),'esquerda':(1.4,1.5,250,900,(.66,.5)),'acao':(1.5,1.6,250,800,(.66,.5)),'lados':(.80,.86,700,1332,(.5,.5)),'sos':(.84,.9,700,1332,(.29,.5)),'frozen':(.84,.9,700,1332,(.29,.5)),'redondo':(.84,.9,700,1332,(.29,.5))}
 def quadro(s,i,cap=None):
     N=max(1,round((s['fim']-s['ini'])*FPS));p=i/max(1,N-1);t=i/FPS;k=s['tipo'];bg=s.get('bg')
@@ -132,8 +136,8 @@ def quadro(s,i,cap=None):
         if im is not None: im=im if im.shape[2]==4 else cv2.cvtColor(im,cv2.COLOR_BGR2BGRA);s['_c']=cv2.resize(im,(1240,1240*im.shape[0]//im.shape[1]),interpolation=cv2.INTER_AREA)
         c=s['_c'];f=perspectiva(fundo(bg,p),c,1.08+.07*ez(p),c.shape[1]/2,c.shape[0]/2,.29,.5,-14+6*p,-2)
     elif k=='placar':
-        f=fundo(bg,p,.5,5);tm=min(.9,(s['fim']-s['ini'])*.4) if s['k'] else 0;q=int(t>=tm);f=cola(f,png(f"fr/p{s['id']}_{q}.png"),ez(t/.3),(1-ez(t/.35))*60*K,1+.02*max(0,1-abs(t-tm)/.2)*bool(s['k'])+.02*p)
-    elif k=='lista': f=cola(fundo(bg,p,.45,6),png('fr/li.png'),ez(t/.35),(1-ez(t/.4))*50*K,1.0)
+        f=cheio(fundo(bg,p,.5,5));tm=min(.9,(s['fim']-s['ini'])*.4) if s['k'] else 0;q=int(t>=tm);f=cola(f,png(f"fr/p{s['id']}_{q}.png"),ez(t/.3),(1-ez(t/.35))*60*K,1+.02*max(0,1-abs(t-tm)/.2)*bool(s['k'])+.02*p)
+    elif k=='lista': f=cola(cheio(fundo(bg,p,.45,6)),png('fr/li.png'),ez(t/.35),(1-ez(t/.4))*50*K,1.0)
     elif k=='qr': 
         if '_q' not in s: s['_q']=cv2.resize(cv2.imread(QR),(W,H),interpolation=cv2.INTER_AREA)
         return s['_q'].copy()
@@ -175,10 +179,10 @@ if SO:
             cv2.imwrite(f"{SAI}/{s['id']:04d}_{s['n']:03d}_{t:07.2f}.jpg",f,[1,86])
         if pr: pr.kill()
 else:
-    e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset',os.environ.get('PRE','veryfast'),'-crf',os.environ.get('CRF','21'),'-maxrate','15M','-bufsize','30M','-pix_fmt','yuv420p','-g','50','-threads','2',SAI],stdin=subprocess.PIPE)
+    e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset',os.environ.get('PRE','veryfast'),'-crf',os.environ.get('CRF','21'),'-maxrate','15M','-bufsize','30M','-vf','scale=out_color_matrix=bt709:out_range=tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-color_range','tv','-pix_fmt','yuv420p','-g','50','-threads','2',SAI],stdin=subprocess.PIPE)
     for s in L[a:b+1]:
         cap,pr=walt(s) if s['tipo']=='walt' else (None,None)
-        for i in range(round((s['fim']-s['ini'])*FPS)): e.stdin.write(quadro(s,i,cap).tobytes())
+        for i in range(round((s['fim']-s['ini'])*FPS)): e.stdin.write(memoryview(np.ascontiguousarray(quadro(s,i,cap))).cast('B'))
         if pr: pr.kill()
         print(s['id'],flush=True)
     e.stdin.close();e.wait();sys.exit(e.returncode)
