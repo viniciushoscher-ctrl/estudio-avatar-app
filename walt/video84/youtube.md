@@ -19,15 +19,15 @@ Dorothy, her sister and the thief are a dramatization, written to show the steps
 ## Chapters
 
 0:00 Sixty seconds ago
-0:55 10:14, the coffee counter
-3:06 10:16, borrow any phone
-5:37 10:17, what he does first
-8:02 10:19, the page that saves you
-10:54 10:35, cut the line
-12:06 10:40, did he see you type?
-14:29 11:05, the bank
-16:24 12:45, the police report
-18:12 3:00, what it's worth to him
+0:55 The coffee counter
+3:06 Borrow any phone
+5:37 What he does first
+8:02 The page that saves you
+10:54 Cut the line
+12:06 Did he see you type?
+14:29 The bank
+16:24 The police report
+18:12 What it's worth to him
 19:31 The next day, he writes to you
 22:34 The insurance
 23:43 24 hours later, the final score
