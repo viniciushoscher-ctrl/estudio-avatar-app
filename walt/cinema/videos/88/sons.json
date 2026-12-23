@@ -1,0 +1,335 @@
+{
+"ambiente": {
+"plateia": "estacao",
+"plateia_maos": "estacao",
+"plateia_riso": "bar",
+"vagao": "rua",
+"muletas": "rua",
+"hospital": "estacao",
+"caixa_correio": "vento",
+"nuvens": "vento",
+"varal": "vento",
+"estrela2": "rua",
+"telhado": "chuva",
+"urso": "grilos",
+"urso2": "grilos",
+"irma": "passaros2",
+"camera_varanda": "grilos",
+"campo_dia": "passaros",
+"barco_vira": "vento",
+"torre": "passaros2",
+"conchas_obs": "rua",
+"dobra_mesa": "rua",
+"beisebol": "bar",
+"porto": "vento",
+"baleia": "vento",
+"baleia2": "vento",
+"baleia3": "vento",
+"sanduiche": "vento",
+"tempestade": "vento",
+"aplauso": "bar",
+"filhote": "chuva",
+"abrigo": "passaros2",
+"rosa_azul": "passaros",
+"morango": "passaros",
+"grama": "passaros2",
+"casal_loja": "rua",
+"casa_praia": "vento",
+"borracharia": "rua",
+"torre_eiffel": "passaros",
+"calha": "passaros",
+"familia_cel": "bar",
+"tubarao": "chuva",
+"banco_caes": "bar",
+"editora": "estacao"
+},
+"efeito": {
+"papel": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+],
+"escreve": [
+"escreve",
+0,
+2.4,
+-23,
+0.2
+],
+"carteira_furto": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+],
+"ovo": [
+"fervura",
+0,
+4,
+-27,
+0
+],
+"potes": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+],
+"computador": [
+"teclado",
+2,
+4,
+-27,
+0
+],
+"cartao": [
+"400115",
+0,
+1.5,
+-24,
+0.2
+],
+"fatura": [
+"pagina",
+0,
+2,
+-23,
+0.15
+],
+"moedas": [
+"400115",
+0,
+1.5,
+-24,
+0.2
+],
+"selo": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+],
+"etiqueta": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+],
+"carimbo": [
+"405705",
+0,
+1.2,
+-20,
+0.2
+],
+"envelope": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+],
+"relogio": [
+"relogio",
+0,
+4,
+-26,
+0
+],
+"jornal": [
+"pagina",
+0,
+2,
+-23,
+0.15
+],
+"jornal_porto": [
+"pagina",
+0,
+2,
+-23,
+0.15
+],
+"almoco": [
+"405705",
+0,
+1.2,
+-20,
+0.05
+],
+"conchas": [
+"405705",
+0,
+1.2,
+-23,
+0.1
+],
+"editora": [
+"teclado",
+8,
+4,
+-28,
+0
+],
+"telefone_mesa": [
+"429144",
+0,
+0.6,
+-22,
+0.1
+],
+"escada": [
+"relogio",
+0,
+4,
+-26,
+0
+],
+"galo": [
+"405705",
+0,
+1.2,
+-18,
+0.05
+],
+"cofrinho": [
+"400115",
+0,
+1.5,
+-24,
+0.2
+],
+"carro_malas": [
+"porta",
+0,
+2.3,
+-24,
+0
+],
+"lente": [
+"pagina",
+0,
+2,
+-23,
+0.15
+],
+"botao_cel": [
+"foto",
+0,
+1.2,
+-22,
+0.5
+],
+"igreja_tel": [
+"sino_igreja",
+0,
+4,
+-29,
+0
+],
+"porta_fecha": [
+"porta",
+0,
+2.3,
+-22,
+0.2
+],
+"secretaria": [
+"fita",
+0,
+1.6,
+-24,
+0.1
+],
+"po": [
+"cafe",
+0,
+4.5,
+-25,
+0
+],
+"carro_quebrado": [
+"chuvacarro",
+0,
+4,
+-30,
+0
+],
+"leiteiro": [
+"405705",
+0,
+1.2,
+-22,
+0.1
+],
+"hospital": [
+"teclado",
+2,
+4,
+-27,
+0
+],
+"quatro": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+],
+"cartao_abajur": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+],
+"noticia": [
+"teclado",
+12,
+3,
+-30,
+0
+],
+"banco_porta": [
+"porta",
+0,
+2.3,
+-22,
+0.2
+],
+"moldura": [
+"429144",
+0,
+0.6,
+-22,
+0.1
+],
+"fotos_neto": [
+"teclado",
+2,
+4,
+-27,
+0
+],
+"mapa_casa": [
+"teclado",
+2,
+4,
+-27,
+0
+],
+"liga_cartao": [
+"429144",
+0,
+0.6,
+-22,
+0.1
+]
+}
+}
