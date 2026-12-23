@@ -25,7 +25,7 @@ def conteudo(id, k):
     """meio do que está escrito na tela quando ele ocupa só uma parte dela (conversa curta, lista pequena); None se a tela está cheia"""
     if (id, k) not in _ct:
         q = cv2.resize(cv2.imread(str(D / f"fr/f{id}_{k}.jpg"), 0), (122, 258), interpolation=cv2.INTER_AREA)[:, 10:112]
-        r = [y for y in range(14, 200) if int(q[y].max()) - int(q[y].min()) > 45]; _ct[(id, k)] = (r[0] + r[-1]) * 5. if r and r[-1] < 125 else None
+        r = [y for y in range(14, 200) if int(q[y].max()) - int(q[y].min()) > 45]; _ct[(id, k)] = (r[0] + r[-1]) * 5. if r and r[-1] < 160 else None
     return _ct[(id, k)]
 lado, fundo, lst, feito, run, est, ang, ant, titulo = "dir", None, None, 0, 0.0, None, 1, None, None
 VAR = [(-11, -1.5, 1.0), (9, 1.5, 1.08), (-7, 1, 1.14), (12, -1, 1.03)]
@@ -82,8 +82,8 @@ for i, c in enumerate(C):
     if c["tipo"] == "carimbo": T.append(dict(png=graf(f"t{c['id']}_0", k="carimbo", v=c["arg"][0], tit=c["txt"][0][0]), at=.05, pos="p", bate=1))
     if c["tipo"] == "numero": T.append(dict(png=graf(f"t{c['id']}_0", k="numero", v=c["arg"][0], tit=c["txt"][0][0]), at=0, pos="p"))
     if c["tipo"] == "placar":
-        a, b = map(int, c["arg"][0].split("/"))
-        for k in range(a + 1): T.append(dict(png=graf(f"t{c['id']}_{k}", k="placar", total=b, n=k, tit=c["txt"][0][0]), at=0 if k == 0 else round(.45 + .11 * k, 2), ate=round(.45 + .11 * (k + 1), 2) if k < a else None, pos="p", seco=k > 0))
+        a, b = map(int, c["arg"][0].split("/")); pq = min(.45, d * .2); ps = min(.11, (d - pq - .5) / max(1, a))   # cena curta: marca mais depressa
+        for k in range(a + 1): T.append(dict(png=graf(f"t{c['id']}_{k}", k="placar", total=b, n=k, tit=c["txt"][0][0]), at=0 if k == 0 else round(pq + ps * k, 2), ate=round(pq + ps * (k + 1), 2) if k < a else None, pos="p", seco=k > 0))
     if c["tipo"] == "mapa":
         k = int(c["arg"][0]); it = [[esc(z[0]), ""] for z in X["map"]["itens"]]
         T.append(dict(png=graf(f"t{c['id']}_0", k="lista", itens=it, n=k + 1, hot=[k + 1, k + 1]), at=0 if k == 0 else -1, pos="p"))

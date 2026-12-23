@@ -81,8 +81,8 @@ def fundo(nome, p, esc=.62, sig=9):
     if k not in _b:
         if len(_b) > 6: _b.clear()
         im, _ = foto(nome); s = cv2.resize(im, (W // 4, int(W // 4 * im.shape[0] / im.shape[1])), interpolation=cv2.INTER_AREA); _b[k] = cv2.convertScaleAbs(cv2.GaussianBlur(s, (0, 0), sig * K + .1), alpha=esc)
-    im = _b[k]; h, w = im.shape[:2]; z = 4.35 + .22 * p; M = np.float32([[z, 0, W / 2 - w / 2 * z - 88 * K * (p - .5)], [0, z, H / 2 - h / 2 * z]])
-    return cv2.warpAffine(im, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    im = _b[k]; h, w = im.shape[:2]; z = (4.35 + .22 * p) / 2; M = np.float32([[z, 0, W / 4 - w / 2 * z - 44 * K * (p - .5)], [0, z, H / 4 - h / 2 * z]])   # já é borrado: calcula em meia resolução
+    return cv2.resize(cv2.warpAffine(im, M, (W // 2, H // 2), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT), (W, H), interpolation=cv2.INTER_LINEAR)
 ST = cv2.resize(np.clip((yy / (H / 4) - .42) / .58, 0, 1) * np.clip(1.25 - xx / (W / 4) * .8, 0, 1) * .66, (W, H))
 def sombra_texto(f, op): return cv2.multiply(f, cv2.merge([(255 * (1 - ST * op)).astype(np.uint8)] * 3), scale=1 / 255)
 QRI = None
@@ -126,7 +126,7 @@ if os.environ.get("QUADROS"):
         if pr: pr.kill()
 else:
     e = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", os.environ.get("PRE", "veryfast"),
-        "-crf", os.environ.get("CRF", "20"), "-maxrate", "24M", "-bufsize", "48M", "-pix_fmt", "yuv420p", "-threads", "3", SAI], stdin=subprocess.PIPE)
+        "-crf", os.environ.get("CRF", "20"), "-maxrate", os.environ.get("TETO", "18M"), "-bufsize", "36M", "-pix_fmt", "yuv420p", "-threads", "3", SAI], stdin=subprocess.PIPE)
     for c in L[a:b + 1]:
         cap, pr = walt(c) if c["tipo"] in ("walt", "qr") else (None, None)
         for i in range(round((c["fim"] - c["ini"]) * FPS)): e.stdin.write(quadro(c, i, cap).tobytes())

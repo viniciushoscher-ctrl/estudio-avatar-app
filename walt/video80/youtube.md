@@ -43,4 +43,7 @@ The person in the example is invented. We don't show or recommend any people-sea
 • National Do Not Call Registry: https://www.donotcall.gov
 • USA.gov, how to freeze your credit for free: https://www.usa.gov/credit-freeze
 
-Archive footage: public domain and free licenses (list the files used here). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+🎵 Music: "Cheery Monday", "Lobby Time", "Carefree", "Bright Wish" and "Wholesome" by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
+Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.

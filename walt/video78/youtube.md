@@ -41,4 +41,7 @@ We say clearly what is confirmed by the FCC and the FTC, and what is only the mo
 • National Do Not Call Registry: https://www.donotcall.gov
 • Apple, screen, block and filter calls: https://support.apple.com/guide/iphone/block-filter-and-report-calls-iph3c4de2dbe/ios
 
-Archive footage: public domain and free licenses (list the files used here). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+🎵 Music: "Sweeter Vermouth", "Whiskey on the Mississippi", "Easy Lemon", "Bright Wish" and "Cheery Monday" by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
+Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.

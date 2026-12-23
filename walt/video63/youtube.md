@@ -59,7 +59,9 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 36:44 Level 5 Four letters, whole address
 38:05 Recap Five levels
 
-🎞️ Vintage scenes: public-domain films from the Prelinger Archives (archive.org).
+🎵 Music: "Bossa Antigua", "Dewdrop Fantasy", "Lobby Time", "George Street Shuffle" and "Local Forecast - Elevator" by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
 Walt's stories are told by the channel's presenter character.
 
 📚 Sources
@@ -76,21 +78,10 @@ Walt's stories are told by the channel's presenter character.
 - Learn about what's around you with Visual Intelligence: https://support.apple.com/guide/iphone/learn-visual-intelligence-iph12eb1545e/ios
 - Create your own emoji with Genmoji: https://support.apple.com/guide/iphone/create-your-own-emoji-with-genmoji-iph4e76f5667/ios
 - Apple Intelligence and privacy: https://support.apple.com/guide/iphone/apple-intelligence-and-privacy-iphe3f499e0e/ios
-- Search on iPhone: https://support.apple.com/guide/iphone/search-on-iphone-iph3c511548/ios
-- Use the basic calculator: https://support.apple.com/guide/iphone/use-the-basic-calculator-iph1ac0b5cc/ios
-- Type with the onscreen keyboard: https://support.apple.com/guide/iphone/type-with-the-onscreen-keyboard-iph3c50f96e/ios
-- Take a screenshot: https://support.apple.com/guide/iphone/take-a-screenshot-iphc872c0115/ios
-- Wake, unlock, and lock (Auto-Lock): https://support.apple.com/guide/iphone/wake-unlock-and-lock-iph5a0b5b9c5/ios
-- Adjust the screen brightness and color balance: https://support.apple.com/guide/iphone/adjust-screen-brightness-color-balance-iph60ba71065/ios
-- Save battery life with Power Modes: https://support.apple.com/guide/iphone/save-battery-life-with-power-modes-on-iphone-iphcab9aecd1/ios
-- Turn the iPhone flashlight on or off: https://support.apple.com/guide/iphone/turn-the-iphone-flashlight-on-or-off-iphf574afb44/ios
 - Turn a Focus on or off, or schedule it, on iPhone: https://support.apple.com/guide/iphone/turn-a-focus-on-or-off-iph5c3f5b77b/ios
 - Allow or silence notifications for a Focus (people, calls, repeated calls): https://support.apple.com/guide/iphone/allow-or-silence-notifications-for-a-focus-iph21d43af5b/ios
-- Set up a Focus on iPhone: https://support.apple.com/guide/iphone/set-up-a-focus-iphd6288a67f/ios
 - Turn Sleep Focus on or off on iPhone: https://support.apple.com/guide/iphone/turn-sleep-focus-on-or-off-iph7cdb86325/ios
 - Edit contacts on iPhone (Ringtone, Emergency Bypass): https://support.apple.com/guide/iphone/edit-contacts-iph89a9c71d8/ios
 - Dictate text on iPhone: https://support.apple.com/guide/iphone/dictate-text-iph2c0651d2/ios
 - Commands for dictating text (punctuation): https://support.apple.com/guide/iphone/commands-for-dictating-text-iph3bf19d7b9/ios
-- Type with the onscreen keyboard on iPhone: https://support.apple.com/guide/iphone/type-with-the-onscreen-keyboard-iph3c50f96e/ios
 - Change typing assistance options (Text Replacement, Auto-Correction): https://support.apple.com/guide/iphone/change-typing-assistance-options-iph6e86c4826/ios
-- Rotate your iPhone screen: https://support.apple.com/guide/iphone/rotate-your-iphone-screen-iph3badf94ec/ios
