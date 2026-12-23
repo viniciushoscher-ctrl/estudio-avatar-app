@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, segurando um caderninho, cara de "opa"; à esquerda, iPhone grande com o aviso "This password has appeared in a data leak" circulado em vermelho com seta. Texto: "LEAKED!".
 
-**Duração:** 32:25
+**Duração:** 32:56
 
 ## Descrição
 
@@ -19,17 +19,17 @@ No password shown in this video is real. Please don't use them.
 ## Chapters
 
 0:00 Where your old password has been
-0:54 The trip: Where Fluffy went
-4:28 Lesson 1: Has yours leaked?
-6:56 Lesson 2: The three big ones
-8:35 Lesson 3: Four words that don't belong together
-11:42 Lesson 4: Let the phone remember
-15:50 Lesson 5: The second lock
-19:15 Lesson 6: The notebook
-25:24 The final exam
-28:18 Four small weeks
-29:33 If somebody's already in
-30:33 The whole class on one page
+1:00 The trip: Where Fluffy went
+4:47 Lesson 1: Has yours leaked?
+7:15 Lesson 2: The three big ones
+8:54 Lesson 3: Four words that don't belong together
+12:01 Lesson 4: Let the phone remember
+16:09 Lesson 5: The second lock
+19:33 Lesson 6: The notebook
+25:42 The final exam
+28:36 Four small weeks
+29:51 If somebody's already in
+30:52 The whole class on one page
 
 ## 📚 Sources
 
