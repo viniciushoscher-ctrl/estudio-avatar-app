@@ -113,9 +113,9 @@ def quadro(s, i, cap=None):
     else:
         f = cap()
         if k == "walt":
-            z = s["z"] * (1 + .035 * p); dx = .19 * ez((t - .3) / .5) if s["qr"] else 0
+            z = s["z"] * (1 + .035 * p); dx = .19 * ez((t - .3 + s.get("qrd", 0)) / .5) if s["qr"] else 0
             if z > 1 or dx: ch, cw = H / z, LW / z; f = cv2.warpAffine(f, np.float32([[z, 0, -(LW - cw) / 2 * z - dx * LW], [0, z, -(H - ch) * .22 * z]]), (LW, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
-            if s["qr"]: f = qr(f, t)
+    if s.get("qr"): f = qr(f, t + s.get("qrd", 0))      # qrd: adianta (+) ou atrasa (-) a entrada do QR; 9 = já entrou na cena anterior
     f = fin(f, i, k != "walt")
     for x, arq in zip(s.get("txt", []), g.get("txt", [])):
         q = (t - x["at"]) / .28

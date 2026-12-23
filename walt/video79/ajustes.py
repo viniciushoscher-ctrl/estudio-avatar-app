@@ -11,3 +11,7 @@ print([(s['id'],s['passo'][:2],round(s['fim']-s['ini'],1)) for s in S if s['tipo
 S=json.load(open(p))
 for i in (411,412,413,417,418,422,428,432): assert S[i]['tipo']=='fone'; S[i]['cam']='Q'
 json.dump(S,open(p,'w'),ensure_ascii=False)
+
+# QR perto de 2:30: entra sobre a cozinha desfocada e continua no clipe do Walt (mais de 6 s na tela)
+S=json.load(open(p)); S[53].update(src='bh2',qr=True,qrd=-.5); S[54].update(qr=True,qrd=9,txt=[dict(html='My printable<br><b>workbook</b>',at=.3,pos='be')])
+json.dump(S,open(p,'w'),ensure_ascii=False)

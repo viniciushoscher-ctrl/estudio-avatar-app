@@ -28,3 +28,6 @@ if not any(x['t'] == 408.9 for x in _L):
     _L.sort(key=lambda x: x['t']); _a.write_text(_j.dumps(_e, ensure_ascii=False))
 S = json.load(open(p)); S[385]['txt'] = []; S[387]['txt'] = [dict(html='6. The<br><b>second lock</b>', at=.2, pos='be')]
 json.dump(S, open(p, 'w'), ensure_ascii=False)
+
+# QR cedo: entra na segunda metade do clipe anterior e continua, para ficar mais de 6 s na tela
+S = json.load(open(p)); S[45].update(qr=True, qrd=0); S[46]['qrd'] = 9; json.dump(S, open(p, 'w'), ensure_ascii=False)
