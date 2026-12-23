@@ -4,7 +4,8 @@ const b=await chromium.launch(),MI='file:///home/user/prod/walt/motor-iphone/',p
 await p.goto('file:///home/user/cine/fone/fone.html');await g.goto('file:///home/user/cine/fone/graf.html');for(const x of [p,g])await x.evaluate(()=>document.fonts.ready);await p.waitForTimeout(500);let q=null;
 if(L.some(s=>s.palco)){q=await b.newPage({viewport:{width:1300,height:2660}});await q.goto(MI+'palco.html');await q.evaluate(()=>document.fonts.ready);await q.addStyleTag({content:'html,body{background:transparent!important;width:1300px!important;height:2660px!important}#stage{background:transparent!important}#stage:after,#pill,#cards,#stamp{display:none!important}#phone{transform:none!important;left:650px!important;top:1330px!important;visibility:visible!important;box-shadow:0 0 0 4px #0c0c0d inset!important}'});
  const ev=JSON.parse(fs.readFileSync(WD+'eventos.json'));ev.eventos=ev.eventos.filter(e=>!['card','reveal','stamp'].includes(e.op));await q.evaluate(e=>window.iniciar(e),ev);await q.waitForTimeout(1500)}
-const vistos={};
+if(fs.existsSync(WD+'cor.txt')){const c=fs.readFileSync(WD+'cor.txt','utf8').trim();await g.evaluate(c=>document.documentElement.style.setProperty('--a',c),c)}
+
 for(const s of L){if(so&&!so.includes(s.id))continue;if(s.id%pt!==pa)continue;
  for(let i=0;i<(s.txt||[]).length;i++){await g.evaluate(o=>G(o),{k:'t',...s.txt[i]});await g.screenshot({path:`${D}t${s.id}_${i}.png`,omitBackground:true})}
  if(s.tipo==='graf')for(let n=0;n<s.est.length;n++){await g.evaluate(o=>G(o),s.est[n][1]);await g.screenshot({path:`${D}g${s.id}_${n}.png`,omitBackground:true})}

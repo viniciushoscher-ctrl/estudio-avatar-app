@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, iPhone grande com a tela Privacy & Security > Tracking e a chave verde "Allow Apps to Request to Track" circulada em vermelho com seta; Walt à direita, espantado, com a mão atrás da orelha. Texto vermelho gigante: "TURN OFF!". O detalhe circulado só é explicado no último capítulo.
 
-**Duração estimada:** 30:10 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 30:13 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -26,8 +26,8 @@ Menus shown are for iOS 27. On an older iPhone some names or features may be dif
 13:04 Yard 3: The ears that keep a recording
 17:35 Yard 4: The ears you let in
 22:35 The big question: So how did the ad know?
-26:38 The last one: The switch with no microphone
-28:31 Recap: One page to keep
+26:40 The last one: The switch with no microphone
+28:33 Recap: One page to keep
 
 ## 📚 Sources
 
@@ -46,8 +46,10 @@ Menus shown are for iOS 27. On an older iPhone some names or features may be dif
 • Apple, Control access to hardware features (orange dot): https://support.apple.com/guide/iphone/control-access-to-hardware-features-iph168c4bbd5/ios
 • Apple, Control app tracking permissions: https://support.apple.com/guide/iphone/control-app-tracking-permissions-iph4f4cbd242/ios
 • Apple, Control how Apple delivers advertising to you: https://support.apple.com/guide/iphone/control-how-apple-delivers-advertising-to-you-iphf60a6a256/ios
+• CBS News, the Siri settlement website and who could claim: https://www.cbsnews.com/news/lopez-voice-assistant-payout-settlement-website-lawsuit-apple-siri/
 • NBC, payments from the 95 million dollar Siri settlement: https://www.nbcchicago.com/news/tech/apple-settlement-95-million-payments/3897811/
-• Google and others respond to the 'Active Listening' pitch (Cox Media Group), summary of 404 Media's reporting: https://mezha.ua/en/2024/09/03/the-company-which-cooperates-with-facebook-google-and-amazon-is-listening-to-users-to-collect-data/
+• eMarketer, 'Active Listening' pitch deck prompts questions (Cox Media Group, reporting by 404 Media): https://www.emarketer.com/content/cox-media-active-listening-pitch-deck-ad-targeting-privacy
+• Gizmodo, the academics who tested whether your phone is secretly listening, and Google's answer: https://gizmodo.com/these-academics-spent-the-last-year-testing-whether-your-phone-is-secretly-listening-to-you-1826961188
 • TechTarget, Northeastern University study of 17,260 Android apps: https://www.techtarget.com/cybersecurity/news/252444355/Researchers-discover-Android-apps-spying-on-users-screens
 
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
