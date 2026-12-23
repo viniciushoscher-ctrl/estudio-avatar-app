@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, segurando a carteira com as duas mãos; à esquerda, iPhone grande com cartão na tela e um selo verde "SAFE", e ao lado um cartão-presente riscado de vermelho. Texto: "NOT THIS ONE!".
 
-**Duração estimada:** 35:51 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 30:21
 
 ## Descrição
 
@@ -19,14 +19,14 @@ The porch swing, the seller and the amounts are a made-up example. Rules can dif
 ## Chapters
 
 0:00 One porch swing, eight endings
-2:05 Step 1: The phone
-5:30 Step 2: The credit card
-9:43 Step 3: The debit card
-13:30 Step 4: The check
-16:22 Step 5: Cash
-18:31 Step 6: The payment app
-21:50 Step 7: The wire
-23:13 Step 8: The bottom
+1:50 Step 1: The phone
+4:55 Step 2: The credit card
+8:28 Step 3: The debit card
+11:35 Step 4: The check
+14:02 Step 5: Cash
+15:45 Step 6: The payment app
+18:31 Step 7: The wire
+19:48 Step 8: The bottom
 
 ## 📚 Sources
 
@@ -43,3 +43,6 @@ The porch swing, the seller and the amounts are a made-up example. Rules can dif
 • FBI Internet Crime Complaint Center: https://www.ic3.gov
 
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+
+Music: "Porch Swing Days - slower", "Porch Swing Days - faster", "Wholesome", "Americana", "Folk Round" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+Sound effects: FSD50K (CC0).

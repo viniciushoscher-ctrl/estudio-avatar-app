@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, mão espalmada de "pare"; à esquerda, iPhone com um aviso vermelho enorme "13 VIRUSES FOUND" e o dedo quase tocando. Texto: "DON'T TOUCH!".
 
-**Duração estimada:** 35:44 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 31:37
 
 ## Descrição
 
@@ -19,13 +19,13 @@ The messages, names, prices and stories in this video are made-up examples, writ
 ## Chapters
 
 0:00 The jury is you
-1:40 Case 1: The red page
-5:19 Case 2: The calendar
-8:26 Case 3: The renewal
-11:08 Case 4: The friendly caller
-14:48 Case 5: The cleaner app
-17:16 Case 6: The refund
-21:22 Case 7: The quiet one
+1:25 Case 1: The red page
+4:42 Case 2: The calendar
+7:39 Case 3: The renewal
+10:13 Case 4: The friendly caller
+13:33 Case 5: The cleaner app
+15:38 Case 6: The refund
+19:11 Case 7: The quiet one
 
 ## 📚 Sources
 
@@ -37,3 +37,6 @@ The messages, names, prices and stories in this video are made-up examples, writ
 • AARP Fraud Watch Network Helpline, 877-908-3360: https://www.aarp.org/money/scams-fraud/helpline/
 
 Archive footage: public domain and free licenses (list the files used here). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+
+Music: "Investigations", "Marty Gots a Plan", "Hidden Agenda", "Deliberate Thought", "Comfortable Mystery 4" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+Sound effects: FSD50K (CC0).
