@@ -34,6 +34,8 @@
 13 . img globo in "Looks <b>local</b>?"
 13 :Two lista codes 1
 13 :Two#3 lista codes 2
+13+ . walt v08/fala-104
+13+ . qr v08/fala-097
 14 . placar 0/9 "Nine calls. <b>Keep score.</b>"
 14 :make img guardanapo in "Had that one?<br><b>Make a mark</b>"
 14 :At img guardanapo dir z1.2
@@ -102,8 +104,7 @@
 38 . img secretaria78 esq z1.1 "Say it on your<br><b>greeting</b>"
 38 :And img chuva_passa in "Don’t <b>change</b><br>your number"
 38 :In img chuva_passa dir z1.2 "It <b>passes</b>"
-39 . walt v08/fala-104
-39+ . qr v08/fala-097
+39 . walt v05/fala-034 Scammers change their tricks all the time, so one switch is never the whole plan.
 40 . fone
 40 :A img carro_velho in "“Your <b>warranty</b>…”"
 40 :Press fone "Press <b>1</b>.<br>Or press <b>2</b>."

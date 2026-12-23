@@ -5,6 +5,8 @@ Tudo sai de um texto por vídeo, `walt/videoNN/cenas.txt`: cada fala do roteiro 
 A linguagem está no começo de `plano.py`; exemplos prontos: 61 (dia claro), 63 (filme, luz de fim de tarde), 78 (detetive dos anos 70), 80 (tarde de outono).
 O bloco `[estilo]` muda a cara do vídeo inteiro; `[imagens]`, `[listas]`, `[sons]` e `[musicas]` completam.
 
+O cartão do QR entra 0,9 s depois do começo do clipe e deve ficar de 6 a 8 s; o QR vai perto de 2:00.
+
 Ordem (T = pasta de trabalho fora do repositório, KIT = pasta com sfx/ e mus/):
 
 1. `python3 plano.py NN` confere tudo; `python3 gatilhos.py NN` acerta as palavras repetidas.
