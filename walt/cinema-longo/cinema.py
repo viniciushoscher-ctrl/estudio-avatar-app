@@ -37,7 +37,7 @@ def camera(nome, mov, p, t, z0=1.0, par=.011):
     return cv2.remap(im, cv2.resize(U, (W, H)), cv2.resize(V_, (W, H)), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
 def png(f):
     def faz():
-        im = cv2.imread(f, cv2.IMREAD_UNCHANGED); im = cv2.resize(im, (W, H), interpolation=cv2.INTER_AREA) if im.shape[0] != H else im
+        im = cv2.imread(f, cv2.IMREAD_UNCHANGED); im = cv2.cvtColor(im, cv2.COLOR_BGR2BGRA) if im.shape[2] == 3 else im; im = cv2.resize(im, (W, H), interpolation=cv2.INTER_AREA) if im.shape[0] != H else im
         im[..., :3] = cv2.multiply(im[..., :3], im[..., 3:].repeat(3, 2), scale=1 / 255); a = im[::4, ::4, 3]
         x, y, w, h = cv2.boundingRect(cv2.findNonZero(a)) if a.any() else (0, 0, 1, 1); x, y = max(0, x * 4 - 4), max(0, y * 4 - 4); return im[y:min(H, y + h * 4 + 8), x:min(W, x + w * 4 + 8)].copy(), x, y
     return cache(_p, f, 6, faz)
@@ -92,9 +92,13 @@ def fundo(nome, p, esc=.72, sig=8):
         im = cv2.imread(str(D / f"img/{nome}.png")); im = np.full((768, 1344, 3), 90, np.uint8) if im is None else im
         s = cv2.resize(im, (W // 4, int(W // 4 * im.shape[0] / im.shape[1])), interpolation=cv2.INTER_AREA); return cv2.convertScaleAbs(cv2.GaussianBlur(s, (0, 0), sig * K + .1), alpha=esc)
     im = cache(_b, (nome, sig, esc), 3, faz); h, w = im.shape[:2]; z = 4.35 + .22 * p
-    return cv2.warpAffine(im, np.float32([[z, 0, W / 2 - w / 2 * z - 88 * K * (p - .5)], [0, z, H / 2 - h / 2 * z]]), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    # fundo já desfocado: meia resolução e ampliação dão a mesma imagem na metade do tempo
+    return cv2.resize(cv2.warpAffine(im, np.float32([[z / 2, 0, (W / 2 - w / 2 * z - 88 * K * (p - .5)) / 2], [0, z / 2, (H / 2 - h / 2 * z) / 2]]), (W // 2, H // 2), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT), (W, H))
 SB = cv2.resize((np.clip((yy / (H / 4) - .42) / .58, 0, 1) * np.clip(1.25 - xx / (W / 4) * .8, 0, 1) * .66), (W, H))
-def sombra(f, op): return cv2.multiply(f, cv2.cvtColor((255 * (1 - SB * op)).astype(np.uint8), cv2.COLOR_GRAY2BGR), scale=1 / 255)
+_s = {}
+def sombra(f, op):
+    m = lambda: cv2.cvtColor((255 * (1 - SB * op)).astype(np.uint8), cv2.COLOR_GRAY2BGR)
+    return cv2.multiply(f, cache(_s, 1, 1, m) if op >= 1 else m(), scale=1 / 255)
 def quadro(s, i, cap=None):
     N = max(1, round((s["fim"] - s["ini"]) * FPS)); p = i / max(1, N - 1); t = i / FPS; tp = s["tipo"]
     if tp == "img": f = camera(s["src"], s["mov"], p, t + s["id"], s.get("z0", 1.0))
@@ -141,7 +145,7 @@ if __name__ == "__main__":
             try: os.close(os.open(tr, os.O_CREAT | os.O_EXCL))         # cada processo pega a próxima cena livre
             except FileExistsError: continue
             N = round((s["fim"] - s["ini"]) * FPS); tmp = o.with_suffix(".parcial.mp4")
-            e = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", os.environ.get("PRE", "veryfast"), "-crf", os.environ.get("CRF", "21"), "-pix_fmt", "yuv420p", "-g", "50", "-threads", "2", "-video_track_timescale", "12800", str(tmp)], stdin=subprocess.PIPE)
+            e = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "yuv420p", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", os.environ.get("PRE", "veryfast"), "-crf", os.environ.get("CRF", "21"), "-pix_fmt", "yuv420p", "-g", "50", "-threads", "2", "-video_track_timescale", "12800", str(tmp)], stdin=subprocess.PIPE)
             cap, pr = walt(s) if s["tipo"] == "walt" else (None, None)
-            for i in range(N): e.stdin.write(quadro(s, i, cap).tobytes())
+            for i in range(N): e.stdin.write(cv2.cvtColor(quadro(s, i, cap), cv2.COLOR_BGR2YUV_I420).data)
             e.stdin.close(); assert e.wait() == 0; pr and pr.kill(); tmp.rename(o); tr.unlink(); print(f"{j + 1}/{tot} cena {s['id']} {s['tipo']} {N}q", flush=True)
