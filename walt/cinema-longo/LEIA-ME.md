@@ -34,3 +34,7 @@ Usar sempre com "+" (`13+ . qr v05/fala-029`): sem o "+" ele fica pouco mais de 
 
 ## Tela do iPhone certa para a fala
 O celular fica na última tela aberta. Toda fala com `fone` precisa abrir a sua: `[a: go tela]` no começo e `[a: corta tela @palavra]` para trocar no meio (corte seco). Conferir todas as cenas `fone` em folha antes do 4K.
+
+## Trecho de correção curto (sem refazer o vídeo)
+Exemplo pronto: `walt/video63b` (duas falas e telas próprias em `telas/v63b.json`). Rode som, telas, grafs e cinema.py só nessas cenas; o encaixe entra no começo de uma cena do plano original (`ini`). Se esse ponto não for quadro-chave, refaça com cinema.py as cenas vizinhas até os quadros-chave.
+iOS 27: Text Size, Bold Text, Display Zoom e Liquid Glass ficam em Settings > Appearance. Telas `settings27`, `appearance27` e `liquidglass27`; `[a: arrasta Barra @palavra]` desliza a barra.

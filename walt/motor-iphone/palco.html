@@ -189,6 +189,8 @@ html,body{width:1920px;height:2160px;overflow:hidden;background:#000}
 #cards .card .r .s{justify-self:center;position:relative;width:186px;height:84px;border-radius:42px}
 #cards .card .r .s i{position:absolute;top:4px;width:114px;height:76px;border-radius:38px;background:#fff}
 #cards .card .hdr{display:grid;grid-template-columns:1fr 250px 250px;padding:0 40px;margin-bottom:22px;font:800 42px Inter;letter-spacing:2px;color:#cfd8e6;text-align:center}
+.barra{position:relative;height:14px;border-radius:7px;background:#48484A}.barra u{position:absolute;left:0;top:0;bottom:0;width:calc(var(--v)*100%);border-radius:7px;background:#0A84FF}
+.barra i{position:absolute;top:50%;width:112px;height:72px;margin:-36px 0 0 -56px;border-radius:36px;background:#fff;box-shadow:0 4px 16px rgba(0,0,0,.4)}.barra.dedo i:after{content:"";position:absolute;left:50%;top:50%;width:150px;height:150px;margin:-75px 0 0 -75px;border-radius:75px;background:rgba(255,255,255,.4);border:5px solid rgba(255,255,255,.8);box-sizing:border-box}
 </style></head><body>
 <div id="stage">
   <div id="pill"></div>
@@ -224,6 +226,7 @@ function gl(bg,svg){return `<svg class="ic" viewBox="0 0 87 87"><defs>${bg.start
 function grad(id,a,b){return `<linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`}
 function glg(id,a,b,svg){return `<svg class="ic" viewBox="0 0 87 87"><defs>${grad(id,a,b)}</defs><rect width="87" height="87" rx="20" fill="url(#${id})"/>${svg}</svg>`}
 const DRAWN={
+ aparencia:gl('#000','<rect x="1" y="1" width="85" height="85" rx="19" fill="#000" stroke="#333" stroke-width="2"/><circle cx="43.5" cy="43.5" r="24" fill="none" stroke="#fff" stroke-width="5"/><path d="M43.5 29a14.5 14.5 0 0 1 0 29z" fill="#fff"/><path d="M43.5 29a14.5 14.5 0 0 0 0 29" fill="none" stroke="#fff" stroke-width="4"/>'),
  person:gl('#8E8E93','<circle cx="43.5" cy="33" r="12" fill="#fff"/><path d="M20 68c3-14 13-20 23.5-20S64 54 67 68z" fill="#fff"/>'),
  key:gl('#8E8E93','<circle cx="34" cy="43.5" r="13" fill="none" stroke="#fff" stroke-width="6"/><path d="M46 43.5h24M60 43.5v10M68 43.5v7" stroke="#fff" stroke-width="6" stroke-linecap="round"/>'),
  card:gl('#8E8E93','<rect x="17" y="25" width="53" height="37" rx="6" fill="#fff"/><rect x="17" y="33" width="53" height="7" fill="#8E8E93"/>'),
@@ -404,6 +407,9 @@ window.render=function(t){
   }
   document.querySelectorAll('.tog').forEach(tg=>{const k=tg.dataset.k; let v=st.on[k]?1:0; const a=st.togAnim[k]; if(a) v=a.from+(a.to-a.from)*a.p;
     const g=[57,57,61].map((c,i)=>Math.round(c+([52,199,89][i]-c)*v)); tg.style.background=`rgb(${g})`; tg.querySelector('i').style.left=(4+v*64)+'px';});
+  // barra que desliza (Liquid Glass do iOS 27): <div class="barra" data-k="tela|Rótulo" data-de=".5"><u></u><i></i></div>; o valor vai em --v na tela
+  document.querySelectorAll('.barra').forEach(b=>{const k=b.dataset.k, a=st.togAnim[k], q=a?a.from+(a.to-a.from)*a.p:st.on[k]?1:0, de=+b.dataset.de, v=de+(1-de)*q;
+    b.closest('.scr').style.setProperty('--v',v); b.querySelector('i').style.left=(v*100)+'%'; b.classList.toggle('dedo',!!a);});
   document.querySelectorAll('.chk').forEach(c=>c.style.visibility=st.ck[c.dataset.c]?'visible':'hidden');
   document.querySelectorAll('[data-vk]').forEach(v=>v.textContent=st.vk[v.dataset.vk]);
   const ps=document.getElementById('pass'); ps.style.display=st.pass?'block':'none';

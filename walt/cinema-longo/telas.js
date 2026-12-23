@@ -25,7 +25,7 @@ const { chromium } = require('playwright'), fs = require('fs'), path = require('
         const h = document.getElementById('hl'), p = document.getElementById('tap'), on = h.style.display === 'block', tp = p.style.display === 'block'; h.style.opacity = on ? 1 : 0;
         const v = [...document.querySelectorAll('.scr')].filter(e => e.style.display !== 'none').map(e => e.id + e.style.transform + ((e.querySelector('.content') || {}).style || {}).transform).join('|');
         let z = v + h.style.cssText + p.style.cssText + ['pass', 'cc', 'menu', 'menubg', 'alert'].map(i => document.getElementById(i)).map(e => e.style.cssText + (e.style.display !== 'none' ? e.innerHTML : '')).join('')
-          + [...document.querySelectorAll('.scr')].filter(e => e.style.display !== 'none').map(e => [...e.querySelectorAll('.tog i,.chk,[data-vk]')].map(x => x.style.left + x.style.visibility + x.textContent).join()).join('');
+          + [...document.querySelectorAll('.scr')].filter(e => e.style.display !== 'none').map(e => [...e.querySelectorAll('.tog i,.barra i,.chk,[data-vk]')].map(x => (x.parentNode.className || '') + x.style.left + x.style.visibility + x.textContent).join()).join('');
         return { z, y: on ? parseFloat(h.style.top) + parseFloat(h.style.height) / 2 + 26 : tp && parseFloat(p.style.top) < 2500 ? parseFloat(p.style.top) + 26 : null, a: on ? parseFloat(h.style.height) : 0, tp }; }, c.ini + i / 25);
       if (r.z !== h0) { k++; await pg.screenshot({ path: `${F}f${c.id}_${k}.jpg`, type: 'jpeg', quality: 93 }); h0 = r.z; }
       m.push(k); y.push(r.y); q.push(r.tp ? 1 : 0);

@@ -1,0 +1,248 @@
+{
+ "telas": {
+  "settings27": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home",
+       "go": "wifi"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On",
+       "go": "bluetooth"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular",
+       "go": "cellular"
+      },
+      {
+       "l": "Personal Hotspot",
+       "ic": "hotspot",
+       "v": "Off"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery",
+       "go": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general",
+       "go": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility",
+       "go": "accessibility"
+      },
+      {
+       "l": "Action Button",
+       "ic": "actionbutton",
+       "go": "actionbutton"
+      },
+      {
+       "l": "Appearance",
+       "ic": "aparencia",
+       "go": "appearance27"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera",
+       "go": "camera"
+      },
+      {
+       "l": "Control Center",
+       "ic": "controlcenter",
+       "go": "controlcenter"
+      },
+      {
+       "l": "Display & Brightness",
+       "ic": "display",
+       "go": "display"
+      },
+      {
+       "l": "Home Screen & App Library",
+       "ic": "homescreen",
+       "go": "homescreen"
+      },
+      {
+       "l": "Search",
+       "ic": "search",
+       "go": "search"
+      },
+      {
+       "l": "Siri",
+       "ic": "aisiri"
+      },
+      {
+       "l": "StandBy",
+       "ic": "standby"
+      },
+      {
+       "l": "Wallpaper",
+       "ic": "wallpaper"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Notifications",
+       "ic": "notifications",
+       "go": "notifications"
+      },
+      {
+       "l": "Sounds & Haptics",
+       "ic": "sounds",
+       "go": "sounds"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus",
+       "go": "focus"
+      },
+      {
+       "l": "Screen Time",
+       "ic": "screentime",
+       "go": "screentime"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Face ID & Passcode",
+       "ic": "faceid",
+       "go": "facepass"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos",
+       "go": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy",
+       "go": "privacy"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Game Center",
+       "ic": "gamecenter"
+      },
+      {
+       "l": "iCloud",
+       "ic": "icloud",
+       "go": "icloud"
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "ic": "wallet",
+       "go": "wallet"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Apps",
+       "ic": "apps",
+       "go": "apps"
+      }
+     ]
+    }
+   ]
+  },
+  "appearance27": {
+   "title": "Appearance",
+   "de": [
+    "settings27",
+    "Appearance"
+   ],
+   "html": "<div class=\"grp\" style=\"padding:40px 0 0\"><div style=\"display:flex;justify-content:space-around\"><div style=\"text-align:center\"><div style=\"width:200px;height:400px;border-radius:36px;background:linear-gradient(#e9eef6,#c9d4e6);border:6px solid #3A3A3C\"></div><div style=\"font:400 44px Inter;margin-top:20px\">Light</div><div style=\"width:60px;height:60px;border-radius:30px;border:4px solid #636366;margin:20px auto 0\"></div></div><div style=\"text-align:center\"><div style=\"width:200px;height:400px;border-radius:36px;background:linear-gradient(#24305a,#0b0f20);border:6px solid #3A3A3C\"></div><div style=\"font:400 44px Inter;margin-top:20px\">Dark</div><div style=\"width:60px;height:60px;border-radius:30px;background:#0A84FF;margin:20px auto 0;display:flex;align-items:center;justify-content:center\"><svg width=\"32\" height=\"26\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/></svg></div></div></div><div style=\"height:40px\"></div><div class=\"row noic nochev\"><div class=\"l \">Automatic</div><div style=\"position:absolute;right:41px;top:50%;width:186px;height:84px;margin-top:-42px;border-radius:42px;background:#39393D\"><i style=\"position:absolute;top:4px;left:4px;width:114px;height:76px;border-radius:38px;background:#fff\"></i></div></div></div><div class=\"ft\">Auto-switches between light and dark based on sunrise or sunset.</div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Liquid Glass",
+       "v": "Default",
+       "go": "liquidglass27"
+      }
+     ],
+     "f": "Liquid Glass dynamically adapts to the content beneath."
+    },
+    {
+     "rows": [
+      {
+       "l": "Text Size"
+      },
+      {
+       "l": "Bold Text",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Display Zoom",
+       "v": "Default"
+      }
+     ],
+     "f": "Choose a view for iPhone. Larger Text shows larger controls. Default shows more content."
+    },
+    {
+     "h": "Accessibility Options",
+     "rows": [
+      {
+       "l": "Reduce Motion",
+       "tog": 0
+      }
+     ]
+    }
+   ]
+  },
+  "liquidglass27": {
+   "title": "Liquid Glass",
+   "de": [
+    "appearance27",
+    "Liquid Glass"
+   ],
+   "html": "<div style=\"position:relative;height:1000px;margin:20px 0 70px;border-radius:90px;overflow:hidden;background:#345\"><div style=\"background:rgba(30,30,32,calc(.12 + .8*var(--v)));border:3px solid rgba(255,255,255,.38);box-sizing:border-box;position:absolute;bottom:60px;height:136px;border-radius:68px;left:50px;width:136px\"><svg width=\"130\" height=\"130\" viewBox=\"0 0 26 26\"><path d=\"M7 9h12M9 13h8M11 17h4\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg></div><div style=\"background:rgba(30,30,32,calc(.12 + .8*var(--v)));border:3px solid rgba(255,255,255,.38);box-sizing:border-box;position:absolute;bottom:60px;height:136px;border-radius:68px;left:216px;right:50px;display:flex;align-items:center;padding-left:44px;font:400 52px Inter;color:#fff\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 20 20\" style=\"margin-right:24px\"><circle cx=\"8.5\" cy=\"8.5\" r=\"6.5\" stroke=\"#fff\" stroke-width=\"2.2\" fill=\"none\"/><path d=\"M13.5 13.5L18 18\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>Search</div></div><div class=\"grp\" data-l=\"Barra\" style=\"height:160px;display:flex;align-items:center;gap:76px;padding:0 50px\"><svg width=\"66\" height=\"54\" viewBox=\"0 0 22 18\" style=\"flex:none\"><rect x=\"1.5\" y=\"1.5\" width=\"14\" height=\"10\" rx=\"4\" fill=\"none\" stroke=\"#8E8E93\" stroke-width=\"1.6\"/><rect x=\"6\" y=\"6\" width=\"14.5\" height=\"10.5\" rx=\"4\" fill=\"none\" stroke=\"#8E8E93\" stroke-width=\"1.6\"/></svg><div class=\"barra\" style=\"flex:1\" data-k=\"liquidglass27|Barra\" data-de=\".5\"><u></u><i></i></div><svg width=\"66\" height=\"54\" viewBox=\"0 0 22 18\" style=\"flex:none\"><rect x=\"1.5\" y=\"1.5\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#8E8E93\" stroke=\"#8E8E93\" stroke-width=\"1.6\"/><rect x=\"6\" y=\"6\" width=\"14.5\" height=\"10.5\" rx=\"4\" fill=\"#8E8E93\" stroke=\"#1C1C1E\" stroke-width=\"1.6\"/></svg></div><div class=\"ft\">Clear is more transparent and tinted increases opacity, adding contrast to content and controls.</div>"
+  }
+ },
+ "cartoes": {},
+ "remendos": {
+  "settings": {
+   "Apple Intelligence & Siri": {
+    "l": "Siri",
+    "go": "siri"
+   },
+   "Notifications": {
+    "go": "notifs"
+   }
+  }
+ }
+}

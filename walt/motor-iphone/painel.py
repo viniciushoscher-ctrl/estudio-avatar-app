@@ -278,6 +278,8 @@ class Linha:
                 elif verbo == "hl": self.a_hl(n, arg, t, fim + 0.15)
                 elif verbo in ("on", "off"): self.a_tog(n, arg, 1 if verbo == "on" else 0, t, fim + 0.15)
                 elif verbo == "check": self.a_check(n, arg, t, fim + 0.15)
+                elif verbo == "arrasta":                     # desliza uma ".barra" da tela até o fim
+                    self.ev(t, "hl", l=arg); self.ev(t + 0.6, "tog", k=f"{self.scr}|{arg}", v=1, d=1.8); self.ev(fim + 0.15, "hl", l=None)
                 elif verbo == "tap": self.a_tap(n, arg, t, fim)
                 elif verbo == "hold": self.a_hold(n, arg, t, fim)
                 elif verbo == "card":
