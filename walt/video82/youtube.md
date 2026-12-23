@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, segurando um caderninho, cara de "opa"; à esquerda, iPhone grande com o aviso "This password has appeared in a data leak" circulado em vermelho com seta. Texto: "LEAKED!".
 
-**Duração estimada:** 36:03 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 32:25
 
 ## Descrição
 
@@ -19,13 +19,17 @@ No password shown in this video is real. Please don't use them.
 ## Chapters
 
 0:00 Where your old password has been
-1:08 The trip: Where Fluffy went
-4:45 Lesson 1: Has yours leaked?
-7:20 Lesson 2: The three big ones
-9:11 Lesson 3: Four words that don't belong together
-12:37 Lesson 4: Let the phone remember
-17:13 Lesson 5: The second lock
-20:58 Lesson 6: The notebook
+0:54 The trip: Where Fluffy went
+4:17 Lesson 1: Has yours leaked?
+6:46 Lesson 2: The three big ones
+8:24 Lesson 3: Four words that don't belong together
+11:42 Lesson 4: Let the phone remember
+15:50 Lesson 5: The second lock
+19:15 Lesson 6: The notebook
+25:24 The final exam
+28:18 Four small weeks
+29:33 If somebody's already in
+30:33 The whole class on one page
 
 ## 📚 Sources
 
@@ -37,4 +41,8 @@ No password shown in this video is real. Please don't use them.
 • Apple, about passkeys: https://support.apple.com/en-us/102195
 • Apple, share passwords with people you trust: https://support.apple.com/guide/iphone/share-passwords-iphe6b2b7043/ios
 
-Archival footage: Prelinger Archives, archive.org (public domain). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+Music: "I Can Feel it Coming" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
+
+Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.

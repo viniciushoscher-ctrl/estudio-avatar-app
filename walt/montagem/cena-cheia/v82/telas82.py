@@ -63,20 +63,26 @@ pes=lambda n,c,s:f'<div data-l="{n}" style="display:flex;align-items:center;gap:
 X['grupo']=pag('Family',cab('Members')+caixa('m',pes('Walt','#5b6478','Owner')+pes('Mary','#8a5a83','Member'))+cab('Shared Passwords')+caixa('s',item('Electric Company','Shared with Family','E','#e0a100')+item('Television','Shared with Family','T','#7b1fa2')))
 dv=lambda n,s,gl,a=0:f'<div data-l="{n}" style="display:flex;align-items:center;gap:36px;padding:40px 44px;border-bottom:2px solid #38383a"><div style="width:110px;height:110px;border-radius:28px;background:{"#5a1f1c" if a else "#2c2c2e"};display:flex;align-items:center;justify-content:center">{g(gl,"#ff453a" if a else "#fff",64)}</div><div style="flex:1;font:500 50px Inter;color:#fff">{n}<div style="font:400 40px Inter;color:{"#ff453a" if a else "#8e8e93"}">{s}</div></div></div>'
 G.update(cel2=('M8 3h8v18H8zM11 18h2',''),tab=('M5 3h14v18H5zM11 18h2',''),pc=('M3 5h18v11H3zM8 20h8M12 16v4',''));X['saida']=tela('<div style="position:absolute;left:70px;right:70px;top:260px;text-align:center;color:#fff"><div style="font:700 74px/1.15 Inter">Sign Out Other Devices?</div><div style="font:400 46px/1.4 Inter;color:#8e8e93;margin-top:30px">These devices are signed in to your Apple Account.</div></div><div style="position:absolute;left:50px;right:50px;top:660px">'+caixa('d',dv('Walt’s iPhone','This iPhone','cel2')+dv('Walt’s iPad','Kitchen','tab')+dv('Unknown PC','Last used yesterday','pc',1))+'</div><div data-l="Sign Out" style="position:absolute;left:70px;right:70px;top:1960px;border-radius:80px;background:#0a84ff;font:600 56px/150px Inter;color:#fff;text-align:center">Sign Out Other Devices</div><div style="position:absolute;left:70px;right:70px;top:2150px;font:500 52px Inter;color:#0a84ff;text-align:center">Don’t Sign Out</div>',bg='#000')
+# página de troca da própria loja (o modelo do motor é de um e-mail) e AutoFill já ligado
+if os.path.exists('eventos.json'):
+    B=json.load(open('eventos.json'))['telas'];tr=json.dumps({k:v for k,v in B['pwaccount'].items() if k!='de'},ensure_ascii=False).replace('Example Mail','Shoe Store').replace('mail.example.com','shoes.example')
+    tr=tr.replace('800 56px Inter;color:#0A84FF','800 56px Inter;color:#c2571a').replace('margin-top:60px;background:#0A84FF','margin-top:60px;background:#c2571a');X['troca']=json.loads(tr)
+    af=json.loads(json.dumps({k:v for k,v in B['autofill'].items() if k!='de'}));af['groups'][0]['rows'][0]['tog']=1;X['autofill2']=af
 json.dump(X,open('telas_extra.json','w'),ensure_ascii=False)
 # roteiro: (linha, palavra[#n] ou 0 = começo, tela, destaque, palavra do destaque)
 E=[(23,0,'home','Passwords','called'),(23,'open','unlock','Face ID','face'),
- (24,0,'home',0,0),(24,'pull','spot1',0,0),(24,'type','spot2',0,0),(24,'word','spot3','achado','passwords'),(24,'older','spot3','achado','older'),
+ (24,0,'home',0,0),(24,'pull','spot1',0,0),(24,'type','spot2',0,0),(24,'word','spot3','achado','passwords'),(24,'older','spot3','achado','older'),(24,'settings','settings',0,0),
  (25,0,'cofre','All','all'),(25,'codes',0,'Codes','codes'),(25,'security',0,'Security','security'),
  (26,0,'cofre','Security','security'),(26,'list','lista11','garden.example','reused'),(26,'easy',0,'lures.example','easy'),(26,'appeared',0,'shoes.example','appeared'),
  (28,0,'lista11','garden.example','reused'),(28,'crossword',0,'crossword.example','crossword'),(29,0,'lista11',0,0),
  (51,'visit','web1','oferta','offers'),(51,'face','webface',0,0),(51,'types','web2',0,0),
- (53,0,'cofre','Security','security'),(53,'pick','lista11','shoes.example','pick'),(53,'tap#2','det0','Change Password','change'),(53,'takes','pwaccount',0,0),
- (54,0,'pwaccount','Use Strong Password','use'),
- (55,0,'pwaccount',0,0),(55,'tap','lista11','shoes.example','name'),(55,'touch','det0','Password','password'),(55,'shows','det1','Password','shows'),
+ (52,0,'autofill2',0,0),(52,'delete',0,'Delete After Use','delete'),
+ (53,0,'cofre','Security','security'),(53,'pick','lista11','shoes.example','pick'),(53,'tap#2','det0','Change Password','change'),(53,'takes','troca',0,0),
+ (54,0,'troca','Use Strong Password','use'),
+ (55,0,'troca',0,0),(55,'tap','lista11','shoes.example','name'),(55,'touch','det0','Password','password'),(55,'shows','det1','Password','shows'),
  (56,0,'lista11',0,0),(56,'less','lista10',0,0),(56,'number','cofre4','Security','number'),
- (63,0,'cofre','Wi-Fi','wi'),(63,'open','wifis','Harper Home','tap'),(63,"there's",'wifi1','senha','password'),
- (64,0,'cofre',0,0),(65,'pick','seis0','pontos','six'),(65,'hint','seis3',0,0),
+ (63,0,'cofre','Wi-Fi','wi'),(63,'open','wifis','Harper Home','tap'),(63,"there's#2",'wifi1','senha','password'),
+ (64,0,'cofre',0,0),(64,'so','seis0','pontos','one#2'),(65,'pick','seis0','pontos','six'),(65,'hint','seis3',0,0),
  (69,0,'signin','Email & Phone Numbers','phone'),(69,'where','fones','velho','old'),(69,'add',0,'Add a Trusted Phone Number','add'),
  (73,0,'cofre','Codes','codes'),(73,'bit','codigos0','Email','bit'),(73,'text#2','codigos1',0,0),(73,'better','codigos2',0,0),
  (77,0,'cofre','Passkeys','it'),(77,'showing','chaves',0,0),
@@ -98,5 +104,7 @@ if os.path.exists('tempos.json'):
     a=q(65,'six')
     for i in range(1,4): poe.append([a+.5*i,'show',f'seis{i}',None])
     todo={l for l,w,*_ in E if w==0};L=[[T[str(l)]['ini']-.05,T[str(l)]['fim']+.05] for l in todo]+[[q(51,'visit'),T['51']['fim']],[q(65,'pick'),T['65']['fim']],[q(116,'sign#2'),T['116']['fim']]]
-    json.dump(dict(limpa=L,poe=sorted(poe,key=lambda x:x[0])),open('ajuste.json','w'),ensure_ascii=False);print('faltam palavras:',falta)
+    m=T['22']['ini']-274.28   # Settings › Apps › Passwords junto com a fala
+    MP=[[a+m for a in x] for x in((274.5,275.9,271.6,272.9),(276.4,278.4,272.95,274.4),(278.7,279.45,274.6,275.3),(280.3,280.6,277.0,277.3))]
+    json.dump(dict(mapa=MP,limpa=L,poe=sorted(poe,key=lambda x:x[0])),open('ajuste.json','w'),ensure_ascii=False);print('faltam palavras:',falta)
 print(len(X),'telas')
