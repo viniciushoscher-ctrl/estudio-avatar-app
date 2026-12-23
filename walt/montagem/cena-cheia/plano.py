@@ -1,5 +1,5 @@
 """python plano.py NN: plano.txt + tempos.json -> shots.json + eventos do celular"""
-import json,re,sys,difflib
+import os,json,re,sys,difflib
 V=sys.argv[1];RA='/home/user/estudio-avatar-app/walt';T=json.load(open('tempos.json'));C=json.load(open('config.json'))
 R=[l for l in open(f'{RA}/video{V}/roteiro.txt',encoding='utf-8').read().splitlines() if l.strip()]
 TELAS=json.load(open('telas.json'));LIS=json.load(open('listas.json'))
@@ -92,7 +92,26 @@ from pathlib import Path
 Lm=[re.sub(r'\[a: (card|reveal|stamp)[^\]]*\]|\[qr\]','',l) for l in R];F={};u=0
 for n in range(1,len(R)+1):
     d=T.get(str(n));F[n]=(d['ini'],d['fim']) if d else (u,u+.01);u=F[n][1]
-telas,extra=painel.carregar_telas(V);G=painel.Linha(V,Lm,F,telas,extra);ev=G.gerar();M=Path(RA)/'motor-iphone'
+telas,extra=painel.carregar_telas(V);G=painel.Linha(V,Lm,F,telas,extra);ev=G.gerar()
+def ajusta(ev,f='ajuste.json'):
+    """ajuste.json: mapa [t0,t1,n0,n1,filtro?] leva os eventos desse trecho para outro; poe [t,op,tela]; tira [t,op]. Serve para a tela não chegar depois da fala."""
+    if not os.path.exists(f): return ev
+    A=json.load(open(f));o=[dict(e) for e in ev]
+    for m in A.get('mapa',[]):
+        a,b,x,y=m[:4];n=0
+        for e,w in zip(o,ev):
+            if a-.06<=w['t']<=b+.06 and (len(m)<5 or m[4] in str(w.get('l') or '')+str(w.get('s') or '')): e['t']=round(x+(w['t']-a)*(y-x)/max(.01,b-a),2);n+=1
+        if not n: print('AVISO ajuste sem evento',m)
+    o=[e for e,w in zip(o,ev) if not any(a<=w['t']<=b for a,b in A.get('limpa',[]))]
+    for t,op in A.get('tira',[]): o=[e for e in o if not(abs(e['t']-t)<.06 and e['op']==op)]
+    o+=[dict(t=x[0],op=x[1],**({'s':x[2]} if x[2] else {}),**({'l':x[3]} if len(x)>3 and not x[2] else {})) for x in A.get('poe',[])]
+    return sorted(o,key=lambda e:e['t'])
+ev=ajusta(ev)
+if os.path.exists('telas_extra.json'): telas.update(json.load(open('telas_extra.json')))   # telas próprias do vídeo
+for k,v in telas.items():                                   # degradê com o mesmo id em duas telas some na segunda
+    for c in('over','html'):
+        if isinstance(v.get(c),str): v[c]=re.sub(r'(id="|url\(#)([\w-]+)',lambda m:m[1]+m[2]+'_'+k,v[c]) if 'url(#' in v[c] else v[c]
+M=Path(RA)/'motor-iphone'
 json.dump(dict(eventos=ev,telas=telas,cartoes={},resumo=[],fundo=None,card=None,icones=sorted(p.stem for p in (M/'icones').glob('*.png')),apps=sorted(p.stem for p in (M/'apps').glob('*.png')),palco_ini=0,palco_fim=fim),open('eventos.json','w'))
 for a in AV+G.avisos: print('AVISO',a)
 imgs={s['src'] for s in O if s['tipo']=='img'}|{s['bg'] for s in O if s.get('bg')};tem=set(json.load(open('p.json')))

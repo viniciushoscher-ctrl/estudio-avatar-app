@@ -44,7 +44,7 @@ W8 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
 45 | i envelope_photo lento "The note in<br>your <b>pictures</b>"@.4
 46 | i backlens in ; write: i backlens esq ; standing: i new_porch in "It saves <b>the place</b>"@.1
 47 | i porch_photo esq ; stranger: i buyer in ; lawn: i mower in ; sending: i new_porch esq "With your<br><b>address</b>"@.1
-48 | i detective esq ; open: f frente ; tap: f zoom ; map: f perto
+48 | i detective esq ; open: f frente ; tap: f zoom ; map: i road_map lento
 49 | f zoom ; tap: f frente ; options: f perto
 50 | f zoom ; note: f frente ; picture: i new_porch lento "Same picture.<br><b>No address.</b>"@.3
 51 | i buyer esq
@@ -150,7 +150,7 @@ W8 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
 152 | i workshop2 dir
 153 | f path
 154 | f zoom ; only: f frente
-155 | f path ; same: f zoom
+155 | i drawer_phone dir ; same: f zoom
 156 | i sunrise_bed in ; learns: i alarm dir ; holds: i nightstand dir "Waits at <b>80%</b>"@.2 ; finishes: i sunrise_bed esq "<b>100%</b> when you wake"@.2
 157 | i coffee_brew esq ; charge: i nightstand in ; nightstand: i nightstand esq
 158 | t lockhold nightstand notif ; charging: i leave_home esq ; touch: t lockhold2 nightstand notif "Touch and hold,<br><b>Charge Now</b>"@.2>dir

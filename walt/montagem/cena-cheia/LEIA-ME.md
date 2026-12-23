@@ -23,3 +23,10 @@ Tudo roda na CPU, sem custo. Rodar de dentro da pasta do vídeo, com a pasta `nu
 
 Imagens: FLUX.2-klein-4B (Apache 2.0). Efeitos: FSD50K (CC0). Música: "I Can Feel it Coming",
 Kevin MacLeod (incompetech.com), CC BY 4.0, com crédito obrigatório na descrição.
+
+## Conferir as telas do iPhone contra a fala
+1. `python ../nucleo/telas_folha.py /tmp/folhas` monta folhas com a tela de cada trecho e a fala embaixo. Tela parada, fora de hora ou diferente do que a fala diz aparece na hora.
+2. `ajuste.json` na pasta do vídeo corrige os tempos sem mexer no motor. Chaves: `limpa` ([[t0,t1]] apaga os eventos do intervalo), `mapa` ([t0,t1,n0,n1] leva os eventos para outro intervalo), `poe` ([t,op,tela,destaque] acrescenta) e `tira`.
+3. `telas_extra.json` traz telas próprias do vídeo e substitui as de mesmo nome. Exemplo de gerador: `v81/telas81.py` (menus de segurar o dedo, Central de Controle, tela bloqueada, câmera, Safari).
+4. `node ../nucleo/ver_telas.js` fotografa todas as telas de `telas_extra.json` em /tmp/vt.
+5. Depois de mudar, tire de `fr/` os `m*` antigos, rode `plano.py`, `motor.js` e `quadros.js` de novo e confira as folhas.
