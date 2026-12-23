@@ -10,7 +10,7 @@ def cena(n, img, tx, w):
     t = f' "{tx}"' if tx else ""
     if img == "#t": return f'l "x|0>{tx}"'
     if img.startswith("#lista"):
-        L = G["lista"][img.split()[1]]; ps = L["passos"].get(str(n), []); its = [("" if a.isdigit() else f"{a}: ") + (b if a.isdigit() else f"*{b}*") for a, b in L["itens"]]
+        L = G["lista"][img.split()[1]]; ps = L["passos"].get(str(n), []); its = [("" if a.isdigit() else a + (" " if a.endswith("?") else ": ")) + (b if a.isdigit() else f"*{b}*") for a, b in L["itens"]]
         ps = ps + [None] * (len(its) - len(ps)); return "l \"" + L["tit"] + "|" + "|".join(f"{anc(p)}>{i}" for p, i in zip(ps, its) if p) + '"'
     if img[0] == "@": return f"f {CAM[img]}".strip() + t
     return f"i {img}" + t + (f" >{anc(w)}" if w and tx else "")

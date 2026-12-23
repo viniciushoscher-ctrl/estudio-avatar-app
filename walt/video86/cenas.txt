@@ -102,7 +102,7 @@
 103: i m68 in "*Never* from~a link" / When@ i m68 lento / You're@ i bg1 dir "You’re *already*~in there!" / You@ i m68 dir
 104: i m29 dir "3. Somebody else’s~*computer*" / You@ i m69 in / And@ i m69 dir "*Still warm*"
 105: f L "Back to *test 1*" / It@ f alvo "Sign out~*from here*"
-106: i m70 in "An *old* mailbox?" / And@ i m70 dir / And#1@ i m34 lento / So@ i m08 in "Check it~or *close* it"
+106: i m70 in "An *old* mailbox?" / And#1@ i m70 dir / And#2@ i m34 lento / So@ i m08 in "Check it~or *close* it"
 107: i m62 dir "*Tell* everybody~first" / Give@ i b03 in "*One month*" / Whenever@ i m56 lento
 108: i m48 lento / then@ i m71 in "Turn out~the *light*"
 109: i m12 in / Think@ i m04 in "Only *an hour*?" / Did@ i j37 lento "Your *license*?"

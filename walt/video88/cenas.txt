@@ -72,7 +72,7 @@
 73: i jornal_porto "True stories have~*dull bits*" >dull / A#1@ i sanduiche "*Her sandwich*~got wet" >sandwich
 74: i urso "First,~*the false ones*" >false / And#1@ i bracos "Then you doubt~*the true ones*" >true / I@ i baleia "Not when~*there's a whale*" >whale
 75: i bracos "Believe *nothing*?" >nothing / But@ i tempestade "“*Probably~one of those videos*”" >probably / A@ i carro_malas "Doubting everything:~*just as easy to steer*" >steer
-76: l "The *whale*, checked|woman>Who?: *A woman with a name*|Nothing>Wants?: *Nothing*|No>Hurry?: *No*|paper>Who else?: *The paper, the coast guard*" / You@ i aplauso "You can~*clap*" >clap
+76: l "The *whale*, checked|woman>Who? *A woman with a name*|Nothing>Wants? *Nothing*|No>Hurry? *No*|paper>Who else? *The paper, the coast guard*" / You@ i aplauso "You can~*clap*" >clap
 77: l "The *answers*|doctor>The doctor: *MADE*|movie>The movie star: *MADE*|bear>The bear: *MADE*|news>The news: *MADE*|grandson>The grandson: *MADE*|whale's>The whale: *REAL*" / If#1@ i baleia3 "Missed the whale?~*Good company.*" >company
 78: i bis "*The encore*" >encore / And@ i moldura "Tricks that~*just sit there*" >sit / And#1@ i fios "They walk in~*behind the videos*" >behind
 79: i filhote / Share@ f L "“*Share this*…”" / But@ i computador "He was~*never there*" >never / And#3@ i mao_pede "*“Donate”*" >donate

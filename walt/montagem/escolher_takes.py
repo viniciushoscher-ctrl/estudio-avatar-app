@@ -20,7 +20,7 @@ def fecha():
     (BASE / "tons.json").write_text(json.dumps({n: m["tom"] for n, m in esc.items()}))
     print("refazer:", *sorted(int(n) for n, m in esc.items() if not ok(m)))
 def vozmin(m): return 0.72 if m["palavras"] >= 12 else 0.68 if m["palavras"] >= 8 else 0.58      # frase curta mede menos (menos de 2 s de voz)
-def ok(m): return m["texto"] >= 0.9 and m["voz"] >= vozmin(m) and abs(m["tom"]) <= 3 and m["buraco"] <= 1.0
+def ok(m): return m["texto"] >= 0.9 and m["voz"] >= vozmin(m) and abs(m["tom"]) <= 3 and m["buraco"] <= float(os.environ.get("BURACO", 1))   # no cinema-falas pode ser 1.5: a trilha.py encurta os silêncios
 def nota(m): return 20 * (1 - m["texto"]) + 30 * max(0, 0.80 - m["voz"]) + 0.6 * max(0, abs(m["tom"]) - 1) + 4 * max(0, m["buraco"] - 0.7)
 if PARTES > 1 and PARTE is None:     # reparte as linhas, junta os resultados
     fs = [subprocess.Popen([sys.executable, *sys.argv], env={**os.environ, "PARTE": str(i), "NT": "1", "OMP_NUM_THREADS": "1"}) for i in range(PARTES)]

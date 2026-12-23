@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, com uma lupa, olhando desconfiado; à esquerda, iPhone com a caixa de entrada aberta e dois olhos espiando atrás das cartas. Texto: "WHO'S READING?".
 
-**Duração estimada:** 35:55 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 31:07
 
 ## Descrição
 
@@ -19,14 +19,23 @@ The phone screens for Gmail and iCloud.com are simplified drawings, and the word
 ## Chapters
 
 0:00 The checkup
-4:20 Test 1: Who’s signed in
-6:46 Test 2: What happened lately
-8:55 Test 3: The carbon copy
-12:43 Test 4: The hidden rules
-16:24 Test 5: Who has a key
-18:19 Test 6: Apps that can read it
-19:55 Test 7: The way back in
-21:23 Test 8: The second lock
+3:53 Test 1: Who’s signed in
+6:02 Test 2: What happened lately
+7:57 Test 3: The carbon copy
+11:23 Test 4: The hidden rules
+14:34 Test 5: Who has a key
+16:12 Test 6: Apps that can read it
+17:35 Test 7: The way back in
+18:52 Test 8: The second lock
+19:38 The diagnosis
+20:05 The cure, in order
+23:11 After the cure
+24:48 If you're locked out
+25:37 How he got in
+27:08 Old mailboxes and papers
+28:40 Practice: You're the doctor
+29:51 The follow-up
+30:06 The checkup, on one page
 
 ## 📚 Sources
 
@@ -38,4 +47,7 @@ The phone screens for Gmail and iCloud.com are simplified drawings, and the word
 • Federal Trade Commission, how to recover your hacked email or social media account: https://consumer.ftc.gov/articles/how-recover-your-hacked-email-or-social-media-account
 • NIST, digital identity guidelines: passwords: https://pages.nist.gov/800-63-4/sp800-63b.html
 
-Archive footage: public domain and free licenses (list the files used here). Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+
+🎵 Music
+"Almost New", "Carefree", "Deliberate Thought", "Easy Lemon", "Fretless", "Inspired", "Porch Swing Days - slower", "Wholesome" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
