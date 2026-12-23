@@ -11,6 +11,7 @@ Ordem (T = pasta de trabalho fora do repositório, KIT = pasta com sfx/ e mus/):
 2. `./imagens.sh NN T/img`: imagens com FLUX.2-klein (Apache 2.0) na CPU, 1 a 2 min cada. Retoma sozinho. Com `vert_` no nome sai em pé. Não rodar com narração.
 3. `python som.py NN T`: tempos de cada palavra, voz final, legenda .srt.
 4. O bloco `[fotos]` do cenas.txt põe fotos nas telas (FaceTime, foto aberta). `python telas.py NN T` e `node telas.js T k 4` (k de 0 a 3, juntos): telas do iPhone.
+   No roteiro.txt, prenda cada toque à palavra falada: `[a: tap General @General]` (`@palavra#1` = segunda vez que ela aparece). Sem isso o toque cai no começo da fala e a tela não acompanha a voz.
 5. `python grafs.py NN T` e `node grafs.js T`: letreiros. Refaz só o que mudou.
 6. `python prof.py T`: profundidade das imagens, para o movimento de câmera.
 7. `python mix.py NN T KIT`: voz, ambiente, efeitos e música, a -14 LUFS.
@@ -20,3 +21,5 @@ Ordem (T = pasta de trabalho fora do repositório, KIT = pasta com sfx/ e mus/):
 
 Sons: FSD50K, só os CC0. Músicas: Kevin MacLeod (incompetech.com), CC BY 4.0, com crédito na descrição.
 Mídia não entra no repositório. `capa.png` é a capa da apostila, copiada da pasta do projeto.
+
+Depois de mudar cenas.txt ou uma tela: `./refaz.sh NN`. telas.js só refotografa cena que mudou de horário: se mudou só o desenho da tela, tire antes pasta/fr/fID.json.

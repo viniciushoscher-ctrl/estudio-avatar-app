@@ -347,7 +347,7 @@ function buildCards(){
 
 // ---------- estado e renderização determinística por tempo ----------
 let EV=[], SUM=[], BASE=0.7522;
-window.imagens=()=>Promise.all([...document.images].map(i=>i.complete&&i.naturalWidth?0:new Promise(r=>{i.onload=i.onerror=r;})));
+window.imagens=()=>Promise.all([...document.images].map(i=>i.complete?0:new Promise(r=>{i.onload=i.onerror=r;})));
 window.iniciar=(D)=>{
   EV=D.eventos; SUM=D.resumo||[]; T=D.telas; CARDS=D.cartoes||{}; ICONES=new Set(D.icones||[]); APPS=new Set(D.apps||[]);
   if(D.fundo) document.getElementById('stage').style.setProperty('--fundo',D.fundo);
