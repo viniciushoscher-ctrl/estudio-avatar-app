@@ -14,7 +14,7 @@ const graf=async o=>{const f=D+'g'+h8(JSON.stringify(o))+'.png';if(!fs.existsSyn
 const R={};let novas=0;
 for(const s of L){const r=R[s.id]={txt:[]};
  for(const x of s.txt||[])r.txt.push(await graf({k:'t',html:x.html,pos:x.pos}));
- if(s.tipo==='placar'){r.est=[];for(const n of s.n0?[s.n0-1,s.n0]:[0])r.est.push(await graf({k:'p',tit:s.tit,itens:s.itens,n}))}
+ if(s.tipo==='placar'){r.est=[];for(const n of s.n0?[s.n0-1,s.n0]:[0])r.est.push(await graf({k:'p',v:2,tit:s.tit,itens:s.itens,n}))}
  if(s.tipo==='trilha'){r.est=[];for(let n=0;n<=s.itens.length;n++)r.est.push(await graf({k:'r',tit:s.tit||'',itens:s.itens,n}))}
  if(s.tipo==='fone'&&(s.chat||s.saldo)){const N=Math.round((s.fim-s.ini)*25);r.q=[];r.alvo=[];let k=-1,f,y;
   for(let i=0;i<N;i++){const n=s.chat?s.passo.filter(x=>i/25>=x).length:0;if(n!==k){k=n;const o=s.chat?[s.nome,s.chat.slice(0,n)]:s.saldo;f='f'+h8(JSON.stringify(o))+'.png';y=await ch.evaluate(([c,o])=>c?C(...o):X(...o),[!!s.chat,o]);if(!fs.existsSync(D+f)){await ch.screenshot({path:D+f,omitBackground:true});novas++}}r.q.push(f);r.alvo.push(y?[600,Math.round(y)]:null)}}

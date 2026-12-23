@@ -1,0 +1,14 @@
+"""ajustes feitos à mão no plano do 86 depois de ver as cenas (rodar depois do plano.py e antes do telas.js)"""
+import json
+p = '/home/user/am86/shots.json'; S = json.load(open(p)); MOV = ['in', 'dir', 'lento', 'esq']
+def img(i, src, txt=None):                             # celular (ou figura) que não batia com a fala -> outra imagem
+    s = S[i]; keep = {k: s[k] for k in ('id', 'ini', 'fim', 'n')}; s.clear(); s.update(keep, tipo='img', src=src, mov=MOV[i % 4])
+    s['txt'] = [dict(html=txt, at=.2, pos='be')] if txt else []
+for i, src, t in [(9, 'm37', 'One little <b>rule</b>'), (28, 'm75', None), (93, 'j29', 'Your <b>grandson’s</b><br>old phone?'), (94, 'e06', 'Not a <b>spy</b>…'), (134, 'm27', None), (149, 'm17', None), (150, 'm30', None),
+                  (162, 'm19', None), (163, 'm32', None), (170, 'm73', 'That’s <b>healthy</b>'), (233, 'm73', 'Zero is <b>healthy</b>'), (287, 'm49', None), (292, 'm41', None), (384, 'm52', None),
+                  (459, 'm19', 'Back to <b>test 1</b>'), (460, 'm69', 'Sign out<br><b>from here</b>'), (488, 'm75', '<b>h.marsh</b>…'), (489, 'm17', None), (499, 'm52', None), (500, 'm19', 'Patient <b>4</b>'), (501, 'm27', None)]: img(i, src, t)
+for i in (70, 72, 73, 82, 83, 87, 90, 92, 105, 106, 133, 147, 148, 151, 161, 174, 176, 195, 230, 234, 252, 253, 271, 277, 279, 289, 294, 295, 301, 302, 321, 322, 331, 348, 366, 367, 379, 383):
+    assert S[i]['tipo'] == 'fone', i; S[i]['cam'] = 'Q'   # celular mais perto, letra maior
+for s in S:
+    if s['tipo'] == 'placar': s['tit'] = s['tit'].replace('<br>', ' ')
+json.dump(S, open(p, 'w'), ensure_ascii=False)
