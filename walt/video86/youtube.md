@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, com uma lupa, olhando desconfiado; à esquerda, iPhone com a caixa de entrada aberta e dois olhos espiando atrás das cartas. Texto: "WHO'S READING?".
 
-**Duração:** 31:07
+**Duração:** 31:18
 
 ## Descrição
 
@@ -19,23 +19,23 @@ The phone screens for Gmail and iCloud.com are simplified drawings, and the word
 ## Chapters
 
 0:00 The checkup
-3:53 Test 1: Who’s signed in
-6:02 Test 2: What happened lately
-7:57 Test 3: The carbon copy
-11:23 Test 4: The hidden rules
-14:34 Test 5: Who has a key
-16:12 Test 6: Apps that can read it
-17:35 Test 7: The way back in
-18:52 Test 8: The second lock
-19:38 The diagnosis
-20:05 The cure, in order
-23:11 After the cure
-24:48 If you're locked out
-25:37 How he got in
-27:08 Old mailboxes and papers
-28:40 Practice: You're the doctor
-29:51 The follow-up
-30:06 The checkup, on one page
+4:04 Test 1: Who’s signed in
+6:14 Test 2: What happened lately
+8:08 Test 3: The carbon copy
+11:34 Test 4: The hidden rules
+14:45 Test 5: Who has a key
+16:23 Test 6: Apps that can read it
+17:46 Test 7: The way back in
+19:03 Test 8: The second lock
+19:49 The diagnosis
+20:16 The cure, in order
+23:23 After the cure
+25:00 If you're locked out
+25:48 How he got in
+27:19 Old mailboxes and papers
+28:51 Practice: You're the doctor
+30:02 The follow-up
+30:17 The checkup, on one page
 
 ## 📚 Sources
 
