@@ -112,6 +112,7 @@ def quadro(s, i, cap=None):
         f = cola(f, camada("fr/" + g["est"][min(n, len(g["est"]) - 1)]), ez(t / .25), (1 - ez(t / .3)) * 60 * K, 1 + (.02 * max(0, 1 - (t - u) / .2) if k == "placar" else 0) + .02 * p)
     else:
         f = cap()
+        if k == "sub": return f                               # clipe pronto, já com letreiro
         if k == "walt":
             z = s["z"] * (1 + .035 * p); dx = .19 * ez((t - .3 + s.get("qrd", 0)) / .5) if s["qr"] else 0
             if z > 1 or dx: ch, cw = H / z, LW / z; f = cv2.warpAffine(f, np.float32([[z, 0, -(LW - cw) / 2 * z - dx * LW], [0, z, -(H - ch) * .22 * z]]), (LW, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
@@ -125,7 +126,8 @@ def quadro(s, i, cap=None):
     if s["id"] == L[-1]["id"] and N - i < 32: f = cv2.convertScaleAbs(f, alpha=max(0, (N - i - 3) / 29))   # o vídeo termina escurecendo
     return f
 def leitor(s):
-    if s["tipo"] == "walt": arq = CLIPES / f"{s['clipe']}-4k.mp4"; de = s["src"] + s["ini"] - s["base"]; vf = f"fps=25,scale={LW}:{H}:flags=area"
+    if s["tipo"] == "sub": arq = INS / f"sub-{s['clipe']}.mp4"; de = s.get("de", 0); vf = f"scale={LW}:{H}:flags=area"
+    elif s["tipo"] == "walt": arq = CLIPES / f"{s['clipe']}-4k.mp4"; de = s["src"] + s["ini"] - s["base"]; vf = f"fps=25,scale={LW}:{H}:flags=area"
     else: arq = PF / f"producao/cenas-arquivo/{s['arq']}.mp4"; de = s["de"]; vf = f"fps=25,crop='min(iw,ih*16/9*sar)':'min(ih,iw/16*9)',scale={LW}:{H}:flags=lanczos,setsar=1,unsharp=7:7:.6"
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-threads", "2", "-ss", f"{max(0, de):.3f}", "-i", str(arq), "-vf", vf, "-f", "rawvideo", "-pix_fmt", "bgr24", "-"], stdout=subprocess.PIPE); u = [None]
     def cap():
@@ -138,13 +140,13 @@ if FOTOS:
     Path(FOTOS).mkdir(exist_ok=True)
     for s in L[a:b + 1]:
         N = round((s["fim"] - s["ini"]) * FPS); i = int(N * .8); cap, pr = None, None
-        if s["tipo"] in ("walt", "filme"): cap, pr = leitor(dict(s, src=s.get("src", 0) + i / FPS, de=s.get("de", 0) + i / FPS))
+        if s["tipo"] in ("walt", "filme", "sub"): cap, pr = leitor(dict(s, src=s.get("src", 0) + i / FPS, de=s.get("de", 0) + i / FPS))
         cv2.imwrite(f"{FOTOS}/{s['id']:04d}.jpg", quadro(s, i, cap), [1, 85]); pr and pr.kill()
 else:
     e = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{LW}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", os.environ.get("PRE", "veryfast"), "-crf", os.environ.get("CRF", "20"),
         "-maxrate", os.environ.get("TETO", "9000") + "k", "-bufsize", "18000k", "-pix_fmt", "yuv420p", "-g", "50", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-threads", "3", SAI], stdin=subprocess.PIPE)
     for s in L[a:b + 1]:
-        cap, pr = leitor(s) if s["tipo"] in ("walt", "filme") else (None, None)
+        cap, pr = leitor(s) if s["tipo"] in ("walt", "filme", "sub") else (None, None)
         for i in range(round((s["fim"] - s["ini"]) * FPS)): e.stdin.write(quadro(s, i, cap).tobytes())
         pr and pr.kill(); print(s["id"], flush=True)
     e.stdin.close(); sys.exit(e.wait())

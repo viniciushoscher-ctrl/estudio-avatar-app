@@ -32,6 +32,9 @@ def acha(k, w, padrao):
     return next(i for i, x in enumerate(P[k]) if norm(x[0]) == norm(w))
 GAP, t, S, B = float(os.environ.get("GAP", .42)), 0.0, [], []
 for s in sequencia():
+    if s[0] == "sub":                                          # voz já no volume e no ritmo; começa num quadro
+        y, r = sf.read(INS / f"som/sub-{s[1]}-voz.wav", dtype="float32"); assert r == SR; y = y.mean(1) if y.ndim > 1 else y; p = json.loads((INS / "codigo/palavras.json").read_text())[f"{s[1]:03d}"]["p"]
+        t = round((t + GAP) * 25) / 25; B.append((t, y)); S.append(dict(tipo="sub", n=s[2], clipe=s[1], ini=round(t, 3), fim=round(t + len(y) / SR, 3), pal=[(w, round(t + x, 3)) for w, x, _ in p])); t += len(y) / SR; continue
     if s[0] == "fala":
         n = s[1]; k = f"n{n:03d}"; g = GAP + min(PAUSA[n - 1], 1.6) if S else 0; i = acha(k, s[2], 0); j = None; mx = .34; o = dict(tipo="fala", n=n)
     else:

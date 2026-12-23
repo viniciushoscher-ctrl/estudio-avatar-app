@@ -21,10 +21,13 @@ def clipe(s):
     m = re.match(r"([^<>]+)(?:<([^>]+))?(?:>(.+))?$", s)
     return m.group(1).replace("/fala-", "-"), m.group(1), m.group(2), m.group(3)
 
+INS = PF / "producao/ferramentas/pedido-inscricao"; SUB = CENA.get("inscricao")   # {"antes": linha, "clipe": N}: pedido de inscrição pronto (sub-N.mp4), encaixado antes da linha
+
 def sequencia():
-    """[(tipo, nome, ...)] na ordem do vídeo: ('fala', n, desde) ou ('walt', texto do clipe, n)"""
+    """[(tipo, nome, ...)] na ordem do vídeo: ('fala', n, desde), ('walt', texto do clipe, n) ou ('sub', N, n)"""
     a, l, d, out = CENA["antes"], CENA["no_lugar"], CENA.get("desde", {}), []
     for n in range(1, len(LINHAS) + 1):
+        if SUB and SUB["antes"] == n: out.append(("sub", SUB["clipe"], n))
         out += [("walt", c, n) for c in a.get(str(n), [])]
         if str(n) in l: out += [("walt", c, n) for c in l[str(n)]]
         else: out.append(("fala", n, d.get(str(n))))

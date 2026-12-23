@@ -42,6 +42,7 @@ def cala(t0, t1, volta=.8): vol(t0 - .35, t0, 1, 0); vol(t0, t1, 0, 0); vol(t1, 
 z = 0; ult = -9
 for i, s in enumerate(L):
     t = s["ini"]
+    if s["tipo"] == "sub": x = ler(INS / f"som/sub-{s['clipe']}-clique.wav"); a = int(t * SR); fx[a:a + len(x)] += x
     if s["tipo"] == "fone":
         for e in EV:
             if e["op"] == "tap" and t <= e["t"] + .1 < s["fim"]: poe(tq[z % 9], e["t"] + .1, -21 - z % 3); z += 1

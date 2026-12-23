@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) Walt à direita, uma sobrancelha levantada, apontando; à esquerda, iPhone com um vídeo de um "médico" sorridente e o rosto rachado como máscara. Texto: "REAL?".
 
-**Duração:** 30:35
+**Duração:** 31:03
 
 ## Descrição
 
@@ -19,21 +19,21 @@ The six videos, the doctor, the product and the people in the stories are made-u
 ## Chapters
 
 0:00 The first trick
-2:35 Trick 1: The kind doctor
-6:31 Trick 2: The generous star
-9:12 Trick 3: The bear on the trampoline
-11:08 YouTube's new label
-12:08 Trick 4: The breaking news
-15:09 Trick 5: The face on the call
-17:41 Trick 6: The whale
-19:22 The answers
-19:38 The encore: four fake pictures
-22:25 Find the first one
-23:50 Ask Gemini
-24:47 If you already bought it
-27:00 Before you pass it on
-28:01 Quick round
-29:34 The magic show, on one page
+2:39 Trick 1: The kind doctor
+6:48 Trick 2: The generous star
+9:30 Trick 3: The bear on the trampoline
+11:25 YouTube's new label
+12:26 Trick 4: The breaking news
+15:27 Trick 5: The face on the call
+17:59 Trick 6: The whale
+19:40 The answers
+19:55 The encore: four fake pictures
+22:43 Find the first one
+24:08 Ask Gemini
+25:05 If you already bought it
+27:18 Before you pass it on
+28:19 Quick round
+29:52 The magic show, on one page
 
 ## 📚 Sources
 

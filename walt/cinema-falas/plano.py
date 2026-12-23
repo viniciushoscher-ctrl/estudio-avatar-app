@@ -71,6 +71,7 @@ def cena(n, txt, t):
     return d
 for s in S:
     n = s["n"]
+    if s["tipo"] == "sub": OUT.append(dict(tipo="sub", ini=s["ini"], n=n, clipe=s["clipe"], base=s["ini"])); continue
     if s["tipo"] == "walt":
         x = dict(tipo="walt", ini=s["ini"], n=n, clipe=s["clipe"], src=s["src"], base=s["ini"], z=1.0, qr=s["qr"], txt=[])
         if s["clipe"] == CENA.get("nome_em"): x["txt"] = [dict(html="Walt Harper<small>Walter Harper Tips</small>", at=.05, pos="be")]

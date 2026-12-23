@@ -26,6 +26,7 @@ def tarefas():
         v, f, t = l.split("\t")[:3]; R[f"{v}/{f}"] = t
     J = []
     for s in sequencia():
+        if s[0] == "sub": continue
         if s[0] == "fala":
             n = s[1]; k = float(TONS.get(str(n), 0)); p = 2 ** ((-0.7 - float(np.sign(k)) * min(1.5, max(0.0, abs(k) - 1.0))) / 12)   # mesma regra do montar_b.py
             J.append((f"n{n:03d}", f"rubberband=pitch={p}:tempo=0.88:formant=preserved:pitchq=quality:window=standard,", str(BASE / f"linhas/fala-{n:03d}.wav"), TEXTO[n - 1]))
