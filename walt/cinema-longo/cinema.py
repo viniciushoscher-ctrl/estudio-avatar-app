@@ -95,7 +95,7 @@ def quadro(c, i, cap=None):
         f = camera(c["bg"], "lento", p, t + id, 1.05); f = cv2.convertScaleAbs(f, alpha=.72); d = max(.5, c["fim"] - c["ini"] - 1.0); u = min(1, max(0, (t - .8) / d)); R = int(230 * K); ce = (int(W * .86), int(H * .76))
         cv2.circle(f, ce, R, (60, 60, 60), int(44 * K), cv2.LINE_AA); cv2.ellipse(f, ce, (R, R), -90, 0, 360 * (1 - u), (31, 210, 255), int(44 * K), cv2.LINE_AA)
         for s in (-1, 1): cv2.rectangle(f, (int(ce[0] + s * 48 * K - 22 * K), int(ce[1] - 80 * K)), (int(ce[0] + s * 48 * K + 22 * K), int(ce[1] + 80 * K)), (255, 255, 255), -1)
-    elif tp in ("numero", "carimbo", "placar", "mapa", "lista", "guia"): f = fundo(c["bg"], (c["ini"] + t) % 30 / 30, .5 if tp in ("mapa", "lista") else .58, 5)
+    elif tp in ("numero", "carimbo", "placar", "duelo", "mapa", "lista", "guia"): f = fundo(c["bg"], (c["ini"] + t) % 30 / 30, .5 if tp in ("mapa", "lista") else .58, 5)
     elif tp == "qr" and t >= 1.3:
         if QRI is None: QRI = cv2.resize(cv2.imread(QR), (W, H), interpolation=cv2.INTER_AREA)
         z = 1 + .035 * min(1, (t - 1.3) / 7) + .05 * (1 - ez((t - 1.3) / .4)); return cv2.warpAffine(QRI, np.float32([[z, 0, W / 2 * (1 - z)], [0, z, H / 2 * (1 - z)]]), (W, H), flags=cv2.INTER_LINEAR)

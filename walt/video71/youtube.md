@@ -1,4 +1,4 @@
-# Vídeo 71 · formato D "Walt conversa" (Walt na câmera ~14 min)
+# Vídeo 71 · cinema, conversa na varanda
 
 **Título:** 30 Things I Wish Someone Told Me When I Got My First iPhone at 61
 
@@ -53,17 +53,23 @@ I got my first iPhone at 61, and I learned everything the hard way. A fake bank 
 
 • Apple, adjust text size: https://support.apple.com/en-us/102453
 • Apple, view or cancel subscriptions: https://support.apple.com/en-us/118428
-• Apple, screen unknown callers and Live Voicemail: https://support.apple.com/guide/iphone/iph3c99490c5/ios
-• Apple, unsend and edit messages: https://support.apple.com/en-us/102551
+• Apple, screen unknown callers: https://support.apple.com/en-us/111106
+• Apple, unsend and edit messages: https://support.apple.com/guide/iphone/unsend-or-edit-messages-iphe67195653/ios
 • Apple, back up with iCloud: https://support.apple.com/en-us/108366
-• Apple, recover deleted photos: https://support.apple.com/en-us/102536
+• Apple, recover deleted photos: https://support.apple.com/en-us/124460
 • Apple, Stolen Device Protection: https://support.apple.com/en-us/120340
 • Apple, Emergency SOS: https://support.apple.com/en-us/104992
 • Apple, Find My: https://support.apple.com/en-us/104978
-• Apple, Magnifier: https://support.apple.com/guide/iphone/iphfd5b7a5f6/ios
-• Apple, Sleep Focus: https://support.apple.com/en-us/108385
+• Apple, who can reach you during a Focus: https://support.apple.com/guide/iphone/allow-or-silence-notifications-for-a-focus-iph21d43af5b/ios
 • Apple Pay security and privacy: https://support.apple.com/en-us/101554
 • Apple, Legacy Contact: https://support.apple.com/en-us/102631
+• Apple, recover deleted text messages: https://support.apple.com/en-us/102615
+• Apple, FaceTime with Android or Windows: https://support.apple.com/en-us/109364
+• Apple, if your iPhone is lost or stolen: https://support.apple.com/en-us/101593
+• Apple, forgotten Apple Account password: https://support.apple.com/en-us/102656
 • FTC, phone scams and caller ID spoofing: https://consumer.ftc.gov/articles/phone-scams
+• FTC, fake family emergencies and cloned voices: https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes
+
+Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/): "Americana", "Laid Back Guitars", "Bass Walker", "Backed Vibes Clean", "George Street Shuffle", "Smooth Lovin", "Dreamer", "Bittersweet", "Fireflies and Stardust", "At Rest".
 
 Walt's stories are told by the channel's presenter character.

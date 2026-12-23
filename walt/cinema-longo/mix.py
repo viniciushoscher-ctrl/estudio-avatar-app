@@ -76,7 +76,7 @@ for i, c in enumerate(C):
     if tp == "numero":
         if t < 60: riser(t - .1, 2.1, -18); corta.append((t - .1, t + 1.0))
         grave(t + .04, -10 if t < 60 else -15, 58, 1.5)
-    if tp in ("placar", "lista", "mapa"):
+    if tp in ("placar", "duelo", "lista", "mapa"):
         for x in c["letras"]:
             if x.get("seco") or tp == "mapa": toque(t + max(0, x["at"]), -22, "marca")
     if prim and "Take a picture" in l: poe(F("398412"), c["fim"] - .5, -21, "obturador")

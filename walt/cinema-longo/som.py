@@ -87,7 +87,7 @@ for n, l in enumerate(L, 1):
     cs = [c for c in C if c["linha"] == n and not c["mais"]]; P = limpa(l).split(); k = f"{n:03d}"
     pt = tags(l, "p"); cab = bool(pt) and "  " in pt[0]
     folga = 0 if n == 1 else .62 if cab else .3
-    if "[pausa" in l and cs[0]["tipo"] != "pausa": folga = max(folga, .75 if float(tags(l, "pausa")[0]) < 1 else 1.3)
+    if "[pausa" in l and cs[0]["tipo"] != "pausa": pz = float(tags(l, "pausa")[0]); folga = max(folga, .75 if pz < 1 else pz if pz < 4 else 1.3)
     pos = [indice(P, c["gat"]) for c in cs] + [len(P)]; q = 0
     while q < len(cs):
         if cs[q]["tipo"] == "walt": INI.setdefault(n, clipe(cs[q], folga)); q += 1; folga = .22; continue
@@ -108,6 +108,11 @@ FPS = 25
 for i, c in enumerate(CEN):   # a cena entra um pouco antes da palavra; quadros exatos
     ant = .12 if i and c["linha"] != CEN[i - 1]["linha"] and c["tipo"] not in ("walt", "qr") else .02 if i else 0
     c["id"] = i; c["ini"] = round((c["ini"] - ant) * FPS) / FPS
+HORA = {}
+for c in CEN: HORA.setdefault(c["linha"], []).extend(c.get("pal", []))
+for c in CEN:   # letreiro preso a uma palavra ("@:palavra#k") vira atraso em segundos
+    for x in c["txt"]:
+        if isinstance(x[1], str): w = HORA[c["linha"]]; x[1] = round(max(.05, w[indice([p for p, _ in w], x[1])][1] - .06 - c["ini"]), 2)
 for i, c in enumerate(CEN): c["fim"] = CEN[i + 1]["ini"] if i + 1 < len(CEN) else round(fim * FPS) / FPS
 json.dump(CEN, open(D / "cenas.json", "w"), ensure_ascii=False, indent=0); json.dump(INI, open(D / "tempos.json", "w"))
 def ts(x): return f"{int(x // 3600):02d}:{int(x % 3600 // 60):02d}:{int(x % 60):02d},{int(x * 1000 % 1000):03d}"
