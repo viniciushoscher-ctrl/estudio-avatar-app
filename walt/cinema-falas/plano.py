@@ -5,6 +5,8 @@ cenas.txt:  N: [palavra[#k]@] tipo ... ["letreiro"] / ...
   p PLACAR n                    placar com n itens marcados          t "A|B|*C*"   caminho em letras enormes
   c CAM NOME "<recebida|>enviada|!aviso"   conversa no iPhone         x CAM "$valor|+variação|alerta"   aplicativo falso de investimento
   b PÁGINA                      página da apostila                   v [FILME INÍCIO]  filme de domínio público (sem nada: o próximo de montagem.json)
+  l "TÍTULO|palavra>item|0>item"   lista com título; cada item entra na palavra dele (0 = já aparece)
+  >palavra[#k] depois do letreiro de uma imagem: o letreiro entra nessa palavra
 letreiro: *amarelo*, ~ quebra a linha. Linha sem cena = iPhone, com câmera alternada."""
 from comum import *
 S = json.loads((T / "tempos.json").read_text()); FAL = {s["n"]: s for s in S if s["tipo"] == "fala"}
@@ -43,12 +45,15 @@ def quebra(s):
         else: l = (l + " " + w).strip()
     return "~".join("*" + x + "*" for x in r + [l])
 def cena(n, txt, t):
-    asp = re.findall(r'"([^"]*)"', txt); let = asp[0] if asp else None; p = re.sub(r'"[^"]*"', "", txt).split(); k = p[0]; d = dict(ini=t, n=n)
+    asp = re.findall(r'"([^"]*)"', txt); let = asp[0] if asp else None; p = re.sub(r'"[^"]*"', "", txt).split(); w = next((x[1:] for x in p if x[0] == ">"), None); p = [x for x in p if x[0] != ">"]; k = p[0]; d = dict(ini=t, n=n)
     if k == "i":
         if len(p) > 2: mv = p[2]
         else: mv = MOV[cont["mov"] % 4]; cont["mov"] += 1
         d.update(tipo="img", src=p[1], mov=mv)
-        if let: d["txt"] = [dict(html=html(let), at=.2, pos="be")]
+        if let: d["txt"] = [dict(html=html(let), at=max(.2, (quando(n, w, t - .4) or t) - t - .1) if w else .2, pos="be")]
+    elif k == "l":
+        q = [x.split(">", 1) for x in let.split("|")[1:]]; d.update(tipo="trilha", tit=html(let.split("|")[0]), itens=[html(b) for _, b in q], cru=[], passo=[]); u = t
+        for a, _ in q: u = u if a == "0" else max(u, (quando(n, a, u - .3) or u) - .05); d["passo"].append(0 if a == "0" else round(max(.05, u - t), 2))
     elif k == "f": d.update(tipo="fone", cam=p[1] if len(p) > 1 else None, let=let)
     elif k == "p": d.update(tipo="placar", nome=p[1], n0=int(p[2]), tit=html(let or ""))
     elif k == "t": d.update(tipo="trilha", itens=[html(x) for x in let.split("|")], cru=[re.sub(r"[*~]", "", x) for x in let.split("|")])
@@ -99,8 +104,10 @@ for s in OUT:
     while fila:
         x = fila.pop(0); d = x["fim"] - x["ini"]; t = corte(x["ini"], x["fim"], x["ini"] + d / max(2, round(d / (mx * .72)))) if d > mx else None
         if not t: R.append(x); continue
-        b = dict(x, ini=t); x = dict(x, fim=t); R.append(x)
-        if b["tipo"] == "img": b.update(txt=[], z0=1.0 if x.get("z0", 1) > 1 else 1.28, mov={"in": "esq", "lento": "dir", "dir": "lento", "esq": "in"}[x["mov"]])
+        b = dict(x, ini=t); x = dict(x, fim=t); R.append(x); tarde = []
+        if x["tipo"] == "img":       # letreiro que só entra depois do corte vai para a segunda metade
+            tarde = [dict(q, at=max(.2, q["at"] - (t - x["ini"]))) for q in x.get("txt", []) if q["at"] > t - x["ini"] - .8]; x["txt"] = [q for q in x.get("txt", []) if q["at"] <= t - x["ini"] - .8]
+        if b["tipo"] == "img": b.update(txt=tarde, z0=1.0 if x.get("z0", 1) > 1 else 1.28, mov={"in": "esq", "lento": "dir", "dir": "lento", "esq": "in"}[x["mov"]])
         if b["tipo"] == "fone": b.update(cam="C" if x.get("cam") == "alvo" else None, let="" if "chat" in b or "saldo" in b else None, pronto=1)
         if b["tipo"] == "papel": b.update(txt=[dict(q, at=-1) for q in b["txt"]])
         if b["tipo"] == "filme": b.update(txt=[], de=b["de"] + t - x["ini"])
@@ -123,7 +130,8 @@ for i, s in enumerate(R):
         ant = s["cam"]
     if s["tipo"] in ("fone", "papel", "placar", "trilha"):
         g = bgs(s["n"]); s["bg"] = g[s["n"] % len(g)]
-    if s["tipo"] == "trilha":
+    if s["tipo"] == "trilha" and not s["cru"] and s["tit"]: pass
+    elif s["tipo"] == "trilha":
         ps = [(norm(w), t) for w, t in FAL[s["n"]]["pal"]]; k = 0; s["passo"] = []
         for j, it in enumerate(s["cru"]):
             a = [norm(w) for w in it.split()]; h = next((x for x in range(k, len(ps)) if ps[x][0] == a[0] or (len(a) > 1 and ps[x][0] == a[1])), None)
