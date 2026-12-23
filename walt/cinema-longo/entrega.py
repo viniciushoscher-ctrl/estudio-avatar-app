@@ -7,10 +7,15 @@ sh = lambda *a: subprocess.run(a, capture_output=True, text=True, check=True); i
 dv, da = info(V, "v:0"), info(V, "a:0"); print("duração vídeo", dv, "som", da); assert abs(dv - da) < .3, "imagem e som com tamanhos diferentes"
 P = T / f"walt-v{nn}-1080p.mp4"
 if not P.exists():
-    t = T / "t.mp4"; r = subprocess.run(["ffmpeg", "-hide_banner", "-y", "-i", str(V), "-vf", "scale=1920:-2:flags=area,split[a][b];[b]scale=320:-2,blackdetect=d=0.4:pix_th=0.08,freezedetect=n=-70dB:d=3,nullsink;[a]hqdn3d=2:1.5:4:4", "-af", "ebur128=peak=true",
-        "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "1750k", "-bufsize", "6M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(t)], capture_output=True, text=True)
+    t = T / "t.mp4"; L = D / "leve.mp4"; pronta = L.exists(); fonte = L if pronta else V      # leve.mp4 sai junto com o 4K no rende.py
+    ve = "blackdetect=d=0.4:pix_th=0.08,freezedetect=n=-70dB:d=3"
+    cmd = ["-vf", "scale=320:-2," + ve, "-af", "ebur128=peak=true", "-f", "null", "-"] if pronta else ["-vf", f"scale=1920:-2:flags=area,split[a][b];[b]scale=320:-2,{ve},nullsink;[a]hqdn3d=2:1.5:4:4", "-af", "ebur128=peak=true",
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "1750k", "-bufsize", "6M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(t)]
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-y", "-i", str(fonte), *cmd], capture_output=True, text=True)
     assert r.returncode == 0, r.stderr[-600:]
-    e = r.stderr; print("pretos:", re.findall(r"black_start:\S+ black_end:\S+", e)[:9], "parados:", re.findall(r"freeze_start: \S+", e)[:9]); print(re.sub(r"\s+", " ", e[e.rindex("Integrated loudness"):][:500])); t.rename(P)
+    e = r.stderr; print("pretos:", re.findall(r"black_start:\S+ black_end:\S+", e)[:9], "parados:", re.findall(r"freeze_start: \S+", e)[:9]); print(re.sub(r"\s+", " ", e[e.rindex("Integrated loudness"):][:500]))
+    if pronta: assert abs(info(L, "v:0") - dv) < .1; shutil.copyfile(L, P)
+    else: t.rename(P)
 if "4k" not in sys.argv[4:]:
     for f in (P, D / f"v{nn}.srt"): shutil.copyfile(f, O / f.name); print(f.name, f.stat().st_size // 1_000_000, "MB")
     sys.exit()

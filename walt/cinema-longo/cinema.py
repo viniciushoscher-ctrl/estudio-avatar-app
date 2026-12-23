@@ -126,7 +126,8 @@ if os.environ.get("QUADROS"):
         if pr: pr.kill()
 else:
     e = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", os.environ.get("PRE", "veryfast"),
-        "-crf", os.environ.get("CRF", "20"), "-maxrate", os.environ.get("TETO", "9M"), "-bufsize", "27M", "-pix_fmt", "yuv420p", "-threads", "3", SAI], stdin=subprocess.PIPE)
+        "-crf", os.environ.get("CRF", "20"), "-maxrate", os.environ.get("TETO", "9M"), "-bufsize", "27M", "-pix_fmt", "yuv420p", "-threads", "3", SAI] + ([] if not os.environ.get("LEVE") else   # cópia leve 1080p para aprovação, junto com o 4K
+        ["-vf", "scale=1920:-2:flags=area,hqdn3d=2:1.5:4:4", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "1750k", "-bufsize", "6M", "-pix_fmt", "yuv420p", os.environ["LEVE"]]), stdin=subprocess.PIPE)
     for c in L[a:b + 1]:
         cap, pr = walt(c) if c["tipo"] in ("walt", "qr") else (None, None)
         for i in range(round((c["fim"] - c["ini"]) * FPS)): e.stdin.write(quadro(c, i, cap).tobytes())
