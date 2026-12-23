@@ -36,12 +36,12 @@
 36: i moedas "Every view:~*a few pennies*" >pennies / So@ i bravo "They only care~*that you're shouting*" >shouting / If@ i poe_celular "Ears red?~*Put it down.*" >down
 37: i celular_jardim "“What am I~*supposed to do now*?”" >supposed / If#1@ i dama_flutua "*Press here. Hurry.~Tell nobody.*" >hurry
 38: i dedao "*Thumb over~the button*" >thumb / Now@ i medico2 "Just some fellow,~*talking*" >talking / Take@ i casaco "The act~*falls over*" >falls
-40: i irma "*TRICK 3*~The bear" >third / It's@ i camera_varanda / And@ i urso "A bear.~*A trampoline.*" >trampoline / And#1@ i urso2 "3 rabbits,~*waiting their turn*" >rabbits
+40: i irma "*TRICK 3*~The bear" >third / It's@ i camera_varanda / And@ i urso "A bear.~*A trampoline.*" >trampoline / And#2@ i urso2 "3 rabbits,~*waiting their turn*" >rabbits
 41: i urso2 / It@ f L "*4 million* views" / So@ i plateia_maos "*Hands up*" >Hands
 42: l "x|0>*MADE*" / I@ i irma "I *wanted it*, too" >wanted / Why's@ i urso "Night. Fuzzy.~*It hides mistakes.*" >hides / We@ i camera_varanda "Bad, in just~*the right way*" >right
 43: i urso2 "A few *seconds*" >seconds / A#1@ i coelhos "One rabbit~*becomes two*" >rabbits / So@ i fios "That's where~*the wires came loose*" >wires
 44: i b_palco "*Too perfect*?" >perfect / Somebody@ i fumaca "Something to hide?~*Lights down.*" >lights / A@ i campo_dia "Not at *noon*,~in a field" >noon / He@ i dama_flutua
-45: i irma "*Laugh.*~Nobody's hurt." >laugh / It@ i urso "It gets you~*used to it*" >used / And#1@ i urso_jaleco "Then one wears~*a white coat*" >eleventh
+45: i irma "*Laugh.*~Nobody's hurt." >laugh / It@ i urso "It gets you~*used to it*" >used / And#3@ i urso_jaleco "Then one wears~*a white coat*" >eleventh
 46: i coelho "Use the bears~*for practice*" >practice / When@ i natacao "Ask,~*just for fun*" >fun / You@ i barco_vira "Not on the day~*the boat goes over*" >boat
 47: f L "Look for~*a label*" / Since@ f L "Right *below*~the video" / On#1@ f alvo
 48: f L / And@ f alvo / Either@ i celular_jardim "*Before* the~handkerchief" >handkerchief
