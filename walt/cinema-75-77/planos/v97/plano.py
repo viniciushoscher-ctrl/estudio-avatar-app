@@ -213,6 +213,10 @@ A(126,I('familia_carro','in'),('at the drugstore',I('farmacia','in')),('waiting 
 A(127,I('golpista_terno','in'),("He doesn't only",I('maquina','dir')),("He's got",I('golpista_terno','lento',z0=1.2)),('and your real',I('banco_rua','in')),('I wrote',I('w_caderno','lento')),("That's the next",gt('banco_rua','Next: what your bank<br>will <b>never say</b>',320)),('If you hear',I('dot_desliga','dir',tx('<b>Hang up</b>','hang'))))
 A('v08/fala-111',WL(1.0))
 A(128,url('envelope_lapis',(0,dict(tit='You know <b>how to check</b>',u=G97)),tam=165),("I'm Walt",I('w_varanda','in')),('Go easy',I('meters_fila','lento')),('And if you see',I('senhora_maquina','lento')),('you know what',I('w_varanda','lento')))
+ALIAS=dict(estadio='cinema_ticket',telhado='casa_simples',igreja='grupo_igreja',atendente_noite='atendente',garconete_ri='garconete',casal_rest='restaurante',dot_telefona_ri='dot_ri',mesa_vazia='restaurante',lixo_cartao='cartao_qr',dot_dorme='dot_ombros',natal_tv='controle_mao',earl_preocupado='earl_controle',recepcao='hotel_mesa',homem_hotel='hotel_tv',funcionaria_sai='relogio_parede',guarda_olha='guarda',dot_corredor='dot_colega',dot_procura_cel='dot_computador',senhora_rosto='senhora_maquina',sala_espera='farmacia',biscoito='cafe',chaves_carro='chaves',policial='policial_meter',carta_correio='caixa_correio',oculos_carro='dot_meter_chuva',dot_menu_cel='menu_mesa',filha_abraco='filha_dot',earl_scan_tv='tv_qr',dot_scan_cartao='cartao_qr',prima='havai',trofeu='menina_danca',bananal='banana',golpistas_sala='golpista_terno')     # cenas curtas que usam a foto de outra
+for c in P.P:
+    for k in('src','bg'):
+        if c.get(k) in ALIAS: c[k]=ALIAS[c[k]]
 L=P.lista()
 F0=[]
 for n in range(1,len(LN)+1):
