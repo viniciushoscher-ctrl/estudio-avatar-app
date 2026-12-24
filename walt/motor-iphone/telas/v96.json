@@ -1,261 +1,5 @@
 {
  "telas": {
-  "set96": {
-   "title": "Settings",
-   "groups": [
-    {
-     "rows": [
-      {
-       "l": "Airplane Mode",
-       "tog": 1
-      },
-      {
-       "l": "Wi-Fi",
-       "v": "Home"
-      },
-      {
-       "l": "Bluetooth",
-       "v": "On"
-      },
-      {
-       "l": "Cellular"
-      },
-      {
-       "l": "Battery"
-      }
-     ]
-    },
-    {
-     "rows": [
-      {
-       "l": "General"
-      },
-      {
-       "l": "Accessibility"
-      },
-      {
-       "l": "Emergency SOS"
-      }
-     ]
-    }
-   ]
-  },
-  "cell96": {
-   "title": "Cellular",
-   "groups": [
-    {
-     "rows": [
-      {
-       "l": "Cellular Data",
-       "tog": 1
-      },
-      {
-       "l": "Cellular Data Options",
-       "v": "Roaming Off"
-      },
-      {
-       "l": "Wi-Fi Calling",
-       "v": "Off"
-      },
-      {
-       "l": "SIM PIN"
-      }
-     ]
-    },
-    {
-     "h": "SIMs",
-     "rows": [
-      {
-       "l": "Primary",
-       "v": "Off"
-      },
-      {
-       "l": "Add eSIM",
-       "blue": 1
-      }
-     ]
-    }
-   ]
-  },
-  "line96": {
-   "title": "Primary",
-   "de": [
-    "cell96",
-    "Primary"
-   ],
-   "groups": [
-    {
-     "rows": [
-      {
-       "l": "Turn On This Line",
-       "tog": 0
-      }
-     ]
-    },
-    {
-     "rows": [
-      {
-       "l": "Cellular Plan Label",
-       "v": "Primary"
-      },
-      {
-       "l": "Wi-Fi Calling",
-       "v": "Off"
-      },
-      {
-       "l": "SIM PIN"
-      }
-     ]
-    }
-   ]
-  },
-  "wifi96": {
-   "title": "Wi-Fi Calling",
-   "de": [
-    "cell96",
-    "Wi-Fi Calling"
-   ],
-   "groups": [
-    {
-     "rows": [
-      {
-       "l": "Wi-Fi Calling on This iPhone",
-       "tog": 0
-      }
-     ],
-     "f": "Your phone asks for a street address, so that 911 can find you."
-    }
-   ]
-  },
-  "about96": {
-   "title": "About",
-   "groups": [
-    {
-     "rows": [
-      {
-       "l": "Name",
-       "v": "Walt’s iPhone"
-      },
-      {
-       "l": "iOS Version",
-       "v": "27.2"
-      }
-     ]
-    },
-    {
-     "h": "eSIM",
-     "rows": [
-      {
-       "l": "Network",
-       "v": "SOS"
-      },
-      {
-       "l": "Carrier",
-       "v": "68.0"
-      }
-     ]
-    }
-   ]
-  },
-  "sospage96": {
-   "title": "Emergency SOS",
-   "groups": [
-    {
-     "rows": [
-      {
-       "l": "Call with Hold and Release",
-       "tog": 1
-      }
-     ],
-     "f": "Press and hold the side button and either volume button."
-    },
-    {
-     "rows": [
-      {
-       "l": "Call with 5 Presses",
-       "tog": 0
-      }
-     ],
-     "f": "Quickly press the side button five times."
-    }
-   ]
-  },
-  "vz96": {
-   "title": "Security",
-   "groups": [
-    {
-     "h": "Verizon app: Edit profile and settings",
-     "rows": [
-      {
-       "l": "SIM Protection",
-       "tog": 0
-      },
-      {
-       "l": "Number Lock",
-       "tog": 0
-      }
-     ],
-     "f": "Two switches. One for the SIM, one for the number."
-    }
-   ]
-  },
-  "att96": {
-   "title": "Wireless account lock",
-   "groups": [
-    {
-     "h": "AT&T app: the little person at the top",
-     "rows": [
-      {
-       "l": "Wireless Account Lock",
-       "tog": 0
-      }
-     ],
-     "f": "One switch for every line on the account."
-    }
-   ]
-  },
-  "tm96": {
-   "title": "Security",
-   "groups": [
-    {
-     "h": "T-Life app: Manage, then the gear",
-     "rows": [
-      {
-       "l": "SIM Protection",
-       "tog": 0
-      },
-      {
-       "l": "Port Out Protection",
-       "tog": 0
-      }
-     ],
-     "f": "Check each line on the account."
-    }
-   ]
-  },
-  "pwcode96": {
-   "title": "Email account",
-   "app": "Passwords",
-   "groups": [
-    {
-     "rows": [
-      {
-       "l": "User Name",
-       "v": "walt"
-      },
-      {
-       "l": "Password",
-       "v": "••••••••"
-      },
-      {
-       "l": "Verification Code",
-       "v": "412 906"
-      }
-     ],
-     "f": "The code changes every thirty seconds, on this phone."
-    }
-   ]
-  },
   "settings": {
    "title": "Settings",
    "root": true,
@@ -491,942 +235,1527 @@
      "Music"
     ]
    ]
+  },
+  "set96": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "barra": "auto:air96",
+   "abre": "show",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 1,
+       "k": "air96"
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular",
+       "go": "cell96"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy"
+      }
+     ]
+    }
+   ]
+  },
+  "setsos": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "barra": "SOS",
+   "abre": "show",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0,
+       "k": "airs"
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular",
+       "go": "cell96"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy"
+      }
+     ]
+    }
+   ]
+  },
+  "set102": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "barra": "auto:air102",
+   "abre": "show",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0,
+       "k": "air102"
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular",
+       "go": "cell96"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy"
+      }
+     ]
+    }
+   ]
+  },
+  "wifi102": {
+   "title": "Wi-Fi",
+   "barra": "aviao",
+   "abre": "show",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Wi-Fi",
+       "tog": 0
+      }
+     ],
+     "f": "Airplane Mode is on. Wi-Fi still works when you turn it back on."
+    },
+    {
+     "h": "My Networks",
+     "rows": [
+      {
+       "l": "Harper Home"
+      }
+     ]
+    }
+   ]
+  },
+  "cell96": {
+   "title": "Cellular",
+   "barra": "SOS",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Cellular Data",
+       "tog": 1
+      },
+      {
+       "l": "Cellular Data Options",
+       "v": "Roaming Off"
+      },
+      {
+       "l": "Wi-Fi Calling",
+       "v": "Off"
+      },
+      {
+       "l": "SIM PIN"
+      }
+     ]
+    },
+    {
+     "h": "SIMs",
+     "rows": [
+      {
+       "l": "Primary",
+       "v": "Off"
+      },
+      {
+       "l": "Add eSIM",
+       "blue": 1
+      }
+     ]
+    }
+   ]
+  },
+  "cell96on": {
+   "title": "Cellular",
+   "barra": "sinal",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Cellular Data",
+       "tog": 1
+      },
+      {
+       "l": "Cellular Data Options",
+       "v": "Roaming On"
+      },
+      {
+       "l": "Wi-Fi Calling",
+       "v": "Off"
+      },
+      {
+       "l": "SIM PIN"
+      }
+     ]
+    },
+    {
+     "h": "SIMs",
+     "rows": [
+      {
+       "l": "Primary",
+       "v": "On"
+      },
+      {
+       "l": "Add eSIM",
+       "blue": 1
+      }
+     ]
+    }
+   ],
+   "abre": "show"
+  },
+  "line96": {
+   "title": "Primary",
+   "de": [
+    "cell96",
+    "Primary"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Turn On This Line",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Cellular Plan Label",
+       "v": "Primary"
+      },
+      {
+       "l": "Wi-Fi Calling",
+       "v": "Off"
+      },
+      {
+       "l": "SIM PIN"
+      }
+     ]
+    }
+   ],
+   "barra": "SOS"
+  },
+  "wifi96": {
+   "title": "Wi-Fi Calling",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Wi-Fi Calling on This iPhone",
+       "tog": 0
+      }
+     ],
+     "f": "Your phone asks for a street address, so that 911 can find you."
+    }
+   ],
+   "barra": "SOS",
+   "abre": "show"
+  },
+  "datopt96": {
+   "title": "Cellular Data Options",
+   "abre": "show",
+   "barra": "sinal",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Data Roaming",
+       "tog": 1
+      }
+     ],
+     "f": "Turn data roaming off when traveling to avoid charges."
+    },
+    {
+     "rows": [
+      {
+       "l": "Voice & Data",
+       "v": "5G Auto"
+      }
+     ]
+    }
+   ]
+  },
+  "about96": {
+   "title": "About",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Name",
+       "v": "Walt’s iPhone"
+      },
+      {
+       "l": "iOS Version",
+       "v": "27.2"
+      }
+     ]
+    },
+    {
+     "h": "eSIM",
+     "rows": [
+      {
+       "l": "Network",
+       "v": "SOS"
+      },
+      {
+       "l": "Carrier",
+       "v": "68.0"
+      }
+     ]
+    }
+   ],
+   "de": [
+    "general",
+    "About"
+   ],
+   "barra": "SOS"
+  },
+  "about96b": {
+   "title": "About",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Name",
+       "v": "Walt’s iPhone"
+      },
+      {
+       "l": "iOS Version",
+       "v": "27.2"
+      }
+     ]
+    },
+    {
+     "h": "eSIM",
+     "rows": [
+      {
+       "l": "Network",
+       "v": "SOS"
+      },
+      {
+       "l": "Carrier",
+       "v": "68.0"
+      }
+     ]
+    }
+   ],
+   "de": [
+    "general",
+    "About"
+   ],
+   "barra": "SOS",
+   "abre": "show",
+   "over": "<div style=\"position:absolute;inset:0;background:rgba(0,0,0,.5);z-index:5\"></div><div style=\"position:absolute;left:135px;top:880px;width:900px;border-radius:80px;background:#2a2a2e;z-index:6;text-align:center;color:#fff;padding:64px 60px 50px;box-sizing:border-box\"><div style=\"font:700 62px/1.2 Inter\">Carrier Settings Update</div><div style=\"font:400 50px/1.35 Inter;margin:26px 0 44px\">New settings are available. Would you like to update them now?</div><div style=\"display:flex;gap:26px\"><div style=\"flex:1;background:rgba(255,255,255,.14);border-radius:70px;font:600 50px/136px Inter\">Not Now</div><div data-l=\"Update\" style=\"flex:1;background:#0A84FF;border-radius:70px;font:600 50px/136px Inter\">Update</div></div></div>"
+  },
+  "sospage96": {
+   "title": "Emergency SOS",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Call with Hold and Release",
+       "tog": 1
+      }
+     ],
+     "f": "Press and hold the side button and either volume button."
+    },
+    {
+     "rows": [
+      {
+       "l": "Call with 5 Presses",
+       "tog": 0
+      }
+     ],
+     "f": "Quickly press the side button five times."
+    }
+   ],
+   "de": [
+    "settings",
+    "Emergency SOS"
+   ]
+  },
+  "lockbars": {
+   "tipo": "lock",
+   "data": "Tuesday, January 5",
+   "hora": "9:41",
+   "notifs": [],
+   "barra": "sinal",
+   "horab": ""
+  },
+  "locksos": {
+   "tipo": "lock",
+   "data": "Tuesday, January 5",
+   "hora": "9:41",
+   "notifs": [],
+   "barra": "SOS",
+   "horab": ""
+  },
+  "locknoite": {
+   "tipo": "lock",
+   "data": "Sunday, January 3",
+   "hora": "2:47",
+   "notifs": [],
+   "barra": "sinal",
+   "horab": ""
+  },
+  "locknoitesos": {
+   "tipo": "lock",
+   "data": "Sunday, January 3",
+   "hora": "2:47",
+   "notifs": [],
+   "barra": "SOS",
+   "horab": ""
+  },
+  "locksos8": {
+   "tipo": "lock",
+   "data": "Tuesday, January 5",
+   "hora": "8:14",
+   "notifs": [],
+   "barra": "SOS",
+   "horab": ""
+  },
+  "locknosvc": {
+   "tipo": "lock",
+   "data": "Tuesday, January 5",
+   "hora": "6:20",
+   "notifs": [],
+   "barra": "No Service",
+   "semwifi": 1,
+   "horab": ""
+  },
+  "ntf3": {
+   "tipo": "lock",
+   "data": "Saturday, November 14",
+   "hora": "9:52",
+   "notifs": [
+    {
+     "ic": "mail",
+     "t": "Your account",
+     "m": "You added a new device.",
+     "q": "now",
+     "l": "n1"
+    },
+    {
+     "ic": "mail",
+     "t": "Your account",
+     "m": "You changed your password.",
+     "q": "1m",
+     "l": "n2"
+    }
+   ],
+   "barra": "SOS",
+   "horab": ""
+  },
+  "homesos": {
+   "tipo": "home",
+   "apps": [
+    [
+     "mail",
+     "Mail"
+    ],
+    [
+     "calendar",
+     "Calendar"
+    ],
+    [
+     "photos",
+     "Photos"
+    ],
+    [
+     "camera",
+     "Camera"
+    ],
+    [
+     "clock",
+     "Clock"
+    ],
+    [
+     "weather",
+     "Weather"
+    ],
+    [
+     "notes",
+     "Notes"
+    ],
+    [
+     "maps",
+     "Maps"
+    ],
+    [
+     "settings",
+     "Settings"
+    ],
+    [
+     "appstore",
+     "App Store"
+    ],
+    [
+     "magnifier",
+     "Magnifier"
+    ],
+    [
+     "translate",
+     "Translate"
+    ],
+    [
+     "health",
+     "Health"
+    ],
+    [
+     "walletapp",
+     "Wallet"
+    ],
+    [
+     "findmy",
+     "Find My"
+    ],
+    [
+     "passwords",
+     "Passwords"
+    ]
+   ],
+   "dock": [
+    [
+     "phone",
+     "Phone"
+    ],
+    [
+     "safari",
+     "Safari"
+    ],
+    [
+     "messages",
+     "Messages"
+    ],
+    [
+     "music",
+     "Music"
+    ]
+   ],
+   "barra": "SOS"
+  },
+  "homeplane": {
+   "tipo": "home",
+   "apps": [
+    [
+     "mail",
+     "Mail"
+    ],
+    [
+     "calendar",
+     "Calendar"
+    ],
+    [
+     "photos",
+     "Photos"
+    ],
+    [
+     "camera",
+     "Camera"
+    ],
+    [
+     "clock",
+     "Clock"
+    ],
+    [
+     "weather",
+     "Weather"
+    ],
+    [
+     "notes",
+     "Notes"
+    ],
+    [
+     "maps",
+     "Maps"
+    ],
+    [
+     "settings",
+     "Settings"
+    ],
+    [
+     "appstore",
+     "App Store"
+    ],
+    [
+     "magnifier",
+     "Magnifier"
+    ],
+    [
+     "translate",
+     "Translate"
+    ],
+    [
+     "health",
+     "Health"
+    ],
+    [
+     "walletapp",
+     "Wallet"
+    ],
+    [
+     "findmy",
+     "Find My"
+    ],
+    [
+     "passwords",
+     "Passwords"
+    ]
+   ],
+   "dock": [
+    [
+     "phone",
+     "Phone"
+    ],
+    [
+     "safari",
+     "Safari"
+    ],
+    [
+     "messages",
+     "Messages"
+    ],
+    [
+     "music",
+     "Music"
+    ]
+   ],
+   "barra": "aviao"
+  },
+  "homebars": {
+   "tipo": "home",
+   "apps": [
+    [
+     "mail",
+     "Mail"
+    ],
+    [
+     "calendar",
+     "Calendar"
+    ],
+    [
+     "photos",
+     "Photos"
+    ],
+    [
+     "camera",
+     "Camera"
+    ],
+    [
+     "clock",
+     "Clock"
+    ],
+    [
+     "weather",
+     "Weather"
+    ],
+    [
+     "notes",
+     "Notes"
+    ],
+    [
+     "maps",
+     "Maps"
+    ],
+    [
+     "settings",
+     "Settings"
+    ],
+    [
+     "appstore",
+     "App Store"
+    ],
+    [
+     "magnifier",
+     "Magnifier"
+    ],
+    [
+     "translate",
+     "Translate"
+    ],
+    [
+     "health",
+     "Health"
+    ],
+    [
+     "walletapp",
+     "Wallet"
+    ],
+    [
+     "findmy",
+     "Find My"
+    ],
+    [
+     "passwords",
+     "Passwords"
+    ]
+   ],
+   "dock": [
+    [
+     "phone",
+     "Phone"
+    ],
+    [
+     "safari",
+     "Safari"
+    ],
+    [
+     "messages",
+     "Messages"
+    ],
+    [
+     "music",
+     "Music"
+    ]
+   ],
+   "barra": "sinal"
+  },
+  "mail96": {
+   "title": "",
+   "big": "Inbox",
+   "barra": "SOS",
+   "abre": "show",
+   "html": "<div data-l=\"m1\" class=\"mrow unread\"><b>Your account</b><i>New device added</i><span>A new device just signed in to your account.</span><em>9:40 AM</em></div><div data-l=\"m2\" class=\"mrow unread\"><b>Your account</b><i>Your password was changed</i><span>If this wasn’t you, act right away.</span><em>9:38 AM</em></div><div data-l=\"m3\" class=\"mrow\"><b>Mary Harper</b><i>Sunday dinner</i><span>Dad, are we still on for five?</span><em>Yesterday</em></div>"
+  },
+  "mailok": {
+   "title": "",
+   "big": "Inbox",
+   "barra": "SOS",
+   "abre": "show",
+   "html": "<div data-l=\"m1\" class=\"mrow unread\"><b>Mary Harper</b><i>Sunday dinner</i><span>Dad, are we still on for five?</span><em>9:40 AM</em></div><div data-l=\"m2\" class=\"mrow\"><b>Garden Club</b><i>January newsletter</i><span>What to plant while it’s still cold.</span><em>8:15 AM</em></div><div data-l=\"m3\" class=\"mrow\"><b>Walter’s Pharmacy</b><i>Your refill is ready</i><span>Pick it up any time today.</span><em>Yesterday</em></div>"
+  },
+  "mailaviao": {
+   "title": "",
+   "big": "Inbox",
+   "barra": "aviao",
+   "abre": "show",
+   "html": "<div data-l=\"m1\" class=\"mrow unread\"><b>Mary Harper</b><i>Sunday dinner</i><span>Dad, are we still on for five?</span><em>9:40 AM</em></div><div data-l=\"m2\" class=\"mrow\"><b>Garden Club</b><i>January newsletter</i><span>What to plant while it’s still cold.</span><em>8:15 AM</em></div><div data-l=\"m3\" class=\"mrow\"><b>Walter’s Pharmacy</b><i>Your refill is ready</i><span>Pick it up any time today.</span><em>Yesterday</em></div>"
+  },
+  "msgazul": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:190px;text-align:center;color:#fff\"><div style=\"width:190px;height:190px;border-radius:95px;margin:0 auto;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 80px/190px Inter\">M</div><div style=\"font:600 54px Inter;margin-top:24px\">Mary ›</div></div><div style=\"position:absolute;left:0;right:0;top:590px;text-align:center;font:500 42px Inter;color:#8E8E93\">iMessage · Today 9:41 AM</div><div data-l=\"azul\" style=\"position:absolute;right:50px;width:800px;top:690px;border-radius:64px 64px 14px 64px;background:#0A84FF;color:#fff;padding:52px 58px;box-sizing:border-box;font:500 66px/1.32 Inter\">My phone says SOS, but I’m fine. Is yours out, too?</div><div style=\"position:absolute;left:50px;width:640px;top:1120px;border-radius:64px 64px 64px 14px;background:#26262a;color:#fff;padding:52px 58px;box-sizing:border-box;font:500 66px/1.32 Inter\">Mine, too, Dad!</div><div style=\"position:absolute;left:50px;right:50px;bottom:120px;height:130px;border-radius:65px;border:4px solid #3a3a3e;font:400 52px/122px Inter;color:#6b6b70;padding-left:56px;box-sizing:border-box\">iMessage</div>",
+   "barra": "SOS"
+  },
+  "textbill": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:190px;text-align:center;color:#fff\"><div style=\"width:190px;height:190px;border-radius:95px;margin:0 auto;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 80px/190px Inter\">?</div><div style=\"font:600 54px Inter;margin-top:24px\">+1 (555) 010-8841 ›</div></div><div style=\"position:absolute;left:0;right:0;top:590px;text-align:center;font:500 42px Inter;color:#8E8E93\">Today 9:41 AM</div><div data-l=\"msg\" style=\"position:absolute;left:50px;right:120px;top:690px;border-radius:64px 64px 64px 14px;background:#26262a;color:#fff;padding:52px 58px;font:500 66px/1.32 Inter\">Your phone bill is past due. Your line will be cut off today. Pay now:<div data-l=\"link\" style=\"margin-top:34px;padding:34px 40px;border-radius:36px;background:rgba(255,255,255,.1);color:#4aa3ff;font:600 54px/1.25 Inter;text-decoration:underline\">pay-my-bill.example</div></div><div style=\"position:absolute;left:50px;right:50px;bottom:120px;height:130px;border-radius:65px;border:4px solid #3a3a3e;font:400 52px/122px Inter;color:#6b6b70;padding-left:56px;box-sizing:border-box\">Text Message</div>",
+   "barra": "sinal"
+  },
+  "bankcode": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:190px;text-align:center;color:#fff\"><div style=\"width:190px;height:190px;border-radius:95px;margin:0 auto;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 80px/190px Inter\">$</div><div style=\"font:600 54px Inter;margin-top:24px\">Hometown Bank ›</div></div><div style=\"position:absolute;left:0;right:0;top:590px;text-align:center;font:500 42px Inter;color:#8E8E93\">Today 2:51 AM</div><div data-l=\"msg\" style=\"position:absolute;left:50px;right:120px;top:690px;border-radius:64px 64px 64px 14px;background:#26262a;color:#fff;padding:52px 58px;font:500 66px/1.32 Inter\">Your sign-in code is <b>482 913</b>. Never share this code with anyone.</div><div style=\"position:absolute;left:50px;right:50px;bottom:120px;height:130px;border-radius:65px;border:4px solid #3a3a3e;font:400 52px/122px Inter;color:#6b6b70;padding-left:56px;box-sizing:border-box\">Text Message</div>",
+   "barra": "sinal",
+   "horab": "2:51"
+  },
+  "simreal": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:190px;text-align:center;color:#fff\"><div style=\"width:190px;height:190px;border-radius:95px;margin:0 auto;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 80px/190px Inter\">P</div><div style=\"font:600 54px Inter;margin-top:24px\">Your phone company ›</div></div><div style=\"position:absolute;left:0;right:0;top:590px;text-align:center;font:500 42px Inter;color:#8E8E93\">Today 8:02 PM</div><div data-l=\"msg\" style=\"position:absolute;left:50px;right:120px;top:690px;border-radius:64px 64px 64px 14px;background:#26262a;color:#fff;padding:52px 58px;font:500 66px/1.32 Inter\">Account notice: we received a request to change the SIM on your line ending in 0147. If you did not make this request, contact us right away.</div><div style=\"position:absolute;left:50px;right:50px;bottom:120px;height:130px;border-radius:65px;border:4px solid #3a3a3e;font:400 52px/122px Inter;color:#6b6b70;padding-left:56px;box-sizing:border-box\">Text Message</div>",
+   "barra": "sinal",
+   "horab": "8:02"
+  },
+  "simfake": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:190px;text-align:center;color:#fff\"><div style=\"width:190px;height:190px;border-radius:95px;margin:0 auto;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 80px/190px Inter\">?</div><div style=\"font:600 54px Inter;margin-top:24px\">+1 (555) 010-8841 ›</div></div><div style=\"position:absolute;left:0;right:0;top:590px;text-align:center;font:500 42px Inter;color:#8E8E93\">Today 8:02 PM</div><div data-l=\"msg\" style=\"position:absolute;left:50px;right:120px;top:690px;border-radius:64px 64px 64px 14px;background:#26262a;color:#fff;padding:52px 58px;font:500 66px/1.32 Inter\">ALERT: somebody is changing your SIM! Tap here to cancel now:<div data-l=\"link\" style=\"margin-top:34px;padding:34px 40px;border-radius:36px;background:rgba(255,255,255,.1);color:#4aa3ff;font:600 54px/1.25 Inter;text-decoration:underline\">cancel-sim-change.example</div></div><div style=\"position:absolute;left:50px;right:50px;bottom:120px;height:130px;border-radius:65px;border:4px solid #3a3a3e;font:400 52px/122px Inter;color:#6b6b70;padding-left:56px;box-sizing:border-box\">Text Message</div>",
+   "barra": "sinal",
+   "horab": "8:02"
+  },
+  "simno": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:190px;text-align:center;color:#fff\"><div style=\"width:190px;height:190px;border-radius:95px;margin:0 auto;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 80px/190px Inter\">P</div><div style=\"font:600 54px Inter;margin-top:24px\">Your phone company ›</div></div><div style=\"position:absolute;left:0;right:0;top:590px;text-align:center;font:500 42px Inter;color:#8E8E93\">Today 8:02 PM</div><div data-l=\"msg\" style=\"position:absolute;left:50px;right:120px;top:690px;border-radius:64px 64px 64px 14px;background:#26262a;color:#fff;padding:52px 58px;font:500 66px/1.32 Inter\">A request to move your number was <b>declined</b>, because your number lock is on. You don’t need to do anything.</div><div style=\"position:absolute;left:50px;right:50px;bottom:120px;height:130px;border-radius:65px;border:4px solid #3a3a3e;font:400 52px/122px Inter;color:#6b6b70;padding-left:56px;box-sizing:border-box\">Text Message</div>",
+   "barra": "sinal",
+   "horab": "8:02"
+  },
+  "bot96": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "linear-gradient(170deg,#20465c,#0a1620 60%,#3a2210)",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:330px;text-align:center;font:500 60px Inter;color:rgba(255,255,255,.85)\">Tuesday, January 5</div><div style=\"position:absolute;left:0;right:0;top:400px;text-align:center;font:600 260px/1.1 Inter;color:#fff\">9:41</div><div data-l=\"vol\" style=\"position:absolute;left:0;top:1060px;background:#FFA63D;color:#111;font:800 74px/170px Inter;padding:0 56px;border-radius:0 85px 85px 0\">◀ Volume</div><div data-l=\"side\" style=\"position:absolute;right:0;top:1060px;background:#FFA63D;color:#111;font:800 74px/170px Inter;padding:0 56px;border-radius:85px 0 0 85px\">Side ▶</div>",
+   "barra": "SOS",
+   "horab": ""
+  },
+  "botup": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "linear-gradient(170deg,#20465c,#0a1620 60%,#3a2210)",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:330px;text-align:center;font:500 60px Inter;color:rgba(255,255,255,.85)\">Tuesday, January 5</div><div style=\"position:absolute;left:0;right:0;top:400px;text-align:center;font:600 260px/1.1 Inter;color:#fff\">9:41</div><div data-l=\"up\" style=\"position:absolute;left:0;top:900px;background:#FFA63D;color:#111;font:800 74px/170px Inter;padding:0 56px;border-radius:0 85px 85px 0\">◀ Volume up</div>",
+   "barra": "SOS",
+   "horab": ""
+  },
+  "botdown": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "linear-gradient(170deg,#20465c,#0a1620 60%,#3a2210)",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:330px;text-align:center;font:500 60px Inter;color:rgba(255,255,255,.85)\">Tuesday, January 5</div><div style=\"position:absolute;left:0;right:0;top:400px;text-align:center;font:600 260px/1.1 Inter;color:#fff\">9:41</div><div data-l=\"down\" style=\"position:absolute;left:0;top:1120px;background:#FFA63D;color:#111;font:800 74px/170px Inter;padding:0 56px;border-radius:0 85px 85px 0\">◀ Volume down</div>",
+   "barra": "SOS",
+   "horab": ""
+  },
+  "botside": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "linear-gradient(170deg,#20465c,#0a1620 60%,#3a2210)",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:330px;text-align:center;font:500 60px Inter;color:rgba(255,255,255,.85)\">Tuesday, January 5</div><div style=\"position:absolute;left:0;right:0;top:400px;text-align:center;font:600 260px/1.1 Inter;color:#fff\">9:41</div><div data-l=\"side\" style=\"position:absolute;right:0;top:1060px;background:#FFA63D;color:#111;font:800 74px/170px Inter;padding:0 56px;border-radius:85px 0 0 85px\">Hold side ▶</div>",
+   "barra": "SOS",
+   "horab": ""
+  },
+  "pwr96": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "linear-gradient(#262a33,#0b0c10)",
+   "html": "<div data-l=\"slide\" style=\"position:absolute;left:130px;right:130px;top:420px;height:220px;border-radius:110px;background:rgba(255,255,255,.18)\"><div style=\"position:absolute;left:16px;top:16px;width:188px;height:188px;border-radius:94px;background:#fff;color:#FF3B30;font:800 100px/188px Inter;text-align:center\">⏻</div><div style=\"position:absolute;left:220px;right:30px;text-align:center;font:500 58px/220px Inter;color:#fff\">slide to power off</div></div><div data-l=\"med\" style=\"position:absolute;left:130px;right:130px;top:1000px;height:220px;border-radius:110px;background:rgba(255,255,255,.18)\"><div style=\"position:absolute;left:16px;top:16px;width:188px;height:188px;border-radius:94px;background:#fff;color:#FF3B30;font:800 100px/188px Inter;text-align:center\">✱</div><div style=\"position:absolute;left:220px;right:30px;text-align:center;font:500 58px/220px Inter;color:#fff\">Medical ID</div></div><div data-l=\"emer\" style=\"position:absolute;left:130px;right:130px;top:1320px;height:220px;border-radius:110px;background:rgba(255,255,255,.18)\"><div style=\"position:absolute;left:16px;top:16px;width:188px;height:188px;border-radius:94px;background:#FF3B30;color:#fff;font:800 58px/188px Inter;text-align:center\">SOS</div><div style=\"position:absolute;left:220px;right:30px;text-align:center;font:500 58px/220px Inter;color:#fff\">Emergency Call</div></div><div style=\"position:absolute;left:495px;top:2080px;width:180px;height:180px;border-radius:90px;background:rgba(255,255,255,.2);text-align:center;font:400 100px/172px Inter;color:#fff\">×</div><div style=\"position:absolute;left:0;right:0;top:2280px;text-align:center;font:500 50px Inter;color:#fff\">Cancel</div>",
+   "barra": "SOS"
+  },
+  "cont3": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#E0241B",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:420px;text-align:center;font:800 100px Inter;color:#fff\">Emergency SOS</div><div style=\"position:absolute;left:0;right:0;top:570px;text-align:center;font:500 60px Inter;color:rgba(255,255,255,.85)\">Calling 911 in</div><div data-l=\"conta\" style=\"position:absolute;left:235px;top:800px;width:700px;height:700px;border-radius:350px;background:#fff;color:#E0241B;text-align:center;font:800 460px/690px Inter\">3</div><div style=\"position:absolute;left:120px;right:120px;top:1720px;text-align:center;font:600 62px/1.3 Inter;color:#fff\">Let go of the buttons to stop the call</div>",
+   "barra": "SOS"
+  },
+  "cont2": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#E0241B",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:420px;text-align:center;font:800 100px Inter;color:#fff\">Emergency SOS</div><div style=\"position:absolute;left:0;right:0;top:570px;text-align:center;font:500 60px Inter;color:rgba(255,255,255,.85)\">Calling 911 in</div><div data-l=\"conta\" style=\"position:absolute;left:235px;top:800px;width:700px;height:700px;border-radius:350px;background:#fff;color:#E0241B;text-align:center;font:800 460px/690px Inter\">2</div><div style=\"position:absolute;left:120px;right:120px;top:1720px;text-align:center;font:600 62px/1.3 Inter;color:#fff\">Let go of the buttons to stop the call</div>",
+   "barra": "SOS"
+  },
+  "cont1": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#E0241B",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:420px;text-align:center;font:800 100px Inter;color:#fff\">Emergency SOS</div><div style=\"position:absolute;left:0;right:0;top:570px;text-align:center;font:500 60px Inter;color:rgba(255,255,255,.85)\">Calling 911 in</div><div data-l=\"conta\" style=\"position:absolute;left:235px;top:800px;width:700px;height:700px;border-radius:350px;background:#fff;color:#E0241B;text-align:center;font:800 460px/690px Inter\">1</div><div style=\"position:absolute;left:120px;right:120px;top:1720px;text-align:center;font:600 62px/1.3 Inter;color:#fff\">Let go of the buttons to stop the call</div>",
+   "barra": "SOS"
+  },
+  "disca911": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:420px;text-align:center;font:500 220px Inter;color:#fff\">911</div><div style=\"position:absolute;left:150px;top:820px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">1</div><div style=\"position:absolute;left:460px;top:820px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">2</div><div style=\"position:absolute;left:770px;top:820px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">3</div><div style=\"position:absolute;left:150px;top:1120px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">4</div><div style=\"position:absolute;left:460px;top:1120px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">5</div><div style=\"position:absolute;left:770px;top:1120px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">6</div><div style=\"position:absolute;left:150px;top:1420px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">7</div><div style=\"position:absolute;left:460px;top:1420px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">8</div><div style=\"position:absolute;left:770px;top:1420px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">9</div><div style=\"position:absolute;left:150px;top:1720px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">*</div><div style=\"position:absolute;left:460px;top:1720px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">0</div><div style=\"position:absolute;left:770px;top:1720px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">#</div><div data-l=\"liga\" style=\"position:absolute;left:460px;top:2050px;width:250px;height:250px;border-radius:125px;background:#30D158;display:flex;align-items:center;justify-content:center\"><svg width=\"130\" height=\"130\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.300 0 .700-.2 1z\"/></svg></div>",
+   "barra": "SOS"
+  },
+  "discaestrela": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:420px;text-align:center;font:500 104px/260px Inter;color:#fff\" data-l=\"codigo\">*72 555 010 0199</div><div style=\"position:absolute;left:150px;top:820px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">1</div><div style=\"position:absolute;left:460px;top:820px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">2</div><div style=\"position:absolute;left:770px;top:820px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">3</div><div style=\"position:absolute;left:150px;top:1120px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">4</div><div style=\"position:absolute;left:460px;top:1120px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">5</div><div style=\"position:absolute;left:770px;top:1120px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">6</div><div style=\"position:absolute;left:150px;top:1420px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">7</div><div style=\"position:absolute;left:460px;top:1420px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">8</div><div style=\"position:absolute;left:770px;top:1420px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">9</div><div style=\"position:absolute;left:150px;top:1720px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">*</div><div style=\"position:absolute;left:460px;top:1720px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">0</div><div style=\"position:absolute;left:770px;top:1720px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">#</div><div data-l=\"liga\" style=\"position:absolute;left:460px;top:2050px;width:250px;height:250px;border-radius:125px;background:#30D158;display:flex;align-items:center;justify-content:center\"><svg width=\"130\" height=\"130\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.300 0 .700-.2 1z\"/></svg></div>",
+   "barra": "sinal"
+  },
+  "sat1": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "linear-gradient(#0a1330,#02040a)",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:330px;text-align:center;font:800 88px Inter;color:#fff\">Find a satellite</div><div style=\"position:absolute;left:90px;right:90px;top:460px;text-align:center;font:500 54px/1.3 Inter;color:#b9c6d8\">Go outside. Point your phone at the open sky.</div><svg style=\"position:absolute;left:85px;top:800px\" width=\"1000\" height=\"1000\" viewBox=\"0 0 1000 1000\"><defs><radialGradient id=\"g-55\" cx=\".4\" cy=\".3\"><stop offset=\"0\" stop-color=\"#5fb7ff\"/><stop offset=\"1\" stop-color=\"#0b2f66\"/></radialGradient></defs><circle cx=\"500\" cy=\"500\" r=\"470\" fill=\"none\" stroke=\"#2b3a55\" stroke-width=\"5\"/><path d=\"M500 500L310 60A480 480 0 0 1 690 60z\" fill=\"rgba(48,209,88,.28)\"/><g transform=\"rotate(-55 500 500)\"><g transform=\"translate(500 90)\"><rect x=\"-26\" y=\"-34\" width=\"52\" height=\"68\" rx=\"8\" fill=\"#fff\"/><rect x=\"-120\" y=\"-24\" width=\"82\" height=\"48\" fill=\"#4aa3ff\"/><rect x=\"38\" y=\"-24\" width=\"82\" height=\"48\" fill=\"#4aa3ff\"/></g></g><rect x=\"425\" y=\"350\" width=\"150\" height=\"300\" rx=\"34\" fill=\"#111\" stroke=\"#fff\" stroke-width=\"12\"/></svg><div data-l=\"gira\" style=\"position:absolute;left:135px;right:135px;top:1960px;border-radius:80px;background:#2a3550;text-align:center;font:700 72px/170px Inter;color:#fff\">↰ Turn left</div>",
+   "barra": "SOS",
+   "semwifi": 1
+  },
+  "sat2": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "linear-gradient(#0a1330,#02040a)",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:330px;text-align:center;font:800 88px Inter;color:#fff\">Turn left</div><div style=\"position:absolute;left:90px;right:90px;top:460px;text-align:center;font:500 54px/1.3 Inter;color:#b9c6d8\">Keep the satellite inside the green.</div><svg style=\"position:absolute;left:85px;top:800px\" width=\"1000\" height=\"1000\" viewBox=\"0 0 1000 1000\"><defs><radialGradient id=\"g-30\" cx=\".4\" cy=\".3\"><stop offset=\"0\" stop-color=\"#5fb7ff\"/><stop offset=\"1\" stop-color=\"#0b2f66\"/></radialGradient></defs><circle cx=\"500\" cy=\"500\" r=\"470\" fill=\"none\" stroke=\"#2b3a55\" stroke-width=\"5\"/><path d=\"M500 500L310 60A480 480 0 0 1 690 60z\" fill=\"rgba(48,209,88,.28)\"/><g transform=\"rotate(-30 500 500)\"><g transform=\"translate(500 90)\"><rect x=\"-26\" y=\"-34\" width=\"52\" height=\"68\" rx=\"8\" fill=\"#fff\"/><rect x=\"-120\" y=\"-24\" width=\"82\" height=\"48\" fill=\"#4aa3ff\"/><rect x=\"38\" y=\"-24\" width=\"82\" height=\"48\" fill=\"#4aa3ff\"/></g></g><rect x=\"425\" y=\"350\" width=\"150\" height=\"300\" rx=\"34\" fill=\"#111\" stroke=\"#fff\" stroke-width=\"12\"/></svg><div data-l=\"gira\" style=\"position:absolute;left:135px;right:135px;top:1960px;border-radius:80px;background:#2a3550;text-align:center;font:700 72px/170px Inter;color:#fff\">↰ Turn left</div>",
+   "barra": "SOS",
+   "semwifi": 1
+  },
+  "sat3": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "linear-gradient(#0a1330,#02040a)",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:330px;text-align:center;font:800 88px Inter;color:#fff\">You’re connected</div><div style=\"position:absolute;left:90px;right:90px;top:460px;text-align:center;font:500 54px/1.3 Inter;color:#b9c6d8\">Keep pointing at the satellite.</div><svg style=\"position:absolute;left:85px;top:800px\" width=\"1000\" height=\"1000\" viewBox=\"0 0 1000 1000\"><defs><radialGradient id=\"g0\" cx=\".4\" cy=\".3\"><stop offset=\"0\" stop-color=\"#5fb7ff\"/><stop offset=\"1\" stop-color=\"#0b2f66\"/></radialGradient></defs><circle cx=\"500\" cy=\"500\" r=\"470\" fill=\"none\" stroke=\"#2b3a55\" stroke-width=\"5\"/><path d=\"M500 500L310 60A480 480 0 0 1 690 60z\" fill=\"rgba(48,209,88,.28)\"/><g transform=\"rotate(0 500 500)\"><g transform=\"translate(500 90)\"><rect x=\"-26\" y=\"-34\" width=\"52\" height=\"68\" rx=\"8\" fill=\"#fff\"/><rect x=\"-120\" y=\"-24\" width=\"82\" height=\"48\" fill=\"#4aa3ff\"/><rect x=\"38\" y=\"-24\" width=\"82\" height=\"48\" fill=\"#4aa3ff\"/></g></g><rect x=\"425\" y=\"350\" width=\"150\" height=\"300\" rx=\"34\" fill=\"#111\" stroke=\"#fff\" stroke-width=\"12\"/></svg><div data-l=\"gira\" style=\"position:absolute;left:135px;right:135px;top:1960px;border-radius:80px;background:#30D158;text-align:center;font:700 72px/170px Inter;color:#fff\">Connected</div>",
+   "barra": "SOS",
+   "semwifi": 1
+  },
+  "bancoweb": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#fff",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0;height:300px;background:#1c1c1e\"></div><div style=\"position:absolute;left:60px;right:60px;top:180px;height:110px;border-radius:55px;background:#3a3a3e;text-align:center;font:500 46px/110px Inter;color:#fff\">hometownbank.example</div><div style=\"position:absolute;left:0;right:0;top:430px;text-align:center;font:800 100px Inter;color:#12304f\">Hometown Bank</div><div style=\"position:absolute;left:0;right:0;top:570px;text-align:center;font:500 54px Inter;color:#555\">Sign in to your account</div><div style=\"position:absolute;left:90px;right:90px;top:760px;height:170px;border-radius:36px;border:4px solid #c9ced6;font:500 60px/162px Inter;color:#111;padding-left:50px;box-sizing:border-box\">walt.harper</div><div style=\"position:absolute;left:90px;right:90px;top:980px;height:170px;border-radius:36px;border:4px solid #c9ced6;font:500 60px/162px Inter;color:#999;padding-left:50px;box-sizing:border-box\">Password</div><div style=\"position:absolute;left:90px;right:90px;top:1210px;height:170px;border-radius:85px;background:#1d5fa8;text-align:center;font:700 62px/170px Inter;color:#fff\">Sign In</div><div data-l=\"esqueci\" style=\"position:absolute;left:190px;right:190px;top:1450px;text-align:center;font:700 64px/130px Inter;color:#1d5fa8;text-decoration:underline\">Forgot password?</div>",
+   "horab": "2:49"
+  },
+  "emailweb": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#fff",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0;height:300px;background:#1c1c1e\"></div><div style=\"position:absolute;left:60px;right:60px;top:180px;height:110px;border-radius:55px;background:#3a3a3e;text-align:center;font:500 46px/110px Inter;color:#fff\">my-email.example</div><div style=\"position:absolute;left:0;right:0;top:430px;text-align:center;font:800 100px Inter;color:#12304f\">My Email</div><div style=\"position:absolute;left:0;right:0;top:570px;text-align:center;font:500 54px Inter;color:#555\">Sign in</div><div style=\"position:absolute;left:90px;right:90px;top:760px;height:170px;border-radius:36px;border:4px solid #c9ced6;font:500 60px/162px Inter;color:#111;padding-left:50px;box-sizing:border-box\">walt@example.com</div><div style=\"position:absolute;left:90px;right:90px;top:980px;height:170px;border-radius:36px;border:4px solid #c9ced6;font:500 60px/162px Inter;color:#999;padding-left:50px;box-sizing:border-box\">Password</div><div style=\"position:absolute;left:90px;right:90px;top:1210px;height:170px;border-radius:85px;background:#1d5fa8;text-align:center;font:700 62px/170px Inter;color:#fff\">Sign In</div><div data-l=\"esqueci\" style=\"position:absolute;left:190px;right:190px;top:1450px;text-align:center;font:700 64px/130px Inter;color:#1d5fa8;text-decoration:underline\">Forgot password?</div>",
+   "horab": "2:49"
+  },
+  "senha96": {
+   "title": "Email account",
+   "abre": "show",
+   "groups": [
+    {
+     "h": "Change password",
+     "rows": [
+      {
+       "l": "Current Password",
+       "v": "••••••••"
+      },
+      {
+       "l": "New Password",
+       "v": "••••••••••••"
+      },
+      {
+       "l": "Verify",
+       "v": "••••••••••••"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Change Password",
+       "blue": 1
+      }
+     ]
+    }
+   ],
+   "barra": "SOS"
+  },
+  "codigo96": {
+   "title": "Get a code",
+   "abre": "show",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Text to (•••) •••-0147",
+       "ck": 1
+      },
+      {
+       "l": "Authenticator app",
+       "ck": 0
+      },
+      {
+       "l": "Recovery email",
+       "ck": 0
+      }
+     ],
+     "f": "Your phone number is not the only way in."
+    }
+   ],
+   "barra": "SOS"
+  },
+  "fwd96": {
+   "title": "Forwarding",
+   "abre": "show",
+   "groups": [
+    {
+     "h": "Email settings",
+     "rows": [
+      {
+       "l": "Forward My Email",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "h": "Forward to",
+     "rows": [
+      {
+       "l": "k7291@mailbox.example"
+      }
+     ],
+     "f": "A copy of every email goes to this address."
+    }
+   ],
+   "barra": "SOS"
+  },
+  "ft96": {
+   "title": "FaceTime",
+   "abre": "show",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "New FaceTime",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "h": "Today",
+     "rows": [
+      {
+       "l": "Mary",
+       "av": "M",
+       "v": "9:12 AM"
+      }
+     ]
+    },
+    {
+     "h": "Yesterday",
+     "rows": [
+      {
+       "l": "Grandkids",
+       "av": "G",
+       "v": "6:30 PM"
+      }
+     ]
+    }
+   ],
+   "barra": "SOS"
+  },
+  "ftset96": {
+   "title": "FaceTime",
+   "abre": "show",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "FaceTime",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "h": "You can be reached by FaceTime at",
+     "rows": [
+      {
+       "l": "+1 (555) 010-0147",
+       "ck": 1
+      },
+      {
+       "l": "walt@example.com",
+       "ck": 0
+      }
+     ],
+     "f": "With your email checked, FaceTime works without your number."
+    }
+   ],
+   "barra": "SOS"
+  },
+  "vz96": {
+   "title": "Security",
+   "groups": [
+    {
+     "h": "Verizon app: Edit profile and settings",
+     "rows": [
+      {
+       "l": "SIM Protection",
+       "tog": 0
+      },
+      {
+       "l": "Number Lock",
+       "tog": 0
+      }
+     ],
+     "f": "Two switches. One for the SIM, one for the number."
+    }
+   ],
+   "abre": "show"
+  },
+  "att96": {
+   "title": "Wireless account lock",
+   "groups": [
+    {
+     "h": "AT&T app: the little person at the top",
+     "rows": [
+      {
+       "l": "Wireless Account Lock",
+       "tog": 0
+      }
+     ],
+     "f": "One switch for every line on the account."
+    }
+   ],
+   "abre": "show"
+  },
+  "tm96": {
+   "title": "Security",
+   "groups": [
+    {
+     "h": "T-Life app: Manage, then the gear",
+     "rows": [
+      {
+       "l": "SIM Protection",
+       "tog": 0
+      },
+      {
+       "l": "Port Out Protection",
+       "tog": 0
+      }
+     ],
+     "f": "Check each line on the account."
+    }
+   ],
+   "abre": "show"
+  },
+  "vzp96": {
+   "title": "Edit profile and settings",
+   "abre": "show",
+   "groups": [
+    {
+     "h": "Verizon app",
+     "rows": [
+      {
+       "l": "Contact info"
+      },
+      {
+       "l": "Payment methods"
+      },
+      {
+       "l": "Notifications"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Security"
+      },
+      {
+       "l": "Privacy"
+      }
+     ]
+    }
+   ]
+  },
+  "attm96": {
+   "title": "My profile",
+   "abre": "show",
+   "groups": [
+    {
+     "h": "AT&T app",
+     "rows": [
+      {
+       "l": "Profile"
+      },
+      {
+       "l": "People & permissions"
+      }
+     ]
+    },
+    {
+     "h": "My linked accounts",
+     "rows": [
+      {
+       "l": "Wireless account lock",
+       "v": "Off"
+      },
+      {
+       "l": "Sign-in info"
+      }
+     ]
+    }
+   ]
+  },
+  "tmm96": {
+   "title": "Manage",
+   "abre": "show",
+   "groups": [
+    {
+     "h": "T-Life app",
+     "rows": [
+      {
+       "l": "Account settings",
+       "ic": "general"
+      },
+      {
+       "l": "Lines & devices"
+      },
+      {
+       "l": "Security"
+      },
+      {
+       "l": "Privacy"
+      }
+     ]
+    }
+   ]
+  },
+  "chama96": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "linear-gradient(#2c3544,#0b0d12)",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:330px;text-align:center;font:500 56px Inter;color:#cbd3df\">incoming call</div><div data-l=\"quem\" style=\"position:absolute;left:60px;right:60px;top:420px;text-align:center;font:700 92px/1.2 Inter;color:#fff\">“Your phone company”<div style=\"font:500 60px Inter;color:#b9c2cf;margin-top:26px\">+1 (555) 010-8841</div></div><div style=\"position:absolute;left:150px;top:1900px;width:240px;height:240px;border-radius:120px;background:#FF3B30;color:#fff;text-align:center;font:400 130px/228px Inter\">×</div><div style=\"position:absolute;right:150px;top:1900px;width:240px;height:240px;border-radius:120px;background:#30D158;color:#fff;text-align:center;font:400 130px/232px Inter\">✓</div><div style=\"position:absolute;left:150px;top:2170px;width:240px;text-align:center;font:500 50px Inter;color:#fff\">Decline</div><div style=\"position:absolute;right:150px;top:2170px;width:240px;text-align:center;font:500 50px Inter;color:#fff\">Accept</div>"
+  },
+  "aviso96": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#fff",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0;height:300px;background:#1c1c1e\"></div><div style=\"position:absolute;left:60px;right:60px;top:180px;height:110px;border-radius:55px;background:#3a3a3e;text-align:center;font:500 46px/110px Inter;color:#fff\">fix-your-line.example</div><div style=\"position:absolute;left:0;right:0;top:430px;text-align:center;font:800 100px Inter;color:#12304f\">Fix your line</div><div style=\"position:absolute;left:0;right:0;top:570px;text-align:center;font:500 54px Inter;color:#555\">One tap and you’re done</div><div style=\"position:absolute;left:90px;right:90px;top:760px;height:170px;border-radius:36px;border:4px solid #c9ced6;font:500 60px/162px Inter;color:#111;padding-left:50px;box-sizing:border-box\"> </div><div style=\"position:absolute;left:90px;right:90px;top:980px;height:170px;border-radius:36px;border:4px solid #c9ced6;font:500 60px/162px Inter;color:#999;padding-left:50px;box-sizing:border-box\">Password</div><div style=\"position:absolute;left:90px;right:90px;top:1210px;height:170px;border-radius:85px;background:#1d5fa8;text-align:center;font:700 62px/170px Inter;color:#fff\">Sign In</div><div data-l=\"esqueci\" style=\"position:absolute;left:190px;right:190px;top:1450px;text-align:center;font:700 64px/130px Inter;color:#1d5fa8;text-decoration:underline\">Tap to repair</div>",
+   "over": "<div style=\"position:absolute;inset:0;background:rgba(0,0,0,.45);z-index:5\"></div><div style=\"position:absolute;left:135px;top:880px;width:900px;border-radius:80px;background:#f4f4f6;z-index:6;text-align:center;color:#111;padding:64px 60px 50px;box-sizing:border-box\"><div data-l=\"aviso\" style=\"font:700 62px/1.25 Inter\">This link will turn on call forwarding</div><div style=\"font:400 50px/1.35 Inter;margin:26px 0 44px\">Your calls may go to another number.</div><div style=\"display:flex;gap:26px\"><div style=\"flex:1;background:#0A84FF;color:#fff;border-radius:70px;font:600 50px/136px Inter\">Cancel</div><div style=\"flex:1;background:rgba(0,0,0,.1);border-radius:70px;font:600 50px/136px Inter\">Call</div></div></div>"
+  },
+  "phone96": {
+   "title": "Phone",
+   "abre": "show",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Notifications",
+       "ic": "notifications"
+      }
+     ]
+    },
+    {
+     "h": "Calls",
+     "rows": [
+      {
+       "l": "Show My Caller ID"
+      },
+      {
+       "l": "Call Forwarding",
+       "v": "Off"
+      },
+      {
+       "l": "Call Waiting",
+       "v": "On"
+      }
+     ]
+    }
+   ]
+  },
+  "cfwd96": {
+   "title": "Call Forwarding",
+   "abre": "show",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Call Forwarding",
+       "tog": 0
+      }
+     ],
+     "f": "When this is on, your calls ring somewhere else."
+    }
+   ]
+  },
+  "pwcode96": {
+   "title": "Email account",
+   "app": "Passwords",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "User Name",
+       "v": "walt"
+      },
+      {
+       "l": "Password",
+       "v": "••••••••"
+      },
+      {
+       "l": "Verification Code",
+       "v": "412 906"
+      }
+     ],
+     "f": "The code changes every thirty seconds, on this phone."
+    }
+   ],
+   "abre": "show"
+  },
+  "pwcode96b": {
+   "title": "Email account",
+   "app": "Passwords",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "User Name",
+       "v": "walt"
+      },
+      {
+       "l": "Password",
+       "v": "••••••••"
+      },
+      {
+       "l": "Verification Code",
+       "v": "775 138"
+      }
+     ],
+     "f": "The code changes every thirty seconds, on this phone."
+    }
+   ],
+   "abre": "show"
+  },
+  "pwcode96c": {
+   "title": "Email account",
+   "app": "Passwords",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "User Name",
+       "v": "walt"
+      },
+      {
+       "l": "Password",
+       "v": "••••••••"
+      },
+      {
+       "l": "Verification Code",
+       "v": "206 541"
+      }
+     ],
+     "f": "The code changes every thirty seconds, on this phone."
+    }
+   ],
+   "abre": "show"
+  },
+  "sec96": {
+   "title": "Security",
+   "abre": "show",
+   "groups": [
+    {
+     "h": "Two-step sign-in",
+     "rows": [
+      {
+       "l": "Text message",
+       "ck": 1
+      },
+      {
+       "l": "Authenticator app",
+       "ck": 0
+      }
+     ],
+     "f": "Use codes made on your own phone."
+    }
+   ]
+  },
+  "num96": {
+   "title": "Security",
+   "abre": "show",
+   "groups": [
+    {
+     "h": "Phone number for codes",
+     "rows": [
+      {
+       "l": "(555) 010-0162",
+       "sub": "Added in 2011"
+      },
+      {
+       "l": "Change number",
+       "blue": 1
+      }
+     ],
+     "f": "We send your codes to this number."
+    }
+   ]
+  },
+  "pk96": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;bottom:0;height:1500px;background:#1c1c1e;border-radius:90px 90px 0 0\"></div><div style=\"position:absolute;left:0;right:0;top:1130px;text-align:center\"><svg width=\"240\" height=\"240\" viewBox=\"0 0 24 24\"><circle cx=\"9\" cy=\"7\" r=\"4.200\" fill=\"#fff\"/><path d=\"M1.500 20c0-4.200 3.300-7 7.500-7 1.500 0 2.900.4 4 1v6z\" fill=\"#fff\"/><circle cx=\"18\" cy=\"11\" r=\"3.400\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"2\"/><path d=\"M18 14.500V22M18 18.500h2.500\" stroke=\"#0A84FF\" stroke-width=\"2\"/></svg></div><div data-l=\"pk\" style=\"position:absolute;left:90px;right:90px;top:1420px;text-align:center;color:#fff;font:800 84px/1.2 Inter\">Create a passkey?<div style=\"font:500 54px/1.35 Inter;color:#c2c2c8;margin-top:26px\">You’ll sign in with your face. No password, no code.</div></div><div style=\"position:absolute;left:90px;right:90px;top:2060px;height:180px;border-radius:90px;background:#0A84FF;color:#fff;text-align:center;font:700 64px/180px Inter\">Continue</div><div style=\"position:absolute;left:0;right:0;top:300px;text-align:center;font:800 90px Inter;color:#8E8E93\">Hometown Bank</div>"
+  },
+  "contato96": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:260px;text-align:center\"><div style=\"width:360px;height:360px;border-radius:180px;margin:0 auto;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 150px/360px Inter;color:#fff\">P</div></div><div data-l=\"nome\" style=\"position:absolute;left:60px;right:60px;top:690px;text-align:center;font:700 90px/1.15 Inter;color:#fff\">My Phone Company, Real</div><div style=\"position:absolute;left:60px;right:60px;top:1060px;background:#1C1C1E;border-radius:63px;padding:44px 56px;color:#fff;font:500 46px Inter\">phone<div style=\"font:500 72px Inter;color:#0A84FF;margin-top:16px\">(555) 010-0100</div></div><div style=\"position:absolute;left:60px;right:60px;top:1330px;background:#1C1C1E;border-radius:63px;padding:44px 56px;color:#fff;font:500 46px/1.3 Inter\">Notes<div style=\"font:500 62px/1.3 Inter;color:#d5d5da;margin-top:16px\">From my paper bill. Call THEM. Never the number in a text.</div></div>"
+  },
+  "setap96": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "barra": "auto:air18",
+   "abre": "show",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0,
+       "k": "air18"
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular",
+       "go": "cell96"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy"
+      }
+     ]
+    }
+   ],
+   "barra2": "SOS"
   }
  },
- "cartoes": {
-  "sos": {
-   "titulo": "<style>#card-sos .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-sos .corpo b{font-weight:800}#card-sos .rod{bottom:100px;font-size:50px}</style>At the top of your screen",
-   "rod": "Your phone lost its own company",
-   "tipo": "texto",
-   "emo": "📶",
-   "corpo": "<b>SOS</b> where the bars used to be",
-   "fundo": "radial-gradient(110% 90% at 50% 25%,#16324a,#05070c)"
-  },
-  "pat": {
-   "titulo": "<style>#card-pat .corpo{font-size:104px;line-height:1.28;left:110px;right:110px}#card-pat .corpo b{font-weight:800}#card-pat .rod{bottom:100px;font-size:50px}</style>A quiet night, babysitting",
-   "rod": "Source: AARP",
-   "tipo": "texto",
-   "emo": "👶",
-   "corpo": "<b>$125,000</b> moved while the phone was in her hand",
-   "fundo": "radial-gradient(110% 90% at 50% 25%,#16324a,#05070c)"
-  },
-  "nine": {
-   "titulo": "<style>#card-nine li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-nine li em{font-size:61px;margin-top:6px}#card-nine li span{top:90px}#card-nine .rod{bottom:100px;font-size:50px}</style>The warning light",
-   "rod": "One-minute test for each",
-   "tipo": "lista",
-   "num": true,
-   "itens": [
-    [
-     "Free",
-     "you fix it in a minute"
-    ],
-    [
-     "A phone call",
-     "somebody else fixes it"
-    ],
-    [
-     "A trip to the store",
-     ""
-    ],
-    [
-     "The expensive one",
-     ""
-    ]
-   ],
-   "sub": "Nine reasons, cheapest first",
-   "fundo": "radial-gradient(110% 90% at 50% 25%,#16324a,#05070c)"
-  },
-  "minute": {
-   "titulo": "<style>#card-minute li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-minute li em{font-size:61px;margin-top:6px}#card-minute li span{top:90px}#card-minute .rod{bottom:100px;font-size:50px}</style>The first minute",
-   "rod": "Other phone fine + strange messages = move fast",
-   "tipo": "lista",
-   "num": true,
-   "itens": [
-    [
-     "Look at another phone in the room",
-     ""
-    ],
-    [
-     "Is Airplane Mode on?",
-     ""
-    ],
-    [
-     "Is your Wi-Fi working?",
-     ""
-    ],
-    [
-     "Any message about a new device?",
-     ""
-    ]
-   ],
-   "sub": "Do this before anything else",
-   "fundo": "radial-gradient(110% 90% at 50% 25%,#16324a,#05070c)"
-  },
-  "verizon": {
-   "titulo": "<style>#card-verizon .corpo{font-size:104px;line-height:1.28;left:110px;right:110px}#card-verizon .corpo b{font-weight:800}#card-verizon .rod{bottom:100px;font-size:50px}</style>January 14, 2026",
-   "rod": "Source: Android Central",
-   "tipo": "texto",
-   "emo": "📡",
-   "corpo": "One big outage. <b>SOS on phones all over the country.</b>",
-   "fundo": "radial-gradient(110% 90% at 50% 25%,#16324a,#05070c)"
-  },
-  "half": {
-   "titulo": "<style>#card-half .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-half .corpo b{font-weight:800}#card-half .rod{bottom:100px;font-size:50px}</style>Six down",
-   "rod": "Three to go",
-   "tipo": "texto",
-   "emo": "🔧",
-   "corpo": "Six reasons. <b>Not one of them is a thief.</b>",
-   "fundo": "radial-gradient(110% 90% at 50% 25%,#16324a,#05070c)"
-  },
-  "swap": {
-   "titulo": "<style>#card-swap li{font-size:76px;padding:71px 40px 71px 150px;margin-bottom:35px;border-radius:34px;min-height:235px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-swap li em{font-size:61px;margin-top:6px}#card-swap li span{top:77px}#card-swap .rod{bottom:100px;font-size:50px}</style>How your number gets stolen",
-   "rod": "And your phone says SOS",
-   "tipo": "lista",
-   "num": true,
-   "itens": [
-    [
-     "They collect facts about you",
-     ""
-    ],
-    [
-     "They call your phone company, and say they’re you",
-     ""
-    ],
-    [
-     "“I got a new phone”",
-     ""
-    ],
-    [
-     "Your number moves to theirs",
-     ""
-    ],
-    [
-     "Your codes go to them",
-     ""
-    ]
-   ],
-   "sub": "They never touch your phone",
-   "fundo": "radial-gradient(110% 90% at 50% 25%,#16324a,#05070c)"
-  },
-  "tell": {
-   "titulo": "<style>#card-tell .col p{font-size:58px}#card-tell .col h5{font-size:66px}#card-tell .rod{bottom:100px;font-size:50px}</style>A bad day, or a thief?",
-   "rod": "When in doubt, call your phone company",
-   "tipo": "compara",
-   "esq": {
-    "t": "JUST A BAD DAY",
-    "itens": [
-     "Other phones are out, too",
-     "Restart fixes it",
-     "No strange emails"
-    ],
-    "cls": "bad"
-   },
-   "dir": {
-    "t": "A THIEF",
-    "itens": [
-     "Everybody else is fine",
-     "Restart does nothing",
-     "“Your password was changed”"
-    ],
-    "cls": "good"
-   },
-   "fundo": "radial-gradient(110% 90% at 50% 25%,#16324a,#05070c)"
-  },
-  "ten": {
-   "titulo": "<style>#card-ten li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-ten li em{font-size:61px;margin-top:6px}#card-ten li span{top:90px}#card-ten .rod{bottom:100px;font-size:50px}</style>The first ten minutes",
-   "rod": "Copy this one down",
-   "tipo": "lista",
-   "num": true,
-   "itens": [
-    [
-     "Your phone company",
-     "from another phone"
-    ],
-    [
-     "Your bank",
-     ""
-    ],
-    [
-     "Your email password",
-     "over Wi-Fi"
-    ],
-    [
-     "Then the reports",
-     "IC3.gov"
-    ]
-   ],
-   "sub": "In this order",
-   "fundo": "radial-gradient(110% 90% at 50% 25%,#16324a,#05070c)"
-  },
-  "say": {
-   "titulo": "<style>#card-say .bx .m{font-size:66px}#card-say .bx .m small{font-size:46px}#card-say .bx .tag{font-size:48px}#card-say .rod{bottom:100px;font-size:50px}</style>What to say",
-   "rod": "Two sentences. Then let them talk",
-   "tipo": "msgs",
-   "tag": "On the phone",
-   "msgs": [
-    {
-     "txt": "My number was moved without my permission.",
-     "lado": "out"
-    },
-    {
-     "txt": "Lock my line, and give me the fraud department.",
-     "lado": "out"
-    }
-   ],
-   "fundo": "radial-gradient(110% 90% at 50% 25%,#16324a,#05070c)"
-  },
-  "rule": {
-   "titulo": "<style>#card-rule .corpo{font-size:104px;line-height:1.28;left:110px;right:110px}#card-rule .corpo b{font-weight:800}#card-rule .rod{bottom:100px;font-size:50px}</style>New since December 2026",
-   "rod": "Source: FCC rules, Tech Times",
-   "tipo": "texto",
-   "emo": "🏛️",
-   "corpo": "They must <b>offer</b> the lock. They don’t have to <b>turn it on</b>.",
-   "fundo": "radial-gradient(110% 90% at 50% 25%,#16324a,#05070c)"
-  },
-  "locks": {
-   "titulo": "<style>#card-locks li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-locks li em{font-size:61px;margin-top:6px}#card-locks li span{top:90px}#card-locks .rod{bottom:100px;font-size:50px}</style>The free lock has different names",
-   "rod": "Free at every company",
-   "tipo": "lista",
-   "num": true,
-   "itens": [
-    [
-     "Verizon",
-     "SIM Protection AND Number Lock"
-    ],
-    [
-     "AT&T",
-     "Wireless Account Lock"
-    ],
-    [
-     "T-Mobile",
-     "SIM Protection AND Port Out Protection"
-    ],
-    [
-     "Anybody else",
-     "“a SIM lock and a port-out lock”"
-    ]
-   ],
-   "sub": "Ask for it by name",
-   "fundo": "radial-gradient(110% 90% at 50% 25%,#16324a,#05070c)"
-  },
-  "callit": {
-   "titulo": "<style>#card-callit .bx .m{font-size:66px}#card-callit .bx .m small{font-size:46px}#card-callit .bx .tag{font-size:48px}#card-callit .rod{bottom:100px;font-size:50px}</style>If you don’t use the app",
-   "rod": "Ask them to read back that it’s ON",
-   "tipo": "msgs",
-   "tag": "Call the number on your bill",
-   "msgs": [
-    {
-     "txt": "I want a lock on SIM changes.",
-     "lado": "out"
-    },
-    {
-     "txt": "And a lock on moving my number.",
-     "lado": "out"
-    },
-    {
-     "de": "Them",
-     "txt": "All set."
-    }
-   ],
-   "fundo": "radial-gradient(110% 90% at 50% 25%,#16324a,#05070c)"
-  },
-  "codes": {
-   "titulo": "<style>#card-codes .col p{font-size:58px}#card-codes .col h5{font-size:66px}#card-codes .rod{bottom:100px;font-size:50px}</style>Where the bank sends the code",
-   "rod": "Start with your email",
-   "tipo": "compara",
-   "esq": {
-    "t": "BY TEXT",
-    "itens": [
-     "Goes to your number",
-     "Goes to whoever has your number"
-    ],
-    "cls": "bad"
-   },
-   "dir": {
-    "t": "IN AN APP",
-    "itens": [
-     "Stays on this phone",
-     "Moving the number does nothing"
-    ],
-    "cls": "good"
-   },
-   "fundo": "radial-gradient(110% 90% at 50% 25%,#16324a,#05070c)"
-  },
-  "before": {
-   "titulo": "<style>#card-before .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-before .corpo b{font-weight:800}#card-before .rod{bottom:100px;font-size:50px}</style>It comes BEFORE the SOS",
-   "rod": "Don’t swipe this one away",
-   "tipo": "texto",
-   "emo": "✉️",
-   "corpo": "“We received a request to <b>change your SIM</b>”",
-   "fundo": "radial-gradient(110% 90% at 50% 25%,#16324a,#05070c)"
-  },
-  "fakemsg": {
-   "titulo": "<style>#card-fakemsg .bx .m{font-size:66px}#card-fakemsg .bx .m small{font-size:46px}#card-fakemsg .bx .tag{font-size:48px}#card-fakemsg .rod{bottom:100px;font-size:50px}</style>Which one is real?",
-   "rod": "The words can be the same. Your answer is the same, too",
-   "tipo": "msgs",
-   "tag": "Text message",
-   "msgs": [
-    {
-     "de": "(555) 010-0147",
-     "txt": "SIM change requested on your line. Not you? Tap this link to cancel."
-    },
-    {
-     "txt": "SIM change requested on your line",
-     "lado": "ntf"
-    }
-   ],
-   "fundo": "radial-gradient(110% 90% at 50% 25%,#16324a,#05070c)"
-  },
-  "summary": {
-   "titulo": "<style>#card-summary li{font-size:48px;padding:24px 40px 24px 150px;margin-bottom:24px;border-radius:34px;min-height:161px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-summary li em{font-size:39px;margin-top:6px}#card-summary li span{top:40px}#card-summary .rod{bottom:100px;font-size:50px}</style>Nine lights, one page",
-   "rod": "Stick it inside the cabinet door",
-   "tipo": "lista",
-   "num": true,
-   "itens": [
-    [
-     "Another phone out, too? It’s them",
-     ""
-    ],
-    [
-     "Airplane Mode",
-     "15 seconds, then off"
-    ],
-    [
-     "Turn it off, and on again",
-     ""
-    ],
-    [
-     "Is the bill paid?",
-     ""
-    ],
-    [
-     "Is your line turned on?",
-     ""
-    ],
-    [
-     "Nothing works, and strange emails? Call",
-     ""
-    ],
-    [
-     "Put the free lock on",
-     ""
-    ],
-    [
-     "Codes in an app, not by text",
-     ""
-    ]
-   ],
-   "revelar": 0,
-   "fundo": "radial-gradient(110% 90% at 50% 25%,#16324a,#05070c)"
-  },
-  "il1": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il1 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il1 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il1 .corpo b{color:#FFD60A;font-weight:800}#card-il1 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🔧 8️⃣ 😌",
-   "corpo": "Eight times out of nine, it’s <b>nothing much</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
-   "rod": "Walter Harper Tips"
-  },
-  "il2": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il2 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il2 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il2 .corpo b{color:#a3260f;font-weight:800}#card-il2 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
-   "emo": "🏦 ✅ ⏱️",
-   "corpo": "She got it <b>back</b>. She was fast",
-   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
-   "rod": "Walter Harper Tips"
-  },
-  "il3": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il3 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il3 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il3 .corpo b{color:#FFD60A;font-weight:800}#card-il3 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "✉️ ⏰ 🆘",
-   "corpo": "One message comes <b>before</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
-   "rod": "Walter Harper Tips"
-  },
-  "il4": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il4 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il4 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il4 .corpo b{color:#FFD60A;font-weight:800}#card-il4 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🏚️ 📶 🪟",
-   "corpo": "Reason one: <b>where you’re standing</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
-   "rod": "Walter Harper Tips"
-  },
-  "il5": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il5 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il5 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il5 .corpo b{color:#FFD60A;font-weight:800}#card-il5 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🆘 🏢 🤝",
-   "corpo": "S.O.S. means <b>borrowed</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
-   "rod": "Walter Harper Tips"
-  },
-  "il6": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il6 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il6 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il6 .corpo b{color:#a3260f;font-weight:800}#card-il6 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
-   "emo": "🚶 🪟 ⏱️",
-   "corpo": "The test: <b>walk to a window</b>",
-   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
-   "rod": "Walter Harper Tips"
-  },
-  "il7": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il7 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il7 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il7 .corpo b{color:#FFD60A;font-weight:800}#card-il7 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🏔️ 🛰️ 📱",
-   "corpo": "No tower at all? <b>Look up</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
-   "rod": "Walter Harper Tips"
-  },
-  "il8": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il8 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il8 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il8 .corpo b{color:#FFD60A;font-weight:800}#card-il8 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🏡 🧱 📞",
-   "corpo": "My sister’s <b>brick house</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
-   "rod": "Walter Harper Tips"
-  },
-  "il9": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il9 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il9 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il9 .corpo b{color:#FFD60A;font-weight:800}#card-il9 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "✈️ 1️⃣5️⃣ 📶",
-   "corpo": "On. <b>Fifteen seconds.</b> Off",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
-   "rod": "Walter Harper Tips"
-  },
-  "il10": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il10 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il10 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il10 .corpo b{color:#a3260f;font-weight:800}#card-il10 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
-   "emo": "👇 1️⃣ 👆",
-   "corpo": "One <b>little button</b>",
-   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
-   "rod": "Walter Harper Tips"
-  },
-  "il11": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il11 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il11 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il11 .corpo b{color:#FFD60A;font-weight:800}#card-il11 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "📱 😴 ☀️",
-   "corpo": "Reason three: it <b>needs a nap</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
-   "rod": "Walter Harper Tips"
-  },
-  "il12": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il12 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il12 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il12 .corpo b{color:#FFD60A;font-weight:800}#card-il12 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🔘 🔊 👉",
-   "corpo": "Side button, <b>and</b> volume",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
-   "rod": "Walter Harper Tips"
-  },
-  "il13": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il13 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il13 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il13 .corpo b{color:#FFD60A;font-weight:800}#card-il13 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "⚙️ 🔄 📱",
-   "corpo": "While you’re there: <b>the update</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
-   "rod": "Walter Harper Tips"
-  },
-  "il14": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il14 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il14 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il14 .corpo b{color:#a3260f;font-weight:800}#card-il14 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
-   "emo": "⏳ 🚨 ✋",
-   "corpo": "Let go when you <b>see the slider</b>",
-   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
-   "rod": "Walter Harper Tips"
-  },
-  "il15": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il15 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il15 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il15 .corpo b{color:#FFD60A;font-weight:800}#card-il15 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🚓 ☎️ 🗣️",
-   "corpo": "If it calls by mistake, <b>don’t hang up</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
-   "rod": "Walter Harper Tips"
-  },
-  "il16": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il16 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il16 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il16 .corpo b{color:#FFD60A;font-weight:800}#card-il16 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🧊 📱 🤷",
-   "corpo": "And if it’s <b>frozen solid?</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
-   "rod": "Walter Harper Tips"
-  },
-  "il17": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il17 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il17 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il17 .corpo b{color:#FFD60A;font-weight:800}#card-il17 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "👨‍🦳 🔧 😤",
-   "corpo": "He bought <b>a new phone</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
-   "rod": "Walter Harper Tips"
-  },
-  "il18": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il18 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il18 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il18 .corpo b{color:#a3260f;font-weight:800}#card-il18 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
-   "emo": "👫 📱 📱",
-   "corpo": "The test: <b>the other phone</b>",
-   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
-   "rod": "Walter Harper Tips"
-  },
-  "il19": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il19 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il19 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il19 .corpo b{color:#FFD60A;font-weight:800}#card-il19 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "📡 🏠 ☎️",
-   "corpo": "If you live alone, <b>call the neighbor</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
-   "rod": "Walter Harper Tips"
-  },
-  "il20": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il20 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il20 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il20 .corpo b{color:#FFD60A;font-weight:800}#card-il20 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🌪️ 🔋 📻",
-   "corpo": "After <b>a storm</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
-   "rod": "Walter Harper Tips"
-  },
-  "il21": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il21 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il21 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il21 .corpo b{color:#FFD60A;font-weight:800}#card-il21 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🚑 📱 ✅",
-   "corpo": "<b>911 still works</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
-   "rod": "Walter Harper Tips"
-  },
-  "il22": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il22 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il22 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il22 .corpo b{color:#a3260f;font-weight:800}#card-il22 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
-   "emo": "🧾 💳 😳",
-   "corpo": "Reason five: <b>the bill</b>",
-   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
-   "rod": "Walter Harper Tips"
-  },
-  "il23": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il23 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il23 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il23 .corpo b{color:#FFD60A;font-weight:800}#card-il23 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "📅 💳 📪",
-   "corpo": "The new card <b>changed the date</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
-   "rod": "Walter Harper Tips"
-  },
-  "il24": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il24 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il24 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il24 .corpo b{color:#FFD60A;font-weight:800}#card-il24 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "☎️ 📄 ✅",
-   "corpo": "The number <b>on the paper bill</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
-   "rod": "Walter Harper Tips"
-  },
-  "il25": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il25 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il25 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il25 .corpo b{color:#FFD60A;font-weight:800}#card-il25 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "👨‍👩‍👧 🧾 🤔",
-   "corpo": "Whose <b>name</b> is on it?",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
-   "rod": "Walter Harper Tips"
-  },
-  "il26": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il26 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il26 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il26 .corpo b{color:#a3260f;font-weight:800}#card-il26 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
-   "emo": "📱 ➡️ 📱",
-   "corpo": "Did you just get <b>a new phone?</b>",
-   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
-   "rod": "Walter Harper Tips"
-  },
-  "il27": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il27 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il27 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il27 .corpo b{color:#FFD60A;font-weight:800}#card-il27 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "📎 📱 🤏",
-   "corpo": "For the little drawer, <b>a paper clip</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
-   "rod": "Walter Harper Tips"
-  },
-  "il28": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il28 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il28 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il28 .corpo b{color:#FFD60A;font-weight:800}#card-il28 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🛳️ 💵 📱",
-   "corpo": "On a ship, it can cost <b>a fortune</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
-   "rod": "Walter Harper Tips"
-  },
-  "il29": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il29 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il29 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il29 .corpo b{color:#FFD60A;font-weight:800}#card-il29 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "📱 🏷️ 🤝",
-   "corpo": "Reason eight: <b>a bargain</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
-   "rod": "Walter Harper Tips"
-  },
-  "il30": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il30 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il30 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il30 .corpo b{color:#a3260f;font-weight:800}#card-il30 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
-   "emo": "🚫 📱 🧾",
-   "corpo": "The phone was <b>reported</b>",
-   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
-   "rod": "Walter Harper Tips"
-  },
-  "il31": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il31 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il31 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il31 .corpo b{color:#FFD60A;font-weight:800}#card-il31 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🔐 🏢 📱",
-   "corpo": "Or it’s <b>tied to a company</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
-   "rod": "Walter Harper Tips"
-  },
-  "il32": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il32 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il32 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il32 .corpo b{color:#FFD60A;font-weight:800}#card-il32 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🎁 👵 📱",
-   "corpo": "It might be <b>a gift</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
-   "rod": "Walter Harper Tips"
-  },
-  "il33": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il33 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:290px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il33 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il33 .corpo b{color:#FFD60A;font-weight:800}#card-il33 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "📱 ✋ ☎️ 🏃",
-   "corpo": "They took <b>the number</b>, not the phone",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
-   "rod": "Walter Harper Tips"
-  },
-  "il34": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il34 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il34 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il34 .corpo b{color:#a3260f;font-weight:800}#card-il34 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
-   "emo": "📰 🎂 🐕",
-   "corpo": "He did <b>his homework</b>",
-   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
-   "rod": "Walter Harper Tips"
-  },
-  "il35": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il35 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il35 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il35 .corpo b{color:#FFD60A;font-weight:800}#card-il35 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🏬 👔 💵",
-   "corpo": "Or he has <b>a friend inside</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
-   "rod": "Walter Harper Tips"
-  },
-  "il36": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il36 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il36 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il36 .corpo b{color:#FFD60A;font-weight:800}#card-il36 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🏢 ➡️ 🏢",
-   "corpo": "Same trick, <b>another company</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
-   "rod": "Walter Harper Tips"
-  },
-  "il37": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il37 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il37 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il37 .corpo b{color:#FFD60A;font-weight:800}#card-il37 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🌙 🎄 😴",
-   "corpo": "He picks <b>his hour</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
-   "rod": "Walter Harper Tips"
-  },
-  "il38": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il38 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il38 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il38 .corpo b{color:#a3260f;font-weight:800}#card-il38 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
-   "emo": "📱 😶 🆘",
-   "corpo": "Your phone did <b>nothing wrong</b>",
-   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
-   "rod": "Walter Harper Tips"
-  },
-  "il39": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il39 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:290px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il39 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il39 .corpo b{color:#FFD60A;font-weight:800}#card-il39 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🏦 🔢 📱 🦹",
-   "corpo": "“We’ll text you <b>a code</b>”",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
-   "rod": "Walter Harper Tips"
-  },
-  "il40": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il40 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il40 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il40 .corpo b{color:#FFD60A;font-weight:800}#card-il40 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "☎️ 🔇 💬",
-   "corpo": "Your calls ring <b>at his house</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
-   "rod": "Walter Harper Tips"
-  },
-  "il41": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il41 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:290px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il41 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il41 .corpo b{color:#FFD60A;font-weight:800}#card-il41 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "📧 🔑 🏦 🛒",
-   "corpo": "First <b>the email</b>, then everything",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
-   "rod": "Walter Harper Tips"
-  },
-  "il42": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il42 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il42 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il42 .corpo b{color:#a3260f;font-weight:800}#card-il42 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
-   "emo": "👮 📱 😮",
-   "corpo": "“Ma’am, your phone is <b>in your hand</b>”",
-   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
-   "rod": "Walter Harper Tips"
-  },
-  "il43": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il43 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il43 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il43 .corpo b{color:#FFD60A;font-weight:800}#card-il43 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🏬 🪪 🚗",
-   "corpo": "Or <b>go in person</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
-   "rod": "Walter Harper Tips"
-  },
-  "il44": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il44 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il44 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il44 .corpo b{color:#FFD60A;font-weight:800}#card-il44 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🏦 🛑 💳",
-   "corpo": "“Freeze <b>everything</b>, please”",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
-   "rod": "Walter Harper Tips"
-  },
-  "il45": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il45 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il45 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il45 .corpo b{color:#FFD60A;font-weight:800}#card-il45 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "💸 📲 👀",
-   "corpo": "Ask about <b>Zelle</b>, too",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
-   "rod": "Walter Harper Tips"
-  },
-  "il46": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il46 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il46 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il46 .corpo b{color:#a3260f;font-weight:800}#card-il46 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
-   "emo": "📧 🔐 📶",
-   "corpo": "Your email works <b>over Wi-Fi</b>",
-   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
-   "rod": "Walter Harper Tips"
-  },
-  "il47": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il47 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il47 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il47 .corpo b{color:#FFD60A;font-weight:800}#card-il47 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "📧 ➡️ 🕳️",
-   "corpo": "Look for <b>a forwarding rule</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
-   "rod": "Walter Harper Tips"
-  },
-  "il48": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il48 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il48 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il48 .corpo b{color:#FFD60A;font-weight:800}#card-il48 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "👧 💻 📶",
-   "corpo": "Call your daughter <b>over Wi-Fi</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
-   "rod": "Walter Harper Tips"
-  },
-  "il49": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il49 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il49 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il49 .corpo b{color:#FFD60A;font-weight:800}#card-il49 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "📝 🏛️ 🆓",
-   "corpo": "Ask for it <b>in writing</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
-   "rod": "Walter Harper Tips"
-  },
-  "il50": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il50 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:290px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il50 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il50 .corpo b{color:#a3260f;font-weight:800}#card-il50 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
-   "emo": "📅 3️⃣ ☎️ ✅",
-   "corpo": "Three days <b>to get it back</b>",
-   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
-   "rod": "Walter Harper Tips"
-  },
-  "il51": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il51 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il51 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il51 .corpo b{color:#FFD60A;font-weight:800}#card-il51 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🔒 🎁 🗄️",
-   "corpo": "A lock <b>still in the box</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
-   "rod": "Walter Harper Tips"
-  },
-  "il52": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il52 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il52 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il52 .corpo b{color:#FFD60A;font-weight:800}#card-il52 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "👨‍👦 📱 🔑",
-   "corpo": "The switch may be on <b>his</b> phone",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
-   "rod": "Walter Harper Tips"
-  },
-  "il53": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il53 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il53 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il53 .corpo b{color:#FFD60A;font-weight:800}#card-il53 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🔢 🏢 🗣️",
-   "corpo": "A <b>PIN</b> for the account, too",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
-   "rod": "Walter Harper Tips"
-  },
-  "il54": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il54 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il54 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il54 .corpo b{color:#a3260f;font-weight:800}#card-il54 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
-   "emo": "📅 🔒 👀",
-   "corpo": "Look again <b>in January</b>",
-   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
-   "rod": "Walter Harper Tips"
-  },
-  "il55": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il55 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il55 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il55 .corpo b{color:#FFD60A;font-weight:800}#card-il55 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "📱 🎁 🔓",
-   "corpo": "New phone? <b>Unlock first</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
-   "rod": "Walter Harper Tips"
-  },
-  "il56": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il56 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il56 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il56 .corpo b{color:#FFD60A;font-weight:800}#card-il56 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "☎️ 🔓 ❌",
-   "corpo": "Nobody calls to ask you <b>to unlock it</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
-   "rod": "Walter Harper Tips"
-  },
-  "il57": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il57 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il57 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il57 .corpo b{color:#FFD60A;font-weight:800}#card-il57 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "☎️ ↪️ 🦹",
-   "corpo": "They can <b>forward</b> your calls",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
-   "rod": "Walter Harper Tips"
-  },
-  "il58": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il58 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il58 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il58 .corpo b{color:#a3260f;font-weight:800}#card-il58 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
-   "emo": "⭐ 🔢 🚫",
-   "corpo": "Don’t dial <b>star codes</b> for strangers",
-   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
-   "rod": "Walter Harper Tips"
-  },
-  "il59": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il59 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il59 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il59 .corpo b{color:#FFD60A;font-weight:800}#card-il59 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🔢 ✋ ☎️",
-   "corpo": "<b>Don’t guess</b> the first number",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
-   "rod": "Walter Harper Tips"
-  },
-  "il60": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il60 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:290px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il60 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il60 .corpo b{color:#FFD60A;font-weight:800}#card-il60 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "📧 1️⃣ 🏦 2️⃣",
-   "corpo": "Email first. <b>Then the bank</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
-   "rod": "Walter Harper Tips"
-  },
-  "il61": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il61 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il61 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il61 .corpo b{color:#FFD60A;font-weight:800}#card-il61 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🖨️ 🔢 📓",
-   "corpo": "<b>Print</b> the spare keys",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
-   "rod": "Walter Harper Tips"
-  },
-  "il62": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il62 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il62 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il62 .corpo b{color:#a3260f;font-weight:800}#card-il62 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
-   "emo": "😀 🔑 ✅",
-   "corpo": "Or your <b>face</b> is the key",
-   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
-   "rod": "Walter Harper Tips"
-  },
-  "il63": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il63 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il63 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il63 .corpo b{color:#FFD60A;font-weight:800}#card-il63 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "📞 🗑️ 📧",
-   "corpo": "Take <b>old numbers</b> off",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
-   "rod": "Walter Harper Tips"
-  },
-  "il64": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il64 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il64 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il64 .corpo b{color:#FFD60A;font-weight:800}#card-il64 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "👩‍💻 ☕ 📱",
-   "corpo": "A good job for <b>a Sunday</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
-   "rod": "Walter Harper Tips"
-  },
-  "il65": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il65 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il65 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il65 .corpo b{color:#FFD60A;font-weight:800}#card-il65 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "❓ ❓ ❓",
-   "corpo": "Three quick <b>questions</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
-   "rod": "Walter Harper Tips"
-  },
-  "il66": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il66 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il66 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il66 .corpo b{color:#a3260f;font-weight:800}#card-il66 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
-   "emo": "☎️ 🏠 🔌",
-   "corpo": "The phone <b>on the wall</b>",
-   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
-   "rod": "Walter Harper Tips"
-  },
-  "il67": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il67 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il67 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il67 .corpo b{color:#FFD60A;font-weight:800}#card-il67 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "📊 🙂 🤏",
-   "corpo": "It’s <b>rare</b>. That’s the truth",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
-   "rod": "Walter Harper Tips"
-  },
-  "il68": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il68 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il68 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il68 .corpo b{color:#FFD60A;font-weight:800}#card-il68 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🚒 🔔 📱",
-   "corpo": "Let’s have <b>a fire drill</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
-   "rod": "Walter Harper Tips"
-  },
-  "il69": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il69 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:290px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il69 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il69 .corpo b{color:#FFD60A;font-weight:800}#card-il69 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "📶 📧 💬 ❌",
-   "corpo": "What still <b>works?</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
-   "rod": "Walter Harper Tips"
-  },
-  "il70": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il70 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il70 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il70 .corpo b{color:#a3260f;font-weight:800}#card-il70 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
-   "emo": "✏️ 📇 👛",
-   "corpo": "Now you know <b>what’s missing</b>",
-   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
-   "rod": "Walter Harper Tips"
-  },
-  "il71": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il71 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il71 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il71 .corpo b{color:#FFD60A;font-weight:800}#card-il71 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "✉️ ⏩ 🚪",
-   "corpo": "They tell you. <b>They don’t wait.</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
-   "rod": "Walter Harper Tips"
-  },
-  "il72": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il72 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il72 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il72 .corpo b{color:#FFD60A;font-weight:800}#card-il72 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "😴 📺 🗑️",
-   "corpo": "“<b>Junk</b>,” she said, and swiped",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
-   "rod": "Walter Harper Tips"
-  },
-  "il73": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il73 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il73 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il73 .corpo b{color:#FFD60A;font-weight:800}#card-il73 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "✉️ 🤷 ☎️",
-   "corpo": "You <b>don’t have to</b> know",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
-   "rod": "Walter Harper Tips"
-  },
-  "il74": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il74 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il74 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il74 .corpo b{color:#a3260f;font-weight:800}#card-il74 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
-   "emo": "📇 📱 ☎️",
-   "corpo": "Put the number in <b>tonight</b>",
-   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
-   "rod": "Walter Harper Tips"
-  },
-  "il75": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il75 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il75 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il75 .corpo b{color:#FFD60A;font-weight:800}#card-il75 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "🔳 🅿️ 📱",
-   "corpo": "A little square <b>on a parking meter</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
-   "rod": "Walter Harper Tips"
-  },
-  "il76": {
-   "tipo": "texto",
-   "titulo": "<style>#card-il76 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il76 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il76 .corpo b{color:#FFD60A;font-weight:800}#card-il76 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
-   "emo": "📘 🖨️ ✅",
-   "corpo": "Print it. <b>Tick the boxes.</b>",
-   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
-   "rod": "Walter Harper Tips"
-  }
- },
- "fundo": "radial-gradient(110% 90% at 50% 25%,#16324a,#05070c)"
+ "cartoes": {}
 }

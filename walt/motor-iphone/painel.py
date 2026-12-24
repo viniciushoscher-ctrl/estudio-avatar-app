@@ -30,6 +30,8 @@ def carregar_telas(v):
     return telas, extra
 
 def rotulos(s):
+    return (["barra"] if s.get("barra") else []) + list(rotulos_(s))   # "barra": as barrinhas do alto (SOS, avião, sem serviço)
+def rotulos_(s):
     """Todos os rótulos (data-l) que existem numa tela."""
     out = []
     if s.get("tipo") == "home":
