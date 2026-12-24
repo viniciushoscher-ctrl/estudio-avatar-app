@@ -15,3 +15,5 @@ O vídeo 75 (golpe 24) e o 84 (uma tela) já tocam em "iPhone achado". Aqui o â
 Sem logotipo da Apple nas imagens. O endereço "apple.find-device-help" é inventado: não escrever outro.
 
 O roteiro chama o 104 (cartão do Medicare).
+
+CLIPE DO WALT PERTO DO FIM (v05/fala-045): usar só o trecho "Tell me below." O meio do clipe pergunta sobre ligações de golpe e não combina com este vídeo.
