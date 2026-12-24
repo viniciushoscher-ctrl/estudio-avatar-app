@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, iPhone grande com a tela Text Message Forwarding e uma linha "Old iPad" com a chave verde circulada em vermelho com seta; Walt à direita, telefone antigo de parede na mão, cobrindo o bocal, desconfiado. Texto vermelho gigante: "WHO'S LISTENING?".
 
-**Duração estimada:** 30:08 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 30:09 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -22,7 +22,7 @@ Menus shown are for iOS 27.
 
 0:00 Ten phones off the hook
 2:30 Phone 1: The old iPad
-5:07 Phone 2: The forwarding switch
+5:20 Phone 2: The forwarding switch
 8:24 Phone 3: The shared account
 11:01 Phone 4: The table
 12:30 A myth: The man who reads your phone from far away
