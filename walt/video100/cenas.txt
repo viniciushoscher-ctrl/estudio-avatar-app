@@ -170,6 +170,7 @@
 42 . img amigas_cafe esq z1.1 "<b>One</b> silly<br>question"
 42 :What img peru_queimado in "“What did<br>we <b>burn</b>?”"
 42 :faster img amigas_ri in "Faster than<br>a <b>password</b>"
+42 :put img w_oh100 in "Not <b>on Facebook</b>,<br>please"
 43 . img lapis_vermelho dir "<i>DIFFERENCE 6</i>What she <b>wants</b>"
 43 :news. fone "“Did you get<br><b>the money</b>?”"
 43 :nine numero $9,000 "“I saw <b>your name</b>!”"
@@ -232,6 +233,8 @@
 58 :name, img gol_fantasia esq z1.35 "Her <b>name</b>.<br>Her <b>picture</b>."
 58 :voice, img b_telefone esq z1.15 "Not <b>her voice</b>"
 58 :type, carimbo FAKE "She types, but she <b>can’t talk</b>"
+58 :rude img senhora_liga100 in "Don’t feel <b>rude</b><br>about checking"
+58 :probably img b_papo in "<b>45 minutes</b><br>later…"
 59 . img agenda in "The number you’ve<br><b>always</b> had"
 59 :new fone "Not <b>this</b> one"
 59 :own img agenda dir z1.3 "Your own<br><b>handwriting</b>"
@@ -240,6 +243,7 @@
 60 :only img senhora_celular lento z1.1 "Only on<br><b>Facebook</b>?"
 60 :five numero 5 "friends. <b>Five phone numbers.</b>"
 60 :cheapest img w_escreve100 dir z1.15 "The <b>cheapest</b><br>insurance"
+60 :give img amigas_banco esq z1.1 "Give them <b>yours</b>,<br>too"
 61 . fone "A <b>strange</b><br>number"
 61 :hang img w_tel100 dir z1.15 "Hang up.<br><b>Call back.</b>"
 61 :voice, img gol_microfone in "They copy<br><b>voices</b>, too"
@@ -332,8 +336,12 @@
 90 :bank, img cartao_banco in "Call<br>the <b>bank</b>"
 90 :receipt, img recibo in "Keep the<br><b>receipt</b>"
 90 :fault. img amigas_abraco in "It <b>wasn’t</b><br>her fault"
+90 :again img calendario100 in "Call <b>again</b><br>tomorrow"
+90 :government, img gol_gravata in "“I’ll get your<br><b>money back</b>”"
+90 :He#1 img w_pare dir z1.15 "He <b>can’t</b>"
 91 . lista passos 4
 91 :settings, fone "Password and<br>security ›<br><b>Where you’re<br>logged in</b>"
+91 :bank, img balcao_banco esq z1.1 "The <b>same password</b><br>at the bank?"
 91 :Then img dormir in "Then you<br>can <b>sleep</b>"
 92 . img policial100 in "Tell the<br><b>police</b>"
 92 :Report#1 numero ReportFraud.ftc.gov "Tell <b>the government</b>"
@@ -372,6 +380,8 @@
 101 . img w_ombros dir "It doesn’t <b>fix</b><br>anything"@:doesn't
 101 :And img senhora_entediada in "Nobody’s<br><b>listening</b>"@:nobody's
 101 :eleven numero 11 "times. <b>Thanks, Rosemary.</b>"
+101 :kind img rosemary dir z1.2 "Be <b>kind</b><br>to her"
+101 :better img w_escreve100 in "She needs a<br><b>better message</b>"
 102 . fone "With your<br><b>own eyes</b>?"
 102 :saved img multidao esq z1.1 "<b>200 people</b><br>saved"
 102 :Tell img w_tchau100 in "Walt says<br><b>hello</b>"
@@ -416,6 +426,10 @@
 113 :People fone "Friends <b>in<br>common</b><br>still show"
 113 :sister's img irma esq z1.15 "You’re still<br>on <b>hers</b>"
 113 :works img coral esq z1.1 "Better with the<br><b>whole choir</b>"
+113 :husband's img casal_sofa in "Your husband’s<br>page, <b>too</b>"
+113 :door img porta_fechada dir z1.2 "Whichever <b>door</b><br>got left open"
+113 :battery img bateria_fumaca in "<b>Once a year</b>,<br>check it again"
+113 :still#2 img w_dedo100 esq "Still says<br><b>“Only me”</b>?"
 114 . img cafe_igreja in "At <b>coffee hour</b>"
 114 :Settings lista caminho 4
 114 :altos img b_coral dir z1.15 "The <b>altos</b>"
@@ -489,6 +503,7 @@ w_varanda100 = The man sits in a white rocking chair on a sunny porch with a fol
 w_amigo = The man and an older friend with a gray beard and a plaid shirt sit side by side on a porch bench and each looks at a smartphone, amused.
 w_bravo100 = The man stands in a living room and is about to throw a small sofa pillow, comic angry face.
 w_tchau100 = The man waves with one hand at a white garden gate, amused smile, sunny.
+b_papo = The woman sits comfortably in a kitchen chair with her feet on a stool and talks happily on a yellow wall telephone with a long curly cord, coffee cup in her hand.
 tyler = A cheerful seven year old boy with sandy hair and missing front teeth grins at the camera in a backyard, casual snapshot.
 gol_fantasia = GOLPISTA wears a badly fitting gray curly wig, pearl necklace and a light blue knitted sweater, sly smile, sits at a desk with a laptop, dim room, one lamp.
 gol_digita = GOLPISTA types on a laptop at a messy desk in a dim room, face lit by the screen, concentrated smirk, seen from the side.
@@ -501,6 +516,9 @@ gol_mala = GOLPISTA hurries down a hallway with a suitcase in one hand and a lap
 gol_pego = GOLPISTA looks up startled into bright flashlight light, hands raised, dark room.
 gol_campo = GOLPISTA wears a gray curly wig, pearl necklace and a light blue knitted sweater and stands lost at a country crossroads between corn fields under a huge sky, seen from far away.
 gol_sala_vazia = GOLPISTA wears a gray curly wig and a light blue knitted sweater and sits alone on a chair in the middle of a big empty white room, bored.
+gol_gravata = GOLPISTA wears a badly fitting cheap gray suit, a crooked red tie and fake black glasses and talks sweetly into a telephone, dim room.
+bateria_fumaca = An older woman with short curly white hair and a red cardigan stands on a small step stool and changes the battery of a white round smoke alarm on the ceiling.
+casal_sofa = An older husband in a green sweater and his wife with short curly white hair and a red cardigan sit side by side on a sofa and look at one smartphone together, bright living room.
 hacker_escuro = A mysterious figure in a black hoodie seen from behind in a dark room in front of six glowing green blank monitors, movie cliche.
 senhora_celular = An older woman with short curly white hair and a red cardigan looks at a smartphone in her hand on a sofa, curious, bright living room.
 senhora_cafe = An older woman with short curly white hair and a red cardigan drinks from a coffee cup at a breakfast table, a smartphone lies on the table, morning sun.
