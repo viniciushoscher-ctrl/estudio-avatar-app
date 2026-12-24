@@ -79,6 +79,8 @@
 16 :In#1 img v16_degraus in "In <b>January</b>"@.1
 16 :She#1 img v16_degraus dir z1.2
 16 :It img a02_chave dir z1.15 "<b>One</b> switch"@:one
+16 :She#2 img v16_papo in "She called me,<br><b>sitting down</b>"@:sitting
+16 :She#3 img v16_papo dir z1.2 "<b>1½ hours</b>"@:hour
 17 . numero 2 "the little airplane"
 17 :Somebody img a17_aviao in "Somebody<br><b>bumped it</b>"@:bumped
 17 :It's fone "<b>Airplane Mode</b>"@.3
@@ -161,6 +163,8 @@
 36 . img a36_conta in "Call the number<br>on your <b>paper bill</b>"@:printed
 36 :Don't fone "<b>Not</b> the one<br>in a text"@:text
 36 :If#1 img h36_liga in "You <b>call them</b>"@:call#1
+36 :And#1 img a34_correio dir z1.2 "Give them<br><b>the new card</b>"@:card
+36 :Write img a32_papel lento z1.3 "<b>Who</b> helped you?"@:name
 36+ . walt v07/fala-088
 37 . img h37_filho in
 37 :Your#1 img h37_filho dir z1.15 "Is it on<br><b>your son's plan?</b>"@:plan
@@ -202,6 +206,8 @@
 45 :There's fone "<b>Data Roaming</b>"@:Roaming
 45 :If fone "Don't know the price?<br><b>Off</b>"@:off
 45 :I've img a44_navio dir z1.2 "Bill <b>&gt;</b> cabin"@:cabin
+45 :The#3 img a45_navio in "<b>Airplane Mode</b><br>+ the ship's Wi-Fi"@:Airplane
+45 :Turn img a45_navio dir z1.2 "<b>Before</b><br>you leave the dock"@:before
 46 . numero 8 "the bargain phone"
 46 :You img f46_carro in "A <b>nice man</b>"@:nice
 46 :It img a46_semanas in "<b>3 weeks</b> later…"@:three
@@ -217,6 +223,7 @@
 49 . img a49_feira in
 49 :He's img a49_feira dir z1.15 "He's out<br><b>the money, too</b>"@:money
 49 :Just img s29_mostra dir z1.15 "“Is this phone<br><b>blocked?</b>”"@:blocked
+49 :And#1 img a47_barrado dir z1.2 "<b>Don't</b> sell it on"@:sell
 50 . img w_janela in "Window: <b>done</b>"@:window
 50 :Your img a07_dois esq z1.1 "His works <b>fine</b>"@:fine
 50 :The#2 lista luzes 8
@@ -328,6 +335,7 @@
 74 :With img a74_portao in "Lock on:<br><b>nobody moves it</b>"@:nobody
 74 :Not img f74_fora in "<b>Not him</b>"@.1
 74 :Not#3 img h74_chave in "Not even <b>you</b>"@:you
+74 :It#1 img w_dedo dir z1.15 "<b>Free.</b><br>A couple of minutes."@:nothing
 75 . img a75_etiquetas in "<b>Different</b><br>names"@:else
 75 :So img h75_procura in "<b>Find yours</b>"@:find
 75 :and img w_quadro dir z1.15 "One <b>sentence</b><br>for the rest"@:sentence
@@ -352,6 +360,8 @@
 80 :And img h77_casal dir z1.15 "<b>Each</b> line"@:each
 81 . fone
 81 :Call img h36_liga dir z1.15 "They do it,<br><b>you listen</b>"@:listen
+81 :Ask img a32_papel esq z1.2 "Their <b>name</b>,<br>and the <b>time</b>"@:name
+81 :If#1 img h82_escuta dir z1.2
 82 . img a75_etiquetas dir z1.15 "<b>Another</b><br>company?"@:another
 82 :Call img h36_liga esq z1.1 "<b>Read them</b> this"@:read
 82 :I img a82_envelope in "Lock <b>SIM changes</b><br>Lock <b>moving my number</b>"@:lock
@@ -371,6 +381,8 @@
 86 :At img a18_ampulheta esq z1.1 "About<br><b>15 minutes</b>"@:fifteen
 86 :So#1 img h78_noite dir z1.15 "At home, <b>before</b>"@:before
 86 :And img a37_cadeado dir z1.35 "Back <b>on</b><br>that night"@:back
+86 :Leave img a86_bilhete in "“<b>Lock is off</b>”"@:off
+86 :Then img a86_bilhete dir z1.2
 87 . fone "“Turn off<br><b>your lock</b>”"@:turn
 87 :Now img f59_toca dir z1.3 "You <b>know</b><br>who it is"@:who
 87 :Hang img r87_desliga in "<b>Hang up.</b><br>Enjoy it."@.1
@@ -438,6 +450,7 @@
 103 :Try#2 img r70_video dir z1.15 "FaceTime?"@:FaceTime
 103 :And img h103_procura in "Now find<br><b>the bank's number</b>"@:bank
 103 :That's img h77_casal esq z1.1
+103 :The#4 img a103_banco in "Closed<br>in <b>1998</b>"@:nineteen
 104 . img a100_cartao dir z1.2 "<b>That's</b> what<br>goes on the card"@:card
 104 :You#1 img a104_mangueira in "The hose is<br><b>too short</b>"@:short
 104 :Then fone "Airplane <b>off</b>"@:off
@@ -738,6 +751,10 @@ a113_armario = An open kitchen cabinet door with a blank sheet of paper taped in
 a115_parquimetro = A gray parking meter on a small-town street with a blank white sticker on it, parked car behind. Nobody in the picture.
 a115_mesa = A small acrylic table stand with a blank white card on a restaurant table next to a glass of water. Nobody in the picture.
 a115_correio = An older hand holds a blank white postcard at an open mailbox.
+v16_papo = A white American woman in her early seventies with a silver pixie haircut and a teal turtleneck sweater sits at a kitchen table, talks on a smartphone and laughs, coffee in front of her.
+a45_navio = The deck of a white cruise ship at the dock with ropes and seagulls, morning light. Nobody in the picture.
+a86_bilhete = A blank yellow note held by a round magnet on a white refrigerator door in a kitchen. Nobody in the picture.
+a103_banco = An old abandoned bank building with columns and boarded windows on a small-town street, no readable sign. Nobody in the picture.
 
 [estilo]
 Cinematic photograph of small-town America in late winter, warm amber lamp light against teal shadows, 1970s Kodachrome film look, soft grain, shallow depth of field, natural skin texture.
