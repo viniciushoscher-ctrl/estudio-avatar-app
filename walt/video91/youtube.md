@@ -4,9 +4,9 @@
 
 **Título B (teste):** I Wrote My iPhone 25 Tickets. The Last One Took Its License (Over 65)
 
-**Thumb:** (padrão thumbs-walt-22-12) fundo branco; à esquerda, iPhone com o menu de compartilhar local (Share for One Hour, Share Until End of Day, Share Indefinitely) e a palavra "Indefinitely" circulada em vermelho com seta; Walt à direita, de boné, segurando um talão de multas amarelo e apontando a caneta. Texto vermelho: "ILLEGAL!". A palavra circulada só é explicada na multa número um.
+**Thumb:** thumb-v91.jpg (feita): fundo branco; iPhone com o menu Share My Location e "Indefinitely" circulado em vermelho; Walt com o talão de multas amarelo; texto vermelho "illegal!". A palavra circulada só é explicada na multa número um.
 
-**Duração:** 30:52
+**Duração:** 31:05
 
 ## Descrição
 

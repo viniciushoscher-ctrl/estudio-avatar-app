@@ -68,7 +68,7 @@ golpista=f"{CR} writing on a laptop in a dark garage, sly smile.",
 goteira_moeda="Coins falling one by one from a hole in a leather purse."+N,
 bolo="A birthday cake with candles on a picnic table."+N,
 sapatos="A pair of shiny new brown leather shoes in an open box."+N,
-calendario="A blank wall calendar with one day circled in red, kitchen."+N,
+calendario="A paper wall calendar with an empty grid of blank squares hanging on a kitchen wall, one square circled with a red marker, no numbers."+N,
 lixeira="A metal trash can on a sidewalk with a crumpled ticket inside."+N,
 corta_fio="Scissors cutting a thin red ribbon tied to a wallet, close-up."+N,
 guiche="A small wooden ticket window with a brass bell and a kind clerk.",
@@ -165,3 +165,18 @@ apostila="Printed blank worksheets with small empty squares and a pencil on a ki
 fim_estrada="An old police motorcycle parked by a country road at sunset."+N,
 )
 json.dump({k:B+v for k,v in P.items()},open('/home/user/v91/p.json','w'),indent=0);print(len(P))
+# ---- luz conforme o lugar: rua só para cena de rua; o estilo único punha a rua atrás de tudo ----
+BI_="Indoor photograph in an American home or shop, seen well inside the room, walls behind, warm sunlight from one side, rich saturated colors, clean soft shadows, 35mm lens, natural skin texture. "
+BN="Cinematic night photograph, one small warm light, deep navy blue shadows, rich colors, 35mm lens, natural skin texture. "
+RUA=set("""multa_vidro bloco fone_parquimetro viatura carnaval casa_wifi correio_vazio pica_pau hospede campainha porta_vendedores rua_quieta baloes oculos carteira
+escada_conserto torneira cinema posto navio fronteira malas torre foto_mar fazenda bolo lixeira bomba_gasolina porta_aberta cortina_vizinha caminhonete pensando filha megafone carro_velho duas_batidas
+cortador estranho_fone casa_numero flor cachorro rosas_falsas dirige clinica aviao_papel ambulancia portas feira comprador ferragens igreja ladrao_corre ladrao_espera fim_estrada filha_abraco interruptor_som""".split())
+NOITE=set("silencio sombra_porta estrada_noite golpista noite_insone liga_madrugada sirene carta_espiao ultima_folha chuva_carro amigo_porta cha ponto_mapa observa tv_sala".split())
+P["viatura"]="An old plain black and white police car with no lettering, parked behind a big green bush on a country road."+N
+P["silencio"]="A smartphone lying face down on a wooden nightstand next to a sleeping bed, moonlight through curtains."+N
+P["sombra_porta"]="The long dark shadow of a person falling on the glass of a closed front door, seen from the dark hallway inside the house."
+P["lapis_soma"]="Close-up of an elderly hand holding a pencil over a blank yellow notepad on a kitchen table, coffee cup, kitchen cabinets behind."
+P["carteira_motorista"]="Close-up of big steel scissors lying on a plain blank white plastic card cut in two halves, on a wooden office desk."+N
+P["escudo"]="A steel garden umbrella standing over a mailbox, rain running off the umbrella, gray sky."+N
+assert RUA|NOITE<=set(P)
+json.dump({k:(BN if k in NOITE else B if k in RUA else BI_)+v for k,v in P.items()},open('/home/user/v91/p.json','w'),indent=0);print(len(P),len(RUA),len(NOITE))
