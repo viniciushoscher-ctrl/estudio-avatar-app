@@ -100,7 +100,7 @@ def fundo(nome,p,t,esc=.72,sig=8):
 SH=np.linspace(0,1,H,dtype=np.float32)
 def sombra_texto(f,pos,op):
     """escurece de leve o canto do texto, sem caixa"""
-    if pos=='dir': return f
+    if pos in('dir','topo','painel','faixa'): return f
     k=('st');
     if k not in _b:
         g=np.clip((yy/(H/4)-.42)/.58,0,1)*np.clip(1.25-xx/(W/4)*.8,0,1)*.62;_b[k]=cv2.resize(g,(W,H))
