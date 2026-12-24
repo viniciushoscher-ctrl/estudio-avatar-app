@@ -368,7 +368,7 @@ def main():
 DESENHADOS = {"person", "key", "card", "subs", "family", "findmy", "media", "siwa", "iphone", "recov", "facetime", "maps", "passwords",
               "shortcuts", "magnifier", "walletapp", "fitness", "actionbutton", "tv", "aisiri", "heartapp", "hearing", "captions",
               "icloudkey", "legacy", "sos2", "checkin", "voiceover", "zoom", "textsize", "motion_a", "readspeak", "audiodesc", "touch", "switchctl", "voicectl",
-              "sidebutton", "guidedaccess", "a11yshortcut", "soundrec", "audiovisual", "subtitles", "keyboards_a", "watchmirror", "nearbydev", "hearingcc", "noloc"}
+              "sidebutton", "guidedaccess", "a11yshortcut", "soundrec", "audiovisual", "subtitles", "keyboards_a", "watchmirror", "nearbydev", "hearingcc", "noloc", "aparencia"}
 
 def trecho_teste(ev, ini, dur):
     """Começo de um trecho curto que tenha navegação e um interruptor mudando."""
