@@ -6,7 +6,7 @@ Tags no INÍCIO da linha do roteiro (o áudio ignora tags no começo da linha; o
   [virada: tipo | o que vira]  a virada daquela linha.
 
 Regra conferida:
-  - gancho: 1ª virada com efeito entre 0:25 e 0:40;
+  - gancho: uma virada com efeito entre 0:25 e 0:40 (promessa e cold open podem vir antes);
   - pelo menos 4 viradas até 3:00, nenhum buraco maior que 60 s entre elas (a partir da 1ª);
   - toda virada tem efeito sonoro na mesma linha.
 Uso: python viradas.py 60 61 ...   (regrava o @m:ss e imprime a tabela)
@@ -38,7 +38,8 @@ def roda(v):
     for tv, n, tipo, oque, s in vir:
         print(f"  {mmss(tv)}  linha {n:3d}  {s or '-':9s} {tipo:14s} {oque}")
     ate3 = [x for x in vir if x[0] <= 180]
-    if not ate3 or not (25 <= ate3[0][0] <= 40): erros.append("gancho: a 1ª virada tem que cair entre 0:25 e 0:40")
+    # modelo Foco (22/12): pode haver promessa e cold open antes; o gancho é uma virada entre 0:25 e 0:40
+    if not any(25 <= t[0] <= 40 for t in ate3): erros.append("gancho: falta uma virada entre 0:25 e 0:40")
     if len(ate3) < 4: erros.append(f"só {len(ate3)} viradas até 3:00 (mínimo 4)")
     marcos = [x[0] for x in ate3] + [180]
     for a, b in zip(marcos, marcos[1:]):

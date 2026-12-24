@@ -1,0 +1,61 @@
+{
+ "_doc": "Plano de montagem do 74 com clipes genéricos do Walt (vídeos 4-8). antes = toca antes da linha; no_lugar = substitui a narração da linha.",
+ "antes": {
+  "9": [
+   "v04/fala-005"
+  ],
+  "40": [
+   "v04/fala-012"
+  ],
+  "69": [
+   "v07/fala-088"
+  ],
+  "90": [
+   "v05/fala-033"
+  ]
+ },
+ "no_lugar": {
+  "23": [
+   "v06/fala-060",
+   "v08/fala-097"
+  ],
+  "69": [
+   "v04/fala-014"
+  ],
+  "135": [
+   "v08/fala-112"
+  ],
+  "136": [
+   "v04/fala-022"
+  ]
+ },
+ "qr_em": [
+  "v08/fala-097"
+ ],
+ "fundo_painel": "#2a0d0d",
+ "cenas_busca": {
+  "1": "phone thief, night city",
+  "2": "bar counter, friendly man",
+  "3": "text message, phone",
+  "4": "old phone, table",
+  "5": "smartphone locked",
+  "6": "restaurant bar, people",
+  "7": "bank app, smartphone",
+  "8": "old man smartphone",
+  "14": "counting, notebook",
+  "15": "typing passcode, phone",
+  "18": "atm pin, keypad",
+  "24": "phone settings",
+  "40": "thief running, street",
+  "49": "hardware store",
+  "50": "smartphone locked",
+  "61": "text message, phone",
+  "68": "gas station, night",
+  "75": "airport gate, plane",
+  "86": "customer service call",
+  "132": "people walking, smiling",
+  "133": "old man relaxed, home",
+  "134": "printer, paper"
+ },
+ "cenas_extra": {}
+}

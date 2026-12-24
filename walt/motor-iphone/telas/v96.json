@@ -1,0 +1,1761 @@
+{
+ "telas": {
+  "settings": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular"
+      },
+      {
+       "l": "Personal Hotspot",
+       "ic": "hotspot",
+       "v": "Off"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility"
+      },
+      {
+       "l": "Action Button",
+       "ic": "actionbutton"
+      },
+      {
+       "l": "Apple Intelligence & Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera"
+      },
+      {
+       "l": "Control Center",
+       "ic": "controlcenter"
+      },
+      {
+       "l": "Display & Brightness",
+       "ic": "display"
+      },
+      {
+       "l": "Home Screen & App Library",
+       "ic": "homescreen"
+      },
+      {
+       "l": "Search",
+       "ic": "search"
+      },
+      {
+       "l": "StandBy",
+       "ic": "standby"
+      },
+      {
+       "l": "Wallpaper",
+       "ic": "wallpaper"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Notifications",
+       "ic": "notifications"
+      },
+      {
+       "l": "Sounds & Haptics",
+       "ic": "sounds"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus"
+      },
+      {
+       "l": "Screen Time",
+       "ic": "screentime"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Face ID & Passcode",
+       "ic": "faceid"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Game Center",
+       "ic": "gamecenter"
+      },
+      {
+       "l": "iCloud",
+       "ic": "icloud"
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "ic": "wallet"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Apps",
+       "ic": "apps"
+      }
+     ]
+    }
+   ],
+   "app": "Settings"
+  },
+  "home": {
+   "tipo": "home",
+   "apps": [
+    [
+     "mail",
+     "Mail"
+    ],
+    [
+     "calendar",
+     "Calendar"
+    ],
+    [
+     "photos",
+     "Photos"
+    ],
+    [
+     "camera",
+     "Camera"
+    ],
+    [
+     "clock",
+     "Clock"
+    ],
+    [
+     "weather",
+     "Weather"
+    ],
+    [
+     "notes",
+     "Notes"
+    ],
+    [
+     "maps",
+     "Maps"
+    ],
+    [
+     "settings",
+     "Settings"
+    ],
+    [
+     "appstore",
+     "App Store"
+    ],
+    [
+     "magnifier",
+     "Magnifier"
+    ],
+    [
+     "translate",
+     "Translate"
+    ],
+    [
+     "health",
+     "Health"
+    ],
+    [
+     "walletapp",
+     "Wallet"
+    ],
+    [
+     "findmy",
+     "Find My"
+    ],
+    [
+     "passwords",
+     "Passwords"
+    ]
+   ],
+   "dock": [
+    [
+     "phone",
+     "Phone"
+    ],
+    [
+     "safari",
+     "Safari"
+    ],
+    [
+     "messages",
+     "Messages"
+    ],
+    [
+     "music",
+     "Music"
+    ]
+   ]
+  },
+  "set96": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "barra": "auto:air96",
+   "abre": "show",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 1,
+       "k": "air96"
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular",
+       "go": "cell96"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy"
+      }
+     ]
+    }
+   ]
+  },
+  "setsos": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "barra": "SOS",
+   "abre": "show",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0,
+       "k": "airs"
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular",
+       "go": "cell96"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy"
+      }
+     ]
+    }
+   ]
+  },
+  "set102": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "barra": "auto:air102",
+   "abre": "show",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0,
+       "k": "air102"
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular",
+       "go": "cell96"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy"
+      }
+     ]
+    }
+   ]
+  },
+  "wifi102": {
+   "title": "Wi-Fi",
+   "barra": "aviao",
+   "abre": "show",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Wi-Fi",
+       "tog": 0
+      }
+     ],
+     "f": "Airplane Mode is on. Wi-Fi still works when you turn it back on."
+    },
+    {
+     "h": "My Networks",
+     "rows": [
+      {
+       "l": "Harper Home"
+      }
+     ]
+    }
+   ]
+  },
+  "cell96": {
+   "title": "Cellular",
+   "barra": "SOS",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Cellular Data",
+       "tog": 1
+      },
+      {
+       "l": "Cellular Data Options",
+       "v": "Roaming Off"
+      },
+      {
+       "l": "Wi-Fi Calling",
+       "v": "Off"
+      },
+      {
+       "l": "SIM PIN"
+      }
+     ]
+    },
+    {
+     "h": "SIMs",
+     "rows": [
+      {
+       "l": "Primary",
+       "v": "Off"
+      },
+      {
+       "l": "Add eSIM",
+       "blue": 1
+      }
+     ]
+    }
+   ]
+  },
+  "cell96on": {
+   "title": "Cellular",
+   "barra": "sinal",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Cellular Data",
+       "tog": 1
+      },
+      {
+       "l": "Cellular Data Options",
+       "v": "Roaming On"
+      },
+      {
+       "l": "Wi-Fi Calling",
+       "v": "Off"
+      },
+      {
+       "l": "SIM PIN"
+      }
+     ]
+    },
+    {
+     "h": "SIMs",
+     "rows": [
+      {
+       "l": "Primary",
+       "v": "On"
+      },
+      {
+       "l": "Add eSIM",
+       "blue": 1
+      }
+     ]
+    }
+   ],
+   "abre": "show"
+  },
+  "line96": {
+   "title": "Primary",
+   "de": [
+    "cell96",
+    "Primary"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Turn On This Line",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Cellular Plan Label",
+       "v": "Primary"
+      },
+      {
+       "l": "Wi-Fi Calling",
+       "v": "Off"
+      },
+      {
+       "l": "SIM PIN"
+      }
+     ]
+    }
+   ],
+   "barra": "SOS"
+  },
+  "wifi96": {
+   "title": "Wi-Fi Calling",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Wi-Fi Calling on This iPhone",
+       "tog": 0
+      }
+     ],
+     "f": "Your phone asks for a street address, so that 911 can find you."
+    }
+   ],
+   "barra": "SOS",
+   "abre": "show"
+  },
+  "datopt96": {
+   "title": "Cellular Data Options",
+   "abre": "show",
+   "barra": "sinal",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Data Roaming",
+       "tog": 1
+      }
+     ],
+     "f": "Turn data roaming off when traveling to avoid charges."
+    },
+    {
+     "rows": [
+      {
+       "l": "Voice & Data",
+       "v": "5G Auto"
+      }
+     ]
+    }
+   ]
+  },
+  "about96": {
+   "title": "About",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Name",
+       "v": "Walt’s iPhone"
+      },
+      {
+       "l": "iOS Version",
+       "v": "27.2"
+      }
+     ]
+    },
+    {
+     "h": "eSIM",
+     "rows": [
+      {
+       "l": "Network",
+       "v": "SOS"
+      },
+      {
+       "l": "Carrier",
+       "v": "68.0"
+      }
+     ]
+    }
+   ],
+   "de": [
+    "general",
+    "About"
+   ],
+   "barra": "SOS"
+  },
+  "about96b": {
+   "title": "About",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Name",
+       "v": "Walt’s iPhone"
+      },
+      {
+       "l": "iOS Version",
+       "v": "27.2"
+      }
+     ]
+    },
+    {
+     "h": "eSIM",
+     "rows": [
+      {
+       "l": "Network",
+       "v": "SOS"
+      },
+      {
+       "l": "Carrier",
+       "v": "68.0"
+      }
+     ]
+    }
+   ],
+   "de": [
+    "general",
+    "About"
+   ],
+   "barra": "SOS",
+   "abre": "show",
+   "over": "<div style=\"position:absolute;inset:0;background:rgba(0,0,0,.5);z-index:5\"></div><div style=\"position:absolute;left:135px;top:880px;width:900px;border-radius:80px;background:#2a2a2e;z-index:6;text-align:center;color:#fff;padding:64px 60px 50px;box-sizing:border-box\"><div style=\"font:700 62px/1.2 Inter\">Carrier Settings Update</div><div style=\"font:400 50px/1.35 Inter;margin:26px 0 44px\">New settings are available. Would you like to update them now?</div><div style=\"display:flex;gap:26px\"><div style=\"flex:1;background:rgba(255,255,255,.14);border-radius:70px;font:600 50px/136px Inter\">Not Now</div><div data-l=\"Update\" style=\"flex:1;background:#0A84FF;border-radius:70px;font:600 50px/136px Inter\">Update</div></div></div>"
+  },
+  "sospage96": {
+   "title": "Emergency SOS",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Call with Hold and Release",
+       "tog": 1
+      }
+     ],
+     "f": "Press and hold the side button and either volume button."
+    },
+    {
+     "rows": [
+      {
+       "l": "Call with 5 Presses",
+       "tog": 0
+      }
+     ],
+     "f": "Quickly press the side button five times."
+    }
+   ],
+   "de": [
+    "settings",
+    "Emergency SOS"
+   ]
+  },
+  "lockbars": {
+   "tipo": "lock",
+   "data": "Tuesday, January 5",
+   "hora": "9:41",
+   "notifs": [],
+   "barra": "sinal",
+   "horab": ""
+  },
+  "locksos": {
+   "tipo": "lock",
+   "data": "Tuesday, January 5",
+   "hora": "9:41",
+   "notifs": [],
+   "barra": "SOS",
+   "horab": ""
+  },
+  "locknoite": {
+   "tipo": "lock",
+   "data": "Sunday, January 3",
+   "hora": "2:47",
+   "notifs": [],
+   "barra": "sinal",
+   "horab": ""
+  },
+  "locknoitesos": {
+   "tipo": "lock",
+   "data": "Sunday, January 3",
+   "hora": "2:47",
+   "notifs": [],
+   "barra": "SOS",
+   "horab": ""
+  },
+  "locksos8": {
+   "tipo": "lock",
+   "data": "Tuesday, January 5",
+   "hora": "8:14",
+   "notifs": [],
+   "barra": "SOS",
+   "horab": ""
+  },
+  "locknosvc": {
+   "tipo": "lock",
+   "data": "Tuesday, January 5",
+   "hora": "6:20",
+   "notifs": [],
+   "barra": "No Service",
+   "semwifi": 1,
+   "horab": ""
+  },
+  "ntf3": {
+   "tipo": "lock",
+   "data": "Saturday, November 14",
+   "hora": "9:52",
+   "notifs": [
+    {
+     "ic": "mail",
+     "t": "Your account",
+     "m": "You added a new device.",
+     "q": "now",
+     "l": "n1"
+    },
+    {
+     "ic": "mail",
+     "t": "Your account",
+     "m": "You changed your password.",
+     "q": "1m",
+     "l": "n2"
+    }
+   ],
+   "barra": "SOS",
+   "horab": ""
+  },
+  "homesos": {
+   "tipo": "home",
+   "apps": [
+    [
+     "mail",
+     "Mail"
+    ],
+    [
+     "calendar",
+     "Calendar"
+    ],
+    [
+     "photos",
+     "Photos"
+    ],
+    [
+     "camera",
+     "Camera"
+    ],
+    [
+     "clock",
+     "Clock"
+    ],
+    [
+     "weather",
+     "Weather"
+    ],
+    [
+     "notes",
+     "Notes"
+    ],
+    [
+     "maps",
+     "Maps"
+    ],
+    [
+     "settings",
+     "Settings"
+    ],
+    [
+     "appstore",
+     "App Store"
+    ],
+    [
+     "magnifier",
+     "Magnifier"
+    ],
+    [
+     "translate",
+     "Translate"
+    ],
+    [
+     "health",
+     "Health"
+    ],
+    [
+     "walletapp",
+     "Wallet"
+    ],
+    [
+     "findmy",
+     "Find My"
+    ],
+    [
+     "passwords",
+     "Passwords"
+    ]
+   ],
+   "dock": [
+    [
+     "phone",
+     "Phone"
+    ],
+    [
+     "safari",
+     "Safari"
+    ],
+    [
+     "messages",
+     "Messages"
+    ],
+    [
+     "music",
+     "Music"
+    ]
+   ],
+   "barra": "SOS"
+  },
+  "homeplane": {
+   "tipo": "home",
+   "apps": [
+    [
+     "mail",
+     "Mail"
+    ],
+    [
+     "calendar",
+     "Calendar"
+    ],
+    [
+     "photos",
+     "Photos"
+    ],
+    [
+     "camera",
+     "Camera"
+    ],
+    [
+     "clock",
+     "Clock"
+    ],
+    [
+     "weather",
+     "Weather"
+    ],
+    [
+     "notes",
+     "Notes"
+    ],
+    [
+     "maps",
+     "Maps"
+    ],
+    [
+     "settings",
+     "Settings"
+    ],
+    [
+     "appstore",
+     "App Store"
+    ],
+    [
+     "magnifier",
+     "Magnifier"
+    ],
+    [
+     "translate",
+     "Translate"
+    ],
+    [
+     "health",
+     "Health"
+    ],
+    [
+     "walletapp",
+     "Wallet"
+    ],
+    [
+     "findmy",
+     "Find My"
+    ],
+    [
+     "passwords",
+     "Passwords"
+    ]
+   ],
+   "dock": [
+    [
+     "phone",
+     "Phone"
+    ],
+    [
+     "safari",
+     "Safari"
+    ],
+    [
+     "messages",
+     "Messages"
+    ],
+    [
+     "music",
+     "Music"
+    ]
+   ],
+   "barra": "aviao"
+  },
+  "homebars": {
+   "tipo": "home",
+   "apps": [
+    [
+     "mail",
+     "Mail"
+    ],
+    [
+     "calendar",
+     "Calendar"
+    ],
+    [
+     "photos",
+     "Photos"
+    ],
+    [
+     "camera",
+     "Camera"
+    ],
+    [
+     "clock",
+     "Clock"
+    ],
+    [
+     "weather",
+     "Weather"
+    ],
+    [
+     "notes",
+     "Notes"
+    ],
+    [
+     "maps",
+     "Maps"
+    ],
+    [
+     "settings",
+     "Settings"
+    ],
+    [
+     "appstore",
+     "App Store"
+    ],
+    [
+     "magnifier",
+     "Magnifier"
+    ],
+    [
+     "translate",
+     "Translate"
+    ],
+    [
+     "health",
+     "Health"
+    ],
+    [
+     "walletapp",
+     "Wallet"
+    ],
+    [
+     "findmy",
+     "Find My"
+    ],
+    [
+     "passwords",
+     "Passwords"
+    ]
+   ],
+   "dock": [
+    [
+     "phone",
+     "Phone"
+    ],
+    [
+     "safari",
+     "Safari"
+    ],
+    [
+     "messages",
+     "Messages"
+    ],
+    [
+     "music",
+     "Music"
+    ]
+   ],
+   "barra": "sinal"
+  },
+  "mail96": {
+   "title": "",
+   "big": "Inbox",
+   "barra": "SOS",
+   "abre": "show",
+   "html": "<div data-l=\"m1\" class=\"mrow unread\"><b>Your account</b><i>New device added</i><span>A new device just signed in to your account.</span><em>9:40 AM</em></div><div data-l=\"m2\" class=\"mrow unread\"><b>Your account</b><i>Your password was changed</i><span>If this wasn’t you, act right away.</span><em>9:38 AM</em></div><div data-l=\"m3\" class=\"mrow\"><b>Mary Harper</b><i>Sunday dinner</i><span>Dad, are we still on for five?</span><em>Yesterday</em></div>"
+  },
+  "mailok": {
+   "title": "",
+   "big": "Inbox",
+   "barra": "SOS",
+   "abre": "show",
+   "html": "<div data-l=\"m1\" class=\"mrow unread\"><b>Mary Harper</b><i>Sunday dinner</i><span>Dad, are we still on for five?</span><em>9:40 AM</em></div><div data-l=\"m2\" class=\"mrow\"><b>Garden Club</b><i>January newsletter</i><span>What to plant while it’s still cold.</span><em>8:15 AM</em></div><div data-l=\"m3\" class=\"mrow\"><b>Walter’s Pharmacy</b><i>Your refill is ready</i><span>Pick it up any time today.</span><em>Yesterday</em></div>"
+  },
+  "mailaviao": {
+   "title": "",
+   "big": "Inbox",
+   "barra": "aviao",
+   "abre": "show",
+   "html": "<div data-l=\"m1\" class=\"mrow unread\"><b>Mary Harper</b><i>Sunday dinner</i><span>Dad, are we still on for five?</span><em>9:40 AM</em></div><div data-l=\"m2\" class=\"mrow\"><b>Garden Club</b><i>January newsletter</i><span>What to plant while it’s still cold.</span><em>8:15 AM</em></div><div data-l=\"m3\" class=\"mrow\"><b>Walter’s Pharmacy</b><i>Your refill is ready</i><span>Pick it up any time today.</span><em>Yesterday</em></div>"
+  },
+  "msgazul": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:190px;text-align:center;color:#fff\"><div style=\"width:190px;height:190px;border-radius:95px;margin:0 auto;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 80px/190px Inter\">M</div><div style=\"font:600 54px Inter;margin-top:24px\">Mary ›</div></div><div style=\"position:absolute;left:0;right:0;top:590px;text-align:center;font:500 42px Inter;color:#8E8E93\">iMessage · Today 9:41 AM</div><div data-l=\"azul\" style=\"position:absolute;right:50px;width:800px;top:690px;border-radius:64px 64px 14px 64px;background:#0A84FF;color:#fff;padding:52px 58px;box-sizing:border-box;font:500 66px/1.32 Inter\">My phone says SOS, but I’m fine. Is yours out, too?</div><div style=\"position:absolute;left:50px;width:640px;top:1120px;border-radius:64px 64px 64px 14px;background:#26262a;color:#fff;padding:52px 58px;box-sizing:border-box;font:500 66px/1.32 Inter\">Mine, too, Dad!</div><div style=\"position:absolute;left:50px;right:50px;bottom:120px;height:130px;border-radius:65px;border:4px solid #3a3a3e;font:400 52px/122px Inter;color:#6b6b70;padding-left:56px;box-sizing:border-box\">iMessage</div>",
+   "barra": "SOS"
+  },
+  "textbill": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:190px;text-align:center;color:#fff\"><div style=\"width:190px;height:190px;border-radius:95px;margin:0 auto;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 80px/190px Inter\">?</div><div style=\"font:600 54px Inter;margin-top:24px\">+1 (555) 010-8841 ›</div></div><div style=\"position:absolute;left:0;right:0;top:590px;text-align:center;font:500 42px Inter;color:#8E8E93\">Today 9:41 AM</div><div data-l=\"msg\" style=\"position:absolute;left:50px;right:120px;top:690px;border-radius:64px 64px 64px 14px;background:#26262a;color:#fff;padding:52px 58px;font:500 66px/1.32 Inter\">Your phone bill is past due. Your line will be cut off today. Pay now:<div data-l=\"link\" style=\"margin-top:34px;padding:34px 40px;border-radius:36px;background:rgba(255,255,255,.1);color:#4aa3ff;font:600 54px/1.25 Inter;text-decoration:underline\">pay-my-bill.example</div></div><div style=\"position:absolute;left:50px;right:50px;bottom:120px;height:130px;border-radius:65px;border:4px solid #3a3a3e;font:400 52px/122px Inter;color:#6b6b70;padding-left:56px;box-sizing:border-box\">Text Message</div>",
+   "barra": "sinal"
+  },
+  "bankcode": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:190px;text-align:center;color:#fff\"><div style=\"width:190px;height:190px;border-radius:95px;margin:0 auto;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 80px/190px Inter\">$</div><div style=\"font:600 54px Inter;margin-top:24px\">Hometown Bank ›</div></div><div style=\"position:absolute;left:0;right:0;top:590px;text-align:center;font:500 42px Inter;color:#8E8E93\">Today 2:51 AM</div><div data-l=\"msg\" style=\"position:absolute;left:50px;right:120px;top:690px;border-radius:64px 64px 64px 14px;background:#26262a;color:#fff;padding:52px 58px;font:500 66px/1.32 Inter\">Your sign-in code is <b>482 913</b>. Never share this code with anyone.</div><div style=\"position:absolute;left:50px;right:50px;bottom:120px;height:130px;border-radius:65px;border:4px solid #3a3a3e;font:400 52px/122px Inter;color:#6b6b70;padding-left:56px;box-sizing:border-box\">Text Message</div>",
+   "barra": "sinal",
+   "horab": "2:51"
+  },
+  "simreal": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:190px;text-align:center;color:#fff\"><div style=\"width:190px;height:190px;border-radius:95px;margin:0 auto;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 80px/190px Inter\">P</div><div style=\"font:600 54px Inter;margin-top:24px\">Your phone company ›</div></div><div style=\"position:absolute;left:0;right:0;top:590px;text-align:center;font:500 42px Inter;color:#8E8E93\">Today 8:02 PM</div><div data-l=\"msg\" style=\"position:absolute;left:50px;right:120px;top:690px;border-radius:64px 64px 64px 14px;background:#26262a;color:#fff;padding:52px 58px;font:500 66px/1.32 Inter\">Account notice: we received a request to change the SIM on your line ending in 0147. If you did not make this request, contact us right away.</div><div style=\"position:absolute;left:50px;right:50px;bottom:120px;height:130px;border-radius:65px;border:4px solid #3a3a3e;font:400 52px/122px Inter;color:#6b6b70;padding-left:56px;box-sizing:border-box\">Text Message</div>",
+   "barra": "sinal",
+   "horab": "8:02"
+  },
+  "simfake": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:190px;text-align:center;color:#fff\"><div style=\"width:190px;height:190px;border-radius:95px;margin:0 auto;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 80px/190px Inter\">?</div><div style=\"font:600 54px Inter;margin-top:24px\">+1 (555) 010-8841 ›</div></div><div style=\"position:absolute;left:0;right:0;top:590px;text-align:center;font:500 42px Inter;color:#8E8E93\">Today 8:02 PM</div><div data-l=\"msg\" style=\"position:absolute;left:50px;right:120px;top:690px;border-radius:64px 64px 64px 14px;background:#26262a;color:#fff;padding:52px 58px;font:500 66px/1.32 Inter\">ALERT: somebody is changing your SIM! Tap here to cancel now:<div data-l=\"link\" style=\"margin-top:34px;padding:34px 40px;border-radius:36px;background:rgba(255,255,255,.1);color:#4aa3ff;font:600 54px/1.25 Inter;text-decoration:underline\">cancel-sim-change.example</div></div><div style=\"position:absolute;left:50px;right:50px;bottom:120px;height:130px;border-radius:65px;border:4px solid #3a3a3e;font:400 52px/122px Inter;color:#6b6b70;padding-left:56px;box-sizing:border-box\">Text Message</div>",
+   "barra": "sinal",
+   "horab": "8:02"
+  },
+  "simno": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:190px;text-align:center;color:#fff\"><div style=\"width:190px;height:190px;border-radius:95px;margin:0 auto;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 80px/190px Inter\">P</div><div style=\"font:600 54px Inter;margin-top:24px\">Your phone company ›</div></div><div style=\"position:absolute;left:0;right:0;top:590px;text-align:center;font:500 42px Inter;color:#8E8E93\">Today 8:02 PM</div><div data-l=\"msg\" style=\"position:absolute;left:50px;right:120px;top:690px;border-radius:64px 64px 64px 14px;background:#26262a;color:#fff;padding:52px 58px;font:500 66px/1.32 Inter\">A request to move your number was <b>declined</b>, because your number lock is on. You don’t need to do anything.</div><div style=\"position:absolute;left:50px;right:50px;bottom:120px;height:130px;border-radius:65px;border:4px solid #3a3a3e;font:400 52px/122px Inter;color:#6b6b70;padding-left:56px;box-sizing:border-box\">Text Message</div>",
+   "barra": "sinal",
+   "horab": "8:02"
+  },
+  "bot96": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "linear-gradient(170deg,#20465c,#0a1620 60%,#3a2210)",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:330px;text-align:center;font:500 60px Inter;color:rgba(255,255,255,.85)\">Tuesday, January 5</div><div style=\"position:absolute;left:0;right:0;top:400px;text-align:center;font:600 260px/1.1 Inter;color:#fff\">9:41</div><div data-l=\"vol\" style=\"position:absolute;left:0;top:1060px;background:#FFA63D;color:#111;font:800 74px/170px Inter;padding:0 56px;border-radius:0 85px 85px 0\">◀ Volume</div><div data-l=\"side\" style=\"position:absolute;right:0;top:1060px;background:#FFA63D;color:#111;font:800 74px/170px Inter;padding:0 56px;border-radius:85px 0 0 85px\">Side ▶</div>",
+   "barra": "SOS",
+   "horab": ""
+  },
+  "botup": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "linear-gradient(170deg,#20465c,#0a1620 60%,#3a2210)",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:330px;text-align:center;font:500 60px Inter;color:rgba(255,255,255,.85)\">Tuesday, January 5</div><div style=\"position:absolute;left:0;right:0;top:400px;text-align:center;font:600 260px/1.1 Inter;color:#fff\">9:41</div><div data-l=\"up\" style=\"position:absolute;left:0;top:900px;background:#FFA63D;color:#111;font:800 74px/170px Inter;padding:0 56px;border-radius:0 85px 85px 0\">◀ Volume up</div>",
+   "barra": "SOS",
+   "horab": ""
+  },
+  "botdown": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "linear-gradient(170deg,#20465c,#0a1620 60%,#3a2210)",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:330px;text-align:center;font:500 60px Inter;color:rgba(255,255,255,.85)\">Tuesday, January 5</div><div style=\"position:absolute;left:0;right:0;top:400px;text-align:center;font:600 260px/1.1 Inter;color:#fff\">9:41</div><div data-l=\"down\" style=\"position:absolute;left:0;top:1120px;background:#FFA63D;color:#111;font:800 74px/170px Inter;padding:0 56px;border-radius:0 85px 85px 0\">◀ Volume down</div>",
+   "barra": "SOS",
+   "horab": ""
+  },
+  "botside": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "linear-gradient(170deg,#20465c,#0a1620 60%,#3a2210)",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:330px;text-align:center;font:500 60px Inter;color:rgba(255,255,255,.85)\">Tuesday, January 5</div><div style=\"position:absolute;left:0;right:0;top:400px;text-align:center;font:600 260px/1.1 Inter;color:#fff\">9:41</div><div data-l=\"side\" style=\"position:absolute;right:0;top:1060px;background:#FFA63D;color:#111;font:800 74px/170px Inter;padding:0 56px;border-radius:85px 0 0 85px\">Hold side ▶</div>",
+   "barra": "SOS",
+   "horab": ""
+  },
+  "pwr96": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "linear-gradient(#262a33,#0b0c10)",
+   "html": "<div data-l=\"slide\" style=\"position:absolute;left:130px;right:130px;top:420px;height:220px;border-radius:110px;background:rgba(255,255,255,.18)\"><div style=\"position:absolute;left:16px;top:16px;width:188px;height:188px;border-radius:94px;background:#fff;color:#FF3B30;font:800 100px/188px Inter;text-align:center\">⏻</div><div style=\"position:absolute;left:220px;right:30px;text-align:center;font:500 58px/220px Inter;color:#fff\">slide to power off</div></div><div data-l=\"med\" style=\"position:absolute;left:130px;right:130px;top:1000px;height:220px;border-radius:110px;background:rgba(255,255,255,.18)\"><div style=\"position:absolute;left:16px;top:16px;width:188px;height:188px;border-radius:94px;background:#fff;color:#FF3B30;font:800 100px/188px Inter;text-align:center\">✱</div><div style=\"position:absolute;left:220px;right:30px;text-align:center;font:500 58px/220px Inter;color:#fff\">Medical ID</div></div><div data-l=\"emer\" style=\"position:absolute;left:130px;right:130px;top:1320px;height:220px;border-radius:110px;background:rgba(255,255,255,.18)\"><div style=\"position:absolute;left:16px;top:16px;width:188px;height:188px;border-radius:94px;background:#FF3B30;color:#fff;font:800 58px/188px Inter;text-align:center\">SOS</div><div style=\"position:absolute;left:220px;right:30px;text-align:center;font:500 58px/220px Inter;color:#fff\">Emergency Call</div></div><div style=\"position:absolute;left:495px;top:2080px;width:180px;height:180px;border-radius:90px;background:rgba(255,255,255,.2);text-align:center;font:400 100px/172px Inter;color:#fff\">×</div><div style=\"position:absolute;left:0;right:0;top:2280px;text-align:center;font:500 50px Inter;color:#fff\">Cancel</div>",
+   "barra": "SOS"
+  },
+  "cont3": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#E0241B",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:420px;text-align:center;font:800 100px Inter;color:#fff\">Emergency SOS</div><div style=\"position:absolute;left:0;right:0;top:570px;text-align:center;font:500 60px Inter;color:rgba(255,255,255,.85)\">Calling 911 in</div><div data-l=\"conta\" style=\"position:absolute;left:235px;top:800px;width:700px;height:700px;border-radius:350px;background:#fff;color:#E0241B;text-align:center;font:800 460px/690px Inter\">3</div><div style=\"position:absolute;left:120px;right:120px;top:1720px;text-align:center;font:600 62px/1.3 Inter;color:#fff\">Let go of the buttons to stop the call</div>",
+   "barra": "SOS"
+  },
+  "cont2": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#E0241B",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:420px;text-align:center;font:800 100px Inter;color:#fff\">Emergency SOS</div><div style=\"position:absolute;left:0;right:0;top:570px;text-align:center;font:500 60px Inter;color:rgba(255,255,255,.85)\">Calling 911 in</div><div data-l=\"conta\" style=\"position:absolute;left:235px;top:800px;width:700px;height:700px;border-radius:350px;background:#fff;color:#E0241B;text-align:center;font:800 460px/690px Inter\">2</div><div style=\"position:absolute;left:120px;right:120px;top:1720px;text-align:center;font:600 62px/1.3 Inter;color:#fff\">Let go of the buttons to stop the call</div>",
+   "barra": "SOS"
+  },
+  "cont1": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#E0241B",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:420px;text-align:center;font:800 100px Inter;color:#fff\">Emergency SOS</div><div style=\"position:absolute;left:0;right:0;top:570px;text-align:center;font:500 60px Inter;color:rgba(255,255,255,.85)\">Calling 911 in</div><div data-l=\"conta\" style=\"position:absolute;left:235px;top:800px;width:700px;height:700px;border-radius:350px;background:#fff;color:#E0241B;text-align:center;font:800 460px/690px Inter\">1</div><div style=\"position:absolute;left:120px;right:120px;top:1720px;text-align:center;font:600 62px/1.3 Inter;color:#fff\">Let go of the buttons to stop the call</div>",
+   "barra": "SOS"
+  },
+  "disca911": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:420px;text-align:center;font:500 220px Inter;color:#fff\">911</div><div style=\"position:absolute;left:150px;top:820px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">1</div><div style=\"position:absolute;left:460px;top:820px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">2</div><div style=\"position:absolute;left:770px;top:820px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">3</div><div style=\"position:absolute;left:150px;top:1120px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">4</div><div style=\"position:absolute;left:460px;top:1120px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">5</div><div style=\"position:absolute;left:770px;top:1120px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">6</div><div style=\"position:absolute;left:150px;top:1420px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">7</div><div style=\"position:absolute;left:460px;top:1420px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">8</div><div style=\"position:absolute;left:770px;top:1420px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">9</div><div style=\"position:absolute;left:150px;top:1720px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">*</div><div style=\"position:absolute;left:460px;top:1720px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">0</div><div style=\"position:absolute;left:770px;top:1720px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">#</div><div data-l=\"liga\" style=\"position:absolute;left:460px;top:2050px;width:250px;height:250px;border-radius:125px;background:#30D158;display:flex;align-items:center;justify-content:center\"><svg width=\"130\" height=\"130\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.300 0 .700-.2 1z\"/></svg></div>",
+   "barra": "SOS"
+  },
+  "discaestrela": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:420px;text-align:center;font:500 104px/260px Inter;color:#fff\" data-l=\"codigo\">*72 555 010 0199</div><div style=\"position:absolute;left:150px;top:820px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">1</div><div style=\"position:absolute;left:460px;top:820px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">2</div><div style=\"position:absolute;left:770px;top:820px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">3</div><div style=\"position:absolute;left:150px;top:1120px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">4</div><div style=\"position:absolute;left:460px;top:1120px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">5</div><div style=\"position:absolute;left:770px;top:1120px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">6</div><div style=\"position:absolute;left:150px;top:1420px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">7</div><div style=\"position:absolute;left:460px;top:1420px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">8</div><div style=\"position:absolute;left:770px;top:1420px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">9</div><div style=\"position:absolute;left:150px;top:1720px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">*</div><div style=\"position:absolute;left:460px;top:1720px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">0</div><div style=\"position:absolute;left:770px;top:1720px;width:250px;height:250px;border-radius:125px;background:#333336;color:#fff;text-align:center;font:400 120px/250px Inter\">#</div><div data-l=\"liga\" style=\"position:absolute;left:460px;top:2050px;width:250px;height:250px;border-radius:125px;background:#30D158;display:flex;align-items:center;justify-content:center\"><svg width=\"130\" height=\"130\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.300 0 .700-.2 1z\"/></svg></div>",
+   "barra": "sinal"
+  },
+  "sat1": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "linear-gradient(#0a1330,#02040a)",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:330px;text-align:center;font:800 88px Inter;color:#fff\">Find a satellite</div><div style=\"position:absolute;left:90px;right:90px;top:460px;text-align:center;font:500 54px/1.3 Inter;color:#b9c6d8\">Go outside. Point your phone at the open sky.</div><svg style=\"position:absolute;left:85px;top:800px\" width=\"1000\" height=\"1000\" viewBox=\"0 0 1000 1000\"><defs><radialGradient id=\"g-55\" cx=\".4\" cy=\".3\"><stop offset=\"0\" stop-color=\"#5fb7ff\"/><stop offset=\"1\" stop-color=\"#0b2f66\"/></radialGradient></defs><circle cx=\"500\" cy=\"500\" r=\"470\" fill=\"none\" stroke=\"#2b3a55\" stroke-width=\"5\"/><path d=\"M500 500L310 60A480 480 0 0 1 690 60z\" fill=\"rgba(48,209,88,.28)\"/><g transform=\"rotate(-55 500 500)\"><g transform=\"translate(500 90)\"><rect x=\"-26\" y=\"-34\" width=\"52\" height=\"68\" rx=\"8\" fill=\"#fff\"/><rect x=\"-120\" y=\"-24\" width=\"82\" height=\"48\" fill=\"#4aa3ff\"/><rect x=\"38\" y=\"-24\" width=\"82\" height=\"48\" fill=\"#4aa3ff\"/></g></g><rect x=\"425\" y=\"350\" width=\"150\" height=\"300\" rx=\"34\" fill=\"#111\" stroke=\"#fff\" stroke-width=\"12\"/></svg><div data-l=\"gira\" style=\"position:absolute;left:135px;right:135px;top:1960px;border-radius:80px;background:#2a3550;text-align:center;font:700 72px/170px Inter;color:#fff\">↰ Turn left</div>",
+   "barra": "SOS",
+   "semwifi": 1
+  },
+  "sat2": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "linear-gradient(#0a1330,#02040a)",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:330px;text-align:center;font:800 88px Inter;color:#fff\">Turn left</div><div style=\"position:absolute;left:90px;right:90px;top:460px;text-align:center;font:500 54px/1.3 Inter;color:#b9c6d8\">Keep the satellite inside the green.</div><svg style=\"position:absolute;left:85px;top:800px\" width=\"1000\" height=\"1000\" viewBox=\"0 0 1000 1000\"><defs><radialGradient id=\"g-30\" cx=\".4\" cy=\".3\"><stop offset=\"0\" stop-color=\"#5fb7ff\"/><stop offset=\"1\" stop-color=\"#0b2f66\"/></radialGradient></defs><circle cx=\"500\" cy=\"500\" r=\"470\" fill=\"none\" stroke=\"#2b3a55\" stroke-width=\"5\"/><path d=\"M500 500L310 60A480 480 0 0 1 690 60z\" fill=\"rgba(48,209,88,.28)\"/><g transform=\"rotate(-30 500 500)\"><g transform=\"translate(500 90)\"><rect x=\"-26\" y=\"-34\" width=\"52\" height=\"68\" rx=\"8\" fill=\"#fff\"/><rect x=\"-120\" y=\"-24\" width=\"82\" height=\"48\" fill=\"#4aa3ff\"/><rect x=\"38\" y=\"-24\" width=\"82\" height=\"48\" fill=\"#4aa3ff\"/></g></g><rect x=\"425\" y=\"350\" width=\"150\" height=\"300\" rx=\"34\" fill=\"#111\" stroke=\"#fff\" stroke-width=\"12\"/></svg><div data-l=\"gira\" style=\"position:absolute;left:135px;right:135px;top:1960px;border-radius:80px;background:#2a3550;text-align:center;font:700 72px/170px Inter;color:#fff\">↰ Turn left</div>",
+   "barra": "SOS",
+   "semwifi": 1
+  },
+  "sat3": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "linear-gradient(#0a1330,#02040a)",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:330px;text-align:center;font:800 88px Inter;color:#fff\">You’re connected</div><div style=\"position:absolute;left:90px;right:90px;top:460px;text-align:center;font:500 54px/1.3 Inter;color:#b9c6d8\">Keep pointing at the satellite.</div><svg style=\"position:absolute;left:85px;top:800px\" width=\"1000\" height=\"1000\" viewBox=\"0 0 1000 1000\"><defs><radialGradient id=\"g0\" cx=\".4\" cy=\".3\"><stop offset=\"0\" stop-color=\"#5fb7ff\"/><stop offset=\"1\" stop-color=\"#0b2f66\"/></radialGradient></defs><circle cx=\"500\" cy=\"500\" r=\"470\" fill=\"none\" stroke=\"#2b3a55\" stroke-width=\"5\"/><path d=\"M500 500L310 60A480 480 0 0 1 690 60z\" fill=\"rgba(48,209,88,.28)\"/><g transform=\"rotate(0 500 500)\"><g transform=\"translate(500 90)\"><rect x=\"-26\" y=\"-34\" width=\"52\" height=\"68\" rx=\"8\" fill=\"#fff\"/><rect x=\"-120\" y=\"-24\" width=\"82\" height=\"48\" fill=\"#4aa3ff\"/><rect x=\"38\" y=\"-24\" width=\"82\" height=\"48\" fill=\"#4aa3ff\"/></g></g><rect x=\"425\" y=\"350\" width=\"150\" height=\"300\" rx=\"34\" fill=\"#111\" stroke=\"#fff\" stroke-width=\"12\"/></svg><div data-l=\"gira\" style=\"position:absolute;left:135px;right:135px;top:1960px;border-radius:80px;background:#30D158;text-align:center;font:700 72px/170px Inter;color:#fff\">Connected</div>",
+   "barra": "SOS",
+   "semwifi": 1
+  },
+  "bancoweb": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#fff",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0;height:300px;background:#1c1c1e\"></div><div style=\"position:absolute;left:60px;right:60px;top:180px;height:110px;border-radius:55px;background:#3a3a3e;text-align:center;font:500 46px/110px Inter;color:#fff\">hometownbank.example</div><div style=\"position:absolute;left:0;right:0;top:430px;text-align:center;font:800 100px Inter;color:#12304f\">Hometown Bank</div><div style=\"position:absolute;left:0;right:0;top:570px;text-align:center;font:500 54px Inter;color:#555\">Sign in to your account</div><div style=\"position:absolute;left:90px;right:90px;top:760px;height:170px;border-radius:36px;border:4px solid #c9ced6;font:500 60px/162px Inter;color:#111;padding-left:50px;box-sizing:border-box\">walt.harper</div><div style=\"position:absolute;left:90px;right:90px;top:980px;height:170px;border-radius:36px;border:4px solid #c9ced6;font:500 60px/162px Inter;color:#999;padding-left:50px;box-sizing:border-box\">Password</div><div style=\"position:absolute;left:90px;right:90px;top:1210px;height:170px;border-radius:85px;background:#1d5fa8;text-align:center;font:700 62px/170px Inter;color:#fff\">Sign In</div><div data-l=\"esqueci\" style=\"position:absolute;left:190px;right:190px;top:1450px;text-align:center;font:700 64px/130px Inter;color:#1d5fa8;text-decoration:underline\">Forgot password?</div>",
+   "horab": "2:49"
+  },
+  "emailweb": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#fff",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0;height:300px;background:#1c1c1e\"></div><div style=\"position:absolute;left:60px;right:60px;top:180px;height:110px;border-radius:55px;background:#3a3a3e;text-align:center;font:500 46px/110px Inter;color:#fff\">my-email.example</div><div style=\"position:absolute;left:0;right:0;top:430px;text-align:center;font:800 100px Inter;color:#12304f\">My Email</div><div style=\"position:absolute;left:0;right:0;top:570px;text-align:center;font:500 54px Inter;color:#555\">Sign in</div><div style=\"position:absolute;left:90px;right:90px;top:760px;height:170px;border-radius:36px;border:4px solid #c9ced6;font:500 60px/162px Inter;color:#111;padding-left:50px;box-sizing:border-box\">walt@example.com</div><div style=\"position:absolute;left:90px;right:90px;top:980px;height:170px;border-radius:36px;border:4px solid #c9ced6;font:500 60px/162px Inter;color:#999;padding-left:50px;box-sizing:border-box\">Password</div><div style=\"position:absolute;left:90px;right:90px;top:1210px;height:170px;border-radius:85px;background:#1d5fa8;text-align:center;font:700 62px/170px Inter;color:#fff\">Sign In</div><div data-l=\"esqueci\" style=\"position:absolute;left:190px;right:190px;top:1450px;text-align:center;font:700 64px/130px Inter;color:#1d5fa8;text-decoration:underline\">Forgot password?</div>",
+   "horab": "2:49"
+  },
+  "senha96": {
+   "title": "Email account",
+   "abre": "show",
+   "groups": [
+    {
+     "h": "Change password",
+     "rows": [
+      {
+       "l": "Current Password",
+       "v": "••••••••"
+      },
+      {
+       "l": "New Password",
+       "v": "••••••••••••"
+      },
+      {
+       "l": "Verify",
+       "v": "••••••••••••"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Change Password",
+       "blue": 1
+      }
+     ]
+    }
+   ],
+   "barra": "SOS"
+  },
+  "codigo96": {
+   "title": "Get a code",
+   "abre": "show",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Text to (•••) •••-0147",
+       "ck": 1
+      },
+      {
+       "l": "Authenticator app",
+       "ck": 0
+      },
+      {
+       "l": "Recovery email",
+       "ck": 0
+      }
+     ],
+     "f": "Your phone number is not the only way in."
+    }
+   ],
+   "barra": "SOS"
+  },
+  "fwd96": {
+   "title": "Forwarding",
+   "abre": "show",
+   "groups": [
+    {
+     "h": "Email settings",
+     "rows": [
+      {
+       "l": "Forward My Email",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "h": "Forward to",
+     "rows": [
+      {
+       "l": "k7291@mailbox.example"
+      }
+     ],
+     "f": "A copy of every email goes to this address."
+    }
+   ],
+   "barra": "SOS"
+  },
+  "ft96": {
+   "title": "FaceTime",
+   "abre": "show",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "New FaceTime",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "h": "Today",
+     "rows": [
+      {
+       "l": "Mary",
+       "av": "M",
+       "v": "9:12 AM"
+      }
+     ]
+    },
+    {
+     "h": "Yesterday",
+     "rows": [
+      {
+       "l": "Grandkids",
+       "av": "G",
+       "v": "6:30 PM"
+      }
+     ]
+    }
+   ],
+   "barra": "SOS"
+  },
+  "ftset96": {
+   "title": "FaceTime",
+   "abre": "show",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "FaceTime",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "h": "You can be reached by FaceTime at",
+     "rows": [
+      {
+       "l": "+1 (555) 010-0147",
+       "ck": 1
+      },
+      {
+       "l": "walt@example.com",
+       "ck": 0
+      }
+     ],
+     "f": "With your email checked, FaceTime works without your number."
+    }
+   ],
+   "barra": "SOS"
+  },
+  "vz96": {
+   "title": "Security",
+   "groups": [
+    {
+     "h": "Verizon app: Edit profile and settings",
+     "rows": [
+      {
+       "l": "SIM Protection",
+       "tog": 0
+      },
+      {
+       "l": "Number Lock",
+       "tog": 0
+      }
+     ],
+     "f": "Two switches. One for the SIM, one for the number."
+    }
+   ],
+   "abre": "show"
+  },
+  "att96": {
+   "title": "Wireless account lock",
+   "groups": [
+    {
+     "h": "AT&T app: the little person at the top",
+     "rows": [
+      {
+       "l": "Wireless Account Lock",
+       "tog": 0
+      }
+     ],
+     "f": "One switch for every line on the account."
+    }
+   ],
+   "abre": "show"
+  },
+  "tm96": {
+   "title": "Security",
+   "groups": [
+    {
+     "h": "T-Life app: Manage, then the gear",
+     "rows": [
+      {
+       "l": "SIM Protection",
+       "tog": 0
+      },
+      {
+       "l": "Port Out Protection",
+       "tog": 0
+      }
+     ],
+     "f": "Check each line on the account."
+    }
+   ],
+   "abre": "show"
+  },
+  "vzp96": {
+   "title": "Edit profile and settings",
+   "abre": "show",
+   "groups": [
+    {
+     "h": "Verizon app",
+     "rows": [
+      {
+       "l": "Contact info"
+      },
+      {
+       "l": "Payment methods"
+      },
+      {
+       "l": "Notifications"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Security"
+      },
+      {
+       "l": "Privacy"
+      }
+     ]
+    }
+   ]
+  },
+  "attm96": {
+   "title": "My profile",
+   "abre": "show",
+   "groups": [
+    {
+     "h": "AT&T app",
+     "rows": [
+      {
+       "l": "Profile"
+      },
+      {
+       "l": "People & permissions"
+      }
+     ]
+    },
+    {
+     "h": "My linked accounts",
+     "rows": [
+      {
+       "l": "Wireless account lock",
+       "v": "Off"
+      },
+      {
+       "l": "Sign-in info"
+      }
+     ]
+    }
+   ]
+  },
+  "tmm96": {
+   "title": "Manage",
+   "abre": "show",
+   "groups": [
+    {
+     "h": "T-Life app",
+     "rows": [
+      {
+       "l": "Account settings",
+       "ic": "general"
+      },
+      {
+       "l": "Lines & devices"
+      },
+      {
+       "l": "Security"
+      },
+      {
+       "l": "Privacy"
+      }
+     ]
+    }
+   ]
+  },
+  "chama96": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "linear-gradient(#2c3544,#0b0d12)",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:330px;text-align:center;font:500 56px Inter;color:#cbd3df\">incoming call</div><div data-l=\"quem\" style=\"position:absolute;left:60px;right:60px;top:420px;text-align:center;font:700 92px/1.2 Inter;color:#fff\">“Your phone company”<div style=\"font:500 60px Inter;color:#b9c2cf;margin-top:26px\">+1 (555) 010-8841</div></div><div style=\"position:absolute;left:150px;top:1900px;width:240px;height:240px;border-radius:120px;background:#FF3B30;color:#fff;text-align:center;font:400 130px/228px Inter\">×</div><div style=\"position:absolute;right:150px;top:1900px;width:240px;height:240px;border-radius:120px;background:#30D158;color:#fff;text-align:center;font:400 130px/232px Inter\">✓</div><div style=\"position:absolute;left:150px;top:2170px;width:240px;text-align:center;font:500 50px Inter;color:#fff\">Decline</div><div style=\"position:absolute;right:150px;top:2170px;width:240px;text-align:center;font:500 50px Inter;color:#fff\">Accept</div>"
+  },
+  "aviso96": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#fff",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0;height:300px;background:#1c1c1e\"></div><div style=\"position:absolute;left:60px;right:60px;top:180px;height:110px;border-radius:55px;background:#3a3a3e;text-align:center;font:500 46px/110px Inter;color:#fff\">fix-your-line.example</div><div style=\"position:absolute;left:0;right:0;top:430px;text-align:center;font:800 100px Inter;color:#12304f\">Fix your line</div><div style=\"position:absolute;left:0;right:0;top:570px;text-align:center;font:500 54px Inter;color:#555\">One tap and you’re done</div><div style=\"position:absolute;left:90px;right:90px;top:760px;height:170px;border-radius:36px;border:4px solid #c9ced6;font:500 60px/162px Inter;color:#111;padding-left:50px;box-sizing:border-box\"> </div><div style=\"position:absolute;left:90px;right:90px;top:980px;height:170px;border-radius:36px;border:4px solid #c9ced6;font:500 60px/162px Inter;color:#999;padding-left:50px;box-sizing:border-box\">Password</div><div style=\"position:absolute;left:90px;right:90px;top:1210px;height:170px;border-radius:85px;background:#1d5fa8;text-align:center;font:700 62px/170px Inter;color:#fff\">Sign In</div><div data-l=\"esqueci\" style=\"position:absolute;left:190px;right:190px;top:1450px;text-align:center;font:700 64px/130px Inter;color:#1d5fa8;text-decoration:underline\">Tap to repair</div>",
+   "over": "<div style=\"position:absolute;inset:0;background:rgba(0,0,0,.45);z-index:5\"></div><div style=\"position:absolute;left:135px;top:880px;width:900px;border-radius:80px;background:#f4f4f6;z-index:6;text-align:center;color:#111;padding:64px 60px 50px;box-sizing:border-box\"><div data-l=\"aviso\" style=\"font:700 62px/1.25 Inter\">This link will turn on call forwarding</div><div style=\"font:400 50px/1.35 Inter;margin:26px 0 44px\">Your calls may go to another number.</div><div style=\"display:flex;gap:26px\"><div style=\"flex:1;background:#0A84FF;color:#fff;border-radius:70px;font:600 50px/136px Inter\">Cancel</div><div style=\"flex:1;background:rgba(0,0,0,.1);border-radius:70px;font:600 50px/136px Inter\">Call</div></div></div>"
+  },
+  "phone96": {
+   "title": "Phone",
+   "abre": "show",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Notifications",
+       "ic": "notifications"
+      }
+     ]
+    },
+    {
+     "h": "Calls",
+     "rows": [
+      {
+       "l": "Show My Caller ID"
+      },
+      {
+       "l": "Call Forwarding",
+       "v": "Off"
+      },
+      {
+       "l": "Call Waiting",
+       "v": "On"
+      }
+     ]
+    }
+   ]
+  },
+  "cfwd96": {
+   "title": "Call Forwarding",
+   "abre": "show",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Call Forwarding",
+       "tog": 0
+      }
+     ],
+     "f": "When this is on, your calls ring somewhere else."
+    }
+   ]
+  },
+  "pwcode96": {
+   "title": "Email account",
+   "app": "Passwords",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "User Name",
+       "v": "walt"
+      },
+      {
+       "l": "Password",
+       "v": "••••••••"
+      },
+      {
+       "l": "Verification Code",
+       "v": "412 906"
+      }
+     ],
+     "f": "The code changes every thirty seconds, on this phone."
+    }
+   ],
+   "abre": "show"
+  },
+  "pwcode96b": {
+   "title": "Email account",
+   "app": "Passwords",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "User Name",
+       "v": "walt"
+      },
+      {
+       "l": "Password",
+       "v": "••••••••"
+      },
+      {
+       "l": "Verification Code",
+       "v": "775 138"
+      }
+     ],
+     "f": "The code changes every thirty seconds, on this phone."
+    }
+   ],
+   "abre": "show"
+  },
+  "pwcode96c": {
+   "title": "Email account",
+   "app": "Passwords",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "User Name",
+       "v": "walt"
+      },
+      {
+       "l": "Password",
+       "v": "••••••••"
+      },
+      {
+       "l": "Verification Code",
+       "v": "206 541"
+      }
+     ],
+     "f": "The code changes every thirty seconds, on this phone."
+    }
+   ],
+   "abre": "show"
+  },
+  "sec96": {
+   "title": "Security",
+   "abre": "show",
+   "groups": [
+    {
+     "h": "Two-step sign-in",
+     "rows": [
+      {
+       "l": "Text message",
+       "ck": 1
+      },
+      {
+       "l": "Authenticator app",
+       "ck": 0
+      }
+     ],
+     "f": "Use codes made on your own phone."
+    }
+   ]
+  },
+  "num96": {
+   "title": "Security",
+   "abre": "show",
+   "groups": [
+    {
+     "h": "Phone number for codes",
+     "rows": [
+      {
+       "l": "(555) 010-0162",
+       "sub": "Added in 2011"
+      },
+      {
+       "l": "Change number",
+       "blue": 1
+      }
+     ],
+     "f": "We send your codes to this number."
+    }
+   ]
+  },
+  "pk96": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;bottom:0;height:1500px;background:#1c1c1e;border-radius:90px 90px 0 0\"></div><div style=\"position:absolute;left:0;right:0;top:1130px;text-align:center\"><svg width=\"240\" height=\"240\" viewBox=\"0 0 24 24\"><circle cx=\"9\" cy=\"7\" r=\"4.200\" fill=\"#fff\"/><path d=\"M1.500 20c0-4.200 3.300-7 7.500-7 1.500 0 2.900.4 4 1v6z\" fill=\"#fff\"/><circle cx=\"18\" cy=\"11\" r=\"3.400\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"2\"/><path d=\"M18 14.500V22M18 18.500h2.500\" stroke=\"#0A84FF\" stroke-width=\"2\"/></svg></div><div data-l=\"pk\" style=\"position:absolute;left:90px;right:90px;top:1420px;text-align:center;color:#fff;font:800 84px/1.2 Inter\">Create a passkey?<div style=\"font:500 54px/1.35 Inter;color:#c2c2c8;margin-top:26px\">You’ll sign in with your face. No password, no code.</div></div><div style=\"position:absolute;left:90px;right:90px;top:2060px;height:180px;border-radius:90px;background:#0A84FF;color:#fff;text-align:center;font:700 64px/180px Inter\">Continue</div><div style=\"position:absolute;left:0;right:0;top:300px;text-align:center;font:800 90px Inter;color:#8E8E93\">Hometown Bank</div>"
+  },
+  "contato96": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "bg": "#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:260px;text-align:center\"><div style=\"width:360px;height:360px;border-radius:180px;margin:0 auto;background:linear-gradient(160deg,#9aa3b5,#5b6478);font:600 150px/360px Inter;color:#fff\">P</div></div><div data-l=\"nome\" style=\"position:absolute;left:60px;right:60px;top:690px;text-align:center;font:700 90px/1.15 Inter;color:#fff\">My Phone Company, Real</div><div style=\"position:absolute;left:60px;right:60px;top:1060px;background:#1C1C1E;border-radius:63px;padding:44px 56px;color:#fff;font:500 46px Inter\">phone<div style=\"font:500 72px Inter;color:#0A84FF;margin-top:16px\">(555) 010-0100</div></div><div style=\"position:absolute;left:60px;right:60px;top:1330px;background:#1C1C1E;border-radius:63px;padding:44px 56px;color:#fff;font:500 46px/1.3 Inter\">Notes<div style=\"font:500 62px/1.3 Inter;color:#d5d5da;margin-top:16px\">From my paper bill. Call THEM. Never the number in a text.</div></div>"
+  },
+  "setap96": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "barra": "auto:air18",
+   "abre": "show",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0,
+       "k": "air18"
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular",
+       "go": "cell96"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy"
+      }
+     ]
+    }
+   ],
+   "barra2": "SOS"
+  }
+ },
+ "cartoes": {}
+}
