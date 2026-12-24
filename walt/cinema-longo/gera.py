@@ -7,7 +7,7 @@ import torch, time, os, gc
 from pathlib import Path
 from PIL import Image
 from diffusers import Flux2KleinPipeline
-M = "black-forest-labs/FLUX.2-klein-4B"; W, H = 1344, 768
+M = "black-forest-labs/FLUX.2-klein-4B"; W, H = map(int, os.environ.get("TAM", "1344x768").split("x"))
 nn, out = sys.argv[1], Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True); torch.set_num_threads(4)
 so = sys.argv[3].split(",") if len(sys.argv) > 3 else None; S = int(os.environ.get("SEMENTE", 0))
 TUDO = (Path(__file__).resolve().parent.parent / f"video{nn}" / "cenas.txt").read_text(encoding="utf-8"); txt = TUDO.split("[imagens]")[1].split("\n[")[0]
