@@ -6,11 +6,11 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, iPhone grande com a barra de cima ampliada e as letras "SOS" circuladas em vermelho com seta, no lugar das barrinhas de sinal; Walt à direita, sério, com o dedo levantado. Texto vermelho gigante: "SEE THIS?". Sem logotipo de operadora.
 
-**Duração estimada:** 30:13 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 30:18 (medida na voz pronta)
 
 ## Descrição
 
-Three letters at the top of your iPhone: SOS. Eight times out of nine it's something small. In this video Walt goes through the nine reasons like a mechanic with a warning light, from the free ones to the expensive one, with a one-minute test for each.
+Three letters at the top of your iPhone: SOS. Of the nine causes in this video, eight are small. Walt goes through them like a mechanic with a warning light, from the free ones to the expensive one, with a one-minute test for each.
 
 You'll also see the free lock for your phone number that wireless companies have to offer since December 2026, but don't have to turn on for you, and the message that should reach you BEFORE those three letters appear.
 
@@ -21,21 +21,21 @@ Menus shown are for iOS 27. Company menus change; if a name looks different, cal
 ## Chapters
 
 0:00 Three letters where the bars used to be
-1:39 First minute: Do this before anything else
-2:23 Light 1: You're in a dead spot
-4:05 Light 2: The little airplane
-5:00 Light 3: It needs a nap
-6:55 Light 4: It's them, not you
-8:16 Light 5: The bill
-9:18 Light 6: The line is switched off
-10:52 Light 7: You crossed a line
-11:26 Light 8: The bargain phone
-12:26 The expensive one: Somebody has your number
-15:53 First ten minutes: Four calls, in this order
-18:34 The free lock: It's there. It may be off
-23:25 The weak spot: Codes that come by text
-26:59 Before the SOS: The message nobody reads
-29:08 Recap: Nine lights, one page
+1:38 First minute: Do this before anything else
+2:28 Light 1: You're in a dead spot
+4:12 Light 2: The little airplane
+5:08 Light 3: It needs a nap
+7:07 Light 4: It's them, not you
+8:28 Light 5: The bill
+9:36 Light 6: The line is switched off
+11:12 Light 7: You crossed a line
+11:53 Light 8: The bargain phone
+12:54 The expensive one: Somebody has your number
+16:24 First ten minutes: Four calls, in this order
+19:04 The free lock: It's there. It may be off
+24:06 The weak spot: Codes that come by text
+27:30 Before the SOS: The message nobody reads
+29:25 Recap: Nine lights, one page
 
 ## 📚 Sources
 
@@ -55,5 +55,7 @@ Menus shown are for iOS 27. Company menus change; if a name looks different, cal
 • Verizon, turn SIM Protection and Number Lock on: https://www.verizon.com/support/knowledge-base-309294/
 • AT&T, Wireless Account Lock: https://www.att.com/support/article/wireless/000102016
 • T-Mobile, SIM Protection and Port Out Protection: https://www.t-mobile.com/support/plans-features/sim-protection
+
+Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/): “Investigations”, “Easy Lemon”, “Cool Vibes”, “Memory Lane”, “Sunday Dub”, “Spy Glass”, “Hidden Agenda”, “Somewhere Sunny (ver 2)”, “Airport Lounge”, “Comfortable Mystery 4”, “Heartwarming”.
 
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
