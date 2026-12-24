@@ -5,6 +5,7 @@ L=json.load(open('shots.json'));T=json.load(open('tempos.json'))
 a,b=(int(sys.argv[3]),int(sys.argv[4])) if len(sys.argv)>4 else (0,len(L)-1)
 SO=os.environ.get('QUADROS')            # "0.5": só um quadro a cada x s, em jpg (conferência)
 CL='/mnt/project-files/canal-walt/walt-clipes-videos-4-a-8/'
+KIT='/mnt/project-files/canal-walt/producao/ferramentas/pedido-inscricao/'
 cv2.setNumThreads(1)
 ez=lambda x:1-(1-min(1,max(0,x)))**3
 rng=np.random.default_rng(1)
@@ -129,6 +130,7 @@ def quadro(s,i,cap=None):
         t-=s.get('foto_ate',0)
         f=fundo(s['bg'],p,t,.55,5);n=sum(t>=x for x in s['passo']);u=max([x for x in s['passo'] if t>=x],default=-9)
         f=cola(f,png(f"fr/p{s['id']}_{n}.png"),ez(t/.3),(1-ez(t/.35))*60*K,1+.02*max(0,1-(t-u)/.2)+.02*p)
+    elif s['tipo']=='sub': return cap(i)
     else:
         f=cap(i);z=s['z']*(1+.035*p)
         if z>1: h,w=f.shape[:2];ch,cw=h/z,w/z;x0=(w-cw)/2+w*.0;y0=(h-ch)*.22;f=cv2.warpAffine(f,np.float32([[z,0,-x0*z],[0,z,-y0*z]]),(W,H),flags=cv2.INTER_LINEAR)
@@ -141,8 +143,7 @@ def quadro(s,i,cap=None):
     return f
 def walt(s):
     d=T[s['nome']];src=d['src'][0]+(s['ini']-d['ini'])
-    N=round((s['fim']-s['ini'])*FPS);r=subprocess.run(['ffmpeg','-v','error','-ss',f'{max(0,src):.3f}','-i',CL+d['chave']+'-4k.mp4','-frames:v',str(N+2),'-vf',f'scale={W}:{H}:flags=area','-f','rawvideo','-pix_fmt','bgr24','-'],stdout=subprocess.PIPE) if False else None
-    p=subprocess.Popen(['ffmpeg','-v','error','-ss',f'{max(0,src):.3f}','-i',CL+d['chave']+'-4k.mp4','-vf',f'scale={W}:{H}:flags=area','-f','rawvideo','-pix_fmt','bgr24','-'],stdout=subprocess.PIPE)
+    p=subprocess.Popen(['ffmpeg','-v','error','-ss',f'{max(0,src):.3f}','-i',(CL+d['chave']+'-4k.mp4' if d['chave'][:4]!='sub/' else KIT+'sub-'+d['chave'][4:]+'.mp4'),'-vf',f'scale={W}:{H}:flags=area','-f','rawvideo','-pix_fmt','bgr24','-'],stdout=subprocess.PIPE)
     st={'f':None}
     def cap(i):
         x=p.stdout.read(W*H*3)
@@ -155,7 +156,7 @@ if SO:
         t=np.ceil(s['ini']/passo)*passo;N=round((s['fim']-s['ini'])*FPS);tt=[]
         while t<s['fim']-.02: tt.append(t);t+=passo
         if not tt and os.environ.get('TODOS'): tt=[(s['ini']+s['fim'])/2+.2]
-        cap,pr=walt(s) if s['tipo']=='walt' else (None,None);cur=-1
+        cap,pr=walt(s) if s['tipo'] in('walt','sub') else (None,None);cur=-1
         for t in tt:
             i=min(N-1,round((t-s['ini'])*FPS))
             if cap: 
@@ -167,7 +168,7 @@ if SO:
 else:
     e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset',os.environ.get('PRE','veryfast'),'-crf',os.environ.get('CRF','19'),'-maxrate','9M','-bufsize','18M','-pix_fmt','yuv420p','-threads','3',SAI],stdin=subprocess.PIPE)
     for s in L[a:b+1]:
-        cap,pr=walt(s) if s['tipo']=='walt' else (None,None)
+        cap,pr=walt(s) if s['tipo'] in('walt','sub') else (None,None)
         for i in range(round((s['fim']-s['ini'])*FPS)): e.stdin.write(quadro(s,i,cap).tobytes())
         if pr: pr.kill()
         print(s['id'],flush=True)
