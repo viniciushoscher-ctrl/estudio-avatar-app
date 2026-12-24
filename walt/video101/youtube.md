@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, iPhone grande com resultado de busca e um número de telefone em destaque com o botão "Call", circulado em vermelho com seta; Walt à direita, telefone afastado da orelha, espantado. Texto vermelho gigante: "WRONG NUMBER!". Sem logotipo de buscador nem de empresa.
 
-**Duração estimada:** 30:07 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 30:10 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
