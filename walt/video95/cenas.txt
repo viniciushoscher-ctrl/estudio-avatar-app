@@ -5,7 +5,7 @@
 1 :put img gaveta_organizada in "All in <b>one place</b>"
 2 . fone
 2 :But img mao_ladrao in "Who else would<br>find that <b>handy</b>?"
-2 :about img timer_vermelho in "<b>10 minutes</b>"
+2 :about#1 img timer_vermelho in "<b>10 minutes</b>"
 3 . img jornal_mesa in "The Wall Street<br><b>Journal</b>"
 3 :They img ladrao_banco in "They looked through<br><b>the pictures</b>"
 3 :found numero 4 "digits. <b>That was enough.</b>"
@@ -151,7 +151,7 @@
 46 :after lista check 1
 46 :Keep lista check 2
 46 :shred lista check 3
-46 :One img picotador in "Ask <b>your</b> bank"
+46 :Yours img picotador in "Ask <b>your</b> bank"
 47 . fone "Now type<br><b>balance</b>"
 47 :It's img pilha_moedas in "It’s the<br><b>amount</b>"
 47 :tells img ladrao_sofa in "Are you worth<br><b>another hour</b>?"
@@ -177,6 +177,7 @@
 53 :app's img loja_vazia in "That app’s<br><b>gone</b> now"
 53 :And img relatorio in "This summer:<br>the <b>same family</b>"
 54 . img loja_bonita in "The <b>proper</b><br>store"
+54 :picked img senhora_digita dir z1.2 "And tapped<br><b>Allow</b>"
 54 :They img pessoas_comuns in "They did<br>the <b>safe</b> thing"
 54 :only img dedo_tela esq z1.2 "One tap.<br><b>One little box.</b>"
 55 . fone "Settings ›<br>Privacy &amp; Security ›<br><b>Photos</b>"
@@ -359,6 +360,7 @@
 111 :cleaned lista fez 3
 111 :And#1 img cartao_branco esq z1.2 "<b>Still</b> in<br>your phone"
 112 . img w_dedo dir z1.35 "<b>Why</b> did<br>you take it?"
+112 :You#1 img cartao_branco dir z1.2 "You <b>know</b> what<br>it looks like"
 112 :Mom, fone "“Can you<br><b>send me</b>…?”"
 112 :And img senhora_envia in "And you <b>did</b>"
 113 . img corretor in "The <b>insurance</b><br>man"
@@ -370,8 +372,7 @@
 114 :copy#1 fone "<b>Still</b> there"
 114 :He img ladrao_sofa dir z1.15 "He opens<br>your <b>messages</b>"
 115 . img porta_azul in z1.3 "The tenth word<br>is <b>a name</b>"
-115 :your img filha95 in "Your <b>daughter</b>"
-115 :Your#1 img filho_telefone dir z1.15 "Your <b>son</b>"
+115 :your img filha95 in "Your <b>daughter</b>.<br>Your <b>son</b>."
 115 :Whoever img papeis_familia in "Whoever keeps<br><b>your papers</b>"
 116 . fone "Tap <b>the name</b>"
 116 :You'll fone "Then <b>Photos</b>"
@@ -408,6 +409,7 @@
 127 :Ten numero 10 "words. <b>Ten minutes.</b>"
 127 :because img papelada in z1.25 "Life keeps<br><b>asking for papers</b>"
 128 . img homem_ligando95 dir z1.35 "He can take<br><b>your number</b>"
+128 :without img vulto_janela in z1.2 "Without touching<br><b>your phone</b>"
 128 :only img telefone_velho95 in "Only <b>one</b><br>warning"
 128 :three numero SOS "Three <b>little letters</b>"
 128 :That's img w_dedo dir z1.5 "The <b>next</b><br>video"

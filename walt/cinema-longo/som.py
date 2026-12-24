@@ -109,8 +109,8 @@ for n, l in enumerate(L, 1):
         q = z; folga = .22
     for c in [c for c in C if c["linha"] == n and c["mais"]]:
         if c["tipo"] == "sub": inscricao(c); continue
-        clipe(c, .35)
-        if c["tipo"] == "qr": t += 2.6
+        q0 = clipe(c, .35)
+        if c["tipo"] == "qr": t = max(t + .6, min(t + 2.6, q0 + 7.8))   # QR de 6 a 8 s na tela
 fim = t + 1.6; v = np.zeros(int(fim * SR) + SR, np.float32)
 for a, y in pedacos: v[int(a * SR):int(a * SR) + len(y)] += y
 v = v[: int(fim * SR)]; sf.write(D / "voz.wav", v, SR)
