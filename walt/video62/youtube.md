@@ -1,4 +1,4 @@
-# Vídeo 62 (longo, 36:28) — YouTube
+# Vídeo 62 (longo, 33:03) — YouTube
 
 Partes: 51, 25, 21, 35. Montado por walt/longos/montar_longo.py (L03.json).
 
@@ -9,39 +9,40 @@ iPhone Users Over 60: Turn This OFF Immediately! (your phone is listening)
 03-video62-listening.jpg (pasta do projeto canal-walt/videos/thumbs-walt-22-12/; refeitas em 22/12, substituem as p01–p10)
 
 ## Descrição
-Turn off the iPhone settings that let your phone and your apps listen, then take your address book back from the apps that copied it, learn the first 5 minutes when your iPhone says a tracker is moving with you, and make your iPhone answer scam calls first. For iPhone users over 60.
+Turn off the iPhone settings that let your phone and your apps listen, then take your address book back from the apps that copied it, learn the first 5 minutes when your iPhone says a tracker is moving with you, and make your iPhone answer scam calls first. For iPhone users 65 and over.
 
-📘 The Phone Security Guide, my printable workbook (big letters, a box to check for every step):
+📘 The Phone Security Guide, my printable workbook (45 methods for your phone, in big letters, with boxes to tick):
 https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ⏱️ Chapters
 0:00 Your phone is listening
-1:13 PART 1: Your phone is listening
-2:34 #2 Recordings sent to Apple
-3:58 #3 Apps with your microphone
-5:53 #4 Speech Recognition
-6:35 #5 The orange dot
-8:04 Bonus Excluded Apps
-8:51 Recap Your phone is listening
-9:16 PART 2: Take your address book back from the apps
-9:57 Room 1 Contacts
-11:34 Room 2 Photos
-13:09 Room 3 Local Network
-14:31 Room 4 Bluetooth
-16:12 Room 5 Calendars
-19:06 PART 3: A tracker is following you: your first 5 minutes
-19:47 5:00 Minute one Read it, then tap it
-20:31 4:00 Minute two Play Sound
-21:29 3:00 Minute three Is it harmless?
-22:24 2:00 Minute four Read the tracker
-23:39 1:00 Minute five Get safe, get help
-24:53 Before it happens Tracking Notifications
-28:41 PART 4: Make your iPhone answer scam calls first
-29:28 Call 1 A number you don't know
-31:46 Call 2 On hold for forty minutes
-33:29 Call 3 You're in the garden
-35:09 Bonus Calls that hang up
-35:36 Recap Three calls
+0:56 PART 1: Turn off the listening
+2:27 Recordings sent to Apple
+3:48 Apps with your microphone
+5:42 Speech Recognition
+6:19 What the orange dot means
+7:33 Bonus: Excluded Apps
+8:20 Recap: the listening settings
+8:46 PART 2: Take your address book back
+9:25 Room 1: Contacts
+10:57 Room 2: Photos
+12:15 Room 3: Local Network
+13:30 Room 4: Bluetooth
+15:00 Room 5: Calendars
+15:56 The back door: each app's own page
+17:29 PART 3: A tracker is moving with you
+18:02 Minute one: read it, then tap it
+18:40 Minute two: Play Sound
+19:32 Minute three: is it harmless?
+20:19 Minute four: read the tracker
+21:21 Minute five: get safe, get help
+22:19 Before it happens: Tracking Notifications
+25:48 PART 4: Your iPhone answers scam calls first
+26:30 Call 1: a number you don't know
+28:41 Call 2: on hold for forty minutes
+29:59 The Phone Security Guide
+31:40 Bonus: calls that hang up
+32:11 Recap: three calls
 
 📚 Sources
 - Northeastern University study (17,000+ apps tested, no secret microphone recording found), via Gizmodo: https://gizmodo.com/these-academics-spent-the-last-year-testing-whether-you-1826961188
@@ -61,3 +62,7 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 - Check voicemail on iPhone (Live Voicemail): https://support.apple.com/guide/iphone/check-voicemail-iph003dae603/ios
 - Change voicemail greeting and settings: https://support.apple.com/guide/iphone/change-voicemail-greeting-and-settings-ipha113f4a15/ios
 - Recognize and avoid social engineering schemes: https://support.apple.com/en-us/102568
+
+Walt's stories are told by the channel's presenter character.
+
+🎵 Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, http://creativecommons.org/licenses/by/4.0/ : Private Reflection; Clean Soul; Investigations; Thinking Music; Perspectives; Backbay Lounge; Dreamy Flashback; Long Road Ahead; Easy Lemon; Morning; Wholesome.

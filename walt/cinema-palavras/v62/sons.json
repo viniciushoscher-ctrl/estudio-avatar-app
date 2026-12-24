@@ -1,0 +1,290 @@
+{
+"ambiente": {
+"aviso": "rua",
+"vitrine": "rua",
+"garcom": "bar",
+"banco": "rua",
+"casa_noite": "grilos",
+"praia": "vento",
+"fachada": "passaros2",
+"cereal": "bar",
+"toalha": "bar",
+"sinal_loja": "bar",
+"viagem": "rua",
+"aviao_noite": "vento",
+"sombra_homem": "rua",
+"escuta": "rua",
+"farmacia_noite": "rua",
+"estrada_noite": "chuvacarro",
+"porteiro": "rua",
+"jardim": "passaros",
+"maos_terra": "passaros",
+"telefone_toca": "passaros2",
+"onibus": "rua",
+"urso": "passaros2",
+"chuva_janela": "chuva",
+"radar": "grilos",
+"mapa_noite": "grilos",
+"carro_velho": "rua",
+"manha": "passaros2",
+"b_noite1": "grilos",
+"sanduiche": "bar",
+"liga_filha": "passaros2",
+"delegacia": "estacao",
+"policial": "rua"
+},
+"efeito": {
+"caderno": [
+"escreve",
+0,
+2.4,
+-23,
+0.2
+],
+"gravador": [
+"fita",
+0,
+1.6,
+-24,
+0.1
+],
+"fitas": [
+"fita",
+0,
+1.6,
+-24,
+0.1
+],
+"busca": [
+"teclado",
+2,
+4,
+-27,
+0
+],
+"cupons": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+],
+"porta1": [
+"porta",
+0,
+2.3,
+-22,
+0.2
+],
+"jornal": [
+"pagina",
+0,
+2,
+-23,
+0.15
+],
+"livro_visitas": [
+"pagina",
+0,
+2,
+-23,
+0.15
+],
+"fogao": [
+"429144",
+0,
+0.6,
+-22,
+0.1
+],
+"chaves": [
+"400115",
+0,
+1.5,
+-24,
+0.2
+],
+"chave_mao": [
+"400115",
+0,
+1.5,
+-24,
+0.2
+],
+"agenda": [
+"pagina",
+0,
+2,
+-23,
+0.15
+],
+"cartao_farm": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+],
+"impressora_n": [
+"impressora",
+3,
+3.5,
+-27,
+0
+],
+"imprime": [
+"impressora",
+6,
+3,
+-27,
+0
+],
+"campainha": [
+"campainha",
+0,
+2.8,
+-23,
+0.1
+],
+"calendario": [
+"pagina",
+0,
+2,
+-23,
+0.15
+],
+"relogio5": [
+"relogio",
+0,
+4,
+-26,
+0
+],
+"carro_banco": [
+"porta",
+0,
+2.3,
+-24,
+0.1
+],
+"porta_malas": [
+"porta",
+0,
+2.3,
+-23,
+0.1
+],
+"bateria": [
+"metal",
+0,
+1.5,
+-25,
+0.05
+],
+"rastreador": [
+"429144",
+0,
+0.6,
+-22,
+0.1
+],
+"revelar": [
+"foto",
+0,
+1.2,
+-22,
+0.5
+],
+"album": [
+"pagina",
+0,
+2,
+-23,
+0.15
+],
+"propaganda": [
+"teclado",
+2,
+4,
+-27,
+0
+],
+"laboratorio": [
+"teclado",
+2,
+4,
+-27,
+0
+],
+"gaveta": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+],
+"policial": [
+"sirene",
+3,
+3,
+-33,
+0
+],
+"delegacia": [
+"teclado",
+8,
+3,
+-28,
+0
+],
+"carta": [
+"pagina",
+0,
+2,
+-23,
+0.15
+],
+"porteiro": [
+"campainha",
+0,
+2.8,
+-23,
+0.1
+],
+"chaves_chao": [
+"400115",
+0,
+1.5,
+-24,
+0.2
+],
+"cartao_banco": [
+"400115",
+0,
+1.5,
+-24,
+0.2
+],
+"golpe": [
+"teclado",
+12,
+4,
+-28,
+0
+],
+"robo": [
+"429144",
+0,
+0.6,
+-22,
+0.1
+],
+"saco": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+]
+}
+}

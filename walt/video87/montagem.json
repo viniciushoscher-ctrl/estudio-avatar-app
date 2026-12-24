@@ -1,0 +1,71 @@
+{
+ "_doc": "antes = clipe do Walt antes da linha (colchetes = só essas palavras); no_lugar = substitui a narração; corta_inicio = palavras que o clipe já disse.",
+ "antes": {
+  "7": [
+   "v06/fala-068[9:11]"
+  ],
+  "12": [
+   "v05/fala-030[0:4]"
+  ],
+  "20": [
+   "v05/fala-031"
+  ],
+  "31": [
+   "v05/fala-044"
+  ],
+  "38": [
+   "v07/fala-080"
+  ],
+  "40": [
+   "v08/fala-103"
+  ],
+  "43": [
+   "v06/fala-059"
+  ],
+  "49": [
+   "v05/fala-043"
+  ],
+  "59": [
+   "v08/fala-101"
+  ],
+  "63": [
+   "v04/fala-011"
+  ],
+  "70": [
+   "v05/fala-033"
+  ],
+  "73": [
+   "v04/fala-012"
+  ],
+  "78": [
+   "v06/fala-057[0:5]"
+  ],
+  "102": [
+   "v08/fala-111"
+  ],
+  "124": [
+   "v04/fala-013"
+  ],
+  "137": [
+   "v08/fala-112"
+  ],
+  "138": [
+   "v06/fala-068[0:4]"
+  ]
+ },
+ "no_lugar": {
+  "42": [
+   "v07/fala-082",
+   "v07/fala-075"
+  ]
+ },
+ "qr_em": [
+  "v07/fala-075"
+ ],
+ "fundo_painel": "#1f1a3d",
+ "cenas_busca": {},
+ "cenas_extra": {},
+ "corta_inicio": {
+  "7": 2
+ }
+}

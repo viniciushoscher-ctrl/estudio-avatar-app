@@ -244,7 +244,7 @@ class Linha:
                 self.ev(ini - 0.2, "card", c="qr"); self.ev(ini + 6.8, "card", c=None)
             if n < com_a[0]:
                 continue
-            if n == com_a[0] and not any(k in ("go", "home", "root", "lockdemo") or (k == "a" and v.split()[0] in ("go", "home", "root", "lockdemo")) for k, v in acoes):
+            if n == com_a[0] and not any(k in ("go", "home", "root", "lockdemo", "corte") or (k == "a" and v.split()[0] in ("go", "home", "root", "lockdemo", "corte")) for k, v in acoes):
                 self.mostra(ini - 0.4, "settings")
             if n > com_a[-1]: continue
             t = max(a0, self.livre)
@@ -266,6 +266,7 @@ class Linha:
                     if arg in self.T: self.mostra(t, arg)
                     else: self.aviso(n, f"tela '{arg}' não existe")
                 elif verbo == "go": t = self.vai(t, arg, n)
+                elif verbo == "corte": self.mostra(ini - 0.1, arg); t = a0      # corte seco para a tela (abertura), sem navegar
                 elif verbo == "root" and n in self.CORTE: self.mostra(ini - 0.4, "settings")      # o celular entra num corte: já na lista de Ajustes
                 elif verbo == "root":
                     if "settings" in self.pilha: self.pop_ate(t, "settings"); self.ev(t + 0.5, "scroll", y=0, d=0.8); t += 1.3
@@ -280,6 +281,10 @@ class Linha:
                 elif verbo == "check": self.a_check(n, arg, t, fim + 0.15)
                 elif verbo == "tap": self.a_tap(n, arg, t, fim)
                 elif verbo == "hold": self.a_hold(n, arg, t, fim)
+                elif verbo == "valor":                                # muda o valor da direita no fim da fala: [a: valor Rótulo=None]
+                    rot, _, novo = arg.rpartition("=")
+                    if self.acha(rot): self.ev(fim - 0.9, "vk", k=self.key(self.scr, rot), v=novo)
+                    else: self.aviso(n, f"valor '{rot}' não está na tela '{self.scr}'")
                 elif verbo == "card":
                     cid = arg
                     if cid not in cartoes and cid not in ("guide", "qr"): self.aviso(n, f"cartão '{cid}' não existe")

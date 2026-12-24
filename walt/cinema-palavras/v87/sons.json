@@ -1,0 +1,313 @@
+{
+"ambiente": {
+"fila_estranhos": "rua",
+"mesa_codigo": "bar",
+"banco_parque": "passaros",
+"garcom_sopa": "bar",
+"sopa": "bar",
+"cozinheiro": "bar",
+"balcao_homem": "bar",
+"casa_lago": "passaros2",
+"casa_vazia": "grilos",
+"casa_janela": "passaros2",
+"tartaruga": "passaros",
+"aviao": "vento",
+"bandeja": "vento",
+"amendoim": "vento",
+"fachada_banco": "rua",
+"face_down": "bar",
+"farmacia_fila": "bar",
+"chuva_jan": "chuva",
+"sala_espera": "estacao",
+"filha_carro": "rua",
+"persianas": "passaros2",
+"janela_cortina": "passaros2",
+"espiona_mesa": "bar",
+"cafe_leva": "rua",
+"cachorro_porta": "grilos",
+"cinema_casal": "rua",
+"lua": "grilos",
+"estacionamento": "rua",
+"ambul": "rua",
+"garagem": "passaros2",
+"tomada_aero": "estacao",
+"casa_antiga": "passaros2",
+"panqueca": "bar",
+"amiga_tel": "passaros",
+"netos_camisa": "passaros",
+"carro_novo": "passaros2",
+"varanda_n": "passaros2",
+"adesivo": "rua",
+"cachorro": "passaros",
+"rosa": "passaros",
+"lago": "passaros2",
+"achou": "rua",
+"relogio_cama": "grilos",
+"viva_voz": "estacao",
+"onibus_j": "rua",
+"festa": "bar",
+"sussurro": "passaros2",
+"carro_painel": "rua"
+},
+"efeito": {
+"ficha_escreve": [
+"escreve",
+0,
+2.4,
+-23,
+0.2
+],
+"tranca": [
+"porta",
+0,
+2.3,
+-22,
+0.2
+],
+"sopa": [
+"405705",
+0,
+1.2,
+-20,
+0.05
+],
+"cartas_mae": [
+"pagina",
+0,
+2,
+-23,
+0.15
+],
+"calend_parede": [
+"pagina",
+0,
+2,
+-23,
+0.15
+],
+"digita_msg": [
+"teclado",
+2,
+3,
+-29,
+0
+],
+"hacker": [
+"teclado",
+2,
+4,
+-27,
+0
+],
+"dinheiro_env": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+],
+"campainha_v": [
+"campainha",
+0,
+2.8,
+-23,
+0.1
+],
+"convite": [
+"porta",
+0,
+2.3,
+-22,
+0.2
+],
+"abajur_radio": [
+"relogio",
+0,
+4,
+-26,
+0
+],
+"ambul": [
+"sirene",
+3,
+3.5,
+-31,
+0
+],
+"encanador": [
+"metal",
+0,
+1.5,
+-25,
+0.05
+],
+"garagem": [
+"metal",
+0,
+1.5,
+-24,
+0
+],
+"genro": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+],
+"carteira_c": [
+"400115",
+0,
+1.5,
+-24,
+0.2
+],
+"ladrao_noite": [
+"relogio",
+2,
+4,
+-25,
+0
+],
+"receita": [
+"fervura",
+0,
+4,
+-27,
+0
+],
+"relogio_p": [
+"relogio",
+0,
+4,
+-26,
+0
+],
+"frasco": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+],
+"quebra_cabeca": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+],
+"peca": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+],
+"igreja_i": [
+"sino_igreja",
+0,
+4,
+-29,
+0
+],
+"borracha": [
+"escreve",
+0,
+2.4,
+-23,
+0.2
+],
+"lapis_dois": [
+"escreve",
+0,
+2.4,
+-23,
+0.2
+],
+"farmacia_balcao": [
+"caixa",
+0,
+2.5,
+-27,
+0.2
+],
+"mercado_cart": [
+"caixa",
+0,
+2.5,
+-27,
+0.2
+],
+"cadeado_banco": [
+"metal",
+0,
+1.5,
+-25,
+0.05
+],
+"fechadura": [
+"metal",
+0,
+1.5,
+-25,
+0.05
+],
+"chave_janela": [
+"400115",
+0,
+1.5,
+-24,
+0.2
+],
+"cadeira_vazia": [
+"405705",
+0,
+1.2,
+-23,
+0
+],
+"comenta": [
+"teclado",
+2,
+3,
+-29,
+0
+],
+"filha_carro": [
+"carro",
+1,
+4,
+-28,
+0
+],
+"no_carro": [
+"porta",
+0,
+2.3,
+-24,
+0
+],
+"cafe_leva": [
+"405705",
+0,
+1.2,
+-20,
+0.05
+],
+"fornalha": [
+"metal",
+0,
+1.5,
+-25,
+0.05
+],
+"pilulas": [
+"papel",
+0,
+0.4,
+-22,
+0.2
+]
+}
+}
