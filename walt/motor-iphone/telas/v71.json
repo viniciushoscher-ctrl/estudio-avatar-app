@@ -670,7 +670,7 @@
      "rows": [
       {
        "l": "Call with Hold and Release",
-       "tog": 0
+       "tog": 1
       }
      ],
      "f": "Hold the side and either volume button to start a countdown to call emergency services. When the countdown ends, release the buttons to call."
@@ -1377,7 +1377,8 @@
    "app": "Messages",
    "nonav": true,
    "cstyle": "padding:0;height:2532px;position:relative",
-   "html": "<div style=\"padding:150px 60px 0\"><div style=\"font:700 92px Inter\">Messages</div><div style=\"display:flex;justify-content:space-around;margin:50px 0 40px\"><div style=\"text-align:center\"><div style=\"width:250px;height:250px;border-radius:125px;background:#BF5AF2;display:flex;align-items:center;justify-content:center;font:700 90px Inter;position:relative\">MH<span style=\"position:absolute;left:-10px;top:110px;width:34px;height:34px;border-radius:17px;background:#0A84FF\"></span></div><div style=\"font:500 42px Inter;margin-top:16px\">Mary</div></div><div style=\"text-align:center\"><div style=\"width:250px;height:250px;border-radius:125px;background:#0A84FF;display:flex;align-items:center;justify-content:center;font:700 90px Inter;position:relative\">TH</div><div style=\"font:500 42px Inter;margin-top:16px\">Tom</div></div><div style=\"text-align:center\"><div style=\"width:250px;height:250px;border-radius:125px;background:#30D158;display:flex;align-items:center;justify-content:center;font:700 90px Inter;position:relative\">LN</div><div style=\"font:500 42px Inter;margin-top:16px\">Linda</div></div></div><div style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">Rx</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Pharmacy</b><span style=\"font:400 38px Inter;color:#8E8E93\">Yesterday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Your prescription is ready for pickup</div></div></div><div style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">BA</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Bank Alerts</b><span style=\"font:400 38px Inter;color:#8E8E93\">Monday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Your statement is available</div></div></div><div style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">DB</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Dr. Bennett's Office</b><span style=\"font:400 38px Inter;color:#8E8E93\">Monday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Reminder: appointment Thu 10:30</div></div></div></div>"
+   "html": "<div style=\"padding:150px 60px 0\"><div style=\"font:700 92px Inter\">Messages</div><div data-l=\"Pinned\" style=\"display:flex;justify-content:space-around;margin:50px 0 40px\"><div style=\"text-align:center\"><div style=\"width:250px;height:250px;border-radius:125px;background:#BF5AF2;display:flex;align-items:center;justify-content:center;font:700 90px Inter;position:relative\">MH<span style=\"position:absolute;left:-10px;top:110px;width:34px;height:34px;border-radius:17px;background:#0A84FF\"></span></div><div style=\"font:500 42px Inter;margin-top:16px\">Mary</div></div><div style=\"text-align:center\"><div style=\"width:250px;height:250px;border-radius:125px;background:#0A84FF;display:flex;align-items:center;justify-content:center;font:700 90px Inter;position:relative\">TH</div><div style=\"font:500 42px Inter;margin-top:16px\">Tom</div></div><div style=\"text-align:center\"><div style=\"width:250px;height:250px;border-radius:125px;background:#30D158;display:flex;align-items:center;justify-content:center;font:700 90px Inter;position:relative\">LN</div><div style=\"font:500 42px Inter;margin-top:16px\">Linda</div></div></div><div style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">Rx</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Pharmacy</b><span style=\"font:400 38px Inter;color:#8E8E93\">Yesterday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Your prescription is ready for pickup</div></div></div><div style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">BA</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Bank Alerts</b><span style=\"font:400 38px Inter;color:#8E8E93\">Monday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Your statement is available</div></div></div><div style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">DB</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Dr. Bennett's Office</b><span style=\"font:400 38px Inter;color:#8E8E93\">Monday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Reminder: appointment Thu 10:30</div></div></div></div>",
+   "abre": "show"
   },
   "chatoops": {
    "app": "Messages",
@@ -1455,6 +1456,137 @@
    "app": "Photos",
    "cstyle": "padding:0;height:2532px",
    "html": "<div style=\"position:absolute;left:0;right:0;top:300px;height:1080px;overflow:hidden;background:linear-gradient(#8a6a48 0 8%,#6f5236 8% 9%,#2f5a2a 9%,#24481f 60%,#1b3a18)\"><div style=\"position:absolute;left:0px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:130px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:260px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:390px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:520px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:650px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:780px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:910px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:1040px;top:0;width:90px;height:420px;background:linear-gradient(90deg,#9b7a55,#7d5e3e);border-right:6px solid #5b4128\"></div><div style=\"position:absolute;left:180px;top:300px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(225,215,255,.9) 0 18%,transparent 22%) 0 0/46px 46px,radial-gradient(circle,rgba(150,140,240,.9) 0 20%,transparent 24%) 23px 23px/46px 46px,radial-gradient(circle at 40% 35%,#c9b8ff,#7f8cf0 45%,#5a5fc8 75%,#3b3f8f)\"></div><div style=\"position:absolute;left:560px;top:420px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(225,215,255,.9) 0 18%,transparent 22%) 0 0/46px 46px,radial-gradient(circle,rgba(150,140,240,.9) 0 20%,transparent 24%) 23px 23px/46px 46px,radial-gradient(circle at 40% 35%,#c9b8ff,#7f8cf0 45%,#5a5fc8 75%,#3b3f8f)\"></div><div style=\"position:absolute;left:60px;top:620px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(225,215,255,.9) 0 18%,transparent 22%) 0 0/46px 46px,radial-gradient(circle,rgba(150,140,240,.9) 0 20%,transparent 24%) 23px 23px/46px 46px,radial-gradient(circle at 40% 35%,#c9b8ff,#7f8cf0 45%,#5a5fc8 75%,#3b3f8f)\"></div><div style=\"position:absolute;left:700px;top:160px;width:330px;height:330px;border-radius:50%;background:radial-gradient(circle,rgba(225,215,255,.9) 0 18%,transparent 22%) 0 0/46px 46px,radial-gradient(circle,rgba(150,140,240,.9) 0 20%,transparent 24%) 23px 23px/46px 46px,radial-gradient(circle at 40% 35%,#c9b8ff,#7f8cf0 45%,#5a5fc8 75%,#3b3f8f)\"></div><div style=\"position:absolute;left:40px;top:920px;width:260px;height:150px;border-radius:50%;background:#3d7a35;transform:rotate(-20deg)\"></div><div style=\"position:absolute;left:880px;top:820px;width:260px;height:150px;border-radius:50%;background:#3d7a35;transform:rotate(30deg)\"></div><div style=\"position:absolute;left:480px;top:930px;width:260px;height:150px;border-radius:50%;background:#3d7a35;transform:rotate(10deg)\"></div><div style=\"position:absolute;left:900px;top:560px;width:260px;height:150px;border-radius:50%;background:#3d7a35;transform:rotate(-40deg)\"></div><div style=\"position:absolute;left:470px;top:560px;width:110px;height:110px;border-radius:55px;background:rgba(40,40,44,.75);display:flex;align-items:center;justify-content:center\"><svg width=\"54\" height=\"54\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M20 4C9 4 4 9 4 18c0 1 0 2 .5 2C6 14 11 10 16 9c-4 2-8 6-10 11 9 0 14-5 14-16z\" fill=\"#fff\"/></svg></div></div><div style=\"position:absolute;left:44px;top:150px;width:132px;height:132px;border-radius:66.0px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;\"><svg width=\"44\" height=\"56\" viewBox=\"0 0 11 18\"><path d=\"M9 2L2 9l7 7\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:0;right:0;top:160px;text-align:center\"><div style=\"font:600 46px Inter\">Yesterday</div><div style=\"font:400 36px Inter;color:#98989F\">4:12 PM</div></div><div style=\"position:absolute;left:48px;right:48px;top:1420px;background:#1C1C1E;border-radius:63px;padding:40px 50px\"><div style=\"font:400 48px Inter;color:#636366\">Add a Caption</div><div data-l=\"Look Up\" style=\"position:relative;margin:30px -20px 0;padding:26px 20px;border-radius:30px;display:flex;align-items:center;gap:30px\"><div style=\"width:90px;height:90px;border-radius:45px;background:#3A3A3C;display:flex;align-items:center;justify-content:center\"><svg width=\"54\" height=\"54\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M20 4C9 4 4 9 4 18c0 1 0 2 .5 2C6 14 11 10 16 9c-4 2-8 6-10 11 9 0 14-5 14-16z\" fill=\"#fff\"/></svg></div><div style=\"font:600 50px Inter\">Look Up – <span style=\"font-weight:400\">Plant</span></div><div style=\"position:absolute;right:58px;top:50%;margin-top:-18px;height:36px\"><svg width=\"22\" height=\"36\" viewBox=\"0 0 11 18\"><path d=\"M2 2l7 7-7 7\" stroke=\"#5B5B5F\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div><div style=\"height:2px;background:#38383A;margin:24px 0\"></div><div style=\"font:600 44px Inter\">Yesterday · 4:12 PM</div><div style=\"font:400 40px Inter;color:#98989F;margin-top:12px;line-height:1.4\">iPhone 17 · Main Camera — 26 mm ƒ1.6<br>24 MP · 4284 × 5712 · 3.1 MB</div></div><div style=\"position:absolute;left:60px;right:60px;top:2290px;height:150px;border-radius:75px;background:rgba(58,58,62,.85);display:flex;justify-content:space-around;align-items:center\"><div  style=\"width:130px;height:130px;border-radius:65px;display:flex;align-items:center;justify-content:center\"><svg width=\"56\" height=\"66\" viewBox=\"0 0 20 24\" style=\"\"><path d=\"M10 15V2M5 6l5-5 5 5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M6 9H3v13h14V9h-3\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\"/></svg></div><div  style=\"width:130px;height:130px;border-radius:65px;display:flex;align-items:center;justify-content:center\"><svg width=\"60\" height=\"56\" viewBox=\"0 0 24 22\" style=\"\"><path d=\"M12 21S2 14.5 2 7.5A5 5 0 0 1 12 5a5 5 0 0 1 10 2.5C22 14.5 12 21 12 21z\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg></div><div data-l=\"Info\" style=\"width:130px;height:130px;border-radius:65px;display:flex;align-items:center;justify-content:center\"><div style=\"position:relative;width:70px;height:70px;border-radius:35px;background:#fff;color:#000;font:700 46px Georgia,serif;font-style:italic;display:flex;align-items:center;justify-content:center\">i<span style=\"position:absolute;right:-6px;top:-10px;font:700 34px Inter;font-style:normal;color:#fff\">✦</span></div></div><div  style=\"width:130px;height:130px;border-radius:65px;display:flex;align-items:center;justify-content:center\"><svg width=\"54\" height=\"62\" viewBox=\"0 0 20 24\" style=\"\"><path d=\"M2 5h16M7 5V2h6v3M4 5l1 17h10l1-17\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\"/></svg></div></div>"
+  },
+  "chatundone": {
+   "app": "Messages",
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "html": "<div style=\"position:absolute;top:150px;left:0;right:0;text-align:center\"><div style=\"width:130px;height:130px;border-radius:65px;background:#8E8E93;margin:0 auto;display:flex;align-items:center;justify-content:center;font:600 54px Inter\">FA</div><div style=\"font:500 40px Inter;margin-top:12px\">Family (11) ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Today 9:40 AM</div><div class=\"bub in\">Who's bringing the rolls Sunday?</div><div class=\"when\">You unsent a message</div></div><div style=\"position:absolute;left:30px;right:30px;bottom:120px;display:flex;align-items:center;gap:24px\"><div data-l=\"+\" style=\"width:110px;height:110px;border-radius:55px;background:#2c2c2e;display:flex;align-items:center;justify-content:center;font:300 80px Inter;color:#d1d1d6\">+</div><div style=\"flex:1;height:110px;border-radius:55px;border:3px solid #3a3a3c;padding:0 40px;display:flex;align-items:center;font:400 48px Inter;color:#8E8E93\">iMessage</div></div>"
+  },
+  "wifi": {
+   "title": "Wi-Fi",
+   "de": [
+    "settings",
+    "Wi-Fi"
+   ],
+   "navR": "Edit",
+   "hero": {
+    "ic": "wifi",
+    "t": "Wi-Fi",
+    "d": "Connect to Wi-Fi, view available networks, and manage settings for joining networks and nearby hotspots. <a>Learn more…</a>"
+   },
+   "html": "<div class=\"grp\"><div class=\"row noic\"><div class=\"l\">Wi-Fi</div><div style=\"position:absolute;right:41px;top:50%;width:186px;height:84px;margin-top:-42px;border-radius:42px;background:#34C759\"><i style=\"position:absolute;top:4px;left:68px;width:114px;height:76px;border-radius:38px;background:#fff;box-shadow:0 3px 8px rgba(0,0,0,.25)\"></i></div></div><div class=\"row noic\" data-l=\"Harper Home\"><span style=\"position:absolute;left:44px;top:50%;margin-top:-22px;height:44px\"><svg width=\"44\" height=\"44\" viewBox=\"0 0 20 20\"><path d=\"M3 10.5l4.5 4.5L17 4.5\" stroke=\"#0A84FF\" stroke-width=\"2.8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><div class=\"l\" style=\"left:130px;right:300px\">Harper Home</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"30\" height=\"40\" viewBox=\"0 0 15 20\"><rect x=\"1\" y=\"8.5\" width=\"13\" height=\"10.5\" rx=\"2.4\" fill=\"#fff\"/><path d=\"M4 8.5V6a3.5 3.5 0 0 1 7 0v2.5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div></div><div class=\"gap\"></div><div class=\"hd\">Other Networks</div><div class=\"grp\"><div class=\"row noic\" data-l=\"Free Airport WiFi\"><div class=\"l\" style=\"left:51px;right:300px\">Free Airport WiFi</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Airport Guest\"><div class=\"l\" style=\"left:51px;right:300px\">Airport Guest</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Airport Free Internet\"><div class=\"l\" style=\"left:51px;right:300px\">Airport Free Internet</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Grand Plaza Guest\"><div class=\"l\" style=\"left:51px;right:300px\">Grand Plaza Guest</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"GrandPlaza-Free\"><div class=\"l\" style=\"left:51px;right:300px\">GrandPlaza-Free</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Plaza Staff\"><div class=\"l\" style=\"left:51px;right:300px\">Plaza Staff</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"30\" height=\"40\" viewBox=\"0 0 15 20\"><rect x=\"1\" y=\"8.5\" width=\"13\" height=\"10.5\" rx=\"2.4\" fill=\"#fff\"/><path d=\"M4 8.5V6a3.5 3.5 0 0 1 7 0v2.5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\" data-l=\"Neighbor 5G\"><div class=\"l\" style=\"left:51px;right:300px\">Neighbor 5G</div><div style=\"position:absolute;right:40px;top:0;bottom:0;display:flex;align-items:center;gap:26px\"><svg width=\"30\" height=\"40\" viewBox=\"0 0 15 20\"><rect x=\"1\" y=\"8.5\" width=\"13\" height=\"10.5\" rx=\"2.4\" fill=\"#fff\"/><path d=\"M4 8.5V6a3.5 3.5 0 0 1 7 0v2.5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></svg><svg width=\"52\" height=\"38\" viewBox=\"0 0 34 24\"><path fill=\"#fff\" d=\"M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10.5\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\"/><circle cx=\"12\" cy=\"7.2\" r=\"1.35\" fill=\"#0A84FF\"/><path d=\"M12 10.4v6.8\" stroke=\"#0A84FF\" stroke-width=\"2.1\" stroke-linecap=\"round\"/></svg></div></div><div class=\"row noic\"><div class=\"l\">Other…</div></div></div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Ask to Join Networks",
+       "v": "Notify",
+       "go": "askjoin"
+      }
+     ],
+     "f": "Known networks will be joined automatically. If no known networks are available, you will be notified of available networks."
+    },
+    {
+     "rows": [
+      {
+       "l": "Auto-Join Hotspot",
+       "v": "Ask to Join"
+      }
+     ],
+     "f": "Allow this device to automatically discover nearby personal hotspots when no Wi-Fi network is available."
+    }
+   ]
+  },
+  "subs": {
+   "title": "Subscriptions",
+   "de": [
+    "appleacct",
+    "Subscriptions"
+   ],
+   "groups": [
+    {
+     "h": "Active",
+     "l": "Active",
+     "rows": [
+      {
+       "l": "Daily Crosswords",
+       "ic": "L:DC:#0EA5E9",
+       "sub": "$7.99/month · Renews Jan 3",
+       "go": "subdetail"
+      },
+      {
+       "l": "iCloud+",
+       "ic": "icloud",
+       "sub": "$0.99/month · Renews Dec 22"
+      }
+     ]
+    },
+    {
+     "h": "Inactive",
+     "rows": [
+      {
+       "l": "Recipe Box",
+       "ic": "L:RB:#65A30D",
+       "sub": "Expired March 2"
+      }
+     ]
+    }
+   ]
+  },
+  "subdetail": {
+   "title": "Edit Subscription",
+   "de": [
+    "subs",
+    "Daily Crosswords"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Expires",
+       "lh": "Daily Crosswords",
+       "ic": "L:DC:#0EA5E8",
+       "sub": "$7.99/month",
+       "v": "Renews Jan 3",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Cancel Subscription",
+       "red": 1
+      }
+     ],
+     "f": "If you cancel now, you can still use your subscription until the date it renews."
+    }
+   ]
+  },
+  "textsize": {
+   "title": "Text Size",
+   "de": [
+    "display",
+    "Text Size"
+   ],
+   "html": "<style>#s-textsize .ckhid{display:none}#s-textsize .am{margin:20px 90px 60px;font:400 54px/1.35 Inter;color:#fff;text-align:center;min-height:520px}#s-textsize .slc{margin:0 48px;background:#1C1C1E;border-radius:63px;padding:60px 90px 70px}#s-textsize .aa{display:flex;justify-content:space-between;align-items:flex-end;font:500 44px Inter;color:#fff;margin:0 -30px}#s-textsize .aa b{font:500 84px Inter;padding:0 20px}#s-textsize .trk{position:relative;height:84px;margin-top:30px}#s-textsize .bg{position:absolute;left:0;right:0;top:38px;height:8px;border-radius:4px;background:#48484A}#s-textsize .th{position:absolute;top:0;width:84px;height:84px;margin-left:-42px;border-radius:42px;background:#fff;left:50%}#s-textsize:has([data-c=\"textsize|Largest\"][style*=\"visible\"]) .th{left:100%}#s-textsize:has([data-c=\"textsize|Largest\"][style*=\"visible\"]) .am{font-size:84px}</style><div class=\"am\">Apps that support Dynamic Type will adjust to your preferred reading size below.</div><div class=\"slc\"><div class=\"aa\"><span>A</span><b data-l=\"Largest\">A</b></div><div class=\"trk\"><div class=\"bg\"></div><div class=\"th\"></div></div></div>",
+   "groups": [
+    {
+     "cls": "ckhid",
+     "rows": [
+      {
+       "l": "Default",
+       "ck": 1
+      },
+      {
+       "l": "Largest",
+       "ck": 0
+      }
+     ]
+    }
+   ]
   }
  },
  "cartoes": {
