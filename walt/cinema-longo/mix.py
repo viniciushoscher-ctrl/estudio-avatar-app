@@ -76,12 +76,13 @@ for i, c in enumerate(C):
     if tp == "numero":
         if t < 60: riser(t - .1, 2.1, -18); corta.append((t - .1, t + 1.0))
         grave(t + .04, -10 if t < 60 else -15, 58, 1.5)
-    if tp in ("placar", "lista", "mapa"):
+    if tp in ("placar", "duelo", "lista", "mapa"):
         for x in c["letras"]:
             if x.get("seco") or tp == "mapa": toque(t + max(0, x["at"]), -22, "marca")
     if prim and "Take a picture" in l: poe(F("398412"), c["fim"] - .5, -21, "obturador")
     if tp == "pausa": sobe.append((c["fim"] - 3.2, c["fim"]))
     if tp == "qr": poe(F("398412") * .0 + F("398412"), t + 1.3, -26, "qr")
+    if tp == "sub": poe(ler(D / f"ins/{c['arg'][0]}-clique.wav"), t, -12, "clique inscrição")
     if tp == "carimbo": poe(rev(filt(F("332668"), 60, 3500), .1), t + .12, -15, "carimbo")
 # músicas em sequência, com passagem de 4 s
 mus = np.zeros((N, 2), np.float32); p, k, M = 0, 0, [x.split() for x in bloco("musicas")]

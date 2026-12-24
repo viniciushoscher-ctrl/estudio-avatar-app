@@ -1,7 +1,7 @@
 """Voz do vídeo longo no padrão cinema: python som.py NN pasta
 Pega a narração já tratada (tom e ritmo) de /home/user/montNN/voz, encurta silêncios, encaixa os clipes do Walt e grava
 pasta/voz.wav, pasta/tempos.json (hora de cada palavra de cada fala), pasta/cenas.json (cenas com início e fim) e a legenda."""
-import sys, json, re, subprocess, difflib, os
+import sys, json, re, subprocess, difflib, os, textwrap
 from pathlib import Path
 import numpy as np, soundfile as sf
 from plano import roteiro, limpa, tags, cenas, indice, norm
@@ -77,17 +77,26 @@ pedacos, CEN, LEG, INI, t = [], [], [], {}, 0.0
 def poe(k, i, j, maxs, folga):
     global t
     t += folga; y, w, src = trecho(k, i, j, maxs); pedacos.append((t, y)); ini = t; t += len(y) / SR
-    LEG.append((ini, t, " ".join(p for p, _ in w))); return ini, [(p, round(ini + q, 3)) for p, q in w], src
+    w = [(p, round(ini + q, 3)) for p, q in w]; LEG.append((t, w)); return ini, w, src
 def clipe(c, folga):
     k = c["arg"][0]; P = PAL[k]["txt"].split(); i, j = 0, len(P)
     if len(c["arg"]) > 1:
         alvo = [norm(z) for z in c["arg"][1:]]; i = next(q for q in range(len(P)) if [norm(z) for z in P[q:q + len(alvo)]] == alvo); j = i + len(alvo)
     ini, w, src = poe(k, i, j, 9, folga); CEN.append(dict(c, ini=ini, src=src)); return ini
+def inscricao(c):
+    """pedido de inscrição pronto (pasta/ins/NOME.mp4, NOME.srt, NOME-voz.wav, NOME-clique.wav): entra inteiro, num quadro exato"""
+    global t
+    k = D / "ins" / c["arg"][0]; x, _ = sf.read(f"{k}-voz.wav", dtype="float32"); x = x * (.08 / np.sqrt(np.mean(x[np.abs(x) > .01] ** 2)))
+    t = np.ceil((t + .35) * 25) / 25; pedacos.append((t, x)); CEN.append(dict(c, ini=t + .02, src=0))
+    s = lambda h: sum(float(a) * b for a, b in zip(h.replace(",", ".").split(":"), (3600, 60, 1))); w = []
+    for b in Path(f"{k}.srt").read_text().strip().split("\n\n"):
+        _, h, *tx = b.splitlines(); a, z = map(s, h.split(" --> ")); p = " ".join(tx).split(); w += [(q, round(t + a + (z - a) * i / len(p), 3)) for i, q in enumerate(p)]
+    t += len(x) / SR; LEG.append((t, w))
 for n, l in enumerate(L, 1):
     cs = [c for c in C if c["linha"] == n and not c["mais"]]; P = limpa(l).split(); k = f"{n:03d}"
     pt = tags(l, "p"); cab = bool(pt) and "  " in pt[0]
     folga = 0 if n == 1 else .62 if cab else .3
-    if "[pausa" in l and cs[0]["tipo"] != "pausa": folga = max(folga, .75 if float(tags(l, "pausa")[0]) < 1 else 1.3)
+    if "[pausa" in l and cs[0]["tipo"] != "pausa": pz = float(tags(l, "pausa")[0]); folga = max(folga, .75 if pz < 1 else pz if pz < 4 else 1.3)
     pos = [indice(P, c["gat"]) for c in cs] + [len(P)]; q = 0
     while q < len(cs):
         if cs[q]["tipo"] == "walt": INI.setdefault(n, clipe(cs[q], folga)); q += 1; folga = .22; continue
@@ -98,6 +107,7 @@ for n, l in enumerate(L, 1):
         if cs[z - 1]["tipo"] == "pausa": t += 3.2
         q = z; folga = .22
     for c in [c for c in C if c["linha"] == n and c["mais"]]:
+        if c["tipo"] == "sub": inscricao(c); continue
         clipe(c, .35)
         if c["tipo"] == "qr": t += 2.6
 fim = t + 1.6; v = np.zeros(int(fim * SR) + SR, np.float32)
@@ -108,9 +118,22 @@ FPS = 25
 for i, c in enumerate(CEN):   # a cena entra um pouco antes da palavra; quadros exatos
     ant = .12 if i and c["linha"] != CEN[i - 1]["linha"] and c["tipo"] not in ("walt", "qr") else .02 if i else 0
     c["id"] = i; c["ini"] = round((c["ini"] - ant) * FPS) / FPS
+HORA = {}
+for c in CEN: HORA.setdefault(c["linha"], []).extend(c.get("pal", []))
+for c in CEN:   # letreiro preso a uma palavra ("@:palavra#k") vira atraso em segundos
+    c["txt"] = [list(x) for x in c["txt"]]
+    for x in c["txt"]:
+        if isinstance(x[1], str): w = HORA[c["linha"]]; x[1] = round(max(.05, w[indice([p for p, _ in w], x[1])][1] - .06 - c["ini"]), 2)
 for i, c in enumerate(CEN): c["fim"] = CEN[i + 1]["ini"] if i + 1 < len(CEN) else round(fim * FPS) / FPS
 json.dump(CEN, open(D / "cenas.json", "w"), ensure_ascii=False, indent=0); json.dump(INI, open(D / "tempos.json", "w"))
 def ts(x): return f"{int(x // 3600):02d}:{int(x % 3600 // 60):02d}:{int(x % 60):02d},{int(x * 1000 % 1000):03d}"
-(D / f"v{nn}.srt").write_text("\n".join(f"{i}\n{ts(a)} --> {ts(b)}\n{x}\n" for i, (a, b, x) in enumerate(LEG, 1)), encoding="utf-8")
+BL = []       # legenda: blocos de até 2 linhas de 42 letras, cortados na pontuação, com o tempo de cada palavra
+for f, w in LEG:
+    at = []
+    for i, (p, q) in enumerate(w):
+        at.append((p, q)); x = " ".join(z for z, _ in at); prox = w[i + 1][0] if i + 1 < len(w) else None
+        if prox is None or (p[-1] in ".?!" and len(x) > 12) or (p[-1] in ",:" and len(x) > 45) or len(textwrap.wrap(x + " " + prox, 42)) > 2:
+            BL.append([at[0][1], w[i + 1][1] if prox else f, x]); at = []
+(D / f"v{nn}.srt").write_text("\n".join(f"{i}\n{ts(a)} --> {ts(max(b - .04, a + .3))}\n" + "\n".join(textwrap.wrap(x, 42)) + "\n" for i, (a, b, x) in enumerate(BL, 1)), encoding="utf-8")
 curtas = [(c["linha"], round(c["fim"] - c["ini"], 2)) for c in CEN if c["fim"] - c["ini"] < .9]; longas = [(c["linha"], c["tipo"], round(c["fim"] - c["ini"], 1)) for c in CEN if c["fim"] - c["ini"] > (9 if c["tipo"] != "fone" else 14)]
 print(f"{fim / 60:.2f} min, {len(CEN)} cenas; curtas {curtas}; longas {longas}")
