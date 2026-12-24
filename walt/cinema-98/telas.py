@@ -14,11 +14,12 @@ def show(t,s): poe(t-.02,'hl',l=None);poe(t,'show',s=s,top=1)
 def hl(t,l): poe(t,'hl',l=l)
 def tap(t,l): poe(t,'tap',l=l,d=.6)
 c=json.loads(json.dumps(T['contact98']));c.pop('de',None);c['groups'][0]['rows'][0]['v']='MY BANK';T['contacta']=c
+T['contact98']['groups']=[{'h':'Name','rows':[{'l':'MY BANK, I CALL THEM'}]},{'h':'Phone','rows':[{'l':'(555) 010-0142'}],'f':'Copy the number from the back of your own card.'}]
 for g in T['phone98']['groups']:
     for r in g['rows']:
         if 'ck' in r: r['ck']=int(r['l']=='Never')
 show(0,'contacta');show(w(20,None,-2),'contacta');hl(w(20,'and you saved',.5),'Name')
-show(w(21,None,-2.2),'contact98');hl(w(21,None,.5),'Name')
+show(w(21,None,-2.2),'contact98');hl(w(21,None,.5),'MY BANK, I CALL THEM')
 show(w(54,None,-2.5),'settings');poe(w(54,'scroll down'),'scroll',l='Apps',d=1.5)
 hl(w(54,'and tap Apps',.15),'Apps');tap(w(54,'and tap Apps',.75),'Apps');poe(w(54,'and tap Apps',1.0),'hl',l=None);poe(w(54,'and tap Apps',1.05),'push',s='apps',d=.4)
 t=w(54,'Then find');poe(t,'scroll',l='Phone',d=.8);hl(t+.45,'Phone');tap(t+1.0,'Phone');poe(t+1.25,'hl',l=None);poe(t+1.3,'push',s='phone98',d=.4)
