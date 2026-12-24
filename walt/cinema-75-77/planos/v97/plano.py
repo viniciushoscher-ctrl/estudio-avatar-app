@@ -1,7 +1,7 @@
 import sys,json,re;sys.path.insert(0,'/home/user/cine')
 import audio2;from lib import *
 LN=[l for l in open('/home/user/prod/walt/video97/roteiro.txt',encoding='utf-8').read().splitlines() if l.strip()]
-ANTES={4:['v07/fala-081'],5:['v04/fala-005'],44:['v06/fala-059'],55:['v07/fala-070'],59:['v07/fala-069'],61:['v07/fala-080'],69:['v07/fala-088'],81:['v05/fala-043'],92:['v05/fala-033'],95:['v04/fala-012'],102:['v07/fala-085'],125:['v05/fala-045'],128:['v08/fala-111']}
+ANTES={4:['v07/fala-081'],5:['v04/fala-005'],44:['v06/fala-059'],55:['v07/fala-070'],59:['v07/fala-069'],61:['v07/fala-080'],69:['v07/fala-088'],81:['v05/fala-043'],92:['v05/fala-033'],95:['v04/fala-012'],102:['v07/fala-085'],128:['v08/fala-111']}
 LUGAR={10:['v07/fala-082','v07/fala-075'],26:['sub/3']}
 DEPOIS={24:'x01',42:'x02',68:'x03',84:'x04',122:'x05'}     # falas a mais (falas-extras.txt)
 VOTO=(17,28,36,45,53,63,71,78,87)
@@ -207,7 +207,6 @@ A('x05',I('loteria_maquina','dir'),('or your son',I('lojista','in')),('Tape a sh
 A(123,I('recibo','lento',tx('Keep <b>the receipt</b>','receipt')),('Call the company',lst('recibo','Already happened? <b>Be fast</b>',['Call the company on the receipt','Call the police',['Tell the FBI','ic3.gov']],[0,'call the police','and tell the'],170)),('Fast is',I('dot_telefona','dir')),('And please',I('filha_abraco','lento')),("You weren't",I('w_calma','in',tx('You <b>weren’t stupid</b>',.05))),('You were frightened',I('dot_assustada','dir')))
 SM=[['1&ensp;Parking meter','','<b style="color:#ff5a4d">✗</b>'],['2&ensp;Restaurant menu','','<b style="color:#6fe39a">✓</b>'],['3&ensp;Surprise package','','<b style="color:#ff5a4d">✗</b>'],['4&ensp;Your own TV','','<b style="color:#6fe39a">✓</b>'],['5&ensp;Traffic ticket','','<b style="color:#ff5a4d">✗</b>'],['6&ensp;Email','','<b style="color:#ff5a4d">✗</b>'],['7&ensp;On your phone','','<b style="color:#6fe39a">✓</b>'],['8&ensp;Power company','','<b style="color:#ff5a4d">✗</b>'],['9&ensp;Friend’s photo','','<b style="color:#ff5a4d">✗</b>'],['10&ensp;The machine','','<b style="color:#ff5a4d">✗</b>']]
 A(124,G('envelope_lapis',(0,dict(k='lista',tit='The whole <b>game</b>',itens=SM,n=10,h=-1,col=2,tam=120)),("And you'll",dict(k='lista',tit='Who put it there? <b>Who started it?</b>',itens=SM,n=10,h=-1,col=2,tam=120)),som='toques',fixo=1),('You can forget',gt('envelope_lapis','Who <b>put it</b> there?<br>Who <b>started</b> it?',380)))
-A('v05/fala-045',WL(1.08))
 A(125,env('Your <b>score</b>?','xvxvxxvxxx'),('Put it in',I('dot_ri','in',tx('Tell me <b>which one got you</b>','which'))),("I'd bet",I('pacote_porta','in')))
 A(126,I('familia_carro','in'),('at the drugstore',I('farmacia','in')),('waiting for',I('sala_espera','in')),('Somebody points',I('neta_aponta','in',tx('“Scan it, or <b>skip it</b>?”','scan'))),('The grandchildren',I('netos_mesa','in')),("They won't",I('dot_orgulho','in',tx('Not <b>anymore</b>','Not'))))
 A(127,I('golpista_terno','in'),("He doesn't only",I('maquina','dir')),("He's got",I('golpista_terno','lento',z0=1.2)),('and your real',I('banco_rua','in')),('I wrote',I('w_caderno','lento')),("That's the next",gt('banco_rua','Next: what your bank<br>will <b>never say</b>',320)),('If you hear',I('dot_desliga','dir',tx('<b>Hang up</b>','hang'))))
@@ -217,6 +216,8 @@ ALIAS=dict(estadio='cinema_ticket',telhado='casa_simples',igreja='grupo_igreja',
 for c in P.P:
     for k in('src','bg'):
         if c.get(k) in ALIAS: c[k]=ALIAS[c[k]]
+for a,b in zip(P.P,P.P[1:]):                  # a mesma foto duas vezes seguidas: a segunda entra mais perto
+    if a['tipo']==b['tipo']=='img' and a['src']==b['src'] and not a.get('z0') and not b.get('z0'): b['z0']=1.22
 L=P.lista()
 F0=[]
 for n in range(1,len(LN)+1):

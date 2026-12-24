@@ -8,7 +8,7 @@ if(fs.existsSync(WD+'cor.txt')){const c=fs.readFileSync(WD+'cor.txt','utf8').tri
 
 for(const s of L){if(so&&!so.includes(s.id))continue;if(s.id%pt!==pa)continue;
  for(let i=0;i<(s.txt||[]).length;i++){await g.evaluate(o=>G(o),{k:'t',...s.txt[i]});await g.screenshot({path:`${D}t${s.id}_${i}.png`,omitBackground:true})}
- if(s.tipo==='graf')for(let n=0;n<s.est.length;n++){await g.evaluate(o=>G(o),s.est[n][1]);await g.screenshot({path:`${D}g${s.id}_${n}.png`,omitBackground:true})}
+ if(s.tipo==='graf')for(let n=0;n<s.est.length;n++){await g.evaluate(o=>G(o),s.est[n][1]);await g.evaluate(()=>Promise.all([...document.images].map(i=>i.decode().catch(()=>0))));await g.screenshot({path:`${D}g${s.id}_${n}.png`,omitBackground:true})}
  if(s.tipo==='fone'){const N=Math.round((s.fim-s.ini)*25);let h0='',m=[],ys=[],k=-1;for(let i=0;i<N;i++){let h,y=null;
   if(s.palco){[h,y]=await q.evaluate(t=>{window.render(t);const e=document.querySelector('#hl'),a=document.querySelector('#tap');let y=null;for(const x of [e,a])if(y===null&&x.style.display!=='none'){const r=x.getBoundingClientRect();y=r.top+r.height/2}const o=e.style.opacity;if(o)e.style.opacity=1;return [document.querySelector('#phone').innerHTML,y]},s.ini+i/25)}
   else h=await p.evaluate(([o,t])=>{R(o,t);return document.body.innerHTML},[s.tela,i/25+(s.toff||0)]);
