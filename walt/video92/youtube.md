@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo azul-claro de céu; à esquerda, iPhone com a Central de Controle aberta e um único botão redondo circulado em vermelho com seta (o ícone de orelha do controle Hearing); Walt à direita, sorrindo, com o dedo puxando do canto da tela para baixo. Texto vermelho: "SWIPE HERE". O botão circulado só é explicado no último capítulo.
 
-**Duração estimada:** 30:11 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 30:49
 
 ## Descrição
 
@@ -21,13 +21,15 @@ Menus shown are for iOS 27. On an older iPhone some names or buttons may be diff
 ## Chapters
 
 0:00 The cockpit in the corner of your phone
-0:54 Boarding: How to open it, and how to get out
-2:33 Takeoff: The round switches
-5:59 Cruising: Press, and hold
-12:12 Turbulence: When something’s wrong
-18:04 The empty seats: Buttons you add yourself
-26:37 Landing: The button in the picture
-29:10 Recap: Six lines for the fridge
+0:50 Boarding: How to open it, and how to get out
+2:46 Takeoff: The round switches
+6:10 Cruising: Press, and hold
+12:34 Turbulence: When something’s wrong
+18:39 The empty seats: Buttons you add yourself
+27:34 Landing: The button in the picture
+29:57 Recap: Six lines for the fridge
+
+🎵 Music: "Airport Lounge", "Bossa Antigua", "Carefree", "Life of Riley", "Local Forecast - Elevator" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
 
 ## 📚 Sources
 
@@ -45,7 +47,6 @@ Menus shown are for iOS 27. On an older iPhone some names or buttons may be diff
 • Apple, Camera controls on a FaceTime call: https://support.apple.com/guide/iphone/camera-controls-a-facetime-call-iphone-iphfb3d2a12b/ios
 • Apple, Force restart iPhone: https://support.apple.com/guide/iphone/force-restart-iphone-iph8903c3ee6/ios
 • Apple, Save battery life with Power Modes: https://support.apple.com/guide/iphone/save-battery-life-with-power-modes-on-iphone-iphcab9aecd1/ios
-• Apple, Understand iPhone battery usage and health: https://support.apple.com/guide/iphone/understand-iphone-battery-usage-health-iphd453d043a/ios
 • Apple, Magnifier: https://support.apple.com/guide/iphone/magnify-information-iphe867dc99c/ios
 • Apple, Scan a QR code: https://support.apple.com/guide/iphone/scan-a-qr-code-iphe8bda8762/ios
 • Apple, Identify what song is playing: https://support.apple.com/en-us/118570
