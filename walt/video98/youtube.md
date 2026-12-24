@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, iPhone grande com chamada recebida "MY BANK" e o nome circulado em vermelho com seta; Walt à direita, telefone afastado da orelha, espantado. Texto vermelho gigante: "HANG UP!". Sem nome nem logotipo de banco de verdade.
 
-**Duração estimada:** 30:03 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 30:10 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
