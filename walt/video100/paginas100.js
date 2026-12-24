@@ -17,7 +17,8 @@ const tempo = (l, ls) => perfil(l, `<div style="display:flex;flex-direction:colu
 const com = (n, q, t) => `<div style="display:flex;gap:24px;align-items:center;margin-top:18px">${im(n, 110, 110, 'center 20%/210%', 'border-radius:50%')}<div style="background:#ECEEF0;border-radius:40px;padding:14px 34px;font:400 52px/1.2 Inter"><b>${q}</b> ${t}</div></div>`;
 const rosa = (l, d, cs) => perfil(l, `<div style="font:500 56px Inter;color:#666;margin-bottom:16px">${d}</div>${im('b_jardim', 1140, 330)}<div data-c="coment" style="min-height:400px;padding:10px 0">${cs}</div>`, { topo: 210 });
 const casa = (ed) => `<div class="perf" style="padding:40px;width:1300px;height:1180px;box-sizing:border-box"><div data-c="cena" style="position:relative;width:1220px;height:1100px;overflow:hidden">${im('passatempo', 1220, 1100, 'var(--pp)')}${ed}</div></div>`;
-const PASS = process.env.PASSA || '';   // remendo da figura (html), acertado depois de ver a imagem
+// apaga o botão de baixo do casaco copiando o tecido 46 px acima (a figura entra 1925 px de largura, cortada 352 px à esquerda)
+const PASS = `<div data-c="botao" style="position:absolute;left:894px;top:782px;width:76px;height:76px"><div style="position:absolute;left:24px;top:24px;width:27px;height:28px;border-radius:9px;overflow:hidden"><div style="position:absolute;left:-918px;top:-760px;width:1220px;height:1100px">${im('passatempo', 1220, 1100, 'var(--pp)')}</div></div></div>`;
 const PAS = '<svg style="position:absolute;left:560px;top:90px" width="190" height="130" viewBox="0 0 190 130" data-c="passaro"><path d="M20 70Q60 20 95 66Q130 20 172 62Q128 54 98 98Q62 54 20 70Z" fill="#39434d"/></svg>';
 const P = {
   p_duas: [pag('Spot the Difference', base('A') + base('B'), 'Which one is Betty?'), []],
@@ -41,7 +42,7 @@ const CSS = `*{box-sizing:content-box;margin:0}body{color:#1b1b1b}.grao{position
 .dois{position:absolute;left:330px;right:330px;top:452px;display:flex;justify-content:space-between}.dois:before{content:'';position:absolute;left:50%;top:0;bottom:0;border-left:4px solid #1b1b1b33}
 .perf{position:relative;width:1260px;height:1300px;background:#fff;border-radius:26px;box-shadow:0 14px 46px rgba(60,45,10,.28);overflow:visible}.let{position:absolute;right:30px;top:30px;width:130px;height:130px;border-radius:50%;background:#1b1b1b;color:#fff;font:700 88px/130px 'Liberation Serif';text-align:center;z-index:3}
 .btn{display:inline-block;background:#2FA597;color:#fff;font:700 74px Inter;border-radius:26px;padding:34px 90px}.im{background-repeat:no-repeat}.pol{background:#fff;padding:30px 30px 60px;box-shadow:0 12px 36px rgba(60,45,10,.3)}
-:root{--pp:center/cover;--corte:50% 62%/150%}svg.tr{position:absolute;left:0;top:0;z-index:9}`;
+:root{--pp:center/cover;--corte:50% 92%/205%}svg.tr{position:absolute;left:0;top:0;z-index:9}`;
 (async () => {
   const b = await chromium.launch(), pg = await b.newPage({ viewport: { width: 3360, height: 1920 } });
 

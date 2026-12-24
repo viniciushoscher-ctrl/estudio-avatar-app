@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, iPhone grande com duas páginas de perfil iguais lado a lado (mesma senhora, mesma foto) e a linha "Friends" circulada em vermelho com seta; Walt à direita, olhando de uma para a outra, espantado. Texto vermelho gigante: "WHICH ONE?". Sem logotipo do Facebook.
 
-**Duração estimada:** 30:11 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 30:03 (medida na montagem; capítulos com o tempo real)
 
 ## Descrição
 
@@ -21,25 +21,26 @@ Betty is made up. Facebook moves its menus around, so look for the words if they
 ## Chapters
 
 0:00 Two pages, one Betty
-1:56 Copied, not hacked: Know which one you've got
-2:41 Difference 1: You're already friends
-4:15 Difference 2: How many friends
-5:22 Difference 3: How far back it goes
-7:10 Difference 4: Nobody answers her
-8:36 Difference 5: How she talks
-10:19 Difference 6: What she wants
-12:11 Difference 7: The code
-14:08 Difference 8: She can't come to the phone
-15:37 Difference 9: Let's talk someplace else
-16:57 Nine circles: Two is enough
+2:01 Copied, not hacked: Know which one you've got
+2:42 Difference 1: You're already friends
+4:09 Difference 2: How many friends
+5:12 Difference 3: How far back it goes
+7:00 Difference 4: Nobody answers her
+8:30 Difference 5: How she talks
+10:15 Difference 6: What she wants
+12:08 Difference 7: The code
+14:00 Difference 8: She can't come to the phone
+15:33 Difference 9: Let's talk someplace else
+16:58 Nine circles: Two is enough
 17:11 Quick practice: Yes, no, or call?
-18:20 Is there a second you?: Go and look
-20:10 If there's a second you: What to do
-22:38 What else is on the porch: Birthdays and quizzes
-23:43 Back to Betty: Who told her
-24:18 The famous warning: Please don't forward it
-25:33 Circle 10: The one that matches
-29:00 Recap: One page
+18:21 Is there a second you?: Go and look
+20:01 If there's a second you: What to do
+22:35 What else is on the porch: Birthdays and quizzes
+23:37 Back to Betty: Who told her
+24:09 The famous warning: Please don't forward it
+25:27 Circle 10: The one that matches
+26:47 Hide your friends list: Less than a minute
+29:01 Recap: One page
 
 ## 📚 Sources
 
@@ -48,9 +49,15 @@ Betty is made up. Facebook moves its menus around, so look for the words if they
 • McAfee, Beware cloned Facebook profiles: https://www.mcafee.com/blogs/consumer/family-safety/beware-cloned-facebook-profiles
 • Facebook Help Center, Report a profile or Page pretending to be you or someone else: https://www.facebook.com/help/174210519303259
 • Facebook Help Center, Adjust who can see your Friends section: https://www.facebook.com/help/115450405225661
+• Facebook Help Center, Limit who can see your past posts: https://www.facebook.com/help/236898969688346
+• Facebook Help Center, Two-factor authentication: https://www.facebook.com/help/148233965247823
+• Federal Trade Commission, report a scam: https://reportfraud.ftc.gov
 • iGeeksBlog, How to hide your Facebook friends list on iPhone: https://www.igeeksblog.com/how-to-hide-facebook-friends-list-on-iphone-ipad-android-computer/
 • HotHardware, FTC figures on social media scams in 2025: https://hothardware.com/news/ftc-issues-social-media-scam-warning-as-losses-climb
 • AJC, Facebook users warning others about cloned profiles: https://www.ajc.com/news/national/facebook-users-warning-others-about-cloned-profiles/jdCYr3WkldxZACW5If6V0L/
 • Bitdefender, accounts hijacked through Messenger prize chats: https://www.bitdefender.com/blog/hotforsecurity/beware-facebook-accounts-being-hijacked-via-messenger-prize-phishing-chats/
 
+🎵 Music: "Sneaky Snitch", "Backbay Lounge", "Crinoline Dreams", "Daily Beetle", "Easy Lemon", "Somewhere Sunny (ver 2)", "Marty Gots a Plan", "Porch Swing Days - slower" and "Wholesome" by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
