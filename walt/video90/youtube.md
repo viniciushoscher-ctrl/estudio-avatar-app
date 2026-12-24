@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, iPhone grande com a tela Privacy & Security > Tracking e a chave verde "Allow Apps to Request to Track" circulada em vermelho com seta; Walt à direita, espantado, com a mão atrás da orelha. Texto vermelho gigante: "TURN OFF!". O detalhe circulado só é explicado no último capítulo.
 
-**Duração estimada:** 30:13 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 30:45
 
 ## Descrição
 
@@ -22,12 +22,14 @@ Menus shown are for iOS 27. On an older iPhone some names or features may be dif
 
 0:00 Yes, your iPhone can hear you
 1:01 Yard 1: The ears that never sleep
-7:22 Yard 2: The ears you wake by accident
-13:04 Yard 3: The ears that keep a recording
-17:35 Yard 4: The ears you let in
-22:35 The big question: So how did the ad know?
-26:40 The last one: The switch with no microphone
-28:33 Recap: One page to keep
+7:43 Yard 2: The ears you wake by accident
+13:21 Yard 3: The ears that keep a recording
+17:53 Yard 4: The ears you let in
+23:18 The big question: So how did the ad know?
+27:28 The last one: The switch with no microphone
+29:17 Recap: One page to keep
+
+🎵 Music: "Investigations", "Daily Beetle", "Laid Back Guitars", "Inspired", "Dreamlike" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
 
 ## 📚 Sources
 
