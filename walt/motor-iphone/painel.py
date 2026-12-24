@@ -88,6 +88,14 @@ class Linha:
                     if "ck" in r: self.ck[key] = r["ck"]; self.grupo.setdefault(f"{k}#{gi}", []).append(key)
         self.pilha, self.scr, self.card, self.scroll = [], None, None, {}
 
+    palavras = {}
+    def quando(self, n, palavra):
+        """Instante em que a palavra é dita na fala n (None se não achar)."""
+        limpa = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
+        for w, a, _ in (self.palavras.get(f"{n:03d}") or {}).get("p", []):
+            if limpa(w) == limpa(palavra): return self.F[n][0] + a
+        self.aviso(n, f"palavra '@{palavra}' não encontrada na fala"); return None
+
     def ev(self, t, op, **k): self.EV.append(dict(t=round(t, 3), op=op, **k))
     def aviso(self, n, msg): self.avisos.append(f"linha {n}: {msg}")
     def row(self, scr, l):
@@ -160,12 +168,12 @@ class Linha:
         k = self.key(scr, l)
         if k not in self.on: self.aviso(n, f"'{l}' em '{scr}' não tem interruptor (tog)"); return
         if self.on[k] == v: self.aviso(n, f"'{l}' já está {'ligado' if v else 'desligado'}")
-        self.ev(t0, "scroll", l=l, d=1.0); self.ev(t0 + 0.4, "hl", l=l); self.ev(t0 + 0.6, "focus", l=l, d=0.8)
-        self.ev(t0 + 1.6, "tap", l=l, tg=1, d=0.6); self.ev(t0 + 1.75, "tog", k=k, v=v, d=0.45); self.on[k] = v
+        self.ev(t0, "scroll", l=l, d=0.8); self.ev(t0 + 0.3, "hl", l=l); self.ev(t0 + 0.4, "focus", l=l, d=0.7)
+        self.ev(t0 + 1.1, "tap", l=l, tg=1, d=0.6); self.ev(t0 + 1.25, "tog", k=k, v=v, d=0.45); self.on[k] = v
         r = self.row(scr, l) or {}
         for j, outro in enumerate(r.get("junto", [])):     # interruptores que mudam junto (ex.: Share With App Developers)
             k2 = self.key(scr, outro); self.ev(t0 + 2.3 + 0.2 * j, "tog", k=k2, v=v, d=0.45); self.on[k2] = v
-        for vk, val in (r.get("vk_on" if v else "vk_off") or {}).items(): self.ev(t0 + 1.8, "vk", k=vk, v=val)
+        for vk, val in (r.get("vk_on" if v else "vk_off") or {}).items(): self.ev(t0 + 1.3, "vk", k=vk, v=val)
         fim = max(t0 + 3.4, min(t1 - 0.6, t0 + 4.2))
         self.ev(fim, "focus", l=None, d=0.8); self.ev(max(t1, fim + 0.8), "hl", l=None)
     def a_check(self, n, l, t0, t1):
@@ -174,11 +182,11 @@ class Linha:
         k = self.key(scr, l)
         grp = next((ks for g, ks in self.grupo.items() if k in ks), None)
         if grp is None: self.aviso(n, f"'{l}' em '{scr}' não tem marca (ck)"); return
-        self.rola(t0, l, 0.8); self.ev(t0 + 0.6, "hl", l=l); self.ev(t0 + 0.9, "focus", l=l, d=0.7)
-        self.ev(t0 + 1.7, "tap", l=l, d=0.6); self.ev(t0 + 1.85, "ck", k=k, off=[x for x in grp if x != k])
+        self.rola(t0, l, 0.8); self.ev(t0 + 0.3, "hl", l=l); self.ev(t0 + 0.4, "focus", l=l, d=0.7)
+        self.ev(t0 + 1.1, "tap", l=l, d=0.6); self.ev(t0 + 1.25, "ck", k=k, off=[x for x in grp if x != k])
         for x in grp: self.ck[x] = 1 if x == k else 0
         r = self.row(scr, l) or {}
-        for vk, val in (r.get("vk_on") or {}).items(): self.ev(t0 + 1.9, "vk", k=vk, v=val)
+        for vk, val in (r.get("vk_on") or {}).items(): self.ev(t0 + 1.3, "vk", k=vk, v=val)
         if r.get("go"): self.push(t0 + 2.3, r["go"])
         fim = max(t0 + 3.2, min(t1 - 0.6, t0 + 4.0)); self.ev(fim, "focus", l=None, d=0.8); self.ev(max(t1, fim + 0.8), "hl", l=None)
     def a_tap(self, n, l, t0, t1):
@@ -240,7 +248,16 @@ class Linha:
                 self.mostra(ini - 0.4, "settings")
             if n > com_a[-1]: continue
             t = a0
+            # "verbo alvo @palavra": o toque cai junto com a palavra
+            presas = []
             for k, v in acoes:
+                m = re.match(r"(.*\S)\s+@(\S+)$", v); q = self.quando(n, m.group(2)) if m else None
+                verbo = v.split(" ")[0]
+                presas.append((m.group(1) if m else v, None if q is None else q - ({"on": 1.0, "off": 1.0, "check": 1.0, "tap": 1.0}.get(verbo, 0.3))))
+            for i, (v, preso) in enumerate(presas):
+                if preso is not None: t = max(t, preso)
+                prox = next((x for _, x in presas[i + 1:] if x is not None), None)
+                fim = min(F[n][1], prox) if prox is not None else F[n][1]
                 verbo, _, arg = v.partition(" "); arg = arg.strip()
                 if verbo == "hl" and self.card and not self.acha(arg):
                     continue                             # destaque de algo do cartão aberto: o cartão fica
@@ -300,8 +317,10 @@ def main():
             if c.exists(): pecas = str(c); break
     linhas = [l for l in (W / f"video{v}" / "roteiro.txt").read_text(encoding="utf-8").splitlines() if l.strip()]
     F, dur = tempos(v, linhas, pecas)
+    arq_pal = Path(pecas).with_name("palavras.json") if pecas else None      # [a: tap X @palavra]: tempo de cada palavra da fala
+    palavras = json.loads(arq_pal.read_text(encoding="utf-8")) if arq_pal and arq_pal.exists() else {}
     telas, extra = carregar_telas(v)
-    G = Linha(v, linhas, F, telas, extra); ev = G.gerar()
+    G = Linha(v, linhas, F, telas, extra); G.palavras = palavras; ev = G.gerar()
     resumo_arq = W / f"video{v}" / "resumo.json"
     resumo = json.loads(resumo_arq.read_text(encoding="utf-8")) if resumo_arq.exists() else []
     cartoes = dict(extra.get("cartoes", {}))

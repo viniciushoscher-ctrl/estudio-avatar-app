@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo branco; à esquerda, iPhone com o menu de compartilhar local (Share for One Hour, Share Until End of Day, Share Indefinitely) e a palavra "Indefinitely" circulada em vermelho com seta; Walt à direita, de boné, segurando um talão de multas amarelo e apontando a caneta. Texto vermelho: "ILLEGAL!". A palavra circulada só é explicada na multa número um.
 
-**Duração estimada:** 30:16 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 30:52
 
 ## Descrição
 
@@ -21,12 +21,12 @@ Menus shown are for iOS 27. On an older iPhone some names or features may be dif
 ## Chapters
 
 0:00 Twenty-five tickets for one phone
-0:56 Tickets 25 to 20: The warnings
-5:45 Tickets 19 to 13: The ones that cost you
-13:08 Tickets 12 to 7: The tattletales
-20:11 Tickets 6 to 2: The open doors
-26:40 Ticket 1: The one that loses its license
-29:17 Recap: If you only do six
+0:53 Tickets 25 to 20: The warnings
+5:33 Tickets 19 to 13: The ones that cost you
+13:59 Tickets 12 to 7: The tattletales
+21:08 Tickets 6 to 2: The open doors
+27:36 Ticket 1: The one that loses its license
+30:04 Recap: If you only do six
 
 ## 📚 Sources
 
@@ -60,3 +60,6 @@ Menus shown are for iOS 27. On an older iPhone some names or features may be dif
 • Apple, Set up your Medical ID: https://support.apple.com/en-us/105072
 
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+
+Music: "Faster Does It", "Americana", "Hidden Agenda", "Folk Round", "Comfortable Mystery 4", "Long Note Two" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+Sound effects: FSD50K (CC0).

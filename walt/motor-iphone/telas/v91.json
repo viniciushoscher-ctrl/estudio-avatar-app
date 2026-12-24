@@ -53,7 +53,10 @@
       },
       {
        "l": "Off",
-       "ck": 0
+       "ck": 0,
+       "vk_on": {
+        "astore|Video Autoplay": "Off"
+       }
       }
      ]
     }
@@ -229,7 +232,10 @@
      "rows": [
       {
        "l": "Data Roaming",
-       "tog": 1
+       "tog": 1,
+       "vk_off": {
+        "cell91|Cellular Data Options": "Roaming Off"
+       }
       },
       {
        "l": "Voice & Data",
@@ -330,7 +336,7 @@
       },
       {
        "l": "iTunes & App Store",
-       "tog": 0
+       "tog": 1
       },
       {
        "l": "Password AutoFill",
@@ -433,7 +439,10 @@
      "rows": [
       {
        "l": "Share Focus Status",
-       "tog": 1
+       "tog": 1,
+       "vk_off": {
+        "focus|Focus Status": "Off"
+       }
       }
      ]
     },
