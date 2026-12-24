@@ -23,6 +23,20 @@ a=w(41,'Settings Camera');tira(a-.2,w(41,"That's ear"));poe(a-.1,'hl',l=None)
 T['camset']={'title':'Camera','groups':[{'rows':[row('Record Video','4K at 30 fps'),row('Record Sound','Stereo'),row('Preserve Settings')]},{'rows':[row('Grid',tog=1),row('Level',tog=0)]}]}
 T['camkeep']={'title':'Preserve Settings','groups':[{'rows':[row('Camera Mode',tog=0),row('Creative Controls',tog=0),row('Live Photo',tog=0)]}]}
 show(a,'camset');b=w(41,'Preserve');toca(b+.5,'Preserve Settings');poe(b+.85,'hl',l=None);poe(b+.9,'push',s='camkeep',d=.4);liga(w(41,'Live Photo')+.3,'camkeep','Live Photo',1)
+# 40: Live > Off na hora da fala
+E=[e for e in E if not(w(40)<=e['t']<w(42) and (e.get('l')=='Off' or str(e.get('k','')).startswith('camlive')))]
+b=w(40,'choose Off',.35);poe(b-.6,'hl',l='Off');poe(b,'tap',l='Off',d=.6);poe(b+.12,'ck',k='camlive|Off',off=['camlive|Auto','camlive|On'])
+# 42: editar a foto que já existe
+ICV='<circle cx=12 cy=12 r=3.2 /><circle cx=12 cy=12 r=6.6 /><circle cx=12 cy=12 r=10.2 stroke-dasharray=".6 2.07"/>'
+def bt(l,x,y,ic,cor='#fff',nome=None):
+    return f'<div data-l="{l}" style="position:absolute;left:{x}px;top:{y}px;width:230px;text-align:center;color:{cor}"><div style="width:140px;height:140px;border-radius:50%;background:rgba(120,120,128,.32);margin:0 auto 16px;display:flex;align-items:center;justify-content:center"><svg width=80 height=80 viewBox="0 0 24 24" fill=none stroke="{cor}" stroke-width=1.8 stroke-linecap=round>{ic}</svg></div><div style="font:600 42px Inter">{nome or l}</div></div>'
+def foto(topo,baixo): return {'nonav':True,'abre':'show','cstyle':'padding:0;height:2532px;position:relative;background:#000','html':topo+'<img src="file:///home/user/c90/img/casal_foto.png" style="position:absolute;left:0;top:430px;width:100%;height:1430px;object-fit:cover">'+baixo}
+SLI='<path d="M3 7h10M19 7h2M3 17h2M11 17h10"/><circle cx=16 cy=7 r=2.6 /><circle cx=8 cy=17 r=2.6 />'
+FAL='<path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z" fill="currentColor"/>'
+T['fotover']=foto('<div style="position:absolute;left:0;right:0;top:215px;text-align:center;font:600 52px Inter;color:#fff">Sunday<div style="font:500 40px Inter;opacity:.7;margin-top:8px">1:12 PM</div></div>',bt('Share',90,2010,'<path d="M12 15V3M8 6.500L12 3l4 3.500M6 11H5v10h14V11h-1"/>')+bt('Edit',470,2010,SLI)+bt('Delete',850,2010,'<path d="M4 6h16M9 6V4h6v2M6 6l1 15h10l1-15"/>'))
+def edi(mudo,am): return foto('<div style="position:absolute;left:70px;top:235px;font:500 54px Inter;color:#fff">Cancel</div><div style="position:absolute;right:70px;top:235px;font:700 54px Inter;color:#ffd60a">Done</div>',bt('Adjust',90,2010,SLI)+bt('Live',470,2010,ICV,'#ffd60a' if am else '#fff')+(bt('Sound',850,2010,FAL+('<path d="M16 9.500l5 5M21 9.500l-5 5"/>' if mudo else '<path d="M15.500 9.500a4 4 0 0 1 0 5M18 7a8 8 0 0 1 0 10"/>'),'#fff' if mudo else '#ffd60a',nome='Muted' if mudo else 'Sound') if am else bt('Crop',850,2010,'<path d="M7 2v15h15M2 7h15v15"/>')))
+T['fotoed'],T['fotolive'],T['fotomudo']=edi(0,0),edi(0,1),edi(1,1)
+a=w(42,'Open the picture');tira(a-.3,w(43));show(a-.2,'fotover');b=w(42,'Edit');toca(b+.3,'Edit');poe(b+.6,'hl',l=None);show(b+.65,'fotoed');b=w(42,'Live');toca(b+.3,'Live');show(b+.6,'fotolive');b=w(42,'mute');poe(b-.5,'hl',l='Sound');poe(b+.2,'tap',l='Sound',d=.6);poe(b+.45,'hl',l=None);show(b+.5,'fotomudo')
 # 47-48: gravação de tela, com o microfone
 def rec(on):
     c='#ff3b30' if on else 'rgba(120,120,128,.5)'
@@ -68,7 +82,7 @@ import sys;sys.path.insert(0,'/home/user/cine');import cc
 T['cc']=cc.pagina(topo='Camera · Phone, recently')
 for g in T['settings']['groups']:    # iOS 27: Appearance fica logo acima de Camera
     r=[x.get('l') for x in g['rows']]
-    if 'Camera' in r and 'Appearance' not in r: g['rows'].insert(r.index('Camera'),{'l':'Appearance','ic':'fonts'})
+    if 'Camera' in r and 'Appearance' not in r: g['rows'].insert(r.index('Camera'),{'l':'Appearance','ic':'aparencia'})
 # toda chave muda enquanto a tela está sendo vista: se cair fora da cena, puxa para dentro dela
 L=[s for s in json.load(open('shots.json')) if s.get('palco')]
 for e in E:
