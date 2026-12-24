@@ -6,7 +6,7 @@
 
 **Thumb:** pronta em producao/video94/thumb-v94.jpg: fundo azul claro, iPhone com o Gmail (Smart features desligada, Other products LIGADA e circulada em vermelho), Walt com a carta da Ruth rasgada e o carimbo PRIVATE. Texto: "still ON!".
 
-**Duração:** 30:22
+**Duração:** 30:34
 
 ## Descrição
 
@@ -22,13 +22,13 @@ Steps are for the Gmail app on iPhone. Google moves its menus now and then, and 
 
 0:00 One letter, and everywhere it goes
 0:49 Stop 1: The gate
-6:31 Stop 2: The porch
-8:31 Stop 3: The kitchen table
-12:00 Stop 4: The helper
-17:05 Stop 5: The answer
-19:55 Stop 6: The carbon copies
-26:21 Stop 7: The second door
-29:29 Recap: One letter, seven stops
+6:43 Stop 2: The porch
+8:43 Stop 3: The kitchen table
+12:12 Stop 4: The helper
+17:18 Stop 5: The answer
+20:07 Stop 6: The carbon copies
+26:33 Stop 7: The second door
+29:41 Recap: One letter, seven stops
 
 ## 📚 Sources
 
