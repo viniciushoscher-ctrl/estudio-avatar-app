@@ -38,3 +38,7 @@ O celular fica na última tela aberta. Toda fala com `fone` precisa abrir a sua:
 ## Trecho de correção curto (sem refazer o vídeo)
 Exemplo pronto: `walt/video63b` (duas falas e telas próprias em `telas/v63b.json`). Rode som, telas, grafs e cinema.py só nessas cenas; o encaixe entra no começo de uma cena do plano original (`ini`). Se esse ponto não for quadro-chave, refaça com cinema.py as cenas vizinhas até os quadros-chave.
 iOS 27: Text Size, Bold Text, Display Zoom e Liquid Glass ficam em Settings > Appearance. Telas `settings27`, `appearance27` e `liquidglass27`; `[a: arrasta Barra @palavra]` desliza a barra.
+
+## Fotos de verdade nas telas e pedido de inscrição no lugar da fala (vídeo 95)
+- Tela com miniaturas do álbum: no html da tela, `background:url(FOTOS/nome.png)`; o telas.py troca FOTOS/ pela pasta de imagens do vídeo. Exemplo que gera 50 telas do app Fotos, busca, lixeira e Mensagens: `walt/video95/telas95.py` (rodar de novo depois de mudar).
+- `24 . sub sub-6`: quando o roteiro já traz o texto do clipe, o clipe entra no lugar da fala (com `24+` ele entra depois dela).
