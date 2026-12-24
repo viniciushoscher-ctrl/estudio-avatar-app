@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro de sala; à esquerda, iPhone grande com a tela My Ad Center e a chave "Personalized ads: On" circulada em vermelho com seta; Walt à direita, de controle remoto numa mão, apontando com a outra para o iPhone. Texto vermelho: "NOT ON THE TV!". Sem televisão na thumb (regra: só iPhone). A chave só é explicada no último capítulo.
 
-**Duração estimada:** 30:12 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 30:17
 
 ## Descrição
 
@@ -21,15 +21,15 @@ Names and places can change from one TV brand to another, and YouTube moves its 
 ## Chapters
 
 0:00 Seven o'clock, and the TV knows you
-0:52 7:00: Whose TV is it?
-5:30 7:30: Make it stop
-8:28 8:00: Hear every word
-11:40 8:30: Put the remote down
-16:52 9:00: Clean up the list
-19:56 9:30: What the TV set writes down
-22:57 10:00: Falling asleep
-25:27 10:30: The switch that isn’t on the TV
-29:16 Recap: One evening, six lines
+0:48 7:00: Whose TV is it?
+5:25 7:30: Make it stop
+8:29 8:00: Hear every word
+11:19 8:30: Put the remote down
+17:17 9:00: Clean up the list
+20:14 9:30: What the TV set writes down
+23:24 10:00: Falling asleep
+26:04 10:30: The switch that isn’t on the TV
+29:29 Recap: One evening, six lines
 
 ## 📚 Sources
 
@@ -45,9 +45,18 @@ Names and places can change from one TV brand to another, and YouTube moves its 
 • YouTube Help, Manage your recommendations: https://support.google.com/youtube/answer/6342839
 • YouTube Help, Sleep timer: https://support.google.com/youtube/answer/15397997
 • YouTube Help, Bedtime reminder: https://support.google.com/youtube/answer/9884905
+• YouTube Help, Playback speed: https://support.google.com/youtube/answer/7509567
+• YouTube Help, Video quality: https://support.google.com/youtube/answer/91449
+• YouTube Help, Report a video: https://support.google.com/youtube/answer/2802027
+• YouTube Help, Notifications: https://support.google.com/youtube/answer/3382248
+• Federal Trade Commission, Did a celebrity really endorse that? Maybe not: https://consumer.ftc.gov/consumer-alerts/2024/04/did-celebrity-really-endorse-maybe-not
 • Google, Personalized ads and My Ad Center: https://support.google.com/My-Ad-Center-Help/answer/12155656
 • Google, Sensitive ad topics: https://support.google.com/My-Ad-Center-Help/answer/12155764
 • Google, Activity used to personalize ads: https://support.google.com/My-Ad-Center-Help/answer/12156161
 • Federal Trade Commission, VIZIO to pay $2.2 million over TV viewing data: https://www.ftc.gov/news-events/news/press-releases/2017/02/vizio-pay-22-million-ftc-state-new-jersey-settle-charges-it-collected-viewing-histories-11-million
+
+Music: "I Can Feel it Coming" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
 
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
