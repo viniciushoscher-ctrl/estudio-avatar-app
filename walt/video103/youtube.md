@@ -29,14 +29,14 @@ Menus shown are for iOS 27.
 8:23 Postcard three: The charge
 10:05 Postcard four: The nice stranger
 12:45 Postcard five: The phone call
-14:12 Postcard six: The threat
-16:14 Postcard seven: The real one
-17:29 What they all want: Three things
+14:13 Postcard six: The threat
+16:15 Postcard seven: The real one
+17:30 What they all want: Three things
 18:38 The first hour: What to really do
 23:17 Set it up tonight: Ten minutes
 26:20 How he got the number: Earl's mistake
-28:29 If you already answered: It depends what you gave
-29:02 One page: Take a picture
+28:30 If you already answered: It depends what you gave
+29:03 One page: Take a picture
 
 ## 📚 Sources
 
