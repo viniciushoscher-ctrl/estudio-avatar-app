@@ -147,6 +147,9 @@ def telas(v, linhas, proprias):
     return out
 
 def fecha(v):
+    global RITMO, FIXO, GAP
+    # do 95 em diante, ritmo medido nos vídeos prontos 90, 91 e 94 (motor novo): 0,316 s por palavra, já com as pausas
+    RITMO, FIXO, GAP = (0.316, 0, 0) if int(v) >= 95 else (0.31, 1.64, 0.45)
     av, H, D, S, cards, prop, linhas = [], {}, [], [], {}, {}, []
     for x in (AQUI / f"fonte/v{v}.txt").read_text(encoding="utf-8").splitlines():
         x = x.strip()
