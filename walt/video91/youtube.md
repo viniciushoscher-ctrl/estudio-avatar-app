@@ -6,7 +6,7 @@
 
 **Thumb:** thumb-v91.jpg (feita): fundo branco; iPhone com o menu Share My Location e "Indefinitely" circulado em vermelho; Walt com o talão de multas amarelo; texto vermelho "illegal!". A palavra circulada só é explicada na multa número um.
 
-**Duração:** 31:05
+**Duração:** 31:07
 
 ## Descrição
 
@@ -22,11 +22,11 @@ Menus shown are for iOS 27. On an older iPhone some names or features may be dif
 
 0:00 Twenty-five tickets for one phone
 0:53 Tickets 25 to 20: The warnings
-5:33 Tickets 19 to 13: The ones that cost you
-13:59 Tickets 12 to 7: The tattletales
-21:08 Tickets 6 to 2: The open doors
-27:36 Ticket 1: The one that loses its license
-30:04 Recap: If you only do six
+5:48 Tickets 19 to 13: The ones that cost you
+14:14 Tickets 12 to 7: The tattletales
+21:23 Tickets 6 to 2: The open doors
+27:51 Ticket 1: The one that loses its license
+30:19 Recap: If you only do six
 
 ## 📚 Sources
 
