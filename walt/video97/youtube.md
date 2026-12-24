@@ -31,7 +31,7 @@ Menus shown are for iOS 27.
 17:18 Square 8: The power company
 19:30 Square 9: A friend's photo
 21:34 Quick round: A pile of squares, no points
-23:13 Already scanned one?: What to do
+23:13 Already scanned one? What to do
 25:38 Square 10: The one that opens nothing
 28:58 Recap: Scan it, or skip it
 
