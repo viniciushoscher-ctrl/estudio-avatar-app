@@ -197,9 +197,10 @@ html,body{width:1920px;height:2160px;overflow:hidden;background:#000}
     <div id="status"><div class="time">9:41</div>
       <svg id="sig" style="left:840px" width="72" height="44" viewBox="0 0 72 44"><rect x="0" y="30" width="12" height="14" rx="3" fill="#fff"/><rect x="20" y="21" width="12" height="23" rx="3" fill="#fff"/><rect x="40" y="11" width="12" height="33" rx="3" fill="#fff"/><rect x="60" y="0" width="12" height="44" rx="3" fill="#fff"/></svg>
       <svg id="plane" style="left:845px;display:none" width="60" height="50" viewBox="0 0 24 20"><path fill="#fff" d="M22 9.2c0-.9-.8-1.4-1.6-1.4h-5.6L9.6 0H7.5l2.6 7.8H5.2L3.3 5.4H1.6L2.8 10 1.6 14.6h1.7l1.9-2.4h4.9L7.5 20h2.1l5.2-7.8h5.6c.8 0 1.6-.5 1.6-1.4z"/></svg>
-      <svg style="left:935px" width="68" height="48" viewBox="0 0 34 24"><path fill="#fff" d="M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z"/></svg>
+      <svg id="wf" style="left:935px" width="68" height="48" viewBox="0 0 34 24"><path fill="#fff" d="M17 22.8l4.2-4.4a6 6 0 0 0-8.4 0zM10.2 15.8a9.6 9.6 0 0 1 13.6 0l2.3-2.4a12.9 12.9 0 0 0-18.2 0zM5.4 11a16.4 16.4 0 0 1 23.2 0l2.3-2.4a19.7 19.7 0 0 0-27.8 0z"/></svg>
       <svg style="left:1020px" width="96" height="46" viewBox="0 0 48 23"><rect x="1.5" y="1.5" width="39" height="20" rx="6" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><rect x="5" y="5" width="28" height="13" rx="3" fill="#fff"/><path d="M44 8v7c1.6-.5 2.6-1.9 2.6-3.5S45.6 8.5 44 8z" fill="rgba(255,255,255,.5)"/></svg>
     </div>
+    <div id="barra" style="position:absolute;top:50px;right:245px;height:60px;display:none;align-items:center;gap:0;font:700 50px/60px Inter;letter-spacing:.5px;color:#fff;z-index:59;pointer-events:none"></div>
     <div id="views"></div>
     <div class="pass" id="pass"><div class="cancel">Cancel</div><div class="p" id="pprompt">Enter Passcode</div><div class="dots" id="pdots"></div>
       <div class="kp"><div>1<small>&nbsp;</small></div><div>2<small>ABC</small></div><div>3<small>DEF</small></div><div>4<small>GHI</small></div><div>5<small>JKL</small></div><div>6<small>MNO</small></div><div>7<small>PQRS</small></div><div>8<small>TUV</small></div><div>9<small>WXYZ</small></div><div class="e"></div><div>0</div><div class="e"></div></div></div>
@@ -330,6 +331,8 @@ function build(name,s){
       (s.idx?`<div class="idx">${'ABCDEFGHIJKLMNOPQRSTUVWXYZ#'.split('').map(x=>`<span>${x}</span>`).join('')}</div>`:'')+(s.over||'');
     if(s.bg) el.style.background=s.bg;
   }
+  // "barra" na tela: texto no lugar das barrinhas ("SOS", "No Service"), "aviao", "sinal", ou "auto:<k do interruptor>" (avião quando ligado); rótulo "barra" para o hl
+  if(s.barra) el.insertAdjacentHTML('beforeend','<div data-l="barra" style="position:absolute;left:790px;top:36px;width:345px;height:92px;z-index:58"></div>');
   el.style.display='none'; document.getElementById('views').appendChild(el); return el;
 }
 function buildCards(){
@@ -408,7 +411,10 @@ window.render=function(t){
   if(st.pass){ document.getElementById('pprompt').textContent=st.pass.prompt||'Enter Passcode'; document.getElementById('pdots').innerHTML=Array.from({length:st.pass.n||6},(_,i)=>`<i class="${i<(st.pass.f||0)?'f':''}"></i>`).join(''); }
   const cc=document.getElementById('cc'); cc.style.display=st.cc>0?'block':'none'; cc.style.opacity=st.cc; cc.style.transform=`translateY(${-(1-st.cc)*400}px)`;
   document.getElementById('ccplane').className=st.ccPlane?'on':'';
-  document.getElementById('plane').style.display=st.ccPlane?'block':'none'; document.getElementById('sig').style.display=st.ccPlane?'none':'block';
+  let ba=(T[st.scr]||{}).barra||'sinal', wf=!(T[st.scr]||{}).semwifi; if(ba.startsWith('auto:')) ba=st.on[ba.slice(5)]?'aviao':((T[st.scr].barra2)||'sinal'); if(st.ccPlane) ba='aviao';
+  const txt=!['sinal','aviao'].includes(ba), be=document.getElementById('barra'); document.getElementById('plane').style.display=ba==='aviao'?'block':'none'; document.getElementById('sig').style.display=ba==='sinal'?'block':'none';
+  document.getElementById('wf').style.display=wf?'block':'none'; be.style.display=txt?'flex':'none'; be.style.right=wf?'245px':'165px'; be.style.fontSize=ba.length>4?'39px':'50px'; if(txt) be.textContent=ba;
+  const tl=T[st.scr]||{}; document.querySelector('#status .time').textContent=tl.horab!=null?tl.horab:'9:41';   // "horab": relógio pequeno do alto ("" some)
   const mn=document.getElementById('menu'), mb=document.getElementById('menubg');
   mn.style.display=mb.style.display=st.menu?'block':'none';
   if(st.menu){ mn.innerHTML=st.menu.items.map(i=>`<div class="${i.startsWith('!')?'red':''}" data-l="${esc(i.replace('!',''))}">${i.replace('!','')}</div>`).join(''); mn.style.left=st.menu.x+'px'; mn.style.top=st.menu.y+'px'; }
