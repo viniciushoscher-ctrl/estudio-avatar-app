@@ -1,6 +1,6 @@
 """python grafs.py NN pasta: completa as cenas (letreiros, passos do caminho, listas, lado e câmera do celular).
 Grava pasta/plano.json (para cinema.py) e pasta/grafs.json (para grafs.js). Rodar depois do telas.js."""
-import sys, os, json, re, math, cv2
+import sys, json, re, math, cv2
 from pathlib import Path
 from plano import roteiro, tags, norm
 nn, D = sys.argv[1], Path(sys.argv[2]); W = Path(__file__).resolve().parent.parent
@@ -36,9 +36,9 @@ for i, c in enumerate(C):
     if prim and cab: lado = "esq" if lado == "dir" else "dir"
     if prim:
         for v in tags(L[n - 1], "a"):
-            if v.startswith("card "): lst = v[5:].strip(); feito = 0
+            if v.startswith("card ") and v[5:].strip() != lst: lst = v[5:].strip(); feito = 0   # mesma lista de volta: continua do item em que parou
     if c["tipo"] == "img": fundo = c["arg"][0]; c["mov"] = c["arg"][1]; c["z0"] = float(c["arg"][2][1:]) if len(c["arg"]) > 2 else 1.0
-    c["bg"] = c["arg"][0] if c["tipo"] in ("img", "pausa") else fundo or os.environ.get("FUNDO") or next(z["arg"][0] for z in C if z["tipo"] == "img")
+    c["bg"] = c["arg"][0] if c["tipo"] in ("img", "pausa") else fundo or next(z["arg"][0] for z in C if z["tipo"] == "img")
     if c["tipo"] in ("img", "walt", "pausa"):
         for k, (h, at) in enumerate(c["txt"]): T.append(dict(png=graf(f"t{c['id']}_{k}", k="t", html=h, pos="be"), at=at, pos="be"))
     if c["tipo"] == "fone":
@@ -102,6 +102,7 @@ for i, c in enumerate(C):
         if c["arg"]: alvo_n = int(c["arg"][1])
         elif n in LI: c["custom"] = 1; alvo_n = 4
         else: alvo_n = next((int(re.match(r"\d+", v[7:]).group()) for v in tags(L[n - 1], "a") if v.startswith("reveal ")), feito)
+        if alvo_n < feito: feito = 0
         it = [[esc(z[0]), esc(z[1])] for z in K["itens"]]; de = feito
         base = dict(k="lista", itens=it, tit=esc(K["titulo"]) if "<b>" not in K["titulo"] else K["titulo"], num=K.get("num", True))
         T.append(dict(png=graf(f"t{c['id']}_0", n=de, **base), at=0 if de == 0 else -1, pos="p")); q = alvo_n - de
