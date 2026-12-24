@@ -4,9 +4,9 @@
 
 **Título B (teste):** 10 Words a Thief Types Into Your iPhone Photos (Over 65)
 
-**Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, iPhone grande com o app Photos aberto em Utilities e a linha "Identity Documents" circulada em vermelho com seta; Walt à direita, espantado, apontando para a tela. Texto vermelho gigante: "DELETE THESE!". A foto do documento na tela é inventada e borrada, sem nome nem número.
+**Thumb:** (padrão thumbs-walt-22-12) fundo azul claro; à esquerda, iPhone grande com o app Photos em Utilities e a linha "Identity Documents" circulada em vermelho; Walt à direita, espantado, apontando para a tela. Texto vermelho grande: "delete these!". Nenhum documento aparece na tela.
 
-**Duração estimada:** 30:16 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 30:11 (medida no vídeo pronto; QR em 2:15, pedido de inscrição em 5:12)
 
 ## Descrição
 
@@ -21,21 +21,21 @@ Menus shown are for iOS 27. On an older iPhone the Identity Documents collection
 ## Chapters
 
 0:00 The folder you didn't make
-2:45 Word 1: License
-4:34 Word 2: Social
-6:25 Word 3: Medicare
-7:53 Word 4: Password
-9:39 Word 5: Deposit
-11:20 The other thief: He never touches the phone
-13:58 Word 6: Visa
-15:18 Word 7: Boarding pass
-16:23 Word 8: Pharmacy
-18:13 Word 9: The one with no words
-19:42 Clean up: Empty the bin
-21:00 The right place: Four homes for your papers
-23:09 Keep these: Don't throw out the good ones
-25:49 Word 10: The place you didn't look
-29:01 Recap: The ten words
+2:51 Word 1: License
+4:44 Word 2: Social
+6:36 Word 3: Medicare
+7:56 Word 4: Password
+9:45 Word 5: Deposit
+11:21 The other thief: He never touches the phone
+14:06 Word 6: Visa
+15:29 Word 7: Boarding pass
+16:32 Word 8: Pharmacy
+18:19 Word 9: The one with no words
+19:38 Clean up: Empty the bin
+21:05 The right place: Four homes for your papers
+23:14 Keep these: Don't throw out the good ones
+25:46 Word 10: The place you didn't look
+29:00 Recap: The ten words
 
 ## 📚 Sources
 
@@ -59,4 +59,7 @@ Menus shown are for iOS 27. On an older iPhone the Identity Documents collection
 • Regions Bank, what to do with a check after mobile deposit: https://regions.com/help/online-banking-help/mobile-deposit/using-mobile-deposit/what-should-i-do-with-paper-checks-after-mobile-deposit
 • MacRumors, states with a driver's license in Apple Wallet: https://www.macrumors.com/2026/05/01/iphone-drivers-license-future-states-list/
 
+🎵 Music: "George Street Shuffle", "Lobby Time", "Fretless", "Life of Riley", "Dewdrop Fantasy" and "Carefree" by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
