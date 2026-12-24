@@ -74,7 +74,7 @@ F1=pg(foco=1)
 show(w(44),c0,'Focus',.3);show(w(44,'Tap it tap'),c0,'Focus',.05);show(w(44,'and your phone'),F1,'Focus',.05)
 DND=menu('Do Not Disturb',[('For 1 hour',None),('Until this evening',None),('Until I leave this location',None)],'moon')
 show(w(45),DND);hl(w(45,'For One Hour'),'For 1 hour');show(w(45,'Or Until'),DND,'Until I leave this location',.3)
-T['pessoas']={'title':'People','groups':[{'h':'Allow Notifications From','rows':[row('Tom Harper'),row('Linda Harper'),row('Joan (rides)'),row('Add People',blue=1)]},{'h':'Also Allow','rows':[row('Calls From','Favorites'),row('Allow Repeated Calls',tog=1)]}]}
+T['pessoas']={'title':'People','groups':[{'h':'Allow Notifications From','rows':[row('Tom Harper'),row('Linda Harper'),row('Joan (rides)'),row('Add People',blue=1)]},{'h':'Also Allow','rows':[row('Calls From','Favorites'),row('Allow Repeated Calls',tog=0)]}]}
 show(w(46),'pessoas')
 show(w(48),c0,'Music',.3);show(w(48,'pull down'),c0,'Music',.1);show(w(48,'It stops'),pg(toca=0),'Music',.02)
 KS=pg(toca=2);SA=[('iPhone',None),('Kitchen Speaker','vol'),('Living Room TV','tv')]
