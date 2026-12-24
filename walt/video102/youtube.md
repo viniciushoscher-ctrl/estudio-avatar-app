@@ -31,8 +31,8 @@ And at the end, the one plain letter most people throw away, which may be the on
 18:13 The freeze: Free, at all three
 20:32 Stop six: The trip back out
 24:09 The fake one: Texts about your mail
-27:58 If it's already happened: Five things, in order
-28:50 The whole trip on one page: Take a picture
+27:59 If it's already happened: Five things, in order
+28:51 The whole trip on one page: Take a picture
 
 ## 📚 Sources
 
