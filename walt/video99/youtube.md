@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, iPhone grande com a tela Text Message Forwarding e uma linha "Old iPad" com a chave verde circulada em vermelho com seta; Walt à direita, telefone antigo de parede na mão, cobrindo o bocal, desconfiado. Texto vermelho gigante: "WHO'S LISTENING?".
 
-**Duração estimada:** 30:09 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 30:11 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
