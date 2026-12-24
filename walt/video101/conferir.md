@@ -11,3 +11,5 @@ Falta ver num aparelho com iOS 27: tela de contato (Delete Contact, Share Contac
 O roteiro cita o 102 (correspondência) no final e avisa que vem um vídeo sobre o cartão do Medicare (104).
 
 Cuidado nas imagens: sem logotipo de buscador, banco, companhia aérea ou empresa. Números de tela são fictícios (555). Nenhum outro número real pode aparecer.
+
+CLIPE DO WALT PERTO DO FIM (v07/fala-089): usar só o trecho "Tell me below. I read every comment." O começo do clipe pergunta sobre mensagens falsas e não combina com este vídeo.
