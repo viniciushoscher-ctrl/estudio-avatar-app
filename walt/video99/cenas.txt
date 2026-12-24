@@ -90,6 +90,8 @@
 22 :look img tablet_fotos in "Save the<br><b>pictures</b> first"
 22 :I img cachorro99 in "My <b>dog</b>!"
 22 :That img w_sorri_tablet in "Worth the<br><b>whole afternoon</b>"
+22 :charge#1 img reciclagem in "Won’t <b>charge</b>?"
+22 :dead#1 img telefone_velho99 esq z1.1 "Still a name<br><b>on the list</b>"
 23 . sub sub-2
 24 . placar 1/10 "<i>PHONE 2</i>The <b>forwarding</b> switch"
 24 :There's img telefonista dir z1.2 "It sends<br><b>a copy</b>"
@@ -195,6 +197,8 @@
 51 . img celular_virado in "Turn it <b>over</b>"
 51 :It's img telefone_escuro dir z1.2 "Costs<br><b>nothing</b>"
 51 :It's#1 img casal_restaurante in "Good<br><b>manners</b>"
+51 :wife img torta_mesa in "Face down until<br><b>the pie</b>"
+51 :nobody's img celular_virado dir z1.2 "Nothing to<br><b>read</b> here"
 52 . img aparelho_auditivo in "It <b>reads</b><br>them to you?"
 52 :Just img fone_caixa in "In the case…"
 52 :and#1 img carona in "…so the <b>car</b><br>reads it"
@@ -235,6 +239,7 @@
 62 . img pulso_relogio dir z1.2 "Give it a<br><b>passcode</b>"
 62 :It'll img manha_relogio in "Once, <b>in the<br>morning</b>"
 62 :Otherwise, img criado_mudo in "The<br><b>nightstand</b>"
+62 :locker img vestiario in "Like your<br><b>wallet</b>"
 62+ . walt v08/fala-111
 63 . placar 5/10 "Click. <b>Half way</b>"
 63 :If img senhora_surpresa99 in "<b>Which one</b><br>surprised you?"
@@ -275,6 +280,8 @@
 72 :It img tela_espelho dir z1.2 "Only where you’re<br><b>signed in</b>"
 72 :And img postes dir z1.2 "Every sign-in is<br><b>a new wire</b>"
 72 :into img casa_fios in "Into<br><b>your house</b>"
+72 :before img biblioteca dir z1.15 "Will I be here<br><b>tomorrow</b>?"
+72 :answer's img w_mao esq z1.1 "No? <b>Don’t<br>sign in</b>"
 73 . fone "General › AirPlay<br>&amp; Continuity"
 73 :It#1 fone "Which computer.<br><b>When. How long.</b>"
 73 :That's#1 img vizinha_escuta esq z1.1 "Sorry,<br><b>Mrs. Hansen</b>"
@@ -311,6 +318,7 @@
 82 . img nora dir z1.15 "Then<br><b>test it</b>"
 82 :If img polegar_cima in "It can’t?<br><b>Good.</b>"
 82 :If#1 img todos_param dir z1.15 "It <b>can</b>?"
+82 :grandchildren img criancas_cozinha dir z1.15 "After the<br><b>grandchildren</b>"
 83 . placar 7/10 "Click. <b>Three left</b>"
 83 :And img falantes_outros in "Another brand?<br><b>Ask it</b>"
 84 . placar 7/10 "<i>PHONE 8</i>The <b>television</b>"
@@ -357,6 +365,8 @@
 95 :An img ex_namorado in "Her old<br><b>boyfriend</b>"
 95 :Ask img lista_nomes in "Read me<br><b>the names</b>"
 95 :And img risca_nome in "Take him off.<br><b>I’ll wait.</b>"
+95 :write img caderninho in "Write down <b>who</b>,<br>and <b>when</b>"
+95 :Tuesday, img senhora_liga99 esq z1.1 "“<b>Denise</b><br>told me…”"
 96 . numero PIN "On the <b>same call</b>"
 96 :That#1 img homem_golpe in "“I’m <b>him</b>.<br>Move my number.”"
 96 :I#1 img antena99 dir z1.2 "The day it<br>says <b>SOS</b>"
@@ -427,6 +437,9 @@
 113 :Next img painel_pergunta esq z1.1 "Look at<br><b>its list</b>"
 113 :You'll img aluguel_fila in "Three or four<br><b>strangers</b>"
 113 :They img corre_aviao in "Late for<br><b>the plane</b>"
+113 :bring img devolve_carro in "Before the<br><b>suitcase</b>"
+113 :Delete img painel_guarda dir z1.15 "Delete the phone,<br><b>clear the places</b>"
+113 :catch img aluguel dir z1.15 "<b>Now</b> catch<br>your plane"
 114 . img tela_carro_dedo in "In <b>the car</b>,<br>not on the phone"
 114 :On#1 lista desliga 1
 114 :Look lista desliga 2
@@ -441,6 +454,7 @@
 117 . img oficina_carro in "A <b>loaner</b>,<br>too"
 117 :If#1 img painel_guarda esq z1.1 "You left<br><b>something behind</b>"
 117 :Next img radio_carro in "Short trip?<br><b>Just say no</b>"
+117 :daughter img filha_carro in "<b>Hers</b> is<br>in there, too"
 118 . placar 10/10 "Click. <b>Zero.</b>"
 118 :Do img sala_quieta in "Do you<br><b>hear that</b>?"
 118 :You#1 img w_bocal dir z1.15 "Say <b>anything</b><br>you want"
@@ -689,6 +703,13 @@ sala_quieta = A quiet sunny living room with an empty armchair and a black rotar
 irmas = Two older sisters with white hair laugh together on a porch swing.
 segundo_voce = An older woman with white hair looks at her own reflection in a tall mirror, the reflection smiles while she is serious, eerie light.
 picape_estrada = A country road in golden evening light with one blue pickup truck driving away. Nobody in the picture.
+reciclagem = A cardboard box full of old smartphones and tablets with dark screens on a store counter. Nobody in the picture.
+torta_mesa = Two smartphones lying face down next to a plate with a slice of apple pie and two forks on a restaurant table. Nobody in the picture.
+vestiario = A wooden locker room bench with a folded towel, a brown leather wallet and a black square smartwatch, metal lockers behind. Nobody in the picture.
+caderninho = A small spiral notebook with blurred handwriting and a pen next to a cordless telephone on a hallway table. Nobody in the picture.
+devolve_carro = An older man in a straw hat sits in the driver seat of a parked white rental car, airport parking lot, seen from the open door.
+filha_carro = A smiling woman in her forties with sunglasses drives a car, seen from the passenger seat.
+w_thumb = Waist-up studio portrait of the man on a pure white seamless background. He holds the receiver of an old black wall telephone to his ear with one hand and covers its mouthpiece with the other hand, wide suspicious eyes looking at the camera.
 vert_lago = A calm blue mountain lake with a small wooden pier and one red canoe at golden hour, seen from the shore. Nobody in the picture.
 
 [estilo]

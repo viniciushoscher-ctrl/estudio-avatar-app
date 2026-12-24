@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, iPhone grande com a tela Text Message Forwarding e uma linha "Old iPad" com a chave verde circulada em vermelho com seta; Walt à direita, telefone antigo de parede na mão, cobrindo o bocal, desconfiado. Texto vermelho gigante: "WHO'S LISTENING?".
 
-**Duração estimada:** 30:11 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 30:17 (medida na montagem)
 
 ## Descrição
 
@@ -21,20 +21,20 @@ Menus shown are for iOS 27.
 ## Chapters
 
 0:00 Ten phones off the hook
-2:30 Phone 1: The old iPad
-5:20 Phone 2: The forwarding switch
+2:29 Phone 1: The old iPad
+5:27 Phone 2: The forwarding switch
 8:24 Phone 3: The shared account
-11:01 Phone 4: The table
+10:54 Phone 4: The table
 12:30 A myth: The man who reads your phone from far away
 13:47 Phone 5: The watch
 15:18 While we're here: Clean out the drawer
-16:42 Phone 6: The computer that turns into your phone
-18:21 Phone 7: The speaker in the kitchen
-19:50 Phone 8: The television
-21:21 Phone 9: The phone company
-23:32 If you found a stranger: What to do, in order
-25:40 Phone 10: The one outside
-29:01 Recap: Ten phones, one page
+16:45 Phone 6: The computer that turns into your phone
+18:33 Phone 7: The speaker in the kitchen
+20:10 Phone 8: The television
+21:39 Phone 9: The phone company
+23:53 If you found a stranger: What to do, in order
+25:54 Phone 10: The one outside
+29:15 Recap: Ten phones, one page
 
 ## 📚 Sources
 
@@ -44,9 +44,15 @@ Menus shown are for iOS 27.
 • Apple, Delete messages and attachments: https://support.apple.com/guide/iphone/delete-messages-and-attachments-iph2c9c4bfcb/ios
 • Apple, iPhone Mirroring: https://support.apple.com/en-us/120421
 • Apple, Manage information sharing with Safety Check: https://support.apple.com/guide/iphone/manage-information-sharing-with-safety-check-iph42f0b2d53/ios
+• Apple, Use two-factor authentication on iPhone (trusted phone numbers): https://support.apple.com/guide/iphone/use-two-factor-authentication-iphd709a3c46/ios
+• Apple, Change notification settings (Show Previews): https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/ios
+• Apple, Erase iPhone: https://support.apple.com/guide/iphone/erase-iphone-iph7a2a9399b/ios
 • Apple, Connect iPhone to Bluetooth accessories: https://support.apple.com/guide/iphone/connect-bluetooth-accessories-iph3c50f191/ios
 • MacRumors, How to disable Personal Requests on HomePod: https://www.macrumors.com/how-to/disable-personal-requests-homepod
 • FTC, Selling your car? Clear your personal data first: https://consumer.ftc.gov/blog/2018/08/selling-your-car-clear-your-personal-data-first
 • Consumer Reports, How to clear your personal data from a car: https://www.consumerreports.org/electronics/personal-information/how-to-clear-your-personal-data-from-a-car-before-selling-a2082502452/
 
+🎵 Music: "Porch Swing Days - slower", "Backed Vibes Clean", "Sunday Dub", "Wholesome", "Laid Back Guitars", "Bossa Antigua" and "Memory Lane" by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.

@@ -29,6 +29,7 @@ if falta:
         print("texto", k, round(time.time() - t, 1), flush=True)
     torch.save(E, arq); del p; gc.collect()
 p = Flux2KleinPipeline.from_pretrained(M, text_encoder=None, tokenizer=None, torch_dtype=torch.bfloat16)
+for q in p.transformer.parameters(): q.data = q.data.clone(memory_format=torch.contiguous_format)   # tira os pesos do arquivo mapeado (páginas de 4 KB): na RAM, com páginas grandes, cada passo fica mais rápido
 p.vae.to(memory_format=torch.channels_last); _d = p.vae.decode; p.vae.decode = lambda z, *a, **k: _d(z.contiguous(memory_format=torch.channels_last), *a, **k)   # 3x mais rápido
 ref = Image.open(os.environ.get("REF", "/mnt/project-files/canal-walt/walt-avatar/fotos-originais/walt-07.jpg")).convert("RGB")
 w, h = ref.size; ref = ref.resize((int(w * 512 / h) // 16 * 16, 512))
