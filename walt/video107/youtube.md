@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, um papel antigo com a palavra DEED em letras grandes e uma assinatura circulada em vermelho com seta; na frente dele, um iPhone com um aviso inventado "A document was recorded in your name"; à direita, Walt de camisa xadrez com óculos na ponta do nariz, segurando uma caneta. Texto vermelho gigante: "WHO SIGNED?". Sem emblema do FBI.
 
-**Duração estimada:** 30:50 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 30:58
 
 ## Descrição
 
@@ -23,15 +23,15 @@ This is general information, not legal advice. The rules are different in every 
 ## Chapters
 
 0:00 Nine papers, one name
-2:38 Paper one: The deed
-7:16 Paper two: The stamp
-8:31 Paper three: The loan
-10:49 Paper four: The empty lot
-12:58 Paper five: The address card
-16:24 Paper six: The monthly club
-18:01 Paper seven: The forty-year paper
-19:54 Paper eight: The helper's paper
-24:31 Paper nine: The roof
+2:39 Paper one: The deed
+7:11 Paper two: The stamp
+8:21 Paper three: The loan
+10:54 Paper four: The empty lot
+13:08 Paper five: The address card
+16:42 Paper six: The monthly club
+18:11 Paper seven: The forty-year paper
+20:18 Paper eight: The helper's paper
+24:44 Paper nine: The roof
 
 ## 📚 Sources
 
@@ -46,3 +46,6 @@ This is general information, not legal advice. The rules are different in every 
 • FBI Internet Crime Complaint Center: https://www.ic3.gov
 
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+
+Music: "Comfortable Mystery 4", "Porch Swing Days - faster", "Meditation Impromptu 02", "Investigations", "Bittersweet", "Wholesome" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+Sound effects: FSD50K (CC0).
