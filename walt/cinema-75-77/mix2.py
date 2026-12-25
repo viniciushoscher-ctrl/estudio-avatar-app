@@ -74,8 +74,8 @@ for n,l in enumerate(R,1):
     elif s=='ding': sino(t,-22)
     elif s=='whoosh': whoosh(t,-20)
     else: toque(t,-23)
-for k,d in T.items():     # pedido de inscrição: clique do botão aos 11,26 s do clipe
-    if k.startswith('sub/'): poe(ler(f'{SUB}/{k.replace("/","-")}-clique.wav'),d['ini']+11.26,-12,'clique')
+for k,d in T.items():     # pedido de inscrição: o som do clique já vem na hora certa dentro do arquivo do kit
+    if k.startswith('sub/'): poe(ler(f'{SUB}/{k.replace("/","-")}-clique.wav'),d['ini'],-12,'clique')
 ant=-9
 for s in L:
     t=s['ini'];q=s.get('sub',0)
