@@ -150,6 +150,7 @@ def fecha(v):
     global RITMO, FIXO, GAP
     # do 95 em diante, ritmo medido nos vídeos prontos 90, 91 e 94 (motor novo): 0,316 s por palavra, já com as pausas
     RITMO, FIXO, GAP = (0.316, 0, 0) if int(v) >= 95 else (0.31, 1.64, 0.45)
+    if int(v) >= 101: RITMO = 0.295      # medido no 101 (28:13) e no 102 (27:58), 25/12: ~6.200 palavras para 30 min
     av, H, D, S, cards, prop, linhas = [], {}, [], [], {}, {}, []
     for x in (AQUI / f"fonte/v{v}.txt").read_text(encoding="utf-8").splitlines():
         x = x.strip()
