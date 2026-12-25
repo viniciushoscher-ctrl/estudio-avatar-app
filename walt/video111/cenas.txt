@@ -1,0 +1,992 @@
+# formato "a volta no quarteirão": dez paradas com prancheta e pontos; fonte de cenas.txt (rodar gera_cenas.py); linguagem em walt/cinema-longo/plano.py
+1 . walt v06/fala-057 Slow down here with me.
+1 :There's img arbusto_porta in "There’s a <b>bush</b><br>by your front door"
+1 :Or img rua_cerca lento "Or one<br><b>across the street</b>"
+1 :something img brilho_folhas in "You didn’t<br><b>put it there</b>"
+1 :police img policial_cerca dir "The police<br><b>keep finding them</b>"
+1 :people img compras_passa esq "They walked<br><b>right by it</b>"
+2 . img w_dedo in "I’ll tell you<br><b>what it is</b>"
+2 :walk img calcada_dois lento "But first,<br>we <b>walk</b>"
+2 :before img ladrao_calcada dir "He takes<br><b>a look</b> at it"
+2 :gives img casa_frente in "And he gives it<br><b>a score</b>"
+3 . img giz_x in "It isn’t what<br><b>they told you</b>"
+3 :An lista codigo 2
+3 :everybody img vizinhos_calcada dir "Everybody<br><b>ran outside</b>"
+3 :I img w_chinelo in "I had my<br><b>slippers</b> on"
+3 :And#3 img x_azul in "An X,<br><b>in blue</b>"
+3 :I'm img w_vivo in "And I’m<br><b>still here</b>"
+4 . img tinta_agua dir "Chalk, or paint?<br><b>The water company</b>"
+4 :But img papel_macaneta in "But <b>this</b>…"
+4 :Monday img papel_molhado in "Hanging there<br><b>since Monday</b>"
+4 :take img mao_tira_papel in "Take it down<br><b>tonight</b>"
+4 :worth img ladrao_sorri_carro in "It says that<br><b>nobody’s home</b>"
+5 . img dutch_retrato in "Somebody to<br><b>walk with us</b>"
+5 :I'm img dutch_portao dir "I’ll call him<br><b>Dutch</b>"
+5 :He's#2 img dutch_bengala in "Seventy-four,<br>and <b>a bad hip</b>"
+5 :long img janela_velha in "He used to go in<br><b>other people’s windows</b>"
+5 :So img dutch_olha in "He knows what<br><b>they look at</b>"
+6 . img lapis_papel in "Get a <b>pencil</b>"
+6 :ten numero 10 "stops, <b>at your house</b>"
+6 :fine lista pontos 3
+6 :golf img golfe in "Just like <b>golf</b>"
+6+ . walt v04/fala-005
+7 . img w_segredo in "One thing<br><b>to remember</b>"
+7 :Dutch img dutch_rua dir "The good ones don’t<br><b>walk by twice</b>"
+7 :And#1 img w_confuso in "<b>Why not?</b>"
+7 :How img carro_sai in "How do they know<br><b>you’ve gone</b>?"
+7 :And#2 img dutch_encara in "He only<br><b>looked at me</b>"
+7 :get img fim_rua lento "“I’ll <b>show you</b>”"
+8 . walt v07/fala-082
+8+ . qr v07/fala-075
+9 . walt v05/fala-030 Alright, here we go.
+9 :We're img calcada_dois dir z1.14 "<i>STOP ONE</i>The <b>sidewalk</b>"
+9 :look img pes_calcada in "Look <b>down</b>"
+9 :Is img setas_calcada in "An arrow?<br><b>A number?</b>"
+9 :It's carimbo ZERO "I don’t care <b>what it says</b>"
+10 . img inglaterra_rua lento "It came from<br><b>England</b>"
+10 :papers img jornal_senhor in "It was in<br><b>all the papers</b>"
+10 :And#2 img bobby_agacha in "The police<br><b>went and looked</b>"
+10 :that's img operario_marca dir "“That’s most likely<br><b>the water people</b>”"
+10 :They're img operario_marca in z1.36 "Where they’re<br><b>going to dig</b>"
+11 . img w_pensa in "It doesn’t make<br><b>any sense</b>"
+11 :Dutch img dutch_hidrante in "He had to<br><b>sit down</b>"
+11 :why img ladrao_giz in "“Why would I<br><b>write it</b>?”"
+11 :I img caderno_mao in "“I had<br><b>a notebook</b>”"
+11 :I#1 img bolso_casaco in "“In my <b>pocket</b>”"
+12 . img bandeirinhas in "But there <b>is</b><br>a code"
+12 :Red's lista tintas 6
+12 :It's#1 img spray_rua dir "Same colors,<br><b>all over the country</b>"
+13 . img cerca_nova in "Your neighbor’s<br><b>new fence</b>"
+13 :number numero 811 "call <b>before you dig</b>"
+13 :And#2 img ela_fone_sala in "They can tell you<br><b>who asked for it</b>"
+13 :So carimbo ZERO "And <b>a nice phone call</b>"
+14 . img adesivo_caixa in "A sticker on<br><b>your mailbox</b>?"
+14 :Peel img mao_descola in "<b>Peel it off</b>"
+14 :some img menino_adesivo in "Some boy<br><b>did it</b>"
+14 :London img bobby_caderno dir "The London police<br><b>looked at that, too</b>"
+15 . img inglaterra_rua dir z1.14 "One house was robbed<br>with <b>a sticker</b>"
+15 :couldn't img bobby_caderno dir z1.14 "They <b>couldn’t say</b><br>it meant a thing"
+15+ . placar 1/10 "One down, <b>nine to go</b>"
+16 . walt v08/fala-107 Okay. Number two.
+16 :And img macaneta_verde in "<i>STOP TWO</i>The <b>doorknob</b>"
+16 :menu img menu_macaneta in "A menu,<br>for <b>the noodles</b>"
+16 :card img cartao_porta in "A card, from<br>a <b>roof man</b>"
+16 :nothing img tigela_macarrao in "Nothing wrong<br>with <b>noodles</b>"
+16 :But img papel_macaneta dir z1.14 "<b>How long</b> has it<br>been there?"
+17 . img ladrao_passa_casa dir "Monday,<br><b>he sees it</b>"
+17 :Thursday img ladrao_passa_chuva dir "Thursday,<br><b>it’s still there</b>"
+17 :rained img papel_molhado dir z1.14 "And it’s been<br><b>rained on</b>"
+17 :He#2 img ladrao_caderno in "He didn’t have to<br><b>knock</b>"
+17 :A img tigela_macarrao dir z1.14 "The noodle shop<br><b>told him</b>"
+18 . img ela_cozinha in "And you’re<br><b>in the kitchen!</b>"
+18 :You#1 img porta_fundos_uso in "You use<br><b>the back door</b>"
+18 :Fourth img bandeira_varanda lento "Not since<br><b>the Fourth of July</b>"
+18 :So img monte_papeis in "It’s <b>piling up</b><br>out there"
+18 :Once img ela_abre_porta in "Once a day,<br><b>open it and look</b>"
+19 . img malas_porta in "Going <b>away</b>?"
+19 :neighbor img vizinhas_trocam in "Find a neighbor,<br>and <b>trade</b>"
+19 :It#2 img biscoitos in "It costs you<br><b>a plate of cookies</b>"
+19 :So img papel_macaneta esq z1.22 "Paper on it?<br><b>Two</b>"
+19 :If#2 img macaneta_limpa in "Clean?<br><b>Zero</b>"
+20 . sub sub-6
+21 . img punho_porta in "Now, about<br><b>the knock</b>"
+21 :hundred numero 100 "men in prison <b>for burglary</b>"
+21 :Tennessee img presos_mesa dir "Down in<br><b>Tennessee</b>"
+21 :And#2 img ladrao_sorri_porta in "The first thing<br><b>they did</b>"
+21 :and#3 img punho_porta dir z1.14 "Go up,<br><b>and knock</b>"
+22 . img ladrao_sorri_porta dir z1.14 "They had something<br><b>ready</b>"
+22 :Is img kevin in "“Is <b>Kevin</b><br>home?”"
+22 :do img cortador_grama in "“Want your<br><b>yard done</b>?”"
+22 :And#1 img kevin dir z1.14 "There <b>isn’t</b><br>any Kevin"
+22 :It's img ladrao_espera_porta in "He wanted<br><b>nobody to answer</b>"
+23 . img w_lembra in "What my <b>wife</b><br>used to do"
+23 :She'd img esconde_sofa in "Behind the<br><b>davenport</b>"
+23 :shh img esconde_sofa in z1.36 "“<b>Shh</b>,<br>he’ll go away”"
+23 :And#3 img w_nao in "The <b>worst</b> thing<br>you can do"
+23 :Because img ladrao_janela in "He thinks<br>it’s <b>empty</b>"
+23 :next img ladrao_lado_casa dir "Next, he goes<br><b>around the back</b>"
+24 . img panela_barulho in "<b>Make</b><br>some noise"
+24 :You#1 img ela_fala_porta in "Talk <b>right through</b><br>the door"
+24 :no lista porta 3
+24 :You#6 img seis_irmaos in "You could have<br><b>six brothers</b>"
+24 :And#2 img risca_caderno in "He puts <b>a line</b><br>through your house"
+24+ . placar 2/10 "How’s your <b>score</b>?"
+25 . walt v05/fala-038 Okay. Number three.
+25 :It's img garagem_vazia lento "<i>STOP THREE</i>The <b>driveway</b>"
+25 :And img dutch_olha dir z1.14 "The <b>first thing</b><br>he looked at"
+25 :Is#1 img carro_garagem in "Is there<br><b>a car</b>?"
+25 :then img janela_vulto in "Then there’s<br><b>a person</b>"
+25 :never img relogio_rua in "Never one?<br>He looks at <b>the clock</b>"
+26 . img ladrao_desenho in "You think it’s<br><b>midnight</b>"
+26 :flashlight img lanterna_noite in "A mask, and<br><b>a flashlight</b>"
+26 :But img ladrao_calcada dir z1.14 "It was mostly<br><b>in the daytime</b>"
+26 :middle#1 img rua_bonita lento "The middle of<br><b>the afternoon</b>"
+27 . img medico_espera in "At the<br><b>doctor’s</b>"
+27 :church img igreja_gente dir "At <b>church</b>"
+27 :He's img casa_vazia_dentro in "He wants you<br><b>to be out</b>"
+28 . img ladrao_carro_olha in "They looked<br><b>the place over</b>"
+28 :When img ela_abre_porta dir z1.14 "When does<br><b>she leave</b>?"
+28 :hair img cabeleireira in "Every <b>Wednesday</b>,<br>at ten"
+28 :thirty numero 30 "years <b>isn’t a secret</b>"
+28 :You#2 img cabeleireira in z1.36 "<b>Go</b> and get<br>your hair done"
+28 :I'm#1 img radio_mesa in "Leave <b>the radio</b> on"
+29 . img w_dedo dir z1.14 "Here’s a good one.<br><b>It’s free</b>"
+29 :If img chaves_gancho in "You don’t<br><b>drive anymore</b>?"
+29 :then img garagem_vazia dir z1.14 "An <b>empty</b><br>driveway"
+30 . img vizinho_tres_carros dir "He’s got<br><b>three cars</b>"
+30 :why img w_vizinho in "“Put <b>one</b><br>at my house”"
+30 :And#1 img vizinho_estaciona in "And he’ll<br><b>love it</b>"
+30 :comes img carro_garagem dir z1.14 "It <b>comes and goes</b>"
+30 :And#5 img bomba_gas in "You never had to<br><b>buy the gas</b>"
+31 . img neve_garagem lento "After<br><b>a storm</b>"
+31 :footprint img neve_garagem in z1.36 "<b>Not one</b><br>footprint"
+31 :So img menino_neve dir "Have the boy<br><b>drive in and out</b>"
+31 :leaves img folhas_porta in "Same with<br><b>the leaves</b>"
+31 :It#2 img casa_frente dir z1.14 "Like <b>somebody<br>lives there</b>"
+32 . img prancheta in "Put down<br><b>your number</b>"
+32 :If lista garagem 2
+32 :porch img varanda_longe in "And we haven’t got<br>to <b>the porch</b>"
+32 :Dutch img dutch_senta_meio in "“Can I<br><b>sit down</b>?”"
+32 :I img w_nao dir z1.14 "“You did this<br><b>for a living</b>”"
+32+ . placar 3/10 "Three <b>stops</b>"
+33 . img rua_sem_saida lento "The last house on<br><b>a dead end</b>"
+33 :There's img rua_sem_saida in z1.36 "Nobody<br><b>driving by</b>"
+33 :So img cadeira_varanda in "The <b>quietest</b><br>place in town"
+33 :But img cadeados in "Be fussy about<br><b>seven</b> and <b>eight</b>"
+34 . img numero_casa_mao in "Your<br><b>house number</b>"
+34 :dark img casa_noite_fora in "What about<br><b>in the dark</b>?"
+34 :ambulance img ambulancia dir "It might be<br><b>the ambulance</b>"
+34 :My img w_escada_numero in "Mine had<br><b>fallen off</b>"
+34 :seventeen numero 17 "And it said… <b>1</b>"
+34 :So img ferragem in "A trip to<br><b>the hardware store</b>"
+35 . walt v05/fala-039 This is number four.
+35 :It's img varanda_longe dir z1.14 "<i>STOP FOUR</i>The <b>porch</b>"
+35 :If img pacote_porta in "Something<br><b>to steal</b>"
+35 :note img pacote_porta in z1.36 "And <b>a note</b>"
+35 :eleven lista pacote 2
+35 :So img dolores_pacote in "Get it <b>in</b>"
+36 . img farmacia_balcao in "The drugstore<br><b>will hold it</b>"
+36 :Or img filha_trabalho in "Or your<br><b>daughter’s work</b>"
+36 :driver img entregador dir "“Please<br><b>ring the bell</b>”"
+36 :I img w_placa in "I put up<br><b>a sign</b>"
+36 :please img campainha_dedo in "“I’m old. It’ll take me<br><b>a minute</b>”"
+37 . img escada_parede in "A <b>ladder</b>,<br>by the garage?"
+37 :That's img escada_janela in "Up to the<br><b>bathroom window</b>"
+37 :You#1 img escada_janela in z1.36 "<b>You don’t<br>lock</b> that one"
+37 :And#1 img ferramentas_chao in "A shovel,<br>and <b>a hammer</b>"
+38 . img dutch_ri in "He never had to<br><b>bring any tools</b>"
+38 :people img ferramentas_chao dir z1.14 "“People were<br>so <b>generous</b>”"
+38 :So#1 img escada_parede dir z1.14 "Put them in,<br><b>shut the door</b>"
+39 . img caixa_cheia in "The <b>mail</b>,<br>too"
+39 :And#1 img atendente_correio in "For <b>nothing</b>"
+40 . img ela_balcao_correio in "Ask them<br><b>to hold it</b>"
+40 :thirty numero 30 "<b>days</b>, at the post office"
+40 :You#2 img ela_balcao_correio in z1.36 "At <b>the counter</b>"
+40 :computer img ela_notebook in "Or on <b>the computer</b>"
+41 . img vaso_flor in "Now look at<br><b>the flowerpot</b>"
+41 :Lift img vaso_chave in "Is there<br><b>a key</b> under there?"
+41 :mat img tapete_chave in "Under<br><b>the mat</b>?"
+41 :rock img pedra_chave in "In <b>that rock</b>?"
+41 :Dutch img dutch_pedra in "It doesn’t look like<br><b>a rock</b>"
+41 :So carimbo TWO "Bring that <b>key</b> inside"
+42 . img w_trancado in "Afraid you’ll<br><b>lock yourself out</b>?"
+42 :You#1 img chave_dolores in "Give it to<br><b>a person</b>"
+42 :flowerpot img vaso_flor dir z1.14 "A flowerpot will<br>let <b>anybody</b> have it"
+42 :But img dolores_porta in "But <b>Dolores</b>…"
+42 :he's img dolores_fala in "He’ll be there<br><b>for an hour</b>"
+42 :And#2 img dolores_fala in z1.36 "She’ll have his<br><b>family history</b>"
+42+ . placar 4/10 "The <b>porch</b>, done"
+43 . img lixo_calcada lento "<i>STOP FIVE</i>The <b>trash</b>"
+43 :I img w_pensa dir z1.14 "I never thought<br><b>about this one</b>"
+43 :Christmas img natal_tv in "Somebody gave you<br><b>a new television</b>"
+43 :box img caixa_tv in "You put <b>the box</b><br>out there"
+43 :It's#2 img caixa_tv in z1.36 "As big as<br><b>a door</b>"
+44 . img presos_mesa dir z1.14 "They brought it up<br><b>themselves</b>"
+44 :hide img tesoura_caixa in "Cut it up,<br><b>inside out</b>"
+44 :bin img toranja in "Underneath<br><b>the grapefruit</b>"
+44 :I img ladrao_vitrine in "No <b>shopping</b><br>at my house"
+45 . img tesoura_papel in "Now do<br><b>the papers</b>"
+45 :label img frasco_remedio in "The label on<br><b>your medicine</b>"
+45 :bank img carta_banco in "And <b>the bank</b>"
+45 :He img ladrao_tv_pesada in "A television’s<br><b>heavy</b>"
+45 :But img ladrao_papel_camisa in "A piece of paper<br><b>isn’t</b>"
+46 . img lixo_calcada dir z1.14 "It’s <b>Tuesday</b>"
+46 :Friday img lata_caida in "It’s <b>Friday</b>"
+46 :all img lata_caida in z1.36 "Yours is<br><b>the only one</b>"
+47 . img ladrao_carro_olha dir z1.14 "“Why hasn’t<br><b>she come out</b>?”"
+47 :It img lata_caida esq z1.22 "It <b>talks</b><br>about you"
+48 . img ela_notebook dir z1.14 "Or you put it out<br><b>on the computer</b>"
+48 :Florida img pes_praia in "“Two weeks<br><b>in Florida!</b>”"
+48 :niece img sobrinha_cel in "Your niece shows<br><b>her friend</b>"
+48 :works img homens_radio in "And he works<br><b>with a fellow</b>"
+48 :So img album_pes in "<b>Get home</b> first.<br>Then show your feet"
+48+ . placar 5/10 "<b>Halfway</b> around the block"
+48+ . walt v04/fala-012 Let me catch my breath for a second. You're doing great.
+49 . img arbusto_alto lento "<i>STOP SIX</i>The <b>bushes</b>"
+49 :My img esposa_planta in "My wife<br><b>planted ours</b>"
+49 :Can img arbusto_porta dir z1.14 "Can you see<br><b>your front door</b>?"
+49 :window img arbusto_alto dir z1.14 "Can you see<br><b>the window</b>?"
+49 :nobody img ladrao_arbusto in "Then nobody<br>can see <b>him</b>"
+50 . lista medidas 2
+50 :So#1 img casa_aberta lento "You can look<br><b>right through</b>"
+50 :rosebush img roseira in "Make it<br>a <b>rosebush</b>"
+50 :sit img ladrao_espinho in "Let him<br><b>sit in that</b>"
+51 . img quintal_mato in "It’s all<br><b>grown over</b>"
+51 :gone img casa_vazia_dentro dir z1.14 "They figure<br>you’re <b>away</b>"
+51 :alarm img quintal_mato dir z1.14 "Or that you’ve got<br><b>no alarm</b>"
+51 :bad img joelho_senhor in "Maybe it’s<br><b>a bad knee</b>"
+51 :So img cortador_menino dir "Get a boy<br><b>to mow it</b>"
+52 . img casa_noite_janela lento "Look at your window<br><b>from out here</b>"
+52 :drive-in img cinema_carros in "It’s like<br><b>a drive-in movie</b>"
+52 :I img casa_noite_janela dir z1.14 "What I had<br><b>on the table</b>"
+53 . img tabua_passar in "My <b>ironing board</b>"
+53 :So img mao_cortina in "Lamp on?<br><b>Curtain closed</b>"
+54 . img menino_tesoura in "Have him look<br><b>in the bushes</b>"
+54 :find img brilho_folhas dir z1.14 "Something that<br><b>isn’t a leaf</b>?"
+54 :And#2 img w_segredo dir z1.14 "That’s all<br><b>for now</b>"
+54 :Dutch img dutch_encara dir z1.14 "Dutch gave me<br><b>a look</b>"
+54+ . placar 6/10 "Four <b>to go</b>"
+55 . img fechadura_porta in "<i>STOP SEVEN</i>The <b>locks</b>"
+55 :try img mao_macaneta in "Let’s <b>try</b><br>your door"
+55 :FBI img arquivos_mesa dir "The FBI<br><b>counted them</b>"
+55 :one#1 numero 1_in_3 "nobody <b>broke anything</b>"
+55 :crowbar img pe_cabra in "No <b>crowbar</b>"
+55 :turned img porta_abre in "He <b>turned<br>the knob</b>"
+56 . img porta_entreaberta in "It was <b>open!</b>"
+56 :mail img ela_caixa_correio dir "“I only went<br><b>to get the mail</b>”"
+56 :garden img ela_tomates in "“I was only<br><b>in the garden</b>”"
+56 :front img ladrao_entra dir "In the front,<br>while you’re <b>out back</b>"
+57 . img ela_tomates dir z1.14 "As long as it takes<br>to <b>find the hose</b>"
+57 :lock img mao_chave_porta in "<b>Lock</b><br>the front"
+57 :apron img chave_avental in "The key’s in<br><b>your apron</b>"
+58 . img dutch_fundos dir "Nobody looks at<br><b>the back</b>"
+58 :oak img fechadura_porta dir z1.14 "It’s <b>oak</b>.<br>Three locks"
+58 :kitchen img porta_cozinha in "And then there’s<br><b>this one</b>"
+58 :card img cartao_fresta in "You could open it with<br><b>a library card</b>"
+58 :So img mao_macaneta dir z1.14 "<b>Rattle</b><br>every one"
+58+ . walt v05/fala-030 No rush. I'll wait.
+59 . img porta_vidro lento "One that <b>slides</b>?"
+59 :broom img vassoura_corta in "A <b>broom handle</b>"
+59 :lay img cabo_trilho in "Lay it down<br><b>in the track</b>"
+59 :half img w_meia_vassoura in "And you’ve still got<br><b>half a broom</b>"
+59 :alarm numero $1,000 "alarm, and <b>no stick</b>"
+60 . img garagem_porta_grande dir "You close<br><b>the big door</b>"
+60 :little img porta_interna in "But there’s<br><b>a little door</b>"
+60 :button img controle_visor in "The button’s<br><b>in the car</b>"
+60 :key img ladrao_visor in "He’s got the key<br><b>to your house</b>"
+61 . img batente_porta in "Look at<br><b>the plate</b>"
+61 :two img parafusos_dois in "Two <b>little</b><br>screws"
+61 :long img parafusos_dois in z1.36 "Put in <b>long</b> ones.<br>Three inches"
+61 :wall img chave_fenda in "Right into<br><b>the wall</b>"
+61 :dollar numero $1 "<b>that’s all</b>"
+62 . fone "Set an<br><b>alarm</b>"
+62 :And#1 fone "It’ll <b>ding</b><br>at you"
+62 :rattle img w_pijama in "In my<br><b>pajamas</b>"
+62 :exercise img w_pijama in z1.36 "The most <b>exercise</b><br>I get"
+63 . lista portas 3
+63 :I img rua_bonita dir z1.14 "Even in<br><b>a nice neighborhood</b>"
+63 :silver img prataria in "They’ve got<br><b>better silver</b>"
+64 . img janela_noite_aberta in "The window you<br><b>leave open</b>"
+64 :pin img pino_janela in "There’s<br><b>a little pin</b>"
+64 :breeze img janela_noite_aberta dir z1.14 "You get<br><b>your breeze</b>"
+64 :nose img nariz_janela in "He gets<br><b>his nose in</b>"
+65 . img chaves_mesa in "Who’s got<br><b>a key</b>?"
+65 :son img filho_chave in "Your <b>son</b>"
+65 :clean img faxineira in "Three years<br><b>ago</b>"
+65 :fixed img encanador_banheiro in "“I’ll<br><b>put it back</b>”"
+65 :locksmith img chaveiro in "Have the lock<br><b>changed</b>"
+65 :insides img miolo_fechadura in "Only<br><b>the insides</b>"
+66 . img teclado_garagem in "The number pad.<br><b>What’s the number?</b>"
+66 :birthday img bolo_vela in "Your<br><b>birthday</b>?"
+66 :address img numero_casa_mao dir z1.14 "Your<br><b>address</b>?"
+67 . img teclado_gasto in "The paint’s<br><b>worn off</b>"
+67 :guess img ladrao_teclado in "He only has to<br><b>guess the order</b>"
+67 :You img teclado_garagem dir z1.14 "Pick a new one<br><b>tonight</b>"
+67+ . placar 7/10 "That was<br><b>the big one</b>"
+68 . img lampada_janela lento "<i>STOP EIGHT</i>The <b>lights</b>"
+68 :leave img lampada_mao in "We leave<br><b>one lamp on</b>"
+68 :suppertime lista lampada 3
+68 :And#4 img dutch_ri dir z1.14 "“That isn’t a person.<br><b>That’s a lamp</b>”"
+69 . img temporizador in "Get<br><b>a timer</b>"
+69 :six img lampada_janela dir z1.14 "On at <b>six</b>,<br>off at <b>ten</b>"
+69 :another img janela_quarto_luz in "One in<br><b>the bedroom</b>"
+69 :gone img janela_quarto_luz in z1.36 "Like you’ve<br><b>gone up to bed</b>"
+70 . img radio_mesa dir z1.14 "And<br><b>the radio</b>"
+70 :fellows img homens_radio dir z1.14 "The fellows<br><b>who argue</b>"
+71 . img luz_sensor in "The kind that<br><b>comes on by itself</b>"
+71 :back img luz_sensor in z1.36 "Over<br><b>the back door</b>"
+71 :Those img ladrao_luz in "They didn’t<br><b>like a light</b>"
+71 :You're img ela_degrau_lixo in "And you<br><b>won’t fall</b>"
+72 . img cachorro_grande in "And <b>dogs</b>?"
+72 :stop img ladrao_cachorro in "Some said they’d<br><b>stop and think</b>"
+72 :Get#1 img cachorro_sofa in "Get one for<br><b>the company</b>"
+72 :bowl img tigela_cachorro in "Or just<br><b>the bowl</b>"
+72 :Tiny img cachorrinho in "“<b>Tiny</b>”"
+73 . img placa_jardim in "The little sign<br><b>in the yard</b>"
+73 :half img presos_mesa esq z1.22 "Half said it<br><b>would</b> bother them"
+73 :other img presos_mesa in z1.36 "Half said it<br><b>wouldn’t</b>"
+73 :scarecrow img espantalho lento "It’s like<br>a <b>scarecrow</b>"
+73 :smart img corvo_espantalho in "Until you get<br><b>a smart crow</b>"
+74 . img painel_alarme in "What about<br><b>a real one</b>?"
+74 :four numero 400 "<b>burglars</b> answered"
+74 :And#2 img ladrao_vai_embora dir "More than half would<br><b>go someplace else</b>"
+75 . img painel_alarme dir z1.14 "But <b>turn it on</b>"
+75 :hangs img casaco_alarme in "She hangs<br><b>her coat</b> on it"
+76 . img campainha_camera in "A doorbell with<br><b>a camera</b>"
+76 :chair img ela_poltrona_cel in "From<br><b>your chair</b>"
+76 :robe img ela_poltrona_cel in z1.36 "In<br><b>your robe</b>"
+76 :charge img bateria_carrega in "Remember to<br><b>charge it</b>"
+76 :good img campainha_camera dir z1.14 "Not even a<br><b>good</b> doorbell"
+76+ . placar 8/10 "Two <b>left</b>"
+77 . img w_pergunta in "What were you<br><b>afraid of</b>?"
+77 :police img dutch_encara esq z1.22 "Not<br><b>the police</b>"
+77 :old img dolores_cortina in "The lady with<br><b>the curtain</b>"
+77 :cut img dolores_cortina in z1.36 "You can’t<br><b>cut her wires</b>"
+77 :nosy img vizinhas_cerca in "A <b>nosy</b><br>neighbor"
+77 :So#1 img w_cortina in "So <b>be one</b>"
+78 . img estranho_rua lento "Somebody<br><b>you don’t know</b>"
+78 :looking img ladrao_calcada esq z1.22 "Looking at<br><b>the houses</b>"
+78 :wave img ela_acena in "You <b>wave</b>"
+78 :Can img ela_acena in z1.36 "“Can I help you<br><b>find somebody</b>?”"
+79 . img homem_mapa in "If he’s all right,<br><b>he’ll tell you</b>"
+79 :saw img ladrao_surpreso in "You <b>saw</b><br>his face"
+79 :go img ladrao_vai_embora dir z1.14 "He’ll go<br><b>someplace else</b>"
+80 . fone "Put them<br><b>in your phone</b>"
+80 :nine img policial_mesa in "<b>Not</b><br>911"
+80 :other fone "The <b>other</b><br>number"
+81 . img senhores_banco dir "They don’t want to<br><b>bother anybody</b>"
+81 :funeral img funeral_cafe in "And they talk about it<br><b>at the funeral</b>"
+82 . img colete_porta in "<i>STOP NINE</i>The man<br>who <b>knocks</b>"
+82 :clipboard img colete_porta in z1.36 "It’s nicer<br><b>than mine</b>"
+82 :I'm img colete_porta esq z1.4 "“I’m from the<br><b>water department</b>”"
+82 :leak img torneira_pinga in "“There’s<br><b>a leak</b>”"
+82 :pipes img ela_porta_duvida in "“I’ve got to check<br><b>your pipes</b>”"
+83 . img escada_porao in "Down to<br><b>the basement</b>"
+83 :faucet img colete_torneira in "“<b>Listen</b>.<br>Do you hear that?”"
+83 :friend's img ladrao_entra dir z1.14 "And <b>his friend’s</b><br>upstairs"
+83 :drawer img ladrao_gaveta in "In your<br><b>bedroom</b>"
+84 . img senhora_chicago in "That isn’t<br><b>a story</b>"
+84 :seventy-four numero 74 "years old, <b>near Chicago</b>"
+84 :somebody img ladrao_entra esq z1.22 "Somebody else<br><b>went in</b>"
+84 :New img capacete_degrau in "One in<br><b>New Jersey</b>"
+84 :cash img caixa_joias_vazia in "The <b>cash</b>,<br>and the <b>jewelry</b>"
+84 :electric img eletricista_nega in "“He’s<br><b>not ours</b>”"
+85 . img telefone_parede in "Sometimes they<br><b>call first</b>"
+85 :Philadelphia img cidade_casas lento "Philadelphia,<br><b>May 2026</b>"
+85 :five numero 5 "men <b>charged</b>"
+85 :payment img telefone_parede dir z1.14 "“Your payment<br><b>didn’t go through</b>”"
+86 . img falso_terno in "Then a man comes,<br><b>with a card</b>"
+86 :thirty-five numero 35 "<b>older people</b>, at least"
+86 :million numero $500,000 "<b>nearly</b>"
+86 :judge img martelo_juiz in "A <b>judge</b><br>will have to say"
+87 . img ela_porta_firme in "You don’t have to<br><b>be rude</b>"
+87 :shut lista ligue 4
+87 :You#7 img cartao_porta dir z1.14 "<b>Not</b> the number<br>on his card"
+87 :cousin img primo_fone in "That’s<br><b>his cousin</b>"
+88 . img operario_espera in "If he’s real,<br><b>he’ll wait</b>"
+88 :blow img colete_pressa in "“The whole street’s<br><b>going to blow!</b>”"
+88 :lying img colete_pressa in z1.36 "Then he’s<br><b>lying</b>"
+88+ . walt v07/fala-081
+89 . img rua_gas lento "He’d want you<br>to <b>come out</b>"
+89 :asking img colete_pressa esq z1.22 "Not asking<br>to <b>come in</b>"
+89 :So carimbo TWO "A man in a <b>hurry</b>"
+90 . img telhado_homem in "His cousin<br><b>does roofs</b>"
+90 :bad img telhado_homem in z1.36 "“You’ve got<br><b>a bad spot</b>”"
+90 :So img ela_olha_cima in "So you come out<br>and <b>look up</b>"
+91 . img porta_entreaberta dir z1.14 "Who’s watching<br><b>the front door</b>?"
+91 :no img ela_porta_firme dir z1.14 "<b>No, thank you</b>"
+92 . img moca_porta in "And<br><b>the nice girl</b>"
+92 :glass img copo_agua in "“A glass<br><b>of water?</b>”"
+92 :baby img moca_porta dir z1.14 "“I’m going to<br><b>have a baby</b>”"
+92 :stone img estatua in "You’d have to be<br><b>made of stone</b>"
+93 . img mao_chave_porta dir z1.14 "Shut it,<br>and <b>lock it</b>"
+93 :pitcher img jarra_varanda in "She can have<br><b>the pitcher</b>"
+93 :hallway img casa_vazia_dentro esq z1.22 "Just not<br><b>the hallway</b>"
+94 . img gaveta_joias in "Where’s<br><b>your jewelry</b>?"
+94 :top img gaveta_joias in z1.36 "The <b>top<br>drawer</b>"
+94 :They img ladrao_gaveta dir z1.14 "They go<br><b>right for it</b>"
+95 . img armario_vassouras in "Someplace<br><b>dull</b>"
+95 :I'm img w_boca in "I’m <b>not telling</b><br>where"
+95 :vacuum img aspirador in "Behind<br><b>the vacuum</b>"
+96 . img porta_entreaberta esq z1.22 "You come home,<br><b>and it’s open</b>"
+96 :don't img gato_porta in "I don’t care if<br><b>the cat’s in there</b>"
+96 :turn img ela_volta_calcada dir "Turn around.<br>Call <b>911</b>"
+96 :television img natal_tv dir z1.14 "You can buy another<br><b>television</b>"
+96 :We img w_mao_peito in "We can’t get<br><b>another you</b>"
+97 . img homem_taco in "<b>Not</b> with<br>a golf club"
+97 :phone img criado_mudo in "Your phone,<br><b>by the bed</b>"
+97 :red img chave_botao in "The <b>red<br>button</b>"
+97 :horn img carro_farois in "<b>Honk!</b><br>Honk! Honk!"
+98 . img rua_acesa lento "Every light<br><b>comes on</b>"
+98 :nightstand img criado_mudo dir z1.14 "Keep them on<br><b>the nightstand</b>"
+98+ . placar 9/10 "Nine <b>stops</b>"
+99 . lista nove 9
+99 :So#1 img prancheta dir z1.14 "Add it <b>up</b>"
+99 :five numero 5 "<b>my</b> first score"
+99 :medal img w_medalha in "I thought<br>I’d get <b>a medal</b>"
+100 . img dutch_senta_meio dir z1.14 "Did you ever<br><b>feel bad</b>?"
+100 :half img dutch_walk lento "Half <b>a block</b>"
+100 :pie img torta_balcao in "She’d left<br><b>a pie</b>"
+100 :note img torta_balcao in z1.36 "With<br><b>a note</b> on it"
+100 :window img janela_velha dir z1.14 "He went back<br><b>out the window</b>"
+100 :still img dutch_pensa in "He still thinks<br>about <b>that pie</b>"
+101 . img casa_vazia_dentro in z1.1 "It was only<br><b>a house</b>"
+101 :supper img ceia_mesa in "Then it was<br><b>somebody’s supper</b>"
+101 :So img calcada_dois esq z1.22 "All the way<br><b>around the block</b>"
+101 :fences img cerca_alta in "It’s <b>not</b><br>about fences"
+101 :person img ela_janela_sorri in "Show him<br><b>a person</b>"
+102 . img casa_halloran lento "The<br><b>Hallorans</b>"
+102 :everything lista halloran 4
+102 :supper img casal_carro in "Out to supper,<br><b>on a Tuesday</b>"
+102 :hour img restaurante_casal in "For an hour<br><b>and a half</b>"
+103 . img casa_assaltada in "They got<br><b>robbed</b>"
+103 :eight numero 8 "minutes <b>after they left</b>"
+103 :sitting img rua_sem_saida esq z1.22 "<b>Nobody</b><br>in the street"
+103 :curtain img dolores_cortina esq z1.22 "She <b>never saw</b><br>a soul"
+103 :So img w_confuso dir z1.14 "So <b>how’d<br>he know</b>?"
+103 :How pausa rua_cerca "<b>Eight minutes</b>?"
+104 . img dutch_atravessa lento "He turned<br><b>around</b>"
+104 :across img dutch_atravessa in z1.36 "And walked<br><b>across the street</b>"
+104 :hedge img dutch_cerca in "By the<br><b>neighbor’s hedge</b>"
+105 . img dutch_aponta_casa in "“Look at<br><b>their house</b>”"
+105 :front img vista_cerca lento "You could<br><b>see it all</b>"
+105 :ball img estadio_beisebol in "Like a seat at<br><b>the ball game</b>"
+106 . img dutch_olha_baixo in "“Look<br><b>down</b>”"
+106 :ten numero 10 "<b>isn’t on your house</b>"
+106 :bushes img camera_longe in "It’s in<br><b>the bushes</b>"
+106 :camera img camera_perto in "It’s<br><b>a camera</b>"
+106 :green img camera_fita dir "Green tape, and<br><b>plastic leaves</b>"
+106 :And#5 img ladrao_calcada in z1.1 "He doesn’t have to<br><b>walk by twice</b>"
+107 . img ladrao_sofa in "He’s got<br><b>his feet up</b>"
+107 :watching img ladrao_cel_casa in "Watching<br><b>your front door</b>"
+107 :coat img casal_carro dir z1.14 "You’ve got your<br><b>good coat</b> on"
+107 :car img casal_carro esq z1.4 "<b>Both</b> of you,<br>in the car"
+107 :gets img ladrao_sofa dir z1.14 "And then<br><b>he gets up</b>"
+107 :hour img relogio_parede in "You always take<br><b>an hour</b>"
+108 . img w_serio in "This one’s<br><b>no myth</b>"
+108 :California img california_rua lento "California,<br><b>2026</b>"
+108 :May img policial_cerca dir z1.14 "In May,<br><b>a house got robbed</b>"
+108 :camera img camera_longe dir z1.14 "Right<br><b>across from it</b>"
+108 :internet img camera_perto dir z1.14 "Its own<br><b>internet</b>"
+109 . img jardineiro in "A week before,<br><b>a gardener</b>"
+109 :phone img celular_fita in "He found<br><b>a cell phone</b>"
+109 :battery img celular_fita in z1.36 "Tied to<br><b>a battery</b>"
+109 :old img gaveta_celular in "Like the one in<br><b>your kitchen drawer</b>"
+110 . lista meses 3
+110 :And#1 img camera_fita dir z1.14 "With <b>plastic<br>leaves</b> on it"
+110 :November img policial_folheto in "November:<br><b>a flyer</b>"
+110 :hedges img cercas_rua dir "“Look in<br><b>your hedges</b>”"
+111 . numero 7 "<b>arrested</b>, in May"
+111 :hidden img camera_perto esq z1.22 "Hidden<br><b>cameras</b>"
+111 :doorbell img campainha_camera esq z1.22 "And your doorbell,<br><b>knocked out</b>"
+111 :They've#1 img martelo_juiz dir z1.14 "<b>Charged</b>.<br>Not convicted"
+111 :Nobody's img w_ombros in "<b>Nobody’s</b><br>said so"
+112 . img ela_dorme in "Don’t<br><b>lose sleep</b>"
+112 :big img mansao lento "Mostly the<br><b>big houses</b>"
+112 :fewer img criancas_bicicleta dir "<b>Fewer</b> burglaries<br>than there used to be"
+112 :two numero 2 "<b>minutes</b> to look"
+112 :dog img senhor_cachorro dir "And you’re walking<br><b>the dog</b> anyway"
+113 . img senhor_cachorro in z1.36 "That’s how one fellow<br><b>found his</b>"
+113 :dog img cachorro_para in "The dog<br><b>stopped</b>"
+113 :nose img cachorro_arbusto in "His nose<br><b>in a bush</b>"
+113 :tape img camera_fita esq z1.22 "<b>There it was</b>"
+114 . img policial_folheto dir z1.14 "They put it<br><b>in the flyer</b>"
+114 :If img cachorro_arbusto dir z1.14 "If he looks,<br><b>you look</b>"
+115 . img ela_costas_porta in "Your back<br><b>to the door</b>"
+115 :look img vista_porta_rua lento "And you<br><b>look out</b>"
+115 :where img ela_costas_porta dir z1.14 "“Where would<br><b>I sit</b>?”"
+116 . lista onde 3
+116 :If img cercas_rua dir z1.14 "If you can see it,<br><b>it can see you</b>"
+117 . lista achou 4
+117 :Because img w_disfarca in "It might be<br><b>looking at you</b>"
+117 :call img ela_fone_sala dir z1.14 "Call<br><b>the police</b>"
+117 :fingers img celular_fita esq z1.22 "His fingers,<br><b>all over it</b>"
+118 . img vizinhas_cerca dir z1.14 "Then call<br><b>the neighbors</b>"
+118 :Because img vista_cerca dir z1.14 "It’s looking<br><b>at them</b>"
+118 :want img w_mao_peito dir z1.14 "I’d want them<br><b>to tell me</b>"
+118 :grass img cortador_menino dir z1.14 "And tell<br><b>the yard boy</b>"
+119 . img cerca_aparada in "That’s why<br><b>I wanted them cut</b>"
+119 :And#1 img ladrao_arbusto dir z1.14 "Not only<br>for <b>him</b>"
+119 :sandwich img sanduiche_cerca in "No place for<br><b>a sandwich</b>"
+119 :Dutch img dutch_ri esq z1.22 "<b>That</b> was<br>the look"
+120 . img w_dois in "One more.<br><b>My favorite</b>"
+120 :mix img relogio_parede dir z1.14 "<b>Mix</b><br>it up"
+120 :around img carro_volta dir "Around the block,<br>and <b>right back</b>"
+120 :glasses img w_oculos in "I forgot<br><b>my glasses</b>"
+120 :crime img w_heroi in "<b>Fighting</b><br>crime"
+120+ . placar 10/10 "<b>All</b> the way around"
+120+ . walt v06/fala-056 There. Now we know where to start.
+121 . lista placarfinal 3
+121 :You#3 img fechadura_porta esq z1.22 "Start with<br><b>the locks</b>"
+121 :month img calendario in "Do it over,<br><b>in a month</b>"
+122 . lista geladeira 6
+123 . img dolores_porta dir z1.14 "Do it<br><b>with somebody</b>"
+123 :come img vizinhas_prancheta in "“You do <b>mine</b>,<br>I’ll do <b>yours</b>”"
+123 :twenty numero 20 "years <b>of not looking</b>"
+123 :alone img vizinha_sozinha in "She’s<br><b>all alone</b>?"
+123 :doorknob img papel_macaneta in z1.1 "See what’s<br><b>hanging on it</b>"
+124 . img prancheta esq z1.22 "What’d<br><b>you get</b>?"
+124 :Only img placa_rua in "<b>Don’t</b> say<br>what street"
+124 :Dolores img dolores_fala esq z1.22 "Better than<br><b>Dolores</b>?"
+124 :where img w_boca dir z1.14 "Don’t tell me<br><b>where</b>"
+124+ . walt v08/fala-112 I read every comment.
+125 . img porta_fechada_dentro in "Next time,<br><b>we go inside</b>"
+125 :something img sala_tv_escura lento "Something’s been<br><b>watching you</b>"
+125 :big img sala_tv_escura in z1.36 "It’s got<br>a <b>big screen</b>"
+125 :I'll img w_aponta in "I’ll show you how to<br><b>put its eye out</b>"
+126 . guia
+126 :So img papel_macaneta dir z1.28 "Take it <b>down</b>"
+126 :And img w_cerca in "It’s only<br><b>me</b>"
+126+ . walt v08/fala-113 Be well.
+
+[imagens]
+arbusto_porta = a cream one-story American house with a dark green front door and brick steps seen from the sidewalk, one big round green bush growing right beside the front door, sunny morning. Nobody in the picture.
+rua_cerca = Quiet American street seen from a front porch, a thick round dark green hedge on the far side of the street in front of a white house, sunny. Nobody in the picture.
+brilho_folhas = Close-up deep inside a dense dark green hedge, one tiny bright glint of light between the leaves. Nobody in the picture.
+policial_cerca = A police officer in a plain dark blue uniform without badges bends down and looks into a thick green garden hedge, sunny suburban street, seen from the side.
+compras_passa = a woman in her seventies with short silver hair and a mustard yellow sweater carries two paper grocery bags past a big green bush toward her front door, smiling, not looking at the bush.
+w_dedo = Waist-up portrait of the man raising one index finger with a knowing smile, looking at the camera, leafy suburban street behind him.
+calcada_dois = Two old men walk side by side along a leafy suburban sidewalk seen from behind, one in a navy blue jacket and one in a tan corduroy jacket and flat brown cap with a wooden cane, a thick green hedge across the street.
+ladrao_calcada = a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo strolls along a sunny suburban sidewalk with his hands in his pockets and looks sideways at the houses.
+casa_frente = a cream one-story American house with a dark green front door and brick steps seen straight on from the sidewalk, neat lawn, soft morning sun. Nobody in the picture.
+giz_x = Close-up of a big white chalk X drawn on a gray concrete sidewalk, a pair of shoes at the edge. No letters.
+vizinhos_calcada = Several older neighbors in bathrobes and slippers stand on a suburban sidewalk and stare down at the ground, puzzled, humorous, morning.
+w_chinelo = The man stands on a sidewalk in front of a house wearing big plaid slippers and looks down at the ground, puzzled funny face, full body.
+x_azul = Close-up of one bright blue spray-painted X on a gray concrete sidewalk with a few fallen leaves. Nobody in the picture.
+w_vivo = Waist-up portrait of the man with both arms spread wide and a big funny grin, suburban front yard behind him.
+tinta_agua = A water company worker in a plain hard hat sprays a blue paint line on a sidewalk with a spray can, sunny street, no letters.
+papel_macaneta = Close-up of a plain blank yellow paper flyer hanging on the brass doorknob of a dark green front door. Nobody in the picture.
+papel_molhado = Close-up of a soggy wrinkled blank yellow paper flyer hanging limp on the brass doorknob of a dark green door, raindrops. Nobody in the picture.
+mao_tira_papel = Close-up of an older woman's hand pulling a blank yellow paper flyer off the brass doorknob of a dark green front door.
+ladrao_sorri_carro = a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo sits behind the wheel of a parked old gray car and smiles slyly out of the side window.
+dutch_retrato = Waist-up portrait of a lean man in his seventies with a deeply lined face, gray stubble, a flat brown cap and a tan corduroy jacket, crooked wise smile, looking at the camera, suburban street behind him.
+dutch_portao = a lean man in his seventies with a deeply lined face, gray stubble, a flat brown cap and a tan corduroy jacket leans on a white wooden garden gate and tips his cap, leafy street.
+dutch_bengala = a lean man in his seventies with a deeply lined face, gray stubble, a flat brown cap and a tan corduroy jacket walks slowly with a wooden cane on a sidewalk, one hand on his sore hip, full body.
+janela_velha = An open wooden window of an old house at night with a curtain blowing out, moonlight, seen from the garden. Nobody in the picture.
+dutch_olha = Close portrait of a lean man in his seventies with a deeply lined face, gray stubble, a flat brown cap and a tan corduroy jacket squinting carefully at something off camera, sharp old eyes, outdoors.
+lapis_papel = A yellow pencil lying on a blank white sheet of paper on a wooden kitchen table beside a cup of coffee, sunlight. Nobody in the picture.
+golfe = An older man in a sweater vest carefully taps a golf ball toward the hole on a bright green, focused happy face.
+w_segredo = Tight portrait of the man leaning toward the camera with one hand beside his mouth as if telling a secret, sly smile, green hedge behind him.
+dutch_rua = a lean man in his seventies with a deeply lined face, gray stubble, a flat brown cap and a tan corduroy jacket stands in the middle of a sidewalk and points with his wooden cane down a leafy street.
+w_confuso = Waist-up portrait of the man scratching his head with one hand, puzzled raised eyebrows, looking at the camera, brick wall behind him.
+carro_sai = A blue sedan backs out of the driveway of a cream one-story American house with a dark green front door and brick steps, sunny, seen from across the street.
+dutch_encara = Tight portrait of a lean man in his seventies with a deeply lined face, gray stubble, a flat brown cap and a tan corduroy jacket staring silently straight into the camera, one eyebrow raised, shadow under the cap.
+fim_rua = A long leafy suburban street in low golden sun that ends at a far corner with one big green hedge. Nobody in the picture.
+pes_calcada = Two pairs of old men's leather shoes and the tip of a wooden cane on a concrete sidewalk with fallen leaves, seen from above.
+setas_calcada = Orange and white spray-painted arrows and short lines on gray asphalt beside a curb. No letters. Nobody in the picture.
+inglaterra_rua = A row of red brick English terraced houses on a rainy street, a black cab parked. Nobody in the picture.
+jornal_senhor = An older English gentleman with a mustache reads a wide open newspaper in an armchair with shocked eyes, completely blurred print.
+bobby_agacha = A British policeman in a traditional tall dark helmet crouches on a wet sidewalk and looks at a small white chalk mark, humorous.
+operario_marca = A cheerful worker in a plain white hard hat and yellow vest stands beside a small hole in the street with an old pipe, sunny.
+w_pensa = Waist-up portrait of the man with one hand on his chin and one eyebrow raised, doubtful smile, suburban street behind him.
+dutch_hidrante = a lean man in his seventies with a deeply lined face, gray stubble, a flat brown cap and a tan corduroy jacket sits on a red fire hydrant on a sidewalk and laughs out loud, one hand on his knee.
+ladrao_giz = A burglar in a black knit cap and a striped shirt kneels on a sidewalk at night and draws with a big piece of white chalk, humorous.
+caderno_mao = Close-up of rough older hands holding a small worn brown leather notebook and a short pencil, blank pages.
+bolso_casaco = Close-up of a hand sliding a small worn brown notebook into the pocket of a tan corduroy jacket.
+bandeirinhas = Small plain red, yellow, blue and orange marker flags on thin wires stand in a green front lawn, sunny. Nobody in the picture.
+spray_rua = Fresh green, orange and red spray paint lines run across a gray asphalt street toward small houses. No letters. Nobody in the picture.
+cerca_nova = A smiling neighbor man in overalls builds a new white wooden fence in a sunny back yard, one hammer in his hand.
+ela_fone_sala = a woman in her seventies with short silver hair and a mustard yellow sweater sits on a sofa and talks into one beige telephone receiver, calm friendly face.
+adesivo_caixa = A small plain round red sticker on the side of a gray metal mailbox at a garden fence, sunny. No letters. Nobody in the picture.
+mao_descola = Close-up of an older hand peeling a small plain red sticker off a gray metal mailbox.
+menino_adesivo = A mischievous boy of nine with freckles grins beside a gray metal mailbox and holds a sheet of plain colorful round stickers.
+bobby_caderno = A British policeman in a traditional tall dark helmet shrugs beside a red brick house door, a small notebook in one hand, humorous.
+macaneta_verde = Extreme close-up of a shiny brass doorknob on a dark green wooden front door, soft sun. Nobody in the picture.
+menu_macaneta = Close-up of a blank folded red paper menu hanging on the brass doorknob of a dark green front door. No letters. Nobody in the picture.
+cartao_porta = Close-up of a man's hand holding one plain blank white business card.
+tigela_macarrao = A big steaming bowl of noodles with vegetables and chopsticks on a wooden table. Nobody in the picture.
+ladrao_passa_casa = a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo walks slowly past a cream one-story American house with a dark green front door and brick steps and looks at the front door, sunny morning, seen from across the street.
+ladrao_passa_chuva = A man in a gray hooded raincoat walks slowly past a cream one-story American house with a dark green front door and brick steps in the rain and looks at the front door.
+ladrao_caderno = a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo leans on a tree on a suburban street and writes in a small notebook with a sly smile.
+ela_cozinha = a woman in her seventies with short silver hair and a mustard yellow sweater sits at a sunny kitchen table and quietly eats toast.
+porta_fundos_uso = a woman in her seventies with short silver hair and a mustard yellow sweater steps out of a simple white back door into a garden with a laundry basket.
+bandeira_varanda = A front porch with faded red, white and blue bunting and dry leaves on the floor, a little neglected. Nobody in the picture.
+monte_papeis = A messy pile of blank paper flyers, rolled newspapers with blurred print and dry leaves on a doormat in front of a dark green door. Nobody in the picture.
+ela_abre_porta = a woman in her seventies with short silver hair and a mustard yellow sweater opens a dark green front door from inside and looks out into the bright morning, friendly.
+malas_porta = Two old brown leather suitcases and a sun hat stand beside a dark green front door in a hallway. Nobody in the picture.
+vizinhas_trocam = a woman in her seventies with short silver hair and a mustard yellow sweater and a lively woman in her late seventies with curly white hair and a lavender cardigan chat across a white picket fence, one of them holds a few plain paper flyers.
+biscoitos = A plate of warm chocolate chip cookies on a checkered cloth on a porch railing, sunny. Nobody in the picture.
+macaneta_limpa = A clean dark green front door with a shiny empty brass doorknob, a tidy doormat and a pot of red flowers. Nobody in the picture.
+punho_porta = Close-up of a man's fist knocking on a dark green wooden front door, seen from the side.
+presos_mesa = Six men of different ages in plain orange prison clothes sit at a long steel table in a bare bright room and talk, one shrugs.
+ladrao_sorri_porta = a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo stands on brick steps at a dark green front door with an overly friendly fake smile, seen from inside the open doorway.
+kevin = An empty bright front porch step with a single name-less welcome mat, a man's long shadow falling across it. Nobody in the picture.
+cortador_grama = a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo stands on a front lawn beside an old red lawn mower and smiles a fake smile at the camera.
+ladrao_espera_porta = a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo waits at a dark green front door with his ear turned toward it, listening, seen from the side.
+w_lembra = Waist-up portrait of the man smiling fondly and looking up as he remembers something, warm living room behind him.
+esconde_sofa = An older woman with a 1960s hairdo crouches behind a big green sofa and peeks over the back with one finger on her lips, humorous.
+w_nao = Waist-up portrait of the man shaking his head with one open palm toward the camera, gentle serious look, porch behind him.
+ladrao_janela = a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo cups one hand to a window pane and peers into a dark living room, seen from inside.
+ladrao_lado_casa = a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo walks along the side of a cream house toward the back yard past garden hoses and bushes, seen from behind.
+panela_barulho = a woman in her seventies with short silver hair and a mustard yellow sweater cheerfully bangs a wooden spoon on a big metal pot in her hallway, humorous.
+ela_fala_porta = a woman in her seventies with short silver hair and a mustard yellow sweater stands inside her hallway close to a closed dark green front door and speaks firmly toward it, side view.
+seis_irmaos = Six big burly bearded brothers in plaid shirts squeeze together on one small sofa and stare at the camera, humorous.
+risca_caderno = Close-up of a hand with a short pencil drawing one thick line across a page of a small notebook, blurred scribbles.
+garagem_vazia = An empty concrete driveway beside a cream one-story American house with a dark green front door and brick steps, one oil stain, quiet morning. Nobody in the picture.
+carro_garagem = A blue sedan parked in the driveway of a cream one-story American house with a dark green front door and brick steps, sunny. Nobody in the picture.
+janela_vulto = a woman in her seventies with short silver hair and a mustard yellow sweater seen through the front window of a cream house from outside, watering a plant, warm light.
+relogio_rua = Close-up of a man's wrist with a plain steel wristwatch on a car steering wheel, a suburban street blurred behind the windshield.
+ladrao_desenho = A comic burglar with a black eye mask, a striped shirt and a big sack tiptoes across a moonlit lawn, humorous.
+lanterna_noite = The beam of a flashlight cuts through a dark living room at night, a silhouette behind it.
+medico_espera = a woman in her seventies with short silver hair and a mustard yellow sweater sits on a chair in a bright doctor's waiting room with her handbag on her knees.
+igreja_gente = Older people in Sunday clothes walk up the steps of a small white wooden church, sunny. No letters.
+casa_vazia_dentro = A quiet empty living room and hallway with an armchair and a ticking wall clock, afternoon light, seen from the doorway. Nobody in the picture.
+ladrao_carro_olha = a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo sits low in the driver's seat of an old gray car and watches a house through the windshield, seen from the passenger side.
+cabeleireira = a woman in her seventies with short silver hair and a mustard yellow sweater sits happily in a beauty salon chair with curlers in her silver hair, a hairdresser behind her.
+radio_mesa = An old wooden table radio with a glowing dial on a kitchen counter beside a window with curtains, evening. No letters. Nobody in the picture.
+chaves_gancho = One lonely car key hanging on a small wooden hook rack beside a door, a little dust. Nobody in the picture.
+vizinho_tres_carros = A cheerful man in his fifties stands proudly in a driveway crowded with three old cars, sunny.
+w_vizinho = The man stands at a white picket fence and talks over it with a friendly smile, one hand resting on the fence.
+vizinho_estaciona = A cheerful man in his fifties waves out of the open window of a red car parked in a driveway beside a cream house.
+bomba_gas = Close-up of a gas pump nozzle hanging unused on its hook at a gas station, sunny. No letters. Nobody in the picture.
+neve_garagem = Deep untouched smooth snow covers the driveway and the front yard of a cream one-story American house with a dark green front door and brick steps, bright winter morning. Nobody in the picture.
+menino_neve = Fresh tire tracks in a snowy driveway behind a small red car, a young man in a wool hat behind the wheel waves.
+folhas_porta = Thick layer of orange autumn leaves piled against a dark green front door and brick steps. Nobody in the picture.
+prancheta = Close-up of an older hand holding a wooden clipboard with a blank white sheet and a pencil, suburban lawn behind.
+varanda_longe = The front porch of a cream house with a white railing, a rocking chair and a dark green front door, seen from the walkway. Nobody in the picture.
+dutch_senta_meio = a lean man in his seventies with a deeply lined face, gray stubble, a flat brown cap and a tan corduroy jacket sits down with a relieved sigh on a low brick garden wall, his wooden cane between his knees.
+rua_sem_saida = The round quiet end of a dead-end suburban street with one small house and big trees, empty road. Nobody in the picture.
+cadeira_varanda = An empty white rocking chair on a peaceful front porch with a knitted blanket, low sun and trees. Nobody in the picture.
+cadeados = Two sturdy brass padlocks side by side on a wooden table, soft light. No letters. Nobody in the picture.
+numero_casa_mao = Three black metal house numbers, one of them hanging crooked by one screw, on a cream wooden wall beside a dark green door. Nobody in the picture.
+casa_noite_fora = A completely dark small house at night on a suburban street, only the outline of its roof under the moon. Nobody in the picture.
+ambulancia = A plain white ambulance with red lights drives slowly along a suburban street at dusk. No letters.
+w_escada_numero = The man stands on a small stepladder beside a front door and holds a screwdriver, looking at the wall, puzzled.
+ferragem = Inside an old-fashioned hardware store with wooden drawers, tools and brass knobs on the walls, warm light. No letters. Nobody in the picture.
+pacote_porta = One plain brown cardboard box without labels on a doormat in front of a dark green front door, long afternoon shadow. Nobody in the picture.
+dolores_pacote = a lively woman in her late seventies with curly white hair and a lavender cardigan carries one plain brown cardboard box down brick steps with a proud smile.
+farmacia_balcao = A friendly pharmacist in a white coat puts one plain brown cardboard box on a counter, blurred shelves behind.
+filha_trabalho = A woman in her forties at an office desk smiles at one plain brown cardboard box, daylight.
+entregador = A delivery man in a plain brown uniform hurries up a garden walkway with one plain cardboard box.
+w_placa = The man stands on a front porch and holds a small hammer beside a small blank wooden sign on the wall, proud smile.
+campainha_dedo = Extreme close-up of a finger pressing a round brass doorbell button on a cream wall.
+escada_parede = A long aluminum ladder lying on the grass against the wall of a cream house beside a garage. Nobody in the picture.
+escada_janela = A long aluminum ladder leans against a cream house wall up to a small open upstairs window, seen from below. Nobody in the picture.
+ferramentas_chao = A shovel, a hammer and a screwdriver left lying on the grass beside a garage wall, sunny. Nobody in the picture.
+dutch_ri = Waist-up portrait of a lean man in his seventies with a deeply lined face, gray stubble, a flat brown cap and a tan corduroy jacket laughing heartily with his eyes closed, sunny street.
+caixa_cheia = A gray metal mailbox at the curb stuffed so full of blurred envelopes that its little door hangs open. Nobody in the picture.
+atendente_correio = A friendly post office clerk woman in a plain blue shirt stands behind a wooden counter with stacks of envelopes, no signs.
+ela_balcao_correio = a woman in her seventies with short silver hair and a mustard yellow sweater stands at a post office counter and receives a big bundle of letters tied with string.
+ela_notebook = a woman in her seventies with short silver hair and a mustard yellow sweater sits at a kitchen table in front of a plain gray laptop, seen from the side, blurred bright screen.
+vaso_flor = A terracotta flowerpot with red geraniums beside a front door on brick steps, sunny. Nobody in the picture.
+vaso_chave = Close-up of an older hand tilting a terracotta flowerpot, one brass house key lying on the brick underneath.
+tapete_chave = Close-up of the lifted corner of a brown doormat with one brass key lying underneath on brick. Nobody in the picture.
+pedra_chave = A strange shiny fake gray plastic rock lying among small natural stones in a flower bed. Nobody in the picture.
+dutch_pedra = a lean man in his seventies with a deeply lined face, gray stubble, a flat brown cap and a tan corduroy jacket holds a fake gray plastic rock in his palm and looks at it with an amused smile.
+w_trancado = The man stands in plaid pajamas outside a closed front door on a porch and pulls at the doorknob, embarrassed funny face.
+chave_dolores = Close-up of an older man's hand putting one brass key into an older woman's open palm.
+dolores_porta = a lively woman in her late seventies with curly white hair and a lavender cardigan stands in the open doorway of a white house with folded arms and a mischievous smile, big green hedge beside her.
+dolores_fala = a lively woman in her late seventies with curly white hair and a lavender cardigan sits on a sofa with a thick old photo album on her lap and talks excitedly, one hand in the air.
+lixo_calcada = Two gray trash cans at the curb in front of a cream one-story American house with a dark green front door and brick steps, sunny morning. Nobody in the picture.
+natal_tv = An older couple beside a Christmas tree looks delighted at a big new flat television with a red ribbon.
+caixa_tv = A huge flat cardboard television box with a colorful picture of a sunset leans against a trash can at the curb of a suburban street. No letters. Nobody in the picture.
+tesoura_caixa = Close-up of older hands cutting a big brown cardboard box with large scissors on a garage floor.
+toranja = Halved squeezed grapefruit skins on top of cut-up brown cardboard inside an open trash can, seen from above. Nobody in the picture.
+ladrao_vitrine = a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo strolls past trash cans at the curb with a shopping basket on his arm, looking interested, humorous.
+tesoura_papel = Close-up of older hands cutting a paper letter into thin strips with scissors over a bowl, blurred print.
+frasco_remedio = Close-up of one orange pill bottle with a blurred white label on a bathroom shelf. Nobody in the picture.
+carta_banco = One opened white envelope with a folded letter with completely blurred lines on a kitchen table beside eyeglasses. Nobody in the picture.
+ladrao_tv_pesada = a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo staggers across a lawn hugging a huge heavy flat television, sweating, humorous.
+ladrao_papel_camisa = Close-up of a man's hand sliding one folded white paper into the front of a gray hooded sweatshirt.
+lata_caida = One gray trash can lying on its side alone at the end of a driveway, empty street with neat lawns. Nobody in the picture.
+pes_praia = Two bare feet and an ocean beach with palm trees seen from a beach chair, bright sun.
+sobrinha_cel = Two young women in a cafe bend over one smartphone and laugh.
+album_pes = a woman in her seventies with short silver hair and a mustard yellow sweater sits at home on her sofa and proudly shows an open photo album to the camera.
+arbusto_alto = A cream house almost hidden behind huge overgrown green bushes that cover its front door and windows, sunny. Nobody in the picture.
+esposa_planta = A happy woman in a 1970s headscarf kneels in a front yard and plants a small green bush, warm faded sunlight.
+ladrao_arbusto = a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo crouches hidden behind a big green bush beside a house wall, only half of his face visible between the leaves.
+casa_aberta = a cream one-story American house with a dark green front door and brick steps with neatly trimmed low bushes and trees with high branches, a clear open view of the door, sunny. Nobody in the picture.
+roseira = A dense rosebush with red roses and big sharp thorns under a house window, sunny. Nobody in the picture.
+ladrao_espinho = a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo jumps up out of a rosebush under a window with a pained funny grimace, both hands on the seat of his pants.
+quintal_mato = A small house with a completely overgrown front yard, grass as tall as the porch, sad and neglected. Nobody in the picture.
+joelho_senhor = Close-up of an older man's bent knee with a white elastic bandage, he sits on a porch chair in shorts.
+cortador_menino = A cheerful teenage boy in a T-shirt pushes a red lawn mower across a front lawn, sunny.
+casa_noite_janela = A small house at night seen from the sidewalk, one big bright window without curtains shows a cozy living room with a table. Nobody in the picture.
+cinema_carros = An old drive-in movie theater at dusk with a glowing blank white screen and rows of old cars. Nobody in the picture.
+tabua_passar = An ironing board with a wrinkled shirt and an iron in the middle of a living room, evening lamp light. Nobody in the picture.
+mao_cortina = Close-up of an older hand pulling a heavy green curtain shut beside a glowing lamp, evening.
+menino_tesoura = A cheerful teenage boy in a T-shirt trims a thick green bush with garden shears and looks into the leaves.
+fechadura_porta = Close-up of three brass locks one above the other on a heavy dark oak front door, soft light. Nobody in the picture.
+mao_macaneta = Close-up of an older woman's hand gripping and rattling a brass doorknob, side view.
+arquivos_mesa = A government office desk with tall stacks of plain cardboard file folders and a desk lamp, blurred print. Nobody in the picture.
+pe_cabra = A rusty iron crowbar lying on a dusty wooden shelf with a small spider web. Nobody in the picture.
+porta_abre = A man's hand turning a brass doorknob, a dark green door already open by a small crack, sunlight.
+porta_entreaberta = A dark green front door of a cream house standing half open, a dark hallway behind it, quiet and uneasy, late afternoon. Nobody in the picture.
+ela_caixa_correio = a woman in her seventies with short silver hair and a mustard yellow sweater stands at a gray metal mailbox at the curb and looks through a few envelopes, her house far behind her.
+ela_tomates = a woman in her seventies with short silver hair and a mustard yellow sweater waters tall tomato plants with a green garden hose in a sunny back yard, happy.
+ladrao_entra = a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo slips quietly through an open front door into a bright hallway, seen from inside.
+mao_chave_porta = Close-up of an older hand turning a brass key in the lock of a dark green door.
+chave_avental = Close-up of a hand putting one brass key into the pocket of a red checkered kitchen apron.
+dutch_fundos = a lean man in his seventies with a deeply lined face, gray stubble, a flat brown cap and a tan corduroy jacket stands in a back yard and points with his wooden cane at the back of a cream house.
+porta_cozinha = An old thin white kitchen back door with a glass pane and a tiny cheap button lock in the knob. Nobody in the picture.
+cartao_fresta = Close-up of a hand sliding one plain blank white plastic card into the crack between a white door and its frame.
+porta_vidro = A big sliding glass patio door between a living room and a sunny garden, closed. Nobody in the picture.
+vassoura_corta = Close-up of older hands sawing a wooden broom handle with a small hand saw on a workbench.
+cabo_trilho = Close-up of a cut wooden broom stick lying flat in the bottom floor track of a closed sliding glass door. Nobody in the picture.
+w_meia_vassoura = The man stands in a kitchen and holds up a very short broom with a cut-off handle, proud funny face.
+garagem_porta_grande = A closed wide white garage door on a cream house, sunny. Nobody in the picture.
+porta_interna = A simple white inside door at the back of a tidy garage beside shelves with paint cans. Nobody in the picture.
+controle_visor = Close-up of a small plain gray garage door remote clipped on the sun visor of an old car. Nobody in the picture.
+ladrao_visor = a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo reaches through the open window of a parked blue sedan toward the sun visor, driveway behind.
+batente_porta = Close-up of a brass strike plate with two screws on a white wooden door frame, the door open. Nobody in the picture.
+parafusos_dois = One tiny brass screw and one very long steel screw lying side by side on a wooden workbench. Nobody in the picture.
+chave_fenda = Close-up of a hand driving a long screw into the brass plate of a white wooden door frame with a screwdriver.
+w_pijama = The man stands in plaid pajamas at a front door at night and holds the brass doorknob, proud funny smile, warm hallway lamp.
+rua_bonita = A beautiful rich suburban street with large houses and flowering trees, soft afternoon sun. Nobody in the picture.
+prataria = Shining silver forks, spoons and a silver teapot in an open wooden box with blue velvet. Nobody in the picture.
+janela_noite_aberta = A bedroom window open at night, a white curtain moves softly in the breeze, moonlight. Nobody in the picture.
+pino_janela = Close-up of a small metal pin pushed through a white wooden window frame. Nobody in the picture.
+nariz_janela = Close-up of a man's nose squeezed through the narrow gap of a barely open white window, humorous, night.
+chaves_mesa = Eight different brass and steel house keys spread in a row on a wooden table. Nobody in the picture.
+filho_chave = A smiling man in his forties in a blue sweater holds up one brass key on a front porch.
+faxineira = A friendly cleaning woman with yellow rubber gloves mops a sunny kitchen floor.
+encanador_banheiro = A plumber in blue overalls lies on his back under a bathroom sink and works on a pipe.
+chaveiro = A friendly locksmith in a gray work shirt kneels at a dark green front door and works on the lock.
+miolo_fechadura = Close-up of a small brass lock cylinder with a key in it lying in an open palm.
+teclado_garagem = Close-up of a small gray number keypad mounted beside a white garage door, blurred digits. Nobody in the picture.
+bolo_vela = A small round birthday cake with many burning candles on a kitchen table, dark room. No letters. Nobody in the picture.
+teclado_gasto = Extreme close-up of an old keypad with blank gray rubber buttons, four of them shiny and completely worn. Nobody in the picture.
+ladrao_teclado = a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo stands beside a garage door at dusk and points one finger at a small gray wall keypad, thinking.
+lampada_janela = One yellow table lamp glowing alone in the front window of a cream house at blue dusk, seen from the sidewalk. Nobody in the picture.
+lampada_mao = Close-up of an older hand switching on a yellow table lamp beside a window with packed suitcases behind.
+temporizador = A small plain white plug-in timer with a round dial in a wall outlet, a lamp cord plugged into it. Nobody in the picture.
+janela_quarto_luz = A small house at night with only one upstairs bedroom window glowing behind a curtain. Nobody in the picture.
+homens_radio = Two older men in shirts and suspenders argue loudly with waving hands at a radio studio table with two microphones.
+luz_sensor = A bright outdoor lamp above a white back door lights up a dark yard and a garden path at night. Nobody in the picture.
+ladrao_luz = a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo freezes in a back yard at night, blinded by a bright lamp, one arm in front of his eyes.
+ela_degrau_lixo = a woman in her seventies with short silver hair and a mustard yellow sweater walks down a well lit back step at night with a small white trash bag.
+cachorro_grande = A huge friendly brown dog sits on a front porch and looks at the camera with its tongue out. Nobody in the picture.
+ladrao_cachorro = a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo stands stiff in front of a garden gate and stares nervously at a large dog behind it.
+cachorro_sofa = a woman in her seventies with short silver hair and a mustard yellow sweater sits on a sofa and pets a small sleepy white dog on her lap.
+tigela_cachorro = A gigantic blank steel dog bowl full of water on a back door step beside a chewed bone. Nobody in the picture.
+cachorrinho = A tiny funny chihuahua stands behind a gigantic steel dog bowl on a porch step and looks at the camera. Nobody in the picture.
+placa_jardim = A small plain blank blue yard sign on a metal stake in a flower bed in front of a cream house. No letters. Nobody in the picture.
+espantalho = A friendly straw scarecrow with a hat and a plaid shirt stands in a green vegetable field, wide sky. Nobody in the picture.
+corvo_espantalho = A big black crow sits calmly on the hat of a straw scarecrow in a vegetable field. Nobody in the picture.
+painel_alarme = Close-up of a plain white home alarm panel with a small blank green screen on a hallway wall, one finger touching it.
+ladrao_vai_embora = a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo walks away down a suburban sidewalk with his shoulders hanging, seen from behind.
+casaco_alarme = A long red woman's coat hangs on a hook and half covers a plain white alarm panel on a hallway wall. Nobody in the picture.
+campainha_camera = Close-up of a modern plain black video doorbell with a round button beside a dark green front door. No letters. Nobody in the picture.
+ela_poltrona_cel = a woman in her seventies with short silver hair and a mustard yellow sweater sits in a pink bathrobe in an armchair and looks at a smartphone in her hand, amused smile.
+bateria_carrega = A plain black video doorbell lies on a kitchen counter with one white charging cable plugged in. Nobody in the picture.
+w_pergunta = Waist-up portrait of the man turned to the side, asking a question with one open hand, leafy sidewalk behind him.
+dolores_cortina = a lively woman in her late seventies with curly white hair and a lavender cardigan peeks out from behind a white lace curtain at a window with narrowed curious eyes, seen from outside.
+vizinhas_cerca = a lively woman in her late seventies with curly white hair and a lavender cardigan and a woman in her seventies with short silver hair and a mustard yellow sweater lean on a white picket fence and gossip with wide eyes, sunny.
+w_cortina = The man peeks out from behind a living room curtain with one curious eye and a funny smile.
+estranho_rua = A stranger in a dark jacket walks alone along a quiet sunny suburban street, seen from a front porch.
+ela_acena = a woman in her seventies with short silver hair and a mustard yellow sweater stands on her front lawn and waves with one hand high and a big friendly smile.
+homem_mapa = A friendly lost man in a light jacket on a suburban sidewalk holds an unfolded paper map with blurred lines.
+ladrao_surpreso = Close portrait of a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo caught by surprise with wide eyes, suburban street behind him.
+policial_mesa = A friendly woman police officer in a plain dark blue uniform sits at a desk and talks into one telephone receiver.
+senhores_banco = Two older men sit on a park bench and whisper to each other with worried faces.
+funeral_cafe = Older people in dark clothes stand with coffee cups in a church hall and talk quietly.
+colete_porta = a man in his forties with a plain white hard hat and a plain orange safety vest stands on brick steps at a dark green front door with a clipboard and a serious face.
+torneira_pinga = Close-up of one drop of water falling from an old brass outdoor faucet. Nobody in the picture.
+ela_porta_duvida = a woman in her seventies with short silver hair and a mustard yellow sweater stands in her half open front door with folded arms and a doubtful face, seen from outside.
+escada_porao = Steep wooden stairs lead down into a dim basement with one bare light bulb. Nobody in the picture.
+colete_torneira = a man in his forties with a plain white hard hat and a plain orange safety vest turns on an old basement faucet and cups one hand behind his ear, listening, dim basement.
+ladrao_gaveta = a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo stands in a sunny bedroom and pulls open the top drawer of a wooden dresser.
+senhora_chicago = A worried woman in her seventies with gray curls and a blue dress sits alone at a kitchen table, one hand on her cheek.
+capacete_degrau = A plain white hard hat lying alone on brick porch steps, long evening shadow. Nobody in the picture.
+caixa_joias_vazia = An open empty wooden jewelry box with red velvet on a bedroom dresser. Nobody in the picture.
+eletricista_nega = An electric company worker woman in a plain blue helmet shakes her head with one raised palm, a utility truck blurred behind.
+telefone_parede = A worried man in his seventies in a plaid shirt talks into one beige telephone receiver in his kitchen.
+cidade_casas = A row of old brick row houses with stone steps in a big American city, spring trees. Nobody in the picture.
+falso_terno = A smooth man in a cheap gray suit stands at a brick house door and offers one plain blank white card.
+martelo_juiz = A wooden judge's gavel on a dark wooden bench in an empty courtroom, soft light. Nobody in the picture.
+ela_porta_firme = a woman in her seventies with short silver hair and a mustard yellow sweater stands in her front doorway and holds up one open palm, polite but firm smile.
+primo_fone = A sly man with a thin mustache and a loud flowered shirt sits in a messy back room with his feet on a desk and grins into one telephone receiver.
+operario_espera = A relaxed utility worker woman in a plain hard hat sits on brick porch steps and drinks coffee from a thermos cup.
+colete_pressa = a man in his forties with a plain white hard hat and a plain orange safety vest waves his arms wildly at a dark green front door with an exaggerated panicked face, humorous.
+rua_gas = Neighbors in coats stand together outside on the far sidewalk of a suburban street at evening and wait calmly.
+telhado_homem = A man in a tool belt stands in a front yard and points up at the roof of a cream house with a worried fake face.
+ela_olha_cima = a woman in her seventies with short silver hair and a mustard yellow sweater stands on her lawn and looks up at the sky with one hand shading her eyes.
+moca_porta = A sweet young pregnant woman in a light blue dress stands at a front door with a shy smile, one hand on her belly.
+copo_agua = One clear glass of cold water on a wooden tray, sunlight. Nobody in the picture.
+estatua = A gray stone statue of a stern old woman in a garden, ivy behind it. Nobody in the picture.
+jarra_varanda = A big glass pitcher of ice water with lemon slices and one glass on a small porch table, sunny. Nobody in the picture.
+gaveta_joias = The open top drawer of a wooden bedroom dresser with pearl necklaces and gold rings among folded scarves. Nobody in the picture.
+armario_vassouras = An open narrow broom closet with a mop, a bucket and folded rags, dull light. Nobody in the picture.
+w_boca = Tight portrait of the man pressing one finger to his closed lips with raised eyebrows, playful.
+aspirador = An old upright green vacuum cleaner in a dark closet, humorous proud lighting. Nobody in the picture.
+gato_porta = A fat orange cat sits in a half open front door and looks out calmly. Nobody in the picture.
+ela_volta_calcada = a woman in her seventies with short silver hair and a mustard yellow sweater hurries away from her house along the walkway toward the neighbor's house, looking worried.
+w_mao_peito = Close portrait of the man with one hand on his heart and a warm caring smile, soft light.
+homem_taco = An older man in striped pajamas creeps down a dark staircase with a golf club raised, nervous.
+criado_mudo = A bedroom nightstand at night with a small lamp, a dark smartphone and a set of car keys beside eyeglasses. Nobody in the picture.
+chave_botao = Close-up of a thumb pressing the round red button on a plain black car key remote, night light.
+carro_farois = A parked blue sedan in a driveway at night with all its headlights and turn signals flashing bright. Nobody in the picture.
+rua_acesa = A suburban street at night where every window of every house is lit up and people look out of their doors.
+w_medalha = The man stands proudly with a big plain gold medal on a red ribbon around his neck, funny disappointed face.
+dutch_walk = a lean man in his seventies with a deeply lined face, gray stubble, a flat brown cap and a tan corduroy jacket walks alone down a leafy sidewalk in low golden sun, head bowed, seen from the side.
+torta_balcao = A golden homemade cherry pie on a kitchen counter under a small lamp at night, a folded blank white note leaning on it. Nobody in the picture.
+dutch_pensa = Close portrait of a lean man in his seventies with a deeply lined face, gray stubble, a flat brown cap and a tan corduroy jacket looking into the distance with wet eyes and a small sad smile, golden light.
+ceia_mesa = An older couple eats supper together at a small kitchen table under a warm lamp, seen through the window from outside at dusk.
+cerca_alta = A very high gray concrete wall with a steel gate in front of a house, cold light. Nobody in the picture.
+ela_janela_sorri = a woman in her seventies with short silver hair and a mustard yellow sweater smiles out of a warmly lit front window with an open curtain and flowers, dusk.
+casa_halloran = A perfectly tidy light blue house with a white front door, low trimmed bushes and a red car in the driveway, a big round green hedge across the street. Nobody in the picture.
+casal_carro = An older couple in good coats gets into a red car in the driveway of a light blue house, early evening.
+restaurante_casal = An older couple in good clothes laughs over dinner in a cozy small restaurant.
+casa_assaltada = A ransacked living room with open drawers and clothes on the floor, evening light. Nobody in the picture.
+dutch_atravessa = a lean man in his seventies with a deeply lined face, gray stubble, a flat brown cap and a tan corduroy jacket crosses an empty suburban street with his wooden cane toward a thick green hedge, seen from behind.
+dutch_cerca = a lean man in his seventies with a deeply lined face, gray stubble, a flat brown cap and a tan corduroy jacket stands beside a thick green hedge taller than his waist and rests one hand on it.
+dutch_aponta_casa = a lean man in his seventies with a deeply lined face, gray stubble, a flat brown cap and a tan corduroy jacket stands beside a green hedge and points across the street at a light blue house.
+vista_cerca = View through a small gap in dense green leaves toward a light blue house with a white front door and a driveway across the street. Nobody in the picture.
+estadio_beisebol = View from the stands of a sunny small-town baseball field, a hot dog in the foreground.
+dutch_olha_baixo = a lean man in his seventies with a deeply lined face, gray stubble, a flat brown cap and a tan corduroy jacket bends forward and looks down into a thick green hedge, serious face.
+camera_longe = A thick green hedge at a sidewalk with one small dark round lens barely visible between the leaves. Nobody in the picture.
+camera_perto = Close-up of a small black camera with one round glass lens hidden deep between green leaves, wrapped in green tape. Nobody in the picture.
+camera_fita = Extreme close-up of a small camera wrapped in dull green tape with a few fake green plastic leaves stuck on it, lying on a branch. Nobody in the picture.
+ladrao_sofa = a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo lies back on a shabby sofa with his feet up on a table and looks at a smartphone, bored smile.
+ladrao_cel_casa = Over the shoulder of a man in a gray hood, a smartphone in his hand shows a picture of a light blue house with a white front door.
+relogio_parede = A plain round wall clock without numbers on a cream kitchen wall, late light. Nobody in the picture.
+w_serio = Tight portrait of the man looking straight into the camera with a serious caring face, dusk street behind him.
+california_rua = A sunny California suburban street with palm trees, tile-roofed houses and green hedges, mountains behind. Nobody in the picture.
+jardineiro = A gardener in a straw hat trims a tall green hedge with garden shears and stops, surprised at something inside.
+celular_fita = An old black cell phone wrapped in dull green tape with small green plastic leaves, held in a gardener's gloved hand.
+gaveta_celular = An open kitchen drawer with an old flip phone, batteries, rubber bands and tangled cables. Nobody in the picture.
+policial_folheto = A friendly police officer in a plain dark blue uniform hands one blank green paper sheet to a woman in her seventies with short silver hair and a mustard yellow sweater at a garden gate.
+cercas_rua = A row of thick green hedges along a sidewalk opposite a row of houses, morning light. Nobody in the picture.
+w_ombros = Waist-up portrait of the man shrugging with both palms up, honest face, green hedge behind him.
+ela_dorme = a woman in her seventies with short silver hair and a mustard yellow sweater sleeps peacefully in bed under a flowered quilt, soft moonlight.
+mansao = A huge white hillside mansion with a pool and palm trees at golden hour. Nobody in the picture.
+criancas_bicicleta = Children ride bicycles down a safe sunny suburban street and laugh.
+senhor_cachorro = An older man in a red jacket walks a brown and white beagle on a leash past green hedges, morning.
+cachorro_para = A brown and white beagle on a leash stops stiffly on a sidewalk and stares at a green hedge. Nobody in the picture.
+cachorro_arbusto = A brown and white beagle pushes its nose deep into a thick green hedge, seen from the side. Nobody in the picture.
+ela_costas_porta = a woman in her seventies with short silver hair and a mustard yellow sweater stands on her porch with her back to a dark green front door and looks out thoughtfully toward the street.
+vista_porta_rua = View from inside an open front door over a porch and a lawn to a thick green hedge and a tree across the street. Nobody in the picture.
+w_disfarca = The man strolls along a sidewalk past a green hedge, whistling and looking up innocently, humorous.
+cerca_aparada = A freshly trimmed very low thin green hedge with cut branches on the lawn beside garden shears. Nobody in the picture.
+sanduiche_cerca = A wrapped sandwich balanced on top of a very low neatly trimmed green hedge, humorous. Nobody in the picture.
+w_dois = Waist-up portrait of the man holding up one index finger with an excited smile, sunny front porch behind him.
+carro_volta = A blue sedan turns around a corner of a leafy suburban street and comes back toward the camera, sunny.
+w_oculos = The man sits in the driver's seat of a car and pats his jacket pockets, a pair of eyeglasses missing, funny forgetful face.
+w_heroi = The man stands on a front lawn with a red bath towel tied like a hero cape around his neck, hands on his hips, proud.
+calendario = A plain wall calendar page that is only an empty grid of squares without letters or numbers, one square circled in thick red marker. Nobody in the picture.
+vizinhas_prancheta = a lively woman in her late seventies with curly white hair and a lavender cardigan walks across a lawn with a wooden clipboard and inspects a front door with a strict funny face.
+vizinha_sozinha = A lonely woman in her eighties in a gray shawl looks out of a window and smiles softly.
+placa_rua = A blank green street sign on a pole at a leafy suburban corner, plain empty surface. Nobody in the picture.
+porta_fechada_dentro = The inside of a dark green front door, closed and locked, in a cozy hallway with drawn curtains at evening. Nobody in the picture.
+sala_tv_escura = A dark living room at night with a huge switched-off black flat television on the wall and one tiny red light. Nobody in the picture.
+w_aponta = Waist-up portrait of the man pointing one finger to the side with a playful smile, dark living room behind him.
+w_cerca = The man with a wooden clipboard in one hand looks over the top of a big green hedge, only head and shoulders visible, funny smile.
+
+[estilo]
+Candid color photograph, natural light that fits the scene, moss green, cream and russet color palette, clean simple composition, plain unmarked surfaces, sharp main subject, fine film grain, natural skin texture.
+
+[sons]
+arbusto_porta = passaros -36 amb
+rua_cerca = passaros -38 amb
+compras_passa = papel -29
+giz_x = lapis -27
+tinta_agua = vento -38 amb
+papel_macaneta = papel -28
+papel_molhado = chuva -36 amb
+mao_tira_papel = rasga -28
+janela_velha = grilos -36 amb
+golfe = passaros -37 amb
+carro_sai = carro -30
+inglaterra_rua = chuva -35 amb
+jornal_senhor = pagina -28
+caderno_mao = escreve -28
+mao_descola = rasga -30
+ladrao_passa_chuva = chuva -34 amb
+macaneta_verde = chaves -31
+ela_abre_porta = porta -26
+vizinhas_trocam = riso -30
+vizinhas_cerca = riso -30
+punho_porta = porta -22
+ladrao_sorri_porta = campainha -29
+panela_barulho = martelo -30
+relogio_rua = relogio -32 amb
+lanterna_noite = grilos -36 amb
+igreja_gente = sino_igreja -31
+casa_vazia_dentro = relogio -34 amb
+radio_mesa = conversa -37 amb
+chaves_gancho = chaves -29
+vizinho_estaciona = motor -33
+neve_garagem = vento -35 amb
+ambulancia = estrada -35 amb
+ferragem = sinos -32
+campainha_dedo = campainha -25
+pacote_porta = porta -30
+caixa_cheia = passaros -37 amb
+tesoura_caixa = rasga -28
+tesoura_papel = rasga -27
+pes_praia = lago -32 amb
+casa_noite_janela = grilos -36 amb
+mao_macaneta = porta -26
+mao_chave_porta = chaves -26
+ela_tomates = torneira -34
+vassoura_corta = martelo -34
+chave_fenda = martelo -31
+w_pijama = grilos -38 amb
+prataria = xicara -30
+chaves_mesa = chaves -28
+encanador_banheiro = torneira -34
+homens_radio = conversa -33 amb
+luz_sensor = grilos -36 amb
+cachorro_grande = latido -28
+ladrao_cachorro = latido -27
+cachorrinho = latido -32
+campainha_camera = campainha -29
+dolores_cortina = relogio -36 amb
+funeral_cafe = cafe -36 amb
+torneira_pinga = torneira -34
+colete_torneira = torneira -30
+ladrao_gaveta = gaveta -26
+gaveta_joias = gaveta -27
+martelo_juiz = martelo -25
+telefone_parede = telefone_velho -31
+copo_agua = xicara -29
+gato_porta = miau -28
+carro_farois = buzina_barco -36
+rua_acesa = conversa -37 amb
+torta_balcao = grilos -37 amb
+restaurante_casal = cafe -35 amb
+casal_carro = carro -30
+estadio_beisebol = aplauso -33
+vista_cerca = vento -36 amb
+camera_longe = vento -36 amb
+relogio_parede = relogio -32 amb
+california_rua = passaros -37 amb
+cachorro_arbusto = latido -34
+criancas_bicicleta = riso -31
+gaveta_celular = gaveta -28
+sala_tv_escura = relogio -35 amb
+calendario = pagina -28
+prancheta = lapis -27
+
+[musicas]
+Marty_Gots_a_Plan -19
+Laid_Back_Guitars -18
+Investigations -20
+Somewhere_Sunny_(ver_2) -18
+Bass_Walker -19
+George_Street_Shuffle -19
+Thinking_Music -19
+Backbay_Lounge -19
+Heartwarming -19
+
+[listas]
+codigo = The “<b>secret code</b>” | X means this | A circle means that
+pontos = How to keep <b>score</b> | It’s fine;0 | It could be better;1 | Uh oh;2
+tintas = The paint on <b>your lawn</b> | Red;electric | Yellow;gas | Blue;water | Orange;telephone | Green;sewer | White;digging here
+porta = Say it <b>through the door</b> | “Who is it?” | “No, thank you.” | “<b>We</b> don’t want any.”
+garagem = The <b>driveway</b> | Always empty;1 point | There’s a car;0 points
+pacote = What the box <b>tells him</b> | It came;11:00 | It’s still there;3:00
+medidas = The <b>bushes</b> | Bushes;down to your waist | Branches;up over your head
+portas = The <b>locks</b> | All of them locked;0 | One open;2 | Two open;4
+lampada = The same <b>lamp</b> | On at suppertime | On at midnight | On at noon
+ligue = A man from <b>the company</b> | Shut the door | Lock it | Find your water bill | Call the number on the bill
+nove = Nine <b>stops</b> | Sidewalk | Doorknob | Driveway | Porch | Trash | Bushes | Locks | Lights | The man in the vest
+halloran = Everything <b>right</b> | Bushes down;✓ | Stick in the track;✓ | Paper off the door;✓ | Radio going;✓
+meses = California, <b>2026</b> | May;across from a house that was robbed | June;another town | September;another one
+onde = Look <b>here</b> | The hedge across the street | The flower box | The tree
+achou = If you <b>find one</b> | Don’t touch it | Walk on by | Go inside | Call the police
+placarfinal = Your <b>score</b> | 3 or under;go have your supper | About 6;you’ve got a Saturday | 9 or better;start with the locks
+geladeira = On <b>the refrigerator</b> | Paper on the door: take it down | A knock: talk, don’t open | Cut up the boxes, cut down the bushes | Every lock, at nine o’clock | A man in a vest: call the company | Look in the hedge, across the street
+
+[cor]
+#FFB168
