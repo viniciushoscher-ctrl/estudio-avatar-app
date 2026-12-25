@@ -21,23 +21,23 @@ Menus shown are for iOS 27.
 ## Chapters
 
 0:00 The number at the top of the page
-1:46 Three hiding places: What's on the screen
-4:26 A: The airline
-6:29 B: The bank
-7:53 C: The cruise, the hotel, the trip
-9:07 C again: The computer, the printer, the phone
-11:40 D: The delivery
-13:00 E: The electric company
-14:20 Halfway: Look at your page
-15:10 G: The government
-17:06 H: The health plan
-18:09 I: The internet and the TV
-19:31 S: The store
-20:57 The ones with no number: Nobody's home
-23:15 Four signs: You've got the wrong man
-24:53 If you already called one: Start here
-26:13 The last place: It's in your hand
-28:48 On the refrigerator: All of it
+1:42 Three hiding places: What's on the screen
+4:35 A: The airline
+6:36 B: The bank
+8:08 C: The cruise, the hotel, the trip
+9:15 C again: The computer, the printer, the phone
+11:53 D: The delivery
+13:12 E: The electric company
+14:38 Halfway: Look at your page
+15:27 G: The government
+17:29 H: The health plan
+18:40 I: The internet and the TV
+19:54 S: The store
+21:16 The ones with no number: Nobody's home
+23:37 Four signs: You've got the wrong man
+25:18 If you already called one: Start here
+26:30 The last place: It's in your hand
+28:55 On the refrigerator: All of it
 
 ## 📚 Sources
 
