@@ -135,15 +135,15 @@ AC = {1: ["go chat99"], 2: ["go codigo99"], 3: ["go apple99", "desce Walt’s Wa
  16: ["go nomes99", "desce iPhone\u200b\u200b", "tap iPhone\u200b @Tap", "hl Model @tell"], 17: ["go apple99", "hl Old iPad", "tap Old iPad @tap", "hl Codes note @underneath", "hl Remove from Account @Remove", "tap Remove from Account @tap#1"],
  21: ["go settings", "tap General @General", "desce Transfer or Reset iPhone @bottom", "tap Transfer or Reset iPhone @Reset", "hl Erase All Content and Settings @Erase"],
  25: ["go settings", "tap Apps @Apps", "tap Messages @Messages", "hl Text Message Forwarding @Forwarding"], 26: ["go fwd99", "hl Den Computer @Den"], 27: ["go fwd99", "off Den Computer @switch"],
- 31: ["go azul99", "corta verde99 @And"], 32: ["go apple99", "hl Den Computer"], 34: ["go azul99", "corta banco99t @green"], 39: ["go butch99"],
+ 31: ["go azul99", "corta verde99 @without"], 32: ["go apple99", "hl Den Computer"], 34: ["go azul99", "corta banco99t @green"], 39: ["go butch99"],
  41: ["go msg99", "tap Send & Receive @Send", "hl Addresses @Every", "hl harold@example.com @somebody", "corta sr99b @tap#1"], 42: ["go srdele99", "hl (555) 010-0117"],
  43: ["go signin99", "hl Two-Factor Authentication @Two-Factor", "corta tfa99 @That's", "hl +1 (555) 010-0186 @locked"], 47: ["go exame99"],
  49: ["go settings", "tap Notifications @Notifications", "tap Show Previews @Show", "check When Unlocked @When", "corta oculta99 @message"], 50: ["go ocultab99"],
  56: ["go alerta99", "hl Don’t Allow @If"], 57: ["go alerta99", "hl Map", "corta alerta99 @No", "hl Don’t Allow @don't#1"],
  60: ["go relog99", "desce Walt’s Old Watch", "hl Walt’s Watch", "hl Walt’s Old Watch @two", "tap Walt’s Old Watch @Tap", "hl Remove from Account @remove"], 64: ["go barco99"],
- 65: ["go msg99", "tap Keep Messages @Keep", "hl Forever @Forever", "hl 1 Year @one"], 66: ["go keep99", "hl Forever"], 67: ["go apagadas99", "hl Days @thirty", "hl Delete All @throw"], 68: ["go banco99t", "corta busca99 @Look", "hl Search @search"],
+ 65: ["go msg99", "tap Keep Messages @Keep", "hl Forever @Forever", "hl 1 Year @one"], 66: ["go keep99", "hl Forever"], 67: ["go apagadas99", "hl Days @thirty", "hl Delete All @embarrassed"], 68: ["go banco99t", "corta busca99 @Look", "hl Search @search"],
  73: ["go general", "tap AirPlay & Continuity @AirPlay", "tap iPhone Mirroring @iPhone", "hl Den Computer @name", "hl Recent Use @when"], 80: ["go casa99", "tap Kitchen Speaker @speaker", "hl Personal Requests @Personal", "off Personal Requests @turn"],
- 85: ["go linda99"], 87: ["go foto99", "tap Share @share", "hl AirPlay @AirPlay"], 89: ["go focus99", "on Do Not Disturb"], 91: ["go azul99"], 99: ["go estranho99", "hl Skyler’s iPhone"],
+ 85: ["go linda99", "hl Dottie @tell"], 87: ["go foto99", "tap Share @share", "hl AirPlay @AirPlay"], 89: ["go focus99", "on Do Not Disturb"], 91: ["go azul99"], 99: ["go estranho99", "hl Skyler’s iPhone"],
  104: ["go settings", "tap Privacy & Security @Privacy", "tap Safety Check @Safety", "hl Manage Sharing & Access @Manage"], 105: ["go safetycheck", "hl Emergency Reset"], 107: ["go apple99", "desce Sign Out"],
  115: ["go settings", "tap Bluetooth @Bluetooth", "hl RENTAL SUV @every", "tap RENTAL SUV @Tap", "hl Forget This Device @Forget"], 121: ["go falsa99"]}
 T["foto99"]["html"] = T["foto99"]["html"].replace("data-l='Share'", 'data-l="Share" data-go="folha99"')

@@ -48,7 +48,7 @@
 11 :In img helen in "He had to<br><b>talk Helen</b> into it"
 11 :But img tablet_mesa in "With <b>your screen</b>,<br>he doesn’t talk"
 11 :He img olha_baixo in "He only has to<br><b>look down</b>"
-12 . placar 0/10 "<i>PHONE 1</i>The <b>old iPad</b>"
+12 . placar 0/10 "<i>PHONE 1</i>&ensp;The <b>old iPad</b>"
 12 :It img tablet_velho in "It got<br><b>slow</b>…"
 12 :old#1 img tablet_gaveta dir z1.15 "Into the<br><b>drawer</b>"
 12 :Or img neto_tablet dir z1.15 "Or to a<br><b>grandson</b>"
@@ -93,7 +93,7 @@
 22 :charge#1 img reciclagem in "Won’t <b>charge</b>?"
 22 :dead#1 img telefone_velho99 esq z1.1 "Still a name<br><b>on the list</b>"
 23 . sub sub-2
-24 . placar 1/10 "<i>PHONE 2</i>The <b>forwarding</b> switch"
+24 . placar 1/10 "<i>PHONE 2</i>&ensp;The <b>forwarding</b> switch"
 24 :There's img telefonista dir z1.2 "It sends<br><b>a copy</b>"
 24 :It's img tablet_mesa esq z1.1 "Nice, if it’s<br><b>your</b> screen"
 24 :You img loja_vendedor in "Maybe somebody<br><b>turned it on</b>"
@@ -141,7 +141,7 @@
 35 :And#2 numero 9 "phones on <b>nine tables</b>"
 36 . img igreja99 in "The<br><b>church</b> rule"
 36 :if img pastor dir z1.2 "Would you say<br>it <b>at church</b>?"
-37 . placar 2/10 "<i>PHONE 3</i>The <b>shared</b> account"
+37 . placar 2/10 "<i>PHONE 3</i>&ensp;The <b>shared</b> account"
 37 :It's img marido_torrada in "It’s eating<br><b>toast</b>"
 37 :When img loja_vendedor dir z1.15 "“Just use<br>the <b>same account</b>”"
 37 :both img dois_celulares_iguais in "Two phones.<br><b>One account.</b>"
@@ -181,7 +181,7 @@
 46 . placar 3/10 "Click. <b>Seven left</b>"
 46 :I'm img casal_danca dir z1.15 "No <b>secrets</b><br>needed"
 46 :I'm#1 img lanchonete_celular in "<b>His</b> phone<br>at the diner"
-47 . placar 3/10 "<i>PHONE 4</i>The <b>table</b>"
+47 . placar 3/10 "<i>PHONE 4</i>&ensp;The <b>table</b>"
 47 :It's img celular_mesa in "Face <b>up</b>"
 47 :A#1 fone "For the whole<br><b>restaurant</b>"
 48 . img w_letras in "We made the letters<br><b>bigger</b>"
@@ -223,7 +223,7 @@
 57 :Go#1 img w_dedo99 dir z1.2 "Did <b>I</b><br>just sign in?"
 57 :No? fone "No? Then<br><b>Don’t Allow</b>"
 57+ . walt v07/fala-080 If a message makes you hurry, slow down.
-58 . placar 4/10 "<i>PHONE 5</i>The <b>watch</b>"
+58 . placar 4/10 "<i>PHONE 5</i>&ensp;The <b>watch</b>"
 58 :If img pulso_relogio in "It gets your<br><b>texts, too</b>"
 58 :But img gaveta_relogio in "Where’s the<br><b>old one</b>?"
 58 :or img pulso_outro in "On <b>whose</b><br>wrist?"
@@ -269,7 +269,7 @@
 69 :You've img telefone_escuro esq z1.1 "You’ve<br><b>sat</b> in it"
 69 :It#1 img irma_hoje esq z1.1 "It knows<br><b>your sister</b>"
 69 :And#1 img aperto_mao in "Maybe you<br><b>sold it</b>"
-70 . placar 5/10 "<i>PHONE 6</i>The <b>computer</b>"
+70 . placar 5/10 "<i>PHONE 6</i>&ensp;The <b>computer</b>"
 70 :It#1 img tela_espelho in "Your <b>whole</b><br>iPhone"
 70 :You img mao_mouse in "With<br><b>the mouse</b>"
 70 :And img celular_carrega in "Locked, in the<br><b>next room</b>"
@@ -295,7 +295,7 @@
 75 :It's img lavabo in "A guest<br><b>bathroom</b>"
 76 . placar 6/10 "Click. <b>Four left</b>"
 76 :If img w_sorri99 in "No Mac?<br><b>That one’s free</b>"
-77 . placar 6/10 "<i>PHONE 7</i>The <b>kitchen speaker</b>"
+77 . placar 6/10 "<i>PHONE 7</i>&ensp;The <b>kitchen speaker</b>"
 77 :If img alto_falante in "It <b>reads</b><br>your texts"
 77 :You img maos_louca in "“Read my<br><b>messages</b>”"
 78 . img cozinha_gente in "For <b>anybody</b><br>in the kitchen?"
@@ -321,7 +321,7 @@
 82 :grandchildren img criancas_cozinha dir z1.15 "After the<br><b>grandchildren</b>"
 83 . placar 7/10 "Click. <b>Three left</b>"
 83 :And img falantes_outros in "Another brand?<br><b>Ask it</b>"
-84 . placar 7/10 "<i>PHONE 8</i>The <b>television</b>"
+84 . placar 7/10 "<i>PHONE 8</i>&ensp;The <b>television</b>"
 84 :This img avo_tv in "It happens to<br><b>grandfathers</b>"
 84 :So img tv_lago in "The lake,<br><b>60 inches wide</b>"
 84 :And img irma_digita in "Then your sister<br><b>writes</b>"
@@ -344,7 +344,7 @@
 89 . placar 8/10 "Click. <b>Two left</b>"
 89 :The fone "Do Not<br><b>Disturb</b>"
 89 :Then img irma_digita dir z1.15 "Say whatever<br><b>you like</b>"
-90 . placar 8/10 "<i>PHONE 9</i>The <b>phone company</b>"
+90 . placar 8/10 "<i>PHONE 9</i>&ensp;The <b>phone company</b>"
 90 :A img conta_papel in "Can he <b>read</b><br>my texts?"
 90 :If img filho_conta in "On your<br><b>son’s</b> plan"
 91 . lista conta 1
@@ -406,7 +406,7 @@
 106 . img mulher_janela in "This part’s<br><b>serious</b>"
 106 :If img mulher_janela dir z1.15 "Afraid of them?<br><b>Don’t hang up yet</b>"
 106 :Talk numero 800-799-7233 "National <b>Domestic Violence</b> Hotline"
-107 . img chaves99 in "<i>PHONE 10</i>Get<br><b>your keys</b>"
+107 . img chaves99 in "<i>PHONE 10</i>&ensp;Get<br><b>your keys</b>"
 107 :I fone "Not on <b>any</b> list<br>in here"
 107 :I#1 img banco_carro in "You’ve <b>sat</b><br>in it"
 107 :Have#1 img w_dedo99 in z1.35 "Have you<br><b>got it</b>?"
@@ -476,18 +476,18 @@
 
 [imagens]
 w_bocal = The man stands by an old black wall telephone and covers the mouthpiece of the receiver with one hand, suspicious raised eyebrow, country kitchen, waist-up.
-irma_antiga = A smiling woman in her sixties in a 1950s house dress talks on a black rotary telephone in a sunny farmhouse hallway.
+irma_antiga = A smiling woman in her sixties in a 1950s house dress holds one single black telephone receiver to her right ear, her left hand rests on her lap, sunny farmhouse hallway.
 gancho = Extreme close-up of a black telephone receiver resting on its cradle on a wooden hallway table, morning light. Nobody in the picture.
 vizinha_escuta = A nosy older woman in a 1950s flowered dress and hair curlers listens secretly to a black telephone receiver at her ear, one hand over the mouthpiece, sly look, dim hallway.
 tablet_gaveta = A half open wooden bedroom drawer with socks and one tablet computer with a softly glowing blank screen lighting up the inside, dark room. Nobody in the picture.
-hacker99 = A person in a dark hooded sweatshirt sits in front of a laptop in a dark basement, face hidden in shadow, green glow.
+hacker99 = A person in a dark hooded sweatshirt types on a black keyboard in a dark basement, seen from behind over the shoulder, face hidden, green glow from an old monitor.
 neto_tablet = A ten year old boy lies on a carpet and plays on a tablet computer, bright living room, happy.
 sobrinho_pc = A young man in his twenties with a mustache works on an older silver laptop with a blank lid at a messy desk.
 aparelhos_mesa = Several old plain electronic devices on a wooden table: a tablet, an old laptop, a flip phone and a wristwatch, soft daylight. Nobody in the picture.
 telefonista = A 1950s telephone operator woman with a headset plugs one cable into a large wooden switchboard full of cables, seen from the side.
 postes = Wooden telephone poles with wires along a country road, four small farmhouses far apart, golden evening light. Nobody in the picture.
 pastor = An elderly minister in a black suit with a white collar stands in front of a small white wooden church and looks sternly at the camera.
-telefone_parede = An antique wooden wall telephone with two brass bells and a crank on a cream farmhouse wall. Nobody in the picture.
+telefone_parede = An old black rotary telephone mounted on a cream farmhouse kitchen wall, its receiver hanging on the hook, coiled cord. Nobody in the picture.
 sala_antiga = A cozy 1950s farmhouse living room with a black rotary telephone on a small round table with a lace cloth, sunlight. Nobody in the picture.
 homem_escuta = A guilty looking farmer in overalls holds a black telephone receiver to his ear and looks over his shoulder, 1950s kitchen.
 avo_pano = An old grandmother in an apron presses a striped dish towel over the mouthpiece of a black wall telephone receiver, mischievous smile.
@@ -511,11 +511,11 @@ olha_baixo = A middle-aged man on a couch glances down at a tablet computer in h
 tablet_velho = An old scratched tablet computer with a cracked corner and a dark screen on a dusty shelf. Nobody in the picture.
 w_espera99 = The man sits in a wooden kitchen chair with a coffee mug in his hands, waiting patiently, kind smile, sunny window.
 senhora_conta99 = An older woman with a silver bob counts on her fingers, looking up, amused, sunny kitchen.
-telefone_velho99 = An old small smartphone with a round button under a dark screen, lying on a wooden desk. Nobody in the picture.
+telefone_velho99 = One old small white smartphone standing upright against a stack of books, tall narrow shape, dark screen, one round button below the screen. Nobody in the picture.
 w_contas = The man sits at a desk with a small pile of plain paper bills and scratches his head, comic puzzled look.
 sombra_celular = Silhouette of an unknown person holding a glowing smartphone in a dark doorway, mysterious.
 cadeado99 = A closed brass padlock on a dark green wooden door, sharp detail, sunlight. Nobody in the picture.
-porta_fechada99 = A closed solid front door with a brass lock and a wet doormat, evening. Nobody in the picture.
+porta_fechada99 = A closed dark green front door with a brass lock and handle, close-up of the lock, evening light. Nobody in the picture.
 w_mao = Waist-up portrait of the man holding one open palm toward the camera to say stop, friendly but firm, cream wall behind.
 procura_casa = An older man kneels on a living room rug and looks under a sofa with a flashlight, seen from the side.
 tv_muda = A grumpy older man sits in an armchair and points a remote control at a television with a black screen.
@@ -540,7 +540,7 @@ w_meio_casa = The man stands in the middle of a living room and cups one hand be
 corredor_luz = A dark house hallway with a faint blue glow coming from a half open door at the end. Nobody in the picture.
 vizinho_cama = An older man in a plaid shirt kneels beside a guest room bed and looks under it, surprised.
 tablet_cama = The view under a bed: a tablet computer with a glowing blank screen on a wooden floor among dust and one slipper. Nobody in the picture.
-neta_culpada = A teenage girl with braids shrugs with a guilty smile in a bright kitchen.
+neta_culpada = A teenage girl with braids crosses her arms and looks up with a guilty smile, bright kitchen, waist-up.
 roteador99 = A small white plain internet router with antennas on a shelf between potted plants. Nobody in the picture.
 casa_corte = A dollhouse cut open, showing several small rooms on two floors, three rooms brightly lit and the others dark. Nobody in the picture.
 w_dedo99 = Waist-up portrait of the man raising one index finger with a small knowing smile, looking at the camera, plain cream wall behind.
@@ -562,7 +562,7 @@ golfe = Three older men in colorful sweaters laugh on a green golf course.
 trico = A basket with red and green balls of yarn and knitting needles next to a half finished sweater. Nobody in the picture.
 pescaria_jogo = An older man on a sofa plays a video game on a smartphone held in both hands, wearing a fishing hat, very concentrated.
 cartao_mesa99 = One plain blank green credit card without any writing on a wooden table, spotlight. Nobody in the picture.
-casal_conta = An older couple at a kitchen table argues over a paper bill, both raising their shoulders.
+casal_conta = An older husband and wife sit side by side at a kitchen table and look puzzled at one paper bill lying in front of them, both with open palms.
 casal_danca = An older couple dances slowly in a kitchen, smiling, warm evening light.
 torradas = A plate with slices of toast, butter and red jam on a breakfast table, two cups of coffee. Nobody in the picture.
 w_ops = Tight portrait of the man with an embarrassed smile, shoulders raised, eyes to the side, cream wall.
@@ -587,7 +587,7 @@ pe_joanete = One bare foot soaking in a blue basin of water with foam, bathroom 
 anuncio = A shady salesman in a loud checkered suit points at the viewer in front of a curtain, big fake smile, vintage advertisement look, no text.
 detetive_banco = A sad man in a trench coat and hat sits alone on a park bench and feeds pigeons.
 mao_celular99 = A hand takes a smartphone with a glowing blank screen from a cafe table, close-up.
-debaixo_cama = An older woman in a nightgown looks under her bed with a flashlight, humorous, bedroom.
+debaixo_cama = An older woman in a nightgown kneels on the floor and shines a flashlight into the dark gap under a bed, seen from the side, bedroom rug.
 isca = A fishing hook with a shiny red lure against dark water, close-up. Nobody in the picture.
 janela_sol = Bright morning sun through a kitchen window with flowers in a vase. Nobody in the picture.
 w_mapa = The man stands in his kitchen in front of the stove with a frying pan, looking confused at the camera.
@@ -599,7 +599,7 @@ filha_relogio = A happy woman in her forties fastens a square smartwatch on her 
 antena99 = A tall red and white cell phone tower against a blue sky with clouds. Nobody in the picture.
 primo_denver = A man with a gray beard and a winter jacket looks puzzled at the smartwatch on his wrist, snowy mountains behind.
 frasco99 = One empty orange pill bottle lying on its side on a bathroom shelf, blank label. Nobody in the picture.
-manha_relogio = An older man fastens a square smartwatch on his wrist beside a bed, early morning light, close-up of the hands.
+manha_relogio = Close-up of an older man's left wrist with a black square smartwatch, resting on a white bed sheet in early morning light, one arm only.
 criado_mudo = A nightstand at night with a square smartwatch, a glass of water and a lamp. Nobody in the picture.
 senhora_surpresa99 = An older woman with short white hair looks at a tablet computer on the table and opens her mouth in surprise, both hands on her cheeks.
 faxina = A bucket, a yellow sponge and a feather duster on a clean wooden floor, sunlight. Nobody in the picture.
@@ -612,13 +612,13 @@ esposa_celular = An older woman in an apron reads a message on a smartphone in a
 aperto_mao = Two men shake hands on a front lawn in front of a house, one hands over a small key, close-up of the hands.
 tela_espelho = A silver laptop with a plain back on a desk, its screen shows a tall glowing phone-shaped window, home office. Nobody in the picture.
 mao_mouse = Close-up of an older hand on a white computer mouse on a wooden desk.
-celular_carrega = A smartphone with a dark screen lies on a bedside table, charging with one single white cable. Nobody in the picture.
-w_notebook = The man sits at a desk in front of a plain silver laptop and smiles, seen from the front.
+celular_carrega = A smartphone lying face up with a dark screen on a wireless charging pad on a bedside table, evening lamp light. Nobody in the picture.
+w_notebook = The man sits at a desk and smiles at an open laptop, seen from the side, the back of the laptop is not visible.
 cadeira_vazia = An empty office chair turned away from a desk with an open glowing laptop, evening. Nobody in the picture.
 intruso_pc = A young man sits down in somebody else's desk chair and leans toward a glowing laptop, sneaky look.
 biblioteca = A row of public computers in a quiet library with green lamps and bookshelves. Nobody in the picture.
 casa_fios = A small farmhouse with many telephone wires running into its roof from every direction, funny exaggerated, evening. Nobody in the picture.
-cafe_notebook = A closed laptop next to a steaming cup of coffee on a desk. Nobody in the picture.
+cafe_notebook = A closed plain gray laptop and a white coffee cup on a small round wooden cafe table by the window. Nobody in the picture.
 tela_cadeado = A brass padlock standing on the keyboard of a laptop, close-up. Nobody in the picture.
 neto_pc = A smiling teenage boy with a backpack stands at the front door of a house, seen from inside.
 duas_portas = Two front doors side by side in a cream wall, one red and one green. Nobody in the picture.
@@ -626,7 +626,7 @@ neto_jogo = A teenage boy with headphones plays a colorful game on a laptop, hap
 lavabo = A small clean guest bathroom with a folded towel and a vase of flowers. Nobody in the picture.
 w_sorri99 = Waist-up portrait of the man laughing warmly, arms crossed, sunny kitchen behind.
 alto_falante = A small round gray mesh smart speaker without any logo on a kitchen counter next to a bowl of lemons. Nobody in the picture.
-maos_louca = Two hands wash a plate in a sink full of soap foam, sunny window.
+maos_louca = Dirty dishes with thick soap foam in a kitchen sink under a running faucet, sunny window. Nobody in the picture.
 cozinha_gente = Several people of different ages stand and talk in a busy family kitchen.
 nora = A woman in her thirties with dark hair stands in a kitchen with a coffee mug and looks at the counter, curious.
 encanador99 = A plumber in blue overalls lies under a kitchen sink with a wrench and looks up, surprised.
@@ -643,13 +643,13 @@ tv_lago = A large television on a living room wall shows a blue mountain lake wi
 irma_digita = A woman in her late sixties with red glasses types on a smartphone with a gossipy smile, sitting in a garden chair.
 linda_sofa = An offended older woman with a blond bob sits on a sofa with crossed arms and stares ahead.
 hotel99 = A simple hotel room with a big bed, a lamp and a television on the wall. Nobody in the picture.
-casal_iowa = A friendly older couple in matching pajamas sits up in a hotel bed and stares surprised at a television light.
+casal_iowa = A bald older husband with a gray beard and his wife with short brown hair sit up in a hotel bed in pajamas and stare surprised at a television, blue light on their faces.
 controle_tv = A hand presses a button on a black remote control, close-up, living room behind.
 tv_noite = A dark living room at night with a glowing television and nobody watching, an empty armchair. Nobody in the picture.
 w_album = The man sits at a kitchen table and turns the pages of a photo album with landscape pictures, pleased smile.
 album_lago = An open photo album with pictures of a lake, a boat and a wooden pier on a table. Nobody in the picture.
 amigo_pega = A cheerful heavy man at a party reaches for a smartphone in another man's hand, laughing.
-conta_papel = A long plain paper bill with blurred print, reading glasses and an envelope on a table. Nobody in the picture.
+conta_papel = Reading glasses lying on a folded blank sheet of paper next to a plain white envelope and a pen, wooden table. Nobody in the picture.
 filho_conta = A man in his forties with a beard sits at a desk and studies a long paper bill, one eyebrow raised.
 frank = A charming older gentleman with a white mustache, a hat and a bouquet of flowers stands at a garden gate.
 mapa_mesa = A folded paper road map with one red pin stuck in it, close-up. Nobody in the picture.
@@ -658,8 +658,8 @@ portal_pc = An older woman looks at a laptop at a kitchen table, screen seen onl
 senhora_liga99 = An older woman with gray hair talks on a cordless phone at a table with a notepad and pencil, determined look.
 atendente = A friendly young call center agent with a headset sits at a desk and looks at a monitor.
 ex_namorado = A guy with a mullet haircut and a leather jacket leans against a wall, 1990s portrait, cocky smile.
-lista_nomes = A sheet of paper with a short list of blurred handwritten lines on a clipboard, close-up. Nobody in the picture.
-risca_nome = A hand crosses out one line on a sheet of paper with a red pencil, close-up, blurred handwriting.
+lista_nomes = A clipboard with blank lined paper, six short pencil dashes on it, no letters, and a pencil on top, green desk. Nobody in the picture.
+risca_nome = A hand draws one straight thick red line with a red pencil across a blank sheet of lined paper, close-up, no letters.
 homem_golpe = A sly man in his thirties in a gray shirt talks on a cell phone in a dark parking lot.
 papel_riscado = A sheet of paper with nine short pencil lines crossed out with red strokes, a pencil next to it, no letters. Nobody in the picture.
 senhora_preocupada = A worried older woman with short dark gray hair sits at a table and looks at a smartphone lying in front of her, hands folded.
@@ -676,20 +676,20 @@ porta_segura = A warm lit open front door at night with a welcoming woman standi
 mulher_janela = A thoughtful woman in her sixties stands at a window in soft gray light, seen in profile, calm dignified mood.
 chaves99 = A ring of plain keys hanging on a brass hook beside a door, morning light. Nobody in the picture.
 banco_carro = Close-up of worn brown leather upholstery with stitching, warm light. Nobody in the picture.
-carro_novo = A happy older man sits in the driver seat of a new car and touches the steering wheel, sunny.
+carro_novo = One older man sits alone in the driver seat of a new car with both hands on the steering wheel, happy smile, seen through the open side window, sunny.
 painel_pergunta = The dashboard of a modern car with a large blank glowing touch screen in the center, no logo. Nobody in the picture.
 volante = Two older hands hold a plain steering wheel without any logo, seen from the driver's point of view, open road.
 buzina99 = An impatient driver in a car behind leans out of the window and shouts, city street.
-painel_guarda = The dark interior of an empty parked car at night, only the center screen glows softly. Nobody in the picture.
+painel_guarda = Night view from the driver seat of a parked car: steering wheel, dashboard, and one wide center touch screen glowing softly blue and blank, dark street outside. Nobody in the picture.
 carro_vendido = An old green sedan without any logo on a used car lot with colorful pennants. Nobody in the picture.
 picape = An old faded blue pickup truck without any logo on a dirt road between fields. Nobody in the picture.
 motorista_picape = A puzzled young farmer with a cap sits at the wheel of an old pickup truck and looks at the dashboard.
 app_carro = A hand holds a smartphone with a blank glowing screen toward a parked red car without any logo, driveway.
 picape_lago = An old blue pickup truck parked beside a calm lake at sunset, a fishing rod leaning on it. Nobody in the picture.
 espelho_carro = Close-up of a car rearview mirror with three small blank buttons on its lower edge, windshield behind. Nobody in the picture.
-portao_garagem = A white garage door halfway open on a sunny suburban house. Nobody in the picture.
+portao_garagem = A suburban garage with the wide white overhead door raised halfway, dark garage inside, driveway, sunny. Nobody in the picture.
 casa_carro = A cozy family house at dusk seen through the windshield of a car. Nobody in the picture.
-porta_luvas = An open glove box in a car with one key and a small blank paper tag. Nobody in the picture.
+porta_luvas = Passenger side of a car dashboard with the glove compartment door hanging open, one house key and a small blank paper tag inside. Nobody in the picture.
 aluguel = A row of shiny white cars without logos in an airport rental lot, palm trees, sun. Nobody in the picture.
 aluguel_fila = Four tourists with suitcases and sunglasses wait in line at a rental counter.
 corre_aviao = A man with a suitcase and a flying tie runs through an airport hall.
@@ -697,7 +697,7 @@ tela_carro_dedo = A finger is about to touch a large blank glowing touch screen 
 concessionaria = A car salesman in a suit talks on a desk telephone in a bright showroom, one red car without a logo behind him.
 torta = A smiling older woman carries a fresh apple pie across a green front lawn.
 carro_vizinho = An older man sits alone in the passenger seat of a parked car with a slice of pie, happy.
-oficina_carro = A mechanic in green overalls hands over a car key in a repair shop, a car on a lift behind.
+oficina_carro = A mechanic in green overalls stands with folded arms in a car repair shop, a car raised on a blue lift behind him.
 radio_carro = An old car radio with two round knobs glowing in a dashboard, close-up, no writing. Nobody in the picture.
 sala_quieta = A quiet sunny living room with an empty armchair and a black rotary telephone resting on its cradle. Nobody in the picture.
 irmas = Two older sisters with white hair laugh together on a porch swing.
@@ -707,8 +707,8 @@ reciclagem = A cardboard box full of old smartphones and tablets with dark scree
 torta_mesa = Two smartphones lying face down next to a plate with a slice of apple pie and two forks on a restaurant table. Nobody in the picture.
 vestiario = A wooden locker room bench with a folded towel, a brown leather wallet and a black square smartwatch, metal lockers behind. Nobody in the picture.
 caderninho = A small spiral notebook with blurred handwriting and a pen next to a cordless telephone on a hallway table. Nobody in the picture.
-devolve_carro = An older man in a straw hat sits in the driver seat of a parked white rental car, airport parking lot, seen from the open door.
-filha_carro = A smiling woman in her forties with sunglasses drives a car, seen from the passenger seat.
+devolve_carro = An older man in a straw hat stands next to a clean white car in a parking lot and holds out a car key, sunny day.
+filha_carro = A smiling middle-aged woman with sunglasses drives a car, seen from the passenger side, both hands on a plain black steering wheel with no emblem, sunny road.
 w_thumb = Waist-up studio portrait of the man on a pure white seamless background. He holds the receiver of an old black wall telephone to his ear with one hand and covers its mouthpiece with the other hand, wide suspicious eyes looking at the camera.
 vert_lago = A calm blue mountain lake with a small wooden pier and one red canoe at golden hour, seen from the shore. Nobody in the picture.
 
