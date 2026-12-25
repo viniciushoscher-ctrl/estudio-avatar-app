@@ -42,3 +42,10 @@ iOS 27: Text Size, Bold Text, Display Zoom e Liquid Glass ficam em Settings > Ap
 ## Fotos de verdade nas telas e pedido de inscrição no lugar da fala (vídeo 95)
 - Tela com miniaturas do álbum: no html da tela, `background:url(FOTOS/nome.png)`; o telas.py troca FOTOS/ pela pasta de imagens do vídeo. Exemplo que gera 50 telas do app Fotos, busca, lixeira e Mensagens: `walt/video95/telas95.py` (rodar de novo depois de mudar).
 - `24 . sub sub-6`: quando o roteiro já traz o texto do clipe, o clipe entra no lugar da fala (com `24+` ele entra depois dela).
+
+## Novidades do vídeo 112 (zapeando canais)
+- `neve img`: tela cheia de chuvisco de TV, com o som (a imagem só serve de fundo para o que vem depois).
+- Letreiro que começa com `<i>CHANNEL ONE</i>` (até TEN): a cena entra com 9 quadros de chuvisco, clique, e o número do canal em verde no alto.
+- `img nome in pisca`: a luz azul da imagem acende e apaga.
+- `[estilos]`: `nw = ...` troca o estilo das imagens `nw_*` e `w_nw_*`. `[desenhos]`: nomes das imagens feitas por script (telas de TV, em `video112/tvs112.py`), que o `gera.py` não faz.
+- `[sons]`: `imagem = programa -22` toca uma campainha de programa de auditório, feita por conta.

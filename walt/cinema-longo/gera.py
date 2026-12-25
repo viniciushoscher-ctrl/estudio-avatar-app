@@ -16,7 +16,10 @@ EST = "Candid documentary photograph, shallow depth of field, 35mm film look, na
 if "[estilo]" in TUDO: EST = TUDO.split("[estilo]")[1].split("\n[")[0].strip() + " "
 WALT = ("The same man as in the reference image: same face, short white hair, clear-frame eyeglasses, completely plain navy blue jacket without any name tag, patch, logo or text, gray t-shirt under it, in a completely new place and pose. ")
 VAZIO = EST.replace("movie still", "movie location photograph without people").replace(", natural skin texture", "")   # "Nobody" no prompt: sem isto o estilo põe um ator na paisagem
-def prompt(k): return (VAZIO if "Nobody" in P[k] or "no people" in P[k] else EST) + ((WALT if "bed" not in P[k] else WALT.replace("completely plain navy blue jacket without any name tag, patch, logo or text, gray t-shirt under it", "plain gray t-shirt")) if k.startswith("w_") else "") + P[k]
+ESTS = dict([x.strip() for x in l.split(" = ", 1)] for l in TUDO.split("[estilos]")[1].split("\n[")[0].splitlines() if " = " in l) if "[estilos]" in TUDO else {}   # [estilos]: "nw = ..." vale para as imagens nw_* e w_nw_*
+def prompt(k):
+    e = ESTS.get(k.removeprefix("w_").split("_")[0])
+    return (e + " " if e else VAZIO if "Nobody" in P[k] or "no people" in P[k] else EST) + ((WALT if "bed" not in P[k] else WALT.replace("completely plain navy blue jacket without any name tag, patch, logo or text, gray t-shirt under it", "plain gray t-shirt")) if k.startswith("w_") else "") + P[k]
 fazer = [k for k in P if (k in so if so else not (out / f"{k}.png").exists())]
 print(len(fazer), "imagens", flush=True)
 arq = out / "emb.pt"; E = torch.load(arq) if arq.exists() else {}

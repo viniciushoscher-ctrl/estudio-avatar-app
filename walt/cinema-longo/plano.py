@@ -3,8 +3,8 @@
   O atraso pode ser uma palavra da fala: "letreiro"@:palavra#k (entra quando ela é dita).
   LINHA: número da fala; "20+" = depois da fala 20 (clipe do Walt que entra a mais).
   GATILHO: "." começo | ":palavra" | ":palavra#2" (3ª vez que aparece)
-  TIPO: img nome [in|lento|dir|esq] [z1.2] | fone | walt vXX/fala-NNN [só estas palavras] | qr clipe | numero 11 |
-        placar feitos/total | duelo a b | carimbo KEEP (HALF_TRUE = duas palavras) | mapa k | lista [nome k] | guia | pausa img |
+  TIPO: img nome [in|lento|dir|esq] [z1.2] [pisca] | fone | walt vXX/fala-NNN [só estas palavras] | qr clipe | numero 11 |
+        placar feitos/total | duelo a b | carimbo KEEP (HALF_TRUE = duas palavras) | mapa k | lista [nome k [fundo]] | neve img (chuvisco de TV) | guia | pausa img |
         sub nome (pedido de inscrição pronto: "+" entra depois da fala, "." entra no lugar dela; arquivos em pasta/ins)
   Um walt no meio da fala toma o lugar das palavras até a próxima cena da mesma fala."""
 import re
@@ -33,6 +33,8 @@ if __name__ == "__main__":
     import sys
     nn = sys.argv[1]; L = roteiro(nn); C = cenas(nn); erro = 0
     imgs = dict(l.split(" = ", 1) for l in (W / f"video{nn}/cenas.txt").read_text().split("[imagens]")[1].split("\n[")[0].splitlines() if " = " in l)
+    A = (W / f"video{nn}/cenas.txt").read_text()   # [desenhos]: imagens feitas por script (telas de TV), que o gera.py não faz
+    if "[desenhos]" in A: imgs.update({k: "" for k in A.split("[desenhos]")[1].split("\n[")[0].split()})
     for n in range(1, len(L) + 1):
         cs = [c for c in C if c["linha"] == n and not c["mais"]]
         if not cs or cs[0]["gat"] != ".": print("fala", n, "sem cena no começo"); erro = 1
@@ -47,6 +49,6 @@ if __name__ == "__main__":
                 if isinstance(at, str):
                     try: indice(limpa(L[n - 1]).split(), at)
                     except ValueError as e: print("fala", n, "letreiro", e); erro = 1
-            if c["tipo"] in ("img", "pausa") and c["arg"][0] not in imgs: print("fala", n, "imagem", c["arg"][0]); erro = 1
-    us = {c["arg"][0] for c in C if c["tipo"] in ("img", "pausa")}
+            if c["tipo"] in ("img", "pausa", "neve") and c["arg"][0] not in imgs: print("fala", n, "imagem", c["arg"][0]); erro = 1
+    us = {c["arg"][0] for c in C if c["tipo"] in ("img", "pausa", "neve")} | {c["arg"][2] for c in C if c["tipo"] == "lista" and len(c["arg"]) > 2}
     print("sem uso:", set(imgs) - us, "| cenas", len(C), "| ok" if not erro else "| COM ERRO")

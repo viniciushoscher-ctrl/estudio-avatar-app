@@ -54,12 +54,17 @@ def sino(t, d):
     n = int(1.6 * SR); x = np.arange(n) / SR; y = np.zeros(n)
     for f0, a, at in ((783.99, .8, 0), (1174.66, 1, .11)): m = int(at * SR); q = x[:n - m]; y[m:] += a * (np.sin(2 * np.pi * f0 * q) * np.exp(-q * 4.5) + .22 * np.sin(2 * np.pi * f0 * 3.93 * q) * np.exp(-q * 14))
     poe(rev(env(np.stack([y, y], 1).astype(np.float32), .003, .2), .22), t, d, "sino")
+CHU = filt(rng.normal(0, .2, (int(12 * SR), 2)), 500, 7000)   # chuvisco de TV
+def campainha_jogo(t, d):   # campainha de programa de auditório
+    n = int(.7 * SR); x = np.arange(n) / SR; y = np.sign(np.sin(2 * np.pi * 146 * x)) * .5 + np.sign(np.sin(2 * np.pi * 110 * x)) * .4; poe(env(filt(np.stack([y, y], 1).astype(np.float32), 90, 2600), .004, .06), t, d, "campainha de programa")
 ult, corta, sobe = {}, [], []; ganhou = -99
 for i, c in enumerate(C):
     t, d, n, tp = c["ini"], c["fim"] - c["ini"], c["linha"], c["tipo"]; prim = c["gat"] == "." and not c["mais"]; txt = c["txt"][0][0] if c["txt"] else ""; l = L[n - 1]
+    if c.get("canal"): poe(env(CHU[:int((d if tp == "neve" else .4) * SR)], .003, .05), t, -21 if tp == "neve" else -17, "chuvisco"); poe(F("interruptor")[:int(.3 * SR)], t - .06, -18, "troca de canal")
     if tp in ("img", "pausa") and c["bg"] in SONS:
         k, dd, *r = SONS[c["bg"]]
-        if "amb" in r: amb(F(k)[:int(25 * SR)], t, c["fim"], float(dd))
+        if k == "programa": campainha_jogo(t + .1, float(dd)) if t - ult.get(c["bg"], -99) > 45 else None
+        elif "amb" in r: amb(F(k)[:int(25 * SR)], t, c["fim"], float(dd))
         elif t - ult.get(c["bg"], -99) > 45: x = F(k)[:int(min(3.2, d + .6) * SR)]; poe(env(filt(x, 80), .005, .3), t + .1, float(dd), k)
         ult[c["bg"]] = t
     if tp == "fone":
@@ -70,6 +75,7 @@ for i, c in enumerate(C):
                 if prim and re.search(r"\[a: (on|off|check) ", l) and t - ganhou > 6: sino(t + k / 25 + .22, -23); ganhou = t
             u = q
         if prim and re.search(r"\[p: #", l): whoosh(t, -23)
+    elif c.get("canal"): pass
     elif prim and ("<i>" in txt or re.search(r"\[p: #", l)) and tp == "img": whoosh(t, -22)
     elif i and tp == "img" and i % 5 == 0: whoosh(t, -28)
     if "<i>PART" in txt: riser(t - .05, 1.6, -23); grave(t + .02, -14)

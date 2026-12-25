@@ -37,9 +37,15 @@ for i, c in enumerate(C):
     if prim:
         for v in tags(L[n - 1], "a"):
             if v.startswith("card ") and v[5:].strip() != lst: lst = v[5:].strip(); feito = 0   # mesma lista de volta: continua do item em que parou
+    if "pisca" in c["arg"]: c["pisca"] = 1; c["arg"].remove("pisca")   # luz azul da imagem pisca
+    if c["tipo"] == "neve": fundo = c["arg"][0]
     if c["tipo"] == "img": fundo = c["arg"][0]; c["mov"] = c["arg"][1]; c["z0"] = float(c["arg"][2][1:]) if len(c["arg"]) > 2 else 1.0
-    c["bg"] = c["arg"][0] if c["tipo"] in ("img", "pausa") else fundo or next(z["arg"][0] for z in C if z["tipo"] == "img")
-    if c["tipo"] in ("img", "walt", "pausa"):
+    c["bg"] = c["arg"][0] if c["tipo"] in ("img", "pausa", "neve") else fundo or next(z["arg"][0] for z in C if z["tipo"] == "img")
+    m = re.match(r"<i>CHANNEL (\w+)", c["txt"][0][0]) if c["txt"] else None
+    if m:   # troca de canal: rajada de chuvisco no começo da cena e o número do canal no alto, em verde
+        c["canal"] = 1; c["txt"][0][1] = max(c["txt"][0][1], .42)
+        v = "ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE TEN".split(); T.append(dict(png=graf(f"t{c['id']}_c", k="canal", v=v.index(m.group(1)) + 1 if m.group(1) in v else m.group(1)), at=.36, ate=4.2, pos="p", seco=1))
+    if c["tipo"] in ("img", "walt", "pausa", "neve"):
         for k, (h, at) in enumerate(c["txt"]): T.append(dict(png=graf(f"t{c['id']}_{k}", k="t", html=h, pos="be"), at=at, pos="be"))
     if c["tipo"] == "fone":
         f = json.loads((D / f"fr/f{c['id']}.json").read_text()); N = len(f["m"]); viz = i and C[i - 1]["tipo"] == "fone"; html, passos = None, None
