@@ -20,6 +20,7 @@ html,body{width:1920px;height:2160px;overflow:hidden;background:#000}
 #status{position:absolute;left:0;right:0;top:0;height:162px;z-index:59;pointer-events:none}
 #status .time{position:absolute;left:118px;top:48px;font:600 53px Inter;letter-spacing:-.5px}
 #status svg{position:absolute;top:58px}
+#screen:has(.scr.sembarra:not([style*="display: none"])) :is(#status,#island){display:none}
 #homebar{position:absolute;left:50%;bottom:24px;width:420px;height:15px;margin-left:-210px;border-radius:9px;background:#fff;z-index:59}
 .scr{position:absolute;inset:0;background:#000;overflow:hidden}
 .nav{position:absolute;left:0;right:0;top:0;height:300px;z-index:20;background:linear-gradient(#000 70%,rgba(0,0,0,0))}
@@ -307,7 +308,7 @@ function rowHTML(scr,r,gi){
 }
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');}
 function build(name,s){
-  const el=document.createElement('div'); el.className='scr'; el.id='s-'+name;
+  const el=document.createElement('div'); el.className='scr'+(s.sembarra?' sembarra':''); el.id='s-'+name;
   if(s.tipo==='home'){ el.className='scr home homebg';
     el.innerHTML=`<div class="gr">${(s.apps||[]).map(([f,n])=>`<div class="ap" data-l="${esc(n)}">${bigIcon(f)}<span>${n}</span></div>`).join('')}</div><div class="dock">${(s.dock||[]).map(([f,n])=>`<div class="ap" data-l="${esc(n)}">${bigIcon(f)}<span>${n}</span></div>`).join('')}</div>`;
   } else if(s.tipo==='lock'){ el.className='scr lk lockbg';

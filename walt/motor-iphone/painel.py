@@ -61,7 +61,7 @@ def tempos(v, linhas, pecas):
     return F, t
 
 class Linha:
-    PAL, CORTE, livre = {}, set(), 0      # fala: [(palavra, segundo)]; falas em que o celular entra num corte (pecas.json do cinema-longo)
+    PAL, CORTE, CENA, livre = {}, set(), {}, 0      # fala: [(palavra, segundo)]; falas em que o celular entra num corte (pecas.json do cinema-longo)
     def __init__(self, v, linhas, F, telas, extra):
         self.v, self.L, self.F, self.T, self.X = v, linhas, F, telas, extra
         self.EV, self.avisos = [], []
@@ -261,6 +261,8 @@ class Linha:
                 if verbo == "go" and n in self.CORTE and (k, v) == next((x for x in acoes if not x[1].startswith("card ")), None) and arg in self.T and not self.T[arg].get("alias"):
                     self.mostra(ini - 0.4, arg)            # o celular entra num corte: já na tela certa, sem mostrar o caminho
                 elif verbo == "corta":                       # corte seco para a tela, sem mostrar o caminho
+                    cs = self.CENA.get(n)                    # cinema-longo: a troca cai no corte da cena, não depois dele
+                    if cs: x = min(cs, key=lambda c: abs(c - t)) if sinc else cs[0]; t = x - 0.02 if abs(x - t) < 1.6 else t
                     if arg in self.T: self.mostra(t, arg)
                     else: self.aviso(n, f"tela '{arg}' não existe")
                 elif verbo == "go": t = self.vai(t, arg, n)
@@ -327,6 +329,7 @@ def main():
         for f in json.loads(Path(pecas).read_text(encoding="utf-8"))["frases"]:
             Linha.PAL[f["n"]] = [(re.sub(r"[^\w'-]", "", p).lower(), t) for p, t in f.get("pal", [])]
             if f.get("corte"): Linha.CORTE.add(f["n"])
+            if f.get("cenas"): Linha.CENA[f["n"]] = f["cenas"]
     telas, extra = carregar_telas(v)
     G = Linha(v, linhas, F, telas, extra); ev = G.gerar()
     resumo_arq = W / f"video{v}" / "resumo.json"

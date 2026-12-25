@@ -9,7 +9,7 @@ for n in range(1, len(L) + 1):
     cs = [c for c in C if c["linha"] == n and not c["mais"]]; f = [c for c in cs if c["tipo"] == "fone"]
     a = f[0]["ini"] if f else INI[n]; b = max([c["fim"] for c in f] or [cs[-1]["fim"]])
     fr.append(dict(n=n, ini=round(a, 3), fim=round(max(a + .5, b - .25), 3), pal=[p for c in C if c["linha"] == n for p in c.get("pal", [])],
-        corte=bool(f) and (f[0]["id"] == 0 or C[f[0]["id"] - 1]["tipo"] != "fone")))
+        cenas=[c["ini"] for c in f], corte=bool(f) and (f[0]["id"] == 0 or C[f[0]["id"] - 1]["tipo"] != "fone")))
 P = D / "pecas.json"; P.write_text(json.dumps(dict(frases=fr, duracao=C[-1]["fim"])))
 r = subprocess.run([sys.executable, "painel.py", nn, "--pecas", str(P.resolve())], cwd=W / "motor-iphone", capture_output=True, text=True); print(r.stdout[-1500:], r.stderr[-800:])
 E = json.loads((W / f"motor-iphone/eventos-v{nn}.json").read_text())
