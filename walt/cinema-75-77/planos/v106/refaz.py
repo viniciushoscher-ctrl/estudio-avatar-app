@@ -6,7 +6,7 @@ chave_vaso=(RUA,"Close-up of one small brass house key lying flat on a gray ston
 macaneta=(NOITE,"Extreme close-up of one old round brass door knob on a dark wooden door seen from inside, a sliver of moonlight along the door edge."+N),
 ferrolho=(NOITE,"Straight front view of an old closed wooden door with one large black iron slide bolt pushed fully into its bracket on the door frame."+N),
 fogao=(CASA,"Front view of a white kitchen stove with a row of five round black control knobs, an elderly woman's fingers holding the middle knob in place."),
-torta=(CASA,"A triangular wedge of apple pie with a golden lattice crust on a white plate with a fork, on a kitchen table."+N),
+torta=(CASA,"A whole round homemade apple pie with a golden woven lattice crust in a ceramic pie dish, one slice missing showing apple filling, on a kitchen table."+N),
 calendario_mao=(CASA,"Close-up of an elderly hand holding a red marker in front of a large white paper with a completely empty printed grid of squares, no numbers, soft background."),
 rasga=(CASA,"One elderly woman tearing a white letter in half with her two hands, only her two hands and teal sweater sleeves visible, kitchen background."),
 tesoura=(CASA,"One pair of scissors cutting through a white paper card held by a single elderly left hand, seen from above on a wooden table."),
@@ -18,7 +18,7 @@ viuva=(CASA,"An elderly widow with long white hair in a bun, wearing a black dre
 foto_marido=(CASA,"One framed photograph of a single old man with thick white hair and a white mustache laughing out loud, standing on a mantelpiece beside a candle."),
 ali_fone=(CASA,f"{L} in a bright living room with one smartphone pressed against her ear, talking, caring look."),
 medico=(SALA,f"{D} at a clinic reception desk handing a plain paper card to a young receptionist woman with red hair and light green scrubs, both faces visible."),
-eva_digita=(CASA,f"{D} at a kitchen table, looking down at one plain black smartphone in her hand and tapping it with one finger, the phone seen from behind, blank smooth back."),
+eva_digita=(CASA,f"{D} sitting at a kitchen table facing the camera, holding one plain black smartphone in both hands and typing with her thumbs, small satisfied smile, white kitchen cabinets behind her."),
 )
 if __name__=='__main__':
     import sys,os
