@@ -1,0 +1,835 @@
+# formato "a bancada": dez histórias, voto e carimbo; linguagem em walt/cinema-longo/plano.py
+1 . walt v08/fala-101 Now, I don't want to scare you.
+1 :Somebody img porta_chocolate in "He was selling<br><b>chocolate</b>"
+1 :And#1 img mao_cartao in "One <b>tap</b>.<br>One candy bar."
+1 :five numero $537 "for <b>one candy bar</b>"
+1 :Nobody img janela_inteira in "Nobody <b>broke</b><br>a window"
+1 :one#1 img dedo_leitor in "One <b>little tap</b>"
+2 . img mercado_corredor in "They say he only<br>has to <b>walk by</b>"
+2 :right img bolsa_brilho in "Right through<br>your <b>pocketbook</b>"
+2 :They've img fantasma_loja in "<b>Ghost tapping</b>"
+2 :And#2 img irma_papel in "And your sister?<br><b>Tin foil.</b>"
+3 . img w_pensa in "Is it <b>so</b>?"
+3 :But img loja_escura in "The worst one<br><b>isn’t in the store</b>"
+3 :sitting img cozinha_senhora in "You’re in your<br><b>own kitchen</b>"
+3 :buying img ladrao_presentes in "And your card’s<br><b>out shopping</b>"
+3 :And#1 img mao_entrega in "<b>You</b> handed<br>it over"
+4 . img fantasma_cadeira in "Has it happened<br><b>to you</b>?"
+4 :last img relogio_oficina in "We’ll do it <b>last</b>"
+4 :ten numero 10 "stories <b>everybody tells</b>"
+4 :workbench img w_bancada in "And <b>a workbench</b>"
+5 . img caixas_bancada in "One at a <b>time</b>"
+5 :knock img mao_bate in "Is it <b>hollow</b>?"
+5 :three img tres_carimbos in "<b>Three</b> stamps"
+5 :True lista carimbos 3
+5 :And#3 img w_aponta in "<b>You</b> vote first"
+5 :Nobody's img cachorro_oficina in "Nobody’s listening<br>but <b>the dog</b>"
+6 . img maos_carteira in "Get your<br><b>card</b> out"
+6 :It's img cartao_ondas in "Four <b>curved lines</b>"
+6 :sound img trompete in "Like <b>a sound</b><br>from a horn"
+6 :Then img cartoes_leque in "It <b>can</b> tap.<br>Used or not."
+6 :So img w_sorri in "This is about <b>you</b>"
+7 . img envelope_cartao in "They just <b>sent it</b>"
+7 :there img caixa_correio in "It came<br><b>in the mail</b>"
+7 :And#3 img mao_passa in "And you went on<br><b>swiping</b>"
+7 :So img cartao_lupa in "What’ve you been<br><b>carrying</b>?"
+8 . walt v07/fala-082
+8+ . qr v07/fala-075
+9 . img homem_banco_sala in "<i>STORY ONE</i>From <b>across</b><br>the room"
+9 :machine img casaco_aparelho in "A machine<br>in <b>his coat</b>"
+9 :So img tres_carimbos dir z1.15 "<b>Your vote?</b>"
+10 . pausa sala_medida "How many <b>feet</b>?"
+11 . carimbo TALL_TALE "It isn’t <b>feet</b> at all"
+11 :The img cartao_bancada in "It’s got<br><b>no battery</b>"
+11 :And img cartao_leitor in "The <b>machine</b><br>wakes it up"
+11 :So img porta_campainha in "A doorbell<br>with <b>no button</b>"
+12 . numero 2 "inches. <b>That’s all.</b>"
+12 :So img regua_cartao in "Get a <b>ruler</b>"
+12 :Two#1 img fosforos in "The short side<br>of <b>a matchbox</b>"
+12 :You img moca_caixa in "“A little<br><b>closer, hon</b>”"
+13 . img robo_braco in "They tested it<br>with <b>a robot</b>"
+13 :It#2 img robo_perto in "One inch?<br><b>It worked</b>"
+13 :And#2 img robo_longe in "A foot away?<br><b>Nothing</b>"
+13 :So img homem_banco_sala dir z1.15 "Quit worrying<br>about <b>him</b>"
+14 . img mapa_mesa in "It doesn’t know<br><b>where you are</b>"
+14 :My img earl_garagem in "Cousin <b>Earl</b><br>thinks so"
+14 :There's img antena_colina in "<b>No radio</b> going<br>over the hills"
+14 :asleep img cartao_dorme in "It’s <b>asleep</b>"
+14 :Neither img earl_perdido in "Neither does <b>Earl</b>"
+15 . img bolsa_balcao in "Don’t set it<br><b>on the machine</b>"
+15 :hunting img cupons_mao in "Hunting for<br><b>your coupons</b>"
+15 :So img bolsa_abraco in "<b>Hold on</b> to it"
+16 . img estadio in "<i>STORY TWO</i>The <b>bump</b>"
+16 :he#1 img esbarrao in "“<b>Excuse me</b>”"
+16 :And#3 img aparelho_escondido in "A reader<br>in <b>his hand</b>"
+16 :True img tres_carimbos esq z1.15 "<b>Your vote?</b>"
+17 . carimbo HALF_TRUE "It <b>could</b> be done"
+17 :Better img carta_aviso in "There was<br><b>a warning</b>"
+17 :He'd img esbarrao dir z1.2 "Inside of<br><b>two inches</b>"
+17 :And#2 img carteira_cartoes in "They get in<br><b>each other’s way</b>"
+18 . img ladrao_formulario in "He needs<br><b>an account</b>"
+18 :So img ladrao_loja in "He signs up<br>as <b>a store</b>"
+18 :forty numero 40 "people call <b>the same night</b>"
+18 :And#3 img ladrao_poste in "There’s <b>his name</b>"
+19 . img moedas_bancada in "They keep it<br><b>small</b>"
+19 :Something fone "One dollar.<br><b>Four dollars.</b>"
+19 :And#1 img porta_bate in "“Is anybody<br><b>home?</b>”"
+19 :If#1 img sombra_grande in "A <b>big one</b><br>right behind it"
+20 . img onibus_cheio in "Where people<br>are <b>packed in</b>"
+20 :fair img feira_rua in "A street <b>fair</b>"
+20 :You#2 img bolso_frente in "The <b>front</b><br>pocket"
+20 :Or img bolsa_ziper in "Zipper <b>shut</b>,<br>in front of you"
+21 . img homem_esbarrado in "It didn’t<br><b>feel right</b>"
+21 :Go img mulher_praca in "Go and <b>sit down</b>"
+21 :open fone "Open your<br><b>bank’s app</b>"
+21 :clumsy img palhaco_tropeca in "He was only<br><b>clumsy</b>"
+21 :And#5 img estacionamento in "Caught him<br><b>in the parking lot</b>"
+22 . sub sub-6
+23 . img irma_papel dir z1.1 "<i>STORY THREE</i>Wrap it<br>in <b>foil</b>"
+23 :And img carteiras_loja in "Special wallets,<br><b>$30</b>"
+23 :So img w_papel in "<b>Your vote?</b>"
+24 . carimbo HALF_TRUE "The foil <b>works</b>"
+24 :The img cartao_papel in "The card can’t<br><b>wake up</b>"
+24 :So img bolsa_prata in "Go ahead<br>and <b>do it</b>"
+24 :Except img homem_morde in "Just don’t<br><b>bite</b> it"
+25 . img guardachuva_furado in "It only stops<br><b>the bump</b>"
+25 :won't img fila_vultos in "Not the ones<br><b>coming up</b>"
+25 :That's img tres_trancas in "<b>Three locks</b><br>on the front"
+25 :back img porta_tela in "And <b>a screen</b><br>on the back"
+26 . img notas_gaveta in "Keep your<br><b>$30</b>"
+26 :put img dois_cartoes in "Two cards,<br><b>back to back</b>"
+26 :The#1 img leitor_confuso in "It gets<br><b>confused</b>"
+26 :But img w_ombros in "The <b>right price</b>"
+27 . img telefone_papel in "<b>Not</b> the phone"
+27 :all img torre_celular in "It can’t hear<br><b>the tower</b>"
+27 :So#1 img filha_liga in "Nobody can<br><b>call you</b>"
+27 :It's img telefone_brilho in "It’s got something<br><b>better than foil</b>"
+27+ . walt v05/fala-034
+28 . img mao_passa dir z1.15 "<i>STORY FOUR</i>“I don’t tap.<br><b>I swipe.</b>”"
+28 :It's img senhora_teimosa in "“It’s <b>safer</b>”"
+28 :True img tres_carimbos dir z1.2 "<b>Your vote?</b>"
+29 . carimbo TALL_TALE "It’s <b>the other way around</b>"
+29 :I'm img w_desculpa in "I did, <b>too</b>"
+29 :But img tarja_preta in "The <b>oldest</b><br>thing on there"
+29 :It's#1 img fita_cassete in "It’s like<br><b>a cassette tape</b>"
+29 :And img fitas_copias in "A copy <b>plays, too</b>"
+30 . img aproxima_loja in "A tap is<br><b>different</b>"
+30 :The#1 img codigos_papel in "A <b>new code</b><br>every time"
+30 :ticket img bilhete_rasgado in "A ticket<br><b>already torn</b>"
+30 :It's#1 img chip_cartao in "Same with<br><b>the chip</b>"
+30 :So#1 lista ordem 3
+31 . img posto_noite in "<b>Skimmers</b>"
+31 :Somebody img bomba_aparelho in "A gadget<br><b>over the slot</b>"
+31 :But img aproxima_bomba in "It can’t copy<br><b>a tap</b>"
+31 :If img posto_dia in "<b>Tap</b> at the pump"
+32 . img bomba_mao in "Give it<br><b>a wiggle</b>"
+32 :It's img parafuso in "It’s supposed to be<br><b>bolted down</b>"
+32 :If#1 img aparelho_mao in "Came off?<br><b>It’s the crook’s</b>"
+32 :Go img caixa_posto in "Go in and<br><b>tell him</b>"
+33 . img mao_cobre in "Cover <b>your hand</b>"
+33 :Even img posto_vazio in "Even when<br><b>nobody’s around</b>"
+33 :It's img camera_mini in "A tiny <b>camera</b>"
+33 :And#1 img nos_dedos in "A nice picture<br>of <b>your knuckles</b>"
+34 . img cartao_mao in "It never leaves<br><b>your hand</b>"
+34 :You img garcom_leva in "He’d <b>walk away</b><br>with it"
+34 :And#2 img senhor_espera in "And you’d<br><b>hope</b>"
+34 :Now img garcom_mesa in "Say <b>yes</b>"
+35 . img cartao_fenda in "Forgot it<br><b>in the slot</b>?"
+35 :walked img mulher_sacolas in "Right out<br><b>to the car</b>"
+35 :I've img w_vergonha in "Same store.<br><b>Twice.</b>"
+35 :They img gaveta_cartoes in "They keep them<br><b>in a drawer</b>"
+35+ . walt v06/fala-059
+36 . img homem_celular_caixa in "<i>STORY FIVE</i>The <b>phone’s</b><br>even worse"
+36 :My img vizinho_lata in "He pays out of<br><b>a coffee can</b>"
+36 :So img tres_carimbos esq z1.2 "<b>Your vote?</b>"
+37 . carimbo TALL_TALE "The phone’s <b>the best one</b>"
+37 :And img w_celular in "I didn’t<br><b>believe it</b> either"
+37 :If img cartao_calcada in "If I <b>found</b><br>your card"
+37 :There's img cartao_portao in "There’s <b>no lock</b><br>on a card"
+38 . fone "It wants <b>your face</b>"
+38 :So img metro_gente in "Bump it?<br><b>Nothing there</b>"
+38 :asleep img telefone_cama in "It’s <b>asleep</b>"
+38 :And img mascara in "The store never gets<br><b>your number</b>"
+39 . img ferragem_noite in "The store<br><b>gets robbed</b>"
+39 :If img lista_nomes in "You swiped?<br><b>You’re on it</b>"
+39 :But img homem_tranquilo in "You used the phone?<br><b>No good to them</b>"
+39 :It's#1 img ficha_casaco in "It’s a <b>coat check</b>"
+40 . img telefone_riacho in "It goes in<br><b>the creek</b>"
+40 :So img cartao_camisa in "<b>One</b> credit card"
+40 :Not img carteira_gorda in "Not <b>six</b>"
+40 :store img loja_fechada in "From the store<br><b>that closed</b>?"
+40 :less img carteira_fina in "Less to<br><b>call about</b>"
+41 . fone "Lost it?<br><b>Mark it lost</b>"
+41 :Your img cartoes_leque dir z1.15 "Your cards<br><b>still work</b>"
+41 :I img carteira_teto in "On the roof<br>of <b>the car</b>"
+41 :I'd img botao_vermelho in "I’d have liked<br><b>a button</b>"
+42 . img queijo in "There’s<br><b>a soft spot</b>"
+42 :The fone "It takes the<br><b>passcode</b>, too"
+42 :If#1 img olha_ombro in "Somebody <b>watches</b>"
+42 :So#1 img mao_cobre_cel in "<b>Cover</b> it, too"
+42 :And#2 numero 1234 "<b>Not</b> this one"
+43 . img avo_neto_cel in "Giving away<br><b>the old one</b>?"
+43 :There's img borracha in "<b>Erase</b> it first"
+43 :He's img neto_sorri in "He’s <b>a good boy</b>"
+43 :But img pizza in "And there’s<br><b>a pizza place</b>"
+44 . img dedo_botao in "Two <b>clicks</b>"
+44 :Your fone "It sees you.<br><b>You hold it up.</b>"
+44 :I img w_chiclete in "I practiced<br>on <b>gum</b>"
+45 . img mulher_cartao_cel in "Set it up<br><b>yourself</b>"
+45 :Or img banco_mesa in "Or <b>at the bank</b>"
+45 :But img telefone_toca in "<b>Not</b> because<br>somebody called"
+45 :Hold img no_barbante in "Hold on<br>to <b>that one</b>"
+46 . img porta_chocolate dir z1.15 "<i>STORY SIX</i>They can take<br><b>more</b>"
+46 :You img nota_cinco in "You think it’s<br><b>five dollars</b>"
+46 :True img tres_carimbos dir z1.15 "<b>Your vote?</b>"
+47 . carimbo TRUE "It’s <b>the chocolate man</b>"
+47 :Somebody img mulher_escreve in "Somebody<br><b>wrote it up</b>"
+47 :He img vendedor_rua in "Door to <b>door</b>"
+47 :school img escola in "“It’s for<br><b>a school</b>”"
+47 :And#1 img recusa_dinheiro in "He <b>only</b><br>took a tap"
+48 . numero $537 "one person"
+48 :eleven numero $1,100 "<b>somebody else</b>"
+48 :never img vendedor_esconde in "He never showed<br><b>the screen</b>"
+48 :There img lencol_chao in "There wasn’t<br><b>any ghost</b>"
+48 :He#1 fone "He <b>typed in</b><br>a number"
+48 :smiled img vendedor_sorri in "And he<br><b>smiled</b>"
+49 . img feira_mesa in "At <b>a fair</b>"
+49 :I img w_mel in "I buy <b>honey</b><br>from one"
+49 :But img leitor_telefone in "Anybody can<br><b>get one</b>"
+49 :doesn't img banqueiro in "Nobody<br><b>looked him over</b>"
+50 . img vendedor_franze in "“It didn’t<br><b>go through</b>”"
+50 :Would img mao_cartao dir z1.15 "“Try it <b>again</b>?”"
+50 :But img dois_recibos in "Maybe it <b>did</b>"
+50 :look fone "Look at<br><b>your own phone</b>"
+50 :If#1 img mostra_tela in "<b>Show it</b> to him"
+51 . img cafe_tela in "The one that<br><b>spins around</b>"
+51 :twenty fone "Read it<br><b>before you touch it</b>"
+51 :They#1 img lupa_botao in "They don’t make it<br><b>very big</b>"
+52 . numero 3 "<b>seconds</b>"
+52 :Before fone "The name.<br>The <b>amount</b>."
+52 :Five img pote_mel in "“Five dollars, to<br><b>Miller’s Honey</b>”"
+52 :And#2 img aproxima_loja dir z1.15 "<b>Then</b> you tap"
+52 :And#3 img tela_quebrada in "“The screen’s<br><b>broken</b>”"
+52 :it's img nota_cinco dir z1.15 "Cash. Or <b>no,<br>thank you</b>"
+53 . img fila_impaciente in "There’s <b>a line</b><br>behind you"
+53 :Just img vendedor_apressa in "“Just tap<br><b>right here</b>”"
+53 :Well img senhora_firme in "Well, <b>be her</b>"
+53 :I've img w_bracos in "Since <b>1998</b>"
+53+ . walt v07/fala-080
+54 . img recibo_guardanapo in "Ask for<br><b>the receipt</b>"
+54 :And#1 img recibo_oculos in "Do they <b>match</b>?"
+54 :what#1 fone "What <b>the bank</b><br>says"
+54 :If#2 img guardanapo_mao in "His <b>own</b><br>handwriting"
+55 . img vendedor_rua dir z1.15 "For a <b>good cause</b>?"
+55 :What's img anota_nome in "“What’s <b>the<br>name</b> of it?”"
+55 :look img envelope_doacao in "Send it <b>yourself</b>"
+55 :A#2 img voluntaria in "A real one’s happy<br><b>on Thursday</b>"
+55 :And#4 img vendedor_corre in "A phony’s<br><b>already gone</b>"
+56 . img nota_bolso in "Five dollars.<br><b>Paper.</b>"
+56 :If img prato_papel in "A price on<br><b>a paper plate</b>"
+56 :He img zeros in "He can’t add<br><b>two zeros</b>"
+56 :And#1 img recusa_dinheiro dir z1.15 "“We don’t<br><b>take cash</b>”"
+56+ . walt v04/fala-012 Let me catch my breath for a second. You're doing great.
+57 . placar 6/10 "Six down. <b>Four to go.</b>"
+57 :Your img olhos_vendados in "<i>STORY SEVEN</i>It pays <b>without<br>your face</b>"
+57 :Now img w_confuso in "I just told you<br><b>it can’t</b>"
+57 :True img tres_carimbos esq z1.15 "<b>Your vote?</b>"
+58 . carimbo TRUE "There’s <b>one exception</b>"
+58 :They img trem_estacao in "It’s for<br><b>the train</b>"
+58 :walk img catraca in "Hold it up,<br><b>go on through</b>"
+58 :Because numero 400 "people <b>behind you</b>"
+59 . img catraca dir z1.15 "Only at<br><b>the gate</b>"
+59 :But img trem_carvao in "2 AM.<br><b>With coal on it.</b>"
+59 :And#2 img interruptor in "Turn off what<br><b>you don’t need</b>"
+59+ . walt v08/fala-111
+60 . fone
+60 :Go#1 img biscoito in "Not there?<br><b>Get a cookie</b>"
+61 . fone "Don’t ride a train?<br><b>None</b>"
+61 :back img filha_cidade in "You can<br><b>put it back</b>"
+61+ . walt v05/fala-033
+62 . img caixas_mudanca in "They <b>move</b><br>things around"
+62 :Open fone "Three little <b>dots</b>"
+63 . img relogio_pulso in "And <b>the watch</b>?"
+63 :But img relogio_punho in "Only <b>on your<br>wrist</b>"
+63 :If#1 img relogio_banco in "Take it off,<br><b>it locks</b>"
+63 :So img ladrao_relogio in "Not even<br><b>a stick of gum</b>"
+64 . img senhora_sofa in "Do this<br><b>tonight</b>"
+64 :Open fone "<b>Every</b> purchase.<br>Any amount."
+65 . img mulher_cafe in "<b>Ding.</b><br>That was me."
+65 :But fone "<b>Ding.</b><br>That was me."
+65 :bathtub img banheira in "And you’re in<br><b>the bathtub</b>"
+65 :You'll#1 numero 10 "seconds, <b>not three weeks</b>"
+66 . img telefone_fixo in "No app?<br><b>Call them</b>"
+66 :Say img atendente_banco in "“A text for<br><b>every purchase</b>”"
+66 :They img cofre in "It’s <b>their</b><br>money, too"
+66+ . walt v05/fala-031
+67 . img telefone_toca dir z1.15 "<i>STORY EIGHT</i>The <b>bank</b><br>calls you"
+67 :hold img cartao_costas in "Card against<br><b>your phone</b>"
+67 :You're img casa_noite in "In your<br><b>own house</b>"
+67 :True img tres_carimbos dir z1.2 "<b>Your vote?</b>"
+68 . carimbo TALL_TALE "No bank will <b>ever</b> ask"
+68 :But img ladrao_bancada in "It’s the<br><b>newest</b> one"
+68 :It img europa in "Found in<br><b>Europe</b>"
+68 :And#1 img senhora_escuta in "Hear it <b>before</b><br>you get the call"
+69 . fone "It starts with<br><b>a text</b>"
+69 :He's img golpista_educado in "He’s <b>so polite</b>"
+69 :hold img cartao_costas dir z1.15 "“Hold your card<br><b>against it</b>”"
+69 :And#3 img dedo_pin in "“Type in<br><b>your PIN</b>”"
+70 . img mulher_fantasma in "You’re holding<br><b>the machine</b>"
+70 :That#1 img fio_casas in "It sends it<br><b>down the line</b>"
+70 :And#3 img ladrao_caixa in "He’s at<br><b>a cash machine</b>"
+70 :money img dinheiro_sai in "And the<br><b>money comes out</b>"
+71 . img dois_telefones in "Made for<br><b>Android</b>"
+71 :The#3 img porteiro in "The iPhone’s<br><b>fussier</b>"
+71 :But img cerca_podre in "Don’t<br><b>lean on it</b>"
+71 :You're img golpista_educado dir z1.15 "He’s working<br>on <b>you</b>"
+72 . img lobo_ovelhas in "Right in with<br><b>the real ones</b>"
+72 :You'll fone "The <b>same</b><br>conversation"
+72 :So img cadeira_banco in "In the bank’s<br><b>own chair</b>"
+72+ . walt v07/fala-088
+73 . numero 1 "short <b>rule</b>"
+73 :Your img aproxima_loja esq z1.1 "On <b>a store’s</b><br>machine"
+73 :Or img foto_cartao in "Because <b>you</b><br>decided to"
+73 :But img telefone_mesa_nao in "<b>Never</b> for<br>a phone call"
+73 :And#1 img pin_segredo in "<b>Nobody</b> gets<br>your PIN"
+74 . img detetive_falso in "“We need it<br>for <b>evidence</b>”"
+74 :Just img envelope_pin in "“Put it in<br><b>an envelope</b>”"
+74 :And#3 img homem_carro in "There really is<br><b>a man</b>"
+74 :They#1 img cartao_tesoura in "They tell you<br>to <b>cut it up</b>"
+75 . img desliga in "<b>Hang up</b>"
+75 :And#1 img cartao_verso in "Turn the<br><b>card over</b>"
+75 :You#3 img senhora_telefona in "“Did you just<br><b>call me?</b>”"
+75 :sister img irmas_cafe in "She’s got everything<br><b>in foil</b>"
+76 . img notas_volta in "<i>STORY NINE</i>You <b>always</b><br>get it back"
+76 :It's img livro_lei in "It’s <b>the law</b>"
+76 :True img tres_carimbos esq z1.2 "<b>Your vote?</b>"
+77 . pausa duas_cartas "Which card?<br><b>How fast?</b>"
+78 . carimbo HALF_TRUE "There’s <b>a clock</b> on it"
+78 :But img relogio_oficina dir z1.15 "And it’s<br><b>running</b>"
+78 :And#1 img duas_cartas in "It isn’t <b>the same</b><br>for both"
+79 . img cartao_azul in "<b>Credit</b><br>The bank’s money"
+79 :You img conta_mesa in "“I <b>didn’t</b><br>buy that”"
+79 :fifty numero $50 "the <b>most</b> you could owe"
+79 :You#4 img compras in "And still<br><b>buy groceries</b>"
+80 . img cartao_vermelho in "<b>Debit</b><br>Your money"
+80 :Today img carteira_vazia in "Gone. <b>Today.</b>"
+80 :And img conta_luz in "The light bill’s<br><b>tomorrow</b>"
+80 :But#1 img homem_bolsos in "<b>You’re</b> the one<br>who’s short"
+80 :So#1 img gaveta_debito in "Debit <b>stays home</b>"
+81 . img calendario in "Here’s <b>the clock</b>"
+81 :If lista prazo 3
+81 :could img porquinho_quebrado in "You could lose<br><b>the whole thing</b>"
+82 . img cartao_camisa dir z1.2 "Only <b>the number</b><br>got used?"
+82 :sixty numero 60 "days from <b>the statement</b>"
+82 :So img envelopes_pilha in "Don’t just<br><b>file it</b>"
+82 :Go img lapis_extrato in "With <b>a pencil</b>"
+83 . img extrato_lupa in "Not the<br><b>big</b> ones"
+83 :Look#1 fone "Look for the<br><b>little</b> ones"
+83 :That's img formiga in "It comes<br><b>first</b>"
+83 :You're img atendente_banco dir z1.15 "You’re <b>not</b><br>bothering them"
+84 . lista diga 3
+84 :And#2 img carta_escreve in "Some of them<br>want <b>a letter</b>"
+84 :And#3 img anota_nome dir z1.15 "The <b>day</b>.<br>The <b>name</b>."
+85 . img senhora_cartao in "Even if <b>you</b><br>tapped it"
+85 :You're img homem_vergonha in "You’ll feel<br><b>foolish</b>"
+85 :And#3 img vendedor_conta in "He’s <b>counting<br>on that</b>"
+85 :You#3 numero $5 "is what <b>you agreed to</b>"
+85 :So#1 img w_firme in "Let <b>them</b> do<br>the arguing"
+86 . fone "<b>Freeze</b> it"
+86 :So#1 img lanchonete in "Left it at<br><b>the diner</b>?"
+86 :And#4 fone "And it’s <b>alive</b>"
+86 :I've img casaco_sofa in "I’ve done it.<br><b>Over a jacket.</b>"
+87 . img cartoes_virados in "Turn them<br><b>over</b>"
+87 :Put img armario_folha in "Inside the<br><b>kitchen cabinet</b>"
+87 :Don't img lapis_risca in "<b>Not</b> the<br>card numbers"
+87 :Because img bolso_furado in "Your wallet’s<br><b>gone</b>?"
+88 . img fios_ligados in "What’s <b>hooked<br>up</b> to it?"
+88 :The#1 lista ligado 3
+88 :So img lista_contas in "Give them<br>the <b>new one</b>"
+88 :I img revista in "I found<br><b>a magazine</b>"
+89 . fone "Tell<br><b>the FTC</b>"
+89 :And#1 img mulher_notebook in "And the<br><b>BBB</b>"
+89 :That's#1 img porta_chocolate esq z1.2 "That’s where <b>he</b><br>got written up"
+89 :But img vizinhas_cerca in "It’s how<br><b>we found out</b>"
+90 . placar 9/10 "That’s <b>nine</b>"
+90 :There's img caixa_ultima in "One <b>left</b>"
+90 :It's#1 img lampada_bancada in "The <b>reason</b><br>I made this"
+90 :And#2 img w_segredo in "Nobody thinks<br><b>to ask</b>"
+90+ . walt v05/fala-039 The one I told you about.
+91 . img fantasma_bancada in "<i>STORY TEN</i>The thief is<br><b>near you</b>"
+91 :We img regua_cartao dir z1.15 "<b>Two inches.</b><br>We measured."
+91 :Go img w_aponta dir z1.15 "Go ahead.<br><b>Vote</b>"
+92 . pausa tres_carimbos "<b>True</b>? Half true?<br>A tall tale?"
+93 . carimbo TALL_TALE "The <b>tallest</b> on the bench"
+93 :Because img cartao_leitor dir z1.15 "Two inches from<br><b>the machine</b>"
+93 :But img cartao_duvida in "Who said it’s<br><b>your</b> card?"
+93 :What img ladrao_cartao in "With <b>your name</b><br>on it"
+93 :And img bolso_ladrao in "It’s in<br><b>his phone</b>"
+94 . img mulher_cartao_cel dir z1.15 "How do <b>you</b><br>do it?"
+94 :You#1 fone "You put in<br><b>your card</b>"
+94 :Now img telefone_cartao in "The phone’s as good<br><b>as the card</b>"
+95 . img ladrao_digita in "He does<br><b>the same thing</b>"
+95 :And img porta_trancada in "One <b>problem</b>:<br>the code"
+95 :The#1 img mulher_recebe in "It comes<br>to <b>you</b>"
+95 :And#1 img w_dedo in "You’ve <b>already</b><br>seen it"
+95 :It#3 fone "A text.<br><b>$6.99</b>, on a toll"
+96 . fone "A <b>nice-looking</b><br>page"
+96 :feel img senhora_aliviada in "They’re being<br><b>careful</b>"
+97 . img telefone_escuro in "Or only<br><b>a voice</b>"
+97 :And#2 img golpista_educado esq z1.15 "“Read it<br><b>back to me</b>”"
+97 :So img senhora_le in "So you <b>read it</b>"
+97 :He's#2 img ladrao_duas_maos in "Your card.<br><b>His phone.</b>"
+97+ . walt v05/fala-043
+98 . fone "It wasn’t for<br><b>the toll</b>"
+98 :And img mao_entrega dir z1.15 "You just<br>said <b>yes</b>"
+98 :face img ladrao_rosto in "<b>His</b> face<br>on the lock"
+98 :walk img ladrao_loja_compra in "Any store.<br><b>Any town.</b>"
+98 :He'll img estrada_longe in "Never <b>near you</b>"
+99 . img fantasma_celular in "<b>That’s</b><br>the ghost"
+99 :It img homem_multidao in "Not a man<br><b>in a crowd</b>"
+99 :There img mesa_telefones in "<b>Gangs</b> of them"
+99 :And img ladrao_presentes dir z1.15 "Phones. Gift cards.<br><b>Gold.</b>"
+100 . img gaveta_cartao in "It’s still<br><b>in your drawer</b>"
+100 :foil img lata_cafe in "In foil,<br>in <b>a coffee can</b>"
+100 :safe img cofre dir z1.15 "In <b>a safe</b>"
+100 :Because img assina_papel in "You <b>signed</b><br>for it"
+100+ . walt v07/fala-086 If you did type something, call your bank using the number on your card.
+101 . img chave in "A code is<br><b>a key</b>"
+101 :right fone "Read <b>all</b><br>of the message"
+101 :never img senhora_oculos in "We only look for<br><b>the numbers</b>"
+102 . img duas_chaves in "<b>Two</b> codes"
+102 :The img mulher_cartao_cel esq z1.1 "One: you’re<br><b>setting it up</b>"
+102 :And#2 img pedagio in "Two: you’re<br><b>paying a toll</b>"
+102 :Which img w_pergunta in "<b>Which one?</b>"
+102 :That's img mao_volante in "Did <b>you</b><br>start it?"
+103 . img lencol_mao in "The rule that<br><b>beats the ghost</b>"
+103 :You img telefone_mesa_nao dir z1.15 "Never on a page<br>from <b>a text</b>"
+103 :Not lista nunca 3
+103 :If img maos_teclado in "Go there<br><b>yourself</b>"
+104 . fone "You <b>didn’t</b><br>ask for it"
+104 :Then img macaneta in "Somebody’s trying<br><b>the handle</b>"
+104 :He img ladrao_porta in "He hasn’t got<br><b>the key</b>"
+104 :So img cartao_novo in "A new card.<br><b>Today</b>"
+105 . img senhora_telefona dir z1.15 "<i>ASK YOUR BANK</i><b>One</b><br>phone call"
+105 :And#1 img atendente_banco esq z1.1 "“Is it in<br><b>anybody’s phone?</b>”"
+105 :They fone "They can<br><b>look it up</b>"
+105 :there img ladrao_flagrado in "There <b>he is</b>"
+106 . img lencol_lixo in "Take <b>that one</b><br>off"
+106 :some fone "Look <b>under<br>the card</b>"
+106 :It's img tv_comercial in "As long as<br><b>a commercial</b>"
+107 . img lencol_chao dir z1.15 "The <b>end</b><br>of the ghost"
+107 :walking img mercado_corredor dir z1.15 "He’s not <b>behind<br>you</b>"
+107 :six numero 6 "numbers. <b>He needs you to type them.</b>"
+107 :And#2 img ladrao_triste in "A phone with<br><b>nothing in it</b>"
+108 . img w_bancada dir z1.15 "<i>TAKE A PICTURE</i>Off <b>the bench</b>"
+108 :Across lista placar 10
+108 :Not img bancada_limpa in "<b>Not anymore</b>"
+109 . lista pagina 6
+109+ . walt v08/fala-112
+110 . img w_sorri dir z1.15 "How many,<br>out of <b>ten</b>?"
+110 :I img w_vergonha dir z1.15 "I missed<br><b>three</b>"
+110 :And#2 img irma_orgulhosa in "You don’t have<br>to <b>tell her</b>"
+111 . img caixa_correio dir z1.15 "One more thing<br>they could <b>move</b>"
+111 :It's img mesa_cheque in "Your<br><b>Social Security</b>"
+111 :They img seta_troca in "Pointed at<br><b>another bank</b>"
+111 :There's#1 img cadeado in "There’s <b>a lock</b>.<br>It’s free."
+111 :That's img w_segredo dir z1.15 "The <b>next</b><br>video"
+112 . guia
+112 :I'm walt v08/fala-113 I'm Walt.
+112 :Go img cartao_verso dir z1.15 "Call <b>the number<br>on the back</b>"
+112 :And#1 img porta_senhora_ri in "“I’d like to see<br><b>the screen</b>”"
+[imagens]
+w_pensa = Waist-up portrait of the man in a wooden workshop, one hand on his chin, one eyebrow raised, doubtful smile, looking at the camera.
+w_bancada = The man stands behind a big wooden workbench with both hands flat on it, friendly smile, looking at the camera, hand tools hanging behind him.
+w_aponta = Waist-up portrait of the man pointing one finger at the camera with a playful smile, wooden workshop behind him.
+w_sorri = Close portrait of the man with a warm friendly smile, looking at the camera, sunny workshop window behind him.
+w_papel = The man stands at a wooden workbench and looks at a crumpled ball of shiny aluminum foil in his hand, doubtful funny look.
+w_ombros = Waist-up portrait of the man shrugging with both palms up and a satisfied smile, wooden workshop behind him.
+w_desculpa = Waist-up portrait of the man with one hand on his chest and an apologetic gentle smile, workshop behind him.
+w_vergonha = Tight portrait of the man with one hand on his forehead, embarrassed grin, sunny grocery store parking lot behind him.
+w_celular = The man stands in a workshop and looks down at a smartphone lying in his open palm, surprised raised eyebrows, waist-up.
+w_chiclete = The man sits at a workbench and holds a smartphone in one hand and one small silver pack of chewing gum in the other, amused look.
+w_mel = The man holds up a glass jar of golden honey with a plain lid at an outdoor market and smiles at it, sunshine.
+w_bracos = Waist-up portrait of the man with arms crossed and a proud stubborn smile, looking at the camera, grocery store aisle blurred behind.
+w_confuso = Waist-up portrait of the man scratching his head with a puzzled funny expression, plain teal wall behind him.
+w_firme = Waist-up portrait of the man with a calm serious reassuring look, one hand raised gently, workshop behind him.
+w_segredo = Tight portrait of the man leaning toward the camera with one hand beside his mouth as if telling a secret, sly smile, dark teal background.
+w_dedo = Waist-up portrait of the man raising one index finger with a knowing look, looking at the camera, plain copper colored wall behind him.
+w_pergunta = Waist-up portrait of the man holding up two fingers and raising one eyebrow, looking at the camera, plain teal wall behind him.
+porta_chocolate = A cheerful young man in a green knit vest stands at an open front door and holds a cardboard box full of plain wrapped chocolate bars, seen from inside the house, sunny day.
+mao_cartao = Close-up of an older woman's hand holding one plain blank teal bank card just above a small black card reader held by another hand.
+janela_inteira = A quiet cozy house front with whole clean windows, flower boxes and a closed blue door, sunny morning. Nobody in the picture.
+dedo_leitor = Extreme close-up of the corner of a plain blank bank card touching a small black card reader with a tiny green light.
+mercado_corredor = An older woman with a purse on her shoulder pushes a cart in a grocery aisle, a man in a gray hood walks close behind her.
+bolsa_brilho = A brown leather handbag on a dark table with a soft eerie blue glow coming from inside. Nobody in the picture.
+fantasma_loja = A funny person under a white bed sheet with two eye holes, a costume ghost, stands in a bright grocery store aisle and holds a small black card reader.
+irma_papel = A funny older woman with silver curls proudly sits at a kitchen table where a purse, a toaster and a teapot are all wrapped in shiny aluminum foil.
+loja_escura = A small closed store at night, dark windows, one street lamp, empty sidewalk, no signs. Nobody in the picture.
+cozinha_senhora = An older woman sits calmly at a sunny kitchen table with a cup of tea.
+ladrao_presentes = A young man in a gray hooded jacket walks out of a store with many plain colorful shopping bags, sly grin, evening light.
+mao_entrega = Close-up of an older hand giving one plain blank teal bank card into a dark gloved hand, dramatic light.
+fantasma_cadeira = A costume ghost, a person under a white bed sheet with two eye holes, sits politely on a wooden kitchen chair, humorous, morning light.
+relogio_oficina = A round old wall clock with small tick marks and no numbers above hand tools on a workshop wall. Nobody in the picture.
+caixas_bancada = Ten small plain wooden boxes in a row on a long wooden workbench in a sunny workshop. Nobody in the picture.
+mao_bate = Close-up of an older man's hand knocking with his knuckles on a small plain wooden box on a workbench.
+tres_carimbos = Three big old wooden rubber stamps with round handles side by side on a workbench beside a red ink pad. Nobody in the picture.
+cachorro_oficina = An old brown dog lies on a workshop floor beside a wooden workbench and looks up with one raised ear, funny.
+maos_carteira = Close-up of older hands pulling one plain blank teal bank card out of a brown leather wallet.
+cartao_ondas = Close-up of one plain teal bank card with a small gold chip and a small white symbol of four curved lines like radio waves, no numbers, no letters, on a wooden workbench. Nobody in the picture.
+trompete = A shiny brass trumpet on a wooden workbench in a sunbeam. Nobody in the picture.
+cartoes_leque = Five plain blank plastic cards in different colors fanned out on a wooden workbench, no numbers, no letters. Nobody in the picture.
+envelope_cartao = An open white envelope on a doormat with one plain blank teal bank card halfway out. Nobody in the picture.
+caixa_correio = A plain white mailbox on a wooden post in front of a sunny house, its little door open, one white envelope inside. Nobody in the picture.
+mao_passa = Close-up of an older hand sliding a plain blank card through the side slot of a gray card machine on a store counter.
+cartao_lupa = One plain blank teal bank card under a big round magnifying glass on a wooden workbench. Nobody in the picture.
+homem_banco_sala = A suspicious man in a long brown coat and a hat sits alone on a bench in a waiting room, across from a row of older people.
+casaco_aparelho = A man in a long brown coat opens one side of it and shows a small black card reader in the inside pocket.
+sala_medida = A long empty waiting room with a yellow measuring tape stretched across the whole floor. Nobody in the picture.
+cartao_bancada = One plain blank teal bank card lies alone on a wooden workbench beside two old batteries. Nobody in the picture.
+cartao_leitor = Close-up from the side of a plain blank bank card held very close above a black card reader on a store counter, small green light.
+porta_campainha = A closed blue front door with a brass knocker and no doorbell, sunny porch. Nobody in the picture.
+regua_cartao = A short wooden ruler with tick marks and no numbers between a plain blank bank card and a small black card reader on a workbench, seen from the side. Nobody in the picture.
+fosforos = One small plain cardboard matchbox with a few wooden matches on a wooden workbench, macro photo. Nobody in the picture.
+moca_caixa = A friendly young cashier woman leans over the counter and smiles at an older customer who holds a card, small grocery store.
+robo_braco = An orange robot arm in a clean bright laboratory holds one plain blank white card above a black card reader on a table. Nobody in the picture.
+robo_perto = Close-up of a metal robot gripper holding a plain blank white card almost touching a black card reader, green light. Nobody in the picture.
+robo_longe = A robot arm holds a plain blank white card high up in the air, far above a small black card reader on a table, bright laboratory. Nobody in the picture.
+mapa_mesa = An old paper map without any words spread on a wooden table with one red pin in it. Nobody in the picture.
+earl_garagem = A funny older man in suspenders and a trucker cap stands in a messy garage and hides a small plain card behind a paint can on a shelf.
+antena_colina = A tall red and white radio tower on green hills at sunrise. Nobody in the picture.
+cartao_dorme = One plain blank teal bank card lies in a tiny doll bed under a small blanket, humorous still life. Nobody in the picture.
+earl_perdido = A funny older man in suspenders and a trucker cap stands on a country road and turns a big paper map around, lost.
+bolsa_balcao = A brown leather handbag stands on top of a black card reader on a grocery store counter. Nobody in the picture.
+cupons_mao = Close-up of older hands sorting small blank paper coupons over an open handbag.
+bolsa_abraco = An older woman in a teal cardigan holds her brown handbag tight against her chest and smiles, grocery store.
+estadio = A cheerful crowd stands close together at the entrance of a sunny baseball stadium, no signs.
+esbarrao = A man in a gray hooded jacket bumps shoulder to shoulder into an older man in a crowded street, seen from behind.
+aparelho_escondido = Close-up of a man's hand low beside his leg holding a small black card reader, blurred crowd behind.
+carta_aviso = An official looking letter with completely blurred print and a red paper clip beside reading glasses on a wooden desk. Nobody in the picture.
+carteira_cartoes = An open brown leather wallet with four plain blank cards in different colors tight together. Nobody in the picture.
+ladrao_formulario = A man in a gray hooded jacket sits at a desk and unhappily fills out a long paper form, office light, blurred print.
+ladrao_loja = A man in a gray hooded jacket stands awkwardly behind the counter of a tiny empty shop with bare shelves.
+ladrao_poste = Many identical blank wanted posters with only a simple drawing of a hooded face glued on a brick wall. Nobody in the picture.
+moedas_bancada = A few single coins in a small neat row on a wooden workbench. Nobody in the picture.
+porta_bate = A man in a gray hooded jacket knocks carefully on a front door at dusk and listens with his ear near the wood.
+sombra_grande = A tiny toy mouse stands on a wooden floor and throws a huge bear shaped shadow on the wall behind it. Nobody in the picture.
+onibus_cheio = People stand packed close together inside a city bus and hold the rails, daylight.
+feira_rua = A sunny crowded street fair with colorful blank tents, string lights and people walking close together.
+bolso_frente = Close-up of an older man's hand pushing a brown wallet into the front pocket of his jeans.
+bolsa_ziper = Close-up of an older woman's hand closing the zipper of a brown handbag held in front of her.
+homem_esbarrado = An older man in a plaid shirt turns around on a busy sidewalk with a suspicious frown, one hand on his pocket.
+mulher_praca = An older woman sits on a park bench and looks at a smartphone in her hand, trees behind her.
+palhaco_tropeca = A clumsy man in a business suit trips over his own feet on a sidewalk and drops papers, humorous.
+estacionamento = A man in a gray hooded jacket hurries between parked cars in a sunny parking lot and looks back over his shoulder.
+carteiras_loja = A drugstore rack with many plain new wallets hanging in rows, no labels. Nobody in the picture.
+cartao_papel = Close-up of a plain blank bank card half wrapped in shiny aluminum foil on a wooden workbench. Nobody in the picture.
+bolsa_prata = A handbag completely wrapped in shiny aluminum foil on a sunny kitchen chair, funny. Nobody in the picture.
+homem_morde = An older man with a baked potato in shiny foil grimaces with one hand on his cheek as if his tooth hurts, humorous.
+guardachuva_furado = An older man stands in the rain under a small umbrella full of holes, wet shoulders, humorous.
+fila_vultos = Five dark silhouettes of people stand in a row in morning fog on a street.
+tres_trancas = A solid wooden front door with three big brass locks one above the other. Nobody in the picture.
+porta_tela = A flimsy old wooden back door made of torn wire screen stands half open to a sunny yard. Nobody in the picture.
+notas_gaveta = Three green dollar bills in a small open wooden drawer, blurred details. Nobody in the picture.
+dois_cartoes = Close-up of two fingers holding two plain blank cards, one teal and one red, pressed flat against each other.
+leitor_confuso = A small black card reader with one tiny yellow light on a counter between two plain blank cards. Nobody in the picture.
+telefone_papel = A smartphone completely wrapped in shiny aluminum foil on a wooden workbench. Nobody in the picture.
+torre_celular = A tall cell phone tower against a blue sky with small clouds. Nobody in the picture.
+filha_liga = A woman in her forties sits in an office and looks at the smartphone in her hand, worried, waiting.
+telefone_brilho = A smartphone with a softly glowing plain screen stands on a wooden workbench in a dark workshop. Nobody in the picture.
+senhora_teimosa = An older woman with short gray hair in a red coat holds up one plain blank card and lifts her chin proudly, grocery store.
+tarja_preta = Macro photo of the back side of a plain white plastic card with one wide black magnetic stripe, on a wooden workbench. Nobody in the picture.
+fita_cassete = One old cassette tape with a blank label and a little loose brown tape on a wooden workbench. Nobody in the picture.
+fitas_copias = A stack of ten identical old cassette tapes with blank labels beside an old tape recorder. Nobody in the picture.
+aproxima_loja = An older woman in a teal cardigan holds a plain blank card above a card reader on a small store counter and smiles, friendly shopkeeper.
+codigos_papel = Dozens of small blank paper tickets in many different colors fly through the air above a workbench. Nobody in the picture.
+bilhete_rasgado = One plain blank yellow paper ticket torn in two halves on a wooden workbench. Nobody in the picture.
+chip_cartao = Close-up of a hand pushing a plain blank card with a gold chip into the front slot of a black card reader.
+posto_noite = A lonely gas station at night with white lights and no signs, wet ground. Nobody in the picture.
+bomba_aparelho = Close-up of a gloved hand pressing a small gray plastic frame over the card slot of a gas pump, night.
+aproxima_bomba = Close-up of an older hand holding a plain blank card in front of a gas pump panel, sunlight.
+posto_dia = An older man in a plaid shirt fills up an old red pickup truck at a sunny small gas station, no signs.
+bomba_mao = Close-up of an older hand gripping the plastic card slot frame on a gas pump and pulling at it.
+parafuso = Macro photo of four strong steel bolts in a gray metal plate. Nobody in the picture.
+aparelho_mao = Close-up of an open older hand holding a small broken off gray plastic frame with thin wires hanging out of it.
+caixa_posto = A friendly man in a cap stands behind the counter of a small gas station shop and listens to an older man.
+mao_cobre = Close-up of one older hand covering the other hand while it presses the keys of a payment keypad.
+posto_vazio = An empty gas station under a wide blue sky in the desert, no signs. Nobody in the picture.
+camera_mini = Macro photo of a tiny black camera lens hidden in a small hole of a gray plastic strip. Nobody in the picture.
+nos_dedos = Extreme close-up of the wrinkled knuckles of an older hand, funny blurry snapshot.
+cartao_mao = Close-up of an older hand holding one plain blank teal card firmly, restaurant table with a candle behind.
+garcom_leva = A young waiter walks away toward a kitchen door with a small black tray, seen from behind, an older couple looks after him from the table.
+senhor_espera = An older man in a jacket sits alone at a restaurant table and looks worried toward the kitchen door, fingers crossed.
+garcom_mesa = A friendly young waiter holds a small black card reader out to an older couple at a restaurant table, warm light.
+cartao_fenda = A plain blank teal card sticks forgotten in the slot of a black card reader on an empty store counter. Nobody in the picture.
+mulher_sacolas = An older woman walks with two paper grocery bags toward a parked car, sunny parking lot, seen from behind.
+gaveta_cartoes = An open store counter drawer full of dozens of plain blank cards in many colors. Nobody in the picture.
+homem_celular_caixa = An older man holds the top of a smartphone above a card reader on a store counter, unsure look.
+vizinho_lata = A funny older man in overalls counts coins out of an old metal coffee can at a lunch counter.
+cartao_calcada = One plain blank teal bank card lies on a sunny sidewalk, close to the ground, blurred feet walking away.
+cartao_portao = A garden gate wide open on a sunny path, no lock and no chain. Nobody in the picture.
+metro_gente = People stand close together on a subway platform, an older woman holds a dark smartphone at her side.
+telefone_cama = A smartphone with a black screen lies tucked in under a tiny blanket on a small pillow, humorous still life. Nobody in the picture.
+mascara = A simple black eye mask lies on a plain blank teal bank card on a workbench. Nobody in the picture.
+ferragem_noite = A small hardware store at night, a hooded figure sits at a computer inside behind the window, blue light, no signs.
+lista_nomes = A very long paper list with blurred print rolls off a wooden desk down to the floor. Nobody in the picture.
+homem_tranquilo = An older man in a plaid shirt relaxes in a porch chair with a cup of coffee and a calm smile.
+ficha_casaco = One round blank brass coat check token on a dark wooden counter, coats hanging blurred behind. Nobody in the picture.
+telefone_riacho = A smartphone lies under clear shallow water between stones in a sunny creek. Nobody in the picture.
+cartao_camisa = Close-up of a plaid shirt pocket with one plain blank blue card sticking out of it.
+carteira_gorda = A very fat brown leather wallet stuffed with too many plain blank cards and papers, held by a rubber band. Nobody in the picture.
+loja_fechada = An old empty department store with papered windows and a closed door, no signs, gray day. Nobody in the picture.
+carteira_fina = A very thin brown leather wallet with a single blue blank card on a wooden workbench. Nobody in the picture.
+carteira_teto = A brown leather wallet lies on the roof of an old blue car driving on a country road. Nobody in the picture.
+botao_vermelho = One big round red push button on a small wooden box on a workbench. Nobody in the picture.
+queijo = A piece of Swiss cheese with big holes on a wooden board, close-up. Nobody in the picture.
+olha_ombro = A young man in a gray hooded jacket peeks over the shoulder of an older man who types on a smartphone at a bar counter.
+mao_cobre_cel = Close-up of older hands, one holding a smartphone and the other shielding the screen.
+avo_neto_cel = A grandfather in a cardigan gives an old smartphone to his happy teenage grandson in a living room.
+borracha = One big pink eraser on a clean sheet of white paper with eraser crumbs, close-up. Nobody in the picture.
+neto_sorri = A smiling teenage boy with messy hair holds a smartphone behind his back and looks innocent.
+pizza = A huge steaming pizza on a wooden counter in a small pizza shop. Nobody in the picture.
+dedo_botao = Extreme close-up of an older thumb pressing the side button of a plain dark smartphone.
+mulher_cartao_cel = An older woman in a teal cardigan sits at a kitchen table with a smartphone in one hand and a plain blank teal card in the other, concentrated, calm.
+banco_mesa = A friendly bank clerk in a gray suit sits at a desk beside an older woman and helps her, bright office, no signs.
+telefone_toca = A smartphone with a glowing plain screen lies on a dark wooden table at night. Nobody in the picture.
+no_barbante = Close-up of a red string tied in a bow around an older index finger.
+nota_cinco = Close-up of an older hand holding out one single green dollar bill, blurred details, sunny market.
+mulher_escreve = An angry older woman sits at a kitchen table and writes a letter with a pen, a half eaten chocolate bar beside her.
+vendedor_rua = A cheerful young man in a green knit vest walks along a sunny suburban street from house to house with a cardboard box under his arm.
+escola = A small red brick school building with a yellow school bus in front, sunny, no signs. Nobody in the picture.
+recusa_dinheiro = A young man in a green knit vest waves away a green dollar bill with one hand and holds a small black card reader in the other.
+vendedor_esconde = Close-up of a hand holding a small black card reader with the thumb covering the whole small screen, green knit sleeve.
+lencol_chao = An empty white bed sheet with two eye holes lies in a heap on a wooden floor. Nobody in the picture.
+vendedor_sorri = Tight portrait of a cheerful young man in a green knit vest with a too wide fake smile, sunny doorway.
+feira_mesa = A folding table with jars, plants and knitted hats at an outdoor flea market, an older vendor behind it, sunny.
+leitor_telefone = A small white square card reader plugged into the bottom of a smartphone on a folding table. Nobody in the picture.
+banqueiro = A stern bank manager in a gray suit looks through a big magnifying glass at the camera, humorous.
+vendedor_franze = A vendor in an apron frowns at a small black card reader in his hand at an outdoor market, an older customer waits.
+dois_recibos = Two identical small blank paper receipts side by side on a wooden table. Nobody in the picture.
+mostra_tela = An older woman holds up her smartphone toward a market vendor who looks surprised, outdoor market.
+cafe_tela = A young barista woman turns a tablet on a stand toward an older man in a small cafe, a paper cup on the counter.
+lupa_botao = An older man bends down very close to a tablet on a cafe counter and squints through his glasses, humorous.
+pote_mel = One glass jar of golden honey with a plain lid on a folding table in the sunshine. Nobody in the picture.
+tela_quebrada = A small black card reader with a cracked dark screen on a folding table. Nobody in the picture.
+fila_impaciente = A long line of impatient people with shopping baskets behind an older woman at a checkout.
+vendedor_apressa = A nervous vendor leans forward and holds a small black card reader toward the camera, market behind him.
+senhora_firme = An older woman with silver hair stands at a checkout, reads calmly through her glasses and does not move, people wait behind her, humorous.
+recibo_guardanapo = Close-up of a hand writing with a pen on a white paper napkin on a folding table, scribbles unreadable.
+recibo_oculos = An older man with reading glasses sits at a kitchen table and compares a small blank paper with his smartphone.
+guardanapo_mao = Close-up of older fingers holding up a white paper napkin with a small unreadable scribble.
+anota_nome = Close-up of an older hand writing in a small notebook with a pencil, sunny kitchen, unreadable scribbles.
+envelope_doacao = An older woman puts a white envelope into a blue mailbox on a sunny street, no letters on the box.
+voluntaria = A happy older volunteer woman with an apron waves in front of a table with canned food, community hall.
+vendedor_corre = A young man in a green knit vest runs away down a suburban street with a cardboard box under his arm, seen from behind.
+nota_bolso = Close-up of a plaid shirt pocket with a few folded green dollar bills sticking out.
+prato_papel = One plain white paper plate leans against a jar on a folding table at a sunny fair. Nobody in the picture.
+zeros = Two big round wooden rings stand side by side on a workbench beside one single green dollar bill. Nobody in the picture.
+olhos_vendados = A smartphone with a small blindfold tied around it stands on a wooden workbench, humorous still life. Nobody in the picture.
+trem_estacao = A silver commuter train arrives at a busy bright city platform, people waiting, no signs.
+catraca = Commuters walk quickly through bright subway gates, a man holds his smartphone above the gate reader, no signs.
+trem_carvao = A long dark freight train full of coal passes a small sleeping town at night under the moon. Nobody in the picture.
+interruptor = Close-up of an older finger switching off a plain white light switch on a wall.
+biscoito = A plate of chocolate chip cookies and a glass of milk on a sunny kitchen table. Nobody in the picture.
+filha_cidade = An older mother and her grown daughter hug on a busy city sidewalk with tall buildings, happy.
+caixas_mudanca = A living room full of plain cardboard moving boxes, a lamp and a chair upside down. Nobody in the picture.
+relogio_pulso = Close-up of a square smartwatch with a dark screen on an older wrist, sunlight.
+relogio_punho = An older woman in a teal cardigan holds her wrist with a square smartwatch above a card reader on a counter.
+relogio_banco = A square smartwatch with a black screen lies on a wooden locker room bench beside a gym bag. Nobody in the picture.
+ladrao_relogio = A young man in a gray hooded jacket looks disappointed at a square smartwatch in his hand, candy shelf behind him.
+senhora_sofa = An older woman sits on a sofa in the evening with a smartphone in her hand, lamp light, calm.
+mulher_cafe = An older woman at a cafe counter with a paper cup looks at the smartphone in her other hand and smiles.
+banheira = An older man sits in a bathtub full of white foam up to his neck and looks surprised at a smartphone on a stool beside it, humorous.
+telefone_fixo = A cream push-button telephone with blank keys beside a plain blank teal card on a hallway table. Nobody in the picture.
+atendente_banco = A friendly woman with a small headset works at a computer in a bright office, helpful smile.
+cofre = A big old steel safe with a round dial stands in a room, its door closed. Nobody in the picture.
+cartao_costas = Close-up of older hands holding a plain blank teal card flat against the back of a smartphone, lamp light.
+casa_noite = A cozy house at night with one warm lit window. Nobody in the picture.
+ladrao_bancada = A man in a gray hooded jacket tinkers with a smartphone and small wires at a dark desk with one lamp.
+europa = An old European city square with a clock tower and cobblestones at sunrise, no signs. Nobody in the picture.
+senhora_escuta = An older woman in an armchair listens carefully with one hand behind her ear, lamp light.
+golpista_educado = A charming man in a white shirt smiles softly and talks into a small headset, dim cheap room with one lamp.
+dedo_pin = Extreme close-up of an older finger about to touch a softly glowing plain smartphone screen, dark room.
+mulher_fantasma = An older woman sits on a sofa and looks shocked at the smartphone in her hand, a pale ghost shaped shadow on the wall behind her.
+fio_casas = A long telephone wire runs from a small house over hills to a dark city at dusk. Nobody in the picture.
+ladrao_caixa = A man in a gray hooded jacket holds a smartphone against a cash machine at night, blue light, no signs.
+dinheiro_sai = Close-up of green dollar bills coming out of the slot of a cash machine, blurred details. Nobody in the picture.
+dois_telefones = Two different plain smartphones with dark screens side by side on a wooden workbench. Nobody in the picture.
+porteiro = A strict doorman in a teal uniform stands in front of a closed door with one raised palm.
+cerca_podre = An old rotten wooden fence leans over in a green field, one board broken. Nobody in the picture.
+lobo_ovelhas = One gray wolf stands in the middle of a flock of white sheep on a green meadow and looks at the camera.
+cadeira_banco = A man in a gray hooded jacket sits in a big leather chair at a bank manager's desk with his feet up, sly smile.
+foto_cartao = Close-up of a hand holding a smartphone above a plain blank teal card on a kitchen table, daylight.
+telefone_mesa_nao = A smartphone and a plain blank teal card lie far apart at two ends of a wooden table, seen from above. Nobody in the picture.
+pin_segredo = An older man with a sly smile holds one finger on his closed lips, plain teal wall behind.
+detetive_falso = A fake detective in a trench coat and a hat holds up a small blank badge with a serious look, humorous, front door.
+envelope_pin = Close-up of older hands putting a plain blank teal card into a white envelope on a kitchen table.
+homem_carro = A man in a dark jacket waits beside a gray car in front of a suburban house, seen through a window curtain.
+cartao_tesoura = Close-up of scissors cutting a plain blank teal card in half above a wooden table, hands.
+desliga = Close-up of an older hand putting the receiver down on a cream push-button desk telephone.
+cartao_verso = Close-up of an older hand turning over a plain blank card, its back side with a black stripe and blurred tiny print.
+senhora_telefona = An older woman in a teal cardigan sits at a kitchen table and talks on a cream corded telephone, one receiver, a plain card in her other hand.
+irmas_cafe = Two older sisters laugh together at a kitchen table with coffee, one of them has a purse wrapped in shiny aluminum foil.
+notas_volta = A small stack of green dollar bills with a red ribbon bow on a wooden workbench, blurred details. Nobody in the picture.
+livro_lei = A thick old brown book and a wooden judge's gavel on a desk, no letters. Nobody in the picture.
+duas_cartas = Two plain blank bank cards side by side on a wooden workbench, one blue and one red, seen from above. Nobody in the picture.
+cartao_azul = One plain blank blue bank card stands upright on a wooden workbench in front of a small steel toy safe. Nobody in the picture.
+conta_mesa = An older man at a kitchen table points with a pencil at a paper bill with blurred print and shakes his head.
+compras = An older woman carries a paper grocery bag full of vegetables and bread, content smile, sunny street.
+cartao_vermelho = One plain blank red bank card stands upright on a wooden workbench in front of a pink piggy bank. Nobody in the picture.
+carteira_vazia = Close-up of older hands holding open an empty brown leather wallet.
+conta_luz = A paper bill with blurred print under a glowing light bulb on a kitchen table. Nobody in the picture.
+homem_bolsos = An older man in a plaid shirt pulls out both empty pants pockets and looks helpless.
+gaveta_debito = Close-up of a hand putting one plain blank red card into a wooden dresser drawer.
+calendario = A paper wall calendar with empty squares and one red circle, no letters, no numbers, kitchen wall. Nobody in the picture.
+porquinho_quebrado = A broken pink piggy bank in pieces on a wooden floor, no coins inside. Nobody in the picture.
+envelopes_pilha = A dusty stack of unopened white envelopes in a wooden letter tray. Nobody in the picture.
+lapis_extrato = Close-up of an older hand with a yellow pencil going down a paper list with blurred print.
+extrato_lupa = A magnifying glass on a paper list with blurred print on a wooden desk, a pencil beside it. Nobody in the picture.
+formiga = Macro photo of one single tiny ant walking alone across a white kitchen table. Nobody in the picture.
+carta_escreve = An older man writes a letter with a pen at a desk by a window, blank envelope beside him, unreadable scribbles.
+senhora_cartao = An older woman looks at the plain blank teal card in her hand with regret, sunny front hallway.
+homem_vergonha = An older man in a plaid shirt sits on a bed edge and covers his face with one hand, soft light.
+vendedor_conta = A young man in a green knit vest counts a thick stack of green bills in a parked car and grins.
+lanchonete = A plain blank teal card lies forgotten on the counter of an old diner beside an empty coffee cup and a plate. Nobody in the picture.
+casaco_sofa = A navy blue plain jacket lies on an armchair, one plain blank card peeks out of its pocket. Nobody in the picture.
+cartoes_virados = Three plain cards lie face down on a wooden table, each with a black stripe on top, seen from above. Nobody in the picture.
+armario_folha = An open kitchen cabinet with plates and cups, one small sheet of paper with unreadable handwriting taped inside the door. Nobody in the picture.
+lapis_risca = Close-up of a hand crossing out a line on a sheet of paper with a red pencil, unreadable scribbles.
+bolso_furado = Close-up of a jeans back pocket turned inside out with a big hole in it.
+fios_ligados = One plain blank teal card on a table with many colorful cords tied to it that lead to a lamp, an old television and a dumbbell, humorous. Nobody in the picture.
+lista_contas = An older woman at a kitchen table with several paper bills and a pencil, ticking them off one by one, blurred print.
+revista = A tall stack of old magazines with completely blank covers on a porch. Nobody in the picture.
+mulher_notebook = An older woman types on a laptop at a sunny desk, determined look, laptop seen from behind.
+vizinhas_cerca = Two older neighbor women talk over a white garden fence, one points down the street, sunny.
+caixa_ultima = One single small plain wooden box alone on a long empty workbench, a beam of light on it. Nobody in the picture.
+lampada_bancada = One bare light bulb hangs above a dark empty workbench and lights a small wooden box. Nobody in the picture.
+fantasma_bancada = A costume ghost, a person under a white bed sheet with two eye holes, stands behind a wooden workbench in a workshop, one lamp above.
+cartao_duvida = An older woman holds up her plain blank teal card and looks at it with a puzzled frown, plain wall behind.
+ladrao_cartao = A man in a gray hooded jacket holds a smartphone up beside his grinning face, dark street with shop lights.
+bolso_ladrao = Close-up of a smartphone with a teal glow in the front pocket of a gray hooded jacket, dark.
+telefone_cartao = A smartphone and a plain blank teal card lie exactly side by side on a wooden workbench, same size. Nobody in the picture.
+ladrao_digita = A man in a gray hooded jacket types on a smartphone with both thumbs in a dark room, face lit by the screen.
+porta_trancada = A heavy closed wooden door with one big iron keyhole and light shining through it. Nobody in the picture.
+mulher_recebe = An older woman in a kitchen looks down at the smartphone in her hand, face lit, curious.
+senhora_aliviada = An older woman leans back in a kitchen chair with a smartphone in her hand and a relieved satisfied smile.
+telefone_escuro = An older man in a dark hallway holds a smartphone at his ear, only one lamp behind him.
+senhora_le = An older woman reads aloud from the smartphone in her hand, glasses low on her nose, armchair, evening.
+ladrao_duas_maos = A man in a gray hooded jacket sits at a dark desk with a plain blank teal card in one hand and a smartphone in the other.
+ladrao_rosto = Close-up of a grinning young man in a gray hood, his face lit by the smartphone he holds in front of him, dark background.
+ladrao_loja_compra = A young man in a gray hooded jacket holds a smartphone above a card reader at an electronics store counter, clerk smiles, no signs.
+estrada_longe = A long empty straight highway through a wide desert to far mountains. Nobody in the picture.
+fantasma_celular = A costume ghost, a person under a white bed sheet with two eye holes, holds a smartphone above a card reader at a store counter.
+homem_multidao = One man in a gray hood stands in the middle of a blurred moving city crowd.
+mesa_telefones = A table with twenty plain smartphones in neat rows with glowing plain screens in a dark room. Nobody in the picture.
+gaveta_cartao = One plain blank teal bank card alone in an open wooden kitchen drawer. Nobody in the picture.
+lata_cafe = An old plain metal coffee can with a plain card wrapped in shiny foil sticking out, on a shelf. Nobody in the picture.
+assina_papel = Close-up of an older hand signing a sheet of paper with a pen, a dark gloved hand holds the paper.
+chave = One old brass key on a dark wooden workbench in a beam of light. Nobody in the picture.
+senhora_oculos = Tight portrait of an older woman who squints at a smartphone very close to her face, glasses on her forehead, humorous.
+duas_chaves = Two old brass keys side by side on a wooden workbench, one shiny and one rusty. Nobody in the picture.
+pedagio = A highway toll road with empty lanes and cars at sunset, no signs. Nobody in the picture.
+mao_volante = Close-up of older hands turning the key in the ignition of an old car.
+lencol_mao = A white bed sheet with two eye holes hangs on a clothesline in the sunny wind, humorous. Nobody in the picture.
+maos_teclado = Close-up of older hands typing on a computer keyboard with blank keys, sunny desk.
+macaneta = Extreme close-up of an old brass door handle being pushed down slowly from outside, dark hallway.
+ladrao_porta = A man in a gray hooded jacket stands frustrated in front of a closed blue front door at night, porch lamp.
+cartao_novo = A brand new plain blank copper colored bank card on a white envelope on a wooden table. Nobody in the picture.
+ladrao_flagrado = A man in a gray hooded jacket caught in a bright flashlight beam, frozen, holding a smartphone, humorous.
+lencol_lixo = A white bed sheet with two eye holes stuffed into a metal trash can on a sunny driveway. Nobody in the picture.
+tv_comercial = An older couple on a sofa seen from behind in front of a bright blurred television, popcorn bowl.
+ladrao_triste = A man in a gray hooded jacket sits on a curb and looks sadly at a smartphone with an empty dark screen.
+bancada_limpa = A clean empty wooden workbench in a sunny workshop, a broom leaning on it. Nobody in the picture.
+irma_orgulhosa = A funny older woman with silver curls walks proudly down a sunny street with a purse wrapped in shiny aluminum foil.
+mesa_cheque = An older man at a kitchen table with coffee looks at a wall calendar with empty squares, waiting, morning.
+seta_troca = A wooden signpost with two blank arrows at a country crossroads, one arrow freshly turned the wrong way. Nobody in the picture.
+cadeado = One solid brass padlock on a green garden gate, sunlight. Nobody in the picture.
+porta_senhora_ri = An older woman in a teal cardigan laughs at her front door with her arms crossed, a young man in a green knit vest looks embarrassed.
+
+[estilo]
+Candid color photograph, warm late morning light, honey colored wood and deep teal palette with small copper accents, clean simple composition, plain unmarked surfaces, sharp main subject, fine film grain, natural skin texture.
+
+[sons]
+porta_chocolate = campainha -30
+janela_inteira = passaros -38 amb
+irma_papel = papel -27
+relogio_oficina = relogio -33 amb
+mao_bate = porta -24
+cachorro_oficina = latido -31
+maos_carteira = papel -30
+caixa_correio = passaros -37 amb
+estadio = conversa -36 amb
+onibus_cheio = motor -36 amb
+feira_rua = conversa -37 amb
+mulher_praca = passaros -37 amb
+moedas_bancada = moeda -26
+porta_bate = porta -25
+bolsa_prata = papel -28
+fita_cassete = fita -28
+posto_noite = grilos -36 amb
+posto_vazio = vento -36 amb
+garcom_mesa = conversa -38 amb
+vizinho_lata = moeda -27
+telefone_riacho = lago -34 amb
+carteira_teto = carro -30
+telefone_toca = telefone_velho -31
+mulher_escreve = lapis -27
+vendedor_rua = passaros -37 amb
+feira_mesa = conversa -37 amb
+fila_impaciente = conversa -36 amb
+recibo_guardanapo = escreve -28
+anota_nome = lapis -27
+vendedor_corre = passaros -38 amb
+trem_estacao = estacao -33 amb
+trem_carvao = grilos -36 amb
+biscoito = xicara -29
+mulher_cafe = cafe -36 amb
+banheira = torneira -36
+casa_noite = grilos -36 amb
+europa = sino_igreja -33
+antena_colina = vento -37 amb
+cerca_podre = vento -36 amb
+irmas_cafe = riso -29
+cartao_tesoura = rasga -29
+conta_mesa = lapis -28
+lapis_extrato = lapis -26
+carta_escreve = escreve -28
+lanchonete = cafe -36 amb
+vizinhas_cerca = passaros -36 amb
+mulher_notebook = teclado -32
+maos_teclado = teclado -29
+estrada_longe = vento -35 amb
+pedagio = estrada -35 amb
+mao_volante = chaves -27
+chave = chaves -29
+macaneta = porta -27
+porta_senhora_ri = riso -29
+compras = passaros -38 amb
+homem_tranquilo = passaros -37 amb
+bilhete_rasgado = rasga -28
+guardachuva_furado = chuva -33 amb
+calendario = pagina -28
+assina_papel = escreve -29
+
+[musicas]
+Laid_Back_Guitars -18
+Bass_Walker -19
+Local_Forecast_-_Elevator -18
+Smooth_Lovin -18
+George_Street_Shuffle -19
+Sneaky_Snitch -20
+Cool_Vibes -18
+Backed_Vibes_Clean -18
+Bossa_Antigua -17
+
+[listas]
+carimbos = Three <b>stamps</b> | TRUE | HALF TRUE | TALL TALE
+ordem = Which one’s <b>best</b>? | Tap;good | Chip;good | Swipe;last
+prazo = Lost your <b>debit card</b>? | Within 2 business days;up to $50 | After that;up to $500 | 60 days after the statement;maybe all of it
+diga = Say <b>these words</b> | “I didn’t make this charge.” | “I want to report it.” | “I want a new card, with a new number.”
+ligado = Hooked up <b>to the old card</b> | The light bill | The television | The gym that you quit
+nunca = Never type a code <b>for</b> | A toll | A package | A refund
+placar = Off <b>the bench</b> | Across the room;tall tale | The bump;half | Foil;half | Swiping’s safer;tall tale | The phone’s worse;tall tale | The booth;TRUE | Without your face;TRUE | Tap your phone;tall tale | You get it back;half | The thief’s nearby;tall tale
+pagina = Put this <b>by the front door</b> | Read the name and the amount, then tap | Use the phone, or a credit card | An alert for every purchase | Never tap your card on your phone for a caller | A code’s a key: never on a page from a text | Something wrong? Call today
+
+[cor]
+#FFB84D
