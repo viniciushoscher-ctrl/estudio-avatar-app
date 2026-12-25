@@ -21,3 +21,7 @@ Falta ver num celular: os nomes exatos dos botões no site do Medicare (Create a
 Cuidado nas imagens: hospice é tratado com respeito, sem imagem de pessoa morrendo. Sem logotipo do governo. "Sunny Supply" é inventado.
 
 No final chama o vídeo 95 (fotos do cartão guardadas no celular).
+
+## 25/12: 9 falas a mais
+A voz deu 7% menos que o cálculo no 101 e no 102, então o 104 passou de 105 para 114 falas (6.253 palavras, cerca de 31 min pelo ritmo medido). Medir a duração logo depois da narração, antes das imagens.
+Fatos novos, conferidos: letra grande, recibo comparado com o extrato e recurso na última página (página do Medicare sobre o extrato); Medicare não liga do nada para dizer que a cobertura vai acabar, e o identificador de chamada pode ser falso (FTC); formulário para a filha poder falar com o Medicare, também pela conta no site (CMS-10106).

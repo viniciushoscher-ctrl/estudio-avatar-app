@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, iPhone grande com uma lista de cobranças ("Back brace", "Catheters") e uma linha tapada por um borrão, circulada em vermelho com seta; à direita, Walt de óculos na ponta do nariz segurando um extrato de papel, espantado. Texto vermelho gigante: "NOT YOURS!". Sem logotipo do governo.
 
-**Duração estimada:** 30:10 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 31:00 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -23,20 +23,20 @@ Menus shown are for iOS 27.
 ## Chapters
 
 0:00 Check it like a grocery receipt
-2:12 What this paper is: And why people toss it
-4:51 Line one: The doctor's visit
-6:09 Line two: A name you don't know
-7:33 Line three: The back brace
-9:55 Line four: The one from the beginning
-11:53 Line five: The swab
-13:38 Line six: A doctor she never met
-14:42 Line seven: The box on the porch
-16:14 Line eight: The nurse who never came
-17:26 Line nine: The bandages
-19:29 Look on your phone: Without waiting for the paper
-23:11 Who to call: And what to say
-26:27 Line ten: The word
-29:00 One page: Take a picture
+2:04 What this paper is: And why people toss it
+4:48 Line one: The doctor's visit
+6:01 Line two: A name you don't know
+8:00 Line three: The back brace
+10:50 Line four: The one from the beginning
+12:40 Line five: The swab
+14:37 Line six: A doctor she never met
+15:37 Line seven: The box on the porch
+17:03 Line eight: The nurse who never came
+18:10 Line nine: The bandages
+20:05 Look on your phone: Without waiting for the paper
+23:52 Who to call: And what to say
+27:13 Line ten: The word
+29:54 One page: Take a picture
 
 ## 📚 Sources
 
@@ -48,5 +48,7 @@ Menus shown are for iOS 27.
 • U.S. Department of Justice, 2025 National Health Care Fraud Takedown: https://www.justice.gov/opa/pr/national-health-care-fraud-takedown-results-324-defendants-charged-connection-over-146
 • Social Security, changing a Medicare number: https://secure.ssa.gov/poms.nsf/lnx/0600901040
 • Senior Medicare Patrol: https://www.smpresource.org
+• FTC, Spot health insurance scams: https://consumer.ftc.gov/articles/spot-health-insurance-scams
+• CMS, form to let someone call Medicare for you: https://www.cms.gov/medicare/cms-forms/cms-forms/downloads/cms10106.pdf
 
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
