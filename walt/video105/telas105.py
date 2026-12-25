@@ -75,7 +75,7 @@ T["gorj105"] = loja('<div style="font:700 80px Inter">Coffee Corner</div><div st
 for k in ("pos105", "doce105", "gorj105"): T[k].pop("app"); T[k]["claro"] = 1
 A.write_text(json.dumps(X, ensure_ascii=False, indent=1), encoding="utf-8")
 # ações presas às palavras
-TAGS = {19: "go small105|hl One dollar @dollar|hl Four dollars @Four", 21: "go bank105|hl Miller’s Honey @sale", 38: "go face105|hl Face ID @face", 41: "go perdido105|hl Mark As Lost @mark", 42: "go pass105|hl Passcode @passcode#1",
+TAGS = {19: "go small105|hl One dollar @dollar|hl Four dollars @Four", 21: "go bank105|hl Miller’s Honey @sale", 38: "go face105|hl Face ID @face", 41: "go perdido105|hl Mark As Lost @mark", 42: "go pass105|hl Passcode @passcode",
     44: "go face105|corta segura105 @hold|corta done105 @Done", 48: "go doce105|hl Amount @number", 50: "go bank105|hl Miller’s Honey @first", 51: "go gorj105|hl 20% @twenty|hl No Tip @No", 52: "go pos105|hl Name @name|hl Amount @amount",
     54: "go bank105|hl Miller’s Honey @bank", 60: "root|tap Wallet & Apple Pay @Wallet|hl Express Transit Card @Express", 61: "go exp105|hl None @None|check None @tap", 62: "go wcard105|hl More @dots|corta det105 @under|hl Express Transit Settings @Express",
     64: "go menu105|hl Alerts @Alerts|corta alerts105 @tell|on Every purchase @every|corta ping105 @dollar", 65: "go cafe105", 69: "go nfc105|hl Fake text @problem|corta liga105 @calls", 72: "go fio105|hl Fake text @there", 83: "go small105|hl One dollar @dollar",
