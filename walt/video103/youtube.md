@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, iPhone grande com uma mensagem "Your iPhone has been found" circulada em vermelho com seta; à direita, Walt afastando o celular do rosto, desconfiado. Texto vermelho gigante: "DON'T ANSWER!". Sem logotipo.
 
-**Duração estimada:** 30:10 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 30:23
 
 ## Descrição
 
@@ -23,20 +23,20 @@ Menus shown are for iOS 27.
 ## Chapters
 
 0:00 Seven postcards from a stolen phone
-1:54 What he's got: And what he needs
-4:15 Postcard one: Good news
-6:06 Postcard two: The map
-8:23 Postcard three: The charge
-10:05 Postcard four: The nice stranger
-12:45 Postcard five: The phone call
-14:13 Postcard six: The threat
-16:15 Postcard seven: The real one
-17:30 What they all want: Three things
-18:38 The first hour: What to really do
-23:17 Set it up tonight: Ten minutes
-26:20 How he got the number: Earl's mistake
-28:30 If you already answered: It depends what you gave
-29:03 One page: Take a picture
+1:50 What he's got: And what he needs
+3:58 Postcard one: Good news
+5:47 Postcard two: The map
+8:04 Postcard three: The charge
+10:01 Postcard four: The nice stranger
+12:28 Postcard five: The phone call
+14:11 Postcard six: The threat
+16:17 Postcard seven: The real one
+17:27 What they all want: Three things
+18:48 The first hour: What to really do
+23:19 Set it up tonight: Ten minutes
+26:38 How he got the number: Earl's mistake
+28:53 If you already answered: It depends what you gave
+29:27 One page: Take a picture
 
 ## 📚 Sources
 
@@ -49,3 +49,6 @@ Menus shown are for iOS 27.
 • 6abc Action News, Stolen iPhones tracked overseas: https://6abc.com/amp/post/investigation-stolen-apple-iphones-being-tracked-black-market-china/15984732/
 
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+
+Music: "Hidden Agenda", "Almost in F", "Folk Round", "Easy Lemon", "Comfortable Mystery 4", "Enchanted Journey" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+Sound effects: FSD50K (CC0).
