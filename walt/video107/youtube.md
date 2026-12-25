@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, um papel antigo com a palavra DEED em letras grandes e uma assinatura circulada em vermelho com seta; na frente dele, um iPhone com um aviso inventado "A document was recorded in your name"; à direita, Walt de camisa xadrez com óculos na ponta do nariz, segurando uma caneta. Texto vermelho gigante: "WHO SIGNED?". Sem emblema do FBI.
 
-**Duração:** 30:58
+**Duração:** 31:13
 
 ## Descrição
 
@@ -24,14 +24,14 @@ This is general information, not legal advice. The rules are different in every 
 
 0:00 Nine papers, one name
 2:39 Paper one: The deed
-7:11 Paper two: The stamp
-8:21 Paper three: The loan
-10:54 Paper four: The empty lot
-13:08 Paper five: The address card
-16:42 Paper six: The monthly club
-18:11 Paper seven: The forty-year paper
-20:18 Paper eight: The helper's paper
-24:44 Paper nine: The roof
+7:27 Paper two: The stamp
+8:37 Paper three: The loan
+11:10 Paper four: The empty lot
+13:24 Paper five: The address card
+16:58 Paper six: The monthly club
+18:26 Paper seven: The forty-year paper
+20:34 Paper eight: The helper's paper
+25:00 Paper nine: The roof
 
 ## 📚 Sources
 
