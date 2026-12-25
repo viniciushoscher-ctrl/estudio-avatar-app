@@ -123,7 +123,7 @@ def quadro(s, i, cap=None):
         if q > 0:
             if x["pos"] == "be": f = sombra_texto(f, ez(q))
             f = cola(f, camada("fr/" + arq), ez(q), (1 - ez(q)) * 46 * K, 1 + .012 * p)
-    if s["id"] == L[-1]["id"] and N - i < 32: f = cv2.convertScaleAbs(f, alpha=max(0, (N - i - 3) / 29))   # o vídeo termina escurecendo
+    if s["id"] == L[-1]["id"] and N - i < 32 and not ENC: f = cv2.convertScaleAbs(f, alpha=max(0, (N - i - 3) / 29))   # o vídeo termina escurecendo
     return f
 def leitor(s):
     if s["tipo"] == "sub": arq = INS / f"sub-{s['clipe']}.mp4"; de = s.get("de", 0); vf = f"scale={LW}:{H}:flags=area"

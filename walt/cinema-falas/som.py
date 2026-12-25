@@ -59,17 +59,27 @@ for n, tipo in CENA.get("golpes", {}).items():       # linhas em que a música s
 for t in PARTES: riser(t - .05, 1.4, -23); cala(t - .3, t + .1, 1.2)
 # música por parte; baixa durante os passos no celular, sobe na abertura e nas viradas de parte
 M = np.zeros((N, 2), np.float32); LIM = [0] + PARTES + [N / SR]
+if ENC: LIM = [0, ENC["de"] + N / SR + 1]; M = np.zeros((int(LIM[1] * SR) + 1, 2), np.float32)      # música do vídeo original, para as duas emendas ficarem no mesmo compasso
 for (a, b), f in zip(zip(LIM, LIM[1:]), CENA["musicas"]):
     n = int((b - a) * SR); y = np.zeros((n, 2), np.float32); q = i = 0; h = 3 * SR
     while q < n:                                      # faixas em fila, com 3 s de passagem
         p = f[i % len(f)]; i += 1; p = T / "mus" / p if (T / "mus" / p).exists() else AMOSTRA / "mus" / p; x = filt(ler(p), 45); x *= db(-18) / np.sqrt((x[np.abs(x).max(1) > .01] ** 2).mean())
         x[:SR // 2] *= np.linspace(0, 1, SR // 2)[:, None]; x[-h:] *= np.linspace(1, 0, h)[:, None]; m = min(len(x), n - q); y[q:q + m] += x[:m]; q += len(x) - h
-    i0 = int(a * SR); y = y[:min(n, N - i0)]; y[-SR:] *= np.linspace(1, 0, SR)[:, None]; M[i0:i0 + len(y)] += y
+    i0 = int(a * SR); y = y[:min(n, len(M) - i0)]; y[-SR:] *= np.linspace(1, 0, SR)[:, None]; M[i0:i0 + len(y)] += y
+if ENC:
+    a, x = int(ENC["de"] * SR), int(ENC["ate"] * SR) - N; k = int(ENC["troca"] * SR); h = 3 * SR; assert k + x >= 0, "troca cedo demais"
+    p = np.clip((np.arange(N) - k) / h, 0, 1)[:, None]; i = np.arange(N); M = (M[a + i] * np.cos(p * np.pi / 2) + M[np.maximum(0, x + i)] * np.sin(p * np.pi / 2)).astype(np.float32)
 base = np.full(N, db(-9.5), np.float32); base[:int(ABERT * SR)] = db(-4.5)
 for t in PARTES: base[int(t * SR):int((t + 25) * SR)] = db(-6.5)
-base = np.convolve(base[::480], np.ones(200) / 200, "same"); base = np.interp(np.arange(N), np.arange(len(base)) * 480, base); base[:SR] = db(-4.5)
+if ENC and "base" in ENC: base[:] = ENC["base"]
+base = np.convolve(np.pad(base[::480], 100, "edge"), np.ones(200) / 200, "same")[100:-100]; base = np.interp(np.arange(N), np.arange(len(base)) * 480, base); base[:SR] = base[:SR] if ENC and "base" in ENC else db(-4.5)
 e = np.sqrt(np.convolve(v[::16] ** 2, np.ones(600) / 600, "same")); duck = 1 - .42 * np.clip(e / db(-24), 0, 1); duck = np.convolve(duck, np.ones(450) / 450, "same"); duck = np.interp(np.arange(N), np.arange(len(duck)) * 16, duck)
-vol(N / SR - 2, N / SR, 1, 0); mus = M * (g * duck * base)[:, None].astype(np.float32)
+ENC or vol(N / SR - 2, N / SR, 1, 0); mus = M * (g * duck * base)[:, None].astype(np.float32)
 mix = np.stack([v, v], 1) + fx + mus; niv = lambda x: round(20 * np.log10(np.sqrt((x ** 2).mean()) + 1e-9), 1); print("voz", niv(v), "mus", niv(mus), "fx", niv(fx), "pico", round(float(np.abs(mix).max()), 2))
 sf.write(T / "mix_cru.wav", mix, SR); sf.write(T / "fundo.wav", fx + mus, SR)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(T / "mix_cru.wav"), "-af", "alimiter=limit=0.84:level=0:attack=3:release=60,volume=0.2dB,alimiter=limit=0.84:level=0", "-ar", "48000", str(T / "mix.wav")], check=True)
+if ENC:                                              # nas pontas (sem fala) o som passa aos poucos para o do original: nenhuma das emendas estala
+    ORI = T.parent / f"am{ENC['video']}/mix.wav"; x, _ = sf.read(T / "mix.wav", dtype="float32")
+    if ENC["de"]: n = int(.1 * SR); o, _ = sf.read(ORI, start=int(ENC["de"] * SR), frames=n, dtype="float32"); r = np.linspace(1, 0, n)[:, None]; x[:n] = x[:n] * (1 - r) + o * r
+    n = int(.2 * SR); o, _ = sf.read(ORI, start=int(ENC["ate"] * SR) - n, frames=n, dtype="float32"); r = np.linspace(0, 1, n)[:, None]; x[-n:] = x[-n:] * (1 - r) + o * r
+    sf.write(T / "mix.wav", x.astype(np.float32), SR)

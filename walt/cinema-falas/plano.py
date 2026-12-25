@@ -91,7 +91,7 @@ for s in S:
     for a, b in zip(L, L[1:]):
         if b["ini"] <= a["ini"]: avisos.append(f"linha {n}: cena fora de ordem ({b['ini']:.1f})")
     OUT += L
-OUT.sort(key=lambda x: x["ini"]); FIM = S[-1]["fim"] + 1.6; OUT[0]["ini"] = 0
+OUT.sort(key=lambda x: x["ini"]); FIM = q25(S[-1]["fim"] + (ENC["fim"] if ENC else 1.6)); OUT[0]["ini"] = 0
 i = 1
 while i < len(OUT):                                  # cena de menos de 0,75 s: a anterior continua no lugar dela
     prox = OUT[i + 1]["ini"] if i + 1 < len(OUT) else FIM

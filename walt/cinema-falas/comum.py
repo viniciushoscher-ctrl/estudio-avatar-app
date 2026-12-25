@@ -21,6 +21,7 @@ def clipe(s):
     m = re.match(r"([^<>]+)(?:<([^>]+))?(?:>(.+))?$", s)
     return m.group(1).replace("/fala-", "-"), m.group(1), m.group(2), m.group(3)
 
+ENC = CENA.get("encaixe")   # trecho novo de um vídeo pronto: {"inicio": s antes da 1ª fala, "fim": s depois da última, "de"/"ate": ponto do original onde ele entra e onde o original volta, "troca": s em que a música passa de um lado para o outro}
 INS = PF / "producao/ferramentas/pedido-inscricao"; SUB = CENA.get("inscricao")   # {"antes": linha, "clipe": N}: pedido de inscrição pronto (sub-N.mp4), encaixado antes da linha
 
 def sequencia():

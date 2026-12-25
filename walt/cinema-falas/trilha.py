@@ -29,8 +29,8 @@ def trecho(k, i=0, j=None, maxs=.34):
     return y, [(p[0], mp[min(len(mp) - 1, max(0, int(p[1] * 100) - a))]) for p in w[i:j + 1]], t0
 def acha(k, w, padrao):
     if not w: return padrao
-    return next(i for i, x in enumerate(P[k]) if norm(x[0]) == norm(w))
-GAP, t, S, B = float(os.environ.get("GAP", .42)), 0.0, [], []
+    w, _, q = w.partition("#"); return [i for i, x in enumerate(P[k]) if norm(x[0]) == norm(w)][int(q or 0)]      # "I'm#1" = a segunda vez
+GAP, t, S, B = float(os.environ.get("GAP", .42)), (ENC or {}).get("inicio", 0.0), [], []
 for s in sequencia():
     if s[0] == "sub":                                          # voz já no volume e no ritmo; começa num quadro
         y, r = sf.read(INS / f"som/sub-{s[1]}-voz.wav", dtype="float32"); assert r == SR; y = y.mean(1) if y.ndim > 1 else y; p = json.loads((INS / "codigo/palavras.json").read_text())[f"{s[1]:03d}"]["p"]

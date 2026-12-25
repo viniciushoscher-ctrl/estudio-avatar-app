@@ -16,3 +16,6 @@ Ordem, uma coisa pesada por vez:
 Ajustes à mão no plano ficam em `walt/videoNN/ajustes.py` (rodar depois do `plano.py`).
 
 O que olhar nas folhas: tela do iPhone que não tem a ver com a fala (trocar por imagem), letreiro que ficou pequeno por ser comprido, Walt parado no fim do clipe, conversa com letra miúda.
+
+## Trecho novo dentro de um vídeo pronto (video79a, video86a)
+Sem renderizar o vídeo de novo: uma pasta `videoNNa` só com as falas do trecho e, em cinema.json, `"encaixe"` com `video` (o original), `de`/`ate` (segundos do original onde o trecho entra e onde o original volta, sempre no começo de uma cena), `inicio`/`fim` (silêncio antes da primeira fala e depois da última), `troca` (segundo em que a música passa do compasso da entrada para o da volta) e, se preciso, `base` (volume da música). As falas já narradas vêm de amNN/voz e amNN/palavras.json. O som sai com a música no mesmo compasso do original nas duas emendas.
