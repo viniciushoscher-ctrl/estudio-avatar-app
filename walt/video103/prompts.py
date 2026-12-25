@@ -113,6 +113,10 @@ jovem="A young man with a beard and a wool beanie sitting on city steps, upset, 
 ombro=f"At a grocery store checkout, {TH} looking over the shoulder of {LB}, who is tapping on a smartphone.",
 igreja="A smartphone forgotten on a wooden church pew beside a hymn book."+N,
 )
+dia(
+pato="A white duck standing on a wooden porch looking straight at the camera, funny."+N,
+cachorro="A happy brown dog with a round metal tag on its collar, sitting on a lawn, close-up."+N,
+)
 noi(
 ladrao_tel=f"{TH} in a dim room holding {FB}, looking at it.",
 ladrao_digita=f"Close-up of {TH} typing on a smartphone, screen light on his face.",
