@@ -1,0 +1,40 @@
+"""Telas do iPhone do vídeo 104 (site do Medicare sem logotipo, agenda, triagem de ligações): python walt/video104/telas104.py  (grava motor-iphone/telas/v104.json)
+Dorothy, valores e empresa são inventados. Páginas desenhadas simples, só com as palavras que a narração lê."""
+import json
+from pathlib import Path
+from PIL import Image, ImageDraw
+W = Path(__file__).resolve().parent.parent
+A = W / "motor-iphone/telas/v104.json"; X = json.loads(A.read_text(encoding="utf-8")); T = X["telas"]
+CS = "padding:0;height:2532px;position:relative;background:#000"
+CINZA, AZUL, CAIXA, VERDE = "#8e8e93", "#0A84FF", "#1c1c1e", "#1f6b4a"
+LUPA = '<svg width="56" height="56" viewBox="0 0 24 24" style="flex:none"><circle cx="10" cy="10" r="6.6" fill="none" stroke="#8e8e93" stroke-width="2.4"/><path d="M15 15l6 6" stroke="#8e8e93" stroke-width="2.6" stroke-linecap="round"/></svg>'
+def app(nome, html, **k): return dict(nonav=True, abre="show", app=nome, cstyle=CS, html=html, **k)
+def corpo(html, top=170): return f'<div style="position:absolute;left:0;right:0;top:{top}px">{html}</div>'
+def barra(q): return f'<div data-l="Address bar" style="margin:0 46px 44px;height:140px;border-radius:70px;background:#2c2c2e;display:flex;align-items:center;padding:0 46px;font:600 64px Inter;gap:26px">{LUPA}<span>{q}</span></div>'
+SETA = '<svg width="86" height="86" viewBox="0 0 24 24"><path d="M8 9H6v12h12V9h-2M12 15V3M8.300 6.500L12 2.800l3.700 3.700" fill="none" stroke="#0A84FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+PE = f'<div style="position:absolute;left:0;right:0;bottom:0;height:260px;background:#161618;border-top:2px solid #38383a;display:flex;justify-content:center;align-items:center"><div data-l="Share" style="padding:20px 40px">{SETA}</div></div>'
+def pagina(html, q="medicare.gov"): return app("Safari", corpo(barra(q) + f'<div style="background:#f6f9f7;color:#173528;height:2178px;padding:50px 50px 0">{html}</div>') + PE)
+def tit(t, sub=""): return f'<div style="font:800 96px Inter;letter-spacing:-2px">{t}</div>' + (f'<div style="font:500 50px Inter;color:#5c7468;margin-top:14px">{sub}</div>' if sub else "") + f'<div style="height:12px;width:220px;background:{VERDE};margin:30px 0 40px"></div>'
+def bot(l, cheio=1): return f'<div data-l="{l}" style="height:170px;border-radius:36px;border:6px solid {VERDE};background:{VERDE if cheio else "#fff"};color:{"#fff" if cheio else VERDE};font:700 62px/160px Inter;text-align:center;margin-bottom:40px;box-sizing:border-box">{l}</div>'
+def lin(l, v="", s=""): return f'<div data-l="{l}" style="min-height:196px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:3px solid #d3e0d8;font:700 62px Inter;padding:0 14px"><div>{l}' + (f'<div style="font:500 46px Inter;color:#5c7468;margin-top:8px">{s}</div>' if s else "") + f'</div><div style="font:500 52px Inter;color:#3d5a4b;white-space:nowrap">{v}</div></div>'
+T["med104"] = pagina(tit("Medicare", "Your account") + bot("Log in") + bot("Create an account", 0) + '<div style="font:500 52px Inter;line-height:1.4;color:#3d5a4b;margin-top:60px">Have your Medicare card with you.<br>You’ll need the number one time.</div>')
+T["conta104"] = pagina(tit("Hello, Dorothy") + lin("Claims", "›", "What was billed in your name") + lin("Your card", "›") + lin("Statement by email", "›", "Instead of paper") + lin("Who can call for me", "›", "Let family talk to Medicare"))
+T["claims104"] = pagina(tit("Claims", "October") + lin("Doctor’s visit", "Oct 6", "Dr. Patel") + lin("Laboratory", "Oct 6", "Blood test") + lin("Back brace", "Oct 14", "Sunny Supply") + lin("Catheters", "Jul–Sep", "Three months"))
+T["brace104"] = pagina(tit("Back brace") + lin("Date", "Oct 14") + lin("Who billed it", "Sunny Supply") + lin("Amount billed", "$1,180") + lin("Approved", "Yes") + lin("You may be billed", "$0.00"))
+T["email104"] = pagina(tit("Your statement", "How do you want it?") + lin("On paper", "○", "Twice a year") + lin("By email", "●", "Any month there’s a claim") + '<div style="height:50px"></div>' + bot("Save"))
+T["form104"] = pagina(tit("Who can call for me?") + '<div style="font:500 56px Inter;line-height:1.4;margin-bottom:50px">Medicare may talk to this person about me:</div>' + lin("My daughter", "✓", "You can take her off any time") + '<div style="height:50px"></div>' + bot("Sign and send"))
+T["plano104"] = app("My Plan", corpo(f'<div style="background:#f6f9f7;color:#173528;height:2362px;padding:70px 50px 0">{tit("My plan", "The app from the back of your card")}' + lin("Claims", "›", "What was billed in your name") + lin("Find a doctor", "›") + lin("Call us", "›", "The number on your card") + "</div>"))
+mini = '<div style="width:190px;height:190px;border-radius:44px;background:#1f6b4a;display:flex;align-items:center;justify-content:center;flex:none"><div style="width:120px;height:80px;border-radius:12px;background:#fff;border-top:20px solid #9fd8b8;box-sizing:border-box"></div></div>'
+def op(l, ic): return f'<div data-l="{l}" style="height:160px;display:flex;align-items:center;justify-content:space-between;font:500 58px Inter;border-bottom:2px solid #48484a;padding:0 50px">{l}<span style="color:#c7c7cc">{ic}</span></div>'
+T["share104"] = app("Safari", '<div style="position:absolute;inset:0;background:#3c4a43"></div><div style="position:absolute;left:0;right:0;top:640px;bottom:0;background:#1c1c1e;border-radius:80px 80px 0 0;padding-top:60px">'
+    f'<div style="display:flex;gap:40px;align-items:center;padding:0 56px 50px">{mini}<div><div style="font:700 62px Inter">Medicare</div><div style="font:400 48px Inter;color:{CINZA};margin-top:8px">medicare.gov</div></div></div>'
+    '<div style="background:#2c2c2e;border-radius:56px;margin:0 40px;overflow:hidden">' + op("Copy", "⧉") + op("Add to Reading List", "∞") + op("Add Bookmark", "▭") + op("Find on Page", "⌕") + op("Add to Home Screen", "⊞") + "</div></div>")
+T["add104"] = app("Safari", '<div style="position:absolute;inset:0;background:#1c1c1e"></div>' + corpo(f'<div style="display:flex;justify-content:space-between;padding:30px 56px 70px;font:500 58px Inter;color:#0A84FF"><span>Cancel</span><span data-l="Add" style="font-weight:700;padding:0 16px">Add</span></div><div style="font:700 76px Inter;padding:0 56px 60px">Add to Home Screen</div><div style="background:#2c2c2e;border-radius:56px;margin:0 40px;padding:50px;display:flex;gap:44px;align-items:center">{mini}<div style="flex:1"><div style="font:600 66px Inter;border-bottom:2px solid #48484a;padding-bottom:26px">Medicare</div><div style="font:400 48px Inter;color:{CINZA};margin-top:26px">medicare.gov</div></div></div>'))
+i = Image.new("RGB", (240, 240), "#1f6b4a"); d = ImageDraw.Draw(i); d.rounded_rectangle((45, 70, 195, 170), 14, "#fff"); d.rectangle((45, 84, 195, 108), "#9fd8b8"); i.save(W / "motor-iphone/apps/medicarepg.png")
+H = T["home"]; T["home104"] = dict(H, apps=H["apps"][:16] + [["medicarepg", "Medicare"]])
+def hora(h, ev="", s="", cor="#1f6b4a"): return f'<div style="display:flex;min-height:230px;border-top:2px solid #2c2c2e;margin:0 46px"><div style="width:200px;font:500 44px Inter;color:{CINZA};padding-top:18px">{h}</div>' + (f'<div data-l="{ev}" style="flex:1;margin:14px 0;border-radius:28px;background:{cor};padding:26px 36px;font:700 62px Inter">{ev}<div style="font:500 50px Inter;margin-top:8px;opacity:.9">{s}</div></div>' if ev else "") + "</div>"
+def dia(t, hs): return app("Calendar", corpo(f'<div style="font:700 84px Inter;margin:30px 50px 10px">{t}</div><div style="font:500 50px Inter;color:{CINZA};margin:0 50px 60px">October</div>' + hs))
+T["cal104"] = dia("Tuesday, 6", hora("9 AM") + hora("10 AM", "Dr. Patel", "10:30") + hora("11 AM") + hora("Noon") + hora("1 PM") + hora("2 PM"))
+T["calb104"] = dia("Tuesday, 6", hora("9 AM") + hora("10 AM", "Dr. Patel, 10:30", "Blood test") + hora("11 AM") + hora("Noon") + hora("1 PM") + hora("2 PM"))
+T["phoneset"] = json.loads((W / "motor-iphone/telas/v61.json").read_text(encoding="utf-8"))["telas"]["phoneset"]
+A.write_text(json.dumps(X, ensure_ascii=False, indent=1), encoding="utf-8")
