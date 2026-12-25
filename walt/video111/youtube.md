@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, porta de entrada de casa americana com um arbusto ao lado e um círculo vermelho com seta enorme apontando para algo escondido nas folhas (só um brilho, sem mostrar o que é); à direita, Walt com prancheta, dedo nos lábios, preocupado. Texto vermelho gigante: "WHO LEFT THIS?".
 
-**Duração estimada:** 30:13 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 30:10 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -31,8 +31,8 @@ If you find something that looks like it, don't touch it. Call your local police
 11:38 Stop six: The bushes
 13:04 Stop seven: The locks
 16:23 Stop eight: The lights
-19:25 Stop nine: The man who knocks
-24:42 Stop ten: Across the street
+19:23 Stop nine: The man who knocks
+24:40 Stop ten: Across the street
 
 ## 📚 Sources
 
