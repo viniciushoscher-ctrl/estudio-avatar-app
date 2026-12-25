@@ -45,5 +45,7 @@ And at the end, the one plain letter most people throw away, which may be the on
 • U.S. Postal Inspection Service, Check washing: https://www.uspis.gov/news/scam-article/check-washing
 • SFist, Check washing in San Francisco, September 2026: https://sfist.com/2026/09/03/thief-steals-thousands-from-elderly-sf-woman-as-usps-warns-of-rise-in-check-washing/
 • FTC, Free credit freezes: https://consumer.ftc.gov/consumer-alerts/2018/09/free-credit-freezes-are-here
+• FTC, Stopping prescreened credit offers: https://consumer.ftc.gov/articles/what-know-about-prescreened-offers-credit-and-insurance
+• Annual Credit Report, free weekly reports: https://www.annualcreditreport.com/index.action
 
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
