@@ -24,19 +24,19 @@ Menus shown are for iOS 27.
 
 0:00 Check it like a grocery receipt
 2:04 What this paper is: And why people toss it
-4:48 Line one: The doctor's visit
-6:01 Line two: A name you don't know
-8:00 Line three: The back brace
-10:50 Line four: The one from the beginning
-12:40 Line five: The swab
-14:37 Line six: A doctor she never met
-15:37 Line seven: The box on the porch
-17:03 Line eight: The nurse who never came
-18:10 Line nine: The bandages
-20:05 Look on your phone: Without waiting for the paper
-23:52 Who to call: And what to say
-27:13 Line ten: The word
-29:54 One page: Take a picture
+4:42 Line one: The doctor's visit
+6:03 Line two: A name you don't know
+8:04 Line three: The back brace
+11:00 Line four: The one from the beginning
+12:48 Line five: The swab
+14:49 Line six: A doctor she never met
+15:52 Line seven: The box on the porch
+17:16 Line eight: The nurse who never came
+18:28 Line nine: The bandages
+20:29 Look on your phone: Without waiting for the paper
+24:11 Who to call: And what to say
+27:32 Line ten: The word
+30:09 One page: Take a picture
 
 ## 📚 Sources
 
