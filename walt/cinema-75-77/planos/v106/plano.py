@@ -4,8 +4,9 @@ from lib import *
 LN=[l for l in open('/home/user/prod/walt/video106/roteiro.txt',encoding='utf-8').read().splitlines() if l.strip()]
 ANTES={5:['v04/fala-005'],16:['v07/fala-081'],31:['v07/fala-080'],43:['v05/fala-033'],50:['v04/fala-012'],54:['v05/fala-043'],74:['v06/fala-059'],84:['v05/fala-044'],99:['v05/fala-034'],104:['v08/fala-112']}
 LUGAR={7:['v07/fala-082','v07/fala-075'],20:['sub/1']}
-DEPOIS={}     # falas a mais (falas-extras.txt)
+DEPOIS={79:'x01',101:'x02'}     # falas a mais (falas-extras.txt)
 PAUSA=(58,76)
+X=dict((m[1],m[2]) for m in re.finditer(r'(?m)^(x\d\d) \(.*?\): (.+)$',open('/home/user/cine/planos/v106/falas-extras.txt',encoding='utf-8').read()))
 def seq():
     S=[]
     for n,l in enumerate(LN,1):
@@ -21,7 +22,7 @@ if os.environ.get('ENSAIO'):
     T={};t=0
     for k,_,_,_,g,d in seq():
         if '/' in k: T[k]=dict(ini=t,fim=t+5,pal=[('Clip',t)]);t+=5.5;continue
-        w=re.sub(r'\[[^\]]*\]','',LN[int(k)-1] if k[0]!='x' else '').split();t+=g;T[k]=dict(ini=t,fim=t+len(w)*.29,pal=[(x,round(t+i*.29,2)) for i,x in enumerate(w)]);t+=len(w)*.29+d
+        w=re.sub(r'\[[^\]]*\]','',LN[int(k)-1] if k[0]!='x' else X[k]).split();t+=g;T[k]=dict(ini=t,fim=t+len(w)*.29,pal=[(x,round(t+i*.29,2)) for i,x in enumerate(w)]);t+=len(w)*.29+d
 else:
     import audio2;T=audio2.monta(seq())
 if os.environ.get('ENSAIO'): json.dump(T,open('tempos.json','w'))
@@ -171,6 +172,7 @@ A(77,lst('fone_parede','<b>Three</b> mistakes',['They called you','A raise comes
 # ============ dia do pagamento ============
 A(78,I('escada_porao','dir'),('What day does',gt('calendario_mao','What day does<br><b>yours</b> come?',420)),('It goes by',I('bolo','in',tx('By <b>your birthday</b>','birthday'))),('If you were',G('calendario_mao',(0,cal(9,'Born 1 to 10<br><b>2nd Wednesday</b>')),('The eleventh',cal(16,'Born 11 to 20<br><b>3rd Wednesday</b>')),('After that',cal(23,'Born 21 to 31<br><b>4th Wednesday</b>')),('And if you started',cal(3,'Started before<br>May 1997<br><b>The 3rd</b>')),som='toques')))
 A(79,I('calendario_mao','lento',tx('Put <b>a circle</b> on it','circle')),('And on that',I('eva_celular','lento',tx('That day, <b>you look</b>','look'))),("Because if you",I('calendario_parede','in')),("then you don't",gt('calendario_parede','You don’t know<br>when it’s <b>late</b>',400)),('And there are',I('aviso_aluguel','in',tx('Until <b>the rent bounces</b>','rent'))))
+A('x01',I('eva_cafe','lento'),('How much was',gt('extrato_papel','How much was<br><b>the last one</b>?',420)),('Say it out',I('eva_calma','in',tx('Say it <b>out loud</b>',.05))),("And if you",I('w_ombros','lento')),('But go and',I('eva_celular','lento',tx('Go <b>and look</b>','look'))),("Because you can't",I('gaveta_vazia','in',tx('You can’t miss<br>what you <b>never knew</b>','knew'))))
 A(80,gt('calendario_parede','A holiday?',480),('It comes early',gt('calendario_parede','It comes <b>early</b>',520)),("It'll be there",I('eva_celular','dir',tx('The <b>day before</b>','before'))),("and it's Christmas",I('natal_sala','in',tx('Don’t <b>panic</b>','panic'))),('Look back',I('calendario_mao','dir',tx('Look back at <b>Tuesday</b>','Tuesday'))),("I've got a",I('fogos','in')),('He was the only',I('amigo_porta','in',tx('The <b>only one</b> there',.1))))
 A(81,I('neve_casa','lento',tx('Once a year: <b>January</b>','January')),('They send you',I('carta_paginas','lento',tx('The letter <b>before Christmas</b>','before'))),("and what they've",I('eva_carta','dir')),('So keep that',I('carta_gaveta','in',tx('<b>Keep</b> that one',.05))),('And see if',gt('extrato_papel','Do the two <b>match</b>?',430)),('If they do',I('gaveta','lento')),("If they don't",fone_num()))
 DEP=dict(tela='lock',n=[dict(i='bank',a='Your Bank',b='A deposit was received.',t=.35)])
@@ -198,6 +200,7 @@ A('v05/fala-034',WL(1.0))
 A(99,I('porta_fundos','esq',tx('And <b>the other one</b>?','other')),("Well that's for",I('hank_bravo','dir')),("If you're never",I('porta_pregada','lento',tx('Have them <b>shut it</b>','shut'))),('You ask them',fic('porta_pregada','ASK FOR IT','Block electronic access.')),('But if you did',G('eva_cadeira',(0,dict(k='gt',html='Opened yours?<br><b>Skip this one.</b>',tam=400)),som='grave')),("You'd be",I('cadeira_vazia','lento')))
 A(100,I('w_dedo','lento',tx('If you were <b>my sister</b>','sister')),('You open up',lst('eva_cadeira','<b>Both</b>, together',['Open the account','Check the bank and the house','Ask for the block on the money'],[0,'You look and','And then you ask'],165)),('Now you can',I('eva_celular','esq',tx('You can <b>look in</b>','look'))),('And nobody',gt('ferrolho','Nobody can <b>move it</b>',430)))
 A(101,fic('atendente_fone','HAVE HER SAY IT BACK','Is it on there? Does it say so on your screen?'),('And you write',I('eva_escreve','in',tx('The day, and <b>her name</b>','name'))),("Because you'll",I('eva_cama','in')),('And you can get',I('geladeira_noite','in')),('and go back',I('eva_dorme','in',tx('Back <b>to bed</b>',.1))))
+A('x02',I('irmas','in',tx('Tell <b>one other person</b>','one')),("Because if you're",I('hospital','lento')),('and your daughter',I('ali_balcao','lento')),("she's going to run",gt('ferrolho','She’ll run into<br><b>your bolt</b>',420)),('And she ought',I('ali_fone','lento',tx('She ought <b>to know</b>','ought'))),('So write it',I('eva_escreve','lento',tx('On <b>the same paper</b>','same'))))
 A(102,G('chaves_mesa',(0,anel(8,'<b>Eight</b> keys',h=8)),som='ding'),("I'd lived",I('porta_porao','in')),('It looked',gt('porta_porao','It <b>looked</b> shut',480)),('And nothing',I('porao','lento')),('But I slept',I('ferrolho_mao','in',tx('I put <b>a bolt</b> on it','bolt'))))
 PG=['They called? Hang up','Type it in: ssa.gov','Open your account, or have it locked','A code is only for a page <b style="color:inherit">you</b> opened','Know your Wednesday','Ask for the deposit block, by name']
 A(103,I('w_caderno','in'),('If they called',G('caderno_lapis',*[(a,dict(k='lista',tit='<b>Take a picture</b>',itens=PG,n=i+1,h=i,col=2,tam=128)) for i,a in enumerate([0,"Don't click",'Open your account',"A code's",'Know your','And ask'])],("Six lines",dict(k='lista',tit='<b>Take a picture</b>',itens=PG,n=6,h=-1,col=2,tam=128)),som='toques',fixo=1)))
