@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, iPhone grande com um aviso inventado "Your deposit account was changed", a palavra "changed" circulada em vermelho com seta; à direita, Walt de camisa xadrez com um molho de chaves na mão, sério. Texto vermelho gigante: "LOCK IT!". Sem logotipo do governo.
 
-**Duração estimada:** 30:32 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 30:37 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -23,16 +23,16 @@ This is general information, not legal or financial advice. Social Security's nu
 ## Chapters
 
 0:00 Locking up for the night
-2:09 Door one: The call
-5:31 Door two: The letter
-7:36 Door three: The email
-9:42 Door four: The website
-14:09 Door five: The code
-16:12 Door six: The wallet
-19:02 Door seven: The spare key
-21:57 Payday: Which Wednesday is yours?
-25:37 Door eight: The cellar
-29:25 One page: Take a picture
+2:10 Door one: The call
+5:32 Door two: The letter
+7:37 Door three: The email
+9:43 Door four: The website
+14:10 Door five: The code
+16:14 Door six: The wallet
+19:04 Door seven: The spare key
+22:00 Payday: Which Wednesday is yours?
+25:42 Door eight: The cellar
+29:30 One page: Take a picture
 
 ## 📚 Sources
 
