@@ -4,9 +4,9 @@
 
 **Título B (teste):** I Googled the Bank's Number. Look Who Picked Up (Over 65)
 
-**Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, iPhone grande com resultado de busca e um número de telefone em destaque com o botão "Call", circulado em vermelho com seta; Walt à direita, telefone afastado da orelha, espantado. Texto vermelho gigante: "WRONG NUMBER!". Sem logotipo de buscador nem de empresa.
+**Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, iPhone grande com resultado de busca e um número de telefone em destaque com o botão "Call", circulado em vermelho com seta; Walt à direita, telefone na orelha, espantado (pronta: c101/thumb/thumb-v101.jpg, gerador t101.py). Texto vermelho gigante: "WRONG NUMBER!". Sem logotipo de buscador nem de empresa.
 
-**Duração estimada:** 30:10 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 30:11 (medida na voz pronta)
 
 ## Descrição
 
@@ -50,4 +50,7 @@ Menus shown are for iOS 27.
 • Apple, contact Apple Support: https://support.apple.com/contact
 • Apple, Add and use contact information on iPhone: https://support.apple.com/guide/iphone/welcome/ios
 
+🎵 Music: "Easy Lemon", "Bright Wish", "Local Forecast - Elevator", "Porch Swing Days - slower", "Bossa Antigua" and "Cheery Monday" by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
