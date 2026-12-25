@@ -112,6 +112,48 @@ def sombra_texto(f,pos,op):
     if k not in _b:
         g=np.clip((yy/(H/4)-.42)/.58,0,1)*np.clip(1.25-xx/(W/4)*.8,0,1)*.62;_b[k]=cv2.resize(g,(W,H))
     return cv2.multiply(f,(255*(1-_b[k]*op)).astype(np.uint8)[...,None].repeat(3,2),scale=1/255)
+from PIL import Image,ImageDraw,ImageFont
+_fx={}
+def letreiro(txt,tam,cor=(255,255,255)):
+    """texto de câmera de segurança (letra fixa, contorno escuro) já pré-multiplicado"""
+    k=(txt,tam,cor)
+    if k not in _fx:
+        if len(_fx)>40: _fx.clear()
+        ft=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf',tam);x0,y0,x1,y1=ft.getbbox(txt);m=tam//4
+        im=Image.new('RGBA',(x1+2*m,y1+2*m),(0,0,0,0));ImageDraw.Draw(im).text((m,m),txt,font=ft,fill=cor[::-1]+(255,),stroke_width=max(1,tam//14),stroke_fill=(10,12,12,255))
+        a=np.array(im)[...,[2,1,0,3]];a[...,:3]=cv2.multiply(a[...,:3],a[...,3:].repeat(3,2),scale=1/255);_fx[k]=a
+    return _fx[k]
+def bota(f,a,x,y):
+    x,y=int(x),int(y);r=f[y:y+a.shape[0],x:x+a.shape[1]];a=a[:r.shape[0],:r.shape[1]]
+    r[:]=cv2.add(cv2.multiply(r,255-a[...,3:].repeat(3,2),scale=1/255),a[...,:3])
+def fita(f,s,t):
+    """imagem da câmera de segurança: s['fita'] = hora em segundos, s['f0'] = começo da cena, s['modo'] = play, rew ou pausa"""
+    modo=s.get('modo','play');q=s['ini']+t-s['f0'];n=int((s['ini']+t)*FPS)
+    g=cv2.cvtColor(cv2.cvtColor(f,cv2.COLOR_BGR2GRAY),cv2.COLOR_GRAY2BGR);f=cv2.addWeighted(f,.42,g,.62,0)
+    f=cv2.multiply(f,np.array([1.02,1.05,.93,0.]));k='linhas'
+    if k not in _b:
+        l=np.full((H,1,3),255,np.uint8);p=max(2,round(H/270));l[(np.arange(H)//(p/2)).astype(int)%2==1]=214;_b[k]=np.ascontiguousarray(np.broadcast_to(l,(H,W,3)))
+    f=cv2.multiply(f,_b[k],scale=1/255)
+    y=int((n*.0075%1.25-.12)*H);a,b=max(0,y),min(H,y+H//9)          # faixa clara que desce
+    if b>a: f[a:b]=cv2.add(f[a:b],np.full_like(f[a:b],13))
+    r=np.random.default_rng(n//2)
+    if modo=='rew':
+        for _ in range(9):
+            y=int(r.integers(0,H-H//14));h=int(r.integers(H//90,H//14));f[y:y+h]=np.roll(f[y:y+h],int(r.integers(-W//11,W//11)),1)
+        for _ in range(4):
+            y=int(r.integers(0,H-H//60));h=max(2,H//200);f[y:y+h]=cv2.addWeighted(f[y:y+h],.35,np.full_like(f[y:y+h],235),.65,0)
+    elif modo=='play' and q<.24:
+        y=int(r.integers(H//5,H*4//5));f[y:y+H//12]=np.roll(f[y:y+H//12],W//40,1)
+    c=s['fita']+(q if modo=='play' else 0 if modo=='pausa' else -q*37);c=int(max(0,c));h,m,e=c//3600%24,c//60%60,c%60
+    z=int(126*K);bota(f,letreiro(f"SAT  {(h-1)%12+1:2d}:{m:02d}:{e:02d} {'AM' if h<12 else 'PM'}",z),W-1650*K,90*K)
+    if modo=='play':
+        if n//13%2==0: cv2.circle(f,(int(190*K),int(184*K)),int(44*K),(40,40,235),-1,cv2.LINE_AA)
+        bota(f,letreiro('CAM 1',z),270*K,90*K)
+    elif modo=='rew': bota(f,letreiro('<< REW',int(150*K),(70,215,255)),150*K,84*K)
+    else:
+        for x in (160,222): cv2.rectangle(f,(int(x*K),int(132*K)),(int((x+34)*K),int(246*K)),(255,255,255),-1)
+        bota(f,letreiro('PAUSE',z),290*K,90*K)
+    return f
 def quadro(s,i,cap=None):
     N=max(1,round((s['fim']-s['ini'])*FPS));p=i/max(1,N-1);t=i/FPS
     if s['tipo']=='img': f=camera(s['src'],s['mov'],p,t+s['id'],s.get('z0',1.0))
@@ -134,6 +176,7 @@ def quadro(s,i,cap=None):
         if z>1: h,w=f.shape[:2];ch,cw=h/z,w/z;x0=(w-cw)/2+w*.0;y0=(h-ch)*.22;f=cv2.warpAffine(f,np.float32([[z,0,-x0*z],[0,z,-y0*z]]),(W,H),flags=cv2.INTER_LINEAR)
     vin=s['tipo'] not in ('walt','qr')
     f=fin(f,i,vin)
+    if 'fita' in s: f=fita(f,s,t)
     for k,x in enumerate(s.get('txt',[])):
         q=(t-x['at'])/.28 if not (x.get('ate') and t>x['ate']) else -1
         if q>0: f=sombra_texto(f,x['pos'],ez(q));f=cola(f,png(f"fr/t{s['id']}_{k}.png"),ez(q),(1-ez(q))*46*K,1+.012*p)

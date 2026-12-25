@@ -53,6 +53,10 @@ def papel(t,d=-23): poe(filt(F('402209'),900,7000),t+.02,d,'papel');poe(rev(filt
 def carimbo(t): poe(rev(filt(F('332668'),60,3500),.1),t,-15,'carimbo')
 def chave(t,d=-22): poe(filt(F('432913'),200),t,d,'trava')
 def moedas(t,d=-23): poe(filt(F('400115'),300),t,d,'moedas')
+def rebob(t,d,v):
+    # fita voltando: motor que acelera, com trepidação e chiado
+    n=int(d*SR);x=np.arange(n)/SR;f=520+900*np.minimum(1,x/.35)+60*np.sin(2*np.pi*13*x);w=np.sin(2*np.pi*np.cumsum(f)/SR);w=.45*w+.3*np.sign(w)*.5
+    r=filt(rng.normal(0,1,(n,2)).astype(np.float32),1800,7000);y=(w[:,None]*.6+r*.35)*(.55+.45*np.sign(np.sin(2*np.pi*21*x)))[:,None];poe(env(filt(y.astype(np.float32),300,6000),.02,.09),t,v,'fita voltando')
 def desliga(t): toque(t,-19);poe(rev(env(filt(F('411179'),200),.002,.05),.1),t+.14,-23,'desligou')
 R=[l for l in open(f'/home/user/prod/walt/video{NN}/roteiro.txt',encoding='utf-8').read().splitlines() if l.strip()]
 SIL=next((f'{n:03d}' for n,l in enumerate(R,1) if '[pausa' in l),'006');G0=None   # gancho: 1ª linha com riser
@@ -92,6 +96,8 @@ for s in L:
             elif sm=='grave': grave(t+a,-17)
             elif sm=='ding': sino(t+a,-21)
             elif sm=='toques': toque(t+a,-19)
+    elif s.get('modo')=='rew' and not q: rebob(t,min(1.5,s['fim']-t),-21)
+    elif s.get('modo')=='pausa' and not q: chave(t,-22)
     elif s['tipo']=='img' and not q:
         num=any('<i>' in x['html'] for x in s['txt'])
         if num: grave(t,-19,50);whoosh(t,-21)
