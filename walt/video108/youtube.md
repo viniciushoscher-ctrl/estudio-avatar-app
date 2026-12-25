@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, a tela de um caixa eletrônico inventado com a pergunta "Another transaction?" e o botão "NO" circulado em vermelho com seta; uma mancha de cola na entrada do cartão; à direita, Walt de camisa xadrez, dedo apontando para o botão. Texto vermelho gigante: "PRESS NO!". Sem nome de banco.
 
-**Duração estimada:** 30:18 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração estimada:** 30:42 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
 
 ## Descrição
 
@@ -23,15 +23,15 @@ This is general information, not legal or financial advice. If it's happened to 
 ## Chapters
 
 0:00 The tape
-2:04 8:10: Before anybody came
-2:40 9:05: Carl
-5:42 10:20: Betty
-8:15 11:40: Ed
-12:47 12:30: Rosa
-15:22 1:15: Frank
-18:14 2:50: Louise
-20:06 4:05: Harold
-24:07 5:30: Dorothy
+1:58 8:10: Before anybody came
+2:32 9:05: Carl
+5:39 10:20: Betty
+8:22 11:40: Ed
+12:58 12:30: Rosa
+15:42 1:15: Frank
+18:25 2:50: Louise
+20:30 4:05: Harold
+24:50 5:30: Dorothy
 
 ## 📚 Sources
 
