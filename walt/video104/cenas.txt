@@ -4,13 +4,13 @@
 1 :twenty numero 20 "a day, <b>for three months</b>"
 1 :Nineteen numero $19,000 "billed <b>in his name</b>"
 1 :So img homem_fone in "“I <b>don’t use</b> those”"
-1 :I#1 img homem_nega in "“I <b>never have</b>”"
+1 :never img homem_nega in "“I <b>never have</b>”"
 2 . img carteira_mesa in "The card was<br><b>in his wallet</b>"
 2 :They img carteira_vazia in "They don’t need<br><b>the card</b>"
 2 :number img numero_soprado in "Only <b>the number</b>"
 2 :somebody img ladrao_carrinho in "Shopping<br><b>in your name</b>"
 3 . img homem_grita in "A credit card?<br>You’d <b>holler</b>"
-3 :But#0 img envelope_longe in "This bill<br><b>skips you</b>"
+3 :But img envelope_longe in "This bill<br><b>skips you</b>"
 3 :owe img sofa_dorme in "You <b>owe nothing</b>"
 3 :That's img golpistas_brinde in "That’s why<br><b>they like it</b>"
 3 :years img medica_porta in "Until you<br><b>need a doctor</b>"
@@ -25,9 +25,9 @@
 6 . img ext_fim in "The last one’s<br><b>one word</b>"
 6 :seven numero 7 "<b>letters</b>"
 6 :But img porta_hospital in "It can <b>turn down</b><br>everything else"
-6 :It#1 img mulher_ombro in "She’d only <b>hurt</b><br>her shoulder"
+6 :It#2 img mulher_ombro in "She’d only <b>hurt</b><br>her shoulder"
 7 . img ext_topo in
-7 :Dorothy#0 img d_retrato in "Meet <b>Dorothy</b><br>(I made her up)"
+7 :Dorothy img d_retrato in "Meet <b>Dorothy</b><br>(I made her up)"
 7 :But img homens_sala in "The lines<br>are <b>a real kind</b>"
 7 :pen img canetas in "Get yourself<br><b>a pen</b>"
 8 . walt v07/fala-082 "Walt Harper<small>Walter Harper Tips</small>"
@@ -47,36 +47,36 @@
 12 . img caminhada in "A good,<br><b>healthy</b> year"
 12 :envelope img envelope_mao in "And an envelope<br><b>comes anyway</b>"
 12 :isn't img clinica_estranho in "<b>Somebody’s</b> been to<br>the doctor for you"
-12 :standing img w_em_pe in "Open that one<br><b>standing up</b>"
+12 :I'd img w_em_pe in "Open that one<br><b>standing up</b>"
 13 . fone "You <b>don’t have to</b><br>wait"
 13 :first img calendario_um in "The <b>first</b><br>of the month"
-13 :glasses img w_oculos_cabeca in "Less time than<br><b>finding my glasses</b>"
+13 :less img w_oculos_cabeca in "Less time than<br><b>finding my glasses</b>"
 14 . img duas_portas in "There are<br><b>two kinds</b> of us"
 14 :plain lista tipos 1
 14 :Advantage lista tipos 2
 14 :different img caneta_verm in "Same idea.<br><b>Same pen.</b>"
 15 . img ext_col1 in
 15 :who img ext_col2 in
-15 :what#0 img ext_col3 in
+15 :what img ext_col3 in
 15 :approved img ext_col4 in
 15 :most img ext_col5 in
 15 :looks img formulario_monte in "Looks like a<br><b>tax form</b>"
-15 :receipt img nota_longa in "It’s <b>a receipt</b>"
+15 :but img nota_longa in "It’s <b>a receipt</b>"
 16 . img ext_nome in
 16 :last img ext_quatro in
 16 :Because img casal_correio in "Whose is it,<br><b>anyway?</b>"
-16 :I#0 img w_bravo in "I was<br><b>good and mad</b>"
-16 :brother's img joelho in "My <b>brother’s</b><br>knee"
+16 :I img w_bravo in "I was<br><b>good and mad</b>"
+16 :mad img joelho in "My <b>brother’s</b><br>knee"
 17 . img letra_miuda in "Squinting?<br><b>Not your fault</b>"
 17 :large img letra_grande in "Ask for<br><b>large print</b>"
 17 :I img w_dar_ombro dir z1.15 "They know<br><b>how old we are</b>"
 18 . img w_dois in "<b>Mine</b>,<br>or <b>not mine</b>"
 18 :Dorothy's img ext_marca_ok in
 18 :isn't img ext_marca_x in
-18 :And#1 img maquina_somar in "And we<br><b>add it up</b>"
+18 :And#2 img maquina_somar in "And we<br><b>add it up</b>"
 19 . img ext_l1 in
 19 :Well img homem_pensa in "Where <b>were</b> you<br>that day?"
-19 :Tuesday img w_dar_ombro dir z1.2 "Where was I<br><b>on Tuesday?</b>"
+19 :I img w_dar_ombro dir z1.2 "Where was I<br><b>on Tuesday?</b>"
 19 :So img cozinha_calendario in "<b>Look</b> at<br>the calendar"
 20 . sub sub-4
 21 . img ext_cal6 in
@@ -88,7 +88,7 @@
 22 :And#1 img carro_estac in "One word,<br><b>in the car</b>"
 22 :Blood fone "<b>Blood test</b>"
 23 . img mao_escreve in "Write down<br><b>every visit</b>"
-23 :blood#0 img braco_sangue in "They took <b>blood</b>?<br>Write blood"
+23 :blood img braco_sangue in "They took <b>blood</b>?<br>Write blood"
 23 :knee img raiox_joelho in "Your knee?<br><b>Write that down</b>"
 23 :compare img cal_e_papel in "Medicare says it too:<br><b>compare the dates</b>"
 23 :six img calendarios_pilha dir z1.15 "You’ll need it<br>in <b>six months</b>"
@@ -100,15 +100,14 @@
 26 . img ext_m2 in
 26 :Look img ext_datas in
 26 :blood img ext_cal6 dir z1.1
-26 :doctor#0 img tubos in "Off to<br><b>a lab</b>"
+26 :doctor img tubos in "Off to<br><b>a lab</b>"
 26 :So img laboratorio in "They’ve met<br><b>her arm</b>"
 27 . img raiox_sala in "A doctor in<br><b>a dark room</b>"
 27 :operation img anestesista in "And the one who<br><b>puts you to sleep</b>"
-27 :remember img teto_luz in "You don’t<br><b>remember</b>"
+27 :just img teto_luz in "You don’t<br><b>remember</b>"
 28 . img ext_dup in
 28 :Somebody img dedo_tecla in "Hit the button<br><b>two times</b>"
 28 :girl img tammy in "That’s not a crook.<br>That’s <b>Tammy</b>"
-28 :You#0 img ext_dup dir z1.15
 28 :call img d_fone in "You call.<br><b>They fix it.</b>"
 29 . img balcao_paga in "Did you pay<br><b>at the front desk?</b>"
 29 :Keep img recibo_gaveta in "<b>Keep</b><br>that receipt"
@@ -124,13 +123,12 @@
 31 :Nine numero 9/10 "times, <b>they’ll know</b>"
 32 . img ext_l3 in
 32 :Eleven numero $1,180 "for <b>a back brace</b>"
-32 :Dorothy#0 img d_compras in "She carries her<br><b>own groceries</b>"
+32 :Dorothy img d_compras in "She carries her<br><b>own groceries</b>"
 32 :So img ext_cal14 in
 32 :library img biblioteca in "She was at<br><b>the library</b>"
-32 :Mine img ext_l3 dir z1.1
 33 . img ext_m3 in
 33 :meter numero $1,180 "in <b>Dorothy’s</b> name"
-33 :She#0 img d_fone_sorri in "She <b>gave it</b><br>to them"
+33 :She img d_fone_sorri in "She <b>gave it</b><br>to them"
 33 :remember img homem_gentil in "Such a <b>nice</b><br>phone call"
 34 . img homem_gentil dir z1.15 "“Good news!”"
 34 :brace img cinta in "“It won’t cost you<br><b>a penny</b>”"
@@ -143,7 +141,7 @@
 35 :listen img fio_silencio in "Listen to<br><b>how quiet</b> it gets"
 36 . carimbo NEVER "Medicare calls <b>to sell you something</b>"
 36 :visit img porta_vendedor in "They won’t come<br><b>to your house</b>"
-36 :called#0 img w_telefone in "Only if <b>you</b><br>called first"
+36 :called img w_telefone in "Only if <b>you</b><br>called first"
 36 :Hang img desliga in "<b>Hang up</b>"
 37 . img tela_mente in "The little screen<br><b>can lie</b>"
 37 :me img w_ri in "It could say<br><b>it’s me</b>"
@@ -151,23 +149,22 @@
 37 :They're img predio_calmo in "They’re <b>not</b><br>going anywhere"
 37+ . walt v05/fala-044
 38 . img envelope_cartao in "“You’re due for<br><b>a new card</b>”"
-38 :plastic#0 img cartao_chip in "Plastic, with<br><b>a chip</b>"
+38 :plastic img cartao_chip in "Plastic, with<br><b>a chip</b>"
 38 :But img cartao_papel in "The real one’s<br><b>paper</b>"
 38 :If img w_nao in "Plastic?<br><b>Not Medicare</b>"
 39 . img homem_ameaca in "If nice<br><b>doesn’t work</b>"
-39 :your#0 img d_assustada in "“Your coverage<br><b>ends tonight</b>”"
+39 :your img d_assustada in "“Your coverage<br><b>ends tonight</b>”"
 39 :But img w_calma dir z1.15 "Medicare won’t<br><b>call to say that</b>"
 39 :hurry img homem_relogio in "He’s in<br><b>a hurry</b>?"
-39 :hang img desliga in "<b>Hang up</b>"
+39 :how img desliga in "<b>Hang up</b>"
 39+ . walt v07/fala-080
 40 . fone "Let your phone<br><b>help you</b>"
-40 :Then img tela_estranho in "Now <b>he</b> has to<br>explain himself"
+40 :Then#2 img tela_estranho in "Now <b>he</b> has to<br>explain himself"
+40 :before img telefone_toca dir z1.25 "Before you<br><b>pick up</b>"
 40 :brace img cinta dir z1.15 "The brace man<br><b>hates that</b>"
-41 . lista quem 1
-41 :pharmacy lista quem 2
-41 :hospital lista quem 3
-41 :tonsils img garganta in "People who’ve seen<br><b>your tonsils</b>"
-41 :Not#0 img mesa_brindes in "Not the booth<br>with <b>free pens</b>"
+41 . lista quem 3
+41 :people img garganta in "People who’ve seen<br><b>your tonsils</b>"
+41 :Not img mesa_brindes in "Not the booth<br>with <b>free pens</b>"
 41 :man img porta_vendedor dir z1.15 "Not a man<br><b>at the door</b>"
 41 :guard img cofre in "Guard it like<br><b>a credit card</b>"
 42 . img ext_l4 in
@@ -176,7 +173,7 @@
 42 :Mine img ext_l4 dir z1.1
 43 . img ext_m4 in
 43 :meter numero $20,180 "in <b>Dorothy’s</b> name"
-43 :And#1 img homem_carta dir z1.15 "He’s <b>real</b>"
+43 :And#2 img homem_carta dir z1.15 "He’s <b>real</b>"
 43 :nine numero $9,000,000 "in bandages. <b>One patient.</b>"
 43 :I'll img curativos_pilha in "I’ll come back<br><b>to that</b>"
 44 . img mulher_vergonha in "Nobody wants<br><b>to talk about it</b>"
@@ -190,27 +187,28 @@
 46 :five numero $5,000,000,000 "and more, held back <b>in 2025</b>"
 46 :computer img computadores in "A computer<br><b>can’t know</b>"
 46 :Dorothy's img d_compras dir z1.15 "Her back<br><b>is fine</b>"
-46 :pen img d_caneta in "She’s got<br><b>the pen</b>"
+46 :she's img d_caneta in "She’s got<br><b>the pen</b>"
 47 . img ovos dir z1.15 "Twice for<br><b>the eggs?</b>"
 47 :drive img carro_volta in "We’ll <b>drive</b><br>all the way back"
 47 :sixty img caixa_loja in "For <b>60 cents</b>"
 47 :drawer img gaveta_papel in "$19,000? Into<br><b>the drawer</b>"
-47 :eggs#1 img w_ovos in "Be as mad<br><b>as about the eggs</b>"
+47 :asking img w_ovos in "Be as mad<br><b>as about the eggs</b>"
 48 . img ext_zero in
 48 :sleep img sofa_dorme dir z1.15 "It puts you<br><b>to sleep</b>"
-48 :zero#2 numero $0 "for you. <b>Not for Medicare.</b>"
+48 :It's#1 numero $0 "for you. <b>Not for Medicare.</b>"
 48 :Look#2 img ext_paraque in
 49 . img ext_l5 in
 49 :Eight numero $8,600 "for <b>a genetic test</b>"
 49 :And img rapaz_mesa in "A young man,<br><b>at a table</b>"
 49 :cotton img cotonete in "A little<br><b>cotton swab</b>"
-49 :tote img sacola in "And <b>a tote bag</b>"
+49 :gave img sacola in "And <b>a tote bag</b>"
 50 . img d_sacola in "Mine,<br>or <b>not mine</b>?"
 50 :X img ext_m5 in
 50 :Nobody img telefone_mudo in "Nobody called<br><b>with an answer</b>"
 50 :expensive img sacola dir z1.15 "The most <b>expensive</b><br>bag in the county"
 51 . numero $28,780 "in <b>Dorothy’s</b> name"
 51 :So img doutor_patel in "It starts with<br><b>your own doctor</b>"
+51 :He img doutor_le dir z1.15 "“I’d like you to<br><b>get this test</b>”"
 51 :folding img mesa_dobravel in "Not at<br><b>a folding table</b>"
 52 . img d_janela in "Suppose you<br><b>believed it</b>"
 52 :quit img d_aliviada in "You quit<br><b>worrying</b>"
@@ -239,24 +237,23 @@
 58 . img homem_gentil dir z1.2 "“I’ll put<br><b>the doctor</b> on”"
 58 :back img medico_fone in "“How’s<br><b>your back?</b>”"
 58 :not img d_fone dir z1.2 "“Not <b>too bad</b>”"
-58 :That#0 img telefone_mudo dir z1.15 "That was<br><b>your visit</b>"
+58 :That img telefone_mudo dir z1.15 "That was<br><b>your visit</b>"
 59 . img medico_assina dir z1.15 "He hadn’t<br><b>seen them</b>"
 59 :arrested img algemas in "Arrested.<br><b>Convicted.</b>"
 59 :thirty-five numero $35,000,000 "<b>to pay back</b>"
 59 :Volunteers img voluntarios in "Volunteers.<br><b>People our age.</b>"
 60 . img ext_l7 in
-60 :Nine numero $960 "<b>by mail</b>"
-60 :And#0 img caixa_varanda in "There really<br><b>was a box</b>"
+60 :And#1 img caixa_varanda in "There really<br><b>was a box</b>"
 60 :strap img caixa_aberta in "A strap, and<br><b>little strips</b>"
 60 :closet img armario in "Into <b>the closet</b>,<br>just in case"
 61 . img ext_m7 in
-61 :They#0 img caixas_pilha in "So there’ll<br><b>be a box</b>"
+61 :They img caixas_pilha in "So there’ll<br><b>be a box</b>"
 61 :tracking img homem_ombros in "“It’s got a<br><b>tracking number!</b>”"
 61 :Write img d_anota in "Write down<br><b>the name and the date</b>"
 62 . img entregador in "“I <b>didn’t</b><br>order that”"
 62 :call img d_fone dir z1.1 "Then <b>call</b><br>Medicare"
 62 :one img caixas_varanda in "They won’t stop<br><b>at one box</b>"
-62 :customer img homem_gentil dir z1.25 "You’re a<br><b>customer</b> now"
+62 :You're img homem_gentil dir z1.25 "You’re a<br><b>customer</b> now"
 63 . img tiras in "What are the<br><b>strips</b> for?"
 63 :hasn't img d_torta in "Dorothy<br><b>hasn’t got it</b>"
 63 :written img pasta_ficha in "But it’s<br><b>written down</b>"
@@ -270,11 +267,12 @@
 65 :baked img d_biscoitos in "“I’d have <b>baked</b><br>something”"
 65 :man img fornalha in "Only the man for<br><b>the furnace</b>"
 66 . img enfermeira_boa in "There are<br><b>real ones</b>"
+66 :know img doutor_patel dir z1.2 "Your doctor<br><b>will tell you</b>"
 66 :name img enfermeira_porta in "She’ll have a <b>name</b>,<br>and a <b>day</b>"
 66 :count img ext_conta in
-66 :X img ext_m8 in
+66 :says img ext_m8 in
 67 . img assina_folha in "<b>Look</b> before<br>you sign"
-67 :blank#0 img ext_folha in
+67 :Is img ext_folha in
 67 :check img cheque_branco in "You don’t sign<br><b>a blank check</b>"
 68 . img ext_m8 dir z1.1
 68 :thirty-five numero $35,280 "in <b>Dorothy’s</b> name"
@@ -288,22 +286,24 @@
 70 . img consultorio_vazio in "No visit.<br><b>No medicine.</b>"
 70 :Seven numero 7,200 "bandages, <b>in three months</b>"
 70 :put img mumia_correio in "You could<br><b>mail him</b>"
-71 . pausa d_pensa "Guess<br><b>the total</b>"
-71 :Say img w_pergunta in "Say it<br><b>out loud</b>"
+71 . img d_pensa in "Before you <b>see</b> it"
+71 :Six img ext_m8 dir z1.1
+71 :What pausa d_pensa "Guess<br><b>the total</b>"
 72 . img ext_m9 in
-72 :Ninety-six numero $96,280 "in <b>Dorothy’s</b> name"
-72 :two img ext_duas in
+72 :meter numero $96,280 "in <b>Dorothy’s</b> name"
+72 :things img ext_duas in
 72 :owes img ext_zero dir z1.1
-72 :coupons img cupons dir z1.15 "In with<br><b>the coupons</b>"
+72 :she'd img cupons dir z1.15 "In with<br><b>the coupons</b>"
 73 . img macas in "A few<br><b>bad apples?</b>"
 73 :three numero 324 "people charged, <b>June 2025</b>"
 73 :Fourteen numero $14,600,000,000 "<b>billed, in one case after another</b>"
 73 :ninety-six img diploma in "<b>96</b> of them<br>had a license"
 74 . img w_pergunta dir z1.15 "“It isn’t<br><b>my money</b>”"
 74 :But#1 img pasta_ficha dir z1.15 "It’s your<br><b>record</b>"
-74 :So img d_costas dir z1.15 "The day you<br><b>really need</b> one"
-74 :they#0 img balconista_nega in "“You’ve <b>already</b><br>got one”"
+74 :So#1 img d_costas dir z1.15 "The day you<br><b>really need</b> one"
+74 :they img balconista_nega in "“You’ve <b>already</b><br>got one”"
 75 . img doutor_le in "“Tell me<br><b>what I’ve got</b>”"
+75 :things img pasta_ficha dir z1.2 "Every single<br><b>thing on it</b>"
 75 :medicines img frascos in "And what<br><b>you take</b>"
 75 :whoa img d_mao in "“<b>Whoa.</b> Where did<br>that come from?”"
 76 . img w_celular in "<small>ON YOUR PHONE</small>Without waiting<br>for <b>the paper</b>"
@@ -321,27 +321,28 @@
 79 :grandson img neto in "He does the page.<br><b>You do the reading.</b>"
 80 . fone "Look for<br><b>Claims</b>"
 80 :paper img correio_vazio dir z1.15 "Not<br><b>six months</b>"
-80 :weeks numero 2–3 "weeks, <b>not six months</b>"
+80 :more numero 2–3 "weeks, <b>not six months</b>"
 80+ . walt v08/fala-100 There it is. Look at that.
 81 . fone "Dorothy’s<br><b>claims</b>"
 81 :Hello fone "Tap<br><b>that one</b>"
 82 . fone "Who<br><b>billed it</b>"
 82 :Press img dedos_botoes in "<b>Both buttons</b>,<br>then let go"
-82 :show img d_mostra in "Now you can<br><b>show them</b>"
+82 :Now#1 img d_mostra in "Now you can<br><b>show them</b>"
 83 . fone "The little<br><b>square</b>"
 83 :picture fone "On your<br><b>Home Screen</b>"
 83 :because img porta_chave in "<b>You</b> put it there"
 84 . img mulher_fala_fone dir z1.15 "“Remind me on<br><b>the first</b>”"
+84 :remind img calendario_um dir z1.15 "The <b>first</b>,<br>every month"
 84 :coffee img cafe_celular in "Coffee, and<br><b>the list</b>"
 84 :Mine img d_aliviada dir z1.15 "Mine. Mine.<br><b>Mine.</b>"
 85 . fone "Get it<br><b>by email</b>"
 85 :note img envelopes_luz in "A note, <b>any month</b><br>there’s a bill"
-85 :sit img homem_levanta in "You’ll sit<br><b>right up</b>"
+85 :haven't img homem_levanta in "You’ll sit<br><b>right up</b>"
 86 . img casal_mesa in "Do <b>theirs</b>, too"
 86 :With img casal_mesa dir z1.15 "<b>With</b> them,<br>not behind them"
 86 :next img homem_tv in "They’re in the<br><b>next room</b>"
 87 . img filha_fone in "They <b>won’t tell</b><br>your daughter"
-87 :writing img assina_folha dir z1.15 "Not until you say so<br><b>in writing</b>"
+87 :unless img assina_folha dir z1.15 "Not until you say so<br><b>in writing</b>"
 87 :form fone "There’s<br><b>a form</b>"
 87 :take img mae_filha in "Take her off<br><b>any time</b>"
 88 . img cartao_verso in "Got a plan? Use<br><b>the plan’s page</b>"
@@ -368,9 +369,9 @@
 94 . img pasta_verde in "Get yourself<br><b>a folder</b>"
 94 :tear img rasga in "<b>Tear them up</b><br>first"
 94 :fellow img lixeiro in "He doesn’t need<br><b>to know</b>"
-94 :toe img w_pe in "About<br><b>my toe</b>"
+94 :know img w_pe in "About<br><b>my toe</b>"
 95 . img w_segredo in "Hardly anybody<br><b>knows this</b>"
-95 :new#0 carimbo NEW "You can <b>change your number</b>"
+95 :new carimbo NEW "You can <b>change your number</b>"
 95 :old img lista_rasgada in "The old one’s<br><b>no good</b> now"
 96 . img tesoura in "<b>Cut up</b><br>the old one"
 96 :nobody's img telefone_toca dir z1.15 "Nobody calls to<br><b>turn it on</b>"
@@ -407,17 +408,18 @@
 106 . img pickleball in "It was<br><b>only pickleball</b>"
 106 :You're img mulher_ombro dir z1.15 "“You’re <b>on hospice</b>,”<br>they said"
 106 :two numero 2 "years on <b>somebody’s list</b>"
-106 :Congress img microfone_audiencia in "She told it<br>to <b>Congress</b>"
+106 :told#2 img microfone_audiencia in "She told it<br>to <b>Congress</b>"
 107 . img colinas_california in "Another woman,<br><b>in California</b>"
 107 :operation img corredor_hospital in "She <b>needed</b><br>that operation"
 107 :canceled carimbo CANCELED "Because of <b>one word</b>"
 107 :signed img caneta_falsa dir z1.15 "Somebody<br><b>signed her up</b>"
-107 :That's#0 img ext_l10 dir z1.2
-108 . img mulher_depoe in "She runs<br><b>a real one</b>"
+107 :That's#1 img ext_l10 dir z1.2
+108 . img homem_quarto dir z1.15 "How do they<br><b>get away with it?</b>"
+108 :woman img mulher_depoe in "She runs<br><b>a real one</b>"
 108 :burrito img burrito in "The address was<br><b>a burrito stand</b>"
 108 :I'd img w_ri dir z1.15 "I’d make up<br><b>something better</b>"
 109 . img dois_porta in "They come<br><b>to the door</b>"
-109 :Free#0 img faxina in "Free cleaning.<br><b>Free meals.</b>"
+109 :Free img faxina in "Free cleaning.<br><b>Free meals.</b>"
 109 :third img ext_terceira in
 109 :So img d_varanda in "Don’t sign<br><b>on the porch</b>"
 109 :Leave img doutor_patel dir z1.2 "Show it to<br><b>your doctor</b>"
@@ -426,7 +428,7 @@
 110 :Then lista hoje 4
 110 :stubborn img mula in "Be<br><b>stubborn</b>"
 111 . img ext_final in
-111 :Look#0 lista pagina 1
+111 :Look lista pagina 1
 111 :pen lista pagina 2
 111 :Zero lista pagina 3
 111 :Look#1 lista pagina 4
@@ -435,10 +437,10 @@
 111+ . walt v08/fala-112
 112 . img d_caneta dir z1.25 "<b>Yes</b>, or <b>no</b>?"
 112 :Don't img boca_fecho in "Don’t tell me<br><b>what’s on it</b>"
-112 :I#0 img lixeira_mao dir z1.15 "I threw<br><b>mine</b> out"
+112 :I img lixeira_mao dir z1.15 "I threw<br><b>mine</b> out"
 113 . img filha_fone dir z1.15 "Did you send her<br><b>a picture?</b>"
-113 :That img foto_cartao in "It’s <b>still</b><br>in your phone"
-113 :one#1 img ladrao_celular in "He types<br><b>one word</b>"
+113 :That#1 img foto_cartao in "It’s <b>still</b><br>in your phone"
+113 :somebody img ladrao_celular in "He types<br><b>one word</b>"
 113 :I've img w_segredo dir z1.2 "The <b>next</b><br>video"
 114 . guia
 114 :I'm walt v08/fala-113 I'm Walt.
