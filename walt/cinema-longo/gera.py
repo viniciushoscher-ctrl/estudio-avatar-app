@@ -15,9 +15,10 @@ P = dict([x.strip() for x in l.split(" = ", 1)] for l in txt.splitlines() if " =
 EST = "Candid documentary photograph, shallow depth of field, 35mm film look, natural skin texture, bright natural colors. "
 if "[estilo]" in TUDO: EST = TUDO.split("[estilo]")[1].split("\n[")[0].strip() + " "
 WALT = ("The same man as in the reference image: same face, short white hair, clear-frame eyeglasses, completely plain navy blue jacket without any name tag, patch, logo or text, gray t-shirt under it, in a completely new place and pose. ")
+HEL = "The same woman as in the reference image: same face, same short silver curly hair, round glasses, bright red cardigan, in a completely new place and pose. "   # h_: personagem fixa (img/helen_ref.png)
 VAZIO = EST.replace("movie still", "movie location photograph without people").replace(", natural skin texture", "")   # "Nobody" no prompt: sem isto o estilo põe um ator na paisagem
-def prompt(k): return (VAZIO if "Nobody" in P[k] or "no people" in P[k] else EST) + ((WALT if "bed" not in P[k] else WALT.replace("completely plain navy blue jacket without any name tag, patch, logo or text, gray t-shirt under it", "plain gray t-shirt")) if k.startswith("w_") else "") + P[k]
-fazer = [k for k in P if (k in so if so else not (out / f"{k}.png").exists())]
+def prompt(k): return (VAZIO if "Nobody" in P[k] or "no people" in P[k] else EST) + ((WALT if "bed" not in P[k] else WALT.replace("completely plain navy blue jacket without any name tag, patch, logo or text, gray t-shirt under it", "plain gray t-shirt")) if k.startswith("w_") else HEL if k.startswith("h_") else "") + P[k]
+fazer = [k for k in sorted(P, key=lambda k: not k.endswith("_ref")) if not P[k].startswith("(desenho") and (k in so if so else not (out / f"{k}.png").exists())]   # *_ref primeiro: as h_ dependem dela
 print(len(fazer), "imagens", flush=True)
 arq = out / "emb.pt"; E = torch.load(arq) if arq.exists() else {}
 falta = [k for k in fazer if prompt(k) not in E]
@@ -32,8 +33,10 @@ p = Flux2KleinPipeline.from_pretrained(M, text_encoder=None, tokenizer=None, tor
 p.vae.to(memory_format=torch.channels_last); _d = p.vae.decode; p.vae.decode = lambda z, *a, **k: _d(z.contiguous(memory_format=torch.channels_last), *a, **k)   # 3x mais rápido
 ref = Image.open(os.environ.get("REF", "/mnt/project-files/canal-walt/walt-avatar/fotos-originais/walt-07.jpg")).convert("RGB")
 w, h = ref.size; ref = ref.resize((int(w * 512 / h) // 16 * 16, 512))
+def refh():
+    im = Image.open(out / "helen_ref.png").convert("RGB"); return im.resize((int(im.width * 512 / im.height) // 16 * 16, 512))
 for k in fazer:
-    t = time.time(); a = dict(image=ref) if k.startswith("w_") else {}
-    im = p(prompt_embeds=E[prompt(k)], height=W if "vert_" in k else H, width=H if "vert_" in k else W, num_inference_steps=int(os.environ.get("PASSOS", 4 if k.startswith("w_") else 3)), guidance_scale=1.0,
+    t = time.time(); a = dict(image=ref) if k.startswith("w_") else dict(image=refh()) if k.startswith("h_") else {}
+    im = p(prompt_embeds=E[prompt(k)], height=W if "vert_" in k else H, width=H if "vert_" in k else W, num_inference_steps=int(os.environ.get("PASSOS", 4 if k[:2] in ("w_", "h_") else 3)), guidance_scale=1.0,
            generator=torch.Generator().manual_seed(sum(map(ord, k)) + S), **a).images[0]
     im.save(out / f"{k}.png"); print(k, round(time.time() - t, 1), flush=True)
