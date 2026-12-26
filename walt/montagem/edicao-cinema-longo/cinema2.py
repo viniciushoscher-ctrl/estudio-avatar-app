@@ -129,7 +129,15 @@ def bota(f,a,x,y):
 def fita(f,s,t):
     """imagem da câmera de segurança: s['fita'] = hora em segundos, s['f0'] = começo da cena, s['modo'] = play, rew ou pausa"""
     modo=s.get('modo','play');q=s['ini']+t-s['f0'];n=int((s['ini']+t)*FPS)
+    luz=None
+    if s.get('src','').startswith('t_dorothy'):   # a luzinha azul do bolso continua azul na fita
+        bb,_,rr=cv2.split(f);m=cv2.bitwise_and(cv2.inRange(bb,195,255),cv2.inRange(cv2.subtract(bb,rr),75,255))
+        if cv2.countNonZero(m): luz=(f.copy(),m)
     g=cv2.cvtColor(cv2.cvtColor(f,cv2.COLOR_BGR2GRAY),cv2.COLOR_GRAY2BGR);f=cv2.addWeighted(f,.42,g,.62,0)
+    if luz is not None:
+        cor,m=luz;x,y,w,h=cv2.boundingRect(m);e=max(3,H//150);y0,y1,x0,x1=max(0,y-4*e),min(H,y+h+4*e),max(0,x-4*e),min(W,x+w+4*e)
+        qz=cv2.GaussianBlur(cv2.dilate(m[y0:y1,x0:x1],np.ones((e,e),np.uint8)),(0,0),e*.6)[...,None]/255.
+        f[y0:y1,x0:x1]=(f[y0:y1,x0:x1]*(1-qz)+cor[y0:y1,x0:x1]*qz).astype(np.uint8)
     f=cv2.multiply(f,np.array([1.02,1.05,.93,0.]));k='linhas'
     if k not in _b:
         l=np.full((H,1,3),255,np.uint8);p=max(2,round(H/270));l[(np.arange(H)//(p/2)).astype(int)%2==1]=214;_b[k]=np.ascontiguousarray(np.broadcast_to(l,(H,W,3)))
