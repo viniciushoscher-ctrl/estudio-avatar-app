@@ -81,7 +81,7 @@ for i, c in enumerate(C):
             if x.get("seco") or tp == "mapa": toque(t + max(0, x["at"]), -22, "marca")
     if prim and "Take a picture" in l: poe(F("398412"), c["fim"] - .5, -21, "obturador")
     if tp == "pausa": sobe.append((c["fim"] - 3.2, c["fim"]))
-    if tp == "qr": poe(F("398412") * .0 + F("398412"), t + 1.3, -26, "qr")
+    if tp == "qr": poe(F("398412") * .0 + F("398412"), t + max(.9, d - 7.8) + .4, -26, "qr")
     if tp == "sub": poe(ler(D / f"ins/{c['arg'][0]}-clique.wav"), t, -12, "clique inscrição")
     if tp == "carimbo": poe(rev(filt(F("332668"), 60, 3500), .1), t + .12, -15, "carimbo")
 # músicas em sequência, com passagem de 4 s

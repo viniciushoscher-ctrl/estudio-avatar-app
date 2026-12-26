@@ -1,0 +1,725 @@
+# mesma linguagem dos outros vídeos longos (ver walt/cinema-longo/plano.py); jogo dos erros do jornal de domingo
+# p_* = página do jornal com os dois perfis (walt/video100/paginas100.js); b_* = a Betty, sempre com o mesmo rosto (referência betty)
+1 . walt v08/fala-100 There it is. Look at that.
+1 :Here img p_duas in
+1 :picture, img betty in "Gray hair.<br><b>Blue sweater.</b>"
+1 :roses. img b_jardim in "They both<br>love <b>roses</b>"
+1 :grandson img tyler in "The same<br>grandson, <b>Tyler</b>"
+1 :nice img b_varanda in "A <b>nice lady</b><br>from Ohio"
+1 :stranger, img gol_fantasia in "A <b>stranger</b>,<br>wearing her face"
+2 . img gol_digita in "He’s writing to<br><b>her friends</b>"
+2 :Hello, fone "“<b>Are you</b><br>home?”"
+2 :And#1 img b_jardim dir z1.15 "She’s got<br><b>no idea</b>"
+3 . img senhora_celular in "One of those<br>friends is <b>you</b>"
+3 :You're img w_dedo100 in "You’re too <b>smart</b><br>for that"
+3 :question#1 img betty dir z1.2 "Would you be fooled<br>by <b>Betty</b>?"
+4 . img porta_fechada in "He never<br><b>broke in</b>"
+4 :didn't img cadeado100 in "He didn’t need<br>her <b>password</b>"
+4 :took img varanda_coisas in "It was all on<br><b>the front porch</b>"
+4 :built img gol_fantasia dir z1.2 "A <b>second</b><br>Betty"
+4 :And#1 img espelho_duas in "There could be<br>a <b>second you</b>"
+5 . img jornal_lapis in "The puzzle in the<br><b>Sunday paper</b>"
+5 :Two img p_passa in
+5 :missing img p_passac in
+5 :I img w_lapis in "I was <b>very good</b><br>at that one"
+5 :two#1 img p_duas dir
+5 :Nine placar 0/9 "<b>Nine</b> differences"
+5 :spot img senhora_celular dir z1.15 "Spot a fake<br>in <b>10 seconds</b>"
+6 . numero 10 "One more <b>circle</b>"
+6 :something img p_dez in
+6 :switch img interruptor in "There’s a<br><b>switch</b> for it"
+6 :When img w_celular100 in "Less than<br><b>a minute</b>"
+6 :show img w_dedo100 dir z1.2 "I’ll show you<br>that one <b>last</b>"
+7 . img w_serio in
+7 :In numero $2.1B "lost in <b>one year</b>"
+7 :scams img gol_mesa in "Scams that started on<br><b>social media</b>"
+7 :And#1 img senhora_preocupada in "Most of it?<br><b>On Facebook</b>"
+7+ . walt v08/fala-101 Now, I don't want to scare you.
+8 . walt v05/fala-035 "Walt Harper<small>Walter Harper Tips</small>"
+8+ . qr v05/fala-029
+9 . img w_dedo100 esq z1.1 "<i>BEFORE WE START</i>Hacked, or <b>copied</b>?"
+9 :Hacked#1 img porta_arrombada in "Hacked: he’s<br><b>inside</b>"
+9 :Copied#1 img copiadora in "Copied: he builds<br><b>another one</b>"
+9 :house img duas_casas in "The house<br><b>next door</b>…"
+9 :your#2 img caixa_correio100 in "…with <b>your name</b><br>on the mailbox"
+10 . fone "Your page<br><b>works fine</b>"
+10 :roses img rosas in "Your roses are<br><b>still there</b>"
+10 :last img b_jardim esq z1.25 "The <b>last one</b><br>to find out"
+10 :only img amigas_cafe in "He only writes<br><b>your friends</b>"
+11 . img hacker_escuro in "Not <b>this</b> guy"
+11 :makes img gol_digita dir z1.15 "He makes a page.<br><b>Like you did.</b>"
+11 :saves fone "He saves<br><b>your picture</b>"
+11 :could img gol_sanduiche in "While he’s having<br><b>a sandwich</b>"
+12 . img jornal_lapis dir z1.15 "<i>DIFFERENCE 1</i>You’re <b>already</b> friends"
+12 :You're img senhora_cafe in
+12 :Betty fone "“Oh, <b>Betty</b>.<br>How nice.”"
+13 . fone "<b>Half a second</b><br>to say yes"
+13 :rude img senhora_cafe dir z1.2 "It feels<br><b>rude</b> not to"
+13 :knocks, img b_janela in "It’s <b>Betty</b>!"
+13 :open img porta_abre in "You <b>open</b><br>the door"
+13 :whole img gol_fantasia esq z1.15 "Built on<br><b>your manners</b>"
+14 . img w_pare in "<b>Wait.</b>"
+14 :already img p_d1 in
+14 :first img p_d1c in
+14 :friend img senhora_celular esq z1.2 "A friend doesn’t<br>ask <b>twice</b>"
+15 . img lupa100 in "<b>Look</b> them up"
+15 :Type fone "Type<br><b>the name</b>"
+15 :Don't#1 img gol_fantasia in z1.35 "“Is it <b>really</b> you?”"
+15 :What img w_ombros in "What would<br><b>he</b> say?"
+16 . fone "“I made a<br><b>new page</b>”"
+16 :happened img w_ombros dir z1.15 "Half of<br><b>my family</b>"
+16 :proof#1 img telefone_parede in "Pick up<br><b>the telephone</b>"
+16 :ask img b_telefone in "Ask the<br><b>first</b> Betty"
+17 . img w_serio dir z1.1
+17 :Sometimes img cadeira_vazia in "From a friend<br>who’s <b>gone</b>"
+17 :face, img senhora_triste100 in "Your heart<br><b>jumps</b>"
+17 :just img retrato_vela in "They just take<br><b>a picture</b>"
+17 :sit img banco_jardim in "<b>Sit down</b><br>for a minute"
+18 . img lapis_vermelho in "<i>DIFFERENCE 2</i>How many <b>friends</b>"
+18 :Tap fone "Under<br><b>the picture</b>"
+18 :collecting img escola_velha in "Her whole<br><b>high school</b>"@:whole
+19 . fone "Some people<br><b>hide</b> it"
+19 :smart img w_ri100 in "That’s <b>smart</b>"
+19 :don't fone "<b>No number?</b><br>That’s all right"
+19 :Leave img lapis_vermelho dir "Leave that circle<br><b>empty</b>"
+20 . img p_d2c dir
+20 :talks img b_fila in "She talks to<br><b>everybody</b>"
+20 :either img calendario100 in "Made on<br><b>Tuesday</b>"@:that
+21 . fone "<b>Who</b> are<br>the eleven?"
+21 :don't img w_dedo100 in z1.15 "<b>Not</b> a<br>reference"@:reference
+21 :means img homem_sono in "Before their<br><b>coffee</b>"
+22 . sub sub-4
+23 . img lapis_vermelho esq "<i>DIFFERENCE 3</i>How far <b>back</b> it goes"
+23 :thumb fone "Keep<br><b>going</b>"@:Keep
+23 :Christmas, img b_natal in "<b>Christmas</b>"
+23 :hip img b_muleta in "The <b>hip</b>"
+23 :Tyler img tyler dir z1.2 "No front<br><b>teeth</b>"
+23 :awful img b_cruzeiro in "That awful<br><b>cruise</b>"
+23 :can img p_d3 in
+24 . fone "<b>Six</b><br>pictures"@:six
+24 :But img p_d3c in
+24 :below fone "And <b>below</b><br>that?"
+24 :born numero 68 "years old. <b>Born on Tuesday.</b>"
+25 . fone "The little<br><b>gray dates</b>"
+25 :copy img copiadora dir z1.15 "One picture:<br><b>one second</b>"
+25 :can't img album_baguncado in "<b>15 years?</b><br>He can’t."
+25 :If img sala_vazia in "Too tidy? Somebody<br><b>just moved in</b>"
+26 . img w_lupa in "What <b>I</b><br>look for"
+26 :watch img b_jovem in "You see her<br><b>get older</b>"
+26 :glasses img b_meia in "The <b>glasses</b><br>change"
+26 :dog img cachorro_sofa in "A different<br><b>dog</b>"
+26 :copy, img p_seis in
+26 :good img creme in "Not a good<br><b>moisturizer</b>"
+26 :one img gol_sanduiche dir z1.15 "<b>One afternoon</b><br>of copying"
+27 . img lupa100 dir z1.15 "Look <b>closely</b>"
+27 :copy img p_foco in
+27 :cut img p_corte in
+27 :remember img jornal_lapis esq z1.2 "Look in<br><b>the corners</b>"
+28 . img b_varanda dir z1.15 "Look <b>behind</b> her"
+28 :garden? img b_jardim lento z1.1
+28 :runs img gol_digita esq "He <b>runs out</b><br>of pictures"
+28 :swimming img piscina_palmeira in "A <b>pool</b>?<br>A <b>palm tree</b>?"
+28 :Ohio. img ohio_neve in "In <b>Ohio</b>.<br>In <b>February</b>."
+29 . img w_frasco in "Read it like<br>a <b>prescription</b>"
+29 :Betty fone "Read it<br><b>slowly</b>"
+29 :hoped img gol_mesa dir z1.15 "He hoped you’d be<br>in <b>a hurry</b>"
+30 . img lapis_vermelho dir z1.15 "<i>DIFFERENCE 4</i>Nobody <b>answers</b> her"
+30 :look fone "There’s<br>a <b>crowd</b>"@:crowd
+30 :sister, img irma in "“Mine came in<br><b>earlier</b>”"
+31 . fone "It’s <b>quiet</b>"
+31 :No img p_d4c in
+31 :can't img amigas_cafe dir "You can’t steal<br><b>her people</b>"
+32 . fone "You <b>can’t</b><br>write?"
+32 :turned img interruptor dir z1.1 "He turned<br>it <b>off</b>"
+32 :Somebody img senhora_digita100 in "“Betty, is<br><b>this you</b>?”"
+32 :customers img vizinhas_cerca in "They might<br><b>talk</b>"
+33 . img album_baguncado dir z1.15 "In <b>other people’s</b><br>pictures"
+33 :wedding, img b_casamento in "At the wedding,<br><b>squinting</b>"
+33 :back img b_coral in "In the <b>choir</b>"
+33 :copy's img p_seis dir
+33 :alone img rosa_sozinha in "Alone,<br>with <b>a rose</b>"
+34 . fone "They all sound<br><b>the same</b>"
+34 :him, img gol_aplaude in "<b>Clapping</b><br>for himself"
+34 :Have img ceia_igreja in "A <b>church<br>supper</b>"
+35 . placar 4/9 "<b>Four</b> circles already"
+35 :You're lista quatro 4
+35 :two img w_dois in "<b>Two</b> is<br>enough"
+35 :counting img gol_mesa dir "What if they<br>say <b>yes</b>?"
+35+ . walt v06/fala-059
+36 . img lapis_vermelho in z1.2 "<i>DIFFERENCE 5</i>How she <b>talks</b>"
+36 :ten numero 10 "<b>seconds.</b> That’s not Betty."
+36 :find img b_oculos in "First, she finds<br><b>her glasses</b>"
+36 :writes, fone "“Hello <b>dear</b>”"
+37 . img w_ombros esq z1.1 "“<b>Dear</b>”?"
+37 :won't img b_cacarola in "“…with my<br><b>casserole dish</b>!”"
+37 :ask fone "“How’s<br><b>the hip</b>?”"
+38 . img ratoeira in "A little<br><b>trap</b>"
+38 :Ask fone "“How’s your<br><b>dog</b>?”"
+38 :real img b_telefone dir "“<b>What</b> dog?”"
+38 :copy fone "“The dog<br>is <b>fine</b>”"
+39 . img professora100 in "Bad <b>spelling</b>?"
+39 :machines img robo_escreve in "Not <b>anymore</b>"
+39 :Look img amigas_banco in "Does she<br><b>know you</b>?"
+40 . img bolo_acucar in "Suddenly<br>very <b>sweet</b>"
+40 :look fone "Has Betty <b>ever</b><br>said that?"@:Has
+40 :glasses img coruja in "“Like an <b>owl</b>”"
+40 :Real img amigas_banco dir z1.15 "<b>30 years</b><br>of teasing"
+41 . fone "So many<br><b>questions</b>"
+41 :knows img b_rega in "She’s watered<br><b>your plants</b>"
+41 :oldest img caixa_correio100 dir z1.15 "She needs<br><b>your address</b>?"
+42 . img amigas_cafe esq z1.1 "<b>One</b> silly<br>question"
+42 :What img peru_queimado in "“What did<br>we <b>burn</b>?”"
+42 :faster img amigas_ri in "Faster than<br>a <b>password</b>"
+42 :put img w_oh100 in "Not <b>on Facebook</b>,<br>please"
+43 . img lapis_vermelho dir "<i>DIFFERENCE 6</i>What she <b>wants</b>"
+43 :news. fone "“Did you get<br><b>the money</b>?”"
+43 :nine numero $9,000 "“I saw <b>your name</b>!”"
+44 . carimbo FAKE "There <b>isn’t</b> a list"
+44 :Washington's img washington in "Nobody in<br><b>Washington</b>"
+44 :fee. img mao_dinheiro in "There’s always<br><b>a fee</b>"
+44 :man. img homem_caminhao in "By <b>a man</b>.<br>In <b>a truck</b>."
+45 . img w_escreve100 in "Write this<br><b>down</b>"
+45 :never img caderno_lapis in "You never <b>pay</b><br>to <b>get</b> money"
+45 :gas img homem_caminhao dir z1.2 "Not even <b>the gas</b>"
+45 :take img pilha_dinheiro in "“Take it<br><b>out of that</b>”"
+45 :Try fone "Very <b>quiet</b>"@:quiet
+46 . img telhado_igreja in "A church<br><b>roof</b>"
+46 :dog img cachorro_triste in "A <b>dog</b> that needs<br>an operation"
+46 :help, img abrigo_caes in "Give it<br><b>directly</b>"
+46 :he img gol_mesa esq "And <b>he</b> won’t"
+47 . img aeroporto100 in "She’s <b>stuck</b><br>someplace"
+47 :Could fone "The <b>backs</b><br>of the cards"@:backs
+47 :She'll img vale_cartoes in "“Back on<br><b>Friday</b>”"
+48 . img vale_cartoes dir z1.15 "The numbers<br>are <b>the money</b>"
+48 :like img telefone_parede dir z1.15 "Like <b>reading</b><br>him the money"
+48 :No lista ninguem 3
+48 :Betty, img b_ri in "Not even<br><b>the real one</b>"
+48+ . walt v05/fala-043
+49 . img w_calma100 in "You’d <b>do it</b>"
+49 :sat img b_hospital in "She <b>sat</b><br>with you"
+49 :stealing. img gol_fantasia dir z1.3 "That’s what<br>he’s <b>stealing</b>"
+49 :thirty img foto_duas_jovens in "<b>30 years</b>"
+50 . img lapis_vermelho esq z1.2 "<i>DIFFERENCE 7</i>The <b>code</b>"
+50 :laundry, img roupa_lavada in "Come <b>back</b><br>now"
+50 :about#1 img w_dedo100 in z1.3 "This one’s<br>about <b>you</b>"
+50 :contest, fone "“Can you help<br>me <b>win</b>?”"
+51 . img gol_porta in "At <b>your</b><br>front door"@:front
+51 :typed fone "“<b>Forgot</b><br>password?”"
+51 :sent fone "The code<br>is <b>yours</b>"
+51 :about img senhora_digita100 dir z1.15 "Don’t <b>read</b><br>it to him"
+52 . img pantufas_gramado in "Out on the lawn<br>in your <b>slippers</b>"
+52 :real fone "Your <b>real</b><br>page"
+52 :one img p_quarenta in
+53 . img amigas_celulares in "What <b>your friends</b><br>see"
+53 :asking fone "It’s <b>your</b><br>name"
+53 :circles img lapis_quebrado in "The circles<br><b>don’t work</b>"
+53 :Only img telefone_parede esq "Only <b>the<br>telephone</b>"@:telephone
+54 . img w_serio esq z1.15 "<b>No</b> exceptions"
+54 :code fone "<b>You</b> type it.<br>Nobody else."
+54 :Betty. lista codigo 3
+54 :call img w_tel100 in "“Who’s got<br><b>your phone</b>?”"
+55 . img duas_trancas in "The <b>second</b><br>lock"
+55 :two-factor fone "Password and<br>security ›<br><b>Two-factor</b>"
+55 :even img gol_porta dir z1.15 "He <b>still</b><br>needs a code"@:still
+55 :now img w_calma100 dir z1.1 "Now you <b>know</b>"
+56 . img w_aponta in "Already sent one?<br>Go <b>now</b>"
+56 :change fone "<b>Change</b><br>password"
+56 :front fone "Forgot<br><b>password?</b>"
+56 :tell img telefone_parede dir z1.2 "Tell them<br><b>by telephone</b>"
+57 . img lapis_vermelho in "<i>DIFFERENCE 8</i>She <b>can’t</b> talk"
+57 :silly, img senhora_liga100 in "“I’ll just<br><b>call</b> you”"
+57 :Oh, fone "“My phone’s<br><b>broken</b>”"
+58 . img telefone_quebrado in "It’s <b>always</b><br>broken"
+58 :name, img gol_fantasia esq z1.35 "Her <b>name</b>.<br>Her <b>picture</b>."
+58 :voice, img b_telefone esq z1.15 "Not <b>her voice</b>"
+58 :type, carimbo FAKE "She types, but she <b>can’t talk</b>"
+58 :rude img senhora_liga100 in "Don’t feel <b>rude</b><br>about checking"
+58 :probably img b_papo in "<b>45 minutes</b><br>later…"
+59 . img agenda in "The number you’ve<br><b>always</b> had"
+59 :new fone "Not <b>this</b> one"
+59 :own img agenda dir z1.3 "Your own<br><b>handwriting</b>"
+59 :picks img b_telefone_terra in "“I’m covered<br>in <b>dirt</b>!”"@:covered
+60 . img agenda esq z1.2 "On <b>paper</b>?"
+60 :only img senhora_celular lento z1.1 "Only on<br><b>Facebook</b>?"
+60 :five numero 5 "friends. <b>Five phone numbers.</b>"
+60 :cheapest img w_escreve100 dir z1.15 "The <b>cheapest</b><br>insurance"
+60 :give img amigas_banco esq z1.1 "Give them <b>yours</b>,<br>too"
+61 . fone "A <b>strange</b><br>number"
+61 :hang img w_tel100 dir z1.15 "Hang up.<br><b>Call back.</b>"
+61 :voice, img gol_microfone in "They copy<br><b>voices</b>, too"
+61 :kitchen img telefone_parede in z1.2 "Not her<br><b>kitchen phone</b>"
+62 . fone "<b>3</b> seconds"
+62 :freezes. fone "It <b>freezes</b>"
+62 :piece img gol_digita dir z1.25 "A piece of<br><b>her video</b>"
+62 :Proof#1 img b_porta in "You hear<br><b>the doorbell</b>"@:hear
+63 . img lapis_vermelho dir z1.1 "<i>DIFFERENCE 9</i>Someplace <b>else</b>"
+63 :chatting fone "“Let’s go to<br><b>another app</b>”"
+64 . img gol_mala in "Why <b>move</b>?"
+64 :last. fone "Gone by<br><b>Thursday</b>"
+64 :other img gol_mesa in z1.25 "He’s <b>still</b><br>got you"@:still
+64 :getting img poste_luz in "Away from<br><b>the streetlight</b>"
+65 . img senhora_poltrona in "“I like<br>it <b>here</b>”"
+65 :casserole img b_cacarola dir z1.1
+65 :isn't, fone "He’s going<br>to <b>push</b>"
+65 :friend img w_pare dir z1.15 "That’s a<br><b>circle</b>, too"
+65+ . walt v07/fala-080
+66 . fone "<b>Don’t</b><br>tap it"
+66 :everybody. img w_oh100 in "It gets<br><b>everybody</b>"
+66 :page fone "A <b>fake</b><br>page"
+66 :know img pantufas_gramado dir z1.15
+66+ . walt v07/fala-085
+67 . fone "Message<br><b>requests</b>"@:Message
+67 :check img atras_sofa in "Like <b>behind</b><br>the couch"
+67 :don't fone "Answer<br><b>none</b> of it"
+67 :surprised img general in "So many<br><b>generals</b>"
+68 . lista nove 9
+68 :count img w_dois dir z1.1 "Count <b>two</b>?<br>Call her."
+68 :wrong, img amigas_ri dir z1.1 "An old friend,<br>on a <b>weekday</b>"
+69 . img w_aponta dir "<i>QUICK PRACTICE</i><b>Yes</b>, <b>no</b>, or <b>call</b>?"
+69 :cousin fone "Your cousin<br><b>Dale</b>"
+70 . pausa dale "Yes, no,<br>or <b>call</b>?"
+71 . img dale dir z1.1 "The page is<br>old. And <b>messy</b>."
+71 :wife's img esposa_dale in "“Get a<br><b>haircut</b>”"
+71 :Say carimbo YES "That’s <b>just Dale</b>"
+71 :second fone "The handsome<br><b>doctor</b>"
+72 . pausa doutor "Yes, no,<br>or <b>call</b>?"
+73 . carimbo NO "Sorry about <b>the dog</b>"
+73 :stranger img doutor dir z1.15 "That’s no<br><b>accident</b>"
+73 :neighbor, fone "Your neighbor<br><b>Ruth</b>"
+74 . pausa ruth "Yes, no,<br>or <b>call</b>?"
+75 . carimbo CALL "Or just <b>go knock</b>"
+75 :Bring img ruth_porta in "There are <b>two</b><br>of you"@:two
+75 :believe img ruth dir z1.15 "She won’t<br><b>believe</b> you"
+76 . img espelho_duas dir z1.1 "<i>GO AND LOOK</i>Is there a <b>second you</b>?"
+76 :Open fone "Type <b>your</b><br>own name"@:type
+77 . pausa w_varanda100 "Go ahead.<br><b>I’ll wait.</b>"
+78 . fone "Same name.<br><b>That’s all right.</b>"
+78 :boats, img barcos in "He sells<br><b>boats</b>"
+78 :You're img w_calma100 esq z1.2 "Look for<br><b>your face</b>"
+79 . lista nomes 4
+79 :Bunny, img coelho_jardim in "Type<br><b>Bunny</b>"
+79 :use img passaporte100 in "<b>Not</b> the one<br>on your passport"
+80 . fone "The little words<br><b>underneath</b>"@:underneath
+80 :school img escola_velha dir z1.15 "Your <b>town</b>.<br>Your <b>school</b>."
+80 :If img gol_pego in "You’ve<br><b>found him</b>"@:found
+81 . fone "<b>Nothing?</b>"
+81 :mean img w_dedo100 esq z1.25 "That’s not<br><b>proof</b>"
+81 :block img muro in "They <b>block</b><br>you"
+81 :everybody img multidao in "<b>Everybody</b><br>can see it"
+81 :except img b_brava in "Except <b>you</b>"
+82 . img oculos_dois in "A second pair<br>of <b>eyes</b>"
+82 :Call img senhora_liga100 dir z1.1 "“How many<br>of <b>me</b>?”"
+82 :kind img sala_espera in "In the<br><b>waiting room</b>"
+83 . img w_amigo in "The <b>first</b><br>of every month"
+83 :misspelled img w_oh100 dir z1.15 "<b>Four</b> years"@:four
+84 . img senhora_liga100 esq z1.2 "<i>A SECOND YOU</i>What <b>now</b>?"
+84 :Don't img b_brava dir z1.15 "Don’t <b>write</b><br>to it"
+84 :Do lista passos 0
+84 :First, fone "<b>1.</b> A picture<br>of the page"
+84 :send fone "And <b>the link</b>"
+85 . fone "<b>2.</b> Report it"
+85 :Report fone "Look for<br><b>“Report”</b>"
+85 :want fone "Pretending to<br><b>be someone</b>"
+86 . fone "<b>Who</b> are<br>they copying?"
+86 :prove img carta_escrita in "No <b>proof</b>.<br>No <b>letter</b>."
+87 . fone "“We <b>looked</b>”"
+87 :makes img w_bravo100 in "<b>Throw</b> it<br>across the room"
+87 :machine img robo_escreve dir z1.1 "It never<br>met <b>Betty</b>"
+87 :report fone "Report it<br><b>again</b>"
+88 . img amigas_celulares dir z1.1 "Ask <b>a few</b><br>friends"
+88 :blocked img muro dir z1.1 "If he’s<br><b>blocked</b> you"
+88 :form fone "Even <b>without</b><br>an account"
+89 . fone "<b>3.</b> Put up<br>a note"
+89 :relieved. img amigas_ri esq z1.1 "They’ll be<br><b>relieved</b>"
+89 :one img senhora_preocupada dir z1.15 "“Oh, <b>no</b>.”"@:oh
+90 . img w_tel100 esq "Call <b>her</b>.<br>Right away."
+90 :bank, img cartao_banco in "Call<br>the <b>bank</b>"
+90 :receipt, img recibo in "Keep the<br><b>receipt</b>"
+90 :fault. img amigas_abraco in "It <b>wasn’t</b><br>her fault"
+90 :again img calendario100 in "Call <b>again</b><br>tomorrow"
+90 :government, img gol_gravata in "“I’ll get your<br><b>money back</b>”"
+90 :He#1 img w_pare dir z1.15 "He <b>can’t</b>"
+91 . lista passos 4
+91 :settings, fone "Password and<br>security ›<br><b>Where you’re<br>logged in</b>"
+91 :bank, img balcao_banco esq z1.1 "The <b>same password</b><br>at the bank?"
+91 :Then img dormir in "Then you<br>can <b>sleep</b>"
+92 . img policial100 in "Tell the<br><b>police</b>"
+92 :Report#1 numero ReportFraud.ftc.gov "Tell <b>the government</b>"
+92 :feel img amigas_abraco dir z1.1 "Nothing to be<br><b>ashamed</b> of"@:ashamed
+93 . img varanda_coisas dir z1.1 "<i>ON THE PORCH</i>What <b>else</b> is out there?"
+93 :games fone "Everybody<br><b>answers</b>"
+93 :dog's img cachorro_foto in "Your first<br><b>dog</b>"
+94 . img balcao_banco in "<b>Who else</b><br>asks that?"
+94 :whole img multidao dir z1.1 "You’re reading them<br><b>the answers</b>"
+94 :If img w_ri100 dir z1.1 "Tell <b>me</b>"@:me.
+94 :Plymouth, img carro_velho in "And it<br><b>leaked</b>"@:leaked.
+95 . img bolo_velas in "Your <b>birthday</b>"
+95 :hide fone "Hide <b>the year</b>"
+95 :cakes, img bolo_velas dir z1.2 "Nobody can count<br><b>the candles</b>"
+95 :page, fone "Your page ›<br><b>Edit</b>"
+96 . img w_dedo100 dir z1.15 "<b>One more</b><br>time"
+96 :pictures img florida in "Not <b>while</b><br>you’re there"@:while
+96 :back img pes_balde in "<b>Back home</b>"
+96 :that img florida esq z1.2 "“Isn’t it<br><b>beautiful</b>”"@:beautiful.
+96 :nobody img casa_escura in "“<b>Nobody’s</b><br>home”"
+97 . img b_jardim dir "<i>BACK TO BETTY</i>Still in <b>the garden</b>"
+97 :kitchen img telefone_parede dir "<b>Ring!</b>"
+97 :selling img b_telefone_terra dir z1.1 "“Am I <b>what</b>?”"@:am
+97 :two img b_ri dir z1.1 "“<b>Two</b> of<br>you, dear”"
+98 . img b_celular in "She takes<br><b>a picture</b>"
+98 :sister img irma dir z1.1 "Her <b>sister</b><br>reports it"
+98 :choir img coral in "The <b>whole</b><br>choir"
+98 :puts fone "She puts up<br><b>a note</b>"
+98 :third img gol_fantasia in z1.2 "A <b>third</b><br>Betty?"
+98 :unless numero 10 "We fix <b>this one</b>"
+99 . img rosemary in "<i>THE FAMOUS WARNING</i>Everybody has a <b>Rosemary</b>"
+99 :sends fone "<b>Don’t</b><br>forward it"
+100 . img cartas_pilha in "Going around<br>for <b>years</b>"
+100 :Rosemary img rosemary dir z1.15 "She <b>didn’t</b><br>get one"
+100 :running img galinhas in "<b>Nobody’s</b> seen<br>the fox"
+101 . img w_ombros dir "It doesn’t <b>fix</b><br>anything"@:doesn't
+101 :And img senhora_entediada in "Nobody’s<br><b>listening</b>"@:nobody's
+101 :eleven numero 11 "times. <b>Thanks, Rosemary.</b>"
+101 :kind img rosemary dir z1.2 "Be <b>kind</b><br>to her"
+101 :better img w_escreve100 in "She needs a<br><b>better message</b>"
+102 . fone "With your<br><b>own eyes</b>?"
+102 :saved img multidao esq z1.1 "<b>200 people</b><br>saved"
+102 :Tell img w_tchau100 in "Walt says<br><b>hello</b>"
+103 . lista alerta 3
+103 :Betty fone "Now <b>that</b><br>works"
+103 :pass img w_calma100 lento "<b>That one</b>,<br>I’d pass along"
+104 . img jornal_lapis in "<i>CIRCLE 10</i>Back to <b>the puzzle</b>"
+104 :nine placar 9/10 "<b>One</b> to go"
+104 :something img p_dez dir
+104 :Do img w_dedo100 in "Want to<br><b>guess</b>?"
+105 . img p_duas lento
+105 :isn't img p_dezx in
+106 . img gol_digita in "From <b>his</b> side"
+106 :costume. img gol_fantasia in "A Betty<br><b>costume</b>"
+106 :met img ohio_ruas in "He’s never been<br>to <b>Ohio</b>"@:Ohio.
+106 :How img senhora_celular dir z1.3 "How did he<br>know <b>you</b>?"
+106 :How#1 img porta_abre dir z1.1 "Who’d <b>open</b><br>the door?"
+107 . img gol_campo in "Which <b>house</b>?"@:which
+107 :millions img portas_muitas in "<b>Millions</b><br>of doors"
+107 :only img porta_abre esq "He only knocked<br>on <b>hers</b>"
+107 :belonged img amigas_cafe dir "Somebody who<br><b>loves</b> her"@:loves
+108 . img p_dezc in
+108 :sister, img irma esq "Her <b>sister</b>"
+108 :choir, img coral dir "Her <b>choir</b>"
+108 :whole fone "The <b>whole</b><br>list"
+108 :address img agenda_pedra in "On <b>the front<br>porch</b>"
+109 . lista precisa 3
+109 :can't img w_ombros in z1.15 "Your <b>name</b>?<br>Too late."
+109 :without img gol_sala_vazia in "<b>Nobody</b><br>to talk to"@:nobody
+109 :one img interruptor in "The list has<br>a <b>switch</b>"
+110 . img w_celular100 in "<i>TURN IT OFF</i><b>Less than a minute</b>"
+110 :Open fone "Settings &amp;<br>privacy ›<br><b>Settings</b>"
+110 :go#1 fone "<b>How people find</b><br>and contact you"
+111 . fone "Who can see your<br><b>friends list?</b>"
+111 :everybody. img multidao in "Public means<br><b>everybody</b>"
+111 :fellow img gol_mesa in "And <b>him</b>"
+112 . fone "<b>Only me</b>"
+112 :taken img agenda lento z1.1 "In off<br><b>the porch</b>"
+112 :stops img gol_sala_vazia dir z1.1 "Strangers<br><b>can’t read it</b>"
+112+ . walt v05/fala-031
+113 . img w_serio in "It isn’t<br><b>perfect</b>"
+113 :People fone "Friends <b>in<br>common</b><br>still show"
+113 :sister's img irma esq z1.15 "You’re still<br>on <b>hers</b>"
+113 :works img coral esq z1.1 "Better with the<br><b>whole choir</b>"
+113 :husband's img casal_sofa in "Your husband’s<br>page, <b>too</b>"
+113 :door img porta_fechada dir z1.2 "Whichever <b>door</b><br>got left open"
+113 :battery img bateria_fumaca in "<b>Once a year</b>,<br>check it again"
+113 :still#2 img w_dedo100 esq "Still says<br><b>“Only me”</b>?"
+114 . img cafe_igreja in "At <b>coffee hour</b>"
+114 :Settings lista caminho 4
+114 :altos img b_coral dir z1.15 "The <b>altos</b>"
+114 :whole img coral in z1.2 "Nobody can<br><b>copy</b> them"
+115 . fone "Friends of<br><b>friends</b>"@:change
+115 :generals, img general dir z1.1 "The <b>generals</b>"
+115 :oil img petroleiro in "The <b>oil men</b>"
+115 :widowers img veleiro in "The nice<br><b>sailboat</b>"
+116 . fone "<b>Posts</b>"
+116 :says, fone "Limit who can<br>see <b>past posts</b>"
+116 :world, img album_baguncado esq z1.1 "Down to <b>just<br>your friends</b>"@:just
+116 :Fifteen fone "15 years.<br><b>One tap.</b>"
+116 :favorite img w_ri100 esq "My <b>favorite</b><br>button"
+117 . img olho_magico in "Look like<br><b>a stranger</b>"
+117 :Ask img senhora_liga100 in z1.1 "“What do<br>you <b>see</b>?”"
+117 :just fone "You’re <b>done</b>"
+118 . lista resumo 8
+119 . img w_aponta esq z1.1 "How many<br>of <b>you</b>?"
+119 :gotten fone "From somebody<br><b>you had</b>?"
+119 :dog, img cachorro_sofa dir z1.1 "The <b>dog</b>?"
+119 :hip, img b_cacarola esq "The <b>casserole</b>?"
+119+ . walt v07/fala-089 Tell me below. I read every comment.
+120 . img p_seis esq
+120 :others, img pilha_fotos100 in "Some <b>others</b>,<br>in your phone"
+120 :thief img mao_ladrao100 in "He goes<br><b>looking</b>"
+120 :video img w_dedo100 dir z1.4 "The <b>next</b><br>video"
+121 . guia
+121 :I'm walt v08/fala-113 I'm Walt.
+121 :There's img w_ri100 in z1.1 "Only <b>one</b><br>of me"
+121 :gift img w_tchau100 dir z1.1 "Tell him I<br>said <b>no</b>"
+
+[imagens]
+betty = Head and shoulders portrait of the woman smiling at the camera in front of a blooming pink rose bush, sunny garden, centered.
+b_jardim = The woman kneels in a sunny garden bed with garden gloves and prunes a pink rose bush, seen from the side.
+b_varanda = The woman sits on the front porch of a white wooden house with a glass of lemonade, sunny day, waist-up.
+b_janela = The woman stands outside a front door, seen from inside the house through a thin white lace curtain on the door window, friendly wave.
+b_telefone = The woman stands in a sunny kitchen and holds one yellow telephone receiver at her right ear, the left hand rests on the counter, puzzled raised eyebrows.
+b_telefone_terra = The woman talks on a yellow wall telephone in a kitchen, dirt on her cheeks and garden gloves, laughing surprise.
+b_fila = The woman chats happily with a man in a line of people inside a small bank lobby.
+b_natal = The woman sits beside a decorated Christmas tree with a wrapped gift on her lap, warm lights, casual family snapshot.
+b_muleta = The woman sits up in a hospital bed and holds a thumb up, casual family snapshot, bright room.
+b_cruzeiro = The woman stands at the railing of a cruise ship in strong wind, hair blown in her face, seasick grimace, casual snapshot.
+b_jovem = The same woman thirty years younger, about forty years old, brown hair, smiling on a couch, faded 1990s snapshot.
+b_meia = The same woman fifteen years younger, about fifty-five years old, light brown hair with gray, very large round red eyeglasses, faded snapshot in a kitchen.
+b_casamento = The woman in a lavender dress squints into bright sun among wedding guests on a lawn, casual snapshot.
+b_coral = The woman sings in the back row of a church choir in burgundy robes, other singers around her.
+b_oculos = The woman bends over a cluttered kitchen counter and looks for something, both hands on the counter, a pair of eyeglasses sits on top of her head in her hair.
+b_cacarola = The woman holds an empty blue casserole dish with both hands in a kitchen, funny indignant expression, mouth open.
+b_rega = The woman waters green house plants in a sunny living room with a small watering can.
+b_ri = The woman laughs out loud with her head tilted back, sunny kitchen, close portrait.
+b_hospital = The woman sits on a chair beside a hospital bed and holds the hand of an older patient lying in the bed, seen from the side, soft daylight.
+b_brava = The woman stands on her front porch, arms crossed, angry frown, waist-up.
+b_celular = The woman stands in a kitchen and looks at a smartphone in one hand, determined expression.
+b_porta = The woman opens the front door of her house from inside, sunlight coming in, seen from behind her shoulder.
+w_dedo100 = Waist-up portrait of the man raising one index finger, friendly sly smile, looking at the camera, white garden fence and green hedge behind him.
+w_lapis = The man sits at a breakfast table with an open newspaper with blurred pictures and holds a red pencil, proud smile.
+w_celular100 = The man sits on a garden bench and taps with one finger on a smartphone, satisfied smile.
+w_serio = Close portrait of the man, serious and kind, looking at the camera, bright porch behind him.
+w_pare = Waist-up portrait of the man holding one open palm toward the camera, stop gesture, serious, light green wall behind.
+w_ombros = Waist-up portrait of the man shrugging with both palms up and a funny doubtful face, light yellow wall behind.
+w_ri100 = The man laughs out loud on a sunny porch, waist-up.
+w_lupa = The man holds a round magnifying glass in front of one eye, funny enlarged eye, light blue wall behind.
+w_frasco = The man holds a small white cardboard medicine box at arm length and squints at it to read it, bright kitchen.
+w_dois = Waist-up portrait of the man with folded arms and a confident smile, looking at the camera, light green wall behind.
+w_escreve100 = The man writes with a pen in a small paper notebook at a garden table, daylight.
+w_calma100 = Waist-up portrait of the man on a sunny porch with a coffee mug, calm kind smile, looking at the camera.
+w_tel100 = The man stands in a hallway with an old telephone receiver at his ear, concerned expression.
+w_aponta = Waist-up portrait of the man pointing with one finger straight at the camera, playful expression, light blue wall behind.
+w_oh100 = Close portrait of the man with one hand on his forehead, embarrassed smile, bright kitchen behind.
+w_varanda100 = The man sits in a white rocking chair on a sunny porch with a folded newspaper on his lap, waiting patiently, friendly.
+w_amigo = The man and an older friend with a gray beard and a plaid shirt sit side by side on a porch bench and each looks at a smartphone, amused.
+w_bravo100 = The man stands in a living room and is about to throw a small sofa pillow, comic angry face.
+w_tchau100 = The man waves with one hand at a white garden gate, amused smile, sunny.
+b_papo = The woman sits comfortably in a kitchen chair with her feet on a stool and talks happily on a yellow wall telephone with a long curly cord, coffee cup in her hand.
+tyler = Close-up portrait of a cheerful seven year old boy with sandy hair laughing with open mouth, his two upper front teeth are missing and leave a clear gap, backyard, casual snapshot.
+gol_fantasia = GOLPISTA wears a badly fitting gray curly wig, pearl necklace and a light blue knitted sweater, sly smile, sits at a desk with a laptop, dim room, one lamp.
+gol_digita = GOLPISTA types on a laptop at a messy desk in a dim room, face lit by the screen, concentrated smirk, seen from the side.
+gol_mesa = GOLPISTA leans back at a desk with one laptop and five smartphones with dark screens on the table, dim room with a desk lamp.
+gol_sanduiche = GOLPISTA bites into a big sandwich while sitting in front of an open laptop, crumbs on the desk, dim room, comic.
+gol_aplaude = GOLPISTA claps his hands alone in front of a laptop, self-satisfied, dim room.
+gol_porta = GOLPISTA sits on the doormat in front of a closed red front door of a suburban house at dusk with a laptop on his knees.
+gol_microfone = GOLPISTA speaks into a small desk microphone beside a laptop, dim room.
+gol_mala = GOLPISTA hurries down a hallway with a suitcase in one hand and a laptop under his arm.
+gol_pego = GOLPISTA looks up startled into bright flashlight light, hands raised, dark room.
+gol_campo = GOLPISTA wears a gray curly wig, pearl necklace and a light blue knitted sweater and stands lost at a country crossroads between corn fields under a huge sky, seen from far away.
+gol_sala_vazia = GOLPISTA wears a gray curly wig and a light blue knitted sweater and sits alone on a chair in the middle of a big empty white room, bored.
+gol_gravata = GOLPISTA wears a badly fitting cheap gray suit, a crooked red tie and fake black glasses and talks sweetly into a telephone, dim room.
+bateria_fumaca = Close-up of an open white round smoke alarm on a kitchen table, an older hand puts a small square battery into it.
+casal_sofa = An older husband in a green sweater and his wife with short curly white hair and a red cardigan sit side by side on a sofa and look at one smartphone together, bright living room.
+hacker_escuro = A mysterious figure in a black hoodie seen from behind in a dark room in front of six glowing green blank monitors, movie cliche.
+senhora_celular = An older woman with short curly white hair and a red cardigan looks at a smartphone in her hand on a sofa, curious, bright living room.
+senhora_cafe = An older woman with short curly white hair and a red cardigan drinks from a coffee cup at a breakfast table, a smartphone lies on the table, morning sun.
+senhora_preocupada = Portrait of an older woman with short curly white hair and a red cardigan, worried, one hand on her cheek, bright kitchen.
+senhora_triste100 = An older woman with short curly white hair and a red cardigan sits by a window, moved, eyes wet, a smartphone in her lap.
+senhora_digita100 = An older woman with short curly white hair and a red cardigan sits in an armchair and types with one finger on a smartphone, seen from the side.
+senhora_liga100 = An older woman with short curly white hair and a red cardigan talks on a cordless phone in a sunny living room, lively expression.
+senhora_poltrona = An older woman with short curly white hair and a red cardigan sits in a big comfortable green armchair, arms crossed, stubborn happy smile.
+senhora_entediada = An older woman with short curly white hair and a red cardigan rolls her eyes on a sofa, chin in her hand.
+porta_abre = An older woman with short curly white hair and a red cardigan opens her front door from inside with a big welcoming smile, sunlight.
+amigas_cafe = Three older women friends laugh around a kitchen table with coffee cups and cake, sunny.
+amigas_banco = Two older women friends sit side by side on a park bench and tease each other, laughing, spring trees.
+amigas_ri = Two older women laugh so hard that they lean on each other, bright kitchen.
+amigas_celulares = Four older friends in a garden each look at a smartphone in their hand, sunny.
+amigas_abraco = Two older women hug on a sunny sidewalk, seen from the side, tender.
+foto_duas_jovens = A faded 1990s color snapshot of two middle aged women friends arm in arm at a lake, laughing.
+vizinhas_cerca = Two neighbor women talk over a white picket fence, whispering, garden flowers.
+irma = A proud older woman with silver bob hair and a green dress stands beside a big red rose bush in her own garden, superior smile.
+coral = A church choir of twelve older people in burgundy robes sings together in a bright white wooden church.
+cafe_igreja = Older people in Sunday clothes stand with coffee cups in a bright church hall and look at their smartphones.
+ceia_igreja = A long table with casseroles at a church supper, older people talk loudly and point at the dishes, lively.
+rosemary = An energetic older woman with a big blonde hairdo, a purple blouse and large earrings types excitedly on a smartphone in a kitchen.
+dale = A cheerful heavy older man with long messy gray hair and a mustache in a fishing vest, casual snapshot by a lake.
+esposa_dale = An older woman with brown short hair and glasses points at her own hair with a strict amused face, backyard.
+doutor = A very handsome silver-haired man in a white doctor coat with a stethoscope holds a golden retriever puppy, perfect smile, polished stock photo look.
+ruth = A friendly older Black woman with short gray hair and a yellow blouse laughs in disbelief at a front door, waist-up.
+ruth_porta = A friendly older Black woman with short gray hair and a yellow blouse opens a front door, an older woman with a laundry basket stands outside, seen from behind.
+general = A stern older man in a green general uniform with many plain medals poses proudly in front of a blue curtain.
+petroleiro = A smiling man in an orange hard hat and work jacket stands in front of an oil platform at sea, thumbs up.
+veleiro = A tanned gray-haired man in a white polo shirt poses at the wheel of a sailboat, blue sea.
+barcos = A happy older man with a captain hat stands in front of small shiny motorboats on trailers, sunny lot, no signs.
+homem_sono = A sleepy older man in a bathrobe with messy hair looks at a smartphone in a kitchen, an empty coffee cup in front of him.
+homem_caminhao = A man in a brown work jacket leans out of the window of an old white delivery truck without writing, dusty road.
+professora100 = A strict 1950s school teacher with glasses stands beside a clean green chalkboard and holds a red pencil.
+policial100 = A friendly police officer in a dark blue uniform writes in a small notebook and listens to an older woman at a front desk.
+multidao = A huge crowd of people on a sunny city square seen from above.
+sala_espera = Two older women sit in a bright doctor waiting room and look at one smartphone together.
+dormir = An older woman with short curly white hair sleeps peacefully in a bed with flowered sheets, soft moonlight.
+abrigo_caes = A young woman in a green apron plays with three happy dogs in a sunny animal shelter yard.
+jornal_lapis = An open Sunday newspaper with two small blurred garden drawings side by side, a red pencil and a coffee cup on a wooden breakfast table, top view. Nobody in the picture.
+lapis_vermelho = Extreme close-up of a red pencil tip drawing a red circle on newspaper paper with blurred print, warm light. Nobody in the picture.
+lapis_quebrado = A broken red pencil in two pieces on a newspaper with blurred print. Nobody in the picture.
+porta_fechada = A closed and undamaged red front door of a white house with flowerpots, sunny. Nobody in the picture.
+porta_arrombada = A front door kicked open with a broken lock and wood splinters on the floor, a dark hallway behind. Nobody in the picture.
+cadeado100 = One closed shiny brass padlock on a white garden gate, close-up. Nobody in the picture.
+varanda_coisas = The front porch of a white wooden house with an open photo album, a picture frame and an open address book left on a small table, sunny. Nobody in the picture.
+espelho_duas = An older woman with short curly white hair and a red cardigan looks into a hall mirror, her reflection smiles back at her while she is surprised.
+interruptor = A white light switch on a pale green wall, close-up, soft daylight. Nobody in the picture.
+copiadora = An office copy machine with light shining under the lid, a printed photograph of pink roses comes out. Nobody in the picture.
+duas_casas = Two identical small white houses side by side with identical red doors and identical rose bushes, blue sky. Nobody in the picture.
+caixa_correio100 = Two identical blank metal mailboxes on wooden posts side by side in front of a garden, no writing. Nobody in the picture.
+rosas = Close-up of full pink garden roses with dew drops in morning sun. Nobody in the picture.
+rosa_sozinha = One single pink rose in a glass vase on an empty gray table, lonely. Nobody in the picture.
+lupa100 = A round magnifying glass lies on a pile of old color photographs of people, top view. Nobody in the picture.
+telefone_parede = A yellow vintage wall telephone with a curly cord on a kitchen wall beside a window with herbs. Nobody in the picture.
+telefone_quebrado = An old smartphone with a shattered dark screen on a wooden table. Nobody in the picture.
+cadeira_vazia = An empty wooden chair with a folded knitted shawl beside a sunny window. Nobody in the picture.
+retrato_vela = A small framed photograph of an elderly woman beside a lit candle and white flowers on a shelf. Nobody else in the picture.
+banco_jardim = An empty white garden bench under a blooming cherry tree, quiet morning light. Nobody in the picture.
+escola_velha = A faded 1970s class photograph of thirty high school students standing on school steps.
+calendario100 = Close-up of a plain paper calendar grid of empty white squares, one square is marked with a thick red circle. Nobody in the picture.
+album_baguncado = A messy pile of hundreds of family snapshots, birthdays, dogs, vacations, spread on a table, top view. Nobody in the picture.
+sala_vazia = A completely empty clean living room with one cardboard moving box on the floor. Nobody in the picture.
+cachorro_sofa = A shaggy brown dog sits on a flowered couch and looks at the camera. Nobody in the picture.
+cachorro_triste = A sad small dog with a bandaged paw lies on a blanket and looks up. Nobody in the picture.
+cachorro_foto = A faded 1960s snapshot of a small boy with a black and white dog in a backyard.
+creme = An open plain white jar of face cream without any label on a wooden shelf beside a folded towel, seen from above, smooth unprinted jar. Nobody in the picture.
+piscina_palmeira = A turquoise swimming pool with one tall palm tree beside a villa, bright sun. Nobody in the picture.
+ohio_neve = A small white wooden house in deep snow under a gray sky, bare trees. Nobody in the picture.
+ohio_ruas = Aerial view of a small Midwest town with a church, tree lined streets and corn fields around it. Nobody in the picture.
+portas_muitas = A long street with a row of many colorful front doors in perspective. Nobody in the picture.
+ratoeira = A classic flat wooden snap mousetrap with a metal spring bar and a small piece of yellow cheese on it, on a kitchen floor. Nobody in the picture.
+robo_escreve = A small friendly retro tin robot sits at a typewriter on a desk and types. Nobody in the picture.
+bolo_acucar = A pink cake covered with far too much sugar frosting and sprinkles on a stand. Nobody in the picture.
+coruja = A wise brown owl with huge round eyes sits on a branch and looks at the camera. Nobody in the picture.
+peru_queimado = A completely burnt black roast turkey smoking on a tray in front of an open oven. Nobody in the picture.
+washington = The white dome of the United States Capitol under a blue sky. Nobody in the picture.
+mao_dinheiro = An open hand reaches out asking for money, two twenty dollar bills on a table in front of it.
+pilha_dinheiro = A neat stack of green dollar bills on a wooden table, a few bills lie beside it. Nobody in the picture.
+caderno_lapis = An open blank paper notebook with a red pencil on a garden table, sunlight. Nobody in the picture.
+telhado_igreja = A small white wooden church with a hole in its old roof, blue sky. Nobody in the picture.
+aeroporto100 = An older woman in a blue sweater sits alone on a suitcase in an empty airport hall, seen from behind.
+vale_cartoes = Several colorful blank gift cards with ribbon bows on a kitchen table, no writing. Nobody in the picture.
+roupa_lavada = A laundry basket with half folded towels and shirts on a bed, sunny bedroom. Nobody in the picture.
+pantufas_gramado = Close-up of feet in pink fluffy slippers and a bathrobe hem standing on a wet front lawn in the early morning.
+duas_trancas = A blue wooden door with two brass locks one above the other, close-up. Nobody in the picture.
+agenda = An old worn address book lies open beside a yellow telephone, blurred handwriting. Nobody in the picture.
+agenda_pedra = An open address book with fluttering pages lies on a porch floor with a round stone on top of it, blurred handwriting. Nobody in the picture.
+poste_luz = A dark empty street at night with one single glowing street lamp and a pool of light. Nobody in the picture.
+atras_sofa = The dusty floor behind a couch with a lost sock, coins, a toy car and a remote control. Nobody in the picture.
+coelho_jardim = A white stone rabbit statue between flowers in a cottage garden. Nobody in the picture.
+passaporte100 = A closed plain dark blue passport booklet without writing on a travel bag. Nobody in the picture.
+muro = A very high smooth brick wall with one small person standing in front of it, seen from behind, blue sky.
+oculos_dois = Two pairs of reading glasses side by side on an open newspaper with blurred print. Nobody in the picture.
+carta_escrita = A crumpled handwritten letter with unreadable blurred lines and a pen beside a full wastebasket. Nobody in the picture.
+cartao_banco = One plain green bank card without any writing beside a telephone on a table. Nobody in the picture.
+recibo = A long curled paper receipt with unreadable blurred lines in a hand, close-up.
+balcao_banco = A bank clerk with glasses behind a counter looks up with a questioning friendly face, small town bank.
+carro_velho = An old light green 1950s sedan in a driveway with a big oil puddle under it, sunny. Nobody in the picture.
+bolo_velas = A birthday cake completely covered with many burning candles on a kitchen table. Nobody in the picture.
+florida = Two beach chairs under a striped umbrella on a white sand beach, turquoise sea. Nobody in the picture.
+pes_balde = An older man with rolled up trousers sits on a porch chair with both bare feet in a metal bucket of water, relaxed smile, wide shot.
+casa_escura = A dark lonely suburban house at night without any light in the windows, newspapers piled on the doorstep. Nobody in the picture.
+cartas_pilha = A big pile of old yellowed envelopes tied with string on a table. Nobody in the picture.
+galinhas = A flock of chickens runs around wildly in a farm yard, feathers flying. Nobody in the picture.
+olho_magico = View through a round door peephole at a front garden, fisheye. Nobody in the picture.
+pilha_fotos100 = A smartphone lies face down on a table beside loose photographs of documents, mysterious side light. Nobody in the picture.
+mao_ladrao100 = Close-up of a hand in a black glove picking up a smartphone from a cafe table.
+passatempo = A simple flat color children book illustration of a farm house with a red door, one tree, a fence, a duck pond and a boy in a yellow coat with buttons, clean outlines.
+
+[personagens]
+BETTY = a sixty-eight year old woman with soft short gray hair, kind blue eyes, a round friendly face and a light blue knitted sweater
+GOLPISTA = A thin man in his thirties with short brown hair and light stubble
+
+[estilo]
+Bright spring small-town family comedy movie still, clean composition, fresh colors with rose pink, sky blue and leaf green accents, sharp main subject, soft natural light, subtle film grain, natural skin texture.
+
+[sons]
+b_jardim = passaros -36 amb
+b_varanda = passaros -36 amb
+banco_jardim = passaros -38 amb
+telefone_parede = telefone_velho -27
+rosas = passaros -38 amb
+gol_digita = teclado -33 amb
+lapis_vermelho = lapis -25
+jornal_lapis = papel -29
+w_lapis = lapis -28
+w_escreve100 = lapis -28
+p_d1c = cursiva -26
+p_d2c = cursiva -26
+p_d3c = cursiva -26
+p_d4c = cursiva -26
+p_dezc = cursiva -24
+p_passac = cursiva -26
+amigas_cafe = xicara -29
+senhora_cafe = xicara -29
+amigas_ri = riso -29
+w_ri100 = riso -29
+porta_abre = porta -28
+b_porta = campainha -26
+b_janela = campainha -27
+gol_aplaude = aplauso -31
+gol_mala = porta -30
+cachorro_sofa = latido -30
+abrigo_caes = latido -31
+cachorro_foto = latido -31
+b_cruzeiro = buzina_barco -33
+barcos = lago -36 amb
+veleiro = lago -36 amb
+florida = lago -35 amb
+pes_balde = lago -38 amb
+b_fila = conversa -40 amb
+ceia_igreja = conversa -37 amb
+cafe_igreja = conversa -39 amb
+multidao = conversa -37 amb
+aeroporto100 = conversa -42 amb
+sala_espera = conversa -43 amb
+homem_caminhao = motor -34
+carro_velho = motor -33
+poste_luz = grilos -38 amb
+casa_escura = grilos -38 amb
+dormir = grilos -42 amb
+gol_porta = grilos -40 amb
+gol_campo = vento -37 amb
+ohio_neve = vento -36 amb
+peru_queimado = fritar -33 amb
+telhado_igreja = sinos -34
+coral = sinos -36
+cadeira_vazia = relogio -38 amb
+varanda_coisas = passaros -38 amb
+w_varanda100 = passaros -36 amb
+mao_dinheiro = moeda -28
+vale_cartoes = camera -34
+b_celular = camera -28
+cartas_pilha = papel -30
+carta_escrita = rasga -31
+galinhas = passaros -40 amb
+b_rega = torneira -37
+
+[musicas]
+Sneaky_Snitch -19
+Backbay_Lounge -18
+Crinoline_Dreams -19
+Daily_Beetle -19
+Easy_Lemon -19
+Somewhere_Sunny_(ver_2) -19
+Marty_Gots_a_Plan -20
+Porch_Swing_Days_-_slower -18
+Wholesome -19
+
+[listas]
+quatro = Four circles, <b>not one word yet</b> | You’re already friends | Hardly any friends | The page is new | Nobody answers her
+ninguem = Nobody real is paid in <b>gift cards</b> | No store | No bank | No friend stuck at an airport
+codigo = A code is <b>only for you</b> | Not for Betty | Not for your sister | Not even for your mother
+nove = Nine circles. <b>Two is enough.</b> | You’re already friends | Hardly any friends | The page is new | Nobody answers her | She talks funny | She wants money | She wants a code | She can’t talk | “Let’s go someplace else”
+nomes = Search <b>every name</b> you’ve had | Your maiden name | Your nickname | With the middle name | Without the middle name
+passos = If there’s a <b>second you</b> | A picture, and the link | Report the page | Put up a note | Check where you’re logged in
+alerta = A warning <b>that works</b> | Whose page it is | A picture of the fake one | What to do about it
+precisa = A copy needs <b>three things</b> | Your name | Your picture | The list of who trusts you
+caminho = The <b>whole choir</b>, together | Settings & privacy, Settings | How people find and contact you | Who can see your friends list? | Only me
+resumo = All of it on <b>one page</b> | A friend asks again?;call her | New page, few friends;stop | Nobody pays;to get money | A code;is only for you | Look up;your own name | A copy?;report it | Friends list;Only me | Past posts;limit them
+
+[cor]
+#FFD21F
