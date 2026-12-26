@@ -10,7 +10,7 @@
 
 ## Descrição
 
-Somebody calls, and he says that he's from the government, and your savings aren't safe. So you're supposed to turn it all into gold, and a man will come by and pick it up. It sounds crazy. And it's taken more than a hundred million dollars from older people in the New York area alone, the police there believe.
+Somebody calls, and he says that he's from the government, and your savings aren't safe. So you're supposed to turn it all into gold, and a man will come by and pick it up. It sounds crazy. And the New York police believe it's taken more than a hundred million dollars, most of it from older people.
 
 Walt tells it like a road, with nine exits. At every one of them, you can still get off. And he shows you the sentence that gets you off the road, all the way down to the last one, in the parking lot.
 
