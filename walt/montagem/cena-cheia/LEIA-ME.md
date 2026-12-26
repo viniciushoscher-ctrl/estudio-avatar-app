@@ -43,3 +43,7 @@ O cartão do QR entra entre 2:00 e 2:30 e fica de 6 a 8 s. Já escreva o roteiro
 `python poe_linhas.py NN novas.json` acrescenta falas a um roteiro já narrado (lista de [linha anterior, "[tags] texto", "plano"]) e renumera roteiro, plano, listas e áudios. Depois: narrar só as novas, voz.py, audio.py e plano.py. Ritmo real da voz: cerca de 0,31 s por palavra, então 30 minutos pedem perto de 5.600 palavras.
 
 Pouco disco: o quadro com disco cheio some sem erro; confira se o número de fr/m*.png bate com os planos.
+
+## Antes de calcular a profundidade
+`python ../nucleo/borda.py corta` tira a moldura clara de foto impressa que algumas imagens trazem. Desenhos nossos (mostradores, relógios) não levam profundidade: apague o arquivo deles em prof/.
+Para conferir tudo antes do 4K: `render.py NN 540` fica pronto em ~6 min e mostra letreiro por letreiro.

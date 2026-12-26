@@ -31,9 +31,12 @@ for nome,d in T.items():
         t=FT[ch[1:]]
         if d['pal'] and nrm(d['pal'][0][0])!=nrm(t.split()[0]): t=corta(t,d['pal'][0][0])
         if nome==f"W{C.get('eu')}": t="I'm Walt."
+        p=t.split();N=len(d['pal']);ok=[i for i,x in enumerate(p) if d['pal'] and nrm(x)==nrm(d['pal'][-1][0]) and abs(i+1-N)<=4]      # clipe cortado antes do fim: a legenda para na última palavra ouvida
+        if ok: t=re.sub(r'[,;:]$','.',' '.join(p[:min(ok,key=lambda i:abs(i+1-N))+1]))
     else:
         n=int(re.sub(r'\D','',nome));t=re.sub(r'\[[^\]]*\]\s*','',R[n-1]).strip()
         if str(n) in C.get('corta',{}): t=corta(t,str(C['corta'][str(n)]))
+    t=re.sub(r'\b(?:[A-Z]\.){2,}|\b[A-Z](?:[ -][A-Z]\b){1,}',lambda m:re.sub(r'[. -]','',m[0]),t)      # F.B.I. virava três frases
     t=d.get('txt',t)          # fala dividida por muda_qr.py
     B=blocos(t);tot=sum(len(b.split()) for b in B);P=[x[1] for x in d['pal']];u=0
     for q,b in enumerate(B):

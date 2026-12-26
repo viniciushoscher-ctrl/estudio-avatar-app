@@ -26,7 +26,7 @@ W9 | w
 25 | i gus in "This is <b>Gus</b>"@.3 ; paid: i gus_coupons in ; sunday: i sunday_dinner in ; 20: i sunday_dinner esq "Full truck: <b>$20</b>"@.1 ; where: i table_faces in ; winked: i gus_wink in
 26 | i station_clean in ; young: i vest_boy in ; squeegee: i vest_wash in ; didn't: i vest_wash esq ; nice#1: i lor_smile in "Isn’t that <b>nice?</b>"@.1 ; smitty: i smitty_wash esq
 27 | s dial_a3 ; gets: i lor_out in ; seat: i purse_seat in "Her purse?<br><b>On the seat</b>"@.1 ; side: i lor_pump lento ; door: i far_door in "Not <b>locked</b>"@.3
-28 | i keys_hand esq ; lock: i lock_button in "<b>Lock it</b>"@.1 ; clunk: i lock_button esq "<b>Clunk</b>"@.1 ; four: i blue_car esq "All <b>4</b> doors"@.1 ; purse: i strap in ; mailman: i mailman in
+28 | i keys_hand esq ; lock: i lock_button in "<b>Lock it</b>"@.1 ; clunk: i lock_button esq "<b>Clunk</b>"@.1 ; four: i blue_car esq "Every <b>door</b>"@.1 ; purse: i strap in ; mailman: i mailman in
 29 | i coat_floor in ; everybody: i coat_floor esq ; purse: i coat_floor lento "It looks like<br><b>a purse</b>"@.3 ; trunk: i trunk in ; watching: i watching_car in
 30 | i memphis in "<b>Memphis</b>"@.4 ; purse: i purse_floor in ; open: i door_open in ; other: i far_door_open in ; 15: i stopwatch in "<b>15 seconds</b>"@.1
 31 | i keys_license in ; cards: i three_cards in "<b>3</b> cards"@.1 ; half: i game_store in "<b>30 minutes</b> later"@.1 ; car: i watching_car esq ; thought: i woman_puzzled in
@@ -60,7 +60,7 @@ W43 | w "It’s <b>rare</b>"@.8
 56 | i lor_shock esq "For <b>thirty?!</b>"@.8 ; crook: i trench_man in ; hold: i hand_money in "It’s <b>a hold</b>"@.1 ; bus: i bus_pump in ; pile: i hand_money esq ; drop: i drop_nozzle in
 57 | i hotel_desk in ; rent: i rental_keys in ; sign: i tiny_sign in ; stamp: i stamp in ; knee: i knee_sign in ; crook: i trench_man esq "Not a <b>crook</b>"@.1 ; your: i purse_card lento
 58 | i hand_money lento "Up to <b>$175</b>"@.8 ; lets: i open_hand in ; hours: i clock_wall in "<b>2 hours</b>, or 3 days"@.2 ; credit: i credit_card lento ; checking: i checkbook lento "You <b>can’t touch it</b>"@.4
-59 | i wallet_table in "<b>$200</b> left"@.6 ; 10: i dial_10 lento ; grocery: i groceries_line in ; line: i groceries_line esq ; money: i wallet_table esq ; sitting: i cat_purse in "They’re <b>sitting on it</b>"@.1
+59 | i wallet_table in "<b>$200</b> left"@.6 ; 10: i dial_dez lento ; grocery: i groceries_line in ; line: i groceries_line esq ; money: i wallet_table esq ; sitting: i cat_purse in "They’re <b>sitting on it</b>"@.1
 60 | i kitchen_call in "<b>Call</b> the bank"@.4 ; receipt: i receipt_hand in ; let: i open_hand esq ; when: i calendar in "They can tell you <b>when</b>"@.1 ; receipt#1: i receipt_hand esq ; paper: i receipt_hand lento "<b>Keep it</b>"@.1
 61 | i calendar esq ; walk: i store_door in ; 30: i pay_inside in "“<b>$30</b>, on number four”"@.1 ; hand: i pay_inside esq ; dollar+.3: i dial_30 in ; stop: i hand_nozzle dir
 62 | i father_car in ; never: i father_car esq ; seven: i dial_1007 in ; twelve: i pennies esq

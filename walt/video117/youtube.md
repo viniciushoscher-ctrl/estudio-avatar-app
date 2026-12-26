@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, visor antigo de bomba de gasolina com os números girando e um "$168.20" circulado em vermelho com seta enorme; à direita, Walt com a mangueira na mão e o cartão na outra, assustado. Texto vermelho gigante: "NOT MINE!". Sem marca de posto, banco ou cartão.
 
-**Duração estimada:** 30:10 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 30:42
 
 ## Descrição
 
@@ -23,16 +23,16 @@ Lorraine, Gus and Smitty are made up. The news stories are real, and people who'
 ## Chapters
 
 0:00 Fill her up
-1:55 Gallon one: Which pump?
-4:10 Gallon two: The two prices
-6:35 Gallon three: The doors
-9:16 Gallon four: The little slot
-11:26 Gallon five: How you pay
-13:51 Gallon six: The hold
-16:55 Gallon seven: The story about the screw
-18:35 Gallon eight: What's in the hose
-21:13 Gallon nine: The helper
-23:59 Gallon ten: The click
+2:06 Gallon one: Which pump?
+4:21 Gallon two: The two prices
+6:50 Gallon three: The doors
+9:25 Gallon four: The little slot
+11:41 Gallon five: How you pay
+13:59 Gallon six: The hold
+17:00 Gallon seven: The story about the screw
+18:46 Gallon eight: What's in the hose
+21:19 Gallon nine: The helper
+24:06 Gallon ten: The click
 
 ## 📚 Sources
 
@@ -48,5 +48,9 @@ Lorraine, Gus and Smitty are made up. The news stories are real, and people who'
 • WalletHub, How long gas station holds take: https://wallethub.com/answers/cc/how-long-does-it-take-for-a-gas-station-to-charge-your-card-2140817003/
 • KPRC, Tips to avoid gas pump skimmers: https://www.click2houston.com/news/local/2024/12/12/avoid-becoming-a-victim-of-gas-pump-skimmers-with-these-tips/
 • FTC, Watch out for card skimming at the gas pump: https://consumer.ftc.gov/consumer-alerts/2018/08/watch-out-card-skimming-gas-pump
+
+Music: "I Can Feel it Coming" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
 
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.

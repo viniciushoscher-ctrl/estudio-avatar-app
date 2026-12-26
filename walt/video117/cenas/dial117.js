@@ -17,12 +17,12 @@ function monta(cap){document.body.className=cap?'cap':'';const g=cap?0:330;docum
 function gira(id,v,n,k){const h=tam[k][1];let resto=v;for(let i=0;i<n;i++){const p=Math.pow(10,i),q=v/p;let d=Math.floor(q+1e-9),f=0;if(i===0)f=q-d;else{const ab=(v/Math.pow(10,i-1))/1%10;f=Math.max(0,ab-9)}const e=document.getElementById(id+i),a=e.children;a[0].textContent=((d%10)+10)%10;a[1].textContent=(d+1)%10;a[0].style.top=-f*h+'px';a[1].style.top=(1-f)*h+'px'}}
 function val(sale,gal){gira('s',sale,5,'a');gira('g',gal,5,'b')}</script>`;
 (async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:3840,height:2160}});await p.setContent(HTML);await p.evaluate(()=>document.fonts.load("900 100px 'Inter Display'"));
-const F={dial_0:[0,0],dial_zero:[0,0],dial_10:[2700,9000],dial_30:[3000,10000],dial_168:[16820,56067],dial_1007:[1007,3357]};
+const F={dial_0:[0,0],dial_zero:[0,0],dial_10:[2700,9000],dial_dez:[1000,3333],dial_30:[3000,10000],dial_168:[16820,56067],dial_1007:[1007,3357]};
 for(const k in F){if(so.length&&!so.includes(k))continue;await p.evaluate(([v])=>{monta(null);val(...v)},[F[k]]);await p.screenshot({path:'img/'+k+'.png'})}
 for(let n=1;n<=10;n++){const k='dial_a'+n;if(so.length&&!so.includes(k))continue;if(fs.existsSync('seq/'+k+'.mp4'))continue;
  await p.evaluate(c=>monta(c),['Gallon '+NO[n-1],T[n-1]]);
  const e=spawn('ffmpeg',['-v','error','-y','-f','image2pipe','-c:v','mjpeg','-r','25','-i','-','-c:v','libx264','-preset','veryfast','-crf','17','-pix_fmt','yuv420p','seq/'+k+'.t.mp4']);let buf;
- for(let i=0;i<125;i++){const t=Math.min(1,Math.max(0,(i-3)/62)),x=t<1?1-Math.pow(1-t,2.2):1,g=n-1+x;if(i<=67){await p.evaluate(([s,q,i])=>{val(s,q);const c=document.querySelector('.c');const o=Math.min(1,i/7);c.style.opacity=o;const h=c.querySelector('b');if(h.textContent.length>20)h.style.fontSize='262px';c.style.transform='translateY('+(1-o)*(1-o)*70+'px)'},[Math.round(g*3000)/10,g*1000,i]);buf=await p.screenshot({type:'jpeg',quality:93})}
+ for(let i=0;i<125;i++){const t=Math.min(1,Math.max(0,(i-3)/40)),x=t<1?1-Math.pow(1-t,2.2):1,g=n-1+x;if(i<=45){await p.evaluate(([s,q,i])=>{val(s,q);const c=document.querySelector('.c');const o=Math.min(1,i/7);c.style.opacity=o;const h=c.querySelector('b');if(h.textContent.length>20)h.style.fontSize='262px';c.style.transform='translateY('+(1-o)*(1-o)*70+'px)'},[Math.round(g*3000)/10,g*1000,i]);buf=await p.screenshot({type:'jpeg',quality:93})}
   if(!e.stdin.write(buf))await new Promise(r=>e.stdin.once('drain',r))}
  e.stdin.end();await new Promise(r=>e.on('close',r));fs.renameSync('seq/'+k+'.t.mp4','seq/'+k+'.mp4');console.log(k)}
 await b.close()})()
