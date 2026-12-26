@@ -23,16 +23,22 @@ This is general information, not legal advice. If you're in danger, call 911.
 ## Chapters
 
 0:00 The map on the pizza box
-1:59 Space one: The windshield
-3:29 Space two: The mechanic
-6:05 Space three: The map
-7:49 Space four: The collection
-9:01 Space five: The gold chain
-10:31 Space six: The blessing
-14:12 Space seven: The twenty
-15:25 Space eight: The pump
-17:36 Space nine: The bump
-19:30 Space ten: The bumper
+2:04 Space one: The windshield
+3:33 Space two: The mechanic
+6:18 Space three: The map
+8:02 Space four: The collection
+9:14 Space five: The gold chain
+10:43 Space six: The blessing
+14:24 Space seven: The twenty
+15:40 Space eight: The pump
+17:49 Space nine: The bump
+19:39 Space ten: The bumper
+21:26 Finding your car, and getting help
+22:35 Ten caps, and a question
+24:25 What the map was missing
+26:34 The part that you do
+27:49 If it happens to you
+29:34 What goes on the refrigerator
 
 ## 📚 Sources
 
@@ -48,4 +54,7 @@ This is general information, not legal advice. If you're in danger, call 911.
 • Apple, Unknown trackers, Personal Safety guide: https://support.apple.com/en-hk/guide/personal-safety/ips139b15fd9/web
 • Google, Find unknown trackers: https://support.google.com/android/answer/13658562
 
+🎵 Music: "Carefree", "Sneaky Snitch", "Bossa Antigua", "Life of Riley", "Sunday Dub", "Heartwarming", "Daily Beetle", "Porch Swing Days - slower", "Local Forecast - Elevator", "Comfortable Mystery 4" and "Americana" by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
