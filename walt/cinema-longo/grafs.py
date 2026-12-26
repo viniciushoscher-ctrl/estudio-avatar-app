@@ -69,8 +69,8 @@ for i, c in enumerate(C):
         for k in range(N):
             y = next((q for q in f["y"][k:k + 9] if q is not None), None)
             if y is None: y = conteudo(c["id"], f["m"][k])
-            s = (z if c["lado"] != "meio" else z * 1.02) if y is None else min(1.52, z * 1.42) if c["lado"] != "meio" else z * 1.62
-            meio, alt = 1080.0, 1292 * s; cy = meio + 40 if y is None else meio - (y - 1292) * s
+            s = (max(1.2, z * 1.18) if c["lado"] != "meio" else z * 1.02) if y is None else min(1.52, z * 1.42) if c["lado"] != "meio" else z * 1.62
+            meio, alt = 1080.0, 1292 * s; cy = meio + (160 if c["lado"] != "meio" else 40) if y is None else meio - (y - 1292) * s
             cy = min(130 + alt, max(2030 - alt, cy)) if alt > 950 else meio
             alvo = [x0, cy / 2160, s]
             if est is None or (novo and k == 0): est = [[x0, cy / 2160, s * .95], [x0, cy / 2160, s * .95]]; r0 = 0.0

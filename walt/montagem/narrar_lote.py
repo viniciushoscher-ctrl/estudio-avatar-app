@@ -31,6 +31,11 @@ fila = pedidas or [n for n in falas if n not in num("PULA") and not (SAIDA / f"f
 
 p = snapshot_download("Qwen/Qwen3-TTS-12Hz-1.7B-Base")
 m = Qwen3TTSModel.from_pretrained(p, dtype=torch.bfloat16, device_map="cpu")
+# o áudio sai de uma fala por vez: o lote inteiro no decodificador passa de 13 GB e o sistema mata o processo em máquina de 16 GB
+_dec = m.model.speech_tokenizer.decode
+def _um_por_vez(itens):
+    r = [_dec([i]) for i in itens]; return [w for ws, _ in r for w in ws], r[0][1]
+m.model.speech_tokenizer.decode = _um_por_vez
 def voz(n): return m.create_voice_clone_prompt(ref_audio=str(REPO / f"vozes/{n}.wav"), ref_text=(REPO / f"vozes/{n}.txt").read_text().strip())
 P, O = voz("walt-c"), voz("walt-b"); a, b = P[0].ref_spk_embedding, O[0].ref_spk_embedding
 e = 0.5 * a + 0.5 * b; P[0].ref_spk_embedding = e * (a.norm() / e.norm())

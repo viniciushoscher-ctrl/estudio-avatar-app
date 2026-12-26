@@ -72,7 +72,7 @@ for i, c in enumerate(C):
         if prim and re.search(r"\[p: #", l): whoosh(t, -23)
     elif prim and ("<i>" in txt or re.search(r"\[p: #", l)) and tp == "img": whoosh(t, -22)
     elif i and tp == "img" and i % 5 == 0: whoosh(t, -28)
-    if "<i>PART" in txt: riser(t - .05, 1.6, -23); grave(t + .02, -14)
+    if "<i>PART" in txt or "<i>PHONE" in txt: riser(t - .05, 1.6, -23); grave(t + .02, -14)
     if tp == "numero":
         if t < 60: riser(t - .1, 2.1, -18); corta.append((t - .1, t + 1.0))
         grave(t + .04, -10 if t < 60 else -15, 58, 1.5)
