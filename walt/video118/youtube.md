@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, um iPhone enorme bloqueado, com um aviso na tela "Balance: $4,218" circulado em vermelho e seta grossa; à direita, Walt apavorado com uma rolha de cortiça na mão, como quem corre para tapar um furo. Texto vermelho gigante: "TURN IT OFF!". Sem nome nem logotipo de banco.
 
-**Duração estimada:** 30:18 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 30:58
 
 ## Descrição
 
@@ -23,14 +23,14 @@ Vernon, Cody and Buddy are made up. The news stories are real, and people who've
 ## Chapters
 
 0:00 Water in the boat
-2:59 Leak one: The front of the phone
-6:01 Leak two: The bank's little door
-9:32 Leak three: The extra face
-11:48 Leak four: The bell that's off
-13:50 Leak five: The send button
-17:01 Leak six: The message
-19:37 Leak seven: The free Wi-Fi
-21:46 Leak eight: The lodgers
+3:09 Leak one: The front of the phone
+6:28 Leak two: The bank's little door
+9:58 Leak three: The extra face
+12:16 Leak four: The bell that's off
+14:23 Leak five: The send button
+17:34 Leak six: The message
+20:15 Leak seven: The free Wi-Fi
+22:20 Leak eight: The lodgers
 
 ## 📚 Sources
 
@@ -49,3 +49,6 @@ Vernon, Cody and Buddy are made up. The news stories are real, and people who've
 • FTC, Before you get rid of your phone: https://consumer.ftc.gov/articles/how-remove-your-personal-information-you-get-rid-your-phone
 
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+
+Music: "Windswept", "Investigations", "Porch Swing Days - slower", "Comfortable Mystery 4", "Easy Lemon", "Hidden Agenda", "Long Note Two", "Wholesome" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+Sound effects: FSD50K (CC0).
