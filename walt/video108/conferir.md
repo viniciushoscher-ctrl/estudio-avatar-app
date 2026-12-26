@@ -4,10 +4,10 @@ Conferidos por página oficial ou reportagem: cola mais aproximação, com a ses
 
 De conhecimento geral: nem toda máquina fecha a sessão sozinha; limite diário pode ser reduzido no banco; a aproximação não é copiada pelo leitor falso; dinheiro no mercado costuma ser sem tarifa.
 
-O mistério fecha em ~25:35 (84%): o ladrão estava no telefone, no bolso do casaco da Dorothy.
+O mistério fecha em ~26:15 (85%): o ladrão estava no telefone, no bolso do casaco da Dorothy.
 
 IMPORTANTE para as imagens: a luz azul no bolso de cima do casaco da Dorothy tem que aparecer DESDE a primeira cena dela (5:30), pequena mas visível, e nas cenas em que ela é repetida. Na lista do começo e na promessa ela pode aparecer de longe, também com a luz. Sem isso o vídeo mente.
 
 Cuidados: imagem de câmera de cima, com relógio na tela, igual nas oito pessoas. Sem nome nem cor de banco conhecido. O aplicativo do banco na tela é inventado, e o vídeo diz isso. As pessoas são inventadas, e o vídeo diz isso.
 
-No final chama o 105 (aproximação). Clipe de inscrição: sub-5. Medir a duração depois da voz; a conta dá ~30:18, então é o mais justo dos quatro: se faltar, acrescentar fala antes da Dorothy.
+No final chama o 105 (aproximação). Clipe de inscrição: sub-5. Medir a duração depois da voz; a conta dá ~30:42 pelo ritmo medido no 107 (0,279 s por palavra). Se faltar, acrescentar fala antes da Dorothy. O banco tem 10 dias úteis para investigar ou devolver provisoriamente (Regulation E, 1005.11).
