@@ -168,7 +168,7 @@ def quadro(s,i,cap=None):
     elif s['tipo']=='fone':
         m=s.get('_m') or s.setdefault('_m',json.load(open(f"fr/f{s['id']}.json")));f=fundo(s['bg'],p,t);f=fone(f,png(f"fr/f{s['id']}_{m[min(i,len(m)-1)]}.png"),s['cam'],p,t+s['id'],segue(s,i))
     elif s['tipo']=='graf':
-        n=max([k for k,(a,_) in enumerate(s['est']) if t>=a-.001],default=-1);f=fundo(s['bg'],p,t,s.get('esc',.5),6)
+        n=max([k for k,(a,_) in enumerate(s['est']) if t>=a-.001],default=-1);f=fundo(s['bg'],p,t,s.get('esc',.5),s.get('sig',6))
         if n>=0:
             a=s['est'][n][0];fi=s['est'][n][1].get('k')=='ficha'
             if n==0: f=cola(f,png(f"fr/g{s['id']}_0.png"),ez((t-a)/.22),(1-ez((t-a)/(.42 if fi else .35)))*(420 if fi else 60)*K,1+.03*p)
