@@ -212,7 +212,7 @@ html,body{width:1920px;height:2160px;overflow:hidden;background:#000}
     <div id="homebar"></div>
   </div></div>
   <div class="card" id="card-qr"><h2>Scan for the workbook</h2><div class="q"><img src="qr.png"></div><div class="u">phonesecurityguide.gumroad.com</div><div class="s">Printable workbook · coupon <b>WALT10</b></div></div>
-  <div class="card" id="card-guide"><div class="bk"><div class="pg"></div><div class="cv"><img src="capa.png"></div></div><h2>The Phone Security Guide</h2><p>A workbook you <b>print at home</b>.<br>Every setting from today, with the full path<br>and a little box to tick. iPhone &amp; Android.</p></div>
+  <div class="card" id="card-guide"><div class="bk"><div class="pg"></div><div class="cv"><img src="capa.png"></div></div><h2>The Phone Security Guide</h2><p>A workbook you <b>print at home</b>.<br>45 methods for a safer, easier phone,<br>with boxes to tick. iPhone &amp; Android.</p></div>
   <div id="cards"></div>
   <div id="stamp"></div>
 </div>
@@ -354,6 +354,8 @@ window.imagens=()=>Promise.all([...document.images].map(i=>i.complete?0:new Prom
 window.iniciar=(D)=>{
   EV=D.eventos; SUM=D.resumo||[]; T=D.telas; CARDS=D.cartoes||{}; ICONES=new Set(D.icones||[]); APPS=new Set(D.apps||[]);
   if(D.fundo) document.getElementById('stage').style.setProperty('--fundo',D.fundo);
+  if((D.fundo||'').startsWith('url')){ const x=document.createElement('style');   // painel emendado no fundo 4K: sem vinheta nem cor própria, senão aparece a borda
+    x.textContent='#stage:after{display:none}#card-guide{background:var(--card)}'; document.head.appendChild(x); }
   if(D.card) document.getElementById('stage').style.setProperty('--card',D.card);
   for(const k in T) EL[k]=build(k,T[k]);
   buildCards();
