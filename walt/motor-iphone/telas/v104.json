@@ -1,0 +1,1595 @@
+{
+ "telas": {
+  "med104": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Safari",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:170px\"><div data-l=\"Address bar\" style=\"margin:0 46px 44px;height:140px;border-radius:70px;background:#2c2c2e;display:flex;align-items:center;padding:0 46px;font:600 64px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>medicare.gov</span></div><div style=\"background:#f6f9f7;color:#173528;height:2178px;padding:50px 50px 0\"><div style=\"font:800 96px Inter;letter-spacing:-2px\">Medicare</div><div style=\"font:500 50px Inter;color:#5c7468;margin-top:14px\">Your account</div><div style=\"height:12px;width:220px;background:#1f6b4a;margin:30px 0 40px\"></div><div data-l=\"Log in\" style=\"height:170px;border-radius:36px;border:6px solid #1f6b4a;background:#1f6b4a;color:#fff;font:700 62px/160px Inter;text-align:center;margin-bottom:40px;box-sizing:border-box\">Log in</div><div data-l=\"Create an account\" style=\"height:170px;border-radius:36px;border:6px solid #1f6b4a;background:#fff;color:#1f6b4a;font:700 62px/160px Inter;text-align:center;margin-bottom:40px;box-sizing:border-box\">Create an account</div><div style=\"font:500 52px Inter;line-height:1.4;color:#3d5a4b;margin-top:60px\">Have your Medicare card with you.<br>You’ll need the number one time.</div></div></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:260px;background:#161618;border-top:2px solid #38383a;display:flex;justify-content:center;align-items:center\"><div data-l=\"Share\" style=\"padding:20px 40px\"><svg width=\"86\" height=\"86\" viewBox=\"0 0 24 24\"><path d=\"M8 9H6v12h12V9h-2M12 15V3M8.300 6.500L12 2.800l3.700 3.700\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div>"
+  },
+  "claims104": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Safari",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:170px\"><div data-l=\"Address bar\" style=\"margin:0 46px 44px;height:140px;border-radius:70px;background:#2c2c2e;display:flex;align-items:center;padding:0 46px;font:600 64px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>medicare.gov</span></div><div style=\"background:#f6f9f7;color:#173528;height:2178px;padding:50px 50px 0\"><div style=\"font:800 96px Inter;letter-spacing:-2px\">Claims</div><div style=\"font:500 50px Inter;color:#5c7468;margin-top:14px\">October</div><div style=\"height:12px;width:220px;background:#1f6b4a;margin:30px 0 40px\"></div><div data-l=\"Doctor’s visit\" style=\"min-height:196px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:3px solid #d3e0d8;font:700 62px Inter;padding:0 14px\"><div>Doctor’s visit<div style=\"font:500 46px Inter;color:#5c7468;margin-top:8px\">Dr. Patel</div></div><div style=\"font:500 52px Inter;color:#3d5a4b;white-space:nowrap\">Oct 6</div></div><div data-l=\"Laboratory\" style=\"min-height:196px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:3px solid #d3e0d8;font:700 62px Inter;padding:0 14px\"><div>Laboratory<div style=\"font:500 46px Inter;color:#5c7468;margin-top:8px\">Blood test</div></div><div style=\"font:500 52px Inter;color:#3d5a4b;white-space:nowrap\">Oct 6</div></div><div data-l=\"Back brace\" style=\"min-height:196px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:3px solid #d3e0d8;font:700 62px Inter;padding:0 14px\"><div>Back brace<div style=\"font:500 46px Inter;color:#5c7468;margin-top:8px\">Sunny Supply</div></div><div style=\"font:500 52px Inter;color:#3d5a4b;white-space:nowrap\">Oct 14</div></div><div data-l=\"Catheters\" style=\"min-height:196px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:3px solid #d3e0d8;font:700 62px Inter;padding:0 14px\"><div>Catheters<div style=\"font:500 46px Inter;color:#5c7468;margin-top:8px\">Three months</div></div><div style=\"font:500 52px Inter;color:#3d5a4b;white-space:nowrap\">Jul–Sep</div></div></div></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:260px;background:#161618;border-top:2px solid #38383a;display:flex;justify-content:center;align-items:center\"><div data-l=\"Share\" style=\"padding:20px 40px\"><svg width=\"86\" height=\"86\" viewBox=\"0 0 24 24\"><path d=\"M8 9H6v12h12V9h-2M12 15V3M8.300 6.500L12 2.800l3.700 3.700\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div>"
+  },
+  "brace104": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Safari",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:170px\"><div data-l=\"Address bar\" style=\"margin:0 46px 44px;height:140px;border-radius:70px;background:#2c2c2e;display:flex;align-items:center;padding:0 46px;font:600 64px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>medicare.gov</span></div><div style=\"background:#f6f9f7;color:#173528;height:2178px;padding:50px 50px 0\"><div style=\"font:800 96px Inter;letter-spacing:-2px\">Back brace</div><div style=\"height:12px;width:220px;background:#1f6b4a;margin:30px 0 40px\"></div><div data-l=\"Date\" style=\"min-height:196px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:3px solid #d3e0d8;font:700 62px Inter;padding:0 14px\"><div>Date</div><div style=\"font:500 52px Inter;color:#3d5a4b;white-space:nowrap\">Oct 14</div></div><div data-l=\"Who billed it\" style=\"min-height:196px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:3px solid #d3e0d8;font:700 62px Inter;padding:0 14px\"><div>Who billed it</div><div style=\"font:500 52px Inter;color:#3d5a4b;white-space:nowrap\">Sunny Supply</div></div><div data-l=\"Amount billed\" style=\"min-height:196px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:3px solid #d3e0d8;font:700 62px Inter;padding:0 14px\"><div>Amount billed</div><div style=\"font:500 52px Inter;color:#3d5a4b;white-space:nowrap\">$1,180</div></div><div data-l=\"Approved\" style=\"min-height:196px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:3px solid #d3e0d8;font:700 62px Inter;padding:0 14px\"><div>Approved</div><div style=\"font:500 52px Inter;color:#3d5a4b;white-space:nowrap\">Yes</div></div><div data-l=\"You may be billed\" style=\"min-height:196px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:3px solid #d3e0d8;font:700 62px Inter;padding:0 14px\"><div>You may be billed</div><div style=\"font:500 52px Inter;color:#3d5a4b;white-space:nowrap\">$0.00</div></div></div></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:260px;background:#161618;border-top:2px solid #38383a;display:flex;justify-content:center;align-items:center\"><div data-l=\"Share\" style=\"padding:20px 40px\"><svg width=\"86\" height=\"86\" viewBox=\"0 0 24 24\"><path d=\"M8 9H6v12h12V9h-2M12 15V3M8.300 6.500L12 2.800l3.700 3.700\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div>"
+  },
+  "cal104": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Calendar",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:170px\"><div style=\"font:700 84px Inter;margin:30px 50px 10px\">Tuesday, 6</div><div style=\"font:500 50px Inter;color:#8e8e93;margin:0 50px 60px\">October</div><div style=\"display:flex;min-height:230px;border-top:2px solid #2c2c2e;margin:0 46px\"><div style=\"width:200px;font:500 44px Inter;color:#8e8e93;padding-top:18px\">9 AM</div></div><div style=\"display:flex;min-height:230px;border-top:2px solid #2c2c2e;margin:0 46px\"><div style=\"width:200px;font:500 44px Inter;color:#8e8e93;padding-top:18px\">10 AM</div><div data-l=\"Dr. Patel\" style=\"flex:1;margin:14px 0;border-radius:28px;background:#1f6b4a;padding:26px 36px;font:700 62px Inter\">Dr. Patel<div style=\"font:500 50px Inter;margin-top:8px;opacity:.9\">10:30</div></div></div><div style=\"display:flex;min-height:230px;border-top:2px solid #2c2c2e;margin:0 46px\"><div style=\"width:200px;font:500 44px Inter;color:#8e8e93;padding-top:18px\">11 AM</div></div><div style=\"display:flex;min-height:230px;border-top:2px solid #2c2c2e;margin:0 46px\"><div style=\"width:200px;font:500 44px Inter;color:#8e8e93;padding-top:18px\">Noon</div></div><div style=\"display:flex;min-height:230px;border-top:2px solid #2c2c2e;margin:0 46px\"><div style=\"width:200px;font:500 44px Inter;color:#8e8e93;padding-top:18px\">1 PM</div></div><div style=\"display:flex;min-height:230px;border-top:2px solid #2c2c2e;margin:0 46px\"><div style=\"width:200px;font:500 44px Inter;color:#8e8e93;padding-top:18px\">2 PM</div></div></div>"
+  },
+  "settings": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular"
+      },
+      {
+       "l": "Personal Hotspot",
+       "ic": "hotspot",
+       "v": "Off"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility"
+      },
+      {
+       "l": "Action Button",
+       "ic": "actionbutton"
+      },
+      {
+       "l": "Apple Intelligence & Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera"
+      },
+      {
+       "l": "Control Center",
+       "ic": "controlcenter"
+      },
+      {
+       "l": "Display & Brightness",
+       "ic": "display"
+      },
+      {
+       "l": "Home Screen & App Library",
+       "ic": "homescreen"
+      },
+      {
+       "l": "Search",
+       "ic": "search"
+      },
+      {
+       "l": "StandBy",
+       "ic": "standby"
+      },
+      {
+       "l": "Wallpaper",
+       "ic": "wallpaper"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Notifications",
+       "ic": "notifications"
+      },
+      {
+       "l": "Sounds & Haptics",
+       "ic": "sounds"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus"
+      },
+      {
+       "l": "Screen Time",
+       "ic": "screentime"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Face ID & Passcode",
+       "ic": "faceid"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Game Center",
+       "ic": "gamecenter"
+      },
+      {
+       "l": "iCloud",
+       "ic": "icloud"
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "ic": "wallet"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Apps",
+       "ic": "apps"
+      }
+     ]
+    }
+   ],
+   "app": "Settings"
+  },
+  "home": {
+   "tipo": "home",
+   "apps": [
+    [
+     "mail",
+     "Mail"
+    ],
+    [
+     "calendar",
+     "Calendar"
+    ],
+    [
+     "photos",
+     "Photos"
+    ],
+    [
+     "camera",
+     "Camera"
+    ],
+    [
+     "clock",
+     "Clock"
+    ],
+    [
+     "weather",
+     "Weather"
+    ],
+    [
+     "notes",
+     "Notes"
+    ],
+    [
+     "maps",
+     "Maps"
+    ],
+    [
+     "settings",
+     "Settings"
+    ],
+    [
+     "appstore",
+     "App Store"
+    ],
+    [
+     "magnifier",
+     "Magnifier"
+    ],
+    [
+     "translate",
+     "Translate"
+    ],
+    [
+     "health",
+     "Health"
+    ],
+    [
+     "walletapp",
+     "Wallet"
+    ],
+    [
+     "findmy",
+     "Find My"
+    ],
+    [
+     "passwords",
+     "Passwords"
+    ]
+   ],
+   "dock": [
+    [
+     "phone",
+     "Phone"
+    ],
+    [
+     "safari",
+     "Safari"
+    ],
+    [
+     "messages",
+     "Messages"
+    ],
+    [
+     "music",
+     "Music"
+    ]
+   ]
+  },
+  "conta104": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Safari",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:170px\"><div data-l=\"Address bar\" style=\"margin:0 46px 44px;height:140px;border-radius:70px;background:#2c2c2e;display:flex;align-items:center;padding:0 46px;font:600 64px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>medicare.gov</span></div><div style=\"background:#f6f9f7;color:#173528;height:2178px;padding:50px 50px 0\"><div style=\"font:800 96px Inter;letter-spacing:-2px\">Hello, Dorothy</div><div style=\"height:12px;width:220px;background:#1f6b4a;margin:30px 0 40px\"></div><div data-l=\"Claims\" style=\"min-height:196px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:3px solid #d3e0d8;font:700 62px Inter;padding:0 14px\"><div>Claims<div style=\"font:500 46px Inter;color:#5c7468;margin-top:8px\">What was billed in your name</div></div><div style=\"font:500 52px Inter;color:#3d5a4b;white-space:nowrap\">›</div></div><div data-l=\"Your card\" style=\"min-height:196px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:3px solid #d3e0d8;font:700 62px Inter;padding:0 14px\"><div>Your card</div><div style=\"font:500 52px Inter;color:#3d5a4b;white-space:nowrap\">›</div></div><div data-l=\"Statement by email\" style=\"min-height:196px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:3px solid #d3e0d8;font:700 62px Inter;padding:0 14px\"><div>Statement by email<div style=\"font:500 46px Inter;color:#5c7468;margin-top:8px\">Instead of paper</div></div><div style=\"font:500 52px Inter;color:#3d5a4b;white-space:nowrap\">›</div></div><div data-l=\"Who can call for me\" style=\"min-height:196px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:3px solid #d3e0d8;font:700 62px Inter;padding:0 14px\"><div>Who can call for me<div style=\"font:500 46px Inter;color:#5c7468;margin-top:8px\">Let family talk to Medicare</div></div><div style=\"font:500 52px Inter;color:#3d5a4b;white-space:nowrap\">›</div></div></div></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:260px;background:#161618;border-top:2px solid #38383a;display:flex;justify-content:center;align-items:center\"><div data-l=\"Share\" style=\"padding:20px 40px\"><svg width=\"86\" height=\"86\" viewBox=\"0 0 24 24\"><path d=\"M8 9H6v12h12V9h-2M12 15V3M8.300 6.500L12 2.800l3.700 3.700\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div>"
+  },
+  "email104": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Safari",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:170px\"><div data-l=\"Address bar\" style=\"margin:0 46px 44px;height:140px;border-radius:70px;background:#2c2c2e;display:flex;align-items:center;padding:0 46px;font:600 64px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>medicare.gov</span></div><div style=\"background:#f6f9f7;color:#173528;height:2178px;padding:50px 50px 0\"><div style=\"font:800 96px Inter;letter-spacing:-2px\">Your statement</div><div style=\"font:500 50px Inter;color:#5c7468;margin-top:14px\">How do you want it?</div><div style=\"height:12px;width:220px;background:#1f6b4a;margin:30px 0 40px\"></div><div data-l=\"On paper\" style=\"min-height:196px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:3px solid #d3e0d8;font:700 62px Inter;padding:0 14px\"><div>On paper<div style=\"font:500 46px Inter;color:#5c7468;margin-top:8px\">Twice a year</div></div><div style=\"font:500 52px Inter;color:#3d5a4b;white-space:nowrap\">○</div></div><div data-l=\"By email\" style=\"min-height:196px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:3px solid #d3e0d8;font:700 62px Inter;padding:0 14px\"><div>By email<div style=\"font:500 46px Inter;color:#5c7468;margin-top:8px\">Any month there’s a claim</div></div><div style=\"font:500 52px Inter;color:#3d5a4b;white-space:nowrap\">●</div></div><div style=\"height:50px\"></div><div data-l=\"Save\" style=\"height:170px;border-radius:36px;border:6px solid #1f6b4a;background:#1f6b4a;color:#fff;font:700 62px/160px Inter;text-align:center;margin-bottom:40px;box-sizing:border-box\">Save</div></div></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:260px;background:#161618;border-top:2px solid #38383a;display:flex;justify-content:center;align-items:center\"><div data-l=\"Share\" style=\"padding:20px 40px\"><svg width=\"86\" height=\"86\" viewBox=\"0 0 24 24\"><path d=\"M8 9H6v12h12V9h-2M12 15V3M8.300 6.500L12 2.800l3.700 3.700\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div>"
+  },
+  "form104": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Safari",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:170px\"><div data-l=\"Address bar\" style=\"margin:0 46px 44px;height:140px;border-radius:70px;background:#2c2c2e;display:flex;align-items:center;padding:0 46px;font:600 64px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>medicare.gov</span></div><div style=\"background:#f6f9f7;color:#173528;height:2178px;padding:50px 50px 0\"><div style=\"font:800 96px Inter;letter-spacing:-2px\">Who can call for me?</div><div style=\"height:12px;width:220px;background:#1f6b4a;margin:30px 0 40px\"></div><div style=\"font:500 56px Inter;line-height:1.4;margin-bottom:50px\">Medicare may talk to this person about me:</div><div data-l=\"My daughter\" style=\"min-height:196px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:3px solid #d3e0d8;font:700 62px Inter;padding:0 14px\"><div>My daughter<div style=\"font:500 46px Inter;color:#5c7468;margin-top:8px\">You can take her off any time</div></div><div style=\"font:500 52px Inter;color:#3d5a4b;white-space:nowrap\">✓</div></div><div style=\"height:50px\"></div><div data-l=\"Sign and send\" style=\"height:170px;border-radius:36px;border:6px solid #1f6b4a;background:#1f6b4a;color:#fff;font:700 62px/160px Inter;text-align:center;margin-bottom:40px;box-sizing:border-box\">Sign and send</div></div></div><div style=\"position:absolute;left:0;right:0;bottom:0;height:260px;background:#161618;border-top:2px solid #38383a;display:flex;justify-content:center;align-items:center\"><div data-l=\"Share\" style=\"padding:20px 40px\"><svg width=\"86\" height=\"86\" viewBox=\"0 0 24 24\"><path d=\"M8 9H6v12h12V9h-2M12 15V3M8.300 6.500L12 2.800l3.700 3.700\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div>"
+  },
+  "plano104": {
+   "nonav": true,
+   "abre": "show",
+   "app": "My Plan",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:170px\"><div style=\"background:#f6f9f7;color:#173528;height:2362px;padding:70px 50px 0\"><div style=\"font:800 96px Inter;letter-spacing:-2px\">My plan</div><div style=\"font:500 50px Inter;color:#5c7468;margin-top:14px\">The app from the back of your card</div><div style=\"height:12px;width:220px;background:#1f6b4a;margin:30px 0 40px\"></div><div data-l=\"Claims\" style=\"min-height:196px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:3px solid #d3e0d8;font:700 62px Inter;padding:0 14px\"><div>Claims<div style=\"font:500 46px Inter;color:#5c7468;margin-top:8px\">What was billed in your name</div></div><div style=\"font:500 52px Inter;color:#3d5a4b;white-space:nowrap\">›</div></div><div data-l=\"Find a doctor\" style=\"min-height:196px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:3px solid #d3e0d8;font:700 62px Inter;padding:0 14px\"><div>Find a doctor</div><div style=\"font:500 52px Inter;color:#3d5a4b;white-space:nowrap\">›</div></div><div data-l=\"Call us\" style=\"min-height:196px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:3px solid #d3e0d8;font:700 62px Inter;padding:0 14px\"><div>Call us<div style=\"font:500 46px Inter;color:#5c7468;margin-top:8px\">The number on your card</div></div><div style=\"font:500 52px Inter;color:#3d5a4b;white-space:nowrap\">›</div></div></div></div>"
+  },
+  "share104": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Safari",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:#3c4a43\"></div><div style=\"position:absolute;left:0;right:0;top:640px;bottom:0;background:#1c1c1e;border-radius:80px 80px 0 0;padding-top:60px\"><div style=\"display:flex;gap:40px;align-items:center;padding:0 56px 50px\"><div style=\"width:190px;height:190px;border-radius:44px;background:#1f6b4a;display:flex;align-items:center;justify-content:center;flex:none\"><div style=\"width:120px;height:80px;border-radius:12px;background:#fff;border-top:20px solid #9fd8b8;box-sizing:border-box\"></div></div><div><div style=\"font:700 62px Inter\">Medicare</div><div style=\"font:400 48px Inter;color:#8e8e93;margin-top:8px\">medicare.gov</div></div></div><div style=\"background:#2c2c2e;border-radius:56px;margin:0 40px;overflow:hidden\"><div data-l=\"Copy\" style=\"height:160px;display:flex;align-items:center;justify-content:space-between;font:500 58px Inter;border-bottom:2px solid #48484a;padding:0 50px\">Copy<span style=\"color:#c7c7cc\">⧉</span></div><div data-l=\"Add to Reading List\" style=\"height:160px;display:flex;align-items:center;justify-content:space-between;font:500 58px Inter;border-bottom:2px solid #48484a;padding:0 50px\">Add to Reading List<span style=\"color:#c7c7cc\">∞</span></div><div data-l=\"Add Bookmark\" style=\"height:160px;display:flex;align-items:center;justify-content:space-between;font:500 58px Inter;border-bottom:2px solid #48484a;padding:0 50px\">Add Bookmark<span style=\"color:#c7c7cc\">▭</span></div><div data-l=\"Find on Page\" style=\"height:160px;display:flex;align-items:center;justify-content:space-between;font:500 58px Inter;border-bottom:2px solid #48484a;padding:0 50px\">Find on Page<span style=\"color:#c7c7cc\">⌕</span></div><div data-l=\"Add to Home Screen\" style=\"height:160px;display:flex;align-items:center;justify-content:space-between;font:500 58px Inter;border-bottom:2px solid #48484a;padding:0 50px\">Add to Home Screen<span style=\"color:#c7c7cc\">⊞</span></div></div></div>"
+  },
+  "add104": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Safari",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:#1c1c1e\"></div><div style=\"position:absolute;left:0;right:0;top:170px\"><div style=\"display:flex;justify-content:space-between;padding:30px 56px 70px;font:500 58px Inter;color:#0A84FF\"><span>Cancel</span><span data-l=\"Add\" style=\"font-weight:700;padding:0 16px\">Add</span></div><div style=\"font:700 76px Inter;padding:0 56px 60px\">Add to Home Screen</div><div style=\"background:#2c2c2e;border-radius:56px;margin:0 40px;padding:50px;display:flex;gap:44px;align-items:center\"><div style=\"width:190px;height:190px;border-radius:44px;background:#1f6b4a;display:flex;align-items:center;justify-content:center;flex:none\"><div style=\"width:120px;height:80px;border-radius:12px;background:#fff;border-top:20px solid #9fd8b8;box-sizing:border-box\"></div></div><div style=\"flex:1\"><div style=\"font:600 66px Inter;border-bottom:2px solid #48484a;padding-bottom:26px\">Medicare</div><div style=\"font:400 48px Inter;color:#8e8e93;margin-top:26px\">medicare.gov</div></div></div></div>"
+  },
+  "home104": {
+   "tipo": "home",
+   "apps": [
+    [
+     "mail",
+     "Mail"
+    ],
+    [
+     "calendar",
+     "Calendar"
+    ],
+    [
+     "photos",
+     "Photos"
+    ],
+    [
+     "camera",
+     "Camera"
+    ],
+    [
+     "clock",
+     "Clock"
+    ],
+    [
+     "weather",
+     "Weather"
+    ],
+    [
+     "notes",
+     "Notes"
+    ],
+    [
+     "maps",
+     "Maps"
+    ],
+    [
+     "settings",
+     "Settings"
+    ],
+    [
+     "appstore",
+     "App Store"
+    ],
+    [
+     "magnifier",
+     "Magnifier"
+    ],
+    [
+     "translate",
+     "Translate"
+    ],
+    [
+     "health",
+     "Health"
+    ],
+    [
+     "walletapp",
+     "Wallet"
+    ],
+    [
+     "findmy",
+     "Find My"
+    ],
+    [
+     "passwords",
+     "Passwords"
+    ],
+    [
+     "medicarepg",
+     "Medicare"
+    ]
+   ],
+   "dock": [
+    [
+     "phone",
+     "Phone"
+    ],
+    [
+     "safari",
+     "Safari"
+    ],
+    [
+     "messages",
+     "Messages"
+    ],
+    [
+     "music",
+     "Music"
+    ]
+   ]
+  },
+  "calb104": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Calendar",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:170px\"><div style=\"font:700 84px Inter;margin:30px 50px 10px\">Tuesday, 6</div><div style=\"font:500 50px Inter;color:#8e8e93;margin:0 50px 60px\">October</div><div style=\"display:flex;min-height:230px;border-top:2px solid #2c2c2e;margin:0 46px\"><div style=\"width:200px;font:500 44px Inter;color:#8e8e93;padding-top:18px\">9 AM</div></div><div style=\"display:flex;min-height:230px;border-top:2px solid #2c2c2e;margin:0 46px\"><div style=\"width:200px;font:500 44px Inter;color:#8e8e93;padding-top:18px\">10 AM</div><div data-l=\"Dr. Patel, 10:30\" style=\"flex:1;margin:14px 0;border-radius:28px;background:#1f6b4a;padding:26px 36px;font:700 62px Inter\">Dr. Patel, 10:30<div style=\"font:500 50px Inter;margin-top:8px;opacity:.9\">Blood test</div></div></div><div style=\"display:flex;min-height:230px;border-top:2px solid #2c2c2e;margin:0 46px\"><div style=\"width:200px;font:500 44px Inter;color:#8e8e93;padding-top:18px\">11 AM</div></div><div style=\"display:flex;min-height:230px;border-top:2px solid #2c2c2e;margin:0 46px\"><div style=\"width:200px;font:500 44px Inter;color:#8e8e93;padding-top:18px\">Noon</div></div><div style=\"display:flex;min-height:230px;border-top:2px solid #2c2c2e;margin:0 46px\"><div style=\"width:200px;font:500 44px Inter;color:#8e8e93;padding-top:18px\">1 PM</div></div><div style=\"display:flex;min-height:230px;border-top:2px solid #2c2c2e;margin:0 46px\"><div style=\"width:200px;font:500 44px Inter;color:#8e8e93;padding-top:18px\">2 PM</div></div></div>"
+  },
+  "phoneset": {
+   "title": "Phone",
+   "de": [
+    "apps",
+    "Phone"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "My Number",
+       "v": "+1 (555) 010-7731",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "h": "Calls",
+     "rows": [
+      {
+       "l": "Announce Calls",
+       "v": "Never"
+      },
+      {
+       "l": "Call Forwarding"
+      },
+      {
+       "l": "Call Waiting"
+      },
+      {
+       "l": "Show My Caller ID"
+      }
+     ]
+    },
+    {
+     "h": "Screen Unknown Callers",
+     "l": "Screen Unknown Callers",
+     "rows": [
+      {
+       "l": "Never",
+       "ck": 1,
+       "noic": 1
+      },
+      {
+       "l": "Ask Reason for Calling",
+       "ck": 0,
+       "noic": 1
+      },
+      {
+       "l": "Silence",
+       "ck": 0,
+       "noic": 1
+      }
+     ],
+     "f": "Calls from unknown numbers will be asked for more information before iPhone rings."
+    },
+    {
+     "rows": [
+      {
+       "l": "Unknown Callers",
+       "tog": 0
+      }
+     ],
+     "f": "Calls from unknown numbers are removed from your Recents list and sent to the Unknown Callers list."
+    },
+    {
+     "rows": [
+      {
+       "l": "Live Voicemail",
+       "tog": 1
+      },
+      {
+       "l": "Blocked Contacts"
+      },
+      {
+       "l": "SMS/Call Reporting"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "cath": {
+   "titulo": "<style>#card-cath .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-cath .corpo b{font-weight:800}#card-cath .rod{bottom:100px;font-size:50px}</style>One man’s Medicare",
+   "rod": "Billed: $19,000. He didn’t use any",
+   "tipo": "texto",
+   "emo": "😳",
+   "corpo": "Twenty catheters <b>a day</b>, for three months",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "pays": {
+   "titulo": "<style>#card-pays .col p{font-size:58px}#card-pays .col h5{font-size:66px}#card-pays .rod{bottom:100px;font-size:50px}</style>Two kinds of thief",
+   "rod": "That’s why they like it",
+   "tipo": "compara",
+   "esq": {
+    "t": "YOUR CREDIT CARD",
+    "itens": [
+     "You get the bill",
+     "You holler"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "YOUR MEDICARE CARD",
+    "itens": [
+     "Medicare gets the bill",
+     "You hear nothing"
+    ],
+    "cls": "good"
+   },
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "rcpt": {
+   "titulo": "<style>#card-rcpt li{font-size:58px;padding:45px 40px 45px 150px;margin-bottom:24px;border-radius:34px;min-height:161px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-rcpt li em{font-size:46px;margin-top:6px}#card-rcpt li span{top:40px}#card-rcpt .rod{bottom:100px;font-size:50px}</style>Dorothy’s statement",
+   "rod": "Dorothy’s made up. The lines aren’t",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Doctor’s visit",
+     ""
+    ],
+    [
+     "Laboratory",
+     ""
+    ],
+    [
+     "Back brace",
+     ""
+    ],
+    [
+     "Catheters",
+     ""
+    ],
+    [
+     "Genetic test",
+     ""
+    ],
+    [
+     "Video visit",
+     ""
+    ],
+    [
+     "Box in the mail, and home nurse",
+     ""
+    ],
+    [
+     "And the last one",
+     ""
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "word": {
+   "titulo": "<style>#card-word .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-word .corpo b{font-weight:800}#card-word .rod{bottom:100px;font-size:50px}</style>The last line",
+   "rod": "It can shut off your care",
+   "tipo": "texto",
+   "emo": "❓",
+   "corpo": "One word. <b>Seven letters</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "six": {
+   "titulo": "<style>#card-six .col p{font-size:58px}#card-six .col h5{font-size:66px}#card-six .rod{bottom:100px;font-size:50px}</style>How often the paper comes",
+   "rod": "At least twice a year, says Medicare",
+   "tipo": "compara",
+   "esq": {
+    "t": "IT USED TO BE",
+    "itens": [
+     "Every three months"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "IT IS NOW",
+    "itens": [
+     "Every six months"
+    ],
+    "cls": "good"
+   },
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "notbill": {
+   "titulo": "<style>#card-notbill .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-notbill .corpo b{font-weight:800}#card-notbill .rod{bottom:100px;font-size:50px}</style>Across the top",
+   "rod": "So people throw it out",
+   "tipo": "texto",
+   "emo": "📄",
+   "corpo": "<b>This is not a bill</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "cols": {
+   "titulo": "<style>#card-cols li{font-size:76px;padding:71px 40px 71px 150px;margin-bottom:35px;border-radius:34px;min-height:235px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-cols li em{font-size:61px;margin-top:6px}#card-cols li span{top:77px}#card-cols .rod{bottom:100px;font-size:50px}</style>Five things on every line",
+   "rod": "Page three, on the paper",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "The date",
+     ""
+    ],
+    [
+     "Who sent the bill",
+     ""
+    ],
+    [
+     "What they say it was for",
+     ""
+    ],
+    [
+     "Approved, yes or no",
+     ""
+    ],
+    [
+     "The most you may be billed",
+     ""
+    ]
+   ],
+   "sub": "Put your finger on each one",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "l1": {
+   "titulo": "<style>#card-l1 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-l1 .corpo b{font-weight:800}#card-l1 .rod{bottom:100px;font-size:50px}</style>Line one",
+   "rod": "Mine, or not mine?",
+   "tipo": "texto",
+   "emo": "🩺",
+   "corpo": "Doctor’s visit, October 6",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "l2": {
+   "titulo": "<style>#card-l2 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-l2 .corpo b{font-weight:800}#card-l2 .rod{bottom:100px;font-size:50px}</style>Line two",
+   "rod": "Mine, or not mine?",
+   "tipo": "texto",
+   "emo": "🧪",
+   "corpo": "Laboratory, a name she doesn’t know",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "l3": {
+   "titulo": "<style>#card-l3 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-l3 .corpo b{font-weight:800}#card-l3 .rod{bottom:100px;font-size:50px}</style>Line three",
+   "rod": "Mine, or not mine?",
+   "tipo": "texto",
+   "emo": "🦴",
+   "corpo": "Back brace, <b>$1,180</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "l4": {
+   "titulo": "<style>#card-l4 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-l4 .corpo b{font-weight:800}#card-l4 .rod{bottom:100px;font-size:50px}</style>Line four",
+   "rod": "Mine, or not mine?",
+   "tipo": "texto",
+   "emo": "📦",
+   "corpo": "Catheters, three months, <b>$19,000</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "l5": {
+   "titulo": "<style>#card-l5 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-l5 .corpo b{font-weight:800}#card-l5 .rod{bottom:100px;font-size:50px}</style>Line five",
+   "rod": "Mine, or not mine?",
+   "tipo": "texto",
+   "emo": "🧬",
+   "corpo": "Genetic test, <b>$8,600</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "l6": {
+   "titulo": "<style>#card-l6 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-l6 .corpo b{font-weight:800}#card-l6 .rod{bottom:100px;font-size:50px}</style>Line six",
+   "rod": "Mine, or not mine?",
+   "tipo": "texto",
+   "emo": "💻",
+   "corpo": "Video visit, a doctor in another state",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "l7": {
+   "titulo": "<style>#card-l7 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-l7 .corpo b{font-weight:800}#card-l7 .rod{bottom:100px;font-size:50px}</style>Line seven",
+   "rod": "Mine, or not mine?",
+   "tipo": "texto",
+   "emo": "📬",
+   "corpo": "Supplies by mail, <b>$960</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "l8": {
+   "titulo": "<style>#card-l8 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-l8 .corpo b{font-weight:800}#card-l8 .rod{bottom:100px;font-size:50px}</style>Line eight",
+   "rod": "Mine, or not mine?",
+   "tipo": "texto",
+   "emo": "🏠",
+   "corpo": "Nurse at home, eleven visits, <b>$5,400</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "l9": {
+   "titulo": "<style>#card-l9 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-l9 .corpo b{font-weight:800}#card-l9 .rod{bottom:100px;font-size:50px}</style>Line nine",
+   "rod": "Mine, or not mine?",
+   "tipo": "texto",
+   "emo": "🩹",
+   "corpo": "Skin bandages, <b>$61,000</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "l10": {
+   "titulo": "<style>#card-l10 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-l10 .corpo b{font-weight:800}#card-l10 .rod{bottom:100px;font-size:50px}</style>Line ten",
+   "rod": "Seven letters",
+   "tipo": "texto",
+   "emo": "🕯️",
+   "corpo": "<b>Hospice</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "t3": {
+   "titulo": "<style>#card-t3 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-t3 .corpo b{font-weight:800}#card-t3 .rod{bottom:100px;font-size:50px}</style>In Dorothy’s name",
+   "rod": "And counting",
+   "tipo": "texto",
+   "emo": "🧮",
+   "corpo": "<b>$1,180</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "t4": {
+   "titulo": "<style>#card-t4 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-t4 .corpo b{font-weight:800}#card-t4 .rod{bottom:100px;font-size:50px}</style>In Dorothy’s name",
+   "rod": "And counting",
+   "tipo": "texto",
+   "emo": "🧮",
+   "corpo": "<b>$20,180</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "t5": {
+   "titulo": "<style>#card-t5 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-t5 .corpo b{font-weight:800}#card-t5 .rod{bottom:100px;font-size:50px}</style>In Dorothy’s name",
+   "rod": "And counting",
+   "tipo": "texto",
+   "emo": "🧮",
+   "corpo": "<b>$28,780</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "t8": {
+   "titulo": "<style>#card-t8 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-t8 .corpo b{font-weight:800}#card-t8 .rod{bottom:100px;font-size:50px}</style>In Dorothy’s name",
+   "rod": "Lines six, seven, and eight",
+   "tipo": "texto",
+   "emo": "🧮",
+   "corpo": "<b>$35,280</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "t9": {
+   "titulo": "<style>#card-t9 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-t9 .corpo b{font-weight:800}#card-t9 .rod{bottom:100px;font-size:50px}</style>In Dorothy’s name",
+   "rod": "And she owes nothing. So nobody looked",
+   "tipo": "texto",
+   "emo": "🧮",
+   "corpo": "<b>$96,280</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "zero": {
+   "titulo": "<style>#card-zero .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-zero .corpo b{font-weight:800}#card-zero .rod{bottom:100px;font-size:50px}</style>The line that puts you to sleep",
+   "rod": "Zero for you. Not zero",
+   "tipo": "texto",
+   "emo": "😴",
+   "corpo": "You may be billed: <b>$0</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "call": {
+   "titulo": "<style>#card-call .bx .m{font-size:66px}#card-call .bx .m small{font-size:46px}#card-call .bx .tag{font-size:48px}#card-call .rod{bottom:100px;font-size:50px}</style>How it starts",
+   "rod": "Medicare doesn’t call to sell you anything",
+   "tipo": "msgs",
+   "tag": "A phone call",
+   "msgs": [
+    {
+     "de": "them",
+     "txt": "Good news! Medicare will cover a back brace for you, free. I only need the number on your card."
+    }
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "who": {
+   "titulo": "<style>#card-who .col p{font-size:58px}#card-who .col h5{font-size:66px}#card-who .rod{bottom:100px;font-size:50px}</style>Your Medicare number",
+   "rod": "Guard it like a credit card",
+   "tipo": "compara",
+   "esq": {
+    "t": "GIVE IT TO",
+    "itens": [
+     "Your doctor",
+     "Your pharmacy",
+     "Your hospital"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "NOT TO",
+    "itens": [
+     "A caller",
+     "A booth at a fair",
+     "A knock at the door"
+    ],
+    "cls": "good"
+   },
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "down": {
+   "titulo": "<style>#card-down .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-down .corpo b{font-weight:800}#card-down .rod{bottom:100px;font-size:50px}</style>June 2025",
+   "rod": "Ninety-six were doctors, nurses, and other licensed people",
+   "tipo": "texto",
+   "emo": "⚖️",
+   "corpo": "<b>324 people</b> charged. $14.6 billion",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "phone": {
+   "titulo": "<style>#card-phone li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-phone li em{font-size:61px;margin-top:6px}#card-phone li span{top:90px}#card-phone .rod{bottom:100px;font-size:50px}</style>Look at it on your phone",
+   "rod": "Original Medicare. If you’ve got a plan, use the plan’s page",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Type Medicare dot gov",
+     ""
+    ],
+    [
+     "Make an account, or log in",
+     ""
+    ],
+    [
+     "Look for your claims",
+     ""
+    ],
+    [
+     "Ask for the statement by email",
+     ""
+    ]
+   ],
+   "sub": "You don’t have to wait six months",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "plan": {
+   "titulo": "<style>#card-plan .col p{font-size:58px}#card-plan .col h5{font-size:66px}#card-plan .rod{bottom:100px;font-size:50px}</style>Which kind have you got?",
+   "rod": "Look at the card you hand to the doctor",
+   "tipo": "compara",
+   "esq": {
+    "t": "ORIGINAL MEDICARE",
+    "itens": [
+     "Summary Notice",
+     "Medicare dot gov"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "A PLAN, OR ADVANTAGE",
+    "itens": [
+     "Explanation of Benefits",
+     "The plan’s own page"
+    ],
+    "cls": "good"
+   },
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "cal": {
+   "titulo": "<style>#card-cal .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-cal .corpo b{font-weight:800}#card-cal .rod{bottom:100px;font-size:50px}</style>The best tool in the house",
+   "rod": "Write down every visit",
+   "tipo": "texto",
+   "emo": "📅",
+   "corpo": "The <b>calendar</b> on the refrigerator",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "first": {
+   "titulo": "<style>#card-first li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-first li em{font-size:61px;margin-top:6px}#card-first li span{top:90px}#card-first .rod{bottom:100px;font-size:50px}</style>Before you call it a crook",
+   "rod": "Sometimes it’s only a mistake",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Look at the calendar for that day",
+     ""
+    ],
+    [
+     "Call the doctor’s office and ask",
+     ""
+    ]
+   ],
+   "sub": "Do these two things",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "report": {
+   "titulo": "<style>#card-report li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-report li em{font-size:61px;margin-top:6px}#card-report li span{top:90px}#card-report .rod{bottom:100px;font-size:50px}</style>Who to call",
+   "rod": "Both are free",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Medicare, 1 800 633 4227",
+     ""
+    ],
+    [
+     "Senior Medicare Patrol, 1 877 808 2468",
+     ""
+    ]
+   ],
+   "sub": "Write these down",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "say": {
+   "titulo": "<style>#card-say li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-say li em{font-size:61px;margin-top:6px}#card-say li span{top:90px}#card-say .rod{bottom:100px;font-size:50px}</style>What to have in your hand",
+   "rod": "I never got this. I never saw them",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "The statement",
+     ""
+    ],
+    [
+     "The date of the line",
+     ""
+    ],
+    [
+     "The name on the line",
+     ""
+    ],
+    [
+     "How you know it isn’t yours",
+     ""
+    ]
+   ],
+   "sub": "Before you dial",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "newnum": {
+   "titulo": "<style>#card-newnum .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-newnum .corpo b{font-weight:800}#card-newnum .rod{bottom:100px;font-size:50px}</style>You can change it",
+   "rod": "By phone, if yours is in the wrong hands",
+   "tipo": "texto",
+   "emo": "🔢",
+   "corpo": "Ask for a <b>new Medicare number</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "hosp": {
+   "titulo": "<style>#card-hosp .col p{font-size:58px}#card-hosp .col h5{font-size:66px}#card-hosp .rod{bottom:100px;font-size:50px}</style>What that word does",
+   "rod": "From the FBI and from Medicare, 2026",
+   "tipo": "compara",
+   "esq": {
+    "t": "A REAL ONE",
+    "itens": [
+     "Kind people, for the end of life",
+     "You signed for it"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "A FAKE ONE",
+    "itens": [
+     "Somebody signed for you",
+     "Your regular care gets turned down"
+    ],
+    "cls": "good"
+   },
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "pick": {
+   "titulo": "<style>#card-pick .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-pick .corpo b{font-weight:800}#card-pick .rod{bottom:100px;font-size:50px}</style>A shoulder, from pickleball",
+   "rod": "She told it to Congress",
+   "tipo": "texto",
+   "emo": "🏓",
+   "corpo": "“You’re on <b>hospice</b>.” She wasn’t",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "surg": {
+   "titulo": "<style>#card-surg .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-surg .corpo b{font-weight:800}#card-surg .rod{bottom:100px;font-size:50px}</style>In California",
+   "rod": "Somebody had signed her up",
+   "tipo": "texto",
+   "emo": "🏥",
+   "corpo": "A woman’s surgery was <b>canceled</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "door": {
+   "titulo": "<style>#card-door li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-door li em{font-size:61px;margin-top:6px}#card-door li span{top:90px}#card-door .rod{bottom:100px;font-size:50px}</style>They may come to the door",
+   "rod": "Read what you’re signing. Better yet, don’t",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Free housecleaning",
+     ""
+    ],
+    [
+     "Free meals",
+     ""
+    ],
+    [
+     "A gift card, or cash",
+     ""
+    ],
+    [
+     "Just sign here",
+     ""
+    ]
+   ],
+   "sub": "What they offer",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "fixh": {
+   "titulo": "<style>#card-fixh li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-fixh li em{font-size:61px;margin-top:6px}#card-fixh li span{top:90px}#card-fixh .rod{bottom:100px;font-size:50px}</style>If that word’s on yours",
+   "rod": "Write down who you talked to",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Call Medicare",
+     ""
+    ],
+    [
+     "Say, I am not on hospice, and I never signed",
+     ""
+    ],
+    [
+     "Call the Senior Medicare Patrol",
+     ""
+    ],
+    [
+     "Tell your own doctor",
+     ""
+    ]
+   ],
+   "sub": "Today, not Monday",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "end": {
+   "titulo": "<style>#card-end li{font-size:76px;padding:61px 40px 61px 150px;margin-bottom:32px;border-radius:34px;min-height:215px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-end li em{font-size:61px;margin-top:6px}#card-end li span{top:67px}#card-end .rod{bottom:100px;font-size:50px}</style>Check it like a receipt",
+   "rod": "Put it by the calendar",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Look every month, on your phone",
+     ""
+    ],
+    [
+     "A pen, and your calendar",
+     ""
+    ],
+    [
+     "Mine, or not mine",
+     ""
+    ],
+    [
+     "Zero doesn’t mean fine",
+     ""
+    ],
+    [
+     "Look for that one word",
+     ""
+    ],
+    [
+     "Never give the number to a caller",
+     ""
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+  },
+  "il1": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il1 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il1 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il1 .corpo b{color:#FFD60A;font-weight:800}#card-il1 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "💳 👛 😨",
+   "corpo": "It's in <b>your wallet</b>. And it's out working",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il2": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il2 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il2 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il2 .corpo b{color:#a3260f;font-weight:800}#card-il2 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "📇 💻 💵",
+   "corpo": "They <b>buy</b> the numbers in a list",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il3": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il3 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il3 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il3 .corpo b{color:#FFD60A;font-weight:800}#card-il3 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "👵 📄 🖊️",
+   "corpo": "We'll use <b>Dorothy's</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il4": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il4 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il4 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il4 .corpo b{color:#FFD60A;font-weight:800}#card-il4 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🗑️ 📄 🤷",
+   "corpo": "Right <b>in the trash</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il5": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il5 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il5 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il5 .corpo b{color:#FFD60A;font-weight:800}#card-il5 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📬 📄 🚫",
+   "corpo": "No visits? Then <b>no paper</b> at all",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il6": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il6 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il6 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il6 .corpo b{color:#a3260f;font-weight:800}#card-il6 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "📱 🗓️ ✅",
+   "corpo": "On the phone, you don't <b>wait</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il7": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il7 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il7 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il7 .corpo b{color:#FFD60A;font-weight:800}#card-il7 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "👤 🔢 📄",
+   "corpo": "First, is it <b>your</b> name?",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il8": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il8 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il8 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il8 .corpo b{color:#FFD60A;font-weight:800}#card-il8 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🔎 📄 👓",
+   "corpo": "Too small? Ask for <b>large print</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il9": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il9 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il9 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il9 .corpo b{color:#FFD60A;font-weight:800}#card-il9 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🖊️ ✅ ❌",
+   "corpo": "<b>Mine</b>, or <b>not mine</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il10": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il10 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il10 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il10 .corpo b{color:#a3260f;font-weight:800}#card-il10 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "📺 ⬇️ 🔘",
+   "corpo": "On <b>the big TV?</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il11": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il11 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il11 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il11 .corpo b{color:#FFD60A;font-weight:800}#card-il11 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📱 🗣️ 📅",
+   "corpo": "Or tell <b>your phone</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il12": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il12 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il12 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il12 .corpo b{color:#FFD60A;font-weight:800}#card-il12 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🧪 📅 🤔",
+   "corpo": "Look at <b>the date</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il13": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il13 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il13 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il13 .corpo b{color:#FFD60A;font-weight:800}#card-il13 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🩸 🚚 🧪",
+   "corpo": "The blood went <b>for a ride</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il14": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il14 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il14 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il14 .corpo b{color:#a3260f;font-weight:800}#card-il14 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🩻 👓 📄",
+   "corpo": "People you <b>never see</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il15": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il15 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il15 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il15 .corpo b{color:#FFD60A;font-weight:800}#card-il15 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "2️⃣ 📄 ✏️",
+   "corpo": "The same visit, <b>twice</b>?",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il16": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il16 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il16 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il16 .corpo b{color:#FFD60A;font-weight:800}#card-il16 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🧾 📄 ⚖️",
+   "corpo": "Did you <b>pay</b> the right amount?",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il17": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il17 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il17 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il17 .corpo b{color:#FFD60A;font-weight:800}#card-il17 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "❌ 📞 📄",
+   "corpo": "It says <b>no</b>? Call the doctor first",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il18": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il18 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il18 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il18 .corpo b{color:#a3260f;font-weight:800}#card-il18 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "☎️ 👨‍⚕️ 🤥",
+   "corpo": "\"Your doctor <b>already</b> said yes\"",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il19": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il19 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il19 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il19 .corpo b{color:#FFD60A;font-weight:800}#card-il19 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "☎️ 🏛️ 🚫",
+   "corpo": "Medicare won't call to <b>sell</b> you anything",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il20": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il20 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il20 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il20 .corpo b{color:#FFD60A;font-weight:800}#card-il20 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📱 🏛️ 🤥",
+   "corpo": "The screen said <b>Medicare</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il21": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il21 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il21 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il21 .corpo b{color:#FFD60A;font-weight:800}#card-il21 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "💳 🆕 🤥",
+   "corpo": "\"Your <b>new plastic</b> card\"",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il22": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il22 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il22 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il22 .corpo b{color:#a3260f;font-weight:800}#card-il22 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "⏰ 😨 🚫",
+   "corpo": "\"Your coverage <b>ends tonight</b>\"",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il23": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il23 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il23 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il23 .corpo b{color:#FFD60A;font-weight:800}#card-il23 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📱 ⚙️ 🤫",
+   "corpo": "Let the <b>phone</b> ask first",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il24": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il24 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il24 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il24 .corpo b{color:#FFD60A;font-weight:800}#card-il24 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "😳 🤐 🗣️",
+   "corpo": "<b>Say it</b> out loud",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il25": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il25 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il25 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il25 .corpo b{color:#FFD60A;font-weight:800}#card-il25 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🗣️ 📄 👍",
+   "corpo": "<b>Three sentences</b>. Then stop",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il26": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il26 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il26 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il26 .corpo b{color:#a3260f;font-weight:800}#card-il26 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🏛️ ✋ 💵",
+   "corpo": "<b>$5.7 billion</b>, held back in 2025",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il27": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il27 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il27 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il27 .corpo b{color:#FFD60A;font-weight:800}#card-il27 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🧾 🥚 😠",
+   "corpo": "You'd fight for the <b>eggs</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il28": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il28 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il28 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il28 .corpo b{color:#FFD60A;font-weight:800}#card-il28 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "👜 🧬 💵",
+   "corpo": "An <b>$8,600</b> tote bag",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il29": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il29 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il29 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il29 .corpo b{color:#FFD60A;font-weight:800}#card-il29 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🧬 📭 ⚠️",
+   "corpo": "A test with <b>no answer</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il30": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il30 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il30 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il30 .corpo b{color:#a3260f;font-weight:800}#card-il30 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🎪 🖊️ 🙂",
+   "corpo": "Take the pen. Keep <b>the number</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il31": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il31 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il31 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il31 .corpo b{color:#FFD60A;font-weight:800}#card-il31 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🎁 💵 🚫",
+   "corpo": "Never for <b>a gift</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il32": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il32 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il32 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il32 .corpo b{color:#FFD60A;font-weight:800}#card-il32 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🧓 🧓 🗣️",
+   "corpo": "<b>Tell</b> the person next to you",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il33": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il33 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il33 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il33 .corpo b{color:#FFD60A;font-weight:800}#card-il33 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "👨‍⚕️ ✍️ 💵",
+   "corpo": "He's there to <b>sign</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il34": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il34 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il34 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il34 .corpo b{color:#a3260f;font-weight:800}#card-il34 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "☎️ ⏱️ 👨‍⚕️",
+   "corpo": "A <b>two minute</b> doctor",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il35": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il35 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il35 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il35 .corpo b{color:#FFD60A;font-weight:800}#card-il35 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "👩‍⚖️ 📄 💰",
+   "corpo": "<b>$35 million</b> to pay back",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il36": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il36 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il36 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il36 .corpo b{color:#FFD60A;font-weight:800}#card-il36 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📦 🚪 ❓",
+   "corpo": "The box is so the bill looks <b>real</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il37": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il37 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il37 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il37 .corpo b{color:#FFD60A;font-weight:800}#card-il37 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📦 ↩️ ☎️",
+   "corpo": "Refuse it. And <b>call</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il38": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il38 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il38 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il38 .corpo b{color:#a3260f;font-weight:800}#card-il38 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🩸 📋 ❌",
+   "corpo": "Now your record says <b>diabetes</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il39": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il39 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il39 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il39 .corpo b{color:#FFD60A;font-weight:800}#card-il39 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🚪 📦 🗣️",
+   "corpo": "Ask your <b>neighbors</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il40": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il40 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il40 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il40 .corpo b{color:#FFD60A;font-weight:800}#card-il40 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🏠 👩‍⚕️ ✍️",
+   "corpo": "A real nurse, your doctor <b>sent</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il41": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il41 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il41 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il41 .corpo b{color:#FFD60A;font-weight:800}#card-il41 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "✍️ 📄 👀",
+   "corpo": "Read it <b>before</b> you sign",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il42": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il42 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il42 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il42 .corpo b{color:#a3260f;font-weight:800}#card-il42 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "📄 🩹 ❓",
+   "corpo": "No visit. No wound. <b>No nothing</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il43": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il43 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il43 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il43 .corpo b{color:#FFD60A;font-weight:800}#card-il43 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🧮 ❓ 👵",
+   "corpo": "<b>Guess</b> the total, first",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il44": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il44 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il44 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il44 .corpo b{color:#FFD60A;font-weight:800}#card-il44 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🩺 📋 ⚠️",
+   "corpo": "It goes in <b>your record</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il45": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il45 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il45 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il45 .corpo b{color:#FFD60A;font-weight:800}#card-il45 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📂 👩‍⚕️ 🔎",
+   "corpo": "Ask your doctor to <b>read it to you</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il46": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il46 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il46 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il46 .corpo b{color:#a3260f;font-weight:800}#card-il46 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🔑 📓 🏠",
+   "corpo": "A <b>new</b> password, just for this",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il47": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il47 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il47 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il47 .corpo b{color:#FFD60A;font-weight:800}#card-il47 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "😤 ☕ ☎️",
+   "corpo": "Stuck? <b>Call</b> them",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il48": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il48 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il48 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il48 .corpo b{color:#FFD60A;font-weight:800}#card-il48 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📱 ➕ 🏠",
+   "corpo": "Put it on your <b>Home Screen</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il49": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il49 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il49 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il49 .corpo b{color:#FFD60A;font-weight:800}#card-il49 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🗣️ 🔁 1️⃣",
+   "corpo": "The <b>first</b> of every month",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il50": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il50 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il50 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il50 .corpo b{color:#a3260f;font-weight:800}#card-il50 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "📧 📄 🗓️",
+   "corpo": "The statement, <b>by email</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il51": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il51 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il51 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il51 .corpo b{color:#FFD60A;font-weight:800}#card-il51 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "👨‍👩‍👧 📱 🗣️",
+   "corpo": "<b>Help</b> somebody else with theirs",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il52": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il52 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il52 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il52 .corpo b{color:#FFD60A;font-weight:800}#card-il52 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📝 👩 ☎️",
+   "corpo": "Put her <b>name</b> on the form",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il53": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il53 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il53 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il53 .corpo b{color:#FFD60A;font-weight:800}#card-il53 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🏢 📱 📄",
+   "corpo": "On a <b>plan</b>? Same thing",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il54": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il54 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il54 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il54 .corpo b{color:#a3260f;font-weight:800}#card-il54 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🧓 🤝 🔎",
+   "corpo": "The <b>Senior Medicare Patrol</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il55": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il55 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il55 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il55 .corpo b{color:#FFD60A;font-weight:800}#card-il55 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "⚖️ 😌 🙋",
+   "corpo": "<b>You're</b> not in trouble",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il56": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il56 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il56 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il56 .corpo b{color:#FFD60A;font-weight:800}#card-il56 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📓 🗓️ 👤",
+   "corpo": "Write down <b>who</b>, and <b>when</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il57": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il57 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il57 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il57 .corpo b{color:#FFD60A;font-weight:800}#card-il57 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📁 🧾 ✂️",
+   "corpo": "A folder. And then <b>tear it up</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il58": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il58 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il58 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il58 .corpo b{color:#a3260f;font-weight:800}#card-il58 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "💳 ✂️ ☎️",
+   "corpo": "Then tell your <b>doctors</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il59": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il59 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il59 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il59 .corpo b{color:#FFD60A;font-weight:800}#card-il59 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "⚡ ❓ 🙂",
+   "corpo": "Quick one. <b>Real</b>, or not?",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il60": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il60 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il60 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il60 .corpo b{color:#FFD60A;font-weight:800}#card-il60 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "☎️ 📅 ✅",
+   "corpo": "Did you <b>call</b> them?",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il61": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il61 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il61 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il61 .corpo b{color:#FFD60A;font-weight:800}#card-il61 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📓 ✅ 🙂",
+   "corpo": "It <b>could</b> be real",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il62": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il62 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il62 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il62 .corpo b{color:#a3260f;font-weight:800}#card-il62 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "💵 🚫 😄",
+   "corpo": "You're getting <b>good</b> at this",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il63": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il63 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il63 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il63 .corpo b{color:#FFD60A;font-weight:800}#card-il63 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📄 🖊️ 🔟",
+   "corpo": "One line <b>left</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il64": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il64 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il64 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il64 .corpo b{color:#FFD60A;font-weight:800}#card-il64 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "👵 🛒 🕯️",
+   "corpo": "She was at the <b>library</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il65": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il65 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il65 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il65 .corpo b{color:#FFD60A;font-weight:800}#card-il65 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🕯️ ✅ 💛",
+   "corpo": "If it's <b>true</b>, it belongs there",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il66": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il66 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il66 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il66 .corpo b{color:#a3260f;font-weight:800}#card-il66 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🌯 🏥 😳",
+   "corpo": "A hospice, in a <b>burrito stand</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il67": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il67 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il67 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il67 .corpo b{color:#FFD60A;font-weight:800}#card-il67 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📸 💳 📱",
+   "corpo": "There may be <b>a picture</b> of it",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il68": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il68 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il68 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il68 .corpo b{color:#FFD60A;font-weight:800}#card-il68 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📘 🖨️ ✅",
+   "corpo": "Print it. <b>Tick the boxes.</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  }
+ },
+ "fundo": "radial-gradient(110% 90% at 50% 25%,#234a3a,#05070c)"
+}

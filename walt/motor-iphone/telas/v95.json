@@ -1,0 +1,1777 @@
+{
+ "telas": {
+  "util95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:190px;display:flex;justify-content:space-between;align-items:center\"><div><div style=\"font:700 84px Inter;letter-spacing:-1.5px\">Utilities</div><div style=\"font:400 40px Inter;color:#8e8e93;margin-top:8px\"></div></div></div><div style=\"position:absolute;left:0;right:0;top:420px\"><div style=\"background:#1c1c1e;border-radius:56px;margin:0 40px;overflow:hidden\"><div data-l=\"Hidden\" style=\"height:150px;display:flex;align-items:center;gap:38px;padding:0 50px;border-bottom:2px solid #2c2c2e;font:400 54px Inter\"><span style=\"width:70px;text-align:center;font-size:56px;color:#0A84FF\">👁</span><span style=\"flex:1\">Hidden</span><svg width=\"46\" height=\"46\" viewBox=\"0 0 24 24\"><rect x=\"5\" y=\"11\" width=\"14\" height=\"10\" rx=\"2.6\" fill=\"#8e8e93\"/><path d=\"M8 11V8a4 4 0 0 1 8 0v3\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.3\"/></svg><span style=\"color:#5b5b5f;font-size:58px\">›</span></div><div data-l=\"Recently Deleted\" style=\"height:150px;display:flex;align-items:center;gap:38px;padding:0 50px;border-bottom:2px solid #2c2c2e;font:400 54px Inter\"><span style=\"width:70px;text-align:center;font-size:56px;color:#0A84FF\">🗑</span><span style=\"flex:1\">Recently Deleted</span><svg width=\"46\" height=\"46\" viewBox=\"0 0 24 24\"><rect x=\"5\" y=\"11\" width=\"14\" height=\"10\" rx=\"2.6\" fill=\"#8e8e93\"/><path d=\"M8 11V8a4 4 0 0 1 8 0v3\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.3\"/></svg><span style=\"color:#5b5b5f;font-size:58px\">›</span></div><div data-l=\"Duplicates\" style=\"height:150px;display:flex;align-items:center;gap:38px;padding:0 50px;border-bottom:2px solid #2c2c2e;font:400 54px Inter\"><span style=\"width:70px;text-align:center;font-size:56px;color:#0A84FF\">⧉</span><span style=\"flex:1\">Duplicates</span><span style=\"color:#8e8e93\">14</span><span style=\"color:#5b5b5f;font-size:58px\">›</span></div><div data-l=\"Identity Documents\" style=\"height:150px;display:flex;align-items:center;gap:38px;padding:0 50px;border-bottom:2px solid #2c2c2e;font:400 54px Inter\"><span style=\"width:70px;text-align:center;font-size:56px;color:#0A84FF\">🪪</span><span style=\"flex:1\">Identity Documents</span><span style=\"color:#8e8e93\">9</span><span style=\"color:#5b5b5f;font-size:58px\">›</span></div><div data-l=\"Receipts\" style=\"height:150px;display:flex;align-items:center;gap:38px;padding:0 50px;border-bottom:2px solid #2c2c2e;font:400 54px Inter\"><span style=\"width:70px;text-align:center;font-size:56px;color:#0A84FF\">🧾</span><span style=\"flex:1\">Receipts</span><span style=\"color:#8e8e93\">37</span><span style=\"color:#5b5b5f;font-size:58px\">›</span></div><div data-l=\"Handwriting\" style=\"height:150px;display:flex;align-items:center;gap:38px;padding:0 50px;border-bottom:2px solid #2c2c2e;font:400 54px Inter\"><span style=\"width:70px;text-align:center;font-size:56px;color:#0A84FF\">✎</span><span style=\"flex:1\">Handwriting</span><span style=\"color:#8e8e93\">61</span><span style=\"color:#5b5b5f;font-size:58px\">›</span></div><div data-l=\"QR Codes\" style=\"height:150px;display:flex;align-items:center;gap:38px;padding:0 50px;border-bottom:2px solid #2c2c2e;font:400 54px Inter\"><span style=\"width:70px;text-align:center;font-size:56px;color:#0A84FF\">▣</span><span style=\"flex:1\">QR Codes</span><span style=\"color:#8e8e93\">8</span><span style=\"color:#5b5b5f;font-size:58px\">›</span></div></div></div>",
+   "tapa": {
+    "Identity Documents": {
+     "go": "ids95"
+    },
+    "Recently Deleted": {
+     "go": "rd95"
+    }
+   }
+  },
+  "ids95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:190px;display:flex;justify-content:space-between;align-items:center\"><div><div style=\"font:700 84px Inter;letter-spacing:-1.5px\">Identity Documents</div><div style=\"font:400 40px Inter;color:#8e8e93;margin-top:8px\">9 items</div></div></div><div style=\"position:absolute;left:0;right:0;top:430px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_cartao.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/carteira_docs.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_passaporte.png) center/cover\"></div><div data-l=\"Picture 4\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/carteira_real.png) center/cover\"></div><div data-l=\"Picture 5\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/tres_cartoes.png) center/cover\"></div><div data-l=\"Picture 6\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/cartao_branco.png) center/cover\"></div><div data-l=\"Picture 7\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/cartao_verso95.png) center/cover\"></div><div data-l=\"Picture 8\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/carteira_perdida.png) center/cover\"></div><div data-l=\"Picture 9\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_passaporte.png) center/cover\"></div></div>",
+   "tapa": {
+    "Picture 1": {
+     "go": "aberta95"
+    }
+   }
+  },
+  "searchm95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div data-l=\"Search field\" style=\"position:absolute;left:46px;right:46px;top:200px;height:136px;border-radius:68px;background:#2c2c2e;display:flex;align-items:center;padding:0 44px;font:500 60px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>medicare</span><span style=\"width:6px;height:68px;background:#0A84FF;margin-left:-16px\"></span></div><div style=\"position:absolute;left:50px;top:396px;font:600 52px Inter\">Photos <span style=\"color:#8e8e93;font-weight:400\">· 5 results</span></div><div style=\"position:absolute;left:0;right:0;top:500px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/cartao_branco.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_cartao.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_form.png) center/cover\"></div><div data-l=\"Picture 4\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/carteira_real.png) center/cover\"></div><div data-l=\"Picture 5\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/tres_cartoes.png) center/cover\"></div></div>"
+  },
+  "searchp95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div data-l=\"Search field\" style=\"position:absolute;left:46px;right:46px;top:200px;height:136px;border-radius:68px;background:#2c2c2e;display:flex;align-items:center;padding:0 44px;font:500 60px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>password</span><span style=\"width:6px;height:68px;background:#0A84FF;margin-left:-16px\"></span></div><div style=\"position:absolute;left:50px;top:396px;font:600 52px Inter\">Photos <span style=\"color:#8e8e93;font-weight:400\">· 6 results</span></div><div style=\"position:absolute;left:0;right:0;top:500px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/foto_caderno.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_nota.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/roteador95.png) center/cover\"></div><div data-l=\"Picture 4\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/caderno.png) center/cover\"></div><div data-l=\"Picture 5\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/codigo_tela.png) center/cover\"></div><div data-l=\"Picture 6\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_carta.png) center/cover\"></div></div>"
+  },
+  "searchv95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div data-l=\"Search field\" style=\"position:absolute;left:46px;right:46px;top:200px;height:136px;border-radius:68px;background:#2c2c2e;display:flex;align-items:center;padding:0 44px;font:500 60px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>visa</span><span style=\"width:6px;height:68px;background:#0A84FF;margin-left:-16px\"></span></div><div style=\"position:absolute;left:50px;top:396px;font:600 52px Inter\">Photos <span style=\"color:#8e8e93;font-weight:400\">· 4 results</span></div><div style=\"position:absolute;left:0;right:0;top:500px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/cartao_frente.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/cartao_verso95.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/carteira_aberta.png) center/cover\"></div><div data-l=\"Picture 4\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/vale_presente.png) center/cover\"></div></div>"
+  },
+  "rd95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:190px;display:flex;justify-content:space-between;align-items:center\"><div><div style=\"font:700 84px Inter;letter-spacing:-1.5px\">Recently Deleted</div><div style=\"font:400 40px Inter;color:#8e8e93;margin-top:8px\">Kept for up to 30 days</div></div><div data-l=\"Select\" style=\"height:132px;min-width:132px;border-radius:66px;background:rgba(120,120,128,.34);display:flex;align-items:center;justify-content:center;font:500 50px Inter;padding:0 34px;\">Select</div></div><div style=\"position:absolute;left:0;right:0;top:430px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_cartao.png) center/cover\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;font:600 38px Inter;background:linear-gradient(transparent,rgba(0,0,0,.8))\">29 days</div></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_passaporte.png) center/cover\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;font:600 38px Inter;background:linear-gradient(transparent,rgba(0,0,0,.8))\">29 days</div></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/neto_foto.png) center/cover\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;font:600 38px Inter;background:linear-gradient(transparent,rgba(0,0,0,.8))\">29 days</div></div><div data-l=\"Picture 4\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/foto_caderno.png) center/cover\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;font:600 38px Inter;background:linear-gradient(transparent,rgba(0,0,0,.8))\">29 days</div></div><div data-l=\"Picture 5\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/cheque_mesa.png) center/cover\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;font:600 38px Inter;background:linear-gradient(transparent,rgba(0,0,0,.8))\">29 days</div></div><div data-l=\"Picture 6\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/tres_cartoes.png) center/cover\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;font:600 38px Inter;background:linear-gradient(transparent,rgba(0,0,0,.8))\">29 days</div></div><div data-l=\"Picture 7\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/quadrado_pontos.png) center/cover\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;font:600 38px Inter;background:linear-gradient(transparent,rgba(0,0,0,.8))\">29 days</div></div><div data-l=\"Picture 8\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_remedio.png) center/cover\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;font:600 38px Inter;background:linear-gradient(transparent,rgba(0,0,0,.8))\">29 days</div></div><div data-l=\"Picture 9\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_form.png) center/cover\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;font:600 38px Inter;background:linear-gradient(transparent,rgba(0,0,0,.8))\">29 days</div></div></div>",
+   "de": [
+    "util95",
+    "Recently Deleted"
+   ],
+   "tapa": {
+    "Select": {
+     "go": "rdsel95"
+    }
+   }
+  },
+  "perm95": {
+   "title": "Photos",
+   "de": [
+    "privacy",
+    "Photos"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Puzzle Cards",
+       "v": "Full Access"
+      },
+      {
+       "l": "Chatter",
+       "v": "Limited Access"
+      },
+      {
+       "l": "Coupons Plus",
+       "v": "Full Access"
+      },
+      {
+       "l": "Recipe Box",
+       "v": "None"
+      }
+     ],
+     "f": "Apps that have requested access to your photos will appear here."
+    }
+   ]
+  },
+  "permapp95": {
+   "title": "Puzzle Cards",
+   "de": [
+    "perm95",
+    "Puzzle Cards"
+   ],
+   "groups": [
+    {
+     "h": "Photo Library Access",
+     "rows": [
+      {
+       "l": "None",
+       "ck": 0
+      },
+      {
+       "l": "Limited Access",
+       "ck": 0
+      },
+      {
+       "l": "Full Access",
+       "ck": 1
+      }
+     ]
+    }
+   ]
+  },
+  "hold95": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(100% 70% at 50% 30%,#2d3a66,#121629 60%,#06070d)\"></div><div data-l=\"Photos\" style=\"position:absolute;left:180px;top:620px;width:250px;height:250px;border-radius:58px;background:#fff;display:flex;align-items:center;justify-content:center\"><svg width=\"190\" height=\"190\" viewBox=\"-50 -50 100 100\"><ellipse cx=\"0\" cy=\"-24\" rx=\"13\" ry=\"22\" transform=\"rotate(0)\" fill=\"#F9A01B\" opacity=\".88\"/><ellipse cx=\"0\" cy=\"-24\" rx=\"13\" ry=\"22\" transform=\"rotate(45)\" fill=\"#F6D32B\" opacity=\".88\"/><ellipse cx=\"0\" cy=\"-24\" rx=\"13\" ry=\"22\" transform=\"rotate(90)\" fill=\"#A6CE39\" opacity=\".88\"/><ellipse cx=\"0\" cy=\"-24\" rx=\"13\" ry=\"22\" transform=\"rotate(135)\" fill=\"#3FB54A\" opacity=\".88\"/><ellipse cx=\"0\" cy=\"-24\" rx=\"13\" ry=\"22\" transform=\"rotate(180)\" fill=\"#26A9E0\" opacity=\".88\"/><ellipse cx=\"0\" cy=\"-24\" rx=\"13\" ry=\"22\" transform=\"rotate(225)\" fill=\"#4A66B0\" opacity=\".88\"/><ellipse cx=\"0\" cy=\"-24\" rx=\"13\" ry=\"22\" transform=\"rotate(270)\" fill=\"#8E5BA6\" opacity=\".88\"/><ellipse cx=\"0\" cy=\"-24\" rx=\"13\" ry=\"22\" transform=\"rotate(315)\" fill=\"#EE3E54\" opacity=\".88\"/></svg></div><div style=\"position:absolute;left:180px;top:920px;width:800px;border-radius:60px;background:rgba(54,54,58,.97);overflow:hidden\"><div data-l=\"Edit Home Screen\" style=\"height:158px;padding:0 56px;font:400 54px/158px Inter;border-bottom:2px solid #4a4a4d;color:#fff\">Edit Home Screen</div><div data-l=\"Share App\" style=\"height:158px;padding:0 56px;font:400 54px/158px Inter;border-bottom:2px solid #4a4a4d;color:#fff\">Share App</div><div data-l=\"Require Face ID\" style=\"height:158px;padding:0 56px;font:400 54px/158px Inter;border-bottom:2px solid #4a4a4d;color:#fff\">Require Face ID</div><div data-l=\"Remove App\" style=\"height:158px;padding:0 56px;font:400 54px/158px Inter;border-bottom:2px solid #4a4a4d;color:#FF453A\">Remove App</div></div>"
+  },
+  "notelock95": {
+   "title": "Password",
+   "app": "Notes",
+   "groups": [
+    {
+     "h": "Settings, Apps, Notes, Password",
+     "rows": [
+      {
+       "l": "Use Device Passcode",
+       "ck": 0
+      },
+      {
+       "l": "Use Custom Password",
+       "ck": 1
+      }
+     ],
+     "f": "If you forget your custom password, Apple can’t help you open the note."
+    }
+   ]
+  },
+  "conv95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Messages",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;top:190px;left:0;right:0;text-align:center\"><div style=\"width:330px;height:330px;border-radius:165px;background:url(FOTOS/filha95.png) center/250%;margin:0 auto\"></div><div style=\"font:700 76px Inter;margin-top:26px\">Linda</div></div><div style=\"position:absolute;left:0;right:0;top:760px;display:flex;justify-content:center;gap:14px;font:600 46px Inter\"><div data-l=\"Info\" style=\"height:112px;line-height:112px;padding:0 44px;border-radius:56px;background:#48484a\">Info</div><div data-l=\"Photos\" style=\"height:112px;line-height:112px;padding:0 44px;border-radius:56px;background:#1c1c1e\">Photos</div><div data-l=\"Links\" style=\"height:112px;line-height:112px;padding:0 44px;border-radius:56px;background:#1c1c1e\">Links</div><div data-l=\"Documents\" style=\"height:112px;line-height:112px;padding:0 44px;border-radius:56px;background:#1c1c1e\">Documents</div></div><div style=\"position:absolute;left:40px;right:40px;top:960px;background:#1c1c1e;border-radius:56px\"><div style=\"height:156px;padding:0 50px;font:400 52px/156px Inter;border-bottom:2px solid #2c2c2e\">Hide Alerts</div><div style=\"height:156px;padding:0 50px;font:400 52px/156px Inter;border-bottom:2px solid #2c2c2e\">Send Read Receipts</div><div style=\"height:156px;padding:0 50px;font:400 52px/156px Inter;border-bottom:2px solid #2c2c2e\">Share My Location</div></div>",
+   "tapa": {
+    "Photos": {
+     "go": "convph95"
+    }
+   }
+  },
+  "convph95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Messages",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;top:190px;left:0;right:0;text-align:center\"><div style=\"width:330px;height:330px;border-radius:165px;background:url(FOTOS/filha95.png) center/250%;margin:0 auto\"></div><div style=\"font:700 76px Inter;margin-top:26px\">Linda</div></div><div style=\"position:absolute;right:50px;top:180px\"><div data-l=\"Edit\" style=\"height:132px;min-width:132px;border-radius:66px;background:rgba(120,120,128,.34);display:flex;align-items:center;justify-content:center;font:500 50px Inter;padding:0 34px;\">Edit</div></div><div style=\"position:absolute;left:0;right:0;top:760px;display:flex;justify-content:center;gap:14px;font:600 46px Inter\"><div data-l=\"Info\" style=\"height:112px;line-height:112px;padding:0 44px;border-radius:56px;background:#1c1c1e\">Info</div><div data-l=\"Photos\" style=\"height:112px;line-height:112px;padding:0 44px;border-radius:56px;background:#48484a\">Photos</div><div data-l=\"Links\" style=\"height:112px;line-height:112px;padding:0 44px;border-radius:56px;background:#1c1c1e\">Links</div><div data-l=\"Documents\" style=\"height:112px;line-height:112px;padding:0 44px;border-radius:56px;background:#1c1c1e\">Documents</div></div><div style=\"position:absolute;left:0;right:0;top:930px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_bolo.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_cartao.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_varanda.png) center/cover\"></div><div data-l=\"Picture 4\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/bebe.png) center/cover\"></div><div data-l=\"Picture 5\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/cartao_verso95.png) center/cover\"></div><div data-l=\"Picture 6\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/cachorro.png) center/cover\"></div><div data-l=\"Picture 7\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/igreja_bebe.png) center/cover\"></div><div data-l=\"Picture 8\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_form.png) center/cover\"></div><div data-l=\"Picture 9\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/neto_foto.png) center/cover\"></div></div>",
+   "tapa": {
+    "Edit": {
+     "go": "convm95"
+    }
+   }
+  },
+  "msgrd95": {
+   "title": "Recently Deleted",
+   "app": "Messages",
+   "groups": [
+    {
+     "f": "Messages stay here for up to 30 days.",
+     "rows": [
+      {
+       "l": "Linda",
+       "v": "29 days"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Delete"
+      },
+      {
+       "l": "Recover"
+      }
+     ]
+    }
+   ],
+   "abre": "show"
+  },
+  "sdp95": {
+   "title": "Stolen Device Protection",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Stolen Device Protection",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "h": "Require Security Delay",
+     "rows": [
+      {
+       "l": "Away from Familiar Locations",
+       "ck": 1
+      },
+      {
+       "l": "Always",
+       "ck": 0
+      }
+     ]
+    }
+   ]
+  },
+  "settings": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular"
+      },
+      {
+       "l": "Personal Hotspot",
+       "ic": "hotspot",
+       "v": "Off"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility"
+      },
+      {
+       "l": "Action Button",
+       "ic": "actionbutton"
+      },
+      {
+       "l": "Apple Intelligence & Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera"
+      },
+      {
+       "l": "Control Center",
+       "ic": "controlcenter"
+      },
+      {
+       "l": "Display & Brightness",
+       "ic": "display"
+      },
+      {
+       "l": "Home Screen & App Library",
+       "ic": "homescreen"
+      },
+      {
+       "l": "Search",
+       "ic": "search"
+      },
+      {
+       "l": "StandBy",
+       "ic": "standby"
+      },
+      {
+       "l": "Wallpaper",
+       "ic": "wallpaper"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Notifications",
+       "ic": "notifications"
+      },
+      {
+       "l": "Sounds & Haptics",
+       "ic": "sounds"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus"
+      },
+      {
+       "l": "Screen Time",
+       "ic": "screentime"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Face ID & Passcode",
+       "ic": "faceid"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Game Center",
+       "ic": "gamecenter"
+      },
+      {
+       "l": "iCloud",
+       "ic": "icloud"
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "ic": "wallet"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Apps",
+       "ic": "apps"
+      }
+     ]
+    }
+   ],
+   "app": "Settings"
+  },
+  "home": {
+   "tipo": "home",
+   "apps": [
+    [
+     "mail",
+     "Mail"
+    ],
+    [
+     "calendar",
+     "Calendar"
+    ],
+    [
+     "photos",
+     "Photos"
+    ],
+    [
+     "camera",
+     "Camera"
+    ],
+    [
+     "clock",
+     "Clock"
+    ],
+    [
+     "weather",
+     "Weather"
+    ],
+    [
+     "notes",
+     "Notes"
+    ],
+    [
+     "maps",
+     "Maps"
+    ],
+    [
+     "settings",
+     "Settings"
+    ],
+    [
+     "appstore",
+     "App Store"
+    ],
+    [
+     "magnifier",
+     "Magnifier"
+    ],
+    [
+     "translate",
+     "Translate"
+    ],
+    [
+     "health",
+     "Health"
+    ],
+    [
+     "walletapp",
+     "Wallet"
+    ],
+    [
+     "findmy",
+     "Find My"
+    ],
+    [
+     "passwords",
+     "Passwords"
+    ]
+   ],
+   "dock": [
+    [
+     "phone",
+     "Phone"
+    ],
+    [
+     "safari",
+     "Safari"
+    ],
+    [
+     "messages",
+     "Messages"
+    ],
+    [
+     "music",
+     "Music"
+    ]
+   ]
+  },
+  "loja95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div data-l=\"Search field\" style=\"position:absolute;left:46px;right:46px;top:200px;height:136px;border-radius:68px;background:#2c2c2e;display:flex;align-items:center;padding:0 44px;font:500 60px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>hardware</span><span style=\"width:6px;height:68px;background:#0A84FF;margin-left:-16px\"></span></div><div style=\"position:absolute;left:50px;top:396px;font:600 52px Inter\">Photos <span style=\"color:#8e8e93;font-weight:400\">· 3 results</span></div><div style=\"position:absolute;left:0;right:0;top:500px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/loja_antiga.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/madeireira.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/balcao_chaveiro.png) center/cover\"></div></div>"
+  },
+  "bolo95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div data-l=\"Search field\" style=\"position:absolute;left:46px;right:46px;top:200px;height:136px;border-radius:68px;background:#2c2c2e;display:flex;align-items:center;padding:0 44px;font:500 60px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>birthday cake</span><span style=\"width:6px;height:68px;background:#0A84FF;margin-left:-16px\"></span></div><div style=\"position:absolute;left:50px;top:396px;font:600 52px Inter\">Photos <span style=\"color:#8e8e93;font-weight:400\">· 6 results</span></div><div style=\"position:absolute;left:0;right:0;top:500px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_bolo.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/bolo_vela.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/neto_foto.png) center/cover\"></div><div data-l=\"Picture 4\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/neta_cartao.png) center/cover\"></div><div data-l=\"Picture 5\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/bebe.png) center/cover\"></div><div data-l=\"Picture 6\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/festa_surpresa.png) center/cover\"></div></div>"
+  },
+  "licenca95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div data-l=\"Search field\" style=\"position:absolute;left:46px;right:46px;top:200px;height:136px;border-radius:68px;background:#2c2c2e;display:flex;align-items:center;padding:0 44px;font:500 60px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>license</span><span style=\"width:6px;height:68px;background:#0A84FF;margin-left:-16px\"></span></div><div style=\"position:absolute;left:50px;top:396px;font:600 52px Inter\">Photos <span style=\"color:#8e8e93;font-weight:400\">· 4 results</span></div><div style=\"position:absolute;left:0;right:0;top:500px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_cartao.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/carteira_real.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/carteira_docs.png) center/cover\"></div><div data-l=\"Picture 4\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/carteira_perdida.png) center/cover\"></div></div>"
+  },
+  "passaporte95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div data-l=\"Search field\" style=\"position:absolute;left:46px;right:46px;top:200px;height:136px;border-radius:68px;background:#2c2c2e;display:flex;align-items:center;padding:0 44px;font:500 60px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>passport</span><span style=\"width:6px;height:68px;background:#0A84FF;margin-left:-16px\"></span></div><div style=\"position:absolute;left:50px;top:396px;font:600 52px Inter\">Photos <span style=\"color:#8e8e93;font-weight:400\">· 3 results</span></div><div style=\"position:absolute;left:0;right:0;top:500px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_passaporte.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/casal_aeroporto.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/carteira_docs.png) center/cover\"></div></div>"
+  },
+  "baixa95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div data-l=\"Search field\" style=\"position:absolute;left:46px;right:46px;top:200px;height:136px;border-radius:68px;background:#2c2c2e;display:flex;align-items:center;padding:0 44px;font:500 60px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>discharge</span><span style=\"width:6px;height:68px;background:#0A84FF;margin-left:-16px\"></span></div><div style=\"position:absolute;left:50px;top:396px;font:600 52px Inter\">Photos <span style=\"color:#8e8e93;font-weight:400\">· 3 results</span></div><div style=\"position:absolute;left:0;right:0;top:500px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_carta.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/papelada.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/pulseira.png) center/cover\"></div></div>"
+  },
+  "seguro95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div data-l=\"Search field\" style=\"position:absolute;left:46px;right:46px;top:200px;height:136px;border-radius:68px;background:#2c2c2e;display:flex;align-items:center;padding:0 44px;font:500 60px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>insurance</span><span style=\"width:6px;height:68px;background:#0A84FF;margin-left:-16px\"></span></div><div style=\"position:absolute;left:50px;top:396px;font:600 52px Inter\">Photos <span style=\"color:#8e8e93;font-weight:400\">· 5 results</span></div><div style=\"position:absolute;left:0;right:0;top:500px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/tres_cartoes.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/carteira_real.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_form.png) center/cover\"></div><div data-l=\"Picture 4\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_carta.png) center/cover\"></div><div data-l=\"Picture 5\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_cartao.png) center/cover\"></div></div>"
+  },
+  "codigo95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div data-l=\"Search field\" style=\"position:absolute;left:46px;right:46px;top:200px;height:136px;border-radius:68px;background:#2c2c2e;display:flex;align-items:center;padding:0 44px;font:500 60px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>code</span><span style=\"width:6px;height:68px;background:#0A84FF;margin-left:-16px\"></span></div><div style=\"position:absolute;left:50px;top:396px;font:600 52px Inter\">Photos <span style=\"color:#8e8e93;font-weight:400\">· 4 results</span></div><div style=\"position:absolute;left:0;right:0;top:500px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/codigo_tela.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/roteador95.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_nota.png) center/cover\"></div><div data-l=\"Picture 4\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/painel_alarme.png) center/cover\"></div></div>"
+  },
+  "pin95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div data-l=\"Search field\" style=\"position:absolute;left:46px;right:46px;top:200px;height:136px;border-radius:68px;background:#2c2c2e;display:flex;align-items:center;padding:0 44px;font:500 60px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>PIN</span><span style=\"width:6px;height:68px;background:#0A84FF;margin-left:-16px\"></span></div><div style=\"position:absolute;left:50px;top:396px;font:600 52px Inter\">Photos <span style=\"color:#8e8e93;font-weight:400\">· 3 results</span></div><div style=\"position:absolute;left:0;right:0;top:500px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_carta.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_nota.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/carta_banco.png) center/cover\"></div></div>"
+  },
+  "alarme95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div data-l=\"Search field\" style=\"position:absolute;left:46px;right:46px;top:200px;height:136px;border-radius:68px;background:#2c2c2e;display:flex;align-items:center;padding:0 44px;font:500 60px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>alarm</span><span style=\"width:6px;height:68px;background:#0A84FF;margin-left:-16px\"></span></div><div style=\"position:absolute;left:50px;top:396px;font:600 52px Inter\">Photos <span style=\"color:#8e8e93;font-weight:400\">· 3 results</span></div><div style=\"position:absolute;left:0;right:0;top:500px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/painel_alarme.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/garagem.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_nota.png) center/cover\"></div></div>"
+  },
+  "deposito95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div data-l=\"Search field\" style=\"position:absolute;left:46px;right:46px;top:200px;height:136px;border-radius:68px;background:#2c2c2e;display:flex;align-items:center;padding:0 44px;font:500 60px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>deposit</span><span style=\"width:6px;height:68px;background:#0A84FF;margin-left:-16px\"></span></div><div style=\"position:absolute;left:50px;top:396px;font:600 52px Inter\">Photos <span style=\"color:#8e8e93;font-weight:400\">· 5 results</span></div><div style=\"position:absolute;left:0;right:0;top:500px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/cheque_mesa.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/mao_cheque.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/balcao_cheque.png) center/cover\"></div><div data-l=\"Picture 4\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_extrato.png) center/cover\"></div><div data-l=\"Picture 5\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_carta.png) center/cover\"></div></div>"
+  },
+  "saldo95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div data-l=\"Search field\" style=\"position:absolute;left:46px;right:46px;top:200px;height:136px;border-radius:68px;background:#2c2c2e;display:flex;align-items:center;padding:0 44px;font:500 60px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>balance</span><span style=\"width:6px;height:68px;background:#0A84FF;margin-left:-16px\"></span></div><div style=\"position:absolute;left:50px;top:396px;font:600 52px Inter\">Photos <span style=\"color:#8e8e93;font-weight:400\">· 4 results</span></div><div style=\"position:absolute;left:0;right:0;top:500px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_extrato.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/codigo_tela.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_carta.png) center/cover\"></div><div data-l=\"Picture 4\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/papelada.png) center/cover\"></div></div>"
+  },
+  "embarque95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div data-l=\"Search field\" style=\"position:absolute;left:46px;right:46px;top:200px;height:136px;border-radius:68px;background:#2c2c2e;display:flex;align-items:center;padding:0 44px;font:500 60px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>boarding</span><span style=\"width:6px;height:68px;background:#0A84FF;margin-left:-16px\"></span></div><div style=\"position:absolute;left:50px;top:396px;font:600 52px Inter\">Photos <span style=\"color:#8e8e93;font-weight:400\">· 4 results</span></div><div style=\"position:absolute;left:0;right:0;top:500px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/quadrado_pontos.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/aeroporto.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/aviao_janela.png) center/cover\"></div><div data-l=\"Picture 4\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/painel_voos.png) center/cover\"></div></div>"
+  },
+  "hotel95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div data-l=\"Search field\" style=\"position:absolute;left:46px;right:46px;top:200px;height:136px;border-radius:68px;background:#2c2c2e;display:flex;align-items:center;padding:0 44px;font:500 60px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>hotel</span><span style=\"width:6px;height:68px;background:#0A84FF;margin-left:-16px\"></span></div><div style=\"position:absolute;left:50px;top:396px;font:600 52px Inter\">Photos <span style=\"color:#8e8e93;font-weight:400\">· 4 results</span></div><div style=\"position:absolute;left:0;right:0;top:500px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_hotel.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/selfie_praia.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/mala95.png) center/cover\"></div><div data-l=\"Picture 4\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_extrato.png) center/cover\"></div></div>"
+  },
+  "ingresso95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div data-l=\"Search field\" style=\"position:absolute;left:46px;right:46px;top:200px;height:136px;border-radius:68px;background:#2c2c2e;display:flex;align-items:center;padding:0 44px;font:500 60px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>ticket</span><span style=\"width:6px;height:68px;background:#0A84FF;margin-left:-16px\"></span></div><div style=\"position:absolute;left:50px;top:396px;font:600 52px Inter\">Photos <span style=\"color:#8e8e93;font-weight:400\">· 3 results</span></div><div style=\"position:absolute;left:0;right:0;top:500px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_ingresso.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/beisebol_publico.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/quadrado_pontos.png) center/cover\"></div></div>"
+  },
+  "farmacia95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div data-l=\"Search field\" style=\"position:absolute;left:46px;right:46px;top:200px;height:136px;border-radius:68px;background:#2c2c2e;display:flex;align-items:center;padding:0 44px;font:500 60px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>pharmacy</span><span style=\"width:6px;height:68px;background:#0A84FF;margin-left:-16px\"></span></div><div style=\"position:absolute;left:50px;top:396px;font:600 52px Inter\">Photos <span style=\"color:#8e8e93;font-weight:400\">· 4 results</span></div><div style=\"position:absolute;left:0;right:0;top:500px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_remedio.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/frasco95.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/farmacia95.png) center/cover\"></div><div data-l=\"Picture 4\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_extrato.png) center/cover\"></div></div>"
+  },
+  "chave95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div data-l=\"Search field\" style=\"position:absolute;left:46px;right:46px;top:200px;height:136px;border-radius:68px;background:#2c2c2e;display:flex;align-items:center;padding:0 44px;font:500 60px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>key</span><span style=\"width:6px;height:68px;background:#0A84FF;margin-left:-16px\"></span></div><div style=\"position:absolute;left:50px;top:396px;font:600 52px Inter\">Photos <span style=\"color:#8e8e93;font-weight:400\">· 6 results</span></div><div style=\"position:absolute;left:0;right:0;top:500px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/chave_mesa.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/casal_casa.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/molho_chaves.png) center/cover\"></div><div data-l=\"Picture 4\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/chaveiro_parede.png) center/cover\"></div><div data-l=\"Picture 5\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/vaso_flor.png) center/cover\"></div><div data-l=\"Picture 6\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/envelope_chaves.png) center/cover\"></div></div>"
+  },
+  "bib95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/bebe.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/cachorro.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/casa_praia.png) center/cover\"></div><div data-l=\"Picture 4\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_varanda.png) center/cover\"></div><div data-l=\"Picture 5\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_cartao.png) center/cover\"></div><div data-l=\"Picture 6\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_bolo.png) center/cover\"></div><div data-l=\"Picture 7\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/navio.png) center/cover\"></div><div data-l=\"Picture 8\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/sanduiche.png) center/cover\"></div><div data-l=\"Picture 9\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/neto_foto.png) center/cover\"></div><div data-l=\"Picture 10\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/igreja_bebe.png) center/cover\"></div><div data-l=\"Picture 11\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_carta.png) center/cover\"></div><div data-l=\"Picture 12\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/beisebol_neto.png) center/cover\"></div><div data-l=\"Picture 13\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/gato_prato.png) center/cover\"></div><div data-l=\"Picture 14\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/casamento95.png) center/cover\"></div><div data-l=\"Picture 15\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_nota.png) center/cover\"></div><div data-l=\"Picture 16\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/cabana.png) center/cover\"></div><div data-l=\"Picture 17\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/almoco_casal.png) center/cover\"></div><div data-l=\"Picture 18\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/farmacia95.png) center/cover\"></div></div><div style=\"position:absolute;left:0;right:0;top:0;height:420px;background:linear-gradient(rgba(0,0,0,.85),transparent)\"></div><div style=\"position:absolute;left:50px;right:50px;top:190px;display:flex;justify-content:space-between;align-items:center\"><div><div style=\"font:700 84px Inter;letter-spacing:-1.5px\">Library</div><div style=\"font:400 40px Inter;color:#8e8e93;margin-top:8px\">4,012 items</div></div></div><div style=\"position:absolute;left:46px;right:46px;bottom:110px;display:flex;justify-content:space-between\"><div style=\"display:flex;height:150px;border-radius:75px;background:rgba(60,60,64,.94);padding:12px;font:600 46px Inter;align-items:center\"><div data-l=\"Library\" style=\"padding:0 50px;height:126px;line-height:126px;border-radius:63px;background:rgba(255,255,255,.2);color:#fff\">Library</div><div data-l=\"Collections\" style=\"padding:0 50px;height:126px;line-height:126px;border-radius:63px;\">Collections</div></div><div data-l=\"Search\" style=\"width:150px;height:150px;border-radius:75px;background:rgba(60,60,64,.94);display:flex;align-items:center;justify-content:center\"><svg width=\"74\" height=\"74\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#fff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg></div></div>",
+   "tapa": {
+    "Search": {
+     "go": "bolo95"
+    },
+    "Collections": {
+     "go": "col95"
+    }
+   }
+  },
+  "col95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:190px;display:flex;justify-content:space-between;align-items:center\"><div><div style=\"font:700 84px Inter;letter-spacing:-1.5px\">Collections</div><div style=\"font:400 40px Inter;color:#8e8e93;margin-top:8px\"></div></div></div><div style=\"position:absolute;left:0;right:0;top:400px\"><div style=\"font:700 62px Inter;margin:0 50px 18px\">Media Types</div><div style=\"background:#1c1c1e;border-radius:56px;margin:0 40px 60px;overflow:hidden\"><div data-l=\"Videos\" style=\"height:150px;display:flex;align-items:center;gap:38px;padding:0 50px;border-bottom:2px solid #2c2c2e;font:400 54px Inter\"><span style=\"width:70px;text-align:center;font-size:56px;color:#0A84FF\">▦</span><span style=\"flex:1\">Videos</span><span style=\"color:#8e8e93\">212</span><span style=\"color:#5b5b5f;font-size:58px\">›</span></div><div data-l=\"Selfies\" style=\"height:150px;display:flex;align-items:center;gap:38px;padding:0 50px;border-bottom:2px solid #2c2c2e;font:400 54px Inter\"><span style=\"width:70px;text-align:center;font-size:56px;color:#0A84FF\">◉</span><span style=\"flex:1\">Selfies</span><span style=\"color:#8e8e93\">96</span><span style=\"color:#5b5b5f;font-size:58px\">›</span></div><div data-l=\"Screenshots\" style=\"height:150px;display:flex;align-items:center;gap:38px;padding:0 50px;border-bottom:2px solid #2c2c2e;font:400 54px Inter\"><span style=\"width:70px;text-align:center;font-size:56px;color:#0A84FF\">⛶</span><span style=\"flex:1\">Screenshots</span><span style=\"color:#8e8e93\">341</span><span style=\"color:#5b5b5f;font-size:58px\">›</span></div><div data-l=\"Portrait\" style=\"height:150px;display:flex;align-items:center;gap:38px;padding:0 50px;border-bottom:2px solid #2c2c2e;font:400 54px Inter\"><span style=\"width:70px;text-align:center;font-size:56px;color:#0A84FF\">◐</span><span style=\"flex:1\">Portrait</span><span style=\"color:#8e8e93\">88</span><span style=\"color:#5b5b5f;font-size:58px\">›</span></div></div><div data-l=\"Utilities\" style=\"font:700 62px Inter;margin:0 50px 18px\">Utilities <span style=\"color:#8e8e93\">›</span></div><div style=\"background:#1c1c1e;border-radius:56px;margin:0 40px;overflow:hidden\"><div data-l=\"Hidden\" style=\"height:150px;display:flex;align-items:center;gap:38px;padding:0 50px;border-bottom:2px solid #2c2c2e;font:400 54px Inter\"><span style=\"width:70px;text-align:center;font-size:56px;color:#0A84FF\">👁</span><span style=\"flex:1\">Hidden</span><svg width=\"46\" height=\"46\" viewBox=\"0 0 24 24\"><rect x=\"5\" y=\"11\" width=\"14\" height=\"10\" rx=\"2.6\" fill=\"#8e8e93\"/><path d=\"M8 11V8a4 4 0 0 1 8 0v3\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.3\"/></svg><span style=\"color:#5b5b5f;font-size:58px\">›</span></div><div data-l=\"Recently Deleted\" style=\"height:150px;display:flex;align-items:center;gap:38px;padding:0 50px;border-bottom:2px solid #2c2c2e;font:400 54px Inter\"><span style=\"width:70px;text-align:center;font-size:56px;color:#0A84FF\">🗑</span><span style=\"flex:1\">Recently Deleted</span><svg width=\"46\" height=\"46\" viewBox=\"0 0 24 24\"><rect x=\"5\" y=\"11\" width=\"14\" height=\"10\" rx=\"2.6\" fill=\"#8e8e93\"/><path d=\"M8 11V8a4 4 0 0 1 8 0v3\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.3\"/></svg><span style=\"color:#5b5b5f;font-size:58px\">›</span></div><div data-l=\"Duplicates\" style=\"height:150px;display:flex;align-items:center;gap:38px;padding:0 50px;border-bottom:2px solid #2c2c2e;font:400 54px Inter\"><span style=\"width:70px;text-align:center;font-size:56px;color:#0A84FF\">⧉</span><span style=\"flex:1\">Duplicates</span><span style=\"color:#8e8e93\">14</span><span style=\"color:#5b5b5f;font-size:58px\">›</span></div><div data-l=\"Identity Documents\" style=\"height:150px;display:flex;align-items:center;gap:38px;padding:0 50px;border-bottom:2px solid #2c2c2e;font:400 54px Inter\"><span style=\"width:70px;text-align:center;font-size:56px;color:#0A84FF\">🪪</span><span style=\"flex:1\">Identity Documents</span><span style=\"color:#8e8e93\">9</span><span style=\"color:#5b5b5f;font-size:58px\">›</span></div></div></div><div style=\"position:absolute;left:46px;right:46px;bottom:110px;display:flex;justify-content:space-between\"><div style=\"display:flex;height:150px;border-radius:75px;background:rgba(60,60,64,.94);padding:12px;font:600 46px Inter;align-items:center\"><div data-l=\"Library\" style=\"padding:0 50px;height:126px;line-height:126px;border-radius:63px;\">Library</div><div data-l=\"Collections\" style=\"padding:0 50px;height:126px;line-height:126px;border-radius:63px;background:rgba(255,255,255,.2);color:#fff\">Collections</div></div><div data-l=\"Search\" style=\"width:150px;height:150px;border-radius:75px;background:rgba(60,60,64,.94);display:flex;align-items:center;justify-content:center\"><svg width=\"74\" height=\"74\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#fff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg></div></div>",
+   "tapa": {
+    "Utilities": {
+     "go": "util95"
+    }
+   }
+  },
+  "prints95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:190px;display:flex;justify-content:space-between;align-items:center\"><div><div style=\"font:700 84px Inter;letter-spacing:-1.5px\">Screenshots</div><div style=\"font:400 40px Inter;color:#8e8e93;margin-top:8px\">341 items</div></div></div><div style=\"position:absolute;left:0;right:0;top:430px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/codigo_tela.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/computador_mesa.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/nuvem.png) center/cover\"></div><div data-l=\"Picture 4\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/codigo_tela.png) center/cover\"></div><div data-l=\"Picture 5\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/baralho.png) center/cover\"></div><div data-l=\"Picture 6\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/quadrado_pontos.png) center/cover\"></div><div data-l=\"Picture 7\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/computador_mesa.png) center/cover\"></div><div data-l=\"Picture 8\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/codigo_tela.png) center/cover\"></div><div data-l=\"Picture 9\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/nuvem.png) center/cover\"></div></div>"
+  },
+  "aberta95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:190px;text-align:center;font:600 50px Inter\">June 14, 2021</div><div style=\"position:absolute;left:0;right:0;top:480px;height:1400px;background:url(FOTOS/snap_cartao.png) center/cover\"></div><div style=\"position:absolute;left:60px;right:60px;bottom:130px;display:flex;justify-content:space-between\"><div data-l=\"Share\" style=\"height:132px;min-width:132px;border-radius:66px;background:rgba(120,120,128,.34);display:flex;align-items:center;justify-content:center;font:500 50px Inter;padding:0 34px;\"><svg width=\"60\" height=\"64\" viewBox=\"0 0 24 26\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 16V3M8 6.500l4-4 4 4M7 10H4v13h16V10h-3\"/></svg></div><div data-l=\"Favorite\" style=\"height:132px;min-width:132px;border-radius:66px;background:rgba(120,120,128,.34);display:flex;align-items:center;justify-content:center;font:500 50px Inter;padding:0 34px;\">♡</div><div data-l=\"Info\" style=\"height:132px;min-width:132px;border-radius:66px;background:rgba(120,120,128,.34);display:flex;align-items:center;justify-content:center;font:500 50px Inter;padding:0 34px;\">ⓘ</div><div data-l=\"Trash\" style=\"height:132px;min-width:132px;border-radius:66px;background:rgba(120,120,128,.34);display:flex;align-items:center;justify-content:center;font:500 50px Inter;padding:0 34px;\"><svg width=\"64\" height=\"64\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 6.5h16M9 6.5V4h6v2.5M6 6.5l1 14h10l1-14M10 10v7M14 10v7\"/></svg></div></div>",
+   "tapa": {
+    "Trash": {
+     "menu": [
+      "!Delete Photo",
+      "Cancel"
+     ],
+     "x": 330,
+     "y": 1960
+    }
+   }
+  },
+  "rdsel95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:190px;display:flex;justify-content:space-between;align-items:center\"><div><div style=\"font:700 84px Inter;letter-spacing:-1.5px\">Recently Deleted</div><div style=\"font:400 40px Inter;color:#8e8e93;margin-top:8px\">9 selected</div></div><div data-l=\"Cancel\" style=\"height:132px;min-width:132px;border-radius:66px;background:rgba(120,120,128,.34);display:flex;align-items:center;justify-content:center;font:500 50px Inter;padding:0 34px;\">Cancel</div></div><div style=\"position:absolute;left:0;right:0;top:430px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_cartao.png) center/cover\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;font:600 38px Inter;background:linear-gradient(transparent,rgba(0,0,0,.8))\">29 days</div><div style=\"position:absolute;right:14px;bottom:14px;width:62px;height:62px;border-radius:31px;background:#0A84FF;border:4px solid #fff;font:700 36px Inter;display:flex;align-items:center;justify-content:center\">✓</div></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_passaporte.png) center/cover\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;font:600 38px Inter;background:linear-gradient(transparent,rgba(0,0,0,.8))\">29 days</div><div style=\"position:absolute;right:14px;bottom:14px;width:62px;height:62px;border-radius:31px;background:#0A84FF;border:4px solid #fff;font:700 36px Inter;display:flex;align-items:center;justify-content:center\">✓</div></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/foto_caderno.png) center/cover\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;font:600 38px Inter;background:linear-gradient(transparent,rgba(0,0,0,.8))\">29 days</div><div style=\"position:absolute;right:14px;bottom:14px;width:62px;height:62px;border-radius:31px;background:#0A84FF;border:4px solid #fff;font:700 36px Inter;display:flex;align-items:center;justify-content:center\">✓</div></div><div data-l=\"Picture 4\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/cheque_mesa.png) center/cover\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;font:600 38px Inter;background:linear-gradient(transparent,rgba(0,0,0,.8))\">29 days</div><div style=\"position:absolute;right:14px;bottom:14px;width:62px;height:62px;border-radius:31px;background:#0A84FF;border:4px solid #fff;font:700 36px Inter;display:flex;align-items:center;justify-content:center\">✓</div></div><div data-l=\"Picture 5\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/tres_cartoes.png) center/cover\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;font:600 38px Inter;background:linear-gradient(transparent,rgba(0,0,0,.8))\">29 days</div><div style=\"position:absolute;right:14px;bottom:14px;width:62px;height:62px;border-radius:31px;background:#0A84FF;border:4px solid #fff;font:700 36px Inter;display:flex;align-items:center;justify-content:center\">✓</div></div><div data-l=\"Picture 6\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/quadrado_pontos.png) center/cover\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;font:600 38px Inter;background:linear-gradient(transparent,rgba(0,0,0,.8))\">29 days</div><div style=\"position:absolute;right:14px;bottom:14px;width:62px;height:62px;border-radius:31px;background:#0A84FF;border:4px solid #fff;font:700 36px Inter;display:flex;align-items:center;justify-content:center\">✓</div></div><div data-l=\"Picture 7\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_remedio.png) center/cover\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;font:600 38px Inter;background:linear-gradient(transparent,rgba(0,0,0,.8))\">29 days</div><div style=\"position:absolute;right:14px;bottom:14px;width:62px;height:62px;border-radius:31px;background:#0A84FF;border:4px solid #fff;font:700 36px Inter;display:flex;align-items:center;justify-content:center\">✓</div></div><div data-l=\"Picture 8\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_form.png) center/cover\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;font:600 38px Inter;background:linear-gradient(transparent,rgba(0,0,0,.8))\">29 days</div><div style=\"position:absolute;right:14px;bottom:14px;width:62px;height:62px;border-radius:31px;background:#0A84FF;border:4px solid #fff;font:700 36px Inter;display:flex;align-items:center;justify-content:center\">✓</div></div><div data-l=\"Picture 9\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_carta.png) center/cover\"><div style=\"position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;font:600 38px Inter;background:linear-gradient(transparent,rgba(0,0,0,.8))\">29 days</div><div style=\"position:absolute;right:14px;bottom:14px;width:62px;height:62px;border-radius:31px;background:#0A84FF;border:4px solid #fff;font:700 36px Inter;display:flex;align-items:center;justify-content:center\">✓</div></div></div><div style=\"position:absolute;left:50px;right:50px;bottom:130px;display:flex;justify-content:space-between\"><div data-l=\"Delete All\" style=\"height:132px;min-width:132px;border-radius:66px;background:rgba(120,120,128,.34);display:flex;align-items:center;justify-content:center;font:500 50px Inter;padding:0 34px;\"><span style=\"color:#FF453A\">Delete All</span></div><div data-l=\"Recover All\" style=\"height:132px;min-width:132px;border-radius:66px;background:rgba(120,120,128,.34);display:flex;align-items:center;justify-content:center;font:500 50px Inter;padding:0 34px;\">Recover All</div></div>"
+  },
+  "senhas95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Passwords",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:190px;display:flex;justify-content:space-between;align-items:center\"><div><div style=\"font:700 84px Inter;letter-spacing:-1.5px\">Passwords</div><div style=\"font:400 40px Inter;color:#8e8e93;margin-top:8px\"></div></div></div><div style=\"position:absolute;left:40px;right:40px;top:440px;display:grid;grid-template-columns:1fr 1fr;gap:34px\"><div data-l=\"All\" style=\"height:290px;border-radius:52px;background:#1c1c1e;padding:40px 44px;position:relative\"><div style=\"width:96px;height:96px;border-radius:48px;background:#0A84FF;display:flex;align-items:center;justify-content:center;font:700 52px Inter\">🔑</div><div style=\"position:absolute;right:44px;top:44px;font:700 64px Inter\">46</div><div style=\"font:600 48px Inter;color:#aeaeb2;margin-top:34px\">All</div></div><div data-l=\"Passkeys\" style=\"height:290px;border-radius:52px;background:#1c1c1e;padding:40px 44px;position:relative\"><div style=\"width:96px;height:96px;border-radius:48px;background:#30D158;display:flex;align-items:center;justify-content:center;font:700 52px Inter\">👤</div><div style=\"position:absolute;right:44px;top:44px;font:700 64px Inter\">3</div><div style=\"font:600 48px Inter;color:#aeaeb2;margin-top:34px\">Passkeys</div></div><div data-l=\"Codes\" style=\"height:290px;border-radius:52px;background:#1c1c1e;padding:40px 44px;position:relative\"><div style=\"width:96px;height:96px;border-radius:48px;background:#FFD60A;display:flex;align-items:center;justify-content:center;font:700 52px Inter\">⏱</div><div style=\"position:absolute;right:44px;top:44px;font:700 64px Inter\">5</div><div style=\"font:600 48px Inter;color:#aeaeb2;margin-top:34px\">Codes</div></div><div data-l=\"Wi-Fi\" style=\"height:290px;border-radius:52px;background:#1c1c1e;padding:40px 44px;position:relative\"><div style=\"width:96px;height:96px;border-radius:48px;background:#32ADE6;display:flex;align-items:center;justify-content:center;font:700 52px Inter\">⌁</div><div style=\"position:absolute;right:44px;top:44px;font:700 64px Inter\">4</div><div style=\"font:600 48px Inter;color:#aeaeb2;margin-top:34px\">Wi-Fi</div></div><div data-l=\"Security\" style=\"height:290px;border-radius:52px;background:#1c1c1e;padding:40px 44px;position:relative\"><div style=\"width:96px;height:96px;border-radius:48px;background:#FF453A;display:flex;align-items:center;justify-content:center;font:700 52px Inter\">!</div><div style=\"position:absolute;right:44px;top:44px;font:700 64px Inter\">2</div><div style=\"font:600 48px Inter;color:#aeaeb2;margin-top:34px\">Security</div></div><div data-l=\"Deleted\" style=\"height:290px;border-radius:52px;background:#1c1c1e;padding:40px 44px;position:relative\"><div style=\"width:96px;height:96px;border-radius:48px;background:#FF9F0A;display:flex;align-items:center;justify-content:center;font:700 52px Inter\">🗑</div><div style=\"position:absolute;right:44px;top:44px;font:700 64px Inter\">1</div><div style=\"font:600 48px Inter;color:#aeaeb2;margin-top:34px\">Deleted</div></div></div>"
+  },
+  "carteira95": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:190px;display:flex;justify-content:space-between;align-items:center\"><div style=\"font:700 96px Inter\">Wallet</div><div data-l=\"Add\" style=\"width:130px;height:130px;border-radius:65px;background:#2c2c2e;display:flex;align-items:center;justify-content:center;font:300 90px Inter\">+</div></div><div style=\"position:absolute;left:85px;top:460px\"><div style=\"width:1000px;height:630px;border-radius:44px;background:linear-gradient(135deg,#1f5fbf,#5aa0ff);position:relative;box-shadow:0 20px 50px rgba(0,0,0,.5);\"><div style=\"position:absolute;left:50px;top:44px;font:700 48px Inter\">Hometown Bank</div><div style=\"position:absolute;left:50px;bottom:44px;font:500 44px Inter\">••••</div><div style=\"position:absolute;right:50px;bottom:40px;font:800 50px Inter;font-style:italic\">DEBIT</div></div></div><div style=\"position:absolute;left:85px;top:620px\"><div style=\"width:1000px;height:630px;border-radius:44px;background:linear-gradient(135deg,#2e7d4f,#7fd19b);position:relative;box-shadow:0 20px 50px rgba(0,0,0,.5);\"><div style=\"position:absolute;left:50px;top:44px;font:700 48px Inter\">Health Spending</div><div style=\"position:absolute;left:50px;bottom:44px;font:500 44px Inter\">••••</div><div style=\"position:absolute;right:50px;bottom:40px;font:800 50px Inter;font-style:italic\">DEBIT</div></div></div><div style=\"position:absolute;left:85px;top:780px\"><div style=\"width:1000px;height:630px;border-radius:44px;background:linear-gradient(135deg,#6b4a2a,#c69a6b);position:relative;box-shadow:0 20px 50px rgba(0,0,0,.5);\"><div style=\"position:absolute;left:50px;top:44px;font:700 48px Inter\">Library Card</div><div style=\"position:absolute;left:50px;bottom:44px;font:500 44px Inter\">Member</div><div style=\"position:absolute;right:50px;bottom:40px;font:800 50px Inter;font-style:italic\">DEBIT</div></div></div><div style=\"position:absolute;left:85px;right:85px;top:1600px;font:400 42px Inter;color:#8e8e93;text-align:center\">Tap + to add a debit or credit card</div>"
+  },
+  "medid95": {
+   "title": "Medical ID",
+   "app": "Health",
+   "groups": [
+    {
+     "h": "Emergency Access",
+     "rows": [
+      {
+       "l": "Show When Locked",
+       "tog": 0
+      },
+      {
+       "l": "Share During Emergency Call",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "h": "Medical ID",
+     "rows": [
+      {
+       "l": "Medications",
+       "v": "Added",
+       "nochev": 1
+      },
+      {
+       "l": "Allergies & Reactions",
+       "v": "Added",
+       "nochev": 1
+      },
+      {
+       "l": "Emergency Contacts",
+       "v": "Linda",
+       "nochev": 1
+      }
+     ]
+    }
+   ]
+  },
+  "loja95b": {
+   "nonav": true,
+   "abre": "show",
+   "app": "App Store",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0;bottom:0;background:url(FOTOS/nuvem.png) center/cover;filter:blur(40px) brightness(.45)\"></div><div data-l=\"Question\" style=\"position:absolute;left:120px;right:120px;top:700px;background:rgba(44,44,46,.97);border-radius:70px;padding:64px 56px 46px;text-align:center\"><div style=\"font:600 56px Inter;line-height:1.28\">This app would like full access to your Photo Library.</div><div style=\"display:flex;gap:10px;margin:44px 0;border-radius:30px;overflow:hidden\"><div style=\"flex:1;aspect-ratio:1;background:url(FOTOS/bebe.png) center/cover\"></div><div style=\"flex:1;aspect-ratio:1;background:url(FOTOS/snap_bolo.png) center/cover\"></div><div style=\"flex:1;aspect-ratio:1;background:url(FOTOS/snap_cartao.png) center/cover\"></div></div><div data-l=\"Limit Access…\" style=\"height:140px;border-radius:70px;background:rgba(120,120,128,.32);font:600 50px Inter;line-height:140px;margin-top:24px\">Limit Access…</div><div data-l=\"Allow Full Access\" style=\"height:140px;border-radius:70px;background:rgba(120,120,128,.32);font:600 50px Inter;line-height:140px;margin-top:24px\">Allow Full Access</div><div data-l=\"Don’t Allow\" style=\"height:140px;border-radius:70px;background:rgba(120,120,128,.32);font:600 50px Inter;line-height:140px;margin-top:24px\">Don’t Allow</div></div>"
+  },
+  "nota95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Notes",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:180px;display:flex;justify-content:space-between\"><div data-l=\"Back\" style=\"height:132px;min-width:132px;border-radius:66px;background:rgba(120,120,128,.34);display:flex;align-items:center;justify-content:center;font:500 50px Inter;padding:0 34px;\">‹</div><div data-l=\"More\" style=\"height:132px;min-width:132px;border-radius:66px;background:rgba(120,120,128,.34);display:flex;align-items:center;justify-content:center;font:500 50px Inter;padding:0 34px;\">•••</div></div><div style=\"position:absolute;left:70px;right:70px;top:420px\"><div data-l=\"Title\" style=\"font:700 92px Inter\">Meatloaf</div><div data-l=\"Number\" style=\"font:400 56px Inter;line-height:1.5;margin-top:50px\">• • • &nbsp; • • &nbsp; • • • •</div></div>",
+   "tapa": {
+    "More": {
+     "go": "notam95"
+    }
+   }
+  },
+  "solta95": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(100% 70% at 50% 30%,#2d3a66,#121629 60%,#06070d)\"></div><div data-l=\"Photos\" style=\"position:absolute;left:180px;top:620px;width:250px;height:250px;border-radius:58px;background:#fff;display:flex;align-items:center;justify-content:center\"><svg width=\"190\" height=\"190\" viewBox=\"-50 -50 100 100\"><ellipse cx=\"0\" cy=\"-24\" rx=\"13\" ry=\"22\" transform=\"rotate(0)\" fill=\"#F9A01B\" opacity=\".88\"/><ellipse cx=\"0\" cy=\"-24\" rx=\"13\" ry=\"22\" transform=\"rotate(45)\" fill=\"#F6D32B\" opacity=\".88\"/><ellipse cx=\"0\" cy=\"-24\" rx=\"13\" ry=\"22\" transform=\"rotate(90)\" fill=\"#A6CE39\" opacity=\".88\"/><ellipse cx=\"0\" cy=\"-24\" rx=\"13\" ry=\"22\" transform=\"rotate(135)\" fill=\"#3FB54A\" opacity=\".88\"/><ellipse cx=\"0\" cy=\"-24\" rx=\"13\" ry=\"22\" transform=\"rotate(180)\" fill=\"#26A9E0\" opacity=\".88\"/><ellipse cx=\"0\" cy=\"-24\" rx=\"13\" ry=\"22\" transform=\"rotate(225)\" fill=\"#4A66B0\" opacity=\".88\"/><ellipse cx=\"0\" cy=\"-24\" rx=\"13\" ry=\"22\" transform=\"rotate(270)\" fill=\"#8E5BA6\" opacity=\".88\"/><ellipse cx=\"0\" cy=\"-24\" rx=\"13\" ry=\"22\" transform=\"rotate(315)\" fill=\"#EE3E54\" opacity=\".88\"/></svg></div><div style=\"position:absolute;left:180px;top:920px;width:800px;border-radius:60px;background:rgba(54,54,58,.97);overflow:hidden\"><div data-l=\"Edit Home Screen\" style=\"height:158px;padding:0 56px;font:400 54px/158px Inter;border-bottom:2px solid #4a4a4d;color:#fff\">Edit Home Screen</div><div data-l=\"Share App\" style=\"height:158px;padding:0 56px;font:400 54px/158px Inter;border-bottom:2px solid #4a4a4d;color:#fff\">Share App</div><div data-l=\"Don’t Require Face ID\" style=\"height:158px;padding:0 56px;font:400 54px/158px Inter;border-bottom:2px solid #4a4a4d;color:#fff\">Don’t Require Face ID</div><div data-l=\"Remove App\" style=\"height:158px;padding:0 56px;font:400 54px/158px Inter;border-bottom:2px solid #4a4a4d;color:#FF453A\">Remove App</div></div>"
+  },
+  "trava95": {
+   "title": "Auto-Lock",
+   "abre": "show",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "30 Seconds",
+       "ck": 0
+      },
+      {
+       "l": "1 Minute",
+       "ck": 0
+      },
+      {
+       "l": "2 Minutes",
+       "ck": 0
+      },
+      {
+       "l": "3 Minutes",
+       "ck": 0
+      },
+      {
+       "l": "4 Minutes",
+       "ck": 0
+      },
+      {
+       "l": "5 Minutes",
+       "ck": 1
+      },
+      {
+       "l": "Never",
+       "ck": 0
+      }
+     ]
+    }
+   ]
+  },
+  "pede95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Messages",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div data-l=\"Linda\" style=\"position:absolute;top:150px;left:300px;right:300px;text-align:center\"><div style=\"width:150px;height:150px;border-radius:75px;background:url(FOTOS/filha95.png) center/300%;margin:0 auto\"></div><div style=\"font:600 46px Inter;margin-top:14px\">Linda ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:480px\"><div class=\"when\">Apr 2</div><div class=\"bub in\">Mom, can you send me your Medicare card?</div><div class=\"bub out\">Sure, honey. One second.</div></div><div style=\"position:absolute;left:150px;right:46px;bottom:110px;height:116px;border-radius:58px;border:3px solid #3a3a3c;padding:0 44px;display:flex;align-items:center;font:400 48px Inter;color:#8e8e93\">iMessage</div>"
+  },
+  "copia95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Messages",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div data-l=\"Linda\" style=\"position:absolute;top:150px;left:300px;right:300px;text-align:center\"><div style=\"width:150px;height:150px;border-radius:75px;background:url(FOTOS/filha95.png) center/300%;margin:0 auto\"></div><div style=\"font:600 46px Inter;margin-top:14px\">Linda ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:480px\"><div class=\"when\">Apr 2</div><div class=\"bub in\">Mom, can you send me your Medicare card?</div><div class=\"bub out\">Sure, honey.</div><div class=\"bub out\" style=\"width:560px;height:400px;padding:0;background:url(FOTOS/snap_cartao.png) center/cover\"></div><div class=\"bub out\" style=\"width:560px;height:400px;padding:0;background:url(FOTOS/cartao_verso95.png) center/cover\"></div><div class=\"bub in\">Got it, thanks!</div></div><div style=\"position:absolute;left:150px;right:46px;bottom:110px;height:116px;border-radius:58px;border:3px solid #3a3a3c;padding:0 44px;display:flex;align-items:center;font:400 48px Inter;color:#8e8e93\">iMessage</div>",
+   "tapa": {
+    "Linda": {
+     "go": "conv95"
+    }
+   }
+  },
+  "dela95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Messages",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div data-l=\"Mom\" style=\"position:absolute;top:150px;left:300px;right:300px;text-align:center\"><div style=\"width:150px;height:150px;border-radius:75px;background:url(FOTOS/senhora_envia.png) center/300%;margin:0 auto\"></div><div style=\"font:600 46px Inter;margin-top:14px\">Mom ›</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:480px\"><div class=\"when\">Apr 2</div><div class=\"bub out\">Mom, can you send me your Medicare card?</div><div class=\"bub in\">Sure, honey.</div><div class=\"bub in\" style=\"width:560px;height:400px;padding:0;background:url(FOTOS/snap_cartao.png) center/cover\"></div><div class=\"bub in\" style=\"width:560px;height:400px;padding:0;background:url(FOTOS/cartao_verso95.png) center/cover\"></div><div class=\"bub out\">Got it, thanks!</div></div><div style=\"position:absolute;left:150px;right:46px;bottom:110px;height:116px;border-radius:58px;border:3px solid #3a3a3c;padding:0 44px;display:flex;align-items:center;font:400 48px Inter;color:#8e8e93\">iMessage</div>"
+  },
+  "convsel95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Messages",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;top:190px;left:0;right:0;text-align:center\"><div style=\"width:330px;height:330px;border-radius:165px;background:url(FOTOS/filha95.png) center/250%;margin:0 auto\"></div><div style=\"font:700 76px Inter;margin-top:26px\">Linda</div></div><div style=\"position:absolute;right:50px;top:180px\"><div data-l=\"Cancel\" style=\"height:132px;min-width:132px;border-radius:66px;background:rgba(120,120,128,.34);display:flex;align-items:center;justify-content:center;font:500 50px Inter;padding:0 34px;\">Cancel</div></div><div style=\"position:absolute;left:0;right:0;top:760px;display:flex;justify-content:center;gap:14px;font:600 46px Inter\"><div data-l=\"Info\" style=\"height:112px;line-height:112px;padding:0 44px;border-radius:56px;background:#1c1c1e\">Info</div><div data-l=\"Photos\" style=\"height:112px;line-height:112px;padding:0 44px;border-radius:56px;background:#48484a\">Photos</div><div data-l=\"Links\" style=\"height:112px;line-height:112px;padding:0 44px;border-radius:56px;background:#1c1c1e\">Links</div><div data-l=\"Documents\" style=\"height:112px;line-height:112px;padding:0 44px;border-radius:56px;background:#1c1c1e\">Documents</div></div><div style=\"position:absolute;left:0;right:0;top:930px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_bolo.png) center/cover\"><div style=\"position:absolute;right:14px;bottom:14px;width:66px;height:66px;border-radius:33px;border:4px solid #fff;font:700 38px Inter;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.25)\"></div></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_cartao.png) center/cover\"><div style=\"position:absolute;right:14px;bottom:14px;width:66px;height:66px;border-radius:33px;border:4px solid #fff;font:700 38px Inter;display:flex;align-items:center;justify-content:center;background:#0A84FF\">✓</div></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_varanda.png) center/cover\"><div style=\"position:absolute;right:14px;bottom:14px;width:66px;height:66px;border-radius:33px;border:4px solid #fff;font:700 38px Inter;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.25)\"></div></div><div data-l=\"Picture 4\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/bebe.png) center/cover\"><div style=\"position:absolute;right:14px;bottom:14px;width:66px;height:66px;border-radius:33px;border:4px solid #fff;font:700 38px Inter;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.25)\"></div></div><div data-l=\"Picture 5\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/cartao_verso95.png) center/cover\"><div style=\"position:absolute;right:14px;bottom:14px;width:66px;height:66px;border-radius:33px;border:4px solid #fff;font:700 38px Inter;display:flex;align-items:center;justify-content:center;background:#0A84FF\">✓</div></div><div data-l=\"Picture 6\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/cachorro.png) center/cover\"><div style=\"position:absolute;right:14px;bottom:14px;width:66px;height:66px;border-radius:33px;border:4px solid #fff;font:700 38px Inter;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.25)\"></div></div><div data-l=\"Picture 7\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/igreja_bebe.png) center/cover\"><div style=\"position:absolute;right:14px;bottom:14px;width:66px;height:66px;border-radius:33px;border:4px solid #fff;font:700 38px Inter;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.25)\"></div></div><div data-l=\"Picture 8\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_form.png) center/cover\"><div style=\"position:absolute;right:14px;bottom:14px;width:66px;height:66px;border-radius:33px;border:4px solid #fff;font:700 38px Inter;display:flex;align-items:center;justify-content:center;background:#0A84FF\">✓</div></div><div data-l=\"Picture 9\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/neto_foto.png) center/cover\"><div style=\"position:absolute;right:14px;bottom:14px;width:66px;height:66px;border-radius:33px;border:4px solid #fff;font:700 38px Inter;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.25)\"></div></div></div><div style=\"position:absolute;right:60px;bottom:130px\"><div data-l=\"Trash\" style=\"height:132px;min-width:132px;border-radius:66px;background:rgba(120,120,128,.34);display:flex;align-items:center;justify-content:center;font:500 50px Inter;padding:0 34px;\"><svg width=\"64\" height=\"64\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 6.5h16M9 6.5V4h6v2.5M6 6.5l1 14h10l1-14M10 10v7M14 10v7\"/></svg></div></div>"
+  },
+  "lista95": {
+   "app": "Messages",
+   "nonav": true,
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "html": "<div style=\"padding:150px 60px 0\"><div style=\"font:700 92px Inter\">Messages</div><div data-l=\"Search\" style=\"height:110px;border-radius:30px;background:#1C1C1E;margin:30px 0;display:flex;align-items:center;padding:0 36px;font:400 46px Inter;color:#8E8E93\">🔍 Search</div><div data-l=\"Mary\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">MH</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Mary</b><span style=\"font:400 38px Inter;color:#8E8E93\">9:41 AM</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Love you Dad, see you Sunday ❤️</div></div></div><div data-l=\"Pharmacy\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">Rx</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Pharmacy</b><span style=\"font:400 38px Inter;color:#8E8E93\">Yesterday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Your prescription is ready for pickup</div></div></div><div data-l=\"Tom\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">TH</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Tom</b><span style=\"font:400 38px Inter;color:#8E8E93\">Yesterday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Did you see the game?</div></div></div><div data-l=\"Bank Alerts\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">BA</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Bank Alerts</b><span style=\"font:400 38px Inter;color:#8E8E93\">Monday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Your statement is available</div></div></div><div data-l=\"Dr. Bennett's Office\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">DB</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Dr. Bennett's Office</b><span style=\"font:400 38px Inter;color:#8E8E93\">Monday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Reminder: appointment Thu 10:30</div></div></div><div data-l=\"Linda\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">LN</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Linda</b><span style=\"font:400 38px Inter;color:#8E8E93\">Sunday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Got it, thanks!</div></div></div></div><div data-l=\"Filter\" style=\"position:absolute;right:50px;top:150px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.34);display:flex;align-items:center;justify-content:center\"><svg width=\"66\" height=\"50\" viewBox=\"0 0 24 18\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"><path d=\"M2 3h20M6 9h12M10 15h4\"/></svg></div>",
+   "tapa": {
+    "Filter": {
+     "go": "listam95"
+    }
+   },
+   "abre": "show"
+  },
+  "enviados95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Mail",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:190px;display:flex;justify-content:space-between;align-items:center\"><div><div style=\"font:700 84px Inter;letter-spacing:-1.5px\">Sent</div><div style=\"font:400 40px Inter;color:#8e8e93;margin-top:8px\"></div></div></div><div style=\"position:absolute;left:0;right:0;top:400px\"><div class=\"mrow\"><b>Linda</b><em>Apr 2</em><i>My card</i><span>Here it is, honey. Front and back.</span></div><div class=\"mrow\"><b>Tax office</b><em>Feb 11</em><i>The form you asked for</i><span>Sent from my iPhone</span></div><div class=\"mrow\"><b>Title company</b><em>Oct 2024</em><i>License, both sides</i><span>Sent from my iPhone</span></div><div class=\"mrow\"><b>Lake cabin</b><em>Jun 2023</em><i>Re: Your reservation</i><span>Here is the card you wanted to see.</span></div><div class=\"mrow\"><b>Travel desk</b><em>Mar 2022</em><i>Passport picture</i><span>Sent from my iPhone</span></div><div class=\"mrow\"><b>Insurance</b><em>Jan 2021</em><i>Re: Documents</i><span>Sent from my iPhone</span></div></div>"
+  },
+  "notam95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Notes",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:50px;right:50px;top:180px;display:flex;justify-content:space-between\"><div data-l=\"Back\" style=\"height:132px;min-width:132px;border-radius:66px;background:rgba(120,120,128,.34);display:flex;align-items:center;justify-content:center;font:500 50px Inter;padding:0 34px;\">‹</div><div data-l=\"More\" style=\"height:132px;min-width:132px;border-radius:66px;background:rgba(120,120,128,.34);display:flex;align-items:center;justify-content:center;font:500 50px Inter;padding:0 34px;\">•••</div></div><div style=\"position:absolute;left:70px;right:70px;top:420px\"><div data-l=\"Title\" style=\"font:700 92px Inter\">Meatloaf</div><div data-l=\"Number\" style=\"font:400 56px Inter;line-height:1.5;margin-top:50px\">• • • &nbsp; • • &nbsp; • • • •</div></div><div style=\"position:absolute;right:50px;top:340px;width:760px;border-radius:60px;background:rgba(54,54,58,.98);overflow:hidden\"><div data-l=\"Scan\" style=\"height:150px;line-height:150px;padding:0 56px;font:400 54px Inter;line-height:150px;border-bottom:2px solid #4a4a4d;color:#fff\">Scan</div><div data-l=\"Pin\" style=\"height:150px;line-height:150px;padding:0 56px;font:400 54px Inter;line-height:150px;border-bottom:2px solid #4a4a4d;color:#fff\">Pin</div><div data-l=\"Lock\" style=\"height:150px;line-height:150px;padding:0 56px;font:400 54px Inter;line-height:150px;border-bottom:2px solid #4a4a4d;color:#fff\">Lock</div><div data-l=\"Delete\" style=\"height:150px;line-height:150px;padding:0 56px;font:400 54px Inter;line-height:150px;border-bottom:2px solid #4a4a4d;color:#FF453A\">Delete</div></div>"
+  },
+  "search95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Photos",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div data-l=\"Search field\" style=\"position:absolute;left:46px;right:46px;top:200px;height:136px;border-radius:68px;background:#2c2c2e;display:flex;align-items:center;padding:0 44px;font:500 60px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>social</span><span style=\"width:6px;height:68px;background:#0A84FF;margin-left:-16px\"></span></div><div style=\"position:absolute;left:50px;top:396px;font:600 52px Inter\">Photos <span style=\"color:#8e8e93;font-weight:400\">· 6 results</span></div><div style=\"position:absolute;left:0;right:0;top:500px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_cartao.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_carta.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_form.png) center/cover\"></div><div data-l=\"Picture 4\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/papelada.png) center/cover\"></div><div data-l=\"Picture 5\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/carta_banco.png) center/cover\"></div><div data-l=\"Picture 6\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_extrato.png) center/cover\"></div></div>"
+  },
+  "convm95": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Messages",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;top:190px;left:0;right:0;text-align:center\"><div style=\"width:330px;height:330px;border-radius:165px;background:url(FOTOS/filha95.png) center/250%;margin:0 auto\"></div><div style=\"font:700 76px Inter;margin-top:26px\">Linda</div></div><div style=\"position:absolute;right:50px;top:180px\"><div data-l=\"Edit\" style=\"height:132px;min-width:132px;border-radius:66px;background:rgba(120,120,128,.34);display:flex;align-items:center;justify-content:center;font:500 50px Inter;padding:0 34px;\">Edit</div></div><div style=\"position:absolute;left:0;right:0;top:760px;display:flex;justify-content:center;gap:14px;font:600 46px Inter\"><div data-l=\"Info\" style=\"height:112px;line-height:112px;padding:0 44px;border-radius:56px;background:#1c1c1e\">Info</div><div data-l=\"Photos\" style=\"height:112px;line-height:112px;padding:0 44px;border-radius:56px;background:#48484a\">Photos</div><div data-l=\"Links\" style=\"height:112px;line-height:112px;padding:0 44px;border-radius:56px;background:#1c1c1e\">Links</div><div data-l=\"Documents\" style=\"height:112px;line-height:112px;padding:0 44px;border-radius:56px;background:#1c1c1e\">Documents</div></div><div style=\"position:absolute;left:0;right:0;top:930px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px\"><div data-l=\"Picture 1\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_bolo.png) center/cover\"></div><div data-l=\"Picture 2\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_cartao.png) center/cover\"></div><div data-l=\"Picture 3\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_varanda.png) center/cover\"></div><div data-l=\"Picture 4\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/bebe.png) center/cover\"></div><div data-l=\"Picture 5\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/cartao_verso95.png) center/cover\"></div><div data-l=\"Picture 6\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/cachorro.png) center/cover\"></div><div data-l=\"Picture 7\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/igreja_bebe.png) center/cover\"></div><div data-l=\"Picture 8\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/snap_form.png) center/cover\"></div><div data-l=\"Picture 9\" style=\"aspect-ratio:1;position:relative;background:url(FOTOS/neto_foto.png) center/cover\"></div></div><div style=\"position:absolute;right:50px;top:330px;width:760px;border-radius:60px;background:rgba(54,54,58,.98);overflow:hidden\"><div data-l=\"Select\" style=\"height:150px;padding:0 56px;font:400 54px/150px Inter;border-bottom:2px solid #4a4a4d\">Select</div></div>"
+  },
+  "listam95": {
+   "app": "Messages",
+   "nonav": true,
+   "cstyle": "padding:0;height:2532px;position:relative",
+   "html": "<div style=\"padding:150px 60px 0\"><div style=\"font:700 92px Inter\">Messages</div><div data-l=\"Search\" style=\"height:110px;border-radius:30px;background:#1C1C1E;margin:30px 0;display:flex;align-items:center;padding:0 36px;font:400 46px Inter;color:#8E8E93\">🔍 Search</div><div data-l=\"Mary\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">MH</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Mary</b><span style=\"font:400 38px Inter;color:#8E8E93\">9:41 AM</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Love you Dad, see you Sunday ❤️</div></div></div><div data-l=\"Pharmacy\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">Rx</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Pharmacy</b><span style=\"font:400 38px Inter;color:#8E8E93\">Yesterday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Your prescription is ready for pickup</div></div></div><div data-l=\"Tom\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">TH</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Tom</b><span style=\"font:400 38px Inter;color:#8E8E93\">Yesterday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Did you see the game?</div></div></div><div data-l=\"Bank Alerts\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">BA</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Bank Alerts</b><span style=\"font:400 38px Inter;color:#8E8E93\">Monday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Your statement is available</div></div></div><div data-l=\"Dr. Bennett's Office\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">DB</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Dr. Bennett's Office</b><span style=\"font:400 38px Inter;color:#8E8E93\">Monday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Reminder: appointment Thu 10:30</div></div></div><div data-l=\"Linda\" style=\"display:flex;gap:34px;padding:30px 0;border-bottom:2px solid #2c2c2e;position:relative\"><div style=\"flex:none;width:130px;height:130px;border-radius:65px;background:#636366;display:flex;align-items:center;justify-content:center;font:600 50px Inter\">LN</div><div style=\"flex:1;min-width:0\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font:600 50px Inter\">Linda</b><span style=\"font:400 38px Inter;color:#8E8E93\">Sunday</span></div><div style=\"font:400 42px Inter;color:#8E8E93;white-space:nowrap;overflow:hidden;text-overflow:ellipsis\">Got it, thanks!</div></div></div></div><div data-l=\"Filter\" style=\"position:absolute;right:50px;top:150px;width:132px;height:132px;border-radius:66px;background:rgba(120,120,128,.34);display:flex;align-items:center;justify-content:center\"><svg width=\"66\" height=\"50\" viewBox=\"0 0 24 18\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"><path d=\"M2 3h20M6 9h12M10 15h4\"/></svg></div><div style=\"position:absolute;right:50px;top:300px;width:760px;border-radius:60px;background:rgba(54,54,58,.98);overflow:hidden\"><div data-l=\"Messages\" style=\"height:150px;padding:0 56px;font:400 54px/150px Inter;border-bottom:2px solid #4a4a4d\">Messages</div><div data-l=\"Unknown Senders\" style=\"height:150px;padding:0 56px;font:400 54px/150px Inter;border-bottom:2px solid #4a4a4d\">Unknown Senders</div><div data-l=\"Spam\" style=\"height:150px;padding:0 56px;font:400 54px/150px Inter;border-bottom:2px solid #4a4a4d\">Spam</div><div data-l=\"Recently Deleted\" style=\"height:150px;padding:0 56px;font:400 54px/150px Inter;border-bottom:2px solid #4a4a4d\">Recently Deleted</div></div>",
+   "abre": "show"
+  }
+ },
+ "cartoes": {
+  "timer": {
+   "titulo": "<style>#card-timer .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-timer .corpo b{font-weight:800}#card-timer .rod{bottom:100px;font-size:50px}</style>Ten minutes",
+   "rod": "Play along on your own phone",
+   "tipo": "texto",
+   "emo": "⏲️",
+   "corpo": "Ten words. <b>Your pictures.</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a1420,#05070c)"
+  },
+  "rule": {
+   "titulo": "<style>#card-rule .col p{font-size:58px}#card-rule .col h5{font-size:66px}#card-rule .rod{bottom:100px;font-size:50px}</style>Before we delete anything",
+   "rod": "We’re after the paperwork, not the memories",
+   "tipo": "compara",
+   "esq": {
+    "t": "DELETE",
+    "itens": [
+     "Pictures of numbers",
+     "Pictures of cards",
+     "Pictures of keys and codes"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "KEEP",
+    "itens": [
+     "Pictures of people",
+     "Pictures of places",
+     "Pictures of the dog"
+    ],
+    "cls": "good"
+   },
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a1420,#05070c)"
+  },
+  "wsj": {
+   "titulo": "<style>#card-wsj .corpo{font-size:104px;line-height:1.28;left:110px;right:110px}#card-wsj .corpo b{font-weight:800}#card-wsj .rod{bottom:100px;font-size:50px}</style>What thieves did",
+   "rod": "Source: Wall Street Journal reporting",
+   "tipo": "texto",
+   "emo": "💳",
+   "corpo": "Four digits from a photo. <b>A credit card in her name.</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a1420,#05070c)"
+  },
+  "ssn": {
+   "titulo": "<style>#card-ssn li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-ssn li em{font-size:61px;margin-top:6px}#card-ssn li span{top:90px}#card-ssn .rod{bottom:100px;font-size:50px}</style>If that number is in a picture",
+   "rod": "Equifax · Experian · TransUnion",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Write it on paper, at home",
+     ""
+    ],
+    [
+     "Delete the picture",
+     ""
+    ],
+    [
+     "Empty Recently Deleted",
+     ""
+    ],
+    [
+     "Freeze your credit",
+     "free, at all three bureaus"
+    ]
+   ],
+   "sub": "Do it in this order",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a1420,#05070c)"
+  },
+  "bureaus": {
+   "titulo": "<style>#card-bureaus li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-bureaus li em{font-size:61px;margin-top:6px}#card-bureaus li span{top:90px}#card-bureaus .rod{bottom:100px;font-size:50px}</style>A credit freeze",
+   "rod": "Three separate requests",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Equifax",
+     ""
+    ],
+    [
+     "Experian",
+     ""
+    ],
+    [
+     "TransUnion",
+     ""
+    ]
+   ],
+   "sub": "Free. You can lift it any time",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a1420,#05070c)"
+  },
+  "med": {
+   "titulo": "<style>#card-med .col p{font-size:58px}#card-med .col h5{font-size:66px}#card-med .rod{bottom:100px;font-size:50px}</style>Your Medicare number",
+   "rod": "Treat it like a credit card",
+   "tipo": "compara",
+   "esq": {
+    "t": "WHO NEEDS IT",
+    "itens": [
+     "Your doctor",
+     "Your pharmacy",
+     "Your hospital"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "WHO DOESN’T",
+    "itens": [
+     "Someone who calls you",
+     "Someone at a booth",
+     "Your photo album"
+    ],
+    "cls": "good"
+   },
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a1420,#05070c)"
+  },
+  "half1": {
+   "titulo": "<style>#card-half1 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-half1 .corpo b{font-weight:800}#card-half1 .rod{bottom:100px;font-size:50px}</style>Five words down",
+   "rod": "How many did you find?",
+   "tipo": "texto",
+   "emo": "⏲️",
+   "corpo": "Five minutes gone. <b>He’s halfway.</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a1420,#05070c)"
+  },
+  "check": {
+   "titulo": "<style>#card-check li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-check li em{font-size:61px;margin-top:6px}#card-check li span{top:90px}#card-check .rod{bottom:100px;font-size:50px}</style>After you deposit by phone",
+   "rod": "Regions suggests about 30 days",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Write “deposited” and the date",
+     ""
+    ],
+    [
+     "Keep it as long as your bank says",
+     ""
+    ],
+    [
+     "Then shred it",
+     ""
+    ],
+    [
+     "Delete the picture, too",
+     ""
+    ]
+   ],
+   "sub": "The paper check",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a1420,#05070c)"
+  },
+  "spark": {
+   "titulo": "<style>#card-spark .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-spark .corpo b{font-weight:800}#card-spark .rod{bottom:100px;font-size:50px}</style>A thief that never touched the phone",
+   "rod": "Source: Kaspersky, reported by BleepingComputer",
+   "tipo": "texto",
+   "emo": "🧩",
+   "corpo": "An app from the store <b>copied every picture</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a1420,#05070c)"
+  },
+  "access": {
+   "titulo": "<style>#card-access .col p{font-size:58px}#card-access .col h5{font-size:66px}#card-access .rod{bottom:100px;font-size:50px}</style>What an app can see",
+   "rod": "Settings › Privacy & Security › Photos",
+   "tipo": "compara",
+   "esq": {
+    "t": "FULL ACCESS",
+    "itens": [
+     "Every picture you own",
+     "The new ones, too"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "LIMITED ACCESS",
+    "itens": [
+     "Only the ones you pick",
+     "Nothing else"
+    ],
+    "cls": "good"
+   },
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a1420,#05070c)"
+  },
+  "keycopy": {
+   "titulo": "<style>#card-keycopy .corpo{font-size:104px;line-height:1.28;left:110px;right:110px}#card-keycopy .corpo b{font-weight:800}#card-keycopy .rod{bottom:100px;font-size:50px}</style>A TV station tried it",
+   "rod": "Source: CBS News Chicago",
+   "tipo": "texto",
+   "emo": "🔑",
+   "corpo": "Two websites. Two pictures. <b>Two keys that worked.</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a1420,#05070c)"
+  },
+  "bins": {
+   "titulo": "<style>#card-bins li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-bins li em{font-size:61px;margin-top:6px}#card-bins li span{top:90px}#card-bins .rod{bottom:100px;font-size:50px}</style>Where your papers should live",
+   "rod": "Four homes, and none of them is Photos",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Passwords",
+     "the Passwords app"
+    ],
+    [
+     "Cards",
+     "Apple Wallet"
+    ],
+    [
+     "Numbers you need",
+     "a locked note"
+    ],
+    [
+     "The originals",
+     "a drawer at home"
+    ]
+   ],
+   "sub": "Not in the photo album",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a1420,#05070c)"
+  },
+  "keep": {
+   "titulo": "<style>#card-keep li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-keep li em{font-size:61px;margin-top:6px}#card-keep li span{top:90px}#card-keep .rod{bottom:100px;font-size:50px}</style>Pictures worth keeping",
+   "rod": "A picture of a thing is fine. A picture of a number isn’t",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "People, all of them",
+     ""
+    ],
+    [
+     "The house and what’s in it",
+     "for insurance"
+    ],
+    [
+     "The car, before the shop",
+     ""
+    ],
+    [
+     "The back of the TV",
+     "for the cables"
+    ]
+   ],
+   "sub": "Please don’t delete these",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a1420,#05070c)"
+  },
+  "two": {
+   "titulo": "<style>#card-two .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-two .corpo b{font-weight:800}#card-two .rod{bottom:100px;font-size:50px}</style>Where the picture still is",
+   "rod": "Two green words: Messages",
+   "tipo": "texto",
+   "emo": "💬",
+   "corpo": "You deleted it <b>here</b>. Not <b>there</b>.",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a1420,#05070c)"
+  },
+  "linda": {
+   "titulo": "<style>#card-linda .bx .m{font-size:66px}#card-linda .bx .m small{font-size:46px}#card-linda .bx .tag{font-size:48px}#card-linda .rod{bottom:100px;font-size:50px}</style>A favor, last spring",
+   "rod": "That picture never left",
+   "tipo": "msgs",
+   "tag": "Messages",
+   "msgs": [
+    {
+     "de": "Linda",
+     "txt": "Mom, can you send me your Medicare card?"
+    },
+    {
+     "txt": "📷 Photo",
+     "lado": "out"
+    },
+    {
+     "de": "Linda",
+     "txt": "Got it, thanks!"
+    }
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a1420,#05070c)"
+  },
+  "summary": {
+   "titulo": "<style>#card-summary li{font-size:58px;padding:45px 40px 45px 150px;margin-bottom:24px;border-radius:34px;min-height:161px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-summary li em{font-size:46px;margin-top:6px}#card-summary li span{top:40px}#card-summary .rod{bottom:100px;font-size:50px}</style>The ten words",
+   "rod": "Then empty Recently Deleted, twice",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "License, and passport",
+     ""
+    ],
+    [
+     "Social, and Medicare",
+     ""
+    ],
+    [
+     "Password, code, and PIN",
+     ""
+    ],
+    [
+     "Deposit, and your bank’s name",
+     ""
+    ],
+    [
+     "Visa, or debit",
+     ""
+    ],
+    [
+     "Boarding, and pharmacy",
+     ""
+    ],
+    [
+     "Key",
+     ""
+    ],
+    [
+     "A name, in Messages",
+     ""
+    ]
+   ],
+   "revelar": 0,
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a1420,#05070c)"
+  },
+  "il1": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il1 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il1 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il1 .corpo b{color:#FFD60A;font-weight:800}#card-il1 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🕵️ 📱 ⏲️",
+   "corpo": "Today, <b>I’m the thief</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il2": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il2 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:290px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il2 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il2 .corpo b{color:#a3260f;font-weight:800}#card-il2 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "9️⃣ 📷 1️⃣ 💬",
+   "corpo": "Nine words in Photos. <b>One somewhere else.</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il3": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il3 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il3 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il3 .corpo b{color:#FFD60A;font-weight:800}#card-il3 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🏪 🪧 🔎",
+   "corpo": "It reads <b>the signs</b>, too",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il4": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il4 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il4 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il4 .corpo b{color:#FFD60A;font-weight:800}#card-il4 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🔎 ⏱️ 😟",
+   "corpo": "He doesn’t scroll. <b>He types.</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il5": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il5 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il5 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il5 .corpo b{color:#FFD60A;font-weight:800}#card-il5 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "👀 🔢 📱",
+   "corpo": "He watched you <b>type it</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il6": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il6 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il6 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il6 .corpo b{color:#a3260f;font-weight:800}#card-il6 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🏦 🔐 🖼️",
+   "corpo": "The bank asks again. <b>The photos don’t.</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il7": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il7 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il7 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il7 .corpo b{color:#FFD60A;font-weight:800}#card-il7 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📱 🔢 🔎",
+   "corpo": "No folder? <b>Type it.</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il8": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il8 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:290px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il8 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il8 .corpo b{color:#FFD60A;font-weight:800}#card-il8 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🪪 🏠 🎂 ✍️",
+   "corpo": "Four things on <b>one little card</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il9": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il9 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il9 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il9 .corpo b{color:#FFD60A;font-weight:800}#card-il9 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🎂 🔑 📞",
+   "corpo": "“For security, <b>your date of birth?</b>”",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il10": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il10 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il10 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il10 .corpo b{color:#a3260f;font-weight:800}#card-il10 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "👶 📜 👵",
+   "corpo": "It isn’t only <b>your</b> name in there",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il11": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il11 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il11 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il11 .corpo b{color:#FFD60A;font-weight:800}#card-il11 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "✈️ 🪪 🤔",
+   "corpo": "“But I <b>need</b> that picture”",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il12": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il12 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il12 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il12 .corpo b{color:#FFD60A;font-weight:800}#card-il12 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📄 📷 👨‍💼",
+   "corpo": "You sent it <b>once</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il13": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il13 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il13 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il13 .corpo b{color:#FFD60A;font-weight:800}#card-il13 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🔘 👇 👀",
+   "corpo": "Check <b>your button</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il14": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il14 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il14 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il14 .corpo b{color:#a3260f;font-weight:800}#card-il14 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🎖️ 📄 🔎",
+   "corpo": "If you served, <b>type discharge</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il15": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il15 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il15 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il15 .corpo b{color:#FFD60A;font-weight:800}#card-il15 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🧊 💳 👵",
+   "corpo": "At our age, how many <b>new cards</b> do you need?",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il16": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il16 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il16 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il16 .corpo b{color:#FFD60A;font-weight:800}#card-il16 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🦵 📦 🧾",
+   "corpo": "A knee brace <b>you never ordered</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il17": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il17 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il17 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il17 .corpo b{color:#FFD60A;font-weight:800}#card-il17 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "✉️ 👓 ☎️",
+   "corpo": "Read <b>that statement</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il18": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il18 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il18 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il18 .corpo b{color:#a3260f;font-weight:800}#card-il18 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🪪 ➕ 💊",
+   "corpo": "The <b>other</b> cards, too",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il19": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il19 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il19 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il19 .corpo b{color:#FFD60A;font-weight:800}#card-il19 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🏥 🪪 📱",
+   "corpo": "They have it <b>on file</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il20": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il20 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il20 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il20 .corpo b{color:#FFD60A;font-weight:800}#card-il20 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📓 📷 🔐",
+   "corpo": "A picture of <b>the notebook</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il21": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il21 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:290px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il21 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il21 .corpo b{color:#FFD60A;font-weight:800}#card-il21 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📓 🏠 📱 ✈️",
+   "corpo": "The notebook <b>left the house</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il22": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il22 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il22 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il22 .corpo b{color:#a3260f;font-weight:800}#card-il22 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🔢 🚪 🚨",
+   "corpo": "Try <b>code</b>, too",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il23": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il23 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il23 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il23 .corpo b{color:#FFD60A;font-weight:800}#card-il23 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📱 📸 🔢",
+   "corpo": "Pictures <b>of the screen</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il24": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il24 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il24 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il24 .corpo b{color:#FFD60A;font-weight:800}#card-il24 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🔢 🔐 🗑️",
+   "corpo": "“Save these codes <b>somewhere safe</b>”",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il25": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il25 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il25 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il25 .corpo b{color:#FFD60A;font-weight:800}#card-il25 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🔑 📱 ✅",
+   "corpo": "The <b>Passwords</b> app",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il26": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il26 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il26 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il26 .corpo b{color:#a3260f;font-weight:800}#card-il26 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🧾 ✍️ 🏦",
+   "corpo": "Everything's <b>on the check</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il27": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il27 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il27 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il27 .corpo b{color:#FFD60A;font-weight:800}#card-il27 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📊 📱 💰",
+   "corpo": "The word <b>balance</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il28": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il28 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il28 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il28 .corpo b{color:#FFD60A;font-weight:800}#card-il28 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🧾 📷 👩",
+   "corpo": "“Did you <b>get my check?</b>”",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il29": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il29 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il29 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il29 .corpo b{color:#FFD60A;font-weight:800}#card-il29 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🛑 ⏲️ 🧩",
+   "corpo": "I have to <b>stop the timer</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il30": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il30 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il30 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il30 .corpo b{color:#a3260f;font-weight:800}#card-il30 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🧩 📤 🖼️",
+   "corpo": "Then it <b>waited for new ones</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il31": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il31 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il31 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il31 .corpo b{color:#FFD60A;font-weight:800}#card-il31 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🪙 🔎 👵",
+   "corpo": "They wanted <b>words in pictures</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il32": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il32 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il32 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il32 .corpo b{color:#FFD60A;font-weight:800}#card-il32 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🏬 ✅ 🤔",
+   "corpo": "It was in <b>the real store</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il33": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il33 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il33 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il33 .corpo b{color:#FFD60A;font-weight:800}#card-il33 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📱 ❓ 👆",
+   "corpo": "The little box <b>asks once</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il34": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il34 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il34 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il34 .corpo b{color:#a3260f;font-weight:800}#card-il34 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🧹 📱 🗑️",
+   "corpo": "Or just <b>delete the app</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il35": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il35 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il35 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il35 .corpo b{color:#FFD60A;font-weight:800}#card-il35 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "💳 🔄 📷",
+   "corpo": "Front <b>and back</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il36": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il36 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il36 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il36 .corpo b{color:#FFD60A;font-weight:800}#card-il36 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "💳 🏦 😬",
+   "corpo": "A debit card <b>is your checking account</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il37": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il37 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il37 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il37 .corpo b{color:#FFD60A;font-weight:800}#card-il37 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🎁 💳 🔢",
+   "corpo": "Gift cards <b>are cash</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il38": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il38 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il38 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il38 .corpo b{color:#a3260f;font-weight:800}#card-il38 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "📱 💳 👋",
+   "corpo": "Wallet shows it <b>without the number</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il39": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il39 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il39 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il39 .corpo b{color:#FFD60A;font-weight:800}#card-il39 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "☎️ 👦 🔧",
+   "corpo": "Next time, <b>call him</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il40": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il40 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il40 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il40 .corpo b{color:#FFD60A;font-weight:800}#card-il40 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "✈️ 🎫 📷",
+   "corpo": "The picture you took <b>because you were happy</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il41": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il41 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il41 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il41 .corpo b{color:#FFD60A;font-weight:800}#card-il41 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🎫 🔳 🗣️",
+   "corpo": "The square <b>says more</b> than the paper",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il42": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il42 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il42 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il42 .corpo b{color:#a3260f;font-weight:800}#card-il42 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🧳 🏠 📅",
+   "corpo": "“We’ll be gone <b>two weeks!</b>”",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il43": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il43 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il43 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il43 .corpo b{color:#FFD60A;font-weight:800}#card-il43 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "7️⃣ ⏲️ 🔎",
+   "corpo": "Three minutes <b>left</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il44": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il44 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il44 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il44 .corpo b{color:#FFD60A;font-weight:800}#card-il44 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "💊 🏷️ 👀",
+   "corpo": "Read <b>the label</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il45": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il45 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il45 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il45 .corpo b{color:#FFD60A;font-weight:800}#card-il45 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "☎️ 💊 😌",
+   "corpo": "He knows <b>your doctor’s name</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il46": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il46 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il46 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il46 .corpo b{color:#a3260f;font-weight:800}#card-il46 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🏥 📿 📷",
+   "corpo": "The <b>hospital bracelet</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il47": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il47 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il47 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il47 .corpo b{color:#FFD60A;font-weight:800}#card-il47 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "💊 📷 🗑️",
+   "corpo": "Use it, then <b>lose it</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il48": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il48 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il48 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il48 .corpo b{color:#FFD60A;font-weight:800}#card-il48 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🧴 ✂️ 🗑️",
+   "corpo": "The <b>empty bottle</b>, too",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il49": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il49 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il49 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il49 .corpo b{color:#FFD60A;font-weight:800}#card-il49 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "❤️ 🚑 📋",
+   "corpo": "There’s <b>a better page</b> for that",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il50": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il50 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il50 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il50 .corpo b{color:#a3260f;font-weight:800}#card-il50 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🔑 🏡 📷",
+   "corpo": "This one <b>has no words</b> on it",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il51": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il51 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il51 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il51 .corpo b{color:#FFD60A;font-weight:800}#card-il51 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🏠 🔑 📦",
+   "corpo": "“Look, <b>our new home!</b>”",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il52": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il52 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il52 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il52 .corpo b{color:#FFD60A;font-weight:800}#card-il52 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🚗 🔢 🏠",
+   "corpo": "Keys, plates, <b>the garage code</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il53": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il53 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il53 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il53 .corpo b{color:#FFD60A;font-weight:800}#card-il53 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🚨 🔢 🧱",
+   "corpo": "The box <b>on the wall</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il54": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il54 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il54 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il54 .corpo b{color:#a3260f;font-weight:800}#card-il54 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🌫️ 🪪 🪪",
+   "corpo": "You took it <b>three times</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il55": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il55 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il55 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il55 .corpo b{color:#FFD60A;font-weight:800}#card-il55 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📱 💻 📲",
+   "corpo": "Gone here, <b>gone everywhere</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il56": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il56 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il56 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il56 .corpo b{color:#FFD60A;font-weight:800}#card-il56 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🙈 📁 🤏",
+   "corpo": "Hidden isn’t <b>a safe</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il57": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il57 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il57 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il57 .corpo b{color:#FFD60A;font-weight:800}#card-il57 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📝 🔒 ✍️",
+   "corpo": "Type the number. <b>Don’t scan it.</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il58": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il58 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il58 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il58 .corpo b{color:#a3260f;font-weight:800}#card-il58 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🥘 🔐 😄",
+   "corpo": "Nobody opens <b>meatloaf</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il59": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il59 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il59 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il59 .corpo b{color:#FFD60A;font-weight:800}#card-il59 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "👶 📱 😌",
+   "corpo": "Hand it over <b>without worrying</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il60": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il60 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il60 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il60 .corpo b{color:#FFD60A;font-weight:800}#card-il60 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🔢 👀 🚪",
+   "corpo": "The passcode <b>still opens it</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il61": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il61 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il61 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il61 .corpo b{color:#FFD60A;font-weight:800}#card-il61 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🚗 📸 🔧",
+   "corpo": "Before you <b>hand over the keys</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il62": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il62 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il62 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il62 .corpo b{color:#a3260f;font-weight:800}#card-il62 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "📺 🔌 📸",
+   "corpo": "The <b>back of the television</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il63": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il63 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il63 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il63 .corpo b{color:#FFD60A;font-weight:800}#card-il63 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "👵 🖼️ 📸",
+   "corpo": "The old ones, <b>in the shoebox</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il64": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il64 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:290px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il64 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il64 .corpo b{color:#FFD60A;font-weight:800}#card-il64 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🍞 ✅ 🔢 ❌",
+   "corpo": "A thing is fine. <b>A number isn’t.</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il65": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il65 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il65 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il65 .corpo b{color:#FFD60A;font-weight:800}#card-il65 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "❓ ❓ ❓",
+   "corpo": "Three quick <b>questions</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il66": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il66 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il66 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il66 .corpo b{color:#a3260f;font-weight:800}#card-il66 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🖥️ 🖨️ 📁",
+   "corpo": "The old computer <b>remembers</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il67": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il67 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il67 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il67 .corpo b{color:#FFD60A;font-weight:800}#card-il67 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "👫 📱 📱",
+   "corpo": "Whose pictures <b>are these?</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il68": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il68 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il68 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il68 .corpo b{color:#FFD60A;font-weight:800}#card-il68 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "😰 📱 🏃",
+   "corpo": "“My phone was <b>stolen last year</b>”",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il69": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il69 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il69 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il69 .corpo b{color:#FFD60A;font-weight:800}#card-il69 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🏛️ 💻 ✅",
+   "corpo": "<b>IdentityTheft.gov</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il70": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il70 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il70 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il70 .corpo b{color:#a3260f;font-weight:800}#card-il70 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🔐 📱 ⏰",
+   "corpo": "Lock it <b>sooner</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il71": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il71 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il71 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il71 .corpo b{color:#FFD60A;font-weight:800}#card-il71 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🧾 👩 📤",
+   "corpo": "Everybody who ever <b>asked</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il72": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il72 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:290px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il72 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il72 .corpo b{color:#FFD60A;font-weight:800}#card-il72 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🖼️ 🗑️ 💬 ✅",
+   "corpo": "Deleted from Photos. <b>Still in Messages.</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il73": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il73 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il73 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il73 .corpo b{color:#FFD60A;font-weight:800}#card-il73 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "👧 💬 🔎",
+   "corpo": "The tenth word is <b>a name</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il74": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il74 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il74 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il74 .corpo b{color:#a3260f;font-weight:800}#card-il74 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "📱 👧 ❗",
+   "corpo": "It’s gone from yours. <b>Not from hers.</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il75": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il75 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il75 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il75 .corpo b{color:#FFD60A;font-weight:800}#card-il75 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📧 📤 💬",
+   "corpo": "<b>Sent</b> mail, too",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il76": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il76 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il76 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il76 .corpo b{color:#FFD60A;font-weight:800}#card-il76 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "☎️ 👩 💛",
+   "corpo": "“Honey, <b>do me a favor</b>”",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il77": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il77 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il77 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il77 .corpo b{color:#FFD60A;font-weight:800}#card-il77 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🗣️ 📞 ✍️",
+   "corpo": "Next time, <b>say it out loud</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il78": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il78 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il78 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il78 .corpo b{color:#a3260f;font-weight:800}#card-il78 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "📅 🎂 📱",
+   "corpo": "Once a year, <b>on your birthday</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il79": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il79 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il79 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il79 .corpo b{color:#FFD60A;font-weight:800}#card-il79 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📱 🔝 🆘",
+   "corpo": "Three letters <b>at the top of the screen</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il80": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il80 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il80 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il80 .corpo b{color:#FFD60A;font-weight:800}#card-il80 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📘 🖨️ ✅",
+   "corpo": "Print it. <b>Tick the boxes.</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  }
+ },
+ "fundo": "radial-gradient(110% 90% at 50% 25%,#3a1420,#05070c)"
+}

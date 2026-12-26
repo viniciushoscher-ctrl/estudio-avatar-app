@@ -1,0 +1,570 @@
+# mesma linguagem do 61 (ver walt/cinema-longo/plano.py); abertura: caso de detetive, telefone tocando no escuro, luz de persiana
+1 . img telefone_noite in "It rings <b>once</b>."
+1 :don't img w_detetive in "<b>Don’t</b><br>call back"
+1 :That#1 img moeda_ralo in "One ring.<br><b>Real money.</b>"
+2 . img telefone_mao in z1.1 "And this one’s<br><b>worse</b>…"
+2 :person fone "The caller<br>is <b>you</b>"
+3 . img w_alo in "Hello? <b>Hello?</b>"
+3 :Just img corredor lento "Nobody."
+4 . img distintivo in "<b>County Sheriff</b>"
+4 :It carimbo FAKE "It <b>isn’t</b>"
+5 . img quadro_pistas esq "None of these<br>is a <b>mistake</b>"
+5 :Each img lupa in "They want<br><b>one small thing</b>"
+6 . fone "One day.<br><b>9 strange calls.</b>"
+6 :We'll img w_detetive dir z1.15 "Like <b>detectives</b>"
+6 :number numero 8 "Catches <b>careful</b> people"
+7 . walt v06/fala-068 I'm Walt. "Walt Harper<small>Walter Harper Tips</small>"
+7 :I've img jantar_toca in "Some of them<br>during <b>supper</b>"
+7 :Let's img quadro_pistas in z1.2 "What did<br>they <b>want</b>?"
+8 . fone
+8 :It img telefone_noite dir z1.15 "<b>3:07 AM</b>"
+8 :By img oculos_noite in
+9 . img janela_noite in "Why <b>hang up</b>?"
+9 :They#1 img anzol in "They want you<br><b>curious</b>"
+9 :Is img foto_filhos in "“Is it one of<br>the <b>kids</b>?”"
+10 . img taximetro in "It charges<br><b>by the minute</b>"
+10 :a img orelhao dir "Like the old<br><b>900 numbers</b>"
+10 :The#2 img jornal_fcc in "FCC: the<br><b>one-ring scam</b>"
+11 . img vitrola in "They keep you<br><b>on the line</b>"
+11 :Or img telefonista in "“<b>Please hold.</b>”"
+11 :Some img taximetro in z1.25 "The <b>meter</b> runs"
+12 . img relogio_parede in "Again <b>tomorrow</b><br>night"
+12 :It's img pescador in "A <b>fishing line</b>"
+12 :All img pescador dir z1.2 "Don’t be<br><b>hungry</b>"
+13 . img globo in "Looks <b>local</b>?"
+13 :Two lista codes 1
+13 :Two#3 lista codes 2
+13+ . walt v08/fala-104
+13+ . qr v08/fala-097
+14 . placar 0/9 "Nine calls. <b>Keep score.</b>"
+14 :make img guardanapo in "Had that one?<br><b>Make a mark</b>"
+14 :At img guardanapo dir z1.2
+15 . img telefone_mao in "Answering is<br><b>free</b>…"
+15 :The#1 img ratoeira in "…calling back<br>is <b>the trap</b>"
+16 . img secretaria78 in "If it matters,<br>they’ll <b>leave a message</b>"
+16 :Your img filha_liga in "Your daughter<br>leaves <b>four</b>"
+16 :Somebody img silhueta in
+17 . img w_acordado78 in "Already<br><b>called back</b>?"
+17 :Hang lista bill 1
+17 :Then lista bill 2
+17 :dispute lista bill 3
+18 . lista bill 4
+18 :If img globo dir z1.2 "Block <b>international</b><br>calls"
+18 :That img porta_fecha in "Closed <b>for good</b>"
+19 . img earl in "My neighbor <b>Earl</b>"
+19 :because img marinheiro in "His grandson’s<br>in the <b>Navy</b>"
+19 :He#1 img earl dir z1.2 "Not foolish.<br>A <b>grandfather</b>."
+20 . img globo esq z1.1 "Family <b>overseas</b>?"
+20 :Save img caderneta in "Save them with<br>a <b>+</b> and a name"
+20 :Then img marinheiro dir z1.15 "Then it shows<br><b>his name</b>"
+21 . fone
+21 :You img w_alo in z1.1 "Hello? …<br><b>Nothing.</b>"
+22 . img janela_noite dir z1.15 "Somebody<br><b>watching</b>?"
+22 :Almost img discador in "Almost always<br>a <b>machine</b>"
+22 :If img callcenter in "First to answer<br>gets a <b>person</b>"
+22 :everyone img corredor in z1.15 "Everyone else:<br><b>silence</b>"
+23 . img w_detetive in "Let me be<br><b>honest</b>"
+23 :Some img discador dir z1.15 "Is it a<br><b>live number</b>?"
+23 :Some#1 img fios in "Or just a<br><b>bad line</b>"
+24 . img lista_telefonica in "You pick up?<br>You’re <b>worth more</b>"
+24 :So img lupa dir z1.2 "Give <b>less</b>"
+25 . numero 3 "seconds, then <b>hang up</b>"
+25 :No img w_alo dir z1.15 "No name.<br>No <b>“who is this?”</b>"
+25 :If#1 img primo in "He’ll try <b>again</b>"
+26 . fone
+26 :It img medico_liga in "Some <b>doctors</b><br>hide it too"
+26 :So img secretaria78 dir z1.15 "Let them talk<br>to <b>the machine</b>"
+27 . img telefone_antigo in "“Harper residence,<br><b>Walter</b> speaking”"
+27 :Today img telefone_antigo dir z1.2 "Today: a<br><b>free sample</b>"
+27 :A#2 img w_alo in z1.2 "Just <b>“hello”</b>"
+28 . fone
+28 :It#1 img ferragens in "The <b>hardware<br>store</b>?"
+29 . img bigode in "It’s called<br><b>neighbor spoofing</b>"
+29 :The img silhueta dir z1.15 "Anywhere in<br><b>the world</b>"
+30 . img vizinhos in "You’d pick up<br>for a <b>neighbor</b>"
+30 :So img bigode dir z1.2 "Local number ≠<br><b>local person</b>"
+31 . img oficina_pneus in "My number’s<br><b>twin</b>"
+31 :So img w_detetive esq z1.1 "Closer to mine?<br><b>Less trust</b>"
+32 . img ferragens dir z1.15 "And the <b>real</b><br>store?"
+32 :Hi img latas_tinta in "“Your <b>paint’s</b> ready”"
+33 . fone
+33 :That's img espelho in "I’m calling<br><b>myself</b>"
+34 . img w_calmo in "First, <b>breathe</b>"
+34 :Nobody's carimbo SAFE "You’re <b>not</b> hacked"
+34 :It's img espelho dir z1.15 "He <b>borrowed</b><br>your face"
+35 . fone "Don’t answer.<br><b>Don’t call back.</b>"
+35 :Call#1 img secretaria78 in z1.2
+35 :It'll img espelho in z1.2 "It’ll <b>never</b><br>be you"
+36 . img homem_bravo in "“Why do you keep<br><b>calling me</b>?”"
+36 :You#2 img w_choque78 in "You <b>never</b> did"
+36 :Somebody img bigode in z1.25 "He’s wearing<br><b>your number</b>"
+37 . img w_calmo dir z1.15 "You don’t have<br>to <b>argue</b>"
+37 :I'm img caderneta dir z1.1 "“Somebody’s using<br><b>my number</b>.”"
+37 :That's img homem_bravo dir z1.2
+38 . img secretaria78 esq z1.1 "Say it on your<br><b>greeting</b>"
+38 :And img chuva_passa in "Don’t <b>change</b><br>your number"
+38 :In img chuva_passa dir z1.2 "It <b>passes</b>"
+39 . walt v05/fala-034 Scammers change their tricks all the time, so one switch is never the whole plan.
+40 . fone
+40 :A img carro_velho in "“Your <b>warranty</b>…”"
+40 :Press fone "Press <b>1</b>.<br>Or press <b>2</b>."
+41 . img botao in "“Take me<br><b>off the list</b>”"
+41 :If img callcenter dir z1.15 "They don’t<br>follow <b>rules</b>"
+41 :The#1 img lista_telefonica dir z1.2 "Leaving = <br><b>getting on it</b>"
+42 . lista botao 1
+42 :A lista botao 2
+42 :And lista botao 3
+42 :The#2 carimbo HANG&nbsp;UP "FTC: don’t press <b>anything</b>"
+43 . img robo_voz in "Some are<br><b>computers</b> now"
+43 :You're img robo_voz dir z1.2 "Nobody there<br>to be <b>rude</b> to"
+44 . img irma78 in "My sister can’t<br><b>hang up</b>"
+44 :One lista polite 1
+44 :Two lista polite 2
+44 :Three#1 lista polite 3
+45 . img irma78 dir z1.15 "The trick is<br>the <b>period</b>"
+45 :You img fone_gancho in "Say it <b>once</b>.<br>Put it down."
+45 :And#1 img w_calmo in z1.1 "Not <b>your</b> job"
+46 . fone
+46 :That's img bandeira in "Your phone’s<br><b>little flag</b>"
+46 :Sometimes img dentista in "Sometimes it’s<br>the <b>dentist</b>"
+47 . fone
+47 :Your img w_choque78 dir z1.15 "Your stomach<br><b>drops</b>"
+47 :since img anos70 in "Nothing wrong<br>since <b>1971</b>"
+48 . img bigode esq z1.1 "It works for<br><b>names</b> too"
+48 :A fone "Just a<br><b>label</b>"
+48 :It#1 img distintivo dir z1.2 "Not a <b>badge</b>"
+49 . img silhueta in z1.2 "“There’s a<br><b>warrant</b>”"
+49 :Real carimbo FAKE "Officers don’t do <b>that</b>"
+49 :There's#1 img cartao_presente in "No warrant ends<br>with a <b>gift card</b>"
+50 . img fone_gancho dir z1.15 "“I’ll <b>call the<br>office</b> back”"
+50 :Then img correspondencia in "Find the number<br><b>yourself</b>"
+50 :They#1 img delegacia in "They have a<br><b>coffee machine</b>"
+51 . img enfermeira_falsa in "“<b>Medicare</b><br>calling”"
+51 :or img joelheira in "A <b>“free”</b> brace"
+51 :Medicare#1 carimbo FAKE "Medicare won’t call <b>out of the blue</b>"
+51 :Tell img correspondencia dir z1.15 "“<b>Mail</b> it to me”"
+52 . img cartao_verso in "Trust the one<br><b>on your card</b>"
+52 :Not img silhueta dir z1.25 "Not the one<br><b>he reads</b> you"
+53 . fone
+53 :When img coracao in "Your heart<br><b>jumps</b>"
+53 :Somebody img hospital78 in
+54 . img lua_cama in "A <b>second call</b><br>can ring through"
+54 :If numero 3 "minutes: call <b>twice</b>, it rings"
+55 . fone
+55 :If img filha_liga dir z1.15 "She calls <b>twice</b>"
+55 :But img silhueta esq z1.1 "So do <b>they</b>"
+56 . fone "Settings › Focus ›<br>Do Not Disturb ›<br><b>People</b>"
+56 :Look img w_detetive in z1.25 "Look at the<br><b>number</b> first"
+57 . img familia_mesa in "Tell your<br><b>family</b>"
+57 :Then img lua_cama dir z1.2 "Sleep. They can<br>still <b>reach you</b>"
+58 . fone
+58 :You#1 img w_calmo dir z1.25 "You did it<br>all <b>right</b>…"
+58 :And#1 img secretaria78 in z1.3 "…and there’s<br><b>a message</b>"
+59 . img fita_cortada in "It starts in<br>the <b>middle</b>"
+59 :This img correspondencia esq z1.1 "“<b>Final notice</b>”"
+59 :And#1 img relogio_parede in z1.2
+60 . img fita_cortada dir z1.2 "The beginning<br><b>never existed</b>"
+60 :A img quebra_cabeca in "You fill in<br>the <b>other half</b>"
+60 :Taxes. img contas in "Taxes?<br>A <b>hospital bill</b>?"
+61 . img senhora_caneta in "It catches<br><b>careful</b> people"
+61 :It#1 img senhora_caneta dir z1.15 "It feels<br><b>responsible</b>"
+61 :And#1 img ratoeira dir z1.2 "You walk<br><b>right in</b>"
+62 . img w_detetive in z1.15 "The <b>second half</b><br>of the rule"
+62 :And img cartao_verso dir z1.15 "Call the number<br>you <b>already have</b>"
+62 :The#5 img caderneta in z1.2 "Card. Bill.<br><b>Address book.</b>"
+63 . img contas in z1.15 "Electric company?"
+63 :Get img correspondencia in z1.2 "Use the number<br>on the <b>last bill</b>"
+63 :If img fita_cortada in z1.25 "No name?<br>It’s <b>nobody</b>"
+64 . img contas dir z1.2 "What if I<br><b>do</b> owe?"
+64 :Then img correspondencia dir z1.25 "“Send it<br><b>in writing</b>”"
+64 :Don't img caixa_correio in "Don’t give<br>an <b>address</b>"
+65 . fone
+66 . img w_calmo dir z1.3 "Words can’t<br><b>scare you</b> like a voice"
+66 :The fone
+67 . fone
+67 :It#1 img cabra in "“Bringing<br>a <b>goat</b>”"
+67 :He img casaco in "He meant<br>a <b>coat</b>"
+67 :If fone "Strange?<br><b>Play it</b>"
+68 . fone
+68 :Oh img headset_cai in "“Sorry, my<br><b>headset fell</b>!”"
+69 . img w_alo in z1.15 "“<b>Yes</b>, of course”"
+69 :There's img gravador in "Do they record<br>your <b>“yes”</b>?"
+69 :I img jornal_fcc dir z1.15 "I found <b>no<br>solid case</b>"
+70 . img fone_gancho in z1.2 "Hang up<br><b>anyway</b>"
+70 :And img headset_cai dir z1.2 "It falls<br><b>every day</b>"
+70 :It's img gravador dir z1.2 "It’s a<br><b>recording</b>"
+71 . img headset_cai esq z1.1 "<b>3 times</b><br>in one week"
+71 :By img w_ri78 in "I was worried<br><b>about her</b>"
+72 . img silhueta in z1.3 "A <b>question</b><br>instead of a name?"
+72 :Can img lupa in z1.2 "That’s<br><b>your sign</b>"
+72 :You#4 img fone_gancho dir z1.25 "<b>Click.</b>"
+73 . placar 9/9 "How many <b>marks</b>?"
+73 :One lista tally 1
+73 :Four lista tally 2
+73 :Seven lista tally 3
+73 :It img w_calmo in z1.2 "Nothing you<br>did <b>wrong</b>"
+73 :And img w_ri78 dir z1.15 "One <b>good list</b>:<br>subscribe"
+74 . img sala_interrogatorio in "Your turn,<br><b>detective</b>"
+74 :Ring. img telefone_noite in z1.2 "Ring.<br><b>Silence.</b>"
+74 :You#2 numero 232 "What do <b>you</b> do?"
+75 . carimbo ONE&nbsp;RING "Sierra Leone"
+75 :Nothing img lua_cama in z1.15 "<b>Nothing</b> at all"
+76 . img banco78 in "Your <b>bank</b><br>is calling"
+76 :we img callcenter dir z1.2 "“<b>$600</b>.<br>Press one.”"
+77 . carimbo FAKE "A borrowed name <b>and</b> a button"
+77 :You img cartao_verso in z1.2 "Turn your<br><b>card</b> over"
+78 . img secretaria78 dir z1.25 "“Hi, it’s <b>Karen</b>…”"
+78 :We img dentista dir z1.15 "“Your <b>Thursday</b><br>appointment”"
+79 . carimbo REAL "Probably!"
+79 :She img calendario78 in "There really<br><b>is</b> a Thursday"
+79 :So img caderneta dir z1.2 "Still use<br><b>your</b> number"
+80 . img sala_interrogatorio dir z1.2 "A <b>hard one</b>"
+80 :A#1 lista dificil 1
+80 :It lista dificil 2
+80 :Then lista dificil 3
+80 :Call lista dificil 4
+81 . img w_detetive dir z1.2 "Did you<br><b>count them</b>?"
+81 :That's img panquecas in "<b>4 tricks</b>,<br>stacked up"
+81 :You#1 img lampada in "Your lights<br><b>stay on</b>"
+82 . numero 10 "It <b>isn’t</b> on the list"
+82 :It img quadro_pistas dir z1.25 "Sneakier than<br><b>the other 9</b>"
+82 :It's#1 img telefone_mao dir z1.2 "It wants<br><b>a number</b>"
+83 . img cortador in "Old lawn mower,<br><b>for sale</b>"
+83 :But img homem_simpatico in "“How do I know<br><b>you’re real</b>?”"
+83 :I'll img telefone_mao in z1.3 "“Read me<br><b>the code</b>”"
+84 . img chave_janela in "It <b>doesn’t</b><br>prove it’s you"
+84 :It img porta_cofre in "He’s at <b>your door</b>"
+84 :That#1 img chave_janela dir z1.2 "The code is<br><b>the key</b>"
+85 . carimbo NO "A code that <b>just came</b> to your phone"
+85 :The#2 img banco78 dir z1.15 "Not the bank.<br><b>Not anybody.</b>"
+85 :And#1 img cortador dir z1.2 "He’d come look<br>at <b>the mower</b>"
+86 . img bloco_papel in "No settings<br><b>at all</b>"
+86 :His lista bloco 1
+86 :The#1 lista bloco 2
+86 :What lista bloco 3
+86 :And#3 lista bloco 4
+86 :Then img fone_gancho esq z1.1 "“I’ll call<br><b>you</b> back”"
+87 . img w_le in "Read it<br><b>out loud</b>"
+87 :A img bloco_papel dir z1.2 "A man named<br><b>Steve</b>"
+87 :Wants img relogio_parede dir z1.2 "<b>$400</b> by<br>three o’clock"
+87 :On#1 img bloco_papel in z1.3 "On paper,<br>it’s just <b>Steve</b>"
+88 . img irma78 in z1.2 "Read it<br>to a <b>friend</b>"
+88 :She img irma78 esq z1.1 "“All right, Walter.<br><b>Who is it this time?</b>”"
+89 . img lupa in z1.3 "Where’s the<br><b>real number</b>?"
+89 :The#1 lista findnum 1
+89 :The#3 lista findnum 2
+89 :And#1 lista findnum 3
+90 . img anuncio in "The <b>first result</b><br>is often an ad"
+90 :And img homem_simpatico dir z1.2 "A <b>crook</b> can<br>buy an ad"
+90 :So img ratoeira in z1.25 "They called<br><b>the thief</b>"
+91 . lista findnum 4
+91 :And#1 img caderneta in z1.3 "<b>One sheet</b><br>of paper"
+91 :The#2 img armario in "Inside a<br><b>cupboard door</b>"
+92 . img telefone_antigo dir z1.1 "Calls you<br><b>shouldn’t</b> ignore"
+92 :Because img w_choque78 dir z1.2
+92 :Four lista real 0
+93 . lista real 1
+93 :If img hospital78 dir z1.15 "Waiting for<br>a <b>test</b>?"
+93 :This img w_calmo esq z1.1 "Screening <b>off</b><br>for a few days"
+94 . lista real 2
+94 :The img encanador in "Expecting<br><b>somebody</b>?"
+94 :If img w_alo dir z1.25 "Answer. A <b>plain hello.</b>"
+95 . lista real 3
+95 :How img farmacia78 in "You were<br><b>expecting it</b>"
+95 :If img farmacia78 dir z1.2 "Not sure?<br><b>Call them</b>"
+96 . lista real 4
+96 :If img tempestade in "If the <b>sky</b><br>looks wrong…"
+97 . img homem_simpatico in z1.2 "Good or <b>bad</b><br>stranger?"
+97 :The#2 carimbo REAL "Says <b>who he is</b> first"
+97 :The#3 carimbo FAKE "Asks <b>first</b>"
+98 . fone
+99 . fone
+100 . lista toque 1
+100 :Silence lista toque 2
+100 :But img encanador dir z1.15 "You might miss<br>the <b>plumber</b>"
+101 . fone
+101 :A img discador esq z1.1 "A machine has<br><b>no answer</b>"
+102 . fone
+102 :And#1 img w_sopa in "Back to<br>your <b>soup</b>"
+103 . fone
+104 . fone
+105 . pausa w_sopa "Take your<br><b>time</b>"
+106 . img caderneta esq z1.1 "One <b>chore</b><br>first"
+106 :The#1 img medico_liga dir z1.15 "Doctor. Dentist.<br><b>Pharmacy.</b>"
+107 . fone
+108 . img encanador in z1.2 "Waiting for<br><b>somebody new</b>?"
+108 :It's img interruptor in "A <b>light switch</b>,<br>not a wedding"
+109 . fone
+109 :Because img bigode in z1.3 "New day,<br><b>new mustache</b>"
+109 :Blocking img homem_bravo in z1.25 "Block <b>one person</b><br>who won’t stop"
+110 . img senhora_nebraska in "Some poor lady<br>in <b>Nebraska</b>"
+110 :So fone "Let screening<br>do <b>the lifting</b>"
+111 . img feira in "How did they<br><b>get it</b>?"
+111 :A img formulario in "You <b>handed</b><br>it over"
+111 :It#2 img lista_telefonica in z1.25 "<b>Sold</b>, and<br>sold again"
+112 . img formulario dir z1.2 "Look for the<br><b>little star</b>"
+112 :If img caixa_loja in "“I’d <b>rather not</b>”"
+112 :I've img meias in "Still sold<br>me <b>socks</b>"
+113 . img discador in z1.25 "A machine<br>just <b>counts</b>"
+113 :Your img telefone_mao esq z1.1 "You were<br><b>next</b>"
+113 :I img w_calmo in z1.35 "Never<br><b>personal</b>"
+114 . img w_bravo78 in "I used to<br><b>shout</b>"
+114 :Now img w_le dir z1.15 "Now I turn<br><b>the page</b>"
+115 . lista free 0
+115 :First, lista free 1
+115 :It#1 img vendedor78 in "Stops the<br><b>honest</b> ones"
+115 :Which img calendario78 dir z1.2 "After <b>a month</b>…"
+116 . img vendedor78 dir z1.2 "Charities, politics,<br><b>surveys</b> still can"
+116 :So img correspondencia esq z1.2 "Real company?<br><b>Ask to be removed</b>"
+117 . lista free 2
+117 :Call img telefone_antigo in z1.25 "“What’s <b>free</b><br>to stop spam?”"
+118 . img homem_simpatico dir z1.3 "“We’ll stop them,<br><b>for a fee</b>”"
+118 :You#1 carimbo FAKE "Do Not Call <b>never</b> calls you"
+119 . lista free 3
+119 :You img detetive_escritorio in "No personal<br><b>detective</b>…"
+119 :But img quadro_pistas esq z1.3 "…but it <b>helps</b>"
+120 . img secretaria78 in z1.35 "What do <b>they</b> hear?"
+120 :A#1 img mala in "“We’re away<br><b>until the tenth</b>”"
+120 :That's img ladrao_janela in "A greeting<br>for a <b>burglar</b>"
+121 . img w_alo esq z1.1 "Make it<br><b>short</b>"
+121 :Please numero 1 "sentence. <b>No last name.</b>"
+121 :And#2 img silhueta dir z1.35 "They can’t<br><b>stand</b> that"
+122 . img porta_cofre dir z1.15 "Voicemail has<br>its own <b>password</b>"
+122 :If numero 0000 "Change <b>this</b>"
+122 :Because img medico_liga in z1.25 "Your <b>doctors</b><br>leave messages there"
+123 . img telefone_parede in "Still have<br>a <b>landline</b>?"
+123 :But img secretaria78 dir z1.35 "One of the best<br><b>scam blockers</b>"
+124 . img telefone_parede dir z1.2 "Volume <b>up</b>"
+124 :nobody, img corredor dir z1.2 "Nobody says<br><b>nothing</b>"
+124 :And#1 img fios dir z1.2 "Ask to block<br><b>hidden numbers</b>"
+125 . img orelhao in z1.2 "Never press<br><b>star codes</b>"
+125 :On#1 img fios in z1.3 "Your calls,<br><b>somewhere else</b>"
+126 . img w_acordado78 dir z1.15 "Gave something<br><b>away</b>?"
+126 :If#1 carimbo SAFE "Only your <b>name</b>, or a “yes”"
+127 . img cartao_verso esq z1.1 "Card number?<br><b>Call now</b>"
+127 :If#1 img chave_janela in z1.3 "Password?<br><b>Change it</b>"
+127 :If#2 img correspondencia in z1.35 "Social Security?<br><b>IdentityTheft.gov</b>"
+128 . img banco78 in z1.25 "Money?<br><b>Bank first</b>"
+128 :use numero “FRAUD” "Use that <b>word</b>"
+128 :Then img familia_mesa dir z1.15 "Tell someone<br><b>at home</b>"
+129 . img telefone_mao dir z1.35 "It gets <b>busier</b><br>for a while"
+129 :It img w_acordado78 in z1.25 "You did<br><b>nothing terrible</b>"
+129 :Stop img lua in "In weeks,<br><b>quiet</b>"
+130 . img familia_mesa in z1.2 "Teach<br><b>your people</b>"
+130 :If img filha_liga in z1.25 "“Leave me<br><b>a message</b>”"
+130 :Even img neto_tedio in "“It’s Tommy.<br>And I’m <b>bored</b>.”"
+131 . img caderneta esq z1.3 "New number?<br>Tell me <b>on the old one</b>"
+131 :Because, img telefone_noite esq z1.1 "“Hi Grandma, this is<br>my <b>new number</b>”"
+131 :If#1 img senhora_caneta in z1.25 "Call the<br><b>old number</b> first"
+132 . img vendedor78 esq z1.1 "Honest, but<br>a <b>nuisance</b>"
+132 :For#1 img caixa_correio dir z1.15 "“Send it in<br><b>the mail</b>”"
+132 :And img selo in "They never<br>have <b>a stamp</b>"
+133 . img w_doa in "I <b>do</b> give"
+133 :But img cartao_verso in z1.35 "Never to someone<br>who <b>called me</b>"
+133 :I#1 img w_doa dir z1.15 "In December,<br>with <b>coffee</b>"
+134 . img calendario78 in z1.3 "A little<br><b>experiment</b>"
+134 :Just img calendario78 esq z1.1 "Count this<br><b>week</b>"
+134 :Then img interruptor dir z1.2 "Change <b>one</b><br>setting. Count again."
+135 . img w_varanda78 in "One thing I<br><b>didn’t expect</b>"
+135 :What img w_ri78 in z1.2 "It rings,<br>and I’m <b>glad</b>"
+136 . lista resumo 0
+137 . lista resumo 1
+138 . lista resumo 2
+139 . lista resumo 4
+140 . lista resumo 5
+141 . lista resumo 6
+142 . lista resumo 7
+143 . lista resumo 8
+144 . lista resumo 9
+145 . img w_detetive in z1.35 "If it matters, they’ll<br><b>leave a message</b>"
+145 :and#1 img caderneta in z1.35 "I’ll call the number<br>I <b>already have</b>"
+145 :That's img detetive_escritorio dir z1.15 "Case <b>closed</b>"
+146 . img amigos_lista in "Do it <b>together</b>"
+146 :Who's img amigos_lista dir z1.2 "“Who’s <b>this</b>?”"
+146 :You'll img vizinhos dir z1.2
+147 . img senhora_so in "Lonely people<br><b>answer</b>"
+147 :So img senhora_so dir z1.2 "Be the call they<br>were <b>hoping for</b>"
+147 :Wednesdays numero 10 "o’clock, <b>Wednesdays</b>"
+148 . fone "Open <b>your</b><br>list tonight"
+148 :Look img lupa dir z1.35 "Short. Odd hours.<br><b>Too familiar.</b>"
+148 :It's img passaro in "Like learning<br>a <b>bird’s name</b>"
+148+ . walt v05/fala-045
+149 . placar 9/9 "I had <b>all nine</b>"
+150 . img w_varanda78 dir z1.15 "Rings once?<br><b>Let it go.</b>"
+150 :loves guia
+
+[imagens]
+w_detetive = The man sits at a dark desk under a single hanging lamp, studying a smartphone through a magnifying glass, amused detective look.
+w_alo = The man holds a smartphone to his ear with a puzzled look, standing in a dim hallway, window blind shadows on the wall.
+w_acordado78 = The man sits on the edge of his bed at night in the dark, rubbing his forehead, a glowing smartphone in his hand.
+w_calmo = Waist-up portrait of the man in an armchair at night with a warm lamp beside him, calm reassuring smile, looking at the camera.
+w_choque78 = Tight portrait of the man startled by a ringing smartphone in his hand, eyebrows raised high, wide eyes, mouth open in surprise, dark kitchen, light from the screen on his face.
+w_ri78 = The man laughs out loud in an armchair with a smartphone in his hand, warm lamp light, dark room behind.
+w_le = The man sits by a lamp and reads a small paper notepad held at arm's length, amused.
+w_sopa = The man eats soup with a metal spoon from a bowl at a small kitchen table in the evening, content smile, the spoon in his hand, a dark smartphone lying face down beside him.
+w_bravo78 = The man shouts angrily into a smartphone held in front of his mouth, dark living room.
+w_doa = The man sits at a kitchen table in December writing with a pen, a cup of coffee and small string lights behind him.
+w_varanda78 = The man sits on a porch step at dusk with a smartphone at his ear, wide happy smile, warm light from the door.
+telefone_noite = A smartphone with a glowing screen on a wooden nightstand in a dark bedroom, venetian blind shadows. Nobody in the picture.
+moeda_ralo = Silver coins rolling toward a street storm drain at night, wet asphalt, street light. Nobody in the picture.
+telefone_mao = Close-up of an older hand holding an upright smartphone with a glowing blue screen in a dark living room, natural fingers.
+corredor = A long empty dark house hallway with light falling through a half open door. Nobody in the picture.
+distintivo = A plain smooth gold star badge without any writing on a dark wooden desk under a lamp, macro photograph. Nobody in the picture.
+quadro_pistas = A detective's cork board with blank note cards and photographs connected by red string, single lamp. Nobody in the picture.
+lupa = A round brass magnifying glass with one single wooden handle lying on a closed dark leather notebook, dramatic side light, macro photograph. Nobody in the picture.
+jantar_toca = A plate of spaghetti for one on a table at night, a smartphone buzzing next to it. Nobody in the picture.
+oculos_noite = A hand searching for eyeglasses on a nightstand in the dark, blue light.
+janela_noite = A lonely house at night with one lit window, fog, a bare tree. Nobody in the picture.
+anzol = Underwater photograph, a shiny fishing hook hanging in dark green lake water, light rays from the surface above, macro. Nobody in the picture.
+foto_filhos = A framed school picture of two smiling teenagers with a plain background, standing on a dark dresser at night, soft lamp light. Nobody else in the picture.
+taximetro = Close-up of a vintage mechanical taxi meter with a glowing dial on the dashboard of an old car, city lights through the windshield at night. Nobody in the picture.
+orelhao = An old glass phone booth on an empty wet street at night, lit from inside. Nobody in the picture.
+jornal_fcc = An older hand holding a folded newspaper under a desk lamp, completely out of focus print, dark room.
+vitrola = A vinyl record spinning on an old record player in a dark room, warm lamp. Nobody in the picture.
+telefonista = One smiling 1950s telephone operator woman alone, wearing a headset, plugging a cable into a switchboard, warm light, plain wall behind her.
+relogio_parede = An old round wall clock in a dark kitchen, strong shadow, low angle. Nobody in the picture.
+pescador = A lone fisherman silhouette in a small boat at night holding a rod, moon on the water, fog.
+globo = An antique world globe on a dark desk under a lamp, Africa facing the viewer. Nobody in the picture.
+guardanapo = An older hand draws short tally strokes with a pencil on a paper napkin at a diner counter, warm lamp.
+ratoeira = A wooden mousetrap with a piece of cheese in a beam of light on a dark floor. Nobody in the picture.
+secretaria78 = A vintage answering machine with a small glowing red light on a dark wooden table. Nobody in the picture.
+filha_liga = A woman in her forties with brown hair stands at a night window with a phone at her ear, caring look, city lights.
+silhueta = The dark silhouette of a man in a hat holding a phone to his ear behind a frosted glass door, backlit.
+porta_fecha = A heavy old wooden door closing, a thin line of light left. Nobody in the picture.
+earl = An African American man in his late seventies with a gray mustache and a cardigan sits at a kitchen table reading a paper bill at night, lamp light.
+marinheiro = A smiling young African American navy sailor in a white uniform on a ship deck at sunset.
+caderneta = An old leather address book open next to a black rotary telephone, pencil, warm lamp, blurred handwriting. Nobody in the picture.
+discador = Empty computer server racks in a dark room, many small blinking lights and tangled cables, one red light, wide view of machines only, no people.
+callcenter = Wide view from the back of a dim call center at night, rows of many workers with headsets seen from behind at glowing cold screens.
+fios = Low angle view of a wooden utility pole with tangled telephone wires against a stormy dusk sky, landscape photograph, no people.
+lista_telefonica = A thick old phone book open under a desk lamp with one finger pointing at a line, blurred tiny print.
+primo = A cheerful bald man in his sixties in a plaid shirt waves a phone in the air searching for signal on a farm road at dusk.
+medico_liga = A female doctor in a plain white coat holds one single cell phone to her ear with one hand and a clipboard in the other, dim hospital corridor at night.
+telefone_antigo = A black rotary telephone on a small round table with a white lace cloth, brightly lit by a warm lamp right beside it, no people.
+ferragens = The inside of an old hardware store in the evening, an owner in an apron behind the counter with a phone.
+bigode = A man in a dark suit puts a fake mustache on his face in front of a small mirror, amusing, lamp light.
+vizinhos = Two older neighbors, a man and a woman, laugh over a garden fence at dusk.
+oficina_pneus = Empty old garage at night with stacks of tires and a black telephone on the wall. Nobody in the picture.
+latas_tinta = Three open paint cans in blue, yellow and red with a brush on a wooden counter, side light. Nobody in the picture.
+espelho = An older man with short white hair, seen from behind, looks at his own reflection in an old mirror in a dim room, both holding a phone.
+homem_bravo = An angry man in his fifties with a red face shouts into a cell phone in a parking lot at night.
+chuva_passa = Wide landscape, rain clouds opening over a small town at sunset, golden light breaking through, wet empty street. Nobody in the picture.
+carro_velho = A rusty old sedan with a flat tire on a driveway at dusk. Nobody in the picture.
+botao = A finger about to press a single big red button on a dark metal panel, macro photograph.
+robo_voz = A shiny retro toy robot holding an old telephone receiver on a dark desk, lamp light. Nobody in the picture.
+irma78 = A woman in her early seventies with curly gray hair and red glasses talks on a kitchen wall phone, polite trapped smile, evening light.
+fone_gancho = One single older hand putting a black telephone receiver down on a rotary telephone, lamp light, macro photograph.
+bandeira = A tiny red flag stuck in a pile of dark sand under a spotlight. Nobody in the picture.
+dentista = A friendly receptionist with short blond hair at a small dentist office holds one white telephone receiver to her ear, her other hand writes on a pad, evening light, dental chair behind.
+anos70 = A young man with long brown hair and a leather jacket leans on a 1971 muscle car at sunset, faded film colors.
+cartao_presente = A plain shiny red gift card without any writing tied with a white ribbon next to steel handcuffs on a dark table. Nobody in the picture.
+correspondencia = A pile of many sealed white paper envelopes with small stamps on a dark desk under a bright lamp, blurred writing. Nobody in the picture.
+delegacia = A small county office at night with a glowing window and a steaming coffee machine inside. Nobody in the picture.
+enfermeira_falsa = A woman in a nurse costume with a sly smile talks on a phone in a dark cluttered room, dramatic light.
+joelheira = Close-up of an older man's bent knee wearing a black elastic knee brace over gray trousers, sitting on a chair, lamp light.
+cartao_verso = Older fingers turning over a plain dark bank card under a desk lamp, blank stripe, macro photograph.
+coracao = An older woman holds her hand on her chest, worried, a glowing phone in her other hand, dark living room.
+hospital78 = A long hospital corridor at night with one lit door and an empty wheelchair. Nobody in the picture.
+lua_cama = A peaceful dark bedroom with a made bed, moonlight and blind shadows, a phone face down on the nightstand. Nobody in the picture.
+familia_mesa = A family of five of different ages talks around a dinner table at night under a hanging lamp, one of them an older man with white hair.
+fita_cortada = A cassette tape with its brown magnetic tape pulled out and cut, dark table, side light. Nobody in the picture.
+quebra_cabeca = A half finished jigsaw puzzle on a dark table, one piece held by an older hand.
+contas = A pile of unpaid bills with a calculator and eyeglasses under a lamp at night, no readable text. Nobody in the picture.
+senhora_caneta = An older woman with short white hair and pearl earrings sits up straight at a desk with a telephone receiver at her ear and a pen in her other hand over a notepad, determined look, lamp light.
+caixa_correio = A country mailbox with its red flag up at the end of a dirt road at dusk. Nobody in the picture.
+cabra = A goat standing in the doorway of a cozy living room looking at the camera, funny, warm lamp light. Nobody else in the picture.
+casaco = A brown wool winter coat hanging on a hook by the front door, side light. Nobody in the picture.
+headset_cai = A black call center headset with two round ear pads and a small microphone lying abandoned on an office desk beside a keyboard, cold light, macro photograph. Nobody in the picture.
+gravador = A vintage reel to reel tape recorder with turning reels in a dark room, amber light. Nobody in the picture.
+sala_interrogatorio = A bare interrogation room with one table, one chair, a ringing red telephone and a hanging lamp. Nobody in the picture.
+banco78 = An old bank hall with a long wooden counter, brass teller windows and two green glass lamps shining brightly. Nobody in the picture.
+calendario78 = A plain wall calendar page that is only an empty grid of squares without letters or numbers, one square circled in red pencil, a pencil hanging on a string, side light. Nobody in the picture.
+panquecas = A stack of four thin golden brown pancakes on a white diner plate with a square of melting butter and maple syrup, warm lamp light, dark background. Nobody in the picture.
+lampada = A single glowing light bulb hanging in a dark kitchen. Nobody in the picture.
+cortador = An old red push lawn mower on a front lawn at dusk. Nobody in the picture.
+homem_simpatico = A charming man in his forties in a suit smiles a little too much while talking on a phone, half of his face in shadow.
+chave_janela = A hand passes an old brass key through a slightly open window at night, dramatic light.
+porta_cofre = A close view of an old brass keyhole in a dark door with light shining through it. Nobody in the picture.
+bloco_papel = An empty paper notepad and a pencil beside a black telephone, warm lamp, macro photograph. Nobody in the picture.
+anuncio = A glowing neon arrow sign pointing down to a dark alley at night, no text. Nobody in the picture.
+armario = An open kitchen cupboard with cups and a sheet of paper taped inside the door, blurred handwriting, warm light. Nobody in the picture.
+encanador = A friendly plumber in blue overalls with a tool box stands at a front door in the evening, holding his cell phone.
+farmacia78 = An old small town pharmacy at night with shelves of bottles and a lit counter. Nobody in the picture.
+tempestade = A dark green tornado sky over a small farmhouse, lightning, dramatic. Nobody in the picture.
+interruptor = An older finger flips a brass light switch on a dark green wall.
+senhora_nebraska = A sweet woman in her seventies with a round soft face, white curly hair and a floral apron stands on a farm porch in the plains at sunset, puzzled, holding a cell phone in her hand, face evenly lit by golden light.
+feira = A glowing ferris wheel and strings of colored light bulbs at a country fair at night, reflections on wet ground, no signs, no letters. Nobody in the picture.
+formulario = A paper form on a clipboard with a pen, one small red star shape on it, print out of focus, desk lamp. Nobody in the picture.
+caixa_loja = A young cashier at an old store register smiles at an older customer seen from behind, evening light.
+meias = A funny pile of colorful wool socks on a store counter, spotlight. Nobody in the picture.
+vendedor78 = An old fashioned door to door salesman in a brown suit with a suitcase tips his hat at a front door at dusk.
+detetive_escritorio = An empty private detective office at night with a hat on the desk, venetian blinds, a desk lamp and smoke in the light. Nobody in the picture.
+mala = Two packed vintage suitcases by a front door in a dark house. Nobody in the picture.
+ladrao_janela = One single comic burglar with a small black eye mask, a knit cap and a black and white striped shirt peeks over a window sill with big surprised eyes, humorous.
+telefone_parede = A yellow telephone with a long curly cord on a kitchen wall, evening light. Nobody in the picture.
+lua = A bright full moon over a quiet sleeping small town, deep teal night. Nobody in the picture.
+neto_tedio = A bored ten year old boy with messy brown hair lies upside down on a sofa with a phone at his ear, lamp light.
+selo = Macro photograph of a single small old postage stamp with a picture of a bird on a cream envelope, a round magnifying glass with one handle beside it, lamp light. Nobody in the picture.
+amigos_lista = Two older friends, a man in a cap and a woman with silver hair, look at one smartphone together on a sofa and laugh, lamp light.
+senhora_so = A very old woman alone in an armchair by a night window looks at a silent telephone, tender light.
+passaro = A small bright red cardinal singing on a bare branch at dawn, soft fog. Nobody in the picture.
+
+[listas]
+botao = What any button <b>tells them</b> | This number works | A person answered | That person follows instructions
+dificil = One call. <b>How many tricks?</b> | A number that looks local | Two calls in a row | Half a message, no company name | A clock: “within the hour”
+toque = Screen <b>Unknown Callers</b> | Never;every call rings | Silence;straight to voicemail
+bloco = Four things to <b>write down</b> | His name | The company | What he wants | How fast he wants it
+resumo = Nine calls, <b>one page</b> | One ring;never call back | Nobody there;hang up quietly | A number like yours;a mask | Your own number;a mask | Press one;press nothing | The sheriff, the bank;call them yourself | Two calls in a row;check your contacts | Half a voicemail;look up the number | Can you hear me?;hang up
+
+[estilo]
+Cinematic 1970s detective movie still, teal shadows and amber highlights, high contrast, main subject clearly lit, shallow depth of field, fine film grain, natural skin texture.
+
+[sons]
+telefone_noite = 426615 -26
+telefone_mao = grilos -42 amb
+janela_noite = grilos -39 amb
+corredor = relogio2 -37 amb
+w_acordado78 = relogio2 -36 amb
+moeda_ralo = moedas -24
+jantar_toca = talher -28
+taximetro = maquina -33 amb
+orelhao = estrada -38 amb
+telefonista = 260123 -40 amb
+relogio_parede = relogio2 -31 amb
+pescador = grilos -39 amb
+guardanapo = lapis -27
+secretaria78 = 429144 -28
+porta_fecha = gaveta -25
+marinheiro = estrada -40 amb
+callcenter = publico -40 amb
+ferragens = 260123 -40 amb
+vizinhos = passaros -38 amb
+homem_bravo = estrada -36 amb
+irma78 = relogio -38 amb
+dentista = 260123 -42 amb
+contas = lapis2 -29
+hospital78 = 425077 -41 amb
+lua_cama = grilos -41 amb
+familia_mesa = sala_criancas -39 amb
+gravador = maquina -35 amb
+cortador = passaros -38 amb
+bloco_papel = lapis2 -27
+encanador = passaros -40 amb
+w_sopa = talher -29
+feira = torcida -37 amb
+caixa_loja = moedas2 -27
+telefone_parede = toque -27
+lua = grilos -38 amb
+w_doa = xicara -28
+w_varanda78 = grilos -39 amb
+amigos_lista = riso2 -26
+w_ri78 = riso -28
+passaro = passaros -32 amb
+senhora_so = relogio -36 amb
+
+[musicas]
+Sweeter_Vermouth -17
+Whiskey_on_the_Mississippi -18
+Easy_Lemon -18
+Bright_Wish -18
+Cheery_Monday -20

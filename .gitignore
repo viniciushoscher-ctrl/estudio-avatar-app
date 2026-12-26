@@ -23,3 +23,7 @@
 *.tar.gz
 *.bundle
 .env
+__pycache__/
+walt/video*/pecas.json
+walt/motor-iphone/foto-v*
+walt/cinema/capa.png

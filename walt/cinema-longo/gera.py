@@ -15,7 +15,8 @@ P = dict([x.strip() for x in l.split(" = ", 1)] for l in txt.splitlines() if " =
 EST = "Candid documentary photograph, shallow depth of field, 35mm film look, natural skin texture, bright natural colors. "
 if "[estilo]" in TUDO: EST = TUDO.split("[estilo]")[1].split("\n[")[0].strip() + " "
 WALT = ("The same man as in the reference image: same face, short white hair, clear-frame eyeglasses, completely plain navy blue jacket without any name tag, patch, logo or text, gray t-shirt under it, in a completely new place and pose. ")
-def prompt(k): return EST + ((WALT if "bed" not in P[k] else WALT.replace("completely plain navy blue jacket without any name tag, patch, logo or text, gray t-shirt under it", "plain gray t-shirt")) if k.startswith("w_") else "") + P[k]
+VAZIO = EST.replace("movie still", "movie location photograph without people").replace(", natural skin texture", "")   # "Nobody" no prompt: sem isto o estilo põe um ator na paisagem
+def prompt(k): return (VAZIO if "Nobody" in P[k] or "no people" in P[k] else EST) + ((WALT if "bed" not in P[k] else WALT.replace("completely plain navy blue jacket without any name tag, patch, logo or text, gray t-shirt under it", "plain gray t-shirt")) if k.startswith("w_") else "") + P[k]
 fazer = [k for k in P if (k in so if so else not (out / f"{k}.png").exists())]
 print(len(fazer), "imagens", flush=True)
 arq = out / "emb.pt"; E = torch.load(arq) if arq.exists() else {}
@@ -27,6 +28,7 @@ if falta:
         with torch.no_grad(): E[prompt(k)] = p.encode_prompt(prompt=prompt(k), max_sequence_length=256)[0].clone()
         print("texto", k, round(time.time() - t, 1), flush=True)
     torch.save(E, arq); del p; gc.collect()
+E = {prompt(k): E[prompt(k)].clone() for k in fazer}; gc.collect()   # só os textos desta leva: a memória que sobra guarda o modelo
 p = Flux2KleinPipeline.from_pretrained(M, text_encoder=None, tokenizer=None, torch_dtype=torch.bfloat16)
 p.vae.to(memory_format=torch.channels_last); _d = p.vae.decode; p.vae.decode = lambda z, *a, **k: _d(z.contiguous(memory_format=torch.channels_last), *a, **k)   # 3x mais rápido
 ref = Image.open(os.environ.get("REF", "/mnt/project-files/canal-walt/walt-avatar/fotos-originais/walt-07.jpg")).convert("RGB")

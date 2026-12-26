@@ -275,9 +275,13 @@ class Linha:
                         self.ev(t, "tap", x=110, y=216, d=0.6); self.pop_ate(t + 0.25, self.pilha[-2]); t += 0.8
                     else: self.aviso(n, "back sem tela anterior")
                 elif verbo == "home": self.casa = "home"; self.mostra(t - 0.1, "home"); t += 0.3
+                elif verbo == "desce": self.rola(t + 0.3, arg, 2.2)          # rola a tela aberta até o rótulo
+                elif verbo == "topo": self.ev(t + 1.6, "tap", x=190, y=92, d=0.9); self.ev(t + 2.0, "scroll", y=0, d=0.6)   # toque no relógio: volta ao topo
                 elif verbo == "hl": self.a_hl(n, arg, t, fim + 0.15)
                 elif verbo in ("on", "off"): self.a_tog(n, arg, 1 if verbo == "on" else 0, t, fim + 0.15)
                 elif verbo == "check": self.a_check(n, arg, t, fim + 0.15)
+                elif verbo == "arrasta":                     # desliza uma ".barra" da tela até o fim
+                    self.ev(t, "hl", l=arg); self.ev(t + 0.6, "tog", k=f"{self.scr}|{arg}", v=1, d=1.8); self.ev(fim + 0.15, "hl", l=None)
                 elif verbo == "tap": self.a_tap(n, arg, t, fim)
                 elif verbo == "hold": self.a_hold(n, arg, t, fim)
                 elif verbo == "card":
@@ -344,7 +348,7 @@ def main():
                  palco_ini=round(G.ini, 3), palco_fim=round(G.fim, 3), tempos="pecas.json" if pecas else "estimados")
     if os.environ.get("FUNDO_IMG"):     # fundo = miolo da oficina desfocada; cartões translúcidos que somem nas bordas
         dados["fundo"] = f"url('file://{os.environ['FUNDO_IMG']}') center/1920px 2160px"
-        vidro = "linear-gradient(90deg,rgba(8,14,28,0),rgba(8,14,28,.88) 9%,rgba(8,14,28,.88) 91%,rgba(8,14,28,0))"
+        vidro = "linear-gradient(90deg,rgba(8,14,28,0) 0%,rgba(8,14,28,0.05) 2%,rgba(8,14,28,0.18) 4%,rgba(8,14,28,0.42) 7%,rgba(8,14,28,0.64) 10%,rgba(8,14,28,0.8) 14%,rgba(8,14,28,0.86) 18%,rgba(8,14,28,0.86) 82%,rgba(8,14,28,0.8) 86%,rgba(8,14,28,0.64) 90%,rgba(8,14,28,0.42) 93%,rgba(8,14,28,0.18) 96%,rgba(8,14,28,0.05) 98%,rgba(8,14,28,0) 100%)"
         dados["card"] = vidro
         for c in cartoes.values(): c["fundo"] = vidro
     arq = M / f"eventos-v{v}.json"; arq.write_text(json.dumps(dados, ensure_ascii=False), encoding="utf-8")

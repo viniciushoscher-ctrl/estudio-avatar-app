@@ -578,7 +578,7 @@
        "tog": 1
       }
      ],
-     "f": "Allow Siri to learn from how you use “Messages” to make suggestions across apps."
+     "f": "Allow Siri to learn from how you use “Harbor Bank” to make suggestions across apps."
     },
     {
      "h": "Suggestions",
@@ -600,7 +600,7 @@
        "tog": 1
       }
      ],
-     "f": "Allow suggestions and content from “Messages” and shortcuts for the app to appear in Search, on Home Screen, and when using the keyboard."
+     "f": "Allow suggestions and content from “Harbor Bank” and shortcuts for the app to appear in Search, on Home Screen, and when using the keyboard."
     }
    ]
   },
@@ -664,7 +664,7 @@
    "abre": "show",
    "app": "Photos",
    "cstyle": "padding:0;height:2532px;position:relative;background:#000",
-   "html": "<div style=\"position:absolute;left:0;right:0;top:420px;height:1500px;overflow:hidden;background:linear-gradient(180deg,#9cc9ec 0 40%,#3f7fae 40% 75%,#c9b48a 75%)\"><div style=\"position:absolute;left:0;right:0;top:36%;height:8%;background:linear-gradient(180deg,#5a8a4a,#3f6b35)\"></div><div style=\"position:absolute;left:22%;top:46%;width:22%;height:52%\"><div style=\"margin:0 auto;width:52%;aspect-ratio:1;border-radius:50%;background:#e8c4a0;box-shadow:0 -22px 0 6px #b0b0b8\"></div><div style=\"margin:-10px auto 0;width:100%;height:70%;border-radius:120px 120px 20px 20px;background:#2f6db0\"></div></div><div style=\"position:absolute;left:64%;top:40%;width:12%;height:34%\"><div style=\"margin:0 auto;width:55%;aspect-ratio:1;border-radius:50%;background:#d9a77a\"></div><div style=\"width:100%;height:70%;border-radius:60px 60px 10px 10px;background:#ff7a1a\"></div></div><div data-l=\"Clean Up\" style=\"position:absolute;left:58%;top:34%;width:26%;height:48%;border:8px dashed rgba(255,255,255,.9);border-radius:50%\"></div></div><div style=\"position:absolute;left:50px;right:50px;top:190px;display:flex;justify-content:space-between;font:500 46px Inter\"><span class=\"glass\" style=\"padding:20px 40px\">Cancel</span><span class=\"glass\" style=\"padding:20px 40px\">Clean Up</span><span data-l=\"Reset\" class=\"glass\" style=\"padding:20px 40px;color:#FFD60A\">Reset</span></div><div style=\"position:absolute;left:0;right:0;top:2040px;text-align:center;font:500 42px Inter;color:#ddd\">Tap, brush, or circle what you want to remove.</div>",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:836px;height:668px;overflow:hidden;background:#23323a\"><div data-l=\"Clean Up\" style=\"position:absolute;left:52%;top:2%;width:44%;height:95%;border:8px dashed rgba(255,255,255,.95);border-radius:50%\"></div></div><div style=\"position:absolute;left:50px;right:50px;top:190px;display:flex;justify-content:space-between;font:500 46px Inter\"><span class=\"glass\" style=\"padding:20px 40px\">Cancel</span><span class=\"glass\" style=\"padding:20px 40px\">Clean Up</span><span data-l=\"Reset\" class=\"glass\" style=\"padding:20px 40px;color:#FFD60A\">Reset</span></div><div style=\"position:absolute;left:0;right:0;top:1640px;text-align:center;font:500 42px Inter;color:#ddd\">Tap, brush, or circle what you want to remove.</div>",
    "tapa": {
     "Clean Up": {
      "go": "cleandone"
@@ -676,14 +676,14 @@
    "abre": "show",
    "app": "Photos",
    "cstyle": "padding:0;height:2532px;position:relative;background:#000",
-   "html": "<div style=\"position:absolute;left:0;right:0;top:420px;height:1500px;overflow:hidden;background:linear-gradient(180deg,#9cc9ec 0 40%,#3f7fae 40% 75%,#c9b48a 75%)\"><div style=\"position:absolute;left:0;right:0;top:36%;height:8%;background:linear-gradient(180deg,#5a8a4a,#3f6b35)\"></div><div style=\"position:absolute;left:22%;top:46%;width:22%;height:52%\"><div style=\"margin:0 auto;width:52%;aspect-ratio:1;border-radius:50%;background:#e8c4a0;box-shadow:0 -22px 0 6px #b0b0b8\"></div><div style=\"margin:-10px auto 0;width:100%;height:70%;border-radius:120px 120px 20px 20px;background:#2f6db0\"></div></div><div data-l=\"Clean Up\" style=\"position:absolute;left:58%;top:34%;width:26%;height:48%\"></div></div><div style=\"position:absolute;left:50px;right:50px;top:190px;display:flex;justify-content:space-between;font:500 46px Inter\"><span class=\"glass\" style=\"padding:20px 40px\">Cancel</span><span class=\"glass\" style=\"padding:20px 40px\">Clean Up</span><span data-l=\"Reset\" class=\"glass\" style=\"padding:20px 40px;color:#FFD60A\">Reset</span></div><div style=\"position:absolute;left:0;right:0;top:2040px;text-align:center;font:500 42px Inter;color:#ddd\">Tap, brush, or circle what you want to remove.</div>"
+   "html": "<div style=\"position:absolute;left:0;right:0;top:836px;height:668px;overflow:hidden;background:#23323a\"><div data-l=\"Clean Up\" style=\"position:absolute;left:52%;top:2%;width:44%;height:95%;\"></div></div><div style=\"position:absolute;left:50px;right:50px;top:190px;display:flex;justify-content:space-between;font:500 46px Inter\"><span class=\"glass\" style=\"padding:20px 40px\">Cancel</span><span class=\"glass\" style=\"padding:20px 40px\">Clean Up</span><span data-l=\"Reset\" class=\"glass\" style=\"padding:20px 40px;color:#FFD60A\">Reset</span></div><div style=\"position:absolute;left:0;right:0;top:1640px;text-align:center;font:500 42px Inter;color:#ddd\">Tap, brush, or circle what you want to remove.</div>"
   },
   "lockai": {
    "tipo": "lock",
    "notifs": [
     {
      "ic": "messages",
-     "t": "Sunday Dinner · 31 messages",
+     "t": "Sunday Dinner · 30 messages",
      "m": "✦ Mary, Tom and Ruth are planning Sunday dinner at 5; Ruth is bringing apple pie.",
      "q": "now",
      "l": "Summary"
@@ -1658,6 +1658,109 @@
      "go": "textrepl"
     }
    }
+  },
+  "co-maps": {
+   "title": "Location",
+   "groups": [
+    {
+     "h": "Allow Location Access",
+     "rows": [
+      {
+       "l": "Never",
+       "ck": 0
+      },
+      {
+       "l": "Ask Next Time Or When I Share",
+       "ck": 0
+      },
+      {
+       "l": "While Using the App or Widgets",
+       "ck": 1
+      },
+      {
+       "l": "Always",
+       "ck": 0
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Precise Location",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Visited Places",
+       "tog": 1
+      }
+     ],
+     "f": "Maps can remember places you visit so you can easily find them later. Visited places are end-to-end encrypted and can’t be read by Apple."
+    }
+   ],
+   "abre": "show"
+  },
+  "co-bank": {
+   "title": "Harbor Bank",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Learn from this App",
+       "tog": 1
+      }
+     ],
+     "f": "Allow Siri to learn from how you use “Harbor Bank” to make suggestions across apps."
+    },
+    {
+     "h": "Suggestions",
+     "rows": [
+      {
+       "l": "Show in App",
+       "tog": 1
+      },
+      {
+       "l": "Show on Home Screen",
+       "tog": 1
+      },
+      {
+       "l": "Suggest App",
+       "tog": 1
+      },
+      {
+       "l": "Suggest Notifications",
+       "tog": 1
+      }
+     ],
+     "f": "Allow suggestions and content from “Harbor Bank” and shortcuts for the app to appear in Search, on Home Screen, and when using the keyboard."
+    }
+   ],
+   "abre": "show"
+  },
+  "co-glass": {
+   "title": "Liquid Glass",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Clear",
+       "ck": 1
+      },
+      {
+       "l": "Tinted",
+       "ck": 0,
+       "vk_on": {
+        "display|Liquid Glass": "Tinted"
+       }
+      }
+     ],
+     "f": "Choose your preferred look for Liquid Glass. Clear is more transparent, revealing the content beneath. Tinted increases opacity and adds more contrast."
+    }
+   ],
+   "abre": "show"
   }
  },
  "cartoes": {
@@ -2105,6 +2208,72 @@
    ],
    "rod": "Level one tonight. One level a day.",
    "fundo": "radial-gradient(110% 90% at 50% 25%,#123d35,#04130f)"
+  },
+  "goback": {
+   "titulo": "Go back to the old one?",
+   "emo": "↩️",
+   "corpo": "<b>Don't.</b><br>The update closes security holes.",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#123f42,#04100f)"
+  },
+  "two": {
+   "titulo": "Number 2",
+   "emo": "🗺️",
+   "corpo": "A list of <b>places you've been</b>",
+   "rod": "I'll show you where it hides",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#123f42,#04100f)"
+  },
+  "walt": {
+   "titulo": "Keep the update",
+   "emo": "📱",
+   "corpo": "Choose which <b>new habits</b> stay.<br>Change any of them back.",
+   "rod": "Walter Harper Tips",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#123f42,#04100f)"
+  },
+  "map": {
+   "tipo": "lista",
+   "titulo": "Today, in five parts",
+   "itens": [
+    [
+     "6 settings to turn off",
+     "iOS 27"
+    ],
+    [
+     "A week with Apple Intelligence",
+     ""
+    ],
+    [
+     "10 quick tricks",
+     ""
+    ],
+    [
+     "Quiet nights",
+     ""
+    ],
+    [
+     "Easier typing",
+     ""
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#123f42,#04100f)"
+  },
+  "score": {
+   "titulo": "Keep a tally",
+   "emo": "✏️",
+   "corpo": "How many of the <b>6</b><br>were already switched on?",
+   "rod": "We compare at the end",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#123f42,#04100f)"
+  },
+  "final": {
+   "titulo": "Your phone, your way",
+   "emo": "👏",
+   "corpo": "6 settings · Apple Intelligence · 10 tricks<br>quiet nights · easier typing",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#123f42,#04100f)"
+  },
+  "ask": {
+   "titulo": "Tell me below",
+   "emo": "💬",
+   "corpo": "What <b>surprised you most</b><br>after the update?",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#123f42,#04100f)"
   }
  },
  "remendos": {

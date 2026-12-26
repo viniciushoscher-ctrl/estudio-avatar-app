@@ -1,0 +1,12 @@
+# trechos de correção do 63 para o iOS 27 (só voz; entram no vídeo pronto em 71,00 s e 1100,28 s)
+1 . fone "<i>iOS 27</i>Settings ›<br><b>Appearance</b>"
+1 :Liquid fone "<i>iOS 27</i>Slide to<br>the <b>right</b>"
+1 :If fone "<i>iOS 26</i>Display &amp;<br><b>Brightness</b>"
+2 . fone "<i>iOS 27</i>Settings ›<br><b>Appearance</b>"
+2 :Bold fone "<i>iOS 27</i><b>Bold Text</b>"
+3 . img w_varanda in
+[imagens]
+w_varanda = (já existe no 63)
+letras_finas = (já existe no 63)
+[fotos]
+liquidglass27 = igreja

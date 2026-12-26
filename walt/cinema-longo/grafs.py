@@ -36,7 +36,7 @@ for i, c in enumerate(C):
     if prim and cab: lado = "esq" if lado == "dir" else "dir"
     if prim:
         for v in tags(L[n - 1], "a"):
-            if v.startswith("card "): lst = v[5:].strip(); feito = 0
+            if v.startswith("card ") and v[5:].strip() != lst: lst = v[5:].strip(); feito = 0   # mesma lista de volta: continua do item em que parou
     if c["tipo"] == "img": fundo = c["arg"][0]; c["mov"] = c["arg"][1]; c["z0"] = float(c["arg"][2][1:]) if len(c["arg"]) > 2 else 1.0
     c["bg"] = c["arg"][0] if c["tipo"] in ("img", "pausa") else fundo or os.environ.get("FUNDO") or next(z["arg"][0] for z in C if z["tipo"] == "img")
     if c["tipo"] in ("img", "walt", "pausa"):
@@ -80,7 +80,7 @@ for i, c in enumerate(C):
             cam.append([round(est[1][0], 5), round(est[1][1], 5), round(est[1][2] * (1 + .004 * tr), 5), round(ry * (.35 + .65 * gira), 3), round(rz * (.4 + .6 * gira), 3)])
         run += d; c["cam"] = cam; c["m"] = f["m"]; c["toque"] = f["toque"]
     else: est = None
-    if c["tipo"] == "carimbo": T.append(dict(png=graf(f"t{c['id']}_0", k="carimbo", v=c["arg"][0], tit=c["txt"][0][0]), at=.05, pos="p", bate=1))
+    if c["tipo"] == "carimbo": T.append(dict(png=graf(f"t{c['id']}_0", k="carimbo", v=c["arg"][0].replace("_", " "), tit=c["txt"][0][0]), at=.05, pos="p", bate=1))
     if c["tipo"] == "numero": T.append(dict(png=graf(f"t{c['id']}_0", k="numero", v=c["arg"][0], tit=c["txt"][0][0]), at=0, pos="p"))
     if c["tipo"] == "placar":
         a, b = map(int, c["arg"][0].split("/")); pq = min(.45, d * .2); ps = min(.11, (d - pq - .5) / max(1, a))   # cena curta: marca mais depressa
@@ -102,6 +102,7 @@ for i, c in enumerate(C):
         if c["arg"]: alvo_n = int(c["arg"][1])
         elif n in LI: c["custom"] = 1; alvo_n = 4
         else: alvo_n = next((int(re.match(r"\d+", v[7:]).group()) for v in tags(L[n - 1], "a") if v.startswith("reveal ")), feito)
+        if alvo_n < feito: feito = 0
         it = [[esc(z[0]), esc(z[1])] for z in K["itens"]]; de = feito
         base = dict(k="lista", itens=it, tit=esc(K["titulo"]) if "<b>" not in K["titulo"] else K["titulo"], num=K.get("num", True))
         T.append(dict(png=graf(f"t{c['id']}_0", n=de, **base), at=0 if de == 0 else -1, pos="p")); q = alvo_n - de

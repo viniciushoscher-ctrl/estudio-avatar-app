@@ -96,9 +96,9 @@ def quadro(c, i, cap=None):
         cv2.circle(f, ce, R, (60, 60, 60), int(44 * K), cv2.LINE_AA); cv2.ellipse(f, ce, (R, R), -90, 0, 360 * (1 - u), (31, 210, 255), int(44 * K), cv2.LINE_AA)
         for s in (-1, 1): cv2.rectangle(f, (int(ce[0] + s * 48 * K - 22 * K), int(ce[1] - 80 * K)), (int(ce[0] + s * 48 * K + 22 * K), int(ce[1] + 80 * K)), (255, 255, 255), -1)
     elif tp in ("numero", "carimbo", "placar", "duelo", "mapa", "lista", "guia"): f = fundo(c["bg"], (c["ini"] + t) % 30 / 30, .5 if tp in ("mapa", "lista") else .58, 5)
-    elif tp == "qr" and t >= 1.3:
+    elif tp == "qr" and t >= .9:
         if QRI is None: QRI = cv2.resize(cv2.imread(QR), (W, H), interpolation=cv2.INTER_AREA)
-        z = 1 + .035 * min(1, (t - 1.3) / 7) + .05 * (1 - ez((t - 1.3) / .4)); return cv2.warpAffine(QRI, np.float32([[z, 0, W / 2 * (1 - z)], [0, z, H / 2 * (1 - z)]]), (W, H), flags=cv2.INTER_LINEAR)
+        z = 1 + .035 * min(1, (t - .9) / 7) + .05 * (1 - ez((t - .9) / .4)); return cv2.warpAffine(QRI, np.float32([[z, 0, W / 2 * (1 - z)], [0, z, H / 2 * (1 - z)]]), (W, H), flags=cv2.INTER_LINEAR)
     else:
         f = cap(i); corte = N > 105 and i > N * .52; z = 1 if tp == "sub" else (1.0 if id % 2 else 1.1) * (1.17 if corte else 1) * (1 + .03 * p)   # fala longa: corta para mais perto
         if z > 1: h, w = f.shape[:2]; f = cv2.warpAffine(f, np.float32([[z, 0, -(w - w / z) / 2 * z], [0, z, -(h - h / z) * .22 * z]]), (W, H), flags=cv2.INTER_LINEAR)
@@ -127,7 +127,8 @@ if os.environ.get("QUADROS"):
         if pr: pr.kill()
 else:
     e = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", os.environ.get("PRE", "veryfast"),
-        "-crf", os.environ.get("CRF", "20"), "-maxrate", os.environ.get("TETO", "18M"), "-bufsize", "36M", "-pix_fmt", "yuv420p", "-threads", "3", SAI], stdin=subprocess.PIPE)
+        "-crf", os.environ.get("CRF", "20"), "-maxrate", os.environ.get("TETO", "9M"), "-bufsize", "27M", "-pix_fmt", "yuv420p", "-threads", "3", SAI] + ([] if not os.environ.get("LEVE") else   # cópia leve 1080p para aprovação, junto com o 4K
+        ["-vf", "scale=1920:-2:flags=area,hqdn3d=2:1.5:4:4", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "1750k", "-bufsize", "6M", "-pix_fmt", "yuv420p", os.environ["LEVE"]]), stdin=subprocess.PIPE)
     for c in L[a:b + 1]:
         cap, pr = walt(c) if c["tipo"] in ("walt", "qr", "sub") else (None, None)
         for i in range(round((c["fim"] - c["ini"]) * FPS)): e.stdin.write(quadro(c, i, cap).tobytes())

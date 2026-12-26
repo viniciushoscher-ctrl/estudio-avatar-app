@@ -1,0 +1,810 @@
+# mesma linguagem do 101 (ver walt/cinema-longo/plano.py); formato "conferir a nota do mercado". As imagens ext_* são o extrato desenhado por extrato104.py (rodar antes das imagens)
+1 . walt v08/fala-101 Now, I don't want to scare you.
+1 :Somebody img homem_carta in "One man.<br><b>One bill.</b>"
+1 :twenty numero 20 "a day, <b>for three months</b>"
+1 :Nineteen numero $19,000 "billed <b>in his name</b>"
+1 :So img homem_fone in "“I <b>don’t use</b> those”"
+1 :never img homem_nega in "“I <b>never have</b>”"
+2 . img carteira_mesa in "The card was<br><b>in his wallet</b>"
+2 :They img carteira_vazia in "They don’t need<br><b>the card</b>"
+2 :number img numero_soprado in "Only <b>the number</b>"
+2 :somebody img ladrao_carrinho in "Shopping<br><b>in your name</b>"
+3 . img homem_grita in "A credit card?<br>You’d <b>holler</b>"
+3 :But img envelope_longe in "This bill<br><b>skips you</b>"
+3 :owe img sofa_dorme in "You <b>owe nothing</b>"
+3 :That's img golpistas_brinde in "That’s why<br><b>they like it</b>"
+3 :years img medica_porta in "Until you<br><b>need a doctor</b>"
+4 . img fone_dona in "Sometimes you<br><b>gave it to them</b>"
+4 :clinic img clinica_noite in "Sometimes a clinic<br>got <b>broken into</b>"
+4 :list img lista_vendida in "The list<br><b>gets sold</b>"
+4 :So img w_calma in "<b>Don’t blame</b><br>yourself"
+5 . img w_nota in "You already<br><b>know how</b>"
+5 :receipt img nota_dedo in "Your <b>finger</b>,<br>down the receipt"
+5 :eggs img ovos in "Charged <b>twice</b><br>for the eggs?"
+5 :Only img ext_pagina in "It’s got <b>ten lines</b> on it"
+6 . img ext_fim in "The last one’s<br><b>one word</b>"
+6 :seven numero 7 "<b>letters</b>"
+6 :But img porta_hospital in "It can <b>turn down</b><br>everything else"
+6 :It#2 img mulher_ombro in "She’d only <b>hurt</b><br>her shoulder"
+7 . img ext_topo in
+7 :Dorothy img d_retrato in "Meet <b>Dorothy</b><br>(I made her up)"
+7 :But img homens_sala in "The lines<br>are <b>a real kind</b>"
+7 :pen img canetas in "Get yourself<br><b>a pen</b>"
+8 . walt v07/fala-082 "Walt Harper<small>Walter Harper Tips</small>"
+8+ . qr v07/fala-075
+9 . img carteiro in "<small>WHAT THIS PAPER IS</small>It comes<br><b>in the mail</b>"
+9 :lists img ext_pagina dir z1.1 "Everything billed<br><b>with your name on it</b>"
+9 :this#1 img ext_nb in
+9 :what#1 img lixeira_papel in "So where<br><b>does it go?</b>"
+10 . img lixeira_mao in "Out"
+10 :I'd img w_dar_ombro in "“I <b>don’t owe</b><br>anything”"
+10 :coupons img cupons in "In with<br><b>the coupons</b>"
+10 :crook's img golpista_janela in "He’s counting<br><b>on that</b>"
+11 . img correio_vazio in "It used to be<br>every <b>3 months</b>"
+11 :Now img calendarios_pilha in "Now it’s<br>every <b>6 months</b>"
+11 :So img ladrao_carrinho dir z1.15 "Somebody starts<br><b>the day after</b>"
+11 :half img ampulheta in "He’s got<br><b>half a year</b>"
+12 . img caminhada in "A good,<br><b>healthy</b> year"
+12 :envelope img envelope_mao in "And an envelope<br><b>comes anyway</b>"
+12 :isn't img clinica_estranho in "<b>Somebody’s</b> been to<br>the doctor for you"
+12 :I'd img w_em_pe in "Open that one<br><b>standing up</b>"
+13 . fone "You <b>don’t have to</b><br>wait"
+13 :first img calendario_um in "The <b>first</b><br>of the month"
+13 :less img w_oculos_cabeca in "Less time than<br><b>finding my glasses</b>"
+14 . img duas_portas in "There are<br><b>two kinds</b> of us"
+14 :plain lista tipos 1
+14 :Advantage lista tipos 2
+14 :different img caneta_verm in "Same idea.<br><b>Same pen.</b>"
+15 . img ext_col1 in
+15 :who img ext_col2 in
+15 :what img ext_col3 in
+15 :approved img ext_col4 in
+15 :most img ext_col5 in
+15 :looks img formulario_monte in "Looks like a<br><b>tax form</b>"
+15 :but img nota_longa in "It’s <b>a receipt</b>"
+16 . img ext_nome in
+16 :last img ext_quatro in
+16 :Because img casal_correio in "Whose is it,<br><b>anyway?</b>"
+16 :I img w_bravo in "I was<br><b>good and mad</b>"
+16 :mad img joelho in "My <b>brother’s</b><br>knee"
+17 . img letra_miuda in "Squinting?<br><b>Not your fault</b>"
+17 :large img letra_grande in "Ask for<br><b>large print</b>"
+17 :I img w_dar_ombro dir z1.15 "They know<br><b>how old we are</b>"
+18 . img w_dois in "<b>Mine</b>,<br>or <b>not mine</b>"
+18 :Dorothy's img ext_marca_ok in
+18 :isn't img ext_marca_x in
+18 :And#2 img maquina_somar in "And we<br><b>add it up</b>"
+19 . img ext_l1 in
+19 :Well img homem_pensa in "Where <b>were</b> you<br>that day?"
+19 :I img w_dar_ombro dir z1.2 "Where was I<br><b>on Tuesday?</b>"
+19 :So img cozinha_calendario in "<b>Look</b> at<br>the calendar"
+20 . sub sub-4
+21 . img ext_cal6 in
+21 :So img ext_m1 in
+21 :best img geladeira_cal in "Best <b>fraud detector</b><br>in the house"
+21 :feed img loja_racao in "From the<br><b>feed store</b>"
+22 . fone "Or <b>on your phone</b>"
+22 :Put img mulher_fala_fone in "“Put Dr. Patel<br>on <b>my calendar</b>”"
+22 :And#1 img carro_estac in "One word,<br><b>in the car</b>"
+22 :Blood fone "<b>Blood test</b>"
+23 . img mao_escreve in "Write down<br><b>every visit</b>"
+23 :blood img braco_sangue in "They took <b>blood</b>?<br>Write blood"
+23 :knee img raiox_joelho in "Your knee?<br><b>Write that down</b>"
+23 :compare img cal_e_papel in "Medicare says it too:<br><b>compare the dates</b>"
+23 :six img calendarios_pilha dir z1.15 "You’ll need it<br>in <b>six months</b>"
+24 . img ext_l2 in
+24 :name img d_confusa in "A name she’s<br><b>never heard of</b>"
+24 :other img rua_cidade in "In some<br><b>other town</b>"
+24 :Mine img ext_l2 dir z1.1
+25 . img relogio_mesa in "Take<br><b>your time</b>"
+26 . img ext_m2 in
+26 :Look img ext_datas in
+26 :blood img ext_cal6 dir z1.1
+26 :doctor img tubos in "Off to<br><b>a lab</b>"
+26 :So img laboratorio in "They’ve met<br><b>her arm</b>"
+27 . img raiox_sala in "A doctor in<br><b>a dark room</b>"
+27 :operation img anestesista in "And the one who<br><b>puts you to sleep</b>"
+27 :just img teto_luz in "You don’t<br><b>remember</b>"
+28 . img ext_dup in
+28 :Somebody img dedo_tecla in "Hit the button<br><b>two times</b>"
+28 :girl img tammy in "That’s not a crook.<br>That’s <b>Tammy</b>"
+28 :call img d_fone in "You call.<br><b>They fix it.</b>"
+29 . img balcao_paga in "Did you pay<br><b>at the front desk?</b>"
+29 :Keep img recibo_gaveta in "<b>Keep</b><br>that receipt"
+29 :side img dois_papeis in "<b>Side by side</b>"
+29 :forty lista troco 3
+29 :fifteen img notas_mao in "They owe you<br><b>$15</b>"
+30 . img ext_nao in
+30 :Call img d_fone dir z1.15 "<b>Call</b> the<br>doctor’s office"
+30 :Sometimes img papel_errado in "Maybe they<br><b>sent it in wrong</b>"
+30 :last img ext_apelo in
+31 . img policia_medico in "Don’t arrest<br><b>Doctor Patel</b>"
+31 :before lista antes 2
+31 :Nine numero 9/10 "times, <b>they’ll know</b>"
+32 . img ext_l3 in
+32 :Eleven numero $1,180 "for <b>a back brace</b>"
+32 :Dorothy img d_compras in "She carries her<br><b>own groceries</b>"
+32 :So img ext_cal14 in
+32 :library img biblioteca in "She was at<br><b>the library</b>"
+33 . img ext_m3 in
+33 :meter numero $1,180 "in <b>Dorothy’s</b> name"
+33 :She img d_fone_sorri in "She <b>gave it</b><br>to them"
+33 :remember img homem_gentil in "Such a <b>nice</b><br>phone call"
+34 . img homem_gentil dir z1.15 "“Good news!”"
+34 :brace img cinta in "“It won’t cost you<br><b>a penny</b>”"
+34 :pain img d_costas in "A little pain,<br><b>now and then?</b>"
+34 :only img boca_fone in "“I only need<br><b>the number</b>”"
+35 . img telefone_toca in "Say no?<br>He’ll <b>call back</b>"
+35 :Mrs img homem_pasta in "“Your doctor’s<br><b>already approved it</b>”"
+35 :think img d_duvida in "Well, if<br><b>Dr. Patel</b> wants it"
+35 :I'll img w_dedo in "“I’ll <b>ask him</b><br>on Thursday”"
+35 :listen img fio_silencio in "Listen to<br><b>how quiet</b> it gets"
+36 . carimbo NEVER "Medicare calls <b>to sell you something</b>"
+36 :visit img porta_vendedor in "They won’t come<br><b>to your house</b>"
+36 :called img w_telefone in "Only if <b>you</b><br>called first"
+36 :Hang img desliga in "<b>Hang up</b>"
+37 . img tela_mente in "The little screen<br><b>can lie</b>"
+37 :me img w_ri in "It could say<br><b>it’s me</b>"
+37 :Hang img desliga dir z1.15 "Hang up. Call<br><b>the number yourself</b>"
+37 :They're img predio_calmo in "They’re <b>not</b><br>going anywhere"
+37+ . walt v05/fala-044
+38 . img envelope_cartao in "“You’re due for<br><b>a new card</b>”"
+38 :plastic img cartao_chip in "Plastic, with<br><b>a chip</b>"
+38 :But img cartao_papel in "The real one’s<br><b>paper</b>"
+38 :If img w_nao in "Plastic?<br><b>Not Medicare</b>"
+39 . img homem_ameaca in "If nice<br><b>doesn’t work</b>"
+39 :your img d_assustada in "“Your coverage<br><b>ends tonight</b>”"
+39 :But img w_calma dir z1.15 "Medicare won’t<br><b>call to say that</b>"
+39 :hurry img homem_relogio in "He’s in<br><b>a hurry</b>?"
+39 :how img desliga in "<b>Hang up</b>"
+39+ . walt v07/fala-080
+40 . fone "Let your phone<br><b>help you</b>"
+40 :Then#2 img tela_estranho in "Now <b>he</b> has to<br>explain himself"
+40 :before img telefone_toca dir z1.25 "Before you<br><b>pick up</b>"
+40 :brace img cinta dir z1.15 "The brace man<br><b>hates that</b>"
+41 . lista quem 3
+41 :people img garganta in "People who’ve seen<br><b>your tonsils</b>"
+41 :Not img mesa_brindes in "Not the booth<br>with <b>free pens</b>"
+41 :man img porta_vendedor dir z1.15 "Not a man<br><b>at the door</b>"
+41 :guard img cofre in "Guard it like<br><b>a credit card</b>"
+42 . img ext_l4 in
+42 :Nineteen numero $19,000 "for <b>catheters</b>"
+42 :I img homem_nega dir z1.15 "Same as<br><b>the real man</b>"
+42 :Mine img ext_l4 dir z1.1
+43 . img ext_m4 in
+43 :meter numero $20,180 "in <b>Dorothy’s</b> name"
+43 :And#2 img homem_carta dir z1.15 "He’s <b>real</b>"
+43 :nine numero $9,000,000 "in bandages. <b>One patient.</b>"
+43 :I'll img curativos_pilha in "I’ll come back<br><b>to that</b>"
+44 . img mulher_vergonha in "Nobody wants<br><b>to talk about it</b>"
+44 :young img atendente_jovem in "They’ve<br><b>heard it all</b>"
+44 :They'd img w_telefone dir z1.15 "They’d <b>rather</b><br>hear from you"
+45 . img d_le_fone in "Don’t know<br><b>what to say?</b>"
+45 :I'm lista diga 3
+45 :stop img w_dedo dir z1.15 "Then you<br><b>stop</b>"
+45 :lady img atendente_interes in "She’ll be<br><b>very interested</b>"
+46 . img homens_sala dir z1.15 "They <b>do</b> stop<br>these things"
+46 :five numero $5,000,000,000 "and more, held back <b>in 2025</b>"
+46 :computer img computadores in "A computer<br><b>can’t know</b>"
+46 :Dorothy's img d_compras dir z1.15 "Her back<br><b>is fine</b>"
+46 :she's img d_caneta in "She’s got<br><b>the pen</b>"
+47 . img ovos dir z1.15 "Twice for<br><b>the eggs?</b>"
+47 :drive img carro_volta in "We’ll <b>drive</b><br>all the way back"
+47 :sixty img caixa_loja in "For <b>60 cents</b>"
+47 :drawer img gaveta_papel in "$19,000? Into<br><b>the drawer</b>"
+47 :asking img w_ovos in "Be as mad<br><b>as about the eggs</b>"
+48 . img ext_zero in
+48 :sleep img sofa_dorme dir z1.15 "It puts you<br><b>to sleep</b>"
+48 :It's#1 numero $0 "for you. <b>Not for Medicare.</b>"
+48 :Look#2 img ext_paraque in
+49 . img ext_l5 in
+49 :Eight numero $8,600 "for <b>a genetic test</b>"
+49 :And img rapaz_mesa in "A young man,<br><b>at a table</b>"
+49 :cotton img cotonete in "A little<br><b>cotton swab</b>"
+49 :gave img sacola in "And <b>a tote bag</b>"
+50 . img d_sacola in "Mine,<br>or <b>not mine</b>?"
+50 :X img ext_m5 in
+50 :Nobody img telefone_mudo in "Nobody called<br><b>with an answer</b>"
+50 :expensive img sacola dir z1.15 "The most <b>expensive</b><br>bag in the county"
+51 . numero $28,780 "in <b>Dorothy’s</b> name"
+51 :So img doutor_patel in "It starts with<br><b>your own doctor</b>"
+51 :He img doutor_le dir z1.15 "“I’d like you to<br><b>get this test</b>”"
+51 :folding img mesa_dobravel in "Not at<br><b>a folding table</b>"
+52 . img d_janela in "Suppose you<br><b>believed it</b>"
+52 :quit img d_aliviada in "You quit<br><b>worrying</b>"
+52 :wasn't img lixo_cotonete in "There <b>wasn’t</b><br>any test"
+52 :ask img doutor_patel dir z1.15 "Ask the doctor who<br><b>knows your name</b>"
+53 . img pressao in "I <b>like</b><br>a health fair"
+53 :pen img canetas dir z1.15 "Take the<br><b>free pen</b>"
+53 :clipboard img prancheta in "Leave that line<br><b>blank</b>"
+53 :Say img w_nao dir z1.15 "“I <b>don’t give</b><br>that out”"
+54 . img presente in "Anything<br><b>for the number?</b>"
+54 :dinner img jantar in "A dinner?<br><b>$20?</b>"
+54 :Medicare carimbo SCAM "They <b>pay you</b> for the number"
+54 :Mine img w_caneta in "Mine hasn’t even<br>given me <b>a pen</b>"
+55 . img mesa_fila in "See that table?<br><b>Say something</b>"
+55 :lean img d_cochicha in "“Honey, did <b>your doctor</b><br>send you?”"
+55 :saved img almoco in "$8,000 saved,<br><b>before lunch</b>"
+55+ . walt v04/fala-012 Let me catch my breath for a second. You're doing great.
+56 . img ext_l6 in
+56 :hundred numero $140 "for <b>a video visit</b>"
+56 :never img d_notebook in "She’s never<br><b>had one</b>"
+56 :Mine img ext_l6 dir z1.1
+57 . img ext_m6 in
+57 :holds img domino in "It <b>holds up</b><br>all the others"
+57 :Because img cinta dir z1.2 "No signature,<br><b>no money</b>"
+57 :sign img medico_assina in "He’ll sign<br><b>all day long</b>"
+58 . img homem_gentil dir z1.2 "“I’ll put<br><b>the doctor</b> on”"
+58 :back img medico_fone in "“How’s<br><b>your back?</b>”"
+58 :not img d_fone dir z1.2 "“Not <b>too bad</b>”"
+58 :That img telefone_mudo dir z1.15 "That was<br><b>your visit</b>"
+59 . img medico_assina dir z1.15 "He hadn’t<br><b>seen them</b>"
+59 :arrested img algemas in "Arrested.<br><b>Convicted.</b>"
+59 :thirty-five numero $35,000,000 "<b>to pay back</b>"
+59 :Volunteers img voluntarios in "Volunteers.<br><b>People our age.</b>"
+60 . img ext_l7 in
+60 :And#1 img caixa_varanda in "There really<br><b>was a box</b>"
+60 :strap img caixa_aberta in "A strap, and<br><b>little strips</b>"
+60 :closet img armario in "Into <b>the closet</b>,<br>just in case"
+61 . img ext_m7 in
+61 :They img caixas_pilha in "So there’ll<br><b>be a box</b>"
+61 :tracking img homem_ombros in "“It’s got a<br><b>tracking number!</b>”"
+61 :Write img d_anota in "Write down<br><b>the name and the date</b>"
+62 . img entregador in "“I <b>didn’t</b><br>order that”"
+62 :call img d_fone dir z1.1 "Then <b>call</b><br>Medicare"
+62 :one img caixas_varanda in "They won’t stop<br><b>at one box</b>"
+62 :You're img homem_gentil dir z1.25 "You’re a<br><b>customer</b> now"
+63 . img tiras in "What are the<br><b>strips</b> for?"
+63 :hasn't img d_torta in "Dorothy<br><b>hasn’t got it</b>"
+63 :written img pasta_ficha in "But it’s<br><b>written down</b>"
+63 :emergency img medico_jovem in "And some young doctor<br><b>believes it</b>"
+64 . img vizinhas_cerca in "Ask <b>around</b>"
+64 :truckload img caminhao in "They send<br><b>a truckload</b>"
+64 :four img quatro_vizinhos in "<b>Four</b> of you,<br>one phone call"
+64 :I'd img w_ouvido in "I’d like to<br><b>listen in</b>"
+65 . img ext_l8 in
+65 :Five numero $5,400 "for <b>11 visits</b>"
+65 :baked img d_biscoitos in "“I’d have <b>baked</b><br>something”"
+65 :man img fornalha in "Only the man for<br><b>the furnace</b>"
+66 . img enfermeira_boa in "There are<br><b>real ones</b>"
+66 :know img doutor_patel dir z1.2 "Your doctor<br><b>will tell you</b>"
+66 :name img enfermeira_porta in "She’ll have a <b>name</b>,<br>and a <b>day</b>"
+66 :count img ext_conta in
+66 :says img ext_m8 in
+67 . img assina_folha in "<b>Look</b> before<br>you sign"
+67 :Is img ext_folha in
+67 :check img cheque_branco in "You don’t sign<br><b>a blank check</b>"
+68 . img ext_m8 dir z1.1
+68 :thirty-five numero $35,280 "in <b>Dorothy’s</b> name"
+68 :worried img predio_calmo dir z1.15 "In 2026, Medicare<br><b>stopped letting them in</b>"
+68 :locked img porta_trancada in "They <b>locked</b><br>the front door"
+68 :who img casa_vultos in "Who’s <b>already</b><br>in the house?"
+69 . img ext_l9 in
+69 :Sixty-one numero $61,000 "for <b>skin bandages</b>"
+69 :Remember img curativos_pilha dir z1.15 "Remember the<br><b>nine million?</b>"
+69 :wound img folha_tamanho in "A wound as big as<br><b>a sheet of paper</b>"
+70 . img consultorio_vazio in "No visit.<br><b>No medicine.</b>"
+70 :Seven numero 7,200 "bandages, <b>in three months</b>"
+70 :put img mumia_correio in "You could<br><b>mail him</b>"
+71 . img d_pensa in "Before you <b>see</b> it"
+71 :Six img ext_m8 dir z1.1
+71 :What pausa d_pensa "Guess<br><b>the total</b>"
+72 . img ext_m9 in
+72 :meter numero $96,280 "in <b>Dorothy’s</b> name"
+72 :things img ext_duas in
+72 :owes img ext_zero dir z1.1
+72 :she'd img cupons dir z1.15 "In with<br><b>the coupons</b>"
+73 . img macas in "A few<br><b>bad apples?</b>"
+73 :three numero 324 "people charged, <b>June 2025</b>"
+73 :Fourteen numero $14,600,000,000 "<b>billed, in one case after another</b>"
+73 :ninety-six img diploma in "<b>96</b> of them<br>had a license"
+74 . img w_pergunta dir z1.15 "“It isn’t<br><b>my money</b>”"
+74 :But#1 img pasta_ficha dir z1.15 "It’s your<br><b>record</b>"
+74 :So#1 img d_costas dir z1.15 "The day you<br><b>really need</b> one"
+74 :they img balconista_nega in "“You’ve <b>already</b><br>got one”"
+75 . img doutor_le in "“Tell me<br><b>what I’ve got</b>”"
+75 :things img pasta_ficha dir z1.2 "Every single<br><b>thing on it</b>"
+75 :medicines img frascos in "And what<br><b>you take</b>"
+75 :whoa img d_mao in "“<b>Whoa.</b> Where did<br>that come from?”"
+76 . img w_celular in "<small>ON YOUR PHONE</small>Without waiting<br>for <b>the paper</b>"
+76 :hand fone "Have it<br><b>in your hand</b>"
+77 . fone "Not .com.<br><b>.gov</b>"
+77 :Create fone "Tap <b>Create<br>an account</b>"
+77 :card img d_digita in "Have your<br><b>card</b> ready"
+77 :They img w_dedo dir z1.2 "<b>You</b> went<br>to them"
+77+ . walt v05/fala-033
+78 . img chave_unica in "A password you use<br><b>nowhere else</b>"
+78 :whole img pasta_ficha dir z1.2 "Your whole<br><b>medical life</b>"
+78 :code img duas_trancas in "The <b>second lock</b><br>on the door"
+79 . img d_brava_tela in "Stuck?<br><b>Lots of people are</b>"
+79 :Call img w_telefone dir z1.2 "Call them. They’ll<br><b>do it with you</b>"
+79 :grandson img neto in "He does the page.<br><b>You do the reading.</b>"
+80 . fone "Look for<br><b>Claims</b>"
+80 :paper img correio_vazio dir z1.15 "Not<br><b>six months</b>"
+80 :more numero 2–3 "weeks, <b>not six months</b>"
+80+ . walt v08/fala-100 There it is. Look at that.
+81 . fone "Dorothy’s<br><b>claims</b>"
+81 :Hello fone "Tap<br><b>that one</b>"
+82 . fone "Who<br><b>billed it</b>"
+82 :Press img dedos_botoes in "<b>Both buttons</b>,<br>then let go"
+82 :Now#1 img d_mostra in "Now you can<br><b>show them</b>"
+83 . fone "The little<br><b>square</b>"
+83 :picture fone "On your<br><b>Home Screen</b>"
+83 :because img porta_chave in "<b>You</b> put it there"
+84 . img mulher_fala_fone dir z1.15 "“Remind me on<br><b>the first</b>”"
+84 :remind img calendario_um dir z1.15 "The <b>first</b>,<br>every month"
+84 :coffee img cafe_celular in "Coffee, and<br><b>the list</b>"
+84 :Mine img d_aliviada dir z1.15 "Mine. Mine.<br><b>Mine.</b>"
+85 . fone "Get it<br><b>by email</b>"
+85 :note img envelopes_luz in "A note, <b>any month</b><br>there’s a bill"
+85 :haven't img homem_levanta in "You’ll sit<br><b>right up</b>"
+86 . img casal_mesa in "Do <b>theirs</b>, too"
+86 :With img casal_mesa dir z1.15 "<b>With</b> them,<br>not behind them"
+86 :next img homem_tv in "They’re in the<br><b>next room</b>"
+87 . img filha_fone in "They <b>won’t tell</b><br>your daughter"
+87 :unless img assina_folha dir z1.15 "Not until you say so<br><b>in writing</b>"
+87 :form fone "There’s<br><b>a form</b>"
+87 :take img mae_filha in "Take her off<br><b>any time</b>"
+88 . img cartao_verso in "Got a plan? Use<br><b>the plan’s page</b>"
+88 :word fone "Same word:<br><b>Claims</b>"
+88 :call img d_fone dir z1.25 "Call the number<br><b>on that card</b>"
+88+ . walt v06/fala-059
+89 . img d_caneta dir z1.15 "<small>WHO TO CALL</small>It <b>isn’t</b> yours.<br>Now what?"
+89 :Two lista ligar 1
+89 :Medicare img teclas in "1 800<br><b>MEDICARE</b>"
+90 . lista ligar 2
+90 :badge img carrinho_golfe in "A badge, and<br><b>a golf cart</b>"
+90 :volunteers img voluntarios dir z1.15 "<b>Volunteers</b>,<br>all over the country"
+90 :free img voluntaria_mesa in "One on one.<br><b>Free.</b>"
+91 . img d_preocupada in "“Am I <b>in trouble?</b>”"
+91 :You're img w_nao dir z1.25 "<b>No</b>"
+91 :fellow img lanterna_golpista in "They want <b>him</b>"
+91 :first img d_fone_sorri dir z1.15 "You may be<br><b>the first to call</b>"
+92 . lista antesligar 3
+92 :I img d_le_fone dir z1.15 "“I <b>never</b><br>got this”"
+92 :their img mesa_detetive in "The rest is<br><b>their job</b>"
+93 . img caderno_nota in "The day, and<br><b>who you talked to</b>"
+93 :slow img tartaruga in "They’re<br><b>slow</b>"
+93 :look img cafe_celular dir z1.15 "Look again<br><b>next month</b>"
+94 . img pasta_verde in "Get yourself<br><b>a folder</b>"
+94 :tear img rasga in "<b>Tear them up</b><br>first"
+94 :fellow img lixeiro in "He doesn’t need<br><b>to know</b>"
+94 :know img w_pe in "About<br><b>my toe</b>"
+95 . img w_segredo in "Hardly anybody<br><b>knows this</b>"
+95 :new carimbo NEW "You can <b>change your number</b>"
+95 :old img lista_rasgada in "The old one’s<br><b>no good</b> now"
+96 . img tesoura in "<b>Cut up</b><br>the old one"
+96 :nobody's img telefone_toca dir z1.15 "Nobody calls to<br><b>turn it on</b>"
+96 :piece img cartao_papel dir z1.15 "It’s <b>a piece<br>of paper</b>"
+96 :well img lanterna_golpista dir z1.15 "You know<br><b>what he is</b>"
+97 . img w_dois dir z1.15 "<b>Real</b>,<br>or <b>not real</b>?"
+97 :This img telefone_toca dir z1.2 "“You <b>left us</b><br>a message”"
+98 . pausa relogio_mesa "Real,<br><b>or not?</b>"
+99 . carimbo MAYBE "If <b>you called first</b>"
+99 :notebook img caderno_nota dir z1.15 "It’s in<br><b>your notebook</b>"
+99 :hang img desliga dir z1.2 "Not sure? <b>Hang up</b><br>and call"
+99 :We'll numero $50 "“for <b>five minutes</b>”"
+100 . carimbo SCAM "Nobody <b>pays you</b> to see your card"
+100 :So img ext_fim dir z1.1 "Ready for<br><b>the last line</b>"
+100+ . walt v07/fala-081
+101 . img ext_l10v in
+101 :cost img estrada_noite in "This one costs<br><b>more than money</b>"
+101 :biggest img d_lupa in "She’s <b>never asked</b><br>what it’s doing there"
+101+ . walt v06/fala-057 Slow down here with me.
+102 . img ext_l10 in
+102 :careful img jardim_banco in "A real one is<br><b>a good thing</b>"
+102 :They img maos_dadas in "They took care of<br><b>a friend of mine</b>"
+102 :dying img janela_tarde in "For <b>the end</b>,<br>when you choose it"
+103 . img biblioteca dir z1.15 "But Dorothy’s<br><b>at the library</b>"
+103 :day img calendarios_pilha dir z1.25 "Paid<br><b>by the day</b>"
+103 :know img homem_quarto in "He’s never<br><b>seen her</b>"
+104 . lista faz 1
+104 :stop lista faz 2
+104 :crook img caneta_falsa in "Somebody else<br><b>said it for you</b>"
+104 :computer img balconista_nega dir z1.15 "The computer<br>says <b>no</b>"
+105 . img ext_ok10 in
+105 :Leave img maos_dadas dir z1.15 "Go and<br><b>sit with them</b>"
+105 :ones img ext_l10 dir z1.1
+106 . img pickleball in "It was<br><b>only pickleball</b>"
+106 :You're img mulher_ombro dir z1.15 "“You’re <b>on hospice</b>,”<br>they said"
+106 :two numero 2 "years on <b>somebody’s list</b>"
+106 :told#2 img microfone_audiencia in "She told it<br>to <b>Congress</b>"
+107 . img colinas_california in "Another woman,<br><b>in California</b>"
+107 :operation img corredor_hospital in "She <b>needed</b><br>that operation"
+107 :canceled carimbo CANCELED "Because of <b>one word</b>"
+107 :signed img caneta_falsa dir z1.15 "Somebody<br><b>signed her up</b>"
+107 :That's#1 img ext_l10 dir z1.2
+108 . img homem_quarto dir z1.15 "How do they<br><b>get away with it?</b>"
+108 :woman img mulher_depoe in "She runs<br><b>a real one</b>"
+108 :burrito img burrito in "The address was<br><b>a burrito stand</b>"
+108 :I'd img w_ri dir z1.15 "I’d make up<br><b>something better</b>"
+109 . img dois_porta in "They come<br><b>to the door</b>"
+109 :Free img faxina in "Free cleaning.<br><b>Free meals.</b>"
+109 :third img ext_terceira in
+109 :So img d_varanda in "Don’t sign<br><b>on the porch</b>"
+109 :Leave img doutor_patel dir z1.2 "Show it to<br><b>your doctor</b>"
+110 . img w_serio in "If it’s there,<br><b>call today</b>"
+110 :I lista hoje 2
+110 :Then lista hoje 4
+110 :stubborn img mula in "Be<br><b>stubborn</b>"
+111 . img ext_final in
+111 :Look lista pagina 1
+111 :pen lista pagina 2
+111 :Zero lista pagina 3
+111 :Look#1 lista pagina 4
+111 :never lista pagina 5
+111 :Hang img geladeira_cal dir z1.15 "Hang it by<br><b>the calendar</b>"
+111+ . walt v08/fala-112
+112 . img d_caneta dir z1.25 "<b>Yes</b>, or <b>no</b>?"
+112 :Don't img boca_fecho in "Don’t tell me<br><b>what’s on it</b>"
+112 :I img lixeira_mao dir z1.15 "I threw<br><b>mine</b> out"
+113 . img filha_fone dir z1.15 "Did you send her<br><b>a picture?</b>"
+113 :That#1 img foto_cartao in "It’s <b>still</b><br>in your phone"
+113 :somebody img ladrao_celular in "He types<br><b>one word</b>"
+113 :I've img w_segredo dir z1.2 "The <b>next</b><br>video"
+114 . guia
+114 :I'm walt v08/fala-113 I'm Walt.
+114 :Go img geladeira_cal dir z1.2 "Go get<br><b>your calendar</b>"
+114 :lady img d_acena in "Dorothy<br>says <b>hello</b>"
+
+[imagens]
+w_calma = Waist-up portrait of the man in a bright kitchen with a white mug in his hand, warm reassuring smile, looking at the camera.
+w_nota = The man stands in a sunny parking lot beside a shopping cart with paper grocery bags and reads a long narrow paper receipt with a finger on it, eyeglasses low on his nose, blurred print.
+w_dar_ombro = Waist-up portrait of the man shrugging with both palms up and a funny guilty smile, bright kitchen behind him.
+w_em_pe = The man stands straight in a sunny hallway and looks with wide eyes at a white envelope in his hands.
+w_oculos_cabeca = The man searches a kitchen counter with both hands, a second pair of eyeglasses pushed up on top of his head, puzzled funny look.
+w_bravo = The man sits at a kitchen table with a sheet of paper in his fist and an angry funny face, blurred print.
+w_dois = Waist-up portrait of the man holding up two fingers with a friendly smile, looking at the camera, plain mint green wall behind him.
+w_dedo = Waist-up portrait of the man raising one index finger with a knowing smile, looking at the camera, plain mustard yellow wall behind him.
+w_telefone = The man sits at a kitchen table and talks into one beige corded telephone receiver, calm friendly face, a pen in his other hand.
+w_ri = The man laughs out loud in a sunny living room armchair, head tilted back.
+w_nao = Waist-up portrait of the man shaking his head with one open palm toward the camera, gentle serious look, plain cream wall behind him.
+w_ovos = The man stands in a kitchen with an open egg carton in his hand and an outraged funny look.
+w_caneta = The man holds one plain cheap blue pen up between two fingers and looks at it with a disappointed funny face, bright kitchen.
+w_ouvido = The man leans his ear against a wooden door with a curious mischievous grin.
+w_pergunta = Waist-up portrait of the man with narrowed eyes, one eyebrow raised and a hand cupped behind his ear, listening, sunny kitchen.
+w_celular = The man stands in a sunny kitchen and looks down at a smartphone lying in his open palm, waist-up, curious smile.
+w_pe = The man sits on a porch step and looks with a pained funny grimace at his own bare foot, sunny.
+w_segredo = Tight portrait of the man leaning toward the camera with one hand beside his mouth as if telling a secret, sly smile, dark green background.
+w_serio = Tight portrait of the man looking straight into the camera with a serious caring face, soft window light.
+homem_carta = A man in his seventies in a plaid shirt sits at a breakfast table and reads a sheet of paper with a deeply puzzled face, blurred print, morning light.
+homem_fone = A man in his seventies in a plaid shirt talks into one telephone receiver with raised eyebrows, kitchen wall behind him.
+homem_nega = A man in his seventies in a plaid shirt shakes his head firmly and crosses his arms, sunny kitchen.
+carteira_mesa = A worn brown leather wallet, keys and a wristwatch on a wooden dresser, sunlight. Nobody in the picture.
+carteira_vazia = Close-up of older hands holding an open brown leather wallet with one plain white card inside.
+numero_soprado = A sly man in a gray hat cups his hand and secretly passes a small folded paper note to another man in a dark coat behind a brick corner, evening street, seen from the side.
+ladrao_carrinho = A sly grinning man in a gray hat and sunglasses pushes an overflowing shopping cart full of plain cardboard boxes through a bright store aisle.
+homem_grita = An older man in suspenders shouts angrily into one telephone receiver, waving a sheet of paper, sunny kitchen, humorous.
+envelope_longe = A plain white envelope flies through a wide blue sky high above the roofs of a small town. Nobody in the picture.
+sofa_dorme = An older man sleeps peacefully on a sofa with a sheet of paper on his chest, a cat on his legs, sunny living room.
+golpistas_brinde = Three crooks in cheap suits clink coffee mugs and grin around a table full of plain cardboard boxes, one hanging lamp, humorous.
+medica_porta = An older man sits on a doctor's examination table in an empty room and waits, seen from the side, soft daylight.
+fone_dona = An older woman with white hair talks into one telephone receiver and reads from a small plain white card in her hand, friendly trusting face.
+clinica_noite = A small one-story medical office building at night with one broken glass door, blue light, no signs, no letters. Nobody in the picture.
+lista_vendida = Two men in dark coats sit in a parked car at night lit only by the dashboard, one hands the other a thick stack of printed sheets, blurred print.
+nota_dedo = Extreme close-up of an older finger on a long narrow white paper receipt with completely blurred print, sunny parking lot behind.
+ovos = Two identical open egg cartons with brown eggs side by side on a kitchen counter, sunlight. Nobody in the picture.
+porta_hospital = Two closed white hospital double doors at the end of a bright corridor, no signs. Nobody in the picture.
+mulher_ombro = A sporty woman in her late sixties with a gray ponytail holds her sore shoulder in a doctor's waiting room, worried face.
+d_retrato = Waist-up portrait of a cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan in a sunny kitchen, one eyebrow slightly raised, a pen behind her ear, looking at the camera.
+homens_sala = Three serious investigators in shirts and ties study rows of paper sheets spread on a big table, blurred print, office daylight.
+canetas = A cheerful coffee mug full of plain colored pens and one thick red marker pen on a kitchen table, sunlight. Nobody in the picture.
+carteiro = A friendly mail carrier woman in a plain blue shirt puts one white envelope into a mailbox at a garden fence, sunny morning.
+lixeira_papel = A kitchen pedal trash can with a white envelope and folded paper sticking out of it, sunny tiled floor. Nobody in the picture.
+lixeira_mao = Close-up of an older hand dropping a folded sheet of paper into a kitchen trash can.
+cupons = An open kitchen drawer full of clipped colorful paper coupons, rubber bands and folded white papers, blurred print. Nobody in the picture.
+golpista_janela = A sly man in a gray hat peeks through the leaves of a garden hedge toward a sunny house and smiles.
+correio_vazio = An open empty metal mailbox beside a country road, a small spider web inside, sunny. Nobody in the picture.
+calendarios_pilha = Six torn-off plain calendar pages with empty grids of squares without letters or numbers fanned out on a wooden table. Nobody in the picture.
+ampulheta = A large wooden hourglass with green sand on a windowsill, the sand almost all still in the top half, sunlight. Nobody in the picture.
+caminhada = An older couple in light jackets walks briskly and laughs on a sunny tree-lined path in autumn.
+envelope_mao = Close-up of an older hand holding one plain white envelope with a small window, front porch behind, sunlight.
+clinica_estranho = A grinning man in a gray hat sits in a doctor's waiting room wearing a badly fitting curly silver wig and red glasses, humorous.
+calendario_um = A plain wall calendar page that is only an empty grid of squares without letters or numbers, the very first square circled in thick red marker. Nobody in the picture.
+duas_portas = Two front doors side by side in a cream wall, one mint green and one mustard yellow, sunny. Nobody in the picture.
+caneta_verm = Close-up of one thick red marker pen lying across a white sheet of paper with completely blurred lines. Nobody in the picture.
+formulario_monte = A tall messy stack of paper forms with blurred lines beside a desk calculator and a cold cup of coffee. Nobody in the picture.
+nota_longa = A very long curling white supermarket receipt with completely blurred print rolls across a kitchen table past a paper grocery bag with vegetables. Nobody in the picture.
+casal_correio = An older couple stands in a hallway sorting a small pile of white envelopes together, both looking confused, sunny.
+joelho = Close-up of an older man's bent knee with a big white elastic bandage around the kneecap, he sits on a sofa in shorts, front view.
+letra_miuda = An older man holds a sheet of paper very close to his nose and squints hard, humorous, bright window.
+letra_grande = A large magnifying glass stands on a sheet of paper with a few thick blurred lines, sunlight. Nobody in the picture.
+maquina_somar = An old beige desktop printing calculator with big blank keys and a long curl of blank white paper tape coming out of the top, on a wooden desk. Nobody in the picture.
+homem_pensa = An older man with a gray mustache scratches his head and looks up at the ceiling, thinking hard, plain cream wall.
+cozinha_calendario = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan walks toward a white refrigerator with a paper calendar hanging on it in a sunny kitchen, seen from behind.
+geladeira_cal = A plain paper wall calendar with an empty grid of squares and no letters hangs on a white retro refrigerator with a red magnet, a pencil on a string beside it. Nobody in the picture.
+loja_racao = An old wooden country feed store with sacks of grain and a rooster in front, sunny, no signs, no letters. Nobody in the picture.
+mulher_fala_fone = A woman in her sixties with gray braids speaks to the smartphone that she holds in front of her mouth, sunny garden, smiling.
+carro_estac = An older woman sits behind the steering wheel of a parked car and types on a smartphone with one finger, sunny parking lot, seen through the open window.
+mao_escreve = Close-up of an older hand writing with a pencil into the empty square of a plain wall calendar without letters, sunlight.
+braco_sangue = Close-up of an older arm with a small round white bandage in the crook of the elbow, bright doctor's office.
+raiox_joelho = A doctor's hand holds a dark blue x-ray picture of a knee up against a bright window.
+cal_e_papel = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan sits at a kitchen table and compares a sheet of paper with a paper calendar beside it, a pen in her hand, blurred print.
+d_confusa = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan holds a sheet of paper at arm's length and wrinkles her nose, puzzled, sunny kitchen, blurred print.
+rua_cidade = A quiet unfamiliar small town main street with brick buildings in the rain, no signs, no letters. Nobody in the picture.
+relogio_mesa = A small round mint green alarm clock with tick marks and no numbers on a wooden kitchen table beside a pen, sunlight. Nobody in the picture.
+tubos = Three small glass blood sample tubes with plain colored caps in a rack, clean bright laboratory. Nobody in the picture.
+laboratorio = A laboratory worker in a white coat looks into a microscope in a bright clean laboratory.
+raiox_sala = A doctor sits alone in a dark room and studies glowing x-ray pictures of a hand on a big screen.
+anestesista = A friendly doctor in a green surgical cap and mask leans over toward the camera and holds a clear breathing mask, seen from below, bright lamp.
+teto_luz = A round operating room lamp glowing softly, very blurred and dreamlike, seen from below. Nobody in the picture.
+dedo_tecla = Extreme close-up of a finger pressing one big key of a beige computer keyboard with blank keys.
+tammy = A tired young office clerk woman with a messy bun yawns at her desk behind a tall stack of folders, late afternoon light, humorous.
+d_fone = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan talks into one mint green corded telephone receiver at her kitchen table, a sheet of paper in front of her, determined friendly face.
+balcao_paga = An older woman hands a few green dollar bills to a receptionist over the front desk of a doctor's office, bright.
+recibo_gaveta = Close-up of an older hand putting a small paper receipt into a green metal tin box, blurred print.
+dois_papeis = Two sheets of paper with completely blurred lines lie exactly side by side on a wooden table, a pen between them, seen from above. Nobody in the picture.
+notas_mao = Close-up of a hand counting out a few green dollar bills into an older open hand, blurred bills.
+papel_errado = One single office clerk man alone at a desk slaps his own forehead with his palm and looks at a sheet of paper in his other hand, humorous.
+policia_medico = A funny bewildered doctor in a white coat with raised hands in front of a flashlight beam, plain wall, humorous.
+d_compras = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan walks briskly up her porch steps with a heavy full paper grocery bag in each arm, strong and cheerful, sunny.
+biblioteca = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan sits in a sunny old library between tall bookshelves and reads a thick book, smiling, blank book cover.
+d_fone_sorri = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan chats happily into one mint green corded telephone receiver, twisting the cord around her finger, sunny kitchen.
+homem_gentil = A charming man in his thirties with slicked hair smiles widely, he wears a call center headset with a small microphone, his hands folded on the desk, cheap dim room with one lamp.
+cinta = A wide beige elastic lumbar support belt with black velcro straps worn around the waist of a plain white mannequin torso, soft light. Nobody in the picture.
+d_costas = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan holds her lower back with one hand and makes a small pained face beside a garden bed, sunny.
+boca_fone = Extreme close-up of a man's grinning mouth close to a black telephone receiver, dark background.
+telefone_toca = A mint green corded telephone on a hallway table rings, its receiver slightly lifted by the vibration, sunny wall. Nobody in the picture.
+homem_pasta = A slick man in a cheap gray suit points at an open plain folder and smiles confidently into a telephone headset, dim office.
+d_duvida = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan sits with one hand on her chin and one corded telephone receiver at her ear, doubtful thoughtful look.
+fio_silencio = Close-up of a mint green telephone receiver hanging down on its curly cord in front of a cream wall. Nobody in the picture.
+porta_vendedor = A smiling salesman in a checkered jacket with a clipboard stands at an open front door, seen from inside a dark hallway, bright daylight outside.
+desliga = Side view of an older woman's hand lowering the handset of a mint green rotary telephone back onto its cradle, wooden table, sunlight.
+tela_mente = Close-up of an older hand holding a ringing smartphone, the black screen shows only one round red button and one round green button, kitchen behind.
+predio_calmo = A solid calm white stone office building with columns behind a green lawn, blue sky, no flags, no signs, no letters. Nobody in the picture.
+envelope_cartao = A shiny plain silver plastic card without any writing half pulled out of a white envelope on a dark table. Nobody in the picture.
+cartao_chip = Close-up of a shiny plain blue plastic card with one gold chip and no writing, held between two fingers in a black glove.
+cartao_papel = Close-up of an older hand holding a small slightly bent plain white paper card with one blue stripe and one red stripe and no writing.
+homem_ameaca = An angry man in a dark suit points his finger at the camera and shouts, he wears a call center headset with a small microphone, dim red light.
+d_assustada = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan holds one mint green corded telephone receiver with a shocked pale face, a hand on her chest.
+homem_relogio = An impatient man in a gray suit taps on his wristwatch with a finger, plain wall.
+tela_estranho = A man in a cheap suit wearing a telephone headset stares speechless with an open mouth, sweating, humorous.
+garganta = An older man opens his mouth wide while a friendly doctor looks in with a small light, humorous.
+mesa_brindes = A young woman with a big smile behind a folding table with plain pens, plain mugs and balloons in a community hall, no letters.
+cofre = A small heavy green safe with its door slightly open stands on a kitchen counter, a small white paper card inside. Nobody in the picture.
+curativos_pilha = A gigantic mountain of small plain white bandage packages fills a whole living room up to the ceiling. Nobody in the picture.
+mulher_vergonha = A woman in her seventies covers her face with one hand and blushes at her kitchen table, a closed white envelope in front of her, humorous.
+atendente_jovem = A friendly young man with a telephone headset at a bright desk listens calmly and nods.
+d_le_fone = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan reads aloud from a sheet of paper through her glasses into one mint green corded telephone receiver, a finger on the page, blurred print.
+atendente_interes = A woman in her fifties with a telephone headset leans forward with sudden great interest and starts writing on a notepad, bright office.
+computadores = A long row of tall dark computer cabinets with small green lights in a cold blue room. Nobody in the picture.
+d_caneta = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan points a thick red marker pen at the camera with a determined smile, a sheet of paper in her other hand, sunny kitchen.
+carro_volta = An old green car makes a sharp turn on a sunny small town road, dust behind it.
+caixa_loja = An older man in a cap puts an egg carton and a paper receipt on a supermarket checkout counter in front of a surprised young cashier.
+gaveta_papel = A hand closes a wooden drawer over a white envelope with a folded sheet of paper, dim light.
+rapaz_mesa = A friendly young man in a plain green polo shirt sits behind a folding table in a sunny community hall and waves, no letters.
+cotonete = Extreme close-up of one white cotton swab held between two gloved fingers, soft green background.
+sacola = One plain cream canvas tote bag without any print stands on a wooden chair, sunlight. Nobody in the picture.
+d_sacola = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan holds up a plain cream canvas tote bag without print and looks at it suspiciously, sunny hallway.
+telefone_mudo = A mint green corded telephone on a small table in a dim empty hallway, evening light, silent. Nobody in the picture.
+doutor_patel = A kind Indian American doctor in his fifties with gray temples, white coat and stethoscope listens to a patient across his desk, warm light.
+mesa_dobravel = An empty folding table with a glass bowl full of red raffle tickets in a community hall. Nobody in the picture.
+d_janela = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan looks out of a rainy window with a worried face, a cup in her hands.
+d_aliviada = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan leans back in an armchair with a cup of tea and a content relieved smile, sunny living room.
+lixo_cotonete = One white cotton swab lies on top of crumpled paper in a small wire wastebasket. Nobody in the picture.
+pressao = A friendly nurse in blue scrubs wraps a black blood pressure cuff around the upper arm of a smiling older man, sunny community hall.
+prancheta = Close-up of a wooden clipboard with an almost empty white form pushed toward the camera, a pen on it, blurred lines.
+presente = A small gift box with a red ribbon on an open palm, a sly man blurred behind it.
+jantar = A plate with steak, potatoes and green beans on a white tablecloth, one folded green bill beside the fork. Nobody in the picture.
+mesa_fila = Older people stand in a line in front of a folding table with a smiling young man in a sunny community hall, no signs.
+d_cochicha = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan leans over and whispers to another older woman who holds a small plain white card, community hall, both seen from the side.
+almoco = Two older women laugh over soup and sandwiches at a sunny lunch table.
+d_notebook = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan stares with a puzzled funny face at an open laptop with a dark screen on her kitchen table.
+domino = A long curved row of standing black domino tiles with white dots on a wooden table, the first tiles are falling over. Nobody in the picture.
+medico_assina = A bored man in a white coat signs a huge stack of papers without looking, his feet on the desk, dim office, blurred print.
+medico_fone = A bored man in a white coat eats a sandwich and holds one telephone receiver between ear and shoulder, messy desk.
+algemas = Close-up of a man's wrists locked in steel handcuffs behind his back, he wears a white doctor's coat.
+voluntarios = A cheerful group of six volunteers in their seventies in casual clothes stands arm in arm in front of a sunny brick community center, no letters.
+caixa_varanda = One plain brown cardboard box on the doormat of a sunny front porch with flowerpots. Nobody in the picture.
+caixa_aberta = An open cardboard box on a kitchen table with a gray elastic strap and a clear plastic bag full of small white paper strips. Nobody in the picture.
+armario = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan pushes a cardboard box onto the top shelf of a full hallway closet between coats.
+caixas_pilha = A sly man in a gray hat tapes plain brown cardboard boxes shut in a warehouse full of identical boxes.
+homem_ombros = A sly man in a gray hat shrugs innocently with both palms up beside a tower of cardboard boxes.
+d_anota = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan kneels on her porch beside a cardboard box and writes in a small notebook, sunny.
+entregador = An older woman at her front door raises her palm to refuse a cardboard box that a delivery driver in plain brown clothes holds out.
+caixas_varanda = A sunny front porch completely filled with piles of plain cardboard boxes up to the roof, the door blocked, humorous. Nobody in the picture.
+tiras = A small gray blood sugar meter with an empty dark screen, a round plastic container and several tiny white test strips scattered on a kitchen table. Nobody in the picture.
+d_torta = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan happily eats a big slice of cherry pie at her kitchen table.
+pasta_ficha = A thick plain cream folder full of papers on a doctor's desk beside a stethoscope, blurred lines. Nobody in the picture.
+medico_jovem = A tired very young doctor in blue scrubs reads from a clipboard in a hospital corridor at night with a frown.
+vizinhas_cerca = Two older women talk over a white garden fence, one points at a cardboard box under her arm, sunny.
+caminhao = The open back of a white truck completely filled with identical brown cardboard boxes, sunny street. Nobody in the picture.
+quatro_vizinhos = Four older neighbors crowd around one corded telephone receiver in a sunny kitchen, all with determined faces, humorous.
+d_biscoitos = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan takes a tray of golden cookies out of an oven with mint green oven mittens, laughing.
+fornalha = A repairman in blue overalls kneels with a flashlight in front of an old basement furnace.
+enfermeira_boa = A kind home nurse in light blue scrubs changes the bandage on the forearm of an older man in an armchair, sunny living room.
+enfermeira_porta = A kind home nurse in light blue scrubs with a small bag stands smiling at an open front door, sunny.
+assina_folha = Close-up of an older hand holding a pen above a sheet of paper on a clipboard, hesitating, blurred lines.
+cheque_branco = Close-up of a blank pale green paper slip with empty lines and a fountain pen on a dark desk, no letters. Nobody in the picture.
+porta_trancada = Close-up of a heavy green front door with a big iron padlock and chain. Nobody in the picture.
+casa_vultos = A house at dusk with warm lit windows and dark silhouettes of several men in hats behind the curtains.
+folha_tamanho = One white blank sheet of paper held in front of an older man's chest by his own hands, plain wall.
+consultorio_vazio = An empty doctor's office with a stethoscope left on a chair, dust in the sunlight. Nobody in the picture.
+mumia_correio = A person completely wrapped from head to toe in white bandages like a mummy, only two eyes visible, stands at a post office counter beside brown parcels, humorous.
+d_pensa = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan taps a red marker pen against her chin and looks up, guessing, sunny kitchen.
+macas = A wooden bushel basket of apples, almost all of them brown and rotten, one good red apple on top. Nobody in the picture.
+diploma = A golden picture frame hangs crooked on a wall with a blank cream paper and a red wax seal in it, no letters. Nobody in the picture.
+balconista_nega = A receptionist woman behind a hospital counter looks at her computer screen and shakes her head regretfully.
+doutor_le = A kind Indian American doctor in his fifties with gray temples and white coat reads from a folder to a cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan, who listens closely.
+frascos = Several orange plastic pill bottles with completely blurred white labels lined up on a kitchen counter. Nobody in the picture.
+d_mao = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan raises one open palm toward the camera with a surprised stern face, doctor's office behind.
+d_digita = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan types on a smartphone with one finger at her kitchen table, a small plain white paper card beside it.
+chave_unica = One old brass key on a green velvet cushion, sunlight. Nobody in the picture.
+duas_trancas = Close-up of a green front door with two brass locks one above the other. Nobody in the picture.
+d_brava_tela = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan with an angry frown and tight lips glares down at a smartphone lying on the kitchen table, fists on the table, humorous.
+neto = A teenage boy with curly hair types on a laptop beside a cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan, who reads from a sheet of paper, sunny kitchen table.
+dedos_botoes = Close-up of two older hands holding a smartphone upright with dark screen, both thumbs pressing the side buttons.
+d_mostra = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan holds up a smartphone with a dark screen toward the camera and points at it with a triumphant smile.
+porta_chave = Close-up of an older hand turning a brass key in a mint green front door, sunlight.
+cafe_celular = A steaming cup of coffee and a smartphone with a dark screen on a sunny kitchen table. Nobody in the picture.
+envelopes_luz = A small glowing paper envelope floats above a smartphone with a dark screen on a dark blue table. Nobody in the picture.
+homem_levanta = An older man in pajamas sits up straight in bed with wide eyes, holding a glowing smartphone, humorous.
+casal_mesa = A white-haired woman with long hair and a bald old man with a gray beard sit close together at a kitchen table and read one sheet of paper together, blurred print.
+homem_tv = An older man sits in an armchair in a dim living room, lit by the blue light of a television, seen from behind.
+filha_fone = A woman in her forties with curly brown hair talks into a smartphone with a frustrated face, papers on the table, sunny.
+mae_filha = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan and a woman in her forties with curly brown hair sit on a porch swing and laugh together.
+cartao_verso = The back of a plain gray plastic card with one black stripe and no writing, held between two older fingers, green background.
+teclas = Close-up of an older finger pressing a key of a mint green push-button telephone with blank keys.
+carrinho_golfe = Two proud volunteers in their seventies in sunglasses and sun hats drive a white golf cart down a sunny suburban street, heroic and humorous.
+voluntaria_mesa = A volunteer woman in her seventies with a warm smile sits beside an older man at a table and goes over a sheet of paper with him, blurred print.
+d_preocupada = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan looks at a silent telephone on the table and bites her lip, worried, soft evening light.
+lanterna_golpista = A sly man in a gray hat is caught in the round bright beam of a flashlight in a warehouse full of cardboard boxes, hand before his eyes.
+mesa_detetive = A detective in a rumpled shirt studies papers connected with red strings on a cork board, seen from behind, blurred print.
+caderno_nota = Close-up of an older hand writing in a small spiral notebook beside a mint green telephone, blurred handwriting.
+tartaruga = A tortoise walks slowly across a sunny office floor past a tall stack of folders. Nobody in the picture.
+pasta_verde = One thick green cardboard folder tied with a red ribbon on a wooden kitchen table, sunlight. Nobody in the picture.
+rasga = A pile of white paper torn into many small blank strips and pieces on a wooden kitchen table, sunlight. Nobody in the picture.
+lixeiro = A garbage collector in an orange vest stands on the back of a garbage truck and curiously reads a crumpled sheet of paper, sunny street.
+lista_rasgada = A crumpled ball of white blank paper lies on a dirty concrete floor beside a brown shoe.
+tesoura = A pair of silver scissors lies beside a small plain white paper card cut into two clean halves on a wooden table, close-up. Nobody in the picture.
+estrada_noite = An empty country road at dusk under dark heavy clouds, one lit farmhouse far away. Nobody in the picture.
+d_lupa = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan holds a large magnifying glass over a sheet of paper, one eye big behind the glass, serious.
+jardim_banco = A quiet garden with a wooden bench, white roses and soft morning light beside a small white house. Nobody in the picture.
+maos_dadas = Close-up of a younger hand gently holding an older hand on a knitted blanket, soft warm window light.
+janela_tarde = An open window with a light white curtain and a calm golden evening meadow behind it. Nobody in the picture.
+homem_quarto = A man in a wrinkled shirt sits alone in a dim room and types on a computer beside tall stacks of folders, seen from behind.
+caneta_falsa = Close-up of a hand in a black glove signing a sheet of paper with a fountain pen, blurred lines, dark desk.
+pickleball = A sporty woman in her late sixties with a gray ponytail in a visor and a blue shirt holds a square orange pickleball paddle in front of her and smiles, one yellow ball in her other hand, sunny blue court.
+microfone_audiencia = A single microphone and a glass of water on a long polished wooden table in a grand wood-paneled hearing room, blurred people behind.
+colinas_california = Golden dry hills with palm trees and a small town below in California sunlight. Nobody in the picture.
+corredor_hospital = An empty wheeled hospital bed with fresh white sheets stands in a bright quiet hospital corridor. Nobody in the picture.
+mulher_depoe = A dignified woman in her fifties in a dark blue suit speaks into a microphone at a wooden table in a hearing room.
+burrito = A small colorful roadside burrito stand with a striped awning and a cook handing out a wrapped burrito, sunny, no signs, no letters.
+dois_porta = A smiling man and woman in matching plain polo shirts with a clipboard and a basket of fruit stand on a sunny front porch, seen from the doorway.
+faxina = A bucket with yellow rubber gloves, a mop and a covered hot meal on a tray on a sunny porch. Nobody in the picture.
+d_varanda = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan stands on her porch with folded arms and shakes her head at a clipboard that a hand holds out to her.
+mula = A stubborn gray mule sits down on a sunny country road and refuses to move while a farmer pulls the rope, humorous.
+boca_fecho = An older woman with white hair mimes closing a zipper over her smiling lips, sunny porch.
+foto_cartao = Close-up of a smartphone held above a small plain white paper card on a table, taking a picture of it, screen dark.
+ladrao_celular = A hooded man on a night street looks down at a glowing smartphone in his hand, face half in shadow.
+d_acena = A cheerful woman in her seventies with short curly silver hair, round red eyeglasses and a mint green cardigan waves happily at the camera from her sunny front porch with a plain cream tote bag over her shoulder.
+ext_pagina = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_fim = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_topo = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_nb = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_col1 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_col2 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_col3 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_col4 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_col5 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_nome = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_quatro = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_marca_ok = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_marca_x = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_l1 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_cal6 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_m1 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_l2 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_m2 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_datas = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_dup = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_nao = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_apelo = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_l3 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_cal14 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_m3 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_l4 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_m4 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_zero = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_paraque = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_l5 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_m5 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_l6 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_m6 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_l7 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_m7 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_l8 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_conta = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_m8 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_folha = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_l9 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_m9 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_duas = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_l10v = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_l10 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_ok10 = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_terceira = Statement page drawn by extrato104.py, a sheet of paper on a table.
+ext_final = Statement page drawn by extrato104.py, a sheet of paper on a table.
+
+[estilo]
+Candid color photograph, natural light that fits the scene, realistic varied colors, clean simple composition, plain unmarked surfaces, sharp main subject, fine film grain, natural skin texture.
+
+[sons]
+homem_grita = riso -34
+sofa_dorme = relogio -34 amb
+nota_dedo = moedas2 -30
+carteiro = passaros -38 amb
+lixeira_mao = gaveta2 -29
+cupons = gaveta -28
+golpista_janela = passaros -37 amb
+ampulheta = relogio2 -31 amb
+caminhada = passaros -36 amb
+maquina_somar = maquina -30
+loja_racao = passaros -36 amb
+carro_estac = estrada -39 amb
+mao_escreve = lapis -27
+relogio_mesa = relogio -30 amb
+dedo_tecla = maquina -30
+recibo_gaveta = gaveta2 -28
+notas_mao = moedas -28
+telefone_toca = toque -26
+porta_vendedor = passaros -38 amb
+gaveta_papel = gaveta -27
+carro_volta = carro -29
+caixa_loja = publico -38 amb
+mesa_brindes = publico -39 amb
+rapaz_mesa = publico -39 amb
+pressao = publico -39 amb
+mesa_fila = publico -38 amb
+jantar = talher -29
+almoco = riso2 -30
+voluntarios = riso2 -31
+medico_assina = lapis2 -28
+armario = gaveta2 -28
+d_anota = lapis2 -28
+caminhao = carro -30
+vizinhas_cerca = passaros -36 amb
+d_biscoitos = riso2 -31
+assina_folha = lapis -30
+casa_vultos = grilos -37 amb
+d_torta = talher -29
+cafe_celular = xicara -28
+homem_tv = relogio -36 amb
+mae_filha = riso2 -30
+carrinho_golfe = carro -31
+caderno_nota = lapis -27
+tartaruga = relogio -34 amb
+estrada_noite = grilos -36 amb
+jardim_banco = passaros -36 amb
+janela_tarde = passaros -39 amb
+pickleball = passaros -38 amb
+burrito = estrada -38 amb
+mula = passaros -37 amb
+ladrao_celular = grilos -37 amb
+d_acena = passaros -36 amb
+w_ri = riso -28
+w_nota = estrada -39 amb
+w_pe = passaros -37 amb
+
+[musicas]
+Porch_Swing_Days_-_slower -17
+Fretless -17
+Bossa_Antigua -17
+Wholesome -17
+Dewdrop_Fantasy -17
+Carefree -19
+
+[listas]
+tipos = Two <b>kinds</b> of us | Original Medicare;Summary Notice | Advantage plan;Explanation of Benefits
+troco = Two papers, <b>side by side</b> | You paid;$40 | You owed;$25 | They owe you;$15
+antes = Before you <b>holler</b> | Look at the calendar | Call the doctor’s office
+quem = Who gets <b>the number</b> | Your doctor | Your pharmacy | Your hospital
+diga = What you <b>say</b> | “I’m looking at my statement.” | “It says catheters.” | “I don’t use them.”
+ligar = Who to <b>call</b> | Medicare;800 633 4227 | Senior Medicare Patrol;877 808 2468
+antesligar = Before you <b>dial</b> | The statement, in front of you | The date and the name | How you know it isn’t yours
+faz = What that <b>word</b> does | A hospice bills for you, every day | Medicare stops paying for the cure
+hoje = If the word’s there, <b>and wrong</b> | Call Medicare today | “I am not on hospice. I never signed.” | Call the Senior Medicare Patrol | Call your own doctor
+pagina = Your <b>page</b> | Look every month | A pen, and your calendar | Zero doesn’t mean fine | Look for that one word | Never give the number to a caller
+
+[cor]
+#A6F0B8

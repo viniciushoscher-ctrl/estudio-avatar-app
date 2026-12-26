@@ -5,7 +5,7 @@
   GATILHO: "." começo | ":palavra" | ":palavra#2" (3ª vez que aparece)
   TIPO: img nome [in|lento|dir|esq] [z1.2] | fone | walt vXX/fala-NNN [só estas palavras] | qr clipe | numero 11 |
         placar feitos/total | duelo a b | carimbo KEEP | mapa k | lista [nome k] | guia | pausa img |
-        sub nome (pedido de inscrição pronto, sempre com "+"; arquivos em pasta/ins)
+        sub nome (pedido de inscrição pronto: "+" entra depois da fala, "." entra no lugar dela; arquivos em pasta/ins)
   Um walt no meio da fala toma o lugar das palavras até a próxima cena da mesma fala."""
 import re
 from pathlib import Path
@@ -36,12 +36,12 @@ if __name__ == "__main__":
     for n in range(1, len(L) + 1):
         cs = [c for c in C if c["linha"] == n and not c["mais"]]
         if not cs or cs[0]["gat"] != ".": print("fala", n, "sem cena no começo"); erro = 1
-        ult = -1
+        ult = -1; w = 0   # um walt no começo pode dividir a palavra 0 com a cena seguinte
         for c in cs:
             try:
                 i = indice(limpa(L[n - 1]).split(), c["gat"])
-                if i <= ult: print("fala", n, "ordem", c["gat"]); erro = 1
-                ult = i
+                if i < ult or i == ult and not w: print("fala", n, "ordem", c["gat"]); erro = 1
+                ult = i; w = c["tipo"] == "walt"
             except ValueError as e: print("fala", n, e); erro = 1
             for h, at in c["txt"]:
                 if isinstance(at, str):

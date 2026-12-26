@@ -99,6 +99,7 @@ for n, l in enumerate(L, 1):
     if "[pausa" in l and cs[0]["tipo"] != "pausa": pz = float(tags(l, "pausa")[0]); folga = max(folga, .75 if pz < 1 else pz if pz < 4 else 1.3)
     pos = [indice(P, c["gat"]) for c in cs] + [len(P)]; q = 0
     while q < len(cs):
+        if cs[q]["tipo"] == "sub": t += folga; inscricao(cs[q]); INI.setdefault(n, CEN[-1]["ini"]); q += 1; folga = .3; continue   # o pedido pronto no lugar da fala
         if cs[q]["tipo"] == "walt": INI.setdefault(n, clipe(cs[q], folga)); q += 1; folga = .22; continue
         z = q
         while z < len(cs) and cs[z]["tipo"] != "walt": z += 1
@@ -108,8 +109,8 @@ for n, l in enumerate(L, 1):
         q = z; folga = .22
     for c in [c for c in C if c["linha"] == n and c["mais"]]:
         if c["tipo"] == "sub": inscricao(c); continue
-        clipe(c, .35)
-        if c["tipo"] == "qr": t += 2.6
+        q0 = clipe(c, .35)
+        if c["tipo"] == "qr": t = max(t + .6, min(t + 2.6, q0 + 7.8))   # QR de 6 a 8 s na tela
 fim = t + 1.6; v = np.zeros(int(fim * SR) + SR, np.float32)
 for a, y in pedacos: v[int(a * SR):int(a * SR) + len(y)] += y
 v = v[: int(fim * SR)]; sf.write(D / "voz.wav", v, SR)

@@ -7,7 +7,7 @@ import json, re, subprocess, sys
 sys.argv, V = sys.argv[:1], sys.argv[1]
 import broll as B
 import os
-TEMAS = ["phone", "smartphone", "mobile phone", "texting", "bar", "night city", "street", "cafe", "old man", "grandmother",
+TEMAS = [t.strip() for t in os.environ["TEMAS"].split(",")] if os.environ.get("TEMAS") else ["phone", "smartphone", "mobile phone", "texting", "bar", "night city", "street", "cafe", "old man", "grandmother",
          "laptop", "credit card", "airport", "police", "family", "kitchen", "money"]
 MAXV = int(os.environ.get("MAXV", "40"))   # no máximo tantos clipes conferidos; depois reusa (longe da última vez)
 VER = {}   # cid -> pagina dos já conferidos como videoFree
