@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, celular grande com a barra de cima ampliada e um pontinho azul circulado em vermelho com seta enorme; à direita, Walt de óculos na ponta do nariz, chegando perto da tela, espantado. Texto vermelho gigante: "SEE THIS?". Sem logotipo.
 
-**Duração estimada:** 30:17 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 31:06
 
 ## Descrição
 
@@ -23,16 +23,18 @@ Phones are different, so yours may look a little different from what you see her
 ## Chapters
 
 0:00 The lights in the harbor
-2:09 Light one: Green
-5:41 Light two: Orange
-8:22 Light three: Blue
-12:01 Light four: Red
-14:51 Light five: The moon
-16:25 Light six: The yellow battery
-17:38 Light seven: The chain
-18:52 Light eight: The letters V P N
-19:55 Light nine: The airplane
-24:07 Number ten: The telephone with an arrow
+2:12 Light one: Green
+5:50 Light two: Orange
+8:44 Light three: Blue
+12:28 Light four: Red
+15:20 Light five: The moon
+16:54 Light six: The yellow battery
+18:13 Light seven: The chain
+19:29 Light eight: The letters V P N
+20:33 Light nine: The airplane
+21:51 Nine lights, so far
+23:07 Marian's quiet telephone
+24:48 Number ten: The one that isn't a light
 
 ## 📚 Sources
 
@@ -46,4 +48,7 @@ Phones are different, so yours may look a little different from what you see her
 • Vision Bank, Call forwarding scam, February 2026: https://www.visionbank.bank/resources/blog/call-forwarding-scam
 • AT&T, Call forwarding: https://www.att.com/device-support/article/wireless/KM1320467/ATT/WirelessNetMF279/
 
+🎵 Music: "Memory Lane", "Somewhere Sunny (ver 2)", "Backbay Lounge", "Morning", "Long Road Ahead", "Perspectives", "Dreamer", "Fireflies and Stardust", "Bittersweet" and "Heartwarming" by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
