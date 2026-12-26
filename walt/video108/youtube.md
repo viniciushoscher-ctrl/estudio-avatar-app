@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, a tela de um caixa eletrônico inventado com a pergunta "Another transaction?" e o botão "NO" circulado em vermelho com seta; uma mancha de cola na entrada do cartão; à direita, Walt de camisa xadrez, dedo apontando para o botão. Texto vermelho gigante: "PRESS NO!". Sem nome de banco.
 
-**Duração estimada:** 30:42 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 30:48
 
 ## Descrição
 
@@ -23,15 +23,15 @@ This is general information, not legal or financial advice. If it's happened to 
 ## Chapters
 
 0:00 The tape
-1:58 8:10: Before anybody came
-2:32 9:05: Carl
-5:39 10:20: Betty
-8:22 11:40: Ed
-12:58 12:30: Rosa
-15:42 1:15: Frank
-18:25 2:50: Louise
-20:30 4:05: Harold
-24:50 5:30: Dorothy
+2:08 8:10: Before anybody came
+2:40 9:05: Carl
+5:36 10:20: Betty
+8:16 11:40: Ed
+12:47 12:30: Rosa
+15:36 1:15: Frank
+18:18 2:50: Louise
+20:24 4:05: Harold
+24:41 5:30: Dorothy
 
 ## 📚 Sources
 
@@ -43,7 +43,10 @@ This is general information, not legal or financial advice. If it's happened to 
 • NBC Los Angeles, San Marino police warning: https://www.nbclosangeles.com/news/local/san-marino-police-warn-of-new-crime-trend-affecting-atm-users/3928688/
 • CFPB, Regulation E, Liability for unauthorized transfers: https://www.consumerfinance.gov/rules-policy/regulations/1005/6/
 • Texas Legislature, House Bill 1902, Jugging: https://capitol.texas.gov/tlodocs/89R/billtext/html/HB01902F.htm
-• FTC, Bitcoin ATMs, A payment portal for scammers: https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2024/08/bitcoin-atms-payment-portal-scammers
+• FTC, Bitcoin ATMs, A payment portal for scammers: https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2024/09/bitcoin-atms-payment-portal-scammers
 • The Record, FBI figures on crypto kiosks for 2025: https://therecord.media/texas-florida-top-list-of-crypto-atm-scam-losses
 
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
+
+Music: "Hidden Agenda", "Marty Gots a Plan", "Backbay Lounge", "Deliberate Thought", "Folk Round", "Dark Times", "Crypto", "Lightless Dawn" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+Sound effects: FSD50K (CC0).
