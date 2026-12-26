@@ -8,7 +8,7 @@ for l in a.splitlines():
     if l.startswith("#") or not q or "+" in q[0]: out.append(l); continue
     n = int(q[0]); P = limpa(L[n - 1]).split()
     if n != ant: ult, ant = -1, n
-    if q[1] == ".": ult = 0; out.append(l); continue
+    if q[1] == ".": ult = -1 if q[2] == "walt" else 0; out.append(l); continue
     w = q[1][1:].split("#")[0]; tira = lambda x: re.sub(r"[^A-Za-z0-9']", "", x)
     c = [i for i, x in enumerate(P) if norm(x) == norm(w) and i > ult]; e = [i for i in c if tira(P[i]) == tira(w)] or c
     if not e: print("fala", n, q[1], "não achado depois da cena anterior"); out.append(l); continue

@@ -109,6 +109,7 @@ for n, l in enumerate(L, 1):
         q = z; folga = .22
     for c in [c for c in C if c["linha"] == n and c["mais"]]:
         if c["tipo"] == "sub": inscricao(c); continue
+        if c["tipo"] in ("placar", "numero", "carimbo"): t += .3; CEN.append(dict(c, ini=t)); t += 2.3; continue   # respiro sem fala: o placar entra sozinho
         q0 = clipe(c, .35)
         if c["tipo"] == "qr": t = max(t + .6, min(t + 2.6, q0 + 7.8))   # QR de 6 a 8 s na tela
 fim = t + 1.6; v = np.zeros(int(fim * SR) + SR, np.float32)

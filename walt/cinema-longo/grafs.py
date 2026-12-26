@@ -81,7 +81,7 @@ for i, c in enumerate(C):
         run += d; c["cam"] = cam; c["m"] = f["m"]; c["toque"] = f["toque"]
     else: est = None
     if c["tipo"] == "carimbo": T.append(dict(png=graf(f"t{c['id']}_0", k="carimbo", v=c["arg"][0].replace("_", " "), tit=c["txt"][0][0]), at=.05, pos="p", bate=1))
-    if c["tipo"] == "numero": T.append(dict(png=graf(f"t{c['id']}_0", k="numero", v=c["arg"][0], tit=c["txt"][0][0]), at=0, pos="p"))
+    if c["tipo"] == "numero": T.append(dict(png=graf(f"t{c['id']}_0", k="numero", v=c["arg"][0].replace("_", " "), tit=c["txt"][0][0]), at=0, pos="p"))
     if c["tipo"] == "placar":
         a, b = map(int, c["arg"][0].split("/")); pq = min(.45, d * .2); ps = min(.11, (d - pq - .5) / max(1, a))   # cena curta: marca mais depressa
         for k in range(a + 1): T.append(dict(png=graf(f"t{c['id']}_{k}", k="placar", total=b, n=k, tit=c["txt"][0][0]), at=0 if k == 0 else round(pq + ps * k, 2), ate=round(pq + ps * (k + 1), 2) if k < a else None, pos="p", seco=k > 0))
