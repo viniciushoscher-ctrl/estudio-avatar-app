@@ -1,0 +1,1005 @@
+# formato "zapeando": oito canais, cada um com a cara do seu programa; o oitavo é só chuvisco. Linguagem em walt/cinema-longo/plano.py
+1 . walt v05/fala-030 Alright, here we go.
+1 :television's img tv_olho in "It’s got<br><b>a hobby</b>"
+1 :writes img caderno_tv esq "It <b>writes it<br>down</b>"
+1 :lawsuit img martelo_juiz in "“<b>Twice</b><br>a second”"
+1 :last img vovo_dorme_tv in "It saw you<br><b>fall asleep</b>"
+2 . img chave_parede in "There’s <b>a switch</b>"
+2 :about img w_controle in "It takes<br><b>a minute</b>"
+2 :sign img tv_priv0 lento "<b>No sign</b> on it"
+3 . img mascaras in "They all <b>hide<br>the name</b>"
+3 :cheerful img cereal in "<b>Breakfast cereal?</b>"
+3 :names img w_dedo in "I’ll give you<br><b>all of them</b>"
+4 . img st_stan in "My friend <b>Stan</b>"
+4 :turned img st_stan_controle in "He turned it<br><b>all off</b>"
+4 :bed img st_cama in "He went<br><b>to bed</b>"
+4 :three numero 3:00 "<b>in the morning</b>"
+4 :something img st_sala_luz in "Still<br><b>wide awake</b>"
+4 :wasn't img st_sala_luz dir z1.35 "Not working<br><b>for Stan</b>"
+5 . img w_aponta in "Turn <b>THIS</b> off"
+5 :Samsung lista nomes 1 nw_estudio
+5 :LG lista nomes 2 nw_estudio
+5 :Roku lista nomes 3 nw_estudio
+5 :Vizio lista nomes 4 nw_estudio
+5 :one img tv_vis1 lento "Find <b>that one</b>"
+5 :turn#1 img tv_vis2 lento "Turn it <b>off</b>"
+6 . walt v04/fala-005 I'll go slow, I'll repeat every step, and I'll stop so you can write it down.
+6 :So#1 img controle_mesa in "Get your<br><b>remote</b>"
+6 :down img mao_poltrona in "Down<br><b>in the chair</b>"
+6 :left img w_espera in "I’ll <b>wait</b>"
+6 :fork img garfo_lapis in "A fork, and<br><b>my good pencil</b>"
+7 . img w_poltrona in "Through <b>the channels</b>"
+7 :eight lista canais 8 sofa_noite
+7 :thing img tv_olho dir z1.2 "You never<br><b>asked it to</b>"
+7 :last img chuvisco_tv in "Nothing<br>but <b>snow</b>"
+7 :Stan's img st_sala_luz dir z1.15 "That was<br><b>Stan’s</b>"
+8 . guia
+8+ . qr v07/fala-075
+9 . img nw_ancora in "<i>CHANNEL ONE</i>The <b>news</b>"
+9 :top img nw_ancora dir z1.45 "Our top story:<br><b>you</b>"
+9 :supper img jantar_bandeja in "Supper,<br><b>5:30</b>"
+9 :weather img nw_tempo in "You watched<br><b>the weather</b>"
+9 :other img nw_tempo dir z1.35 "And <b>the other</b><br>weather"
+9 :How img vovo_olha_tv in "How do we<br><b>know that</b>?"
+9 :Well img tv_olho esq z1.3 "“We were <b>there</b>”"
+10 . img w_calmo in "Let’s be <b>fair</b>"
+10 :picture img roupao in "<b>Not</b> your bathrobe"
+10 :own img espelho_tv in "It looks at<br><b>its own screen</b>"
+10 :little img pedaco_tela in "A little <b>piece</b><br>of the picture"
+10 :great img livro_gigante in "A great big <b>book</b>"
+10 :finds img medico_novela in "“The one with<br><b>the doctor</b>”"
+11 . img vovo_ombros in "“Who <b>cares</b>?”"
+11 :But img leiloeiro in "They <b>sell</b> it"
+11 :pile img pilhas_pastas in "They put you<br><b>in a pile</b>"
+11 :stayed img joelho in "The one about<br><b>the knees</b>"
+11 :now img joelho dir z1.3 "Knees, from<br><b>every side</b>"
+11 :phone img celular_note in "On your phone.<br><b>On your computer.</b>"
+12 . img barco_tv in "A program<br>about <b>boats</b>"
+12 :then img barco_cel in "A boat on<br><b>my telephone</b>"
+12 :Well img casa_fios in "The <b>same<br>internet</b>"
+12 :small img rua_cidade in "Like <b>a small town</b>"
+12 :barber img barbeiro in "You tell<br><b>the barber</b>"
+12 :noon img farmacia in "By noon,<br><b>the drugstore</b>"
+13 . img anos80 in "We used to be<br><b>fussy</b> about this"
+13 :judge img juiz in "There was<br><b>a judge</b>"
+13 :newspaper img jornal in "A newspaper<br><b>got the list</b>"
+13 :video img locadora in "From <b>the video store</b>"
+13 :thing img fitas_vhs in "Not a thing<br><b>wrong with it</b>"
+14 . img congresso in "They <b>passed<br>a law</b>"
+14 :They'd img locadora dir z1.25 "<b>They’d</b> been<br>to the video store"
+15 . img tvs_loja in "Why’s it<br><b>so cheap</b>?"
+15 :paid img tv_1980 in "One, in <b>1980</b>"
+15 :cow img vaca_sala in "It weighed as<br>much as <b>a cow</b>"
+15 :twice img tv_carrinho in "Twice as <b>big</b>"
+16 . img w_moeda in "You’re <b>not finished</b><br>paying for it"
+16 :little img cofrinho_tv in "A little<br><b>every night</b>"
+17 . img w_surpreso in "“I’ve only got<br><b>the cable box</b>”"
+17 :doesn't img caixa_cabo in "It doesn’t <b>matter</b>"
+17 :study img laboratorio in "They <b>tested</b> it"
+17 :look img cabos_tras in "Whatever<br>you <b>plug in</b>"
+17 :glass img espelho_tv dir z1.3 "If it’s on the glass,<br><b>it’s looking</b>"
+18 . img cinema_porta in "One place<br>it <b>didn’t</b> look"
+18 :inside img cinema_dentro in "Inside <b>the big<br>movie apps</b>"
+18 :thank img w_ombros in "Don’t <b>thank</b> them"
+18 :own img cinema_dentro dir z1.3 "They’ve got<br><b>their own list</b>"
+19 . img quebra_cabeca in "It’s all of it,<br><b>put together</b>"
+19 :time img despertador in "What time does<br>she <b>get up</b>?"
+19 :three img janela_noite in "Up at <b>three</b>?"
+19 :heart img coracao_tv in "The one about<br><b>the bad heart</b>?"
+19 :anybody img mesa_um in "Is anybody<br><b>else</b> there?"
+19 :postcard img cartao_postal in "Not on<br><b>a postcard</b>"
+19 :paying img selo in "And you’re paying<br>for <b>the stamp</b>"
+20 . img texas in "<b>Texas</b> got mad"
+20 :December lista texas 1 nw_estudio
+20 :never img papelada in "On page<br><b>forty-something</b>"
+20 :pushed img tv_agree lento "“<b>Okay, okay</b>”"
+20 :game img beisebol in "The game<br><b>was starting</b>"
+20 :just img w_vergonha in "<b>I did it, too</b>"
+21 . lista texas 3 nw_estudio
+21 :They img tv_pergunta lento "Now <b>they ask</b>"
+22 . lista texas 4 nw_estudio
+22 :nobody's img carteira_vazia in "<b>No checks</b> yet"
+22 :letter img carta_premio in "“You’ve won!”<br><b>Be careful</b>"
+23 . img tv_parede in "Already<br><b>on the wall</b>?"
+23 :grandson img neto_controle in "<b>He</b> set it up"
+23 :everything img neto_controle dir z1.3 "“Yes” to<br><b>everything</b>"
+23 :So img w_calmo dir z1.2 "It’s up<br><b>to us</b>"
+24 . img botao_faixa in "Does the switch<br><b>do anything</b>?"
+24 :people img cientista_fio in "They watched<br><b>the wire</b>"
+24 :stopped img cientista_fio dir z1.35 "It <b>stopped</b>"
+24 :newer img laboratorio dir z1.2 "One brand?<br><b>Not so sure</b>"
+24 :switch#1 img chave_martelo in "The switch.<br>Then <b>the hammer</b>"
+25 . sub sub-1
+26 . img w_ck_walt_tv in "<i>CHANNEL TWO</i>The <b>cooking show</b>"
+26 :minds img ck_tv_forno in "A TV that minds<br><b>its own business</b>"
+26 :remote img ck_ingredientes in "One remote.<br><b>Your glasses.</b>"
+26 :made img letras_prata in "Who <b>made</b> it?"
+27 . img celular_foto in "First: take<br><b>a picture</b>"
+27 :another img duas_fotos in "Before.<br><b>And after.</b>"
+27 :lawn img w_cortador in "I had <b>two pieces</b><br>left over"
+28 . img tv_dois lento "Only <b>two</b> buttons"
+28 :takes img casinha in "The house:<br><b>the front</b>"
+28 :gear img engrenagem in "The gear:<br><b>settings</b>"
+28 :lost img casinha dir z1.2 "Lost? Push<br><b>the house</b>"
+28 :break img dedo_controle in "You <b>can’t</b> break it"
+29 . img vovo_levanta in "<b>Get up</b><br>out of the chair"
+29 :ant img formiga in "As big as<br><b>an ant</b>"
+29 :stand img vovo_perto in "Right in <b>front</b> of it"
+29 :push img dedo_controle dir z1.2 "One push.<br><b>And look.</b>"
+29 :horse img cavalo_foge in "It takes off<br>like <b>a horse</b>"
+30 . img tv_sam0 lento "<b>Samsung</b>:<br>press the house"
+30 :Terms img tv_sam1 lento "Terms and <b>Privacy</b>"
+30 :hiding img tv_sam_sup lento "Or under <b>Support</b>"
+30 :Viewing img tv_sam2 lento "There’s <b>the check mark</b>"
+30 :take img tv_sam3 lento "Take it <b>out</b>"
+31 . img tv_sam4 lento "Look <b>under it</b>"
+31 :take img tv_sam5 lento "Those, <b>too</b>"
+31 :sure img tv_certeza lento "They <b>always</b> do that"
+31 :aunt's img tia_porta in "Leaving<br><b>my aunt’s house</b>"
+31 :keep img tia_porta dir z1.25 "Keep going<br><b>toward the door</b>"
+32 . img vovo_preocupada in "“Will I <b>lose</b><br>something?”"
+32 :every img tv_guia lento
+32 :only img vovo_le_tv in "All you’ll <b>miss</b>"
+32 :doctor img medico_novela dir z1.15 "“You might like<br><b>another doctor</b>”"
+32 :own img w_medico in "I can find<br><b>my own</b>"
+33 . img presente_tv in "Got <b>a new one</b>?"
+33 :first img caixa_tv in "Do it<br><b>the first night</b>"
+33 :agree img tv_agree lento "<b>Not</b> the big one"
+33 :manage img tv_agree2 lento "The <b>little</b> one"
+33 :still img w_controle dir z1.15 "It’ll still<br><b>turn on</b>"
+33+ . walt v05/fala-033
+34 . img engrenagem dir z1.15 "<b>LG</b>:<br>press the gear"
+34 :All img tv_lg0 lento
+34 :basement img porao in "Down in<br><b>the basement</b>"
+34 :called img tv_lg1 lento "<b>Live Plus</b>"
+34 :cereal img cereal dir z1.2 "<b>That’s</b><br>the cereal"
+34 :off img tv_lg2 lento "<b>Off</b> it goes"
+35 . img tv_roxa in "<b>Roku</b> inside?"
+35 :press img tv_roku0 lento "House, Settings,<br><b>Privacy</b>"
+35 :Smart img tv_roku1 lento "<b>Smart TV Experience</b>"
+35 :cable img caixa_cabo esq z1.2 "<b>That’s</b><br>the cable box"
+35 :take img tv_roku2 lento "Take it <b>out</b>"
+36 . img tv_velha in "An <b>older</b> TV"
+36 :stick img stick_tras in "A little <b>stick</b><br>in the back"
+36 :privacy img tv_priv1 lento "Its <b>own</b> privacy page"
+36 :two img dois_controles in "Two remotes?<br><b>Two switches</b>"
+37 . img tv_vizio lento "<b>Vizio</b>:<br>Viewing Data"
+37 :name img samba in "A name<br>like <b>a dance</b>"
+37 :Interactive img tv_sony lento "<b>Sony</b>:<br>Samba"
+37 :Fire img tv_fire0 lento "<b>Fire TV</b>"
+37 :turn img tv_fire1 lento "<b>Everything</b> off"
+37 :I img w_joia in "<b>I did</b>"
+38 . img lupa_tv in "They <b>move</b> it"
+38 :hunt img tv_priv0 lento "Hunt for<br><b>“Privacy”</b>"
+38 :check img tv_marcas lento "<b>That’s</b> the page"
+38 :Hardly img w_dedo dir z1.2 "Hardly any<br><b>are for you</b>"
+39 . img homem_cabo in "<b>They’ve</b> got<br>a list, too"
+39 :call img vovo_telefone in "Next time<br>you’re <b>on hold</b>"
+40 . img vovo_telefone dir z1.2 "“Can I<br><b>opt out</b>?”"
+40 :That's lista diga 1 cozinha_fone
+40 :don't img atendente_cala in "They just <b>don’t<br>bring it up</b>"
+41 . img martelo_bancada in "Here’s<br><b>the hammer</b>"
+41 :cable img antena_coelho in "Only cable, or<br><b>an antenna</b>?"
+41 :Settings img tv_rede0 lento "Settings, <b>Network</b>"
+41 :forget img tv_rede1 lento "<b>Forget</b> it"
+41 :mail img caixa_correio in "It can’t<br><b>mail it</b>"
+41 :stamps img envelope_sem in "<b>No stamps</b>"
+42 . img calendario in "Put it on<br><b>the calendar</b>"
+42 :update img tv_update lento "In the <b>middle<br>of the night</b>"
+42 :check img tv_vis1 lento "The check<br>mark’s <b>back</b>"
+42 :furnace img w_filtro in "Every <b>three<br>months</b>"
+43 . img w_joia dir z1.15 "That’s <b>the big one</b>"
+43 :bed img rua_noite in "You’re <b>ahead</b><br>of your street"
+43 :sees img olho_macro in "What it <b>sees</b>…"
+43 :hears img orelha in "And what<br>it <b>hears</b>"
+44 . img w_tk_walt in "<i>CHANNEL THREE</i>The <b>talk show</b>"
+44 :guest img tk_microfone in "Tonight’s guest:<br><b>the microphone</b>"
+44 :remote img controle_mic in "In <b>the remote</b>?"
+44 :television img tk_microfone dir z1.25 "Or <b>in the TV</b>?"
+45 . img controle_mic dir z1.2 "This one’s<br><b>not so bad</b>"
+45 :hold img polegar_mic in "You <b>hold</b> it<br>down"
+45 :walkie img walkie in "Like <b>a walkie talkie</b>"
+45 :Eastwood img cn_caubiu in "I never<br><b>could spell it</b>"
+46 . img tk_sombra in "This one <b>waits</b>"
+46 :listening img orelha dir z1.2 "It hears<br><b>everything else</b>"
+46 :supper img menino_quintal in "“<b>Supper!</b>”"
+46 :anybody img garcom_ronda in "<b>Hanging around</b>,<br>waiting"
+47 . img tv_voz0 lento "Look for <b>Voice</b>"
+47 :turn img tv_voz1 lento "Turn it <b>off</b>"
+47 :switch img chave_tv in "A <b>real</b> switch"
+47 :slide img dedo_chave in "<b>Slide</b> it over"
+47 :feel img dedo_chave dir z1.3 "You can<br><b>feel it</b>"
+48 . img vovo_chama in "Now <b>test</b> it"
+48 :lights img tv_ouve lento
+48 :Then#1 img vovo_susto in "<b>Not yet</b>"
+49 . img cunhado in "Like my<br><b>brother-in-law</b>"
+49 :only img vovo_sozinha in "The only one<br><b>listening to you</b>"
+50 . img caixinha_som in "Same <b>family</b>"
+50 :button img caixinha_som dir z1.35 "Push <b>the button</b>"
+50 :red img caixinha_vermelha in "Red means<br><b>it’s gone deaf</b>"
+50 :company img visita_fofoca in "Talking about<br>your <b>other</b> company"
+51 . img topo_tv in "Now look<br><b>at the top</b>"
+51 :glass img topo_tv dir z1.4 "A little<br><b>glass eye</b>?"
+51 :wave img vovo_acena in "For <b>the grandchildren</b>"
+52 . img dedo_camera in "Push it <b>down</b>"
+52 :tape img fita_preta in "Or <b>black tape</b>"
+53 . img quarto_tv in "Is it in<br><b>the bedroom</b>?"
+53 :honest img w_calmo dir z1.15 "It doesn’t happen<br><b>very much</b>"
+53 :sleep img vovo_dorme_bem in "I sleep<br><b>better</b>"
+53 :whoever img quarto_tv dir z1.35 "So does<br><b>whoever’d look</b>"
+54 . img w_sh_walt in "<i>CHANNEL FOUR</i>The <b>shopping channel</b>"
+54 :thing img sh_mesa_giro in "What’s on sale?<br><b>You</b>"
+54 :lovely img sh_apresentadora in "“This <b>lovely</b><br>viewer!”"
+54 :bid img leiloeiro dir z1.15 "“What am I <b>bid</b>?”"
+54 :So img sh_mesa_vazia in "Let’s get you<br><b>off the table</b>"
+55 . lista compras 1 sh_estudio
+55 :interest img tv_ads0 lento
+55 :turn img tv_ads1 lento "Turn it <b>off</b>"
+55 :still img vovo_ombros in "You’ll <b>still</b><br>get ads"
+55 :tractor img trator in "The same <b>tractor</b><br>as everybody"
+56 . img tv_ads1 lento "One <b>more</b> line"
+56 :reset img tv_reset0 lento "<b>Reset</b> the number"
+56 :number img ficha_casaco in "Like a <b>coat check</b>"
+56 :throw img rasga_ficha in "Out goes<br><b>the old ticket</b>"
+57 . img joelho dir z1.2 "The one with<br><b>the knees</b>?"
+57 :moving img caminhao_mudanca in "Like moving to<br><b>a new town</b>"
+58 . lista compras 2 sh_estudio
+58 :nobody img tv_pin lento "Ask for <b>a number</b>"
+58 :card's img cartao_fio in "<b>Your card’s</b><br>in there"
+58 :sits img controle_almofada in "Anybody who<br><b>sits on it</b>"
+58 :dog img cachorro_controle in "<b>Two</b><br>wrestling matches"
+59 . img menino_controle in "He’s <b>five</b>"
+59 :yellow img menino_controle dir z1.35 "It was <b>yellow</b>"
+59 :purchase img tv_pin lento "A <b>PIN</b> to buy"
+59 :birthday img menino_bolo in "<b>Not</b> your birthday.<br>He had cake"
+60 . img maos_contando in "How many<br><b>have you got</b>?"
+60 :March img calendario dir z1.2 "That was<br><b>in March</b>"
+60 :subscriptions img tv_subs0 lento
+60 :five img w_cinco in "I had <b>five</b>"
+60 :forty-one numero $41 "a month, for <b>nothing</b>"
+61 . img truque_cartas in "Here’s<br><b>a trick</b>"
+61 :hidden img tapete in "You’ve only<br><b>hidden it</b>"
+61 :charging img moedas_ralo in "They <b>keep<br>charging</b>"
+61 :push img tv_cancel lento "Push <b>Cancel</b>"
+61 :none img vovo_bracos in "<b>None</b> of<br>their business"
+62 . img w_dica in "Here’s what<br><b>I do now</b>"
+62 :same img porta_giratoria in "Quit <b>the<br>same day</b>"
+62 :whole img semana_biscoitos in "You still get<br><b>the week</b>"
+62 :counting img elefante in "They count on you<br><b>to forget</b>"
+63 . img vovo_le_tv in "You stop,<br><b>one second</b>"
+63 :yelling img tv_grita in "It <b>yells</b> at you!"
+63 :autoplay img tv_auto0 lento "It’s called <b>autoplay</b>"
+63 :turn img tv_auto1 lento "Turn it <b>off</b>"
+63 :peace img vovo_le_tv dir z1.2 "Read <b>in peace</b>"
+63+ . walt v07/fala-080 Here's a rule I want you to keep. If a message makes you hurry, slow down.
+64 . img w_vz_walt in "<i>CHANNEL FIVE</i>The <b>neighbors</b>"
+64 :lady img vz_senhora in "She’s watching<br><b>her program</b>"
+64 :young img vz_pesos_tv in "Who’s <b>that</b>?"
+64 :upstairs img vz_corte in "He was<br><b>upstairs</b>"
+64 :wrong img vz_kevin in "The <b>wrong</b><br>television"
+65 . img celular_joga in "Your phone can<br><b>throw a picture</b>"
+65 :wedding img casamento_tv in "To show<br><b>the wedding</b>"
+65 :door img porta_aberta in "The door’s<br><b>wide open</b>"
+65 :accident img vz_kevin dir z1.2 "Mostly<br><b>by accident</b>"
+65 :asked img vovo_bracos dir z1.15 "I’d like<br><b>to be asked</b>"
+66 . img tv_nome0 lento "Give it <b>a name</b>"
+66 :same img tvs_loja dir z1.25 "They’ve all got<br><b>the same name</b>"
+66 :list fone "Which one’s <b>his</b>?"
+66 :mine img tv_nome1 lento "“<b>Not Yours, Kevin</b>”"
+66 :lift img vz_haltere in "Haven’t seen him<br><b>lift a thing</b>"
+67 . img tv_cast0 lento "Look for <b>AirPlay</b>"
+67 :Cast img celular_joga dir z1.15 "Or <b>Cast</b>,<br>or <b>mirroring</b>"
+67 :who's img olho_magico in "Who’s<br><b>allowed</b>?"
+67 :code img tv_cast1 lento "Ask for<br><b>a code</b>"
+67 :four img tv_codigo lento "Only on <b>your</b> screen"
+67 :ceiling img vz_corte dir z1.2 "Not <b>through<br>the ceiling</b>"
+68 . fone "Your phone, <b>too</b>"
+68 :Because img w_pe in "Something about<br><b>my foot</b>"
+68 :big img vz_pe_tv in "As big as<br><b>a door</b>"
+68 :Thanksgiving img peru in "It was<br><b>Thanksgiving</b>"
+69 . img hotel in "That brings me<br>to <b>the hotel</b>"
+69 :lake img cabana_lago in "Or a place<br><b>at the lake</b>"
+69 :never img tv_conta lento "<b>Still</b> signed in"
+69 :next img hospede in "He’s <b>still</b><br>on your account"
+69 :sign img tv_sair lento "Sign <b>out</b>"
+69 :under img debaixo_cama in "And look<br><b>under the bed</b>"
+70 . img vovo_procura in "The <b>lost</b> remote"
+70 :telephone img cel_controle in "Your phone<br>can be <b>the clicker</b>"
+70 :down img mao_poltrona dir z1.2 "No <b>going in</b><br>after it"
+71 . img cel_controle dir z1.25 "From the company,<br>in the <b>real</b> store"
+71 :phony img mascaras dir z1.2 "Lots of<br><b>phony ones</b>"
+71 :coat img cabide in "Or use<br><b>a coat hanger</b>"
+72 . img botao_caixa in "Sometimes it’ll<br><b>holler</b>"
+72 :beep img almofada_som in "<b>Beep, beep, beep</b>"
+72 :freezer img freezer in "In <b>the freezer</b>"
+72 :like img w_inocente in "I <b>don’t know</b><br>how it got there"
+73 . img tv_doacao in "Giving it <b>away</b>?"
+73 :name img tv_conta lento "It’s got <b>your name</b>"
+73 :reset img tv_fabrica lento "<b>Factory reset</b>"
+73 :wake img igreja_sala in "It won’t<br><b>know you</b>"
+74 . img w_jg_walt in "<i>CHANNEL SIX</i>The <b>game show</b>"
+74 :buzzer img jg_botao in "<b>BZZZT!</b>"
+74 :locked img tv_trava lento
+74 :clock img jg_relogio in "The clock’s<br><b>running</b>"
+74 :So img jg_concorrente in "What do <b>you</b> do?"
+75 . img golpista_gentil in "A <b>very<br>nice</b> man"
+75 :hundred numero $100 "for an <b>activation fee</b>"
+75 :isn't carimbo NO_SUCH_FEE "<b>You bought it. It goes.</b>"
+75 :plug img tomada in "Plug it in,<br><b>and it goes</b>"
+75 :Better img carta_aviso in "They’ve been warning<br><b>for years</b>"
+76 . img caixa_gadget in "A <b>new</b> gadget"
+76 :code img tv_ativa lento
+77 . img vovo_digita in "One letter<br><b>wrong</b>…"
+77 :isn't img lobo_ovelha in "It’s <b>him</b>"
+77 :So img tv_ativa lento "<b>Slowly</b>, off the screen"
+78 . carimbo DON’T_CALL "<b>Turn it off instead</b>"
+78 :behind img vovo_atras_tv in "Go <b>around<br>behind</b> it"
+78 :pull img puxa_tomada in "<b>Pull</b> the plug"
+79 . pausa tomada "Count to <b>sixty</b>"
+79 :gone img tv_guia lento "It’s <b>gone</b>"
+79 :mask img comercial_mascara in "A commercial<br><b>with a mask on</b>"
+79 :box img caixa_tv dir z1.2 "The number<br><b>from the box</b>"
+80 . img cartao_presente in "A <b>gift card</b>?<br>Hang up"
+80 :Or img golpista_pc in "Into <b>your computer</b>?"
+80 :plumber img encanador in "“Let me see<br><b>your car</b>”"
+80 :nice img golpista_gentil dir z1.2 "The nice ones<br><b>worry me</b>"
+81 . fone "He’ll <b>text</b> you, too"
+81 :don't img dedo_para in "<b>Don’t</b> push there"
+82 . img vovo_liga_filme in "Just turn on<br><b>the movie</b>"
+82 :plays img cn_casal in "It plays?<br><b>You’re fine</b>"
+83 . img golpista_cabo in "“Such a <b>good<br>customer</b>”"
+83 :half img tesoura_conta in "Your bill,<br><b>in half</b>"
+83 :gift img cartao_presente dir z1.15 "With <b>a gift card</b>"
+84 . carimbo NEVER "<b>No cable company does that</b>"
+84 :Mine img w_serrote in "Not if I came<br><b>with a saw</b>"
+84+ . walt v07/fala-081
+85 . img w_cn_walt in "<i>CHANNEL SEVEN</i>The <b>late movie</b>"
+85 :nobody img cn_cadeiras in "<b>Nobody’s</b><br>spying here"
+85 :bothering img vovo_aperta_olhos in "Something’s been<br><b>bothering you</b>"
+86 . img cn_cavalos in "A <b>real</b> one,<br>with horses"
+86 :last img garagem_cavalo in "Like they made it<br><b>last Tuesday</b>"
+86 :soap img novela in "Like <b>a soap opera</b>"
+86 :eyes img oculos in "It <b>isn’t</b><br>your eyes"
+86 :motion img tv_mov0 lento "<b>Motion smoothing</b>"
+87 . img tv_mov0 lento "Settings, <b>Picture</b>"
+87 :turn img tv_mov1 lento "Turn it <b>off</b>"
+88 . img tv_modo lento "<b>Movie</b>, or Filmmaker"
+88 :horses img cn_cavalos esq z1.15 "They’re <b>horses</b><br>again"
+88 :wife img esposa_sofa in "“Oh, it’s <b>fixed</b>”"
+88 :said img w_joia dir z1.2 "“I <b>know<br>a fellow</b>”"
+89 . img cn_explosao in "You can hear<br><b>that</b>, all right"
+89 :leans img cn_sussurro in "But <b>who did it</b>?"
+89 :isn't img orelha dir z1.15 "It’s <b>not only</b><br>your ears"
+89 :Sound img tv_som0 lento "Go to <b>Sound</b>"
+89 :turn img tv_som1 lento "Turn it <b>up</b>"
+90 . img tv_leg1 lento
+90 :old img w_vergonha dir z1.15 "“That’s for<br><b>old people</b>”"
+90 :found img vovo_descobre in "So <b>that’s</b><br>what they said!"
+90 :Accessibility img tv_leg0 lento "Under <b>Accessibility</b>"
+90 :bigger img tv_leg2 lento
+90 :young img jovens_sofa in "The young people<br><b>all do it</b>"
+91 . img cartas_pilha in "I get <b>letters</b><br>about this one"
+91 :walks img cn_janela in "“She <b>walks</b><br>to the window”"
+91 :lamp img cn_abajur in "“She <b>picks up</b><br>the lamp”"
+91 :say img vovo_grita_tv in "“I can<br><b>see that!</b>”"
+92 . img senhor_cego in "For people who<br><b>can’t see it</b>"
+92 :sat img controle_almofada dir z1.2 "Somebody<br><b>sat on it</b>"
+92 :audio img tv_aud0 lento "<b>Audio description</b>"
+92 :turn img tv_aud1 lento "He <b>goes home</b>"
+93 . img tv_apaga in "It <b>isn’t</b> broken"
+93 :nobody's img vovo_dorme_tv dir z1.2 "“She must’ve<br><b>gone to bed</b>”"
+93 :might img tv_pow0 lento "<b>Auto power off</b>"
+94 . img tv_pow1 lento "Make it <b>longer</b>"
+94 :push img dedo_controle esq z1.15 "“Are you<br><b>all right</b>?”"
+95 . img oculos_escuros in "Too <b>bright</b>?"
+95 :store img tvs_loja dir z1.15 "Turned up<br><b>for the store</b>"
+95 :thinks img tv_preco in "It thinks it’s<br><b>still there</b>"
+96 . img tv_viv0 lento "“Vivid,” or <b>“Store”</b>"
+96 :pick img tv_modo lento "Pick <b>another one</b>"
+96 :dollar img cofrinho_tv dir z1.2 "And a <b>dollar</b><br>for you"
+97 . img casal_volume in "She likes it<br><b>quiet</b>"
+97 :earphones img fones_mesa in "<b>No wire</b>"
+97 :both img casal_fones in "<b>Both</b><br>at once"
+98 . img aparelho_auditivo in "Some <b>hearing<br>aids</b> do it"
+98 :saved img casal_fones dir z1.25 "It <b>saved</b><br>a marriage"
+99 . img neto_atende in "“<b>Grandson?</b>”"
+99 :signal img tv_sinal lento
+99 :dead img tv_flor in "It <b>isn’t</b> dead"
+99 :input img tv_fonte0 lento "<b>Input</b>, or Source"
+99 :one#1 img tv_fonte1 lento "One <b>at a time</b>"
+99 :tape img fita_controle in "<b>Write it down</b>"
+100 . img w_cochila in "It puts me<br><b>right out</b>"
+100 :sleep img tv_timer lento "<b>Sleep timer</b>"
+100 :knives img vendedor_facas in "Two in the morning,<br><b>knives</b>"
+100 :lit img st_luzinhas in "One <b>less light</b>.<br>Remember that"
+101 . placar 7/8 "Seven down. <b>One to go.</b>"
+101 :watcher img mascaras esq z1.15 "The <b>watcher</b>:<br>off"
+101 :fellow img vz_haltere dir z1.15 "Kevin:<br><b>locked out</b>"
+101 :horses img cn_cavalos dir z1.25 "The horses:<br><b>fixed</b>"
+101 :Stan img st_stan dir z1.15 "Just like<br><b>Stan</b>"
+102 . img st_caderno in "All in <b>a notebook</b>"
+102 :picture img duas_fotos dir z1.2 "A picture of<br><b>every page</b>"
+102 :hundred img nota_cem in "He’d have gotten<br><b>a hundred</b>"
+103 . img st_stan dir z1.35 "He <b>ought to</b><br>sleep at night"
+104 . neve chuvisco_tv "<i>CHANNEL EIGHT</i>Nothing but <b>snow</b>"
+104 :remember img antena_senhor in "“There.<br><b>Don’t move</b>”"
+104 :happened img st_stan esq z1.2 "What happened<br>to <b>Stan</b>"
+104 :internet img st_tablet_gira in "His internet<br>got <b>slow</b>"
+105 . img st_neta_tablet in "Her face<br>would <b>freeze</b>"
+105 :company img tecnico_fio in "They changed<br><b>the wire</b>"
+105 :awful img st_stan_telefone in "“You use<br><b>an awful lot</b>”"
+105 :eighty-one numero 81 "“What would I<br>use it <b>for</b>?”"
+106 . img aperto_mao in "They sold him<br><b>a faster one</b>"
+106 :fifteen numero $15 "more, <b>every month</b>"
+106 :mice img ratos_queijo in "You’ve got mice?<br><b>More cheese</b>"
+106 :figured img st_stan_triste in "He thought it<br>was <b>him</b>"
+107 . img st_stan_pc in "Every <b>Friday</b>"
+107 :unusual img alerta_banco lento
+107 :kitchen img st_stan_cozinha in "“I’m in<br><b>the kitchen!</b>”"
+108 . img alerta_loja lento
+108 :bicycles img bicicletas in "Find all<br><b>the bicycles</b>"
+109 . img w_st_walt_chega in "So I <b>went<br>over there</b>"
+109 :watcher img tv_vis2 lento "The watcher:<br><b>off</b>"
+109 :phone img st_mesa_aparelhos in "Clean as<br><b>a whistle</b>"
+109 :turned img st_mao_desliga in "I turned off<br><b>the set</b>"
+109 :hat img st_chapeu in "Looking for<br><b>my hat</b>"
+109 :dark img st_escuro in "And it got<br><b>dark</b>"
+110 . img st_luz_azul in pisca "Down <b>behind<br>the television</b>"
+110 :Blink img st_luz_macro in pisca "Blink. <b>Blink. Blink.</b>"
+110 :television's img st_chinelos in "Everything’s<br><b>off</b>"
+110 :who's img st_luz_azul dir z1.3 pisca "So <b>who’s it<br>talking to</b>?"
+110 :box img st_stan_aponta in "“That’s only<br><b>the box</b>”"
+111 . img st_caixa_mao in "As big as<br><b>a sandwich</b>"
+111 :nephew's img vendedor_porta_malas in "His nephew’s<br><b>friend</b>"
+111 :every img pipoca in "Every movie.<br><b>For life.</b>"
+111 :good img st_stan_feliz in "“That’s a<br><b>good deal!</b>”"
+111 :baseball img beisebol dir z1.15 "A <b>year</b><br>of baseball"
+112 . img st_casa_porta in "It <b>lets<br>people in</b>"
+112 :somebody img ladrao_longe in "Somebody<br><b>far away</b>"
+112 :address img envelope_mascara in "Not <b>his</b><br>address"
+112 :So img st_casa_vultos in "In the box, and<br>out of <b>Stan’s house</b>"
+112 :looks img st_lupa_casa in "It looks like<br><b>it was Stan</b>"
+113 . img st_porta_porao in "A door in<br><b>the cellar</b>"
+113 :selling img st_bilheteiro in "“<b>Come on in!</b>”"
+113 :muddy img botas_lama in "In their<br><b>muddy boots</b>"
+113 :bank img banqueiro_olha in "That’s why<br><b>the bank</b> balked"
+114 . img lanchonete in "<b>Not</b> a coffee<br>shop story"
+114 :FBI img agentes in "The <b>FBI</b><br>put out a warning"
+114 :millions numero MILLIONS "of these <b>things</b>"
+114 :picture img porta_retrato in "Your <b>picture<br>frame</b>, too"
+114 :before img esteira_caixas in "Before it left<br><b>the carton</b>"
+115 . img st_stan_ombro in "He didn’t<br><b>fall for anything</b>"
+115 :plugged img st_caixa_liga in "It was <b>already</b><br>in there"
+115 :December img presente_tv dir z1.2 "Again,<br><b>this December</b>"
+115 :before img w_presente in "Look <b>before</b><br>you say thank you"
+116 . img caixas_iguais in "Have <b>you</b> got one?"
+116 :hasn't lista sinais 1 caixas_iguais
+116 :license img placa_caixa in "Like a <b>license<br>plate</b>"
+117 . lista sinais 2 caixas_iguais
+117 :turn lista sinais 3 caixas_iguais
+117 :burglar img ladrao_cachorro in "“Hold <b>the dog</b>”"
+118 . img estrelas in "<b>4½ stars!</b>"
+118 :clams img mariscos in "So did<br><b>the clams</b>"
+118 :websites img caixas_iguais dir z1.2 "Right next to<br><b>the good ones</b>"
+118 :telephone img lupa_tv dir z1.2 "Who <b>made</b> it?"
+118 :stranger img estranho_caixa in "You plugged in<br><b>a stranger</b>"
+119 . img st_puxa_caixa in "<b>Pull</b> the plug"
+119 :fix lista faca 2 st_mesa_aparelhos
+119 :bones img caixa_raiox in "It’s down<br><b>in the bones</b>"
+119 :church img igreja_sala dir z1.2 "<b>Not</b> to the church"
+119 :recycle img reciclagem in "To the<br><b>recycling</b>"
+119 :goodbye img st_stan_tchau in "Goodbye,<br><b>baseball</b>"
+120 . lista faca 3 st_mesa_aparelhos
+120 :bottom img roteador_baixo in "On <b>the bottom</b><br>of the other box"
+120 :look lista faca 4 st_mesa_aparelhos
+120 :sitting img st_sala_luz dir z1.35 "In the house<br><b>for a year</b>"
+121 . img st_stan_ombro dir z1.2 "“How do I get<br><b>my ball game</b>?”"
+121 :thirty numero $30 "for one <b>with a name</b>"
+121 :free img vovo_ri_filme in "<b>Free</b>, and legal"
+121 :antenna img antena_telhado in "Free since<br><b>1948</b>"
+122 . img casa_aparelhos in "<b>Anything</b> on<br>your internet"
+122 :picture img porta_retrato dir z1.2 "The <b>picture frame</b>"
+122 :bird img passaro_camera in "The <b>bird feeder</b>"
+123 . img caixa_tv dir z1.1 "A company<br><b>you know</b>?"
+123 :eleven numero $11 "in <b>a gray bag</b>"
+123 :say img saco_cinza in "Can’t say it?<br><b>Look it up</b>"
+124 . img vovo_telefone esq z1.15 "“How many things<br><b>are on there</b>?”"
+124 :There's lista ligados 3 cozinha_fone
+124 :eleven numero 11 "and you’ve only got <b>four</b>"
+124 :change img chave_nova in "<b>Change</b><br>the password"
+125 . img w_dica dir z1.15 "For <b>fussy</b> people"
+125 :guest img quarto_hospede in "A <b>guest</b> network"
+125 :dog img cachorro_garagem in "He sleeps in<br><b>the garage</b>"
+125 :roast img assado in "He can’t get<br><b>at the roast</b>"
+126 . img st_stan_escuro in "He sat there,<br><b>and he looked</b>"
+126 :wasn't img st_sala_sem_luz in "<b>No light</b>"
+126 :Grandpa img st_neta_feliz in "“Grandpa,<br><b>I can see you!</b>”"
+126 :bicycles img bicicletas dir z1.2 "Not <b>one</b><br>bicycle"
+127 . img vovo_abajur in "Tonight:<br><b>lamps off</b>"
+127 :count img st_luzinhas dir z1.15 "Count<br><b>the little lights</b>"
+127 :There's img st_luzinhas dir z1.4 "The <b>television</b>"
+127 :box img roteador_noite in "The <b>company’s</b> box"
+128 . img w_noite in "Who’s <b>every<br>one</b> of them?"
+128 :pull img puxa_tomada dir z1.15 "See <b>who hollers</b>"
+129 . img geladeira in "Put this on<br><b>the refrigerator</b>"
+129 :watcher's lista geladeira 1 geladeira
+129 :microphone lista geladeira 2 geladeira
+129 :ads lista geladeira 3 geladeira
+129 :number lista geladeira 4 geladeira
+129 :house lista geladeira 5 geladeira
+129 :says lista geladeira 6 geladeira
+129 :box lista geladeira 7 geladeira
+130 . img irmas in "Do <b>your sister’s</b>"
+130 :remote img irmas dir z1.35 "“<b>Give me</b><br>that remote”"
+130 :horses img cn_cavalos in "Then fix<br><b>the horses</b>"
+130 :look img vovo_atras_tv dir z1.15 "And <b>look<br>behind it</b>"
+131 . img w_aponta dir z1.1 "What did<br><b>they call it</b>?"
+131 :Somebody's img vovo_perto dir z1.25 "She’s been looking<br><b>for an hour</b>"
+131 :light img st_luz_macro dir z1.2 pisca "Found <b>a little light</b>?<br>Tell me"
+132 . img estacionamento in "Next time:<br><b>the parking lot</b>"
+132 :ring img anel in "“I like<br><b>your ring</b>”"
+132 :pizza img w_pizza in "It’s all on<br><b>a pizza box</b>"
+132 :right img w_lado in "It’s <b>right<br>over there</b>"
+133 . guia
+133 :Walt img w_controle dir z1.1 "Turn off<br><b>the watcher</b>"
+133 :horses img cn_cavalos in "Put on<br><b>the horses</b>"
+133 :davenport img w_boa_noite in "<b>Good night</b>"
+
+[imagens]
+w_controle = The man sits in a brown armchair and holds up a plain black TV remote control with a confident smile, looking at the camera, evening living room with a lamp.
+w_dedo = Waist-up portrait of the man raising one index finger with a knowing look, plain deep blue wall behind him, warm side light.
+w_aponta = Waist-up portrait of the man pointing one finger at the camera with a serious friendly look, dark living room with a lamp behind him.
+w_espera = The man sits in an armchair with folded hands and waits patiently with a funny calm face, evening living room.
+w_poltrona = The man leans back in a brown armchair and points a plain black TV remote control forward, bluish television light on his face, dark living room.
+w_calmo = Tight portrait of the man with a calm honest reassuring look, one hand raised gently, warm lamp light, dark blue background.
+w_moeda = The man stands beside one black flat television on a cabinet and holds up one gold coin between two fingers with an amused look.
+w_surpreso = Waist-up portrait of the man with raised eyebrows and both palms up, surprised, living room with a lamp.
+w_ombros = Waist-up portrait of the man shrugging with both palms up and a wry smile, dark red theater curtain behind him.
+w_vergonha = Tight portrait of the man with one hand on his forehead, embarrassed grin, living room lamp light.
+w_cortador = The man stands in a garage and looks puzzled at two small metal parts lying in his open palm, a red lawn mower behind him.
+w_medico = Waist-up portrait of the man with arms crossed and a proud stubborn smile, warm living room.
+w_joia = Waist-up portrait of the man showing one thumb up with a broad satisfied smile, living room with a lamp.
+w_filtro = The man holds up one square white pleated furnace filter in a basement and looks at the camera.
+w_cinco = Waist-up portrait of the man showing his open hand with five fingers spread, embarrassed smile, dark blue wall behind him.
+w_dica = Tight portrait of the man leaning toward the camera with one hand beside his mouth as if telling a secret, sly smile, dark blue background.
+w_pe = The man sits on a sofa with one bare foot up on a stool and looks at the smartphone in his hand, worried funny face.
+w_inocente = Tight portrait of the man looking up to the side with an innocent guilty expression, bright kitchen behind him.
+w_serrote = The man holds a big hand saw over his shoulder and stands in front of a plain office counter, humorous determined face.
+w_cochila = The man sleeps in a brown armchair with his mouth a little open, bluish television light, dark living room.
+w_presente = The man holds a wrapped present box with a red ribbon next to his ear and listens suspiciously, Christmas tree lights behind him.
+w_noite = The man stands in a dark living room at night and holds a small flashlight, curious look.
+w_pizza = The man holds an open flat cardboard pizza box toward himself and studies the inside of the lid with a pencil in his hand, workshop.
+w_lado = Waist-up portrait of the man pointing with his thumb to the side and smiling at the camera, evening living room.
+w_boa_noite = The man sits in a brown armchair under a warm lamp and waves goodnight with one raised hand, cozy smile.
+w_ck_walt_tv = The man wears a white kitchen apron over his jacket and stands behind a yellow kitchen counter with a black TV remote control on a dinner plate, big smile.
+w_tk_walt = The man sits in a talk show host armchair beside an empty guest chair and holds a small card, friendly smile.
+w_sh_walt = The man stands behind an empty round glittering table in a pink studio and opens both arms wide like a shopping channel host, big smile.
+w_vz_walt = The man looks curiously out of a half open apartment door into a hallway.
+w_jg_walt = The man stands behind a glittering game show podium and holds one hand over a big red button, excited face.
+w_cn_walt = The man wears a black fedora hat, stands under a street lamp in fog and looks at the camera like a film detective.
+w_st_walt_chega = The man stands at an open front door at dusk and greets an old bald man with a white mustache in a plaid flannel shirt.
+thumb_olho = Extreme close-up of one single wide open human eye with a bright blue iris, scary stare, detailed skin and eyelashes, dramatic light. Nobody else in the picture.
+tv_olho = A big flat television on a dark living room wall shows one huge open human eye on its screen, eerie blue light, empty sofa. Nobody in the picture.
+caderno_tv = A small notebook and a pencil lie on a cabinet directly in front of a glowing blue television screen, close-up. Nobody in the picture.
+martelo_juiz = A wooden judge's gavel on a dark desk with a plain stack of papers, close-up. Nobody in the picture.
+vovo_dorme_tv = An older woman with curly silver hair and a lavender cardigan sleeps in an armchair with a blanket, bluish television light on her face, dark living room, seen from the front.
+chave_parede = One plain white light switch on a dark blue wall in warm light, close-up. Nobody in the picture.
+mascaras = Five different theater masks hang on a dark blue wall in a row. Nobody in the picture.
+cereal = A white bowl full of colorful ring shaped breakfast cereal with milk on a sunny table, a spoon beside it. Nobody in the picture.
+garfo_lapis = One silver fork on the left and one yellow pencil on the right lie side by side with space between them on a brown leather seat, seen from above. Nobody in the picture.
+controle_mesa = One plain black TV remote control on a wooden coffee table in lamp light, close-up. Nobody in the picture.
+mao_poltrona = An older man in a gray sweater kneels in front of a brown armchair and reaches with his whole arm deep under the seat cushion, humorous strained face.
+sofa_noite = A cozy dark living room at night with an empty sofa and a softly glowing blue television. Nobody in the picture.
+chuvisco_tv = An old wooden tube television in a dark room shows only gray static noise on its screen. Nobody in the picture.
+jantar_bandeja = An older woman with curly silver hair and a lavender cardigan sits alone in an armchair and eats supper from a small folding tray table, warm television light on her face, seen from the front. Only one person.
+vovo_olha_tv = An older woman with curly silver hair and a lavender cardigan sits on a sofa and stares suspiciously straight ahead, bluish television light on her face.
+roupao = An older man in a striped bathrobe and slippers stands in a living room with a cup of coffee, embarrassed funny look.
+espelho_tv = A big flat television stands in front of a tall mirror and its glowing screen with a sunset is reflected in the mirror, dark room. Nobody in the picture.
+pedaco_tela = Close-up of a pair of tweezers holding one tiny square piece of glowing colored glass above a dark table.
+livro_gigante = One enormous thick old open book on a table in a huge dark library, a tiny man in front of it, blurred pages.
+medico_novela = Television drama still, a handsome doctor in a white coat looks dramatically into the distance in a hospital corridor.
+vovo_ombros = An older woman with curly silver hair and a lavender cardigan shrugs with both palms up and a smile, kitchen behind her.
+leiloeiro = A loud auctioneer in a brown suit stands at a wooden podium and raises a wooden hammer, crowd in front of him.
+pilhas_pastas = Tall crooked piles of plain paper folders in many colors on an office floor. Nobody in the picture.
+joelho = An older man in shorts sits on a chair and holds his sore knee with both hands, close-up of the knee.
+celular_note = An open laptop on a kitchen table shows a photo of a white elastic knee support bandage on a plain background, a smartphone lies beside it. Nobody in the picture.
+barco_tv = A big flat television in a cozy living room shows a white sailboat on a blue sea. Nobody in the picture.
+barco_cel = Close-up of an older hand holding a smartphone whose screen shows a white sailboat on a blue sea.
+casa_fios = A small dollhouse with many thin glowing blue threads connecting all of its rooms, dark background. Nobody in the picture.
+rua_cidade = The main street of a sunny small American town with brick shops and old parked cars, no signs. Nobody in the picture.
+barbeiro = An old barber in a white coat whispers to a customer who sits in a red barber chair with a white cape.
+farmacia = Three older women gossip at the counter of an old fashioned small town drugstore, one hides her mouth with her hand.
+anos80 = A family of the nineteen eighties with big hair sits on a brown sofa in a wood paneled living room and watches television, faded color photograph.
+juiz = A serious older judge in a black robe sits in a leather chair in a dark wooden office, nineteen eighties color photograph.
+jornal = A newspaper reporter of the nineteen eighties with rolled up sleeves types on a typewriter beside a pile of papers, blurred print.
+locadora = Inside a nineteen eighties video rental store, long shelves full of plain blank video tape boxes, a customer in a suit takes one, no letters.
+fitas_vhs = A stack of old black VHS video tapes with blank white labels on a wooden table, close-up. Nobody in the picture.
+congresso = The United States Capitol building with its white dome against a blue sky. Nobody in the picture.
+tvs_loja = A bright electronics store wall full of many big flat televisions, all showing the same colorful flowers, no price tags, no letters. Nobody in the picture.
+tv_1980 = A big heavy wooden console tube television of nineteen eighty on a brown carpet, dark screen. Nobody in the picture.
+vaca_sala = One brown and white cow stands calmly in a living room beside a sofa and a lamp, humorous.
+tv_carrinho = A happy older couple pushes a shopping cart with a huge flat plain cardboard box through a store aisle.
+cofrinho_tv = A pink piggy bank stands on a cabinet in front of a softly glowing television, a few coins beside it. Nobody in the picture.
+caixa_cabo = A plain black cable box with one small green light stands under a flat television on a wooden cabinet, close-up. Nobody in the picture.
+laboratorio = Two young scientists in white coats watch a big flat television in a bright laboratory and take notes on a clipboard.
+cabos_tras = Close-up of a hand plugging one single black cable into the back of a flat television.
+cinema_porta = An old movie theater entrance at night with a blank lit white marquee and a red carpet, no letters. Nobody in the picture.
+cinema_dentro = A few people sit in red seats in a dark movie theater, seen from the front, light flickers on their faces.
+quebra_cabeca = One older hand puts the last piece into a jigsaw puzzle on a wooden table, the puzzle shows the face of a smiling woman, seen from above. Only one hand.
+despertador = An old brass alarm clock with bells on a night table beside a bed at dawn, blurred dial, close-up. Nobody in the picture.
+janela_noite = A dark suburban house at night with one single window glowing blue from a television. Nobody in the picture.
+coracao_tv = A flat television in a dark bedroom shows a simple red anatomical heart drawing on a blue background. Nobody in the picture.
+mesa_um = A small kitchen table set for only one person, one plate, one glass, one empty chair, evening lamp. Nobody in the picture.
+cartao_postal = A blank old postcard and a fountain pen on a wooden desk, close-up. Nobody in the picture.
+selo = Close-up of an older thumb pressing one small plain red stamp on a white envelope.
+texas = A cowboy hat and boots stand on a wooden fence post in front of a wide Texas ranch at sunset, long horn cattle in the distance. Nobody in the picture.
+papelada = An enormous thick stack of paper pages on a desk, an older man peeks over it with a magnifying glass, blurred print.
+beisebol = A baseball player in a plain white uniform swings the bat in a bright stadium at night, dust in the air.
+carteira_vazia = An older man in a gray sweater holds an open empty brown leather wallet upside down in front of him and looks into it, worried humorous face.
+carta_premio = An older woman with curly silver hair and a lavender cardigan stands at a mailbox and looks suspiciously at an open letter with a big gold ribbon, blurred print.
+tv_parede = A flat black television hangs on a living room wall above a wooden cabinet with family photo frames, daylight, dark screen. Nobody in the picture.
+neto_controle = A teenage boy with messy brown hair and a green hoodie sits cross legged on the floor in front of a big glowing blue television and presses a remote control, bored face.
+botao_faixa = Close-up of a finger pressing a big round metal button on a yellow pole at a crosswalk, street behind, no letters.
+cientista_fio = A young woman scientist in a white coat holds one single black cable in her hand and watches it closely, laboratory with small lights.
+chave_martelo = A plain white light switch plate and a claw hammer lie side by side on a wooden workbench. Nobody in the picture.
+ck_tv_forno = A small flat television sits in a baking dish inside an open warm glowing kitchen oven, humorous. Nobody in the picture.
+ck_ingredientes = A black TV remote control and a pair of reading glasses lie in two small white mixing bowls on a yellow kitchen counter. Nobody in the picture.
+letras_prata = Close-up of the lower frame of a black flat television, an older finger points to the middle of the frame, dark screen, no letters.
+celular_foto = An older woman with curly silver hair and a lavender cardigan stands in front of a glowing blue television and takes a photo of it with a smartphone, seen from behind.
+duas_fotos = Two smartphones side by side on a table, both show the same blurry blue picture. Nobody in the picture.
+engrenagem = One shiny brass gear wheel stands on a dark wooden table, warm light, close-up. Nobody in the picture.
+casinha = A tiny white wooden toy house in the palm of an older hand, warm light, close-up.
+dedo_controle = Extreme close-up of an older thumb pressing a round button on a black TV remote control, bluish light.
+vovo_levanta = An older woman with curly silver hair and a lavender cardigan gets up out of an armchair with one hand on the armrest and a determined smile, evening living room.
+formiga = Macro photo of a complete black ant with head, body and six legs walking on a white windowsill, seen from the side, sharp focus. Nobody in the picture.
+vovo_perto = An older woman with curly silver hair and a lavender cardigan stands very close in front of a big glowing blue television and squints through her glasses, seen from the side.
+cavalo_foge = A brown horse gallops away across a dusty field, motion blur.
+tia_porta = Five relatives say goodbye at an open front door at night, an older aunt in a flowered dress holds the arm of a man with his coat on, humorous.
+vovo_preocupada = An older woman with curly silver hair and a lavender cardigan sits on a sofa and holds a TV remote control against her chest, worried face.
+presente_tv = A very big flat present wrapped in red paper with a gold ribbon leans beside a Christmas tree. Nobody in the picture.
+caixa_tv = A huge flat plain cardboard box stands open on a living room floor, white foam and a black television inside, evening. Nobody in the picture.
+porao = Old wooden stairs lead down into a dark basement with one hanging light bulb. Nobody in the picture.
+tv_roxa = A flat television on a wall in a dark living room glows completely purple, purple light on the sofa. Nobody in the picture.
+tv_velha = An older thick flat television on a wooden TV stand with a lace doily, dark screen, daylight. Nobody in the picture.
+stick_tras = Close-up of an older hand pushing a small plain black stick into the side of the back of a television.
+dois_controles = Close-up of two older hands, each one holding a different plain black TV remote control.
+samba = A joyful samba dancer in a colorful feather costume dances in the street at night with confetti.
+lupa_tv = An older woman with curly silver hair and a lavender cardigan holds a big round magnifying glass in front of her eye, humorous, living room.
+homem_cabo = A cable company technician in a plain gray uniform stands at a front door with a clipboard and a tool bag.
+vovo_telefone = An older woman with curly silver hair and a lavender cardigan sits at a kitchen table and holds one cream corded telephone receiver to her ear, patient bored look.
+cozinha_fone = A cream corded wall telephone in a cozy kitchen with yellow light, blank keys. Nobody in the picture.
+atendente_cala = A young man with a headset in an office presses his lips together and looks away innocently.
+martelo_bancada = One big claw hammer on a wooden workbench in warm light, close-up. Nobody in the picture.
+antena_coelho = An old rabbit ears antenna with two metal rods stands on top of a small old television, wood panel wall. Nobody in the picture.
+caixa_correio = A plain white mailbox on a wooden post with its small door closed by a padlock, country road. Nobody in the picture.
+envelope_sem = One white envelope without any stamp or writing on a dark wooden table, close-up. Nobody in the picture.
+calendario = A plain paper wall calendar with empty white squares and no numbers, one square circled with a thick red marker, close-up. Nobody in the picture.
+rua_noite = A quiet suburban street at night with many houses, almost all windows glow blue, one house is dark and calm. Nobody in the picture.
+olho_macro = Extreme macro photo of a human eye with a glowing blue screen reflected in it.
+orelha = An older man with white hair holds one hand behind his ear to hear better, curious face, waist-up portrait.
+tk_microfone = One big silver vintage microphone sits alone on a red velvet guest armchair on a talk show stage with a gold curtain. Nobody in the picture.
+controle_mic = Close-up of a plain black TV remote control standing on a small table in front of a gold curtain, one small round button at the top. Nobody in the picture.
+polegar_mic = An older woman with curly silver hair and a lavender cardigan holds a black TV remote control in front of her with a little distance and talks to it with a smile, living room.
+walkie = Two old yellow walkie talkies with long antennas on a wooden table. Nobody in the picture.
+tk_sombra = A dark silhouette of a man in a hat sits motionless in a guest armchair on a dim talk show stage, waiting.
+cn_caubiu = A lean cowboy with a hat, a poncho and squinting eyes stands in an empty desert under a big sky, waist-up portrait.
+menino_quintal = A small boy runs across a green backyard at dusk toward a woman who calls from the porch.
+garcom_ronda = A stiff waiter in a black vest stands much too close behind an older couple at a restaurant table and leans over them, humorous.
+chave_tv = Macro photo of a tiny sliding switch on the bottom edge of a black television. Nobody in the picture.
+dedo_chave = Extreme close-up of an older fingertip sliding a tiny switch on black plastic.
+vovo_chama = An older woman with curly silver hair and a lavender cardigan sits in an armchair with both hands around her mouth and calls loudly across the living room, humorous.
+vovo_susto = An older woman with curly silver hair and a lavender cardigan sits in an armchair and jumps with surprise, blue light on her face, hands up.
+cunhado = A big lazy man with a beard sits motionless on a sofa with a bowl of chips on his belly and stares blankly ahead, humorous.
+vovo_sozinha = An older woman with curly silver hair and a lavender cardigan sits alone in a quiet cozy living room and talks happily to herself with one raised finger.
+caixinha_som = A small round gray fabric smart speaker on a kitchen counter beside a coffee cup. Nobody in the picture.
+caixinha_vermelha = A small round gray fabric smart speaker with a glowing red ring of light on top, dark kitchen counter, close-up. Nobody in the picture.
+visita_fofoca = Three older friends sit around a kitchen table with coffee and cake and gossip, one leans in and whispers.
+topo_tv = Close-up of the top edge of a black flat television with one tiny round camera lens in the middle, dark room. Nobody in the picture.
+vovo_acena = An older woman with curly silver hair and a lavender cardigan waves happily at a television that shows two smiling children, living room, seen from the side.
+dedo_camera = Close-up of the top edge of a thin black flat television with one tiny round lens on a small bump, one older fingertip touches the bump from above.
+fita_preta = Close-up of older fingers sticking one small piece of black tape on the top edge of a black television.
+quarto_tv = A cozy bedroom at night with a made bed and a black flat television on the opposite wall, dark screen. Nobody in the picture.
+vovo_dorme_bem = An older woman with curly silver hair and a lavender cardigan sleeps peacefully in bed with a small smile, soft moonlight.
+sh_mesa_giro = An older woman with curly silver hair and a lavender cardigan sits confused on a slowly turning round glittering display table under pink spotlights, humorous.
+sh_apresentadora = A glamorous shopping channel hostess with big blond hair and a pink suit presents something with both hands and an exaggerated smile.
+sh_mesa_vazia = An empty round glittering display table under pink spotlights. Nobody in the picture.
+sh_estudio = A glossy pink and purple shopping channel studio with an empty round table, soft lights. Nobody in the picture.
+trator = A big shiny red tractor on a green field under a blue sky. Nobody in the picture.
+ficha_casaco = One round blank brass coat check token on a dark wooden counter, coats hanging blurred behind. Nobody in the picture.
+rasga_ficha = Close-up of two hands tearing one blank yellow paper ticket in half.
+caminhao_mudanca = A plain white moving truck drives away on a country road toward a small town at sunrise, seen from behind, blank white back doors. Nobody in the picture.
+cartao_fio = One plain blue plastic bank card with a gold chip and rounded corners hangs from a black cable by a wooden clothespin, wide landscape shape, a glowing television blurred behind. Nobody in the picture.
+controle_almofada = Close-up of a black TV remote control half squashed under a person's jeans on a sofa cushion.
+cachorro_controle = A fat old basset hound lies on a sofa with a black TV remote control under his paw and looks guilty, bluish light.
+menino_controle = A happy five year old boy in pajamas presses a TV remote control with his finger, sofa, bluish light.
+menino_bolo = A five year old boy with chocolate cake all over his face at a birthday table with balloons.
+maos_contando = Close-up of older hands counting on their fingers above a kitchen table with a notebook.
+truque_cartas = A magician in a black suit shows empty hands with a sly smile, dark blue stage.
+tapete = An older woman with curly silver hair and a lavender cardigan lifts the corner of a rug with one hand and finds a pile of coins under it, surprised.
+moedas_ralo = Coins roll down into a metal sink drain, close-up. Nobody in the picture.
+vovo_bracos = An older woman with curly silver hair and a lavender cardigan stands with arms crossed and a stern look, living room.
+porta_giratoria = An older man in a coat walks right through a revolving glass door of a building, motion blur.
+semana_biscoitos = Exactly seven chocolate chip cookies in one long straight row on a dark table, seen from above from far away. Nobody in the picture.
+elefante = An elephant with a red string tied in a bow around its trunk stands in a savanna and looks at the camera, humorous.
+vovo_le_tv = An older woman with curly silver hair and a lavender cardigan sits calmly on a sofa and reads something in front of her through reading glasses, bluish light, lamp.
+tv_grita = A flat television in a dark living room shows a huge wide open screaming mouth, bright colors, humorous. Nobody in the picture.
+vz_senhora = An older woman with curly silver hair and a lavender cardigan sits on a flowered sofa in a small apartment and enjoys a television program, tea cup in hand.
+vz_pesos_tv = A flat television in a small apartment shows a muscular young man in a yellow tank top lifting a heavy barbell.
+vz_corte = Cross section of a dollhouse like apartment building, a muscular young man in a yellow tank top lifts weights in the upper room and an older woman sits on a sofa in the lower room.
+vz_kevin = A muscular young man in a yellow tank top sits on a weight bench in a small apartment and looks confused at the smartphone in his hand.
+vz_haltere = A muscular young man in a yellow tank top stands sadly beside a barbell on the floor of a small apartment.
+vz_pe_tv = A huge flat television in a dining room shows a giant bare human foot, a shocked family at the table, humorous.
+celular_joga = A smartphone on a table throws a bright beam of light onto a big television screen, dark living room. Nobody in the picture.
+casamento_tv = A big flat television in a living room shows one bride in a white dress and one groom in a black suit kissing in a garden, the backs of two people on a sofa in front.
+porta_aberta = An apartment front door stands wide open to a dark hallway at night, warm light inside. Nobody in the picture.
+olho_magico = Close-up of a door with a brass peephole and a door chain, dark hallway. Nobody in the picture.
+peru = A big roasted turkey on a festive dinner table with candles. Nobody in the picture.
+hotel = A plain hotel room at night with a made bed and exactly one dark flat television on a desk opposite the bed. Nobody in the picture.
+cabana_lago = A small wooden cabin beside a calm lake with a pier at sunrise. Nobody in the picture.
+hospede = A man in a white hotel bathrobe lies on a hotel bed with popcorn and watches television with a big grin.
+debaixo_cama = An older man on his knees looks under a hotel bed, his face close to the carpet, seen from under the bed.
+vovo_procura = An older woman with curly silver hair and a lavender cardigan throws all the cushions off a sofa and searches, humorous.
+cel_controle = Close-up of an older hand pointing a smartphone at a glowing blue television, blurred living room.
+cabide = One complete wire coat hanger with a hook, triangular shape, hangs alone on a plain dark wall. Nobody in the picture.
+botao_caixa = Extreme close-up of an older finger pressing one round button on a small plain black box beside a television.
+almofada_som = A black TV remote control peeks out from between two sofa cushions, soft light. Nobody in the picture.
+freezer = An open freezer drawer with a black TV remote control lying in frost beside a pile of green peas, humorous. Nobody in the picture.
+tv_doacao = A black flat television with a red ribbon bow stands on the back of an old pickup truck, sunny day. Nobody in the picture.
+igreja_sala = A bright church community hall with folding chairs and a flat television on a table, dark screen. Nobody in the picture.
+jg_botao = Extreme close-up of a hand slamming down on a big glowing red buzzer button, sparks of light.
+jg_relogio = One huge round glowing stage clock with only one red hand and no numbers on a game show stage. Nobody in the picture.
+jg_concorrente = An older woman with curly silver hair and a lavender cardigan stands behind a glittering game show podium and looks nervously into the spotlight.
+golpista_gentil = A man with slick black hair, a white shirt and a small headset leans back in an office chair and smiles much too kindly, dim cheap room with one lamp.
+tomada = Close-up of a plain white wall outlet with one black plug in it near the floor, warm light. Nobody in the picture.
+carta_aviso = An official looking letter with completely blurred print and a red paper clip beside reading glasses on a wooden desk. Nobody in the picture.
+caixa_gadget = An older woman with curly silver hair and a lavender cardigan unpacks a small black gadget from a small plain cardboard box at a coffee table, curious.
+vovo_digita = An older woman with curly silver hair and a lavender cardigan types with one finger on a laptop at a kitchen table, very close to the keyboard.
+lobo_ovelha = A gray wolf with a white sheep fleece over its back stands on a green meadow and looks at the camera.
+vovo_atras_tv = An older woman with curly silver hair and a lavender cardigan bends over and looks behind a flat television on a wooden cabinet, seen from the side.
+puxa_tomada = Close-up of an older hand pulling one black plug out of a white wall outlet.
+comercial_mascara = A man in a gray suit holds a scary red mask in front of half of his face, television studio lights, humorous.
+cartao_presente = One plain blank gift card with a red ribbon bow on a dark table, close-up. Nobody in the picture.
+golpista_pc = A man with slick black hair, a white shirt and a small headset looks greedily at a computer screen, blue light on his face, dark room.
+encanador = A plumber in blue overalls with a wrench stands at a front door and points at a parked car, an older woman looks puzzled, humorous.
+dedo_para = An older woman with curly silver hair and a lavender cardigan holds a smartphone in one hand and lifts the other index finger away from it, suspicious look, dark room.
+vovo_liga_filme = An older woman with curly silver hair and a lavender cardigan sits on a sofa and points a black TV remote control forward with a relaxed smile, bowl of popcorn beside her.
+golpista_cabo = A man with slick black hair, a white shirt and a small headset holds up both hands and laughs charmingly, bright cheap call center.
+tesoura_conta = Close-up of big scissors cutting a paper bill with blurred print in half above a kitchen table.
+cn_casal = A man in a dark suit and a woman in an evening dress look into each other's eyes at a train station with steam.
+cn_cadeiras = Empty seats in a grand old movie palace, one beam of light from the projection booth. Nobody in the picture.
+vovo_aperta_olhos = An older woman with curly silver hair and a lavender cardigan sits on a sofa, takes off her glasses and rubs her eyes, bluish light.
+cn_cavalos = Four cowboys ride galloping horses across a dusty prairie under a big sky.
+garagem_cavalo = One horse stands in a messy suburban garage under harsh neon light while a man films it with a small video camera, humorous.
+novela = A dramatic soap opera scene, a woman in a shiny dress slaps the air and a man in a tuxedo looks shocked, flat bright studio light.
+oculos = One pair of reading glasses on a dark table with a blue glow behind it, close-up. Nobody in the picture.
+esposa_sofa = An older woman with short gray hair and a green sweater stands in a living room door and smiles pleasantly surprised, bluish light.
+cn_explosao = A big explosion behind an old car on a desert road, smoke and fire.
+cn_sussurro = A man in a hat whispers into the ear of a frightened elegant woman, hard shadows.
+vovo_descobre = An older woman with curly silver hair and a lavender cardigan sits on a sofa and laughs with one hand on her cheek, amazed, bluish light.
+jovens_sofa = Three young people sit close together on a sofa with blankets and watch something in front of them, bluish light.
+cartas_pilha = A big pile of opened handwritten letters on a wooden desk, blurred writing. Nobody in the picture.
+cn_janela = An elegant woman in a long dress walks slowly to a tall window at night.
+cn_abajur = An elegant woman in a long dress lifts a table lamp with both hands in a dark room.
+vovo_grita_tv = An older woman with curly silver hair and a lavender cardigan stands up from her armchair and points angrily at the glowing television, humorous.
+senhor_cego = A blind older man with dark glasses sits comfortably in an armchair, listens with a happy smile, white cane beside him.
+tv_apaga = An older woman with gray hair and an older man sit on a sofa and look surprised straight ahead in a dark living room, seen from the front.
+oculos_escuros = An older woman with curly silver hair and a lavender cardigan sits on a sofa with big dark sunglasses on, very bright white light on her face, humorous.
+tv_preco = A flat television with a red ribbon and a blank price tag stands in a cozy living room between plants. Nobody in the picture.
+casal_volume = An older couple sits on a sofa, the wife covers her ears and the husband leans forward to listen, humorous.
+fones_mesa = One pair of white wireless headphones on a wooden coffee table, close-up. Nobody in the picture.
+casal_fones = An older couple cuddles on a sofa, the husband wears wireless white headphones without any cable, both smile, bluish light.
+aparelho_auditivo = Close-up of a small beige hearing aid behind the ear of an older man.
+neto_atende = A teenage boy with messy brown hair and a green hoodie sits on his bed and rolls his eyes, he holds one smartphone to his right ear, his other hand rests on his knee.
+tv_flor = A flat black television with a dark screen and a bunch of white lilies in front of it like at a funeral, humorous. Nobody in the picture.
+fita_controle = Close-up of older fingers sticking a blank piece of white tape on the back of a black TV remote control.
+vendedor_facas = A loud television salesman in a red shirt holds up a big shiny kitchen knife and grins, kitchen set.
+nota_cem = A blank white sheet of paper with one big gold star sticker on a wooden desk, a red pencil beside it. Nobody in the picture.
+antena_senhor = One man of the nineteen sixties stands alone on one leg beside an old wooden television and holds one long metal antenna rod up high, empty living room, humorous. Only one person.
+st_stan = Portrait of a thin bald eighty year old man with a white mustache in a red plaid flannel shirt, kind tired smile, sitting in his living room beside a lamp with a yellow shade.
+st_stan_controle = A thin bald eighty year old man with a white mustache in a red plaid flannel shirt stands in front of a flat television in his living room and points a remote control at it, a lamp with a yellow shade beside it.
+st_cama = A thin bald eighty year old man with a white mustache in a red plaid flannel shirt sleeps in bed in a dark bedroom, moonlight.
+st_sala_luz = A dark living room at night, a black flat television on a wooden cabinet, a lamp with a yellow shade switched off beside it, behind the television one tiny blue light glows. Nobody in the picture.
+st_luzinhas = A dark living room at night with only a few tiny green and red points of light from small devices on a wooden cabinet. Nobody in the picture.
+st_caderno = Close-up of an old man's hand writing neat unreadable notes in a small notebook on a kitchen table.
+st_tablet_gira = Close-up of a tablet on a kitchen table with a frozen blurry picture on its screen, an old man's hands beside it.
+st_neta_tablet = A tablet on a kitchen table shows the blurry pixelated face of a young woman, a thin bald eighty year old man with a white mustache in a red plaid flannel shirt leans toward it with a worried look.
+tecnico_fio = A technician in a plain gray uniform kneels beside a wall and connects one black cable.
+st_stan_telefone = A thin bald eighty year old man with a white mustache in a red plaid flannel shirt sits at a kitchen table and talks into one cream corded telephone receiver, puzzled face, kitchen lamp above him.
+aperto_mao = Close-up of a salesman in a gray suit shaking hands with an old man over a contract with blurred print.
+ratos_queijo = Six small mice sit happily around a huge piece of cheese on a kitchen floor at night.
+st_stan_triste = A thin bald eighty year old man with a white mustache in a red plaid flannel shirt sits alone at a kitchen table with his head down, one lamp.
+st_stan_pc = A thin bald eighty year old man with a white mustache in a red plaid flannel shirt sits at an old computer on a small desk and looks closely at the screen, screen seen from behind.
+st_stan_cozinha = A thin bald eighty year old man with a white mustache in a red plaid flannel shirt stands in the middle of his kitchen with both arms spread, bewildered.
+bicicletas = Many bicycles in a long row at a bicycle rack in a sunny city. Nobody in the picture.
+st_mesa_aparelhos = A smartphone and a closed laptop lie side by side on a clean wooden table under a lamp. Nobody in the picture.
+st_mao_desliga = Close-up of an older hand with a navy blue sleeve pointing a remote control at a television that turns black.
+st_chapeu = One brown felt hat hangs on a wooden wall hook in a hallway, warm lamp light on the hat, close-up. Nobody in the picture.
+st_escuro = A nearly black living room at night, only a pale window and the silhouette of a flat television. Nobody in the picture.
+st_luz_azul = Close view behind a black flat television on a wooden cabinet at night, a small plain black box between cables, one bright blue light on the box. Nobody in the picture.
+st_luz_macro = Extreme macro photo of a small black plastic box in the dark with one glowing blue light. Nobody in the picture.
+st_chinelos = A thin bald eighty year old man with a white mustache in a red plaid flannel shirt in a bathrobe and slippers stands in a dark living room beside a black television, blue glow on his face.
+st_stan_aponta = A thin bald eighty year old man with a white mustache in a red plaid flannel shirt points behind his flat television with one finger and shrugs, dim living room.
+st_caixa_mao = Close-up of a small plain black plastic box with one blue light held in two older hands.
+vendedor_porta_malas = A grinning young man in a completely plain gray hoodie stands behind the open trunk of an old car full of small plain black boxes and holds one box out to the camera, parking lot at dusk.
+pipoca = A huge bucket of popcorn and a baseball on a sofa in front of a glowing television. Nobody in the picture.
+st_stan_feliz = A thin bald eighty year old man with a white mustache in a red plaid flannel shirt sits on a sofa with a baseball cap on and cheers happily with both fists up, bluish light.
+st_casa_porta = A small suburban house at night with its front door wide open and a blue glow coming out. Nobody in the picture.
+ladrao_longe = A man in a gray hood sits at a computer in a dark room far away in a foreign city, neon light in the window.
+envelope_mascara = One black party eye mask lies on top of one white envelope on a dark wooden table, close-up. Nobody in the picture.
+st_casa_vultos = Many dark silhouettes of strangers walk in a line into a small suburban house at night, blue light.
+st_lupa_casa = A big round magnifying glass above a tiny model house on a dark table. Nobody in the picture.
+st_porta_porao = An old wooden cellar door in the ground beside a house stands open at night, blue light from below. Nobody in the picture.
+st_bilheteiro = A sly man in a striped vest and a bowler hat sells tickets at a small booth beside an open cellar door at night.
+botas_lama = Many pairs of muddy boots walk across a clean carpet, close-up of the feet.
+banqueiro_olha = A stern bank manager in a gray suit looks through a big magnifying glass at the camera, humorous.
+lanchonete = Three old men with coffee cups tell stories at the counter of a small diner.
+agentes = Two serious agents in dark suits, a man and a woman, stand in front of a gray government building, no letters.
+porta_retrato = A digital picture frame on a shelf shows two laughing grandchildren. Nobody in the picture.
+esteira_caixas = Many small identical plain cardboard boxes on a conveyor belt in a factory. Nobody in the picture.
+st_stan_ombro = A thin bald eighty year old man with a white mustache in a red plaid flannel shirt looks up with an innocent helpless expression while a hand rests on his shoulder.
+st_caixa_liga = Close-up of an old man's hand plugging a small black box into a cable behind a television, one blue light.
+caixas_iguais = A row of small identical plain black plastic boxes with short cables on a table. Nobody in the picture.
+placa_caixa = Close-up of one small plain black plastic box on a table beside a blank white license plate. Nobody in the picture.
+ladrao_cachorro = A burglar in a black mask hands a dog leash with a small friendly dog to an older man at a front door, humorous.
+mariscos = A plate of open clams on a restaurant table, an older man beside it holds his stomach and looks sick, humorous.
+estranho_caixa = A stranger in a gray hood sits in a living room armchair at night like at home, blue light.
+st_puxa_caixa = Close-up of an older hand pulling a cable out of a small black box, the blue light is going out.
+caixa_raiox = An x-ray style blue image of a small electronic box with its circuit board visible, dark background. Nobody in the picture.
+reciclagem = A big bin full of old computers, cables and small black boxes at a recycling center. Nobody in the picture.
+st_stan_tchau = A thin bald eighty year old man with a white mustache in a red plaid flannel shirt with a baseball cap on waves goodbye with a sad funny face.
+roteador_baixo = Close-up of older hands turning over a plain white internet router, a blank white sticker on its bottom.
+vovo_ri_filme = An older woman with curly silver hair and a lavender cardigan and an older friend sit on a sofa and laugh together, bluish light, popcorn.
+antena_telhado = An old metal television antenna on the roof of a house against a sunset sky. Nobody in the picture.
+casa_aparelhos = A cozy living room shelf with a picture frame, a small speaker and a tablet, each with a tiny light. Nobody in the picture.
+passaro_camera = A red cardinal sits on a wooden bird feeder with a tiny camera lens in it, garden. Nobody in the picture.
+saco_cinza = A small crumpled gray plastic mailing bag without any label on a doormat. Nobody in the picture.
+chave_nova = Close-up of an older hand holding one shiny new brass key.
+quarto_hospede = A small tidy guest bedroom with a folded towel on the bed, morning light. Nobody in the picture.
+cachorro_garagem = A big old brown dog lies on a blanket in a garage and looks up hopefully.
+assado = A juicy roast beef on a kitchen table, the closed kitchen door behind it. Nobody in the picture.
+st_stan_escuro = A thin bald eighty year old man with a white mustache in a red plaid flannel shirt sits in an armchair in the dark and looks around carefully, moonlight.
+st_sala_sem_luz = A completely calm dark living room at night with a black flat television and moonlight, no lights. Nobody in the picture.
+st_neta_feliz = A tablet on a kitchen table shows the clear laughing face of a young woman, warm light. Nobody else in the picture.
+vovo_abajur = An older woman with curly silver hair and a lavender cardigan in a robe switches off a table lamp in a living room at night.
+roteador_noite = A plain white internet router with four tiny green lights on a dark shelf at night. Nobody in the picture.
+geladeira = A cream colored old refrigerator door with two round magnets in a cozy kitchen, nothing written. Nobody in the picture.
+irmas = Two older sisters with similar faces sit on a sofa and laugh, one takes a black TV remote control out of the other one's hand.
+estacionamento = A sunny grocery store parking lot, a man in a cap picks something up from the ground and calls after an older woman with a cart, no signs.
+anel = Close-up of a gold ring with a small red stone on the hand of an older woman holding a shopping cart.
+nw_estudio = An empty television news studio with an anchor desk and blue glowing panels without letters. Nobody in the picture.
+nw_ancora = A serious news anchorman with silver hair and a dark suit sits behind a desk in a blue studio and looks at the camera.
+nw_tempo = A cheerful weather presenter in a yellow dress points at a plain map with sun and cloud symbols without letters.
+
+[sons]
+martelo_juiz = martelo -25
+cereal = louca -30
+mao_poltrona = papel -32
+leiloeiro = conversa -34
+pilhas_pastas = papel -29
+rua_cidade = passaros -37 amb
+barbeiro = conversa -38 amb
+farmacia = conversa -36 amb
+juiz = relogio -34 amb
+jornal = teclado -28
+locadora = conversa -40 amb
+vaca_sala = passos -30
+tv_carrinho = conversa -37 amb
+cofrinho_tv = moeda -26
+cinema_porta = conversa -38 amb
+quebra_cabeca = papel -30
+despertador = relogio -26
+janela_noite = grilos -36 amb
+mesa_um = relogio -34 amb
+cartao_postal = escreve -29
+texas = vento -35 amb
+papelada = papel -27
+beisebol = beisebol -23
+carta_premio = papel -28
+botao_faixa = conversa -38 amb
+chave_martelo = interruptor -22
+w_ck_walt_tv = louca -31
+ck_ingredientes = louca -29
+ck_tv_forno = fritura -34 amb
+tia_porta = porta -28
+porao = passos -29
+samba = plateia -30
+homem_cabo = campainha -30
+vovo_telefone = telefone -34
+cozinha_fone = telefone -31
+martelo_bancada = martelo -25
+quarto_tv = relogio -36 amb
+sh_mesa_giro = plateia -34
+sh_apresentadora = aplauso -31
+trator = cortador -36 amb
+rasga_ficha = papel -24
+w_cortador = cortador -38
+moedas_ralo = moeda -24
+porta_giratoria = passos -29
+vz_pesos_tv = martelo -31
+porta_aberta = porta -26
+casamento_tv = aplauso -31
+cabana_lago = passaros -36 amb
+hospede = plateia -36
+igreja_sala = conversa -37 amb
+w_jg_walt = programa -25
+jg_botao = programa -21
+jg_concorrente = plateia -31
+golpista_gentil = teclado -34
+puxa_tomada = interruptor -22
+encanador = campainha -31
+tesoura_conta = papel -26
+cn_casal = vento -35 amb
+cn_cavalos = vento -35 amb
+w_cn_walt = grilos -37 amb
+cartas_pilha = papel -29
+vendedor_facas = plateia -34
+nota_cem = escreve -28
+casal_volume = riso -35
+st_cama = grilos -38 amb
+st_sala_luz = grilos -39 amb
+st_luzinhas = relogio -35 amb
+st_caderno = escreve -28
+st_stan_cozinha = relogio -35 amb
+st_escuro = grilos -38 amb
+st_luz_azul = relogio -34 amb
+st_casa_porta = grilos -36 amb
+st_casa_vultos = passos -27
+ladrao_longe = teclado -30
+botas_lama = passos -25
+st_porta_porao = porta -26
+lanchonete = conversa -35 amb
+esteira_caixas = serra -40
+reciclagem = louca -31
+st_puxa_caixa = interruptor -21
+estranho_caixa = grilos -37 amb
+passaro_camera = passaros -34 amb
+antena_telhado = passaros -37 amb
+chave_nova = porta -28
+estacionamento = conversa -38 amb
+irmas = riso -33
+nw_ancora = conversa -42
+vovo_ri_filme = riso -34
+
+[musicas]
+Spy_Glass -19
+Lobby_Time -18
+Cool_Vibes -18
+Bossa_Antigua -17
+George_Street_Shuffle -19
+Laid_Back_Guitars -18
+Fluffing_a_Duck -20
+Comfortable_Mystery -18
+Investigations -19
+Hidden_Agenda -19
+Bass_Walker -19
+Carefree -19
+
+[listas]
+nomes = Turn <b>THIS</b> off | Samsung;Viewing Information Services | LG;Live Plus | Roku;Smart TV Experience | Vizio;Viewing Data
+canais = <b>Tonight’s</b> program | The news | The cooking show | The talk show | The shopping channel | The neighbors | The game show | The late movie | Nothing but snow
+texas = Texas took <b>five TV makers</b> to court | December 2025;the lawsuits | February 2026;one agreed to ask | May 2026;another one did, too | The other three;still in court
+diga = Say <b>these words</b> | “Can I opt out of you using what I watch?”
+compras = <b>Two</b> switches | Ads made for you;OFF | A number before anybody buys;ON
+sinais = Is mine <b>one of those</b>? | It’s got no name you know | It promised everything for free | It asked you to turn off a safety check
+faca = <b>What</b> to do | Pull the plug, and leave it out | Don’t give it away | Change the internet password | Look at your bank and your email
+ligados = What’s on <b>your internet</b>? | Your phone | The tablet | The television
+geladeira = On the <b>refrigerator</b> | The watcher;OFF | The microphone that waits;OFF | The ads for me;OFF | A number before anybody buys;ON | Who can play on it;only my house | It says CALL?;pull the plug | A box with no name;OUT
+
+[desenhos]
+estrelas alerta_banco alerta_loja tv_ads0 tv_ads1 tv_agree tv_agree2 tv_ativa tv_aud0 tv_aud1 tv_auto0 tv_auto1 tv_cancel tv_cast0 tv_cast1 tv_certeza tv_codigo tv_conta tv_dois tv_fabrica tv_fire0 tv_fire1 tv_fonte0 tv_fonte1 tv_guia tv_leg0 tv_leg1 tv_leg2 tv_lg0 tv_lg1 tv_lg2 tv_marcas tv_modo tv_mov0 tv_mov1 tv_nome0 tv_nome1 tv_ouve tv_pergunta tv_pin tv_pow0 tv_pow1 tv_priv0 tv_priv1 tv_rede0 tv_rede1 tv_reset0 tv_roku0 tv_roku1 tv_roku2 tv_sair tv_sam0 tv_sam1 tv_sam2 tv_sam3 tv_sam4 tv_sam5 tv_sam_sup tv_sinal tv_som0 tv_som1 tv_sony tv_subs0 tv_timer tv_trava tv_update tv_vis1 tv_vis2 tv_viv0 tv_vizio tv_voz0 tv_voz1
+
+[estilo]
+Candid color photograph, rich deep blue and warm amber palette, plain unmarked surfaces, sharp main subject, fine film grain, natural skin texture.
+
+[estilos]
+nw = Television news broadcast still from the nineteen nineties, clean cool blue studio light, slightly soft video look, plain unmarked surfaces.
+ck = Television cooking show still from the nineteen seventies, sunny yellow and orange kitchen set, bright even studio light, plain unmarked surfaces.
+tk = Late night talk show television still, warm gold curtain, spotlight, rich red and gold colors, plain unmarked surfaces.
+sh = Shopping channel television still, glossy pink and purple studio, sparkling highlights, bright glamour light, plain unmarked surfaces.
+vz = Television sitcom still from the nineteen eighties, cozy apartment set with patterned wallpaper, flat bright studio light, plain unmarked surfaces.
+jg = Television game show still, hundreds of flashing golden light bulbs, red and gold stage, strong spotlight, plain unmarked surfaces.
+cn = Black and white film still from the nineteen forties, monochrome, dramatic hard light and deep shadows, film grain.
+st = Moody night photograph, dark navy blue tones with one warm lamp, quiet mystery film look, deep shadows, plain unmarked surfaces.
+
+[cor]
+#FFD21F

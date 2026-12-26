@@ -16,6 +16,11 @@ def fin(f, n, vin=True):
     return cv2.subtract(cv2.add(f, GP[n % 5]), GN[n % 5])
 _c = {}
 def foto(nome):
+    """imagem e profundidade; "nome!" é a mesma imagem com a luz azul apagada (cena com "pisca")"""
+    if nome[-1] == "!" and nome not in _c:
+        im, d = foto(nome[:-1]); v = cv2.cvtColor(im, cv2.COLOR_BGR2HSV); m = cv2.inRange(v, (92, 110, 70), (130, 255, 255)) | cv2.dilate(cv2.inRange(v, (80, 0, 235), (135, 255, 255)), np.ones((3, 3), np.uint8))
+        m = cv2.GaussianBlur(cv2.dilate(cv2.resize(m, None, fx=.25, fy=.25, interpolation=cv2.INTER_AREA), np.ones((5, 5), np.uint8)), (0, 0), 5 * K + .5); m = cv2.merge([255 - cv2.convertScaleAbs(cv2.resize(m, im.shape[1::-1]), alpha=.86)] * 3)
+        _c[nome] = (cv2.multiply(im, m, scale=1 / 255), d)
     if nome not in _c:
         if len(_c) > 3: _c.pop(next(iter(_c)))
         im = cv2.imread(str(D / f"img/{nome}.png")); im = np.full((768, 1344, 3), 90, np.uint8) if im is None else im
@@ -85,11 +90,19 @@ def fundo(nome, p, esc=.62, sig=9):
     return cv2.resize(cv2.warpAffine(im, M, (W // 2, H // 2), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT), (W, H), interpolation=cv2.INTER_LINEAR)
 ST = cv2.resize(np.clip((yy / (H / 4) - .42) / .58, 0, 1) * np.clip(1.25 - xx / (W / 4) * .8, 0, 1) * .66, (W, H))
 def sombra_texto(f, op): return cv2.multiply(f, cv2.merge([(255 * (1 - ST * op)).astype(np.uint8)] * 3), scale=1 / 255)
+NV = [cv2.resize(rng.integers(0, 256, (240, 427), np.uint8), (W + W // 8, H + H // 8), interpolation=cv2.INTER_NEAREST) for _ in range(3)]
+def neve(i):
+    """chuvisco de televisão sem sinal, quadro i"""
+    r = np.random.default_rng(i); a, b = int(r.integers(0, W // 8)), int(r.integers(0, H // 8)); f = NV[int(r.integers(3))][b:b + H, a:a + W][:, ::-1 if r.integers(2) else 1]
+    f = cv2.convertScaleAbs(cv2.GaussianBlur(f, (0, 0), 1.6 * K + .1), alpha=.62, beta=18); y = (i * 23) % 260 * H // 200 - H // 5   # faixa clara que desce
+    if y + H // 9 > 0: f[max(0, y):y + H // 9] = cv2.convertScaleAbs(f[max(0, y):y + H // 9], alpha=1.25, beta=22)
+    return cv2.merge([cv2.convertScaleAbs(f, alpha=1.06), f, cv2.convertScaleAbs(f, alpha=.95)])
 QRI = None
 def quadro(c, i, cap=None):
     global QRI
     N = max(1, round((c["fim"] - c["ini"]) * FPS)); p = i / max(1, N - 1); t = i / FPS; tp = c["tipo"]; id = c["id"]
-    if tp == "img": f = camera(c["bg"], c["mov"], p, t + id, c["z0"])
+    if tp == "neve" or c.get("canal") and i < 9: f = neve(id * 1000 + i)
+    elif tp == "img": f = camera(c["bg"] + ("!" if c.get("pisca") and t % 1.2 > .6 else ""), *(("dir" if c["mov"] != "dir" else "esq", (p - .5) * 2, t + id, c["z0"] * 1.24) if c.get("corta") and i >= N // 2 else (c["mov"], p, t + id, c["z0"])))
     elif tp == "fone": f = fone(fundo(c["bg"], (c["ini"] + t) % 30 / 30), tela(id, c["m"][min(i, len(c["m"]) - 1)]), c["cam"][min(i, len(c["cam"]) - 1)], c["ini"] + t)
     elif tp == "pausa":
         f = camera(c["bg"], "lento", p, t + id, 1.05); f = cv2.convertScaleAbs(f, alpha=.72); d = max(.5, c["fim"] - c["ini"] - 1.0); u = min(1, max(0, (t - .8) / d)); R = int(230 * K); ce = (int(W * .86), int(H * .76))
