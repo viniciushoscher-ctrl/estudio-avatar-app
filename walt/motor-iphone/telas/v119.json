@@ -1,0 +1,1921 @@
+{
+ "telas": {
+  "phone119": {
+   "title": "Phone",
+   "de": [
+    "apps",
+    "Phone"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "My Number",
+       "v": "+1 (555) 010-7731",
+       "nochev": 1
+      }
+     ]
+    },
+    {
+     "h": "Calls",
+     "rows": [
+      {
+       "l": "Announce Calls",
+       "v": "Never"
+      },
+      {
+       "l": "Call Forwarding"
+      },
+      {
+       "l": "Call Waiting"
+      },
+      {
+       "l": "Show My Caller ID",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "h": "Screen Unknown Callers",
+     "l": "Screen Unknown Callers",
+     "rows": [
+      {
+       "l": "Never",
+       "ck": 1
+      },
+      {
+       "l": "Ask Reason for Calling",
+       "ck": 0
+      },
+      {
+       "l": "Silence",
+       "ck": 0
+      }
+     ],
+     "f": "Calls from unknown numbers will be asked for more information before iPhone rings."
+    }
+   ]
+  },
+  "cid119": {
+   "title": "Show My Caller ID",
+   "de": [
+    "phone119",
+    "Show My Caller ID"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Show My Caller ID",
+       "tog": 0,
+       "vk_on": {
+        "phone119|Show My Caller ID": "On"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "name119": {
+   "title": "Name & Photo",
+   "app": "Messages",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Name & Photo Sharing",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "h": "Share Automatically",
+     "rows": [
+      {
+       "l": "Contacts Only",
+       "ck": 1
+      },
+      {
+       "l": "Always Ask",
+       "ck": 0
+      }
+     ]
+    }
+   ]
+  },
+  "settings": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular"
+      },
+      {
+       "l": "Personal Hotspot",
+       "ic": "hotspot",
+       "v": "Off"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility"
+      },
+      {
+       "l": "Action Button",
+       "ic": "actionbutton"
+      },
+      {
+       "l": "Apple Intelligence & Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera"
+      },
+      {
+       "l": "Control Center",
+       "ic": "controlcenter"
+      },
+      {
+       "l": "Display & Brightness",
+       "ic": "display"
+      },
+      {
+       "l": "Home Screen & App Library",
+       "ic": "homescreen"
+      },
+      {
+       "l": "Search",
+       "ic": "search"
+      },
+      {
+       "l": "StandBy",
+       "ic": "standby"
+      },
+      {
+       "l": "Wallpaper",
+       "ic": "wallpaper"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Notifications",
+       "ic": "notifications"
+      },
+      {
+       "l": "Sounds & Haptics",
+       "ic": "sounds"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus"
+      },
+      {
+       "l": "Screen Time",
+       "ic": "screentime"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Face ID & Passcode",
+       "ic": "faceid"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Game Center",
+       "ic": "gamecenter"
+      },
+      {
+       "l": "iCloud",
+       "ic": "icloud"
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "ic": "wallet"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Apps",
+       "ic": "apps"
+      }
+     ]
+    }
+   ],
+   "app": "Settings"
+  },
+  "home": {
+   "tipo": "home",
+   "apps": [
+    [
+     "mail",
+     "Mail"
+    ],
+    [
+     "calendar",
+     "Calendar"
+    ],
+    [
+     "photos",
+     "Photos"
+    ],
+    [
+     "camera",
+     "Camera"
+    ],
+    [
+     "clock",
+     "Clock"
+    ],
+    [
+     "weather",
+     "Weather"
+    ],
+    [
+     "notes",
+     "Notes"
+    ],
+    [
+     "maps",
+     "Maps"
+    ],
+    [
+     "settings",
+     "Settings"
+    ],
+    [
+     "appstore",
+     "App Store"
+    ],
+    [
+     "magnifier",
+     "Magnifier"
+    ],
+    [
+     "translate",
+     "Translate"
+    ],
+    [
+     "health",
+     "Health"
+    ],
+    [
+     "walletapp",
+     "Wallet"
+    ],
+    [
+     "findmy",
+     "Find My"
+    ],
+    [
+     "passwords",
+     "Passwords"
+    ]
+   ],
+   "dock": [
+    [
+     "phone",
+     "Phone"
+    ],
+    [
+     "safari",
+     "Safari"
+    ],
+    [
+     "messages",
+     "Messages"
+    ],
+    [
+     "music",
+     "Music"
+    ]
+   ]
+  },
+  "busca119": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0px;right:0px;top:170px\"><div style=\"margin:0 40px 40px;height:140px;border-radius:70px;background:#2c2c2e;display:flex;align-items:center;padding:0 46px;font:600 56px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>toaster company number</span></div><div data-l=\"Top result\" style=\"background:#1c1c1e;border-radius:46px;padding:44px 46px;margin:0 36px 34px\"><div style=\"font:600 46px Inter;color:#9a9aa1;margin-bottom:16px\"><span data-l=\"Sponsored\">Sponsored</span></div><div style=\"font:400 44px Inter;color:#b9b9c0\">toaster-help-now.example</div><div style=\"font:600 72px/1.15 Inter;color:#8ab4ff;margin:14px 0 16px;letter-spacing:-1px\">Toaster Help Line, 24 Hours</div><div style=\"font:400 50px/1.35 Inter;color:#d6d6db\">Customer service. Answered on the first ring.</div><div style=\"margin-top:32px;height:150px;border-radius:75px;background:#2c3f63;font:700 66px/150px Inter;text-align:center\">Call now: (555) 010-8890</div></div><div data-l=\"Second\" style=\"background:#1c1c1e;border-radius:46px;padding:44px 46px;margin:0 36px 34px\"><div style=\"font:600 46px Inter;color:#9a9aa1;margin-bottom:16px\"><span >Sponsored</span></div><div style=\"font:400 44px Inter;color:#b9b9c0\">fix-toaster-fast.example</div><div style=\"font:600 72px/1.15 Inter;color:#8ab4ff;margin:14px 0 16px;letter-spacing:-1px\">Fix My Toaster Fast</div><div style=\"font:400 50px/1.35 Inter;color:#d6d6db\">Agents are standing by.</div></div><div data-l=\"r3\" style=\"background:#1c1c1e;border-radius:46px;padding:44px 46px;margin:0 36px 34px\"><div style=\"font:400 44px Inter;color:#b9b9c0\">kitchen-notes.example</div><div style=\"font:600 72px/1.15 Inter;color:#8ab4ff;margin:14px 0 16px;letter-spacing:-1px\">Toaster repair tips</div><div style=\"font:400 50px/1.35 Inter;color:#d6d6db\">Unplug it first.</div></div></div>",
+   "app": "Safari"
+  },
+  "buscab119": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0px;right:0px;top:170px\"><div style=\"margin:0 40px 40px;height:140px;border-radius:70px;background:#2c2c2e;display:flex;align-items:center;padding:0 46px;font:600 56px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>toaster company number</span></div><div data-l=\"r3\" style=\"background:#1c1c1e;border-radius:46px;padding:44px 46px;margin:0 36px 34px\"><div style=\"font:400 44px Inter;color:#b9b9c0\">kitchen-notes.example</div><div style=\"font:600 72px/1.15 Inter;color:#8ab4ff;margin:14px 0 16px;letter-spacing:-1px\">Toaster repair tips</div><div style=\"font:400 50px/1.35 Inter;color:#d6d6db\">Unplug it first.</div></div><div data-l=\"Own page\" style=\"background:#1c1c1e;border-radius:46px;padding:44px 46px;margin:0 36px 34px\"><div style=\"font:400 44px Inter;color:#b9b9c0\">their own name, spelled right</div><div style=\"font:600 72px/1.15 Inter;color:#7ee0a2;margin:14px 0 16px;letter-spacing:-1px\">The toaster company’s own page</div><div style=\"font:400 50px/1.35 Inter;color:#d6d6db\">Help, guarantee, and phone number.</div></div><div data-l=\"r4\" style=\"background:#1c1c1e;border-radius:46px;padding:44px 46px;margin:0 36px 34px\"><div style=\"font:400 44px Inter;color:#b9b9c0\">kitchen-notes.example</div><div style=\"font:600 72px/1.15 Inter;color:#8ab4ff;margin:14px 0 16px;letter-spacing:-1px\">How long does a toaster last?</div><div style=\"font:400 50px/1.35 Inter;color:#d6d6db\">About six to eight years.</div></div><div data-l=\"r5\" style=\"background:#1c1c1e;border-radius:46px;padding:44px 46px;margin:0 36px 34px\"><div style=\"font:400 44px Inter;color:#b9b9c0\">home-hints.example</div><div style=\"font:600 72px/1.15 Inter;color:#8ab4ff;margin:14px 0 16px;letter-spacing:-1px\">Toaster crumbs</div><div style=\"font:400 50px/1.35 Inter;color:#d6d6db\">Empty the little tray.</div></div></div>",
+   "app": "Safari"
+  },
+  "contato119": {
+   "title": "New Contact",
+   "app": "Phone",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Name",
+       "v": "Toaster company"
+      },
+      {
+       "l": "Phone",
+       "v": "from the little book"
+      }
+     ]
+    }
+   ]
+  },
+  "semnome119": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#38424f,#14161b)\"></div><div style=\"position:absolute;top:250px;left:40px;right:40px;text-align:center;text-shadow:0 4px 20px #0008\"><div style=\"font:500 50px Inter;color:#e4e4e9\">incoming call</div><div data-l=\"Name\" style=\"font:700 112px/1.12 Inter;margin-top:20px;letter-spacing:-3px\">&nbsp;</div></div><div style=\"position:absolute;left:335px;top:760px;width:500px;height:500px;border-radius:50%;background:#59616e;overflow:hidden\"><div style=\"position:absolute;left:165px;top:95px;width:170px;height:170px;border-radius:50%;background:#aab1bd\"></div><div style=\"position:absolute;left:70px;top:300px;width:360px;height:360px;border-radius:50%;background:#aab1bd\"></div></div><div data-l=\"Decline\" style=\"position:absolute;left:140px;top:1960px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#FF3B30;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(135deg)\"><svg width=\"104\" height=\"104\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .7-.2 1z\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Decline</div></div><div data-l=\"Answer\" style=\"position:absolute;left:800px;top:1960px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#30D158;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"104\" height=\"104\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .7-.2 1z\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Answer</div></div>"
+  },
+  "nocaller119": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#38424f,#14161b)\"></div><div style=\"position:absolute;top:250px;left:40px;right:40px;text-align:center;text-shadow:0 4px 20px #0008\"><div style=\"font:500 50px Inter;color:#e4e4e9\">incoming call</div><div data-l=\"Name\" style=\"font:700 112px/1.12 Inter;margin-top:20px;letter-spacing:-3px\">No Caller ID</div></div><div style=\"position:absolute;left:335px;top:760px;width:500px;height:500px;border-radius:50%;background:#59616e;overflow:hidden\"><div style=\"position:absolute;left:165px;top:95px;width:170px;height:170px;border-radius:50%;background:#aab1bd\"></div><div style=\"position:absolute;left:70px;top:300px;width:360px;height:360px;border-radius:50%;background:#aab1bd\"></div></div><div data-l=\"Decline\" style=\"position:absolute;left:140px;top:1960px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#FF3B30;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(135deg)\"><svg width=\"104\" height=\"104\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .7-.2 1z\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Decline</div></div><div data-l=\"Answer\" style=\"position:absolute;left:800px;top:1960px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#30D158;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"104\" height=\"104\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .7-.2 1z\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Answer</div></div>"
+  },
+  "orelha119": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(#0006,#0000 40%,#0009),url(FOTOS/orelha.png) center/cover\"></div><div style=\"position:absolute;top:250px;left:40px;right:40px;text-align:center;text-shadow:0 4px 20px #0008\"><div style=\"font:500 50px Inter;color:#e4e4e9\">mobile</div><div data-l=\"Name\" style=\"font:700 112px/1.12 Inter;margin-top:20px;letter-spacing:-3px\">Walter<br>new phone</div></div><div data-l=\"Decline\" style=\"position:absolute;left:140px;top:1960px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#FF3B30;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(135deg)\"><svg width=\"104\" height=\"104\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .7-.2 1z\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Decline</div></div><div data-l=\"Answer\" style=\"position:absolute;left:800px;top:1960px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#30D158;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"104\" height=\"104\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .7-.2 1z\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Answer</div></div>"
+  },
+  "batata119": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(#0006,#0000 40%,#0009),url(FOTOS/rosto_juiz.png) center/cover\"></div><div style=\"position:absolute;top:250px;left:40px;right:40px;text-align:center;text-shadow:0 4px 20px #0008\"><div style=\"font:500 50px Inter;color:#e4e4e9\">mobile</div><div data-l=\"Name\" style=\"font:700 112px/1.12 Inter;margin-top:20px;letter-spacing:-3px\">The Judge</div></div><div data-l=\"Decline\" style=\"position:absolute;left:140px;top:1960px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#FF3B30;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(135deg)\"><svg width=\"104\" height=\"104\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .7-.2 1z\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Decline</div></div><div data-l=\"Answer\" style=\"position:absolute;left:800px;top:1960px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#30D158;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"104\" height=\"104\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .7-.2 1z\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Answer</div></div>"
+  },
+  "mama119": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(#0006,#0000 40%,#0009),url(FOTOS/rosto_nell.png) center/cover\"></div><div style=\"position:absolute;top:250px;left:40px;right:40px;text-align:center;text-shadow:0 4px 20px #0008\"><div style=\"font:500 50px Inter;color:#e4e4e9\">mobile</div><div data-l=\"Name\" style=\"font:700 112px/1.12 Inter;margin-top:20px;letter-spacing:-3px\">Mama</div></div><div data-l=\"Decline\" style=\"position:absolute;left:140px;top:1960px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#FF3B30;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(135deg)\"><svg width=\"104\" height=\"104\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .7-.2 1z\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Decline</div></div><div data-l=\"Answer\" style=\"position:absolute;left:800px;top:1960px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#30D158;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"104\" height=\"104\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .7-.2 1z\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Answer</div></div>"
+  },
+  "emcurso119": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#38424f,#14161b)\"></div><div style=\"position:absolute;top:250px;left:40px;right:40px;text-align:center;text-shadow:0 4px 20px #0008\"><div style=\"font:500 50px Inter;color:#e4e4e9\">♪ on hold  41:07</div><div data-l=\"Name\" style=\"font:700 112px/1.12 Inter;margin-top:20px;letter-spacing:-3px\">Cable Company</div></div><div data-l=\"Speaker\" style=\"position:absolute;left:130px;top:1330px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#ffffff2e;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 9v6h4l5 4V5L8 9z\"/><path d=\"M16 9a4 4 0 0 1 0 6M18.500 6.500a8 8 0 0 1 0 11\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Speaker</div></div><div data-l=\"Mute\" style=\"position:absolute;left:470px;top:1330px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#ffffff2e;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM6 11a6 6 0 0 0 12 0M12 17v4M4 4l16 16\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Mute</div></div><div data-l=\"Keypad\" style=\"position:absolute;left:810px;top:1330px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#ffffff2e;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 6h.01M12 6h.01M18 6h.01M6 12h.01M12 12h.01M18 12h.01M6 18h.01M12 18h.01M18 18h.01\" stroke-width=\"3.600\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Keypad</div></div><div data-l=\"More\" style=\"position:absolute;left:130px;top:1760px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#ffffff2e;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h.01M12 12h.01M19 12h.01\" stroke-width=\"4\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">More</div></div><div data-l=\"End\" style=\"position:absolute;left:470px;top:1760px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#FF3B30;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(135deg)\"><svg width=\"104\" height=\"104\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .7-.2 1z\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">End</div></div><div data-l=\"Add\" style=\"position:absolute;left:810px;top:1760px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#ffffff2e;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 5v14M5 12h14\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Add</div></div>"
+  },
+  "menu119": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#38424f,#14161b)\"></div><div style=\"position:absolute;top:250px;left:40px;right:40px;text-align:center;text-shadow:0 4px 20px #0008\"><div style=\"font:500 50px Inter;color:#e4e4e9\">♪ on hold  41:09</div><div data-l=\"Name\" style=\"font:700 112px/1.12 Inter;margin-top:20px;letter-spacing:-3px\">Cable Company</div></div><div data-l=\"Speaker\" style=\"position:absolute;left:130px;top:1330px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#ffffff2e;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 9v6h4l5 4V5L8 9z\"/><path d=\"M16 9a4 4 0 0 1 0 6M18.500 6.500a8 8 0 0 1 0 11\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Speaker</div></div><div data-l=\"Mute\" style=\"position:absolute;left:470px;top:1330px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#ffffff2e;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM6 11a6 6 0 0 0 12 0M12 17v4M4 4l16 16\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Mute</div></div><div data-l=\"Keypad\" style=\"position:absolute;left:810px;top:1330px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#ffffff2e;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 6h.01M12 6h.01M18 6h.01M6 12h.01M12 12h.01M18 12h.01M6 18h.01M12 18h.01M18 18h.01\" stroke-width=\"3.600\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Keypad</div></div><div data-l=\"More\" style=\"position:absolute;left:130px;top:1760px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#ffffff2e;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h.01M12 12h.01M19 12h.01\" stroke-width=\"4\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">More</div></div><div data-l=\"End\" style=\"position:absolute;left:470px;top:1760px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#FF3B30;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(135deg)\"><svg width=\"104\" height=\"104\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .7-.2 1z\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">End</div></div><div data-l=\"Add\" style=\"position:absolute;left:810px;top:1760px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#ffffff2e;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 5v14M5 12h14\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Add</div></div><div style=\"position:absolute;left:60px;top:900px;width:800px;border-radius:56px;background:#2b2d33f5;box-shadow:0 30px 90px #000a;overflow:hidden\"><div data-l=\"Hold Assist\" style=\"height:190px;padding:0 60px;font:600 66px/190px Inter;border-bottom:2px solid #ffffff1c;color:#fff\">Hold Assist</div><div data-l=\"Call Recording\" style=\"height:190px;padding:0 60px;font:600 66px/190px Inter;border-bottom:2px solid #ffffff1c;color:#d6d6db\">Call Recording</div><div data-l=\"Contacts\" style=\"height:190px;padding:0 60px;font:600 66px/190px Inter;border-bottom:2px solid #ffffff1c;color:#d6d6db\">Contacts</div></div>"
+  },
+  "espera119": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#38424f,#14161b)\"></div><div style=\"position:absolute;top:250px;left:40px;right:40px;text-align:center;text-shadow:0 4px 20px #0008\"><div style=\"font:500 50px Inter;color:#e4e4e9\">Hold Assist</div><div data-l=\"Name\" style=\"font:700 112px/1.12 Inter;margin-top:20px;letter-spacing:-3px\">Cable Company</div></div><div data-l=\"Somebody\" style=\"position:absolute;left:60px;right:60px;top:760px;border-radius:60px;background:#30d1583a;border:5px solid #30D158;padding:70px 50px;text-align:center\"><div style=\"font:700 92px/1.15 Inter\">Somebody’s there</div><div style=\"font:500 60px/1.35 Inter;color:#e4e4e9;margin-top:30px\">They’ve been asked<br>to wait for you.</div></div><div data-l=\"Decline\" style=\"position:absolute;left:140px;top:1960px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#FF3B30;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(135deg)\"><svg width=\"104\" height=\"104\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .7-.2 1z\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Decline</div></div><div data-l=\"Answer\" style=\"position:absolute;left:800px;top:1960px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#30D158;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"104\" height=\"104\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .7-.2 1z\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Answer</div></div>"
+  },
+  "grava119": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#38424f,#14161b)\"></div><div style=\"position:absolute;top:250px;left:40px;right:40px;text-align:center;text-shadow:0 4px 20px #0008\"><div style=\"font:500 50px Inter;color:#e4e4e9\">00:03</div><div data-l=\"Name\" style=\"font:700 112px/1.12 Inter;margin-top:20px;letter-spacing:-3px\">(555) 010-4471</div></div><div data-l=\"Recorded\" style=\"position:absolute;left:60px;right:60px;top:640px;border-radius:60px;background:#ffffff22;padding:60px 50px;text-align:center\"><span style=\"display:inline-block;width:52px;height:52px;border-radius:50%;background:#FF3B30;vertical-align:-6px;margin-right:24px\"></span><span style=\"font:700 78px Inter\">Recording</span><div style=\"font:500 62px/1.35 Inter;color:#e4e4e9;margin-top:28px\">“This call will be recorded.”</div></div><div data-l=\"Speaker\" style=\"position:absolute;left:130px;top:1330px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#ffffff2e;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 9v6h4l5 4V5L8 9z\"/><path d=\"M16 9a4 4 0 0 1 0 6M18.500 6.500a8 8 0 0 1 0 11\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Speaker</div></div><div data-l=\"Mute\" style=\"position:absolute;left:470px;top:1330px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#ffffff2e;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM6 11a6 6 0 0 0 12 0M12 17v4M4 4l16 16\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Mute</div></div><div data-l=\"Keypad\" style=\"position:absolute;left:810px;top:1330px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#ffffff2e;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 6h.01M12 6h.01M18 6h.01M6 12h.01M12 12h.01M18 12h.01M6 18h.01M12 18h.01M18 18h.01\" stroke-width=\"3.600\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Keypad</div></div><div data-l=\"More\" style=\"position:absolute;left:130px;top:1760px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#ffffff2e;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h.01M12 12h.01M19 12h.01\" stroke-width=\"4\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">More</div></div><div data-l=\"End\" style=\"position:absolute;left:470px;top:1760px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#FF3B30;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(135deg)\"><svg width=\"104\" height=\"104\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .7-.2 1z\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">End</div></div><div data-l=\"Add\" style=\"position:absolute;left:810px;top:1760px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#ffffff2e;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 5v14M5 12h14\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Add</div></div>"
+  },
+  "cheia119": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#38424f,#14161b)\"></div><div style=\"position:absolute;top:250px;left:40px;right:40px;text-align:center;text-shadow:0 4px 20px #0008\"><div style=\"font:500 50px Inter;color:#e4e4e9\">mobile  00:06</div><div data-l=\"Name\" style=\"font:700 112px/1.12 Inter;margin-top:20px;letter-spacing:-3px\">Walt Harper</div></div><div data-l=\"Full\" style=\"position:absolute;left:60px;right:60px;top:700px;border-radius:60px;background:#ffffff22;padding:64px 50px;text-align:center;font:700 80px/1.25 Inter\">“This mailbox<br>is full.”</div><div data-l=\"Speaker\" style=\"position:absolute;left:130px;top:1330px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#ffffff2e;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 9v6h4l5 4V5L8 9z\"/><path d=\"M16 9a4 4 0 0 1 0 6M18.500 6.500a8 8 0 0 1 0 11\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Speaker</div></div><div data-l=\"Mute\" style=\"position:absolute;left:470px;top:1330px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#ffffff2e;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM6 11a6 6 0 0 0 12 0M12 17v4M4 4l16 16\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Mute</div></div><div data-l=\"Keypad\" style=\"position:absolute;left:810px;top:1330px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#ffffff2e;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 6h.01M12 6h.01M18 6h.01M6 12h.01M12 12h.01M18 12h.01M6 18h.01M12 18h.01M18 18h.01\" stroke-width=\"3.600\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Keypad</div></div><div data-l=\"More\" style=\"position:absolute;left:130px;top:1760px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#ffffff2e;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h.01M12 12h.01M19 12h.01\" stroke-width=\"4\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">More</div></div><div data-l=\"End\" style=\"position:absolute;left:470px;top:1760px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#FF3B30;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(135deg)\"><svg width=\"104\" height=\"104\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .7-.2 1z\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">End</div></div><div data-l=\"Add\" style=\"position:absolute;left:810px;top:1760px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#ffffff2e;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 5v14M5 12h14\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Add</div></div>"
+  },
+  "triagem119": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#38424f,#14161b)\"></div><div style=\"position:absolute;top:250px;left:40px;right:40px;text-align:center;text-shadow:0 4px 20px #0008\"><div style=\"font:500 50px Inter;color:#e4e4e9\">Call Screening</div><div data-l=\"Name\" style=\"font:700 112px/1.12 Inter;margin-top:20px;letter-spacing:-3px\">Unknown</div></div><div data-l=\"Asks\" style=\"position:absolute;left:60px;right:60px;top:660px;border-radius:60px;background:#ffffff22;padding:60px 54px;font:600 78px/1.3 Inter\"><div style=\"font:500 50px Inter;color:#c7c7cf;margin-bottom:24px\">Your iPhone</div>“Who’s calling,<br>and what’s it about?”</div><div data-l=\"Decline\" style=\"position:absolute;left:140px;top:1960px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#FF3B30;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(135deg)\"><svg width=\"104\" height=\"104\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .7-.2 1z\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Decline</div></div><div data-l=\"Answer\" style=\"position:absolute;left:800px;top:1960px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#30D158;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"104\" height=\"104\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .7-.2 1z\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Answer</div></div>"
+  },
+  "triagemb119": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(180deg,#38424f,#14161b)\"></div><div style=\"position:absolute;top:250px;left:40px;right:40px;text-align:center;text-shadow:0 4px 20px #0008\"><div style=\"font:500 50px Inter;color:#e4e4e9\">Call Screening</div><div data-l=\"Name\" style=\"font:700 112px/1.12 Inter;margin-top:20px;letter-spacing:-3px\">Unknown</div></div><div data-l=\"Says\" style=\"position:absolute;left:60px;right:60px;top:660px;border-radius:60px;background:#ffffff22;padding:60px 54px;font:600 78px/1.3 Inter\"><div style=\"font:500 50px Inter;color:#c7c7cf;margin-bottom:24px\">The caller</div>“It’s Nell. I was only going to ask you about my phone.”</div><div data-l=\"Decline\" style=\"position:absolute;left:140px;top:1960px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#FF3B30;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(135deg)\"><svg width=\"104\" height=\"104\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .7-.2 1z\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Decline</div></div><div data-l=\"Answer\" style=\"position:absolute;left:800px;top:1960px;width:230px;text-align:center\"><div style=\"width:230px;height:230px;border-radius:50%;background:#30D158;display:flex;align-items:center;justify-content:center;font:600 84px Inter;transform:rotate(0deg)\"><svg width=\"104\" height=\"104\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .7-.2 1z\"/></svg></div><div style=\"font:500 46px Inter;margin-top:22px\">Answer</div></div>"
+  },
+  "correio119": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0px;right:0px;top:200px\"><div style=\"font:800 118px Inter;letter-spacing:-3px;margin:0 50px 40px\">Voicemail</div><div data-l=\"My wife\"><div style=\"display:flex;align-items:center;height:230px;border-bottom:2px solid #2c2c2e;margin:0 50px\"><div style=\"flex:1\"><div style=\"font:600 68px Inter\">My wife</div><div style=\"font:400 48px Inter;color:#8e8e93;margin-top:10px\">mobile</div></div><div style=\"font:400 50px Inter;color:#8e8e93\">0:09</div></div></div><div data-l=\"Doctor’s office\"><div style=\"display:flex;align-items:center;height:230px;border-bottom:2px solid #2c2c2e;margin:0 50px\"><div style=\"flex:1\"><div style=\"font:600 68px Inter\">Doctor’s office</div><div style=\"font:400 48px Inter;color:#8e8e93;margin-top:10px\">mobile</div></div><div style=\"font:400 50px Inter;color:#8e8e93\">0:31</div></div></div><div data-l=\"Janie\"><div style=\"display:flex;align-items:center;height:230px;border-bottom:2px solid #2c2c2e;margin:0 50px\"><div style=\"flex:1\"><div style=\"font:600 68px Inter\">Janie</div><div style=\"font:400 48px Inter;color:#8e8e93;margin-top:10px\">mobile</div></div><div style=\"font:400 50px Inter;color:#8e8e93\">0:12</div></div></div><div data-l=\"The gutter man\"><div style=\"display:flex;align-items:center;height:230px;border-bottom:2px solid #2c2c2e;margin:0 50px\"><div style=\"flex:1\"><div style=\"font:600 68px Inter\">The gutter man</div><div style=\"font:400 48px Inter;color:#8e8e93;margin-top:10px\">mobile</div></div><div style=\"font:400 50px Inter;color:#8e8e93\">1:04</div></div></div><div data-l=\"The gutter man\"><div style=\"display:flex;align-items:center;height:230px;border-bottom:2px solid #2c2c2e;margin:0 50px\"><div style=\"flex:1\"><div style=\"font:600 68px Inter\">The gutter man</div><div style=\"font:400 48px Inter;color:#8e8e93;margin-top:10px\">mobile</div></div><div style=\"font:400 50px Inter;color:#8e8e93\">0:58</div></div></div><div data-l=\"The gutter man\"><div style=\"display:flex;align-items:center;height:230px;border-bottom:2px solid #2c2c2e;margin:0 50px\"><div style=\"flex:1\"><div style=\"font:600 68px Inter\">The gutter man</div><div style=\"font:400 48px Inter;color:#8e8e93;margin-top:10px\">mobile</div></div><div style=\"font:400 50px Inter;color:#8e8e93\">1:11</div></div></div></div>",
+   "app": "Phone"
+  },
+  "texto119": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0px;right:0px;top:200px\"><div style=\"font:800 118px Inter;letter-spacing:-3px;margin:0 50px 40px\">Voicemail</div><div style=\"display:flex;align-items:center;height:230px;border-bottom:2px solid #2c2c2e;margin:0 50px\"><div style=\"flex:1\"><div style=\"font:600 68px Inter\">My wife</div><div style=\"font:400 48px Inter;color:#8e8e93;margin-top:10px\">mobile</div></div><div style=\"font:400 50px Inter;color:#8e8e93\">0:09</div></div><div style=\"margin:40px 50px 0;background:#1c1c1e;border-radius:50px;padding:54px\"><div style=\"height:14px;border-radius:7px;background:linear-gradient(90deg,#fff 35%,#48484a 35%);margin-bottom:46px\"></div><div style=\"font:600 46px Inter;color:#8e8e93;margin-bottom:22px\">Transcription</div><div style=\"font:500 76px/1.35 Inter\">“Hi honey, it’s me. On your way home, <span data-l=\"Pam\" style=\"background:#ffd60a;color:#000;border-radius:14px;padding:0 16px\">please pick up Pam</span>. Bye.”</div></div></div>",
+   "app": "Phone"
+  },
+  "verde119": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(160deg,#1f3b57,#0d1420)\"></div><div style=\"position:absolute;left:0;right:0;top:0;height:560px;background:#0007\"></div><div data-l=\"Green spot\" style=\"position:absolute;left:50px;top:190px;width:560px;height:180px;border-radius:90px;background:#30D158;display:flex;align-items:center;justify-content:center;gap:26px;font:700 92px Inter;color:#fff\"><svg width=\"104\" height=\"104\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .7-.2 1z\"/></svg><span>2:14</span></div><div style=\"position:absolute;left:60px;top:420px;font:600 60px Inter\">They can still hear you</div><div style=\"position:absolute;left:80px;right:80px;top:720px;display:grid;grid-template-columns:repeat(4,196px);justify-content:space-between;row-gap:110px\"><div style=\"width:196px;text-align:center\"><div style=\"width:196px;height:196px;border-radius:46px;background:#3b82f6\"></div></div><div style=\"width:196px;text-align:center\"><div style=\"width:196px;height:196px;border-radius:46px;background:#f43f5e\"></div></div><div style=\"width:196px;text-align:center\"><div style=\"width:196px;height:196px;border-radius:46px;background:#f59e0b\"></div></div><div style=\"width:196px;text-align:center\"><div style=\"width:196px;height:196px;border-radius:46px;background:#6b7280\"></div></div><div style=\"width:196px;text-align:center\"><div style=\"width:196px;height:196px;border-radius:46px;background:#111827\"></div></div><div style=\"width:196px;text-align:center\"><div style=\"width:196px;height:196px;border-radius:46px;background:#0ea5e9\"></div></div><div style=\"width:196px;text-align:center\"><div style=\"width:196px;height:196px;border-radius:46px;background:#eab308\"></div></div><div style=\"width:196px;text-align:center\"><div style=\"width:196px;height:196px;border-radius:46px;background:#22c55e\"></div></div><div style=\"width:196px;text-align:center\"><div style=\"width:196px;height:196px;border-radius:46px;background:#64748b\"></div></div><div style=\"width:196px;text-align:center\"><div style=\"width:196px;height:196px;border-radius:46px;background:#2563eb\"></div></div><div style=\"width:196px;text-align:center\"><div style=\"width:196px;height:196px;border-radius:46px;background:#a855f7\"></div></div><div style=\"width:196px;text-align:center\"><div style=\"width:196px;height:196px;border-radius:46px;background:#14b8a6\"></div></div></div>"
+  },
+  "disca82": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0px;right:0px;top:260px\"><div data-l=\"Number\" style=\"text-align:center;font:600 170px Inter;height:260px;letter-spacing:4px\">*82<span style=\"color:#6e6e73;font-size:104px\">  555…</span></div><div style=\"display:grid;grid-template-columns:repeat(3,250px);gap:56px 80px;justify-content:center;margin-top:110px\"><div data-l=\"k1\" style=\"width:250px;height:250px;border-radius:50%;background:#333336;font:500 118px/250px Inter;text-align:center\">1</div><div data-l=\"k2\" style=\"width:250px;height:250px;border-radius:50%;background:#0a84ff;font:500 118px/250px Inter;text-align:center\">2</div><div data-l=\"k3\" style=\"width:250px;height:250px;border-radius:50%;background:#333336;font:500 118px/250px Inter;text-align:center\">3</div><div data-l=\"k4\" style=\"width:250px;height:250px;border-radius:50%;background:#333336;font:500 118px/250px Inter;text-align:center\">4</div><div data-l=\"k5\" style=\"width:250px;height:250px;border-radius:50%;background:#333336;font:500 118px/250px Inter;text-align:center\">5</div><div data-l=\"k6\" style=\"width:250px;height:250px;border-radius:50%;background:#333336;font:500 118px/250px Inter;text-align:center\">6</div><div data-l=\"k7\" style=\"width:250px;height:250px;border-radius:50%;background:#333336;font:500 118px/250px Inter;text-align:center\">7</div><div data-l=\"k8\" style=\"width:250px;height:250px;border-radius:50%;background:#0a84ff;font:500 118px/250px Inter;text-align:center\">8</div><div data-l=\"k9\" style=\"width:250px;height:250px;border-radius:50%;background:#333336;font:500 118px/250px Inter;text-align:center\">9</div><div data-l=\"k*\" style=\"width:250px;height:250px;border-radius:50%;background:#0a84ff;font:500 118px/250px Inter;text-align:center\">*</div><div data-l=\"k0\" style=\"width:250px;height:250px;border-radius:50%;background:#333336;font:500 118px/250px Inter;text-align:center\">0</div><div data-l=\"k#\" style=\"width:250px;height:250px;border-radius:50%;background:#333336;font:500 118px/250px Inter;text-align:center\">#</div></div><div style=\"width:250px;height:250px;border-radius:50%;background:#30D158;margin:56px auto 0;display:flex;align-items:center;justify-content:center\"><svg width=\"104\" height=\"104\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .7-.2 1z\"/></svg></div></div>",
+   "app": "Phone"
+  },
+  "disca67": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0px;right:0px;top:260px\"><div data-l=\"Number\" style=\"text-align:center;font:600 170px Inter;height:260px;letter-spacing:4px\">*67<span style=\"color:#6e6e73;font-size:104px\">  555…</span></div><div style=\"display:grid;grid-template-columns:repeat(3,250px);gap:56px 80px;justify-content:center;margin-top:110px\"><div data-l=\"k1\" style=\"width:250px;height:250px;border-radius:50%;background:#333336;font:500 118px/250px Inter;text-align:center\">1</div><div data-l=\"k2\" style=\"width:250px;height:250px;border-radius:50%;background:#333336;font:500 118px/250px Inter;text-align:center\">2</div><div data-l=\"k3\" style=\"width:250px;height:250px;border-radius:50%;background:#333336;font:500 118px/250px Inter;text-align:center\">3</div><div data-l=\"k4\" style=\"width:250px;height:250px;border-radius:50%;background:#333336;font:500 118px/250px Inter;text-align:center\">4</div><div data-l=\"k5\" style=\"width:250px;height:250px;border-radius:50%;background:#333336;font:500 118px/250px Inter;text-align:center\">5</div><div data-l=\"k6\" style=\"width:250px;height:250px;border-radius:50%;background:#0a84ff;font:500 118px/250px Inter;text-align:center\">6</div><div data-l=\"k7\" style=\"width:250px;height:250px;border-radius:50%;background:#0a84ff;font:500 118px/250px Inter;text-align:center\">7</div><div data-l=\"k8\" style=\"width:250px;height:250px;border-radius:50%;background:#333336;font:500 118px/250px Inter;text-align:center\">8</div><div data-l=\"k9\" style=\"width:250px;height:250px;border-radius:50%;background:#333336;font:500 118px/250px Inter;text-align:center\">9</div><div data-l=\"k*\" style=\"width:250px;height:250px;border-radius:50%;background:#0a84ff;font:500 118px/250px Inter;text-align:center\">*</div><div data-l=\"k0\" style=\"width:250px;height:250px;border-radius:50%;background:#333336;font:500 118px/250px Inter;text-align:center\">0</div><div data-l=\"k#\" style=\"width:250px;height:250px;border-radius:50%;background:#333336;font:500 118px/250px Inter;text-align:center\">#</div></div><div style=\"width:250px;height:250px;border-radius:50%;background:#30D158;margin:56px auto 0;display:flex;align-items:center;justify-content:center\"><svg width=\"104\" height=\"104\" viewBox=\"0 0 24 24\"><path fill=\"#fff\" d=\"M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .7-.2 1z\"/></svg></div></div>",
+   "app": "Phone"
+  },
+  "sos": {
+   "title": "Emergency SOS",
+   "de": [
+    "settings",
+    "Emergency SOS"
+   ],
+   "hero": {
+    "ic": "sos",
+    "t": "Emergency SOS",
+    "d": "Quickly call emergency services, alert your emergency contacts, and share your location when you need help. <a>Learn more…</a>"
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Call with Hold and Release",
+       "tog": 0
+      }
+     ],
+     "f": "Hold the side and either volume button to start a countdown to call emergency services. When the countdown ends, release the buttons to call."
+    },
+    {
+     "rows": [
+      {
+       "l": "Call with 5 Button Presses",
+       "tog": 0
+      }
+     ],
+     "f": "Rapidly press the side button 5 times to start a countdown to call emergency services."
+    },
+    {
+     "rows": [
+      {
+       "l": "Call Quietly",
+       "tog": 0
+      }
+     ],
+     "f": "Warning alarms, flashes, and VoiceOver audio will be silenced when you start a call with Hold and Release or 5 Button Presses."
+    },
+    {
+     "h": "Crash Detection",
+     "rows": [
+      {
+       "l": "Call After Severe Crash",
+       "tog": 1
+      }
+     ],
+     "f": "iPhone will automatically contact emergency services if you are in a severe car crash and do not respond to an alert after 20 seconds."
+    },
+    {
+     "h": "Emergency SOS via Satellite",
+     "l": "satellite",
+     "rows": [
+      {
+       "l": "Try Demo",
+       "blue": 1
+      }
+     ],
+     "f": "When you don’t have cellular or Wi-Fi coverage, you can text emergency services using satellite. Try a demo to see how it works, without contacting emergency services."
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "quick": {
+   "titulo": "<style>#card-quick .col p{font-size:58px}#card-quick .col h5{font-size:66px}#card-quick .rod{bottom:100px;font-size:50px}</style>Calling a company?",
+   "rod": "That’s the first half",
+   "tipo": "compara",
+   "esq": {
+    "t": "THE WRONG WAY",
+    "itens": [
+     "Type it in, and press the first number"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "THE RIGHT WAY",
+    "itens": [
+     "Turn over the card, or look on the bill"
+    ],
+    "cls": "good"
+   },
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2c2440,#05070c)"
+  },
+  "board": {
+   "titulo": "<style>#card-board li{font-size:66px;padding:52px 40px 52px 150px;margin-bottom:27px;border-radius:34px;min-height:184px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-board li em{font-size:53px;margin-top:6px}#card-board li span{top:52px}#card-board .rod{bottom:100px;font-size:50px}</style>Nine cords",
+   "rod": "Number, please",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "One: who are you calling?",
+     ""
+    ],
+    [
+     "Two: the call you didn’t make",
+     ""
+    ],
+    [
+     "Three: what goes ahead of you",
+     ""
+    ],
+    [
+     "Four: the machine",
+     ""
+    ],
+    [
+     "Five: the wait",
+     ""
+    ],
+    [
+     "Six: who’s listening",
+     ""
+    ],
+    [
+     "Seven to nine: the questions, the beep, the hang-up",
+     ""
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2c2440,#05070c)"
+  },
+  "nobody": {
+   "titulo": "<style>#card-nobody li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-nobody li em{font-size:61px;margin-top:6px}#card-nobody li span{top:90px}#card-nobody .rod{bottom:100px;font-size:50px}</style>Since October",
+   "rod": "It rings, and it rings",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Janie, her daughter",
+     ""
+    ],
+    [
+     "Dot, her sister",
+     ""
+    ],
+    [
+     "Her friend from choir",
+     ""
+    ],
+    [
+     "The neighbor with the ladder",
+     ""
+    ]
+   ],
+   "sub": "Nobody’s picked up",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2c2440,#05070c)"
+  },
+  "nj": {
+   "titulo": "<style>#card-nj .col p{font-size:58px}#card-nj .col h5{font-size:66px}#card-nj .rod{bottom:100px;font-size:50px}</style>New Jersey, twenty twenty-five",
+   "rod": "It started with a number that she looked up",
+   "tipo": "compara",
+   "esq": {
+    "t": "WHAT SHE WANTED",
+    "itens": [
+     "A garbage can that never came"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "WHAT IT COST",
+    "itens": [
+     "$35,000"
+    ],
+    "cls": "good"
+   },
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2c2440,#05070c)"
+  },
+  "where": {
+   "titulo": "<style>#card-where li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-where li em{font-size:61px;margin-top:6px}#card-where li span{top:90px}#card-where .rod{bottom:100px;font-size:50px}</style>Where’s the real number?",
+   "rod": "Never the first one that pops up",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "On the back of the card",
+     ""
+    ],
+    [
+     "On last month’s bill",
+     ""
+    ],
+    [
+     "On the box it came in",
+     ""
+    ],
+    [
+     "Inside their own app",
+     ""
+    ]
+   ],
+   "sub": "Any one of these",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2c2440,#05070c)"
+  },
+  "pocket": {
+   "titulo": "<style>#card-pocket .col p{font-size:58px}#card-pocket .col h5{font-size:66px}#card-pocket .rod{bottom:100px;font-size:50px}</style>One town in Tennessee, twenty twenty-six",
+   "rod": "Your pocket’s got a mind of its own",
+   "tipo": "compara",
+   "esq": {
+    "t": "CALLS NOBODY MEANT TO MAKE",
+    "itens": [
+     "Nearly 4,000"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "HOW LONG IT TOOK",
+    "itens": [
+     "About seven months"
+    ],
+    "cls": "good"
+   },
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2c2440,#05070c)"
+  },
+  "three": {
+   "titulo": "<style>#card-three li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-three li em{font-size:61px;margin-top:6px}#card-three li span{top:90px}#card-three .rod{bottom:100px;font-size:50px}</style>Three little numbers",
+   "rod": "711’s for folks who can’t hear the phone",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "911: come right now",
+     ""
+    ],
+    [
+     "988: I need somebody to talk to",
+     ""
+    ],
+    [
+     "811: before you dig a hole",
+     ""
+    ],
+    [
+     "211: who can help me with this?",
+     ""
+    ]
+   ],
+   "sub": "They’re all free",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2c2440,#05070c)"
+  },
+  "poster": {
+   "titulo": "<style>#card-poster li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-poster li em{font-size:61px;margin-top:6px}#card-poster li span{top:90px}#card-poster .rod{bottom:100px;font-size:50px}</style>What goes ahead of you?",
+   "rod": "Or nothing at all. That’s up to you",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Messages, then Edit",
+     ""
+    ],
+    [
+     "Name & Photo",
+     ""
+    ],
+    [
+     "Look at the picture. Is that you?",
+     ""
+    ],
+    [
+     "Contacts Only, or Always Ask",
+     ""
+    ]
+   ],
+   "sub": "On an iPhone",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2c2440,#05070c)"
+  },
+  "robot": {
+   "titulo": "<style>#card-robot li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-robot li em{font-size:61px;margin-top:6px}#card-robot li span{top:90px}#card-robot .rod{bottom:100px;font-size:50px}</style>Talking to the machine",
+   "rod": "It doesn’t get your Social Security number",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Say one word: “Representative”",
+     ""
+    ],
+    [
+     "Or press zero",
+     ""
+    ],
+    [
+     "Wait, and say nothing",
+     ""
+    ],
+    [
+     "“Call me back” is a good button",
+     ""
+    ]
+   ],
+   "sub": "It’s only a machine",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2c2440,#05070c)"
+  },
+  "holdit": {
+   "titulo": "<style>#card-holdit li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-holdit li em{font-size:61px;margin-top:6px}#card-holdit li span{top:90px}#card-holdit .rod{bottom:100px;font-size:50px}</style>Let the phone wait",
+   "rod": "iPhone 12 and up, or the newer S E",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Press More",
+     ""
+    ],
+    [
+     "Press Hold Assist",
+     ""
+    ],
+    [
+     "Put it down. Leave the ringer on",
+     ""
+    ],
+    [
+     "It’ll call you, when there’s a person",
+     ""
+    ]
+   ],
+   "sub": "In the middle of the call",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2c2440,#05070c)"
+  },
+  "room": {
+   "titulo": "<style>#card-room li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-room li em{font-size:61px;margin-top:6px}#card-room li span{top:90px}#card-room .rod{bottom:100px;font-size:50px}</style>Who’s in the room?",
+   "rod": "The whole bus knows your birthday",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Is it on speaker?",
+     ""
+    ],
+    [
+     "Who’s behind you?",
+     ""
+    ],
+    [
+     "Did it say, “recorded”?",
+     ""
+    ],
+    [
+     "Go out to the car",
+     ""
+    ]
+   ],
+   "sub": "Before you say a number out loud",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2c2440,#05070c)"
+  },
+  "asks": {
+   "titulo": "<style>#card-asks .col p{font-size:58px}#card-asks .col h5{font-size:66px}#card-asks .rod{bottom:100px;font-size:50px}</style>They want to know who you are",
+   "rod": "Hang up, and call the number on the card",
+   "tipo": "compara",
+   "esq": {
+    "t": "YOU CALLED THEM",
+    "itens": [
+     "All right. The last four"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "THEY CALLED YOU",
+    "itens": [
+     "Not one word"
+    ],
+    "cls": "good"
+   },
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2c2440,#05070c)"
+  },
+  "beep": {
+   "titulo": "<style>#card-beep li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-beep li em{font-size:61px;margin-top:6px}#card-beep li span{top:90px}#card-beep .rod{bottom:100px;font-size:50px}</style>After the beep",
+   "rod": "No birthday. No account number",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Your name",
+     ""
+    ],
+    [
+     "Your number, slowly",
+     ""
+    ],
+    [
+     "One reason",
+     ""
+    ],
+    [
+     "Your number again",
+     ""
+    ]
+   ],
+   "sub": "Short and slow",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2c2440,#05070c)"
+  },
+  "hang": {
+   "titulo": "<style>#card-hang li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-hang li em{font-size:61px;margin-top:6px}#card-hang li span{top:90px}#card-hang .rod{bottom:100px;font-size:50px}</style>Did it hang up?",
+   "rod": "Ask me how I know",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Press the red one",
+     ""
+    ],
+    [
+     "Look at the top. Is there a green spot?",
+     ""
+    ],
+    [
+     "Wait for it to go away",
+     ""
+    ],
+    [
+     "Now you can talk about her casserole",
+     ""
+    ]
+   ],
+   "sub": "Before you say what you think",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2c2440,#05070c)"
+  },
+  "answers": {
+   "titulo": "<style>#card-answers .col p{font-size:58px}#card-answers .col h5{font-size:66px}#card-answers .rod{bottom:100px;font-size:50px}</style>Who’s been picking up?",
+   "rod": "And one old man with a phone on the wall",
+   "tipo": "compara",
+   "esq": {
+    "t": "THEY ANSWER",
+    "itens": [
+     "The pharmacy, the bank, the doctor"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "THEY DON’T",
+    "itens": [
+     "Everybody who loves her"
+    ],
+    "cls": "good"
+   },
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2c2440,#05070c)"
+  },
+  "seven": {
+   "titulo": "<style>#card-seven .bx .m{font-size:66px}#card-seven .bx .m small{font-size:46px}#card-seven .bx .tag{font-size:48px}#card-seven .rod{bottom:100px;font-size:50px}</style>Walt’s phone",
+   "rod": "Oh, no",
+   "tipo": "msgs",
+   "tag": "Seven o’clock, every night",
+   "msgs": [
+    {
+     "txt": "No Caller ID",
+     "lado": "ntf"
+    },
+    {
+     "txt": "No Caller ID",
+     "lado": "ntf"
+    },
+    {
+     "txt": "No Caller ID",
+     "lado": "ntf"
+    },
+    {
+     "txt": "Not tonight, buddy",
+     "lado": "out"
+    }
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2c2440,#05070c)"
+  },
+  "pew": {
+   "titulo": "<style>#card-pew .col p{font-size:58px}#card-pew .col h5{font-size:66px}#card-pew .rod{bottom:100px;font-size:50px}</style>When it’s a number they don’t know",
+   "rod": "Pew asked more than ten thousand people",
+   "tipo": "compara",
+   "esq": {
+    "t": "THEY PICK UP",
+    "itens": [
+     "About 2 in 10"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "THEY LET IT RING",
+    "itens": [
+     "8 in 10"
+    ],
+    "cls": "good"
+   },
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2c2440,#05070c)"
+  },
+  "star": {
+   "titulo": "<style>#card-star li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-star li em{font-size:61px;margin-top:6px}#card-star li span{top:90px}#card-star .rod{bottom:100px;font-size:50px}</style>If the switch won’t move",
+   "rod": "They can fix it on their end",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Call your phone company",
+     ""
+    ],
+    [
+     "“Is my number blocked?”",
+     ""
+    ],
+    [
+     "For one call: star, eight, two",
+     ""
+    ],
+    [
+     "Then the number",
+     ""
+    ]
+   ],
+   "sub": "Or if it isn’t there",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2c2440,#05070c)"
+  },
+  "test": {
+   "titulo": "<style>#card-test li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-test li em{font-size:61px;margin-top:6px}#card-test li span{top:90px}#card-test .rod{bottom:100px;font-size:50px}</style>Do this tonight",
+   "rod": "That’s what everybody’s been seeing",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Call somebody in the same room",
+     ""
+    ],
+    [
+     "Don’t let them answer",
+     ""
+    ],
+    [
+     "Look at THEIR phone",
+     ""
+    ],
+    [
+     "What does it say?",
+     ""
+    ]
+   ],
+   "sub": "You need two people",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2c2440,#05070c)"
+  },
+  "unk": {
+   "titulo": "<style>#card-unk li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-unk li em{font-size:61px;margin-top:6px}#card-unk li span{top:90px}#card-unk .rod{bottom:100px;font-size:50px}</style>When a stranger calls you",
+   "rod": "I use the middle one. Now they’ve got to say who they are",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Never: they all ring",
+     ""
+    ],
+    [
+     "Ask Reason for Calling",
+     ""
+    ],
+    [
+     "Silence: off to the machine",
+     ""
+    ]
+   ],
+   "sub": "Settings, Apps, Phone",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2c2440,#05070c)"
+  },
+  "end": {
+   "titulo": "<style>#card-end li{font-size:66px;padding:52px 40px 52px 150px;margin-bottom:27px;border-radius:34px;min-height:184px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-end li em{font-size:53px;margin-top:6px}#card-end li span{top:52px}#card-end .rod{bottom:100px;font-size:50px}</style>Next to the phone",
+   "rod": "And pick up for Nell",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "The number’s on the card, or the bill",
+     ""
+    ],
+    [
+     "Stay on, if it’s nine one one",
+     ""
+    ],
+    [
+     "Look at my own picture",
+     ""
+    ],
+    [
+     "They called me? Not one word",
+     ""
+    ],
+    [
+     "Leave a message. Say my number twice",
+     ""
+    ],
+    [
+     "Red button. Look for the green",
+     ""
+    ],
+    [
+     "Show My Caller ID: on",
+     ""
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#2c2440,#05070c)"
+  },
+  "il1": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il1 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il1 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il1 .corpo b{color:#FFD60A;font-weight:800}#card-il1 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📞 👵 🔇",
+   "corpo": "<b>Nobody</b> picks up",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il2": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il2 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il2 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il2 .corpo b{color:#a3260f;font-weight:800}#card-il2 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "💔 🤷 📵",
+   "corpo": "And they're <b>not mad</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il3": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il3 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il3 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il3 .corpo b{color:#FFD60A;font-weight:800}#card-il3 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🔘 ⏱️ 😳",
+   "corpo": "It's <b>one switch</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il4": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il4 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il4 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il4 .corpo b{color:#FFD60A;font-weight:800}#card-il4 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🎧 🔌 ☎️",
+   "corpo": "This is <b>Mabel</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il5": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il5 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il5 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il5 .corpo b{color:#FFD60A;font-weight:800}#card-il5 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🏠 🔔 ☎️",
+   "corpo": "<b>Two longs</b> and a short",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il6": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il6 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il6 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il6 .corpo b{color:#a3260f;font-weight:800}#card-il6 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🏘️ 🧥 📋",
+   "corpo": "She knew when you were <b>out</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il7": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il7 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il7 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il7 .corpo b{color:#FFD60A;font-weight:800}#card-il7 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🧁 💭 😟",
+   "corpo": "She made <b>a list</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il8": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il8 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il8 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il8 .corpo b{color:#FFD60A;font-weight:800}#card-il8 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📱 🆕 🤷",
+   "corpo": "Even with a <b>new phone</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il9": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il9 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il9 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il9 .corpo b{color:#FFD60A;font-weight:800}#card-il9 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📱 ➡️ 📱",
+   "corpo": "<b>Just the way</b> it was",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il10": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il10 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il10 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il10 .corpo b{color:#a3260f;font-weight:800}#card-il10 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🚪 🥧 😢",
+   "corpo": "She even went <b>over there</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il11": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il11 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il11 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il11 .corpo b{color:#FFD60A;font-weight:800}#card-il11 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🥧 🚗 🤐",
+   "corpo": "<b>Nobody says it</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il12": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il12 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il12 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il12 .corpo b{color:#FFD60A;font-weight:800}#card-il12 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📵 👴 😤",
+   "corpo": "And I've got <b>my own</b> trouble",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il13": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il13 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il13 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il13 .corpo b{color:#FFD60A;font-weight:800}#card-il13 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "1️⃣ 🔌 🔎",
+   "corpo": "<b>Cord one</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il14": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il14 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il14 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il14 .corpo b{color:#a3260f;font-weight:800}#card-il14 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "✋ 🎧 🛑",
+   "corpo": "\"<b>Hold on</b>, honey\"",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il15": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il15 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il15 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il15 .corpo b{color:#FFD60A;font-weight:800}#card-il15 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🔝 💰 🪧",
+   "corpo": "Look for the word <b>\"Sponsored\"</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il16": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il16 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il16 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il16 .corpo b{color:#FFD60A;font-weight:800}#card-il16 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🔝 💰 🙅",
+   "corpo": "He <b>bought</b> that spot",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il17": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il17 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il17 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il17 .corpo b{color:#FFD60A;font-weight:800}#card-il17 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🏦 🙅 📦",
+   "corpo": "And the bank <b>told her</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il18": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il18 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il18 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il18 .corpo b{color:#a3260f;font-weight:800}#card-il18 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "👮 📦 🤫",
+   "corpo": "A box with <b>nothing</b> in it",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il19": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il19 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il19 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il19 .corpo b{color:#FFD60A;font-weight:800}#card-il19 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📦 ⏳ 🧠",
+   "corpo": "He <b>kept her</b> on the line",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il20": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il20 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il20 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il20 .corpo b{color:#FFD60A;font-weight:800}#card-il20 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🔎 👵 💸",
+   "corpo": "And in <b>Ohio</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il21": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il21 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il21 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il21 .corpo b{color:#FFD60A;font-weight:800}#card-il21 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "👇 1️⃣ 👆",
+   "corpo": "One <b>little button</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il22": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il22 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il22 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il22 .corpo b{color:#a3260f;font-weight:800}#card-il22 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🚩 🕵️ 📞",
+   "corpo": "How do you <b>know</b>?",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il23": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il23 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il23 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il23 .corpo b{color:#FFD60A;font-weight:800}#card-il23 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🎁 🖥️ 🙅",
+   "corpo": "<b>Put it down</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il24": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il24 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il24 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il24 .corpo b{color:#FFD60A;font-weight:800}#card-il24 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📇 🍞 ✅",
+   "corpo": "Give it <b>a name</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il25": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il25 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il25 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il25 .corpo b{color:#FFD60A;font-weight:800}#card-il25 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🧲 📋 👍",
+   "corpo": "The <b>refrigerator</b> list",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il26": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il26 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il26 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il26 .corpo b{color:#a3260f;font-weight:800}#card-il26 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🔎 😅 📋",
+   "corpo": "Well, <b>I have</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il27": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il27 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il27 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il27 .corpo b{color:#FFD60A;font-weight:800}#card-il27 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🍞 📖 ✅",
+   "corpo": "And <b>Nell's</b> toaster",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il28": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il28 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il28 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il28 .corpo b{color:#FFD60A;font-weight:800}#card-il28 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "2️⃣ 🔌 👖",
+   "corpo": "<b>Cord two</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il29": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il29 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il29 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il29 .corpo b{color:#FFD60A;font-weight:800}#card-il29 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🚨 🗣️ 🙏",
+   "corpo": "<b>Don't</b> hang up",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il30": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il30 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il30 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il30 .corpo b{color:#a3260f;font-weight:800}#card-il30 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🙏 🗣️ 😌",
+   "corpo": "\"I'm so sorry. I <b>sat</b> on it\"",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il31": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il31 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il31 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il31 .corpo b{color:#FFD60A;font-weight:800}#card-il31 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📍 🏠 🗣️",
+   "corpo": "And say <b>where</b> you are",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il32": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il32 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il32 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il32 .corpo b{color:#FFD60A;font-weight:800}#card-il32 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📞 ✂️ 📍",
+   "corpo": "They've <b>got</b> what they need",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il33": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il33 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il33 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il33 .corpo b{color:#FFD60A;font-weight:800}#card-il33 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🔒 👖 📱",
+   "corpo": "And <b>lock it</b> first",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il34": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il34 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il34 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il34 .corpo b{color:#a3260f;font-weight:800}#card-il34 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🗣️ 📱 😅",
+   "corpo": "And don't <b>name names</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il35": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il35 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il35 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il35 .corpo b{color:#FFD60A;font-weight:800}#card-il35 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🌙 💙 📞",
+   "corpo": "<b>988</b>. Any hour",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il36": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il36 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il36 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il36 .corpo b{color:#FFD60A;font-weight:800}#card-il36 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "3️⃣ 🔌 🖼️",
+   "corpo": "<b>Cord three</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il37": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il37 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il37 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il37 .corpo b{color:#FFD60A;font-weight:800}#card-il37 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🖼️ 📱 👀",
+   "corpo": "You <b>can't see</b> your own",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il38": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il38 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il38 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il38 .corpo b{color:#a3260f;font-weight:800}#card-il38 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🧒 🥔 😂",
+   "corpo": "It was his <b>grandson</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il39": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il39 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il39 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il39 .corpo b{color:#FFD60A;font-weight:800}#card-il39 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🤝 📇 🔒",
+   "corpo": "<b>Contacts Only</b>, or ask me",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il40": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il40 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il40 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il40 .corpo b{color:#FFD60A;font-weight:800}#card-il40 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🛋️ 🙋 🔒",
+   "corpo": "If you're <b>selling a couch</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il41": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il41 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il41 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il41 .corpo b{color:#FFD60A;font-weight:800}#card-il41 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📞 🔇 😔",
+   "corpo": "And <b>Janie</b>?",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il42": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il42 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il42 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il42 .corpo b{color:#a3260f;font-weight:800}#card-il42 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "👭 🎵 📵",
+   "corpo": "And <b>Dot</b>, and the choir",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il43": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il43 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il43 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il43 .corpo b{color:#FFD60A;font-weight:800}#card-il43 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🫐 🥛 🎵",
+   "corpo": "A <b>blueberry</b> in the milk",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il44": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il44 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il44 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il44 .corpo b{color:#FFD60A;font-weight:800}#card-il44 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "4️⃣ 🔌 🤖",
+   "corpo": "<b>Cord four</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il45": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il45 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il45 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il45 .corpo b{color:#FFD60A;font-weight:800}#card-il45 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🤖 👂 🙃",
+   "corpo": "It's only listening for <b>a word</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il46": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il46 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il46 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il46 .corpo b{color:#a3260f;font-weight:800}#card-il46 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🐕 🗣️ 1️⃣",
+   "corpo": "<b>One word</b>, nice and clear",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il47": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il47 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il47 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il47 .corpo b{color:#FFD60A;font-weight:800}#card-il47 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🕗 📅 ☎️",
+   "corpo": "When do you <b>call</b>?",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il48": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il48 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il48 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il48 .corpo b{color:#FFD60A;font-weight:800}#card-il48 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🌅 📅 👍",
+   "corpo": "<b>Wednesday</b>, first thing",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il49": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il49 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il49 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il49 .corpo b{color:#FFD60A;font-weight:800}#card-il49 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🔢 🤫 🤖",
+   "corpo": "Don't tell it <b>everything</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il50": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il50 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il50 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il50 .corpo b{color:#a3260f;font-weight:800}#card-il50 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🧾 ✏️ 👤",
+   "corpo": "And get <b>a name</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il51": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il51 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il51 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il51 .corpo b{color:#FFD60A;font-weight:800}#card-il51 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "✂️ 📞 📝",
+   "corpo": "You <b>will</b> be cut off",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il52": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il52 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il52 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il52 .corpo b{color:#FFD60A;font-weight:800}#card-il52 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🗣️ 🙂 🍯",
+   "corpo": "And be <b>sweet</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il53": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il53 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il53 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il53 .corpo b{color:#FFD60A;font-weight:800}#card-il53 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🔘 🎁 🤧",
+   "corpo": "A whole month <b>free</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il54": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il54 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il54 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il54 .corpo b{color:#a3260f;font-weight:800}#card-il54 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "5️⃣ 🔌 🎶",
+   "corpo": "<b>Cord five</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il55": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il55 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il55 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il55 .corpo b{color:#FFD60A;font-weight:800}#card-il55 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "⏳ 🧦 🎵",
+   "corpo": "<b>Forty-one</b> minutes",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il56": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il56 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il56 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il56 .corpo b{color:#FFD60A;font-weight:800}#card-il56 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🔕 🛋️ 😬",
+   "corpo": "<b>Check</b> the ringer",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il57": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il57 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il57 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il57 .corpo b{color:#FFD60A;font-weight:800}#card-il57 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🔔 🔊 🐦",
+   "corpo": "<b>Good and loud</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il58": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il58 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il58 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il58 .corpo b{color:#a3260f;font-weight:800}#card-il58 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "☎️ ↩️ 🙂",
+   "corpo": "Or have <b>them</b> call you",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il59": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il59 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il59 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il59 .corpo b{color:#FFD60A;font-weight:800}#card-il59 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "💬 🖥️ 👍",
+   "corpo": "Or skip it <b>altogether</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il60": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il60 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il60 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il60 .corpo b{color:#FFD60A;font-weight:800}#card-il60 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "✍️ 🥪 👍",
+   "corpo": "And you've got it <b>in writing</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il61": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il61 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il61 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il61 .corpo b{color:#FFD60A;font-weight:800}#card-il61 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "6️⃣ 🔌 👂",
+   "corpo": "<b>Cord six</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il62": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il62 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il62 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il62 .corpo b{color:#a3260f;font-weight:800}#card-il62 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🔊 👂 📱",
+   "corpo": "Hold it <b>like a phone</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il63": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il63 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il63 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il63 .corpo b{color:#FFD60A;font-weight:800}#card-il63 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🦻 📱 🙂",
+   "corpo": "Right <b>in your ear</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il64": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il64 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il64 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il64 .corpo b{color:#FFD60A;font-weight:800}#card-il64 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🔴 📢 ☎️",
+   "corpo": "\"This call will be <b>recorded</b>\"",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il65": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il65 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il65 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il65 .corpo b{color:#FFD60A;font-weight:800}#card-il65 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🤖 🗣️ 🎭",
+   "corpo": "And is it <b>her</b>, at all?",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il66": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il66 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il66 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il66 .corpo b{color:#a3260f;font-weight:800}#card-il66 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🐈 ❓ 📞",
+   "corpo": "What do we call <b>the cat</b>?",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il67": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il67 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il67 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il67 .corpo b{color:#FFD60A;font-weight:800}#card-il67 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🎧 📖 🤐",
+   "corpo": "Mabel <b>heard it all</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il68": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il68 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il68 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il68 .corpo b{color:#FFD60A;font-weight:800}#card-il68 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "7️⃣ 🔌 ❓",
+   "corpo": "<b>Cord seven</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il69": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il69 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il69 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il69 .corpo b{color:#FFD60A;font-weight:800}#card-il69 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🐕 🤫 📝",
+   "corpo": "And you can <b>fib</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il70": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il70 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il70 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il70 .corpo b{color:#a3260f;font-weight:800}#card-il70 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🏦 ✏️ 😅",
+   "corpo": "It's only got to <b>match</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il71": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il71 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il71 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il71 .corpo b{color:#FFD60A;font-weight:800}#card-il71 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🔢 📱 ✋",
+   "corpo": "And <b>never</b> the code",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il72": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il72 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il72 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il72 .corpo b{color:#FFD60A;font-weight:800}#card-il72 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "👤 🏦 🙅",
+   "corpo": "\"You <b>first</b>\"",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il73": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il73 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il73 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il73 .corpo b{color:#FFD60A;font-weight:800}#card-il73 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "⏰ 😰 🐢",
+   "corpo": "He's always in <b>a hurry</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il74": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il74 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il74 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il74 .corpo b{color:#a3260f;font-weight:800}#card-il74 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🐢 🍳 🔥",
+   "corpo": "\"Let me turn off <b>the stove</b>\"",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il75": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il75 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il75 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il75 .corpo b{color:#FFD60A;font-weight:800}#card-il75 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📵 👍 👑",
+   "corpo": "You're allowed to <b>hang up</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il76": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il76 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il76 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il76 .corpo b{color:#FFD60A;font-weight:800}#card-il76 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "👵 😱 🔴",
+   "corpo": "Press the <b>red one</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il77": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il77 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il77 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il77 .corpo b{color:#FFD60A;font-weight:800}#card-il77 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "8️⃣ 🔌 📼",
+   "corpo": "<b>Cord eight</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il78": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il78 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il78 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il78 .corpo b{color:#a3260f;font-weight:800}#card-il78 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "📼 ✋ 😶",
+   "corpo": "She thinks they <b>know</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il79": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il79 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il79 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il79 .corpo b{color:#FFD60A;font-weight:800}#card-il79 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🥪 ✏️ ⭕",
+   "corpo": "Mabel wrote it <b>down</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il80": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il80 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il80 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il80 .corpo b{color:#FFD60A;font-weight:800}#card-il80 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "⏱️ 1️⃣2️⃣ 🤐",
+   "corpo": "<b>Twelve</b> seconds",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il81": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il81 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il81 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il81 .corpo b{color:#FFD60A;font-weight:800}#card-il81 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📖 📱 👓",
+   "corpo": "And you can <b>read</b> it now",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il82": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il82 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il82 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il82 .corpo b{color:#a3260f;font-weight:800}#card-il82 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🍖 👩 😂",
+   "corpo": "Please pick up <b>Pam</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il83": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il83 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il83 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il83 .corpo b{color:#FFD60A;font-weight:800}#card-il83 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📼 ❤️ 👵",
+   "corpo": "And <b>somebody</b> might keep it",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il84": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il84 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il84 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il84 .corpo b{color:#FFD60A;font-weight:800}#card-il84 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📭 📥 🧹",
+   "corpo": "Is yours <b>full</b>?",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il85": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il85 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il85 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il85 .corpo b{color:#FFD60A;font-weight:800}#card-il85 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "9️⃣4️⃣ 📥 🏠",
+   "corpo": "<b>Ninety-four</b> of them",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il86": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il86 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il86 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il86 .corpo b{color:#a3260f;font-weight:800}#card-il86 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "9️⃣ 🔌 🔴",
+   "corpo": "<b>Cord nine</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il87": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il87 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il87 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il87 .corpo b{color:#FFD60A;font-weight:800}#card-il87 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📞 ⏱️ 💸",
+   "corpo": "<b>Three minutes</b>!",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il88": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il88 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il88 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il88 .corpo b{color:#FFD60A;font-weight:800}#card-il88 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🍲 👕 😬",
+   "corpo": "A <b>small voice</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il89": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il89 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il89 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il89 .corpo b{color:#FFD60A;font-weight:800}#card-il89 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🍲 🙈 💐",
+   "corpo": "I sent <b>flowers</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il90": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il90 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il90 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il90 .corpo b{color:#a3260f;font-weight:800}#card-il90 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🎧 🤨 📋",
+   "corpo": "Mabel's <b>counting</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il91": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il91 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il91 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il91 .corpo b{color:#FFD60A;font-weight:800}#card-il91 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🎧 9️⃣ 🤔",
+   "corpo": "A <b>funny</b> day",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il92": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il92 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il92 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il92 .corpo b{color:#FFD60A;font-weight:800}#card-il92 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🕖 🥧 📱",
+   "corpo": "And then it's <b>seven</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il93": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il93 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il93 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il93 .corpo b{color:#FFD60A;font-weight:800}#card-il93 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📞 🧱 👴",
+   "corpo": "And there's <b>Harold</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il94": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il94 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il94 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il94 .corpo b{color:#a3260f;font-weight:800}#card-il94 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "📝 ⭕ 🎧",
+   "corpo": "What was in <b>the circle</b>?",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il95": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il95 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il95 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il95 .corpo b{color:#FFD60A;font-weight:800}#card-il95 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🎧 🗣️ 🤔",
+   "corpo": "What did <b>Mabel</b> always say?",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il96": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il96 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il96 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il96 .corpo b{color:#FFD60A;font-weight:800}#card-il96 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🥧 😞 📞",
+   "corpo": "It was <b>me</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il97": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il97 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il97 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il97 .corpo b{color:#FFD60A;font-weight:800}#card-il97 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🧑‍🏫 📚 ❤️",
+   "corpo": "She taught <b>my boy</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il98": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il98 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il98 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il98 .corpo b{color:#a3260f;font-weight:800}#card-il98 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🚗 📵 🍂",
+   "corpo": "It was the <b>used car</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il99": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il99 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il99 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il99 .corpo b{color:#FFD60A;font-weight:800}#card-il99 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "✳️ 6️⃣7️⃣ 🚗",
+   "corpo": "And for <b>the man with the car</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il100": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il100 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il100 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il100 .corpo b{color:#FFD60A;font-weight:800}#card-il100 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🤖 ❓ 🙂",
+   "corpo": "\"Who are you, and what do you <b>want</b>?\"",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il101": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il101 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il101 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il101 .corpo b{color:#FFD60A;font-weight:800}#card-il101 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🎧 📱 🙂",
+   "corpo": "It's <b>Mabel</b>!",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il102": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il102 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il102 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il102 .corpo b{color:#a3260f;font-weight:800}#card-il102 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "📞 👩 😭",
+   "corpo": "And <b>Janie</b> picked up",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il103": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il103 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il103 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il103 .corpo b{color:#FFD60A;font-weight:800}#card-il103 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "👵 📞 ❤️",
+   "corpo": "Who's gone <b>quiet</b>?",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il104": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il104 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il104 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il104 .corpo b{color:#FFD60A;font-weight:800}#card-il104 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "💬 ✍️ 📞",
+   "corpo": "What did <b>theirs</b> say?",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il105": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il105 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il105 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il105 .corpo b{color:#FFD60A;font-weight:800}#card-il105 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "⛽ 💳 ➡️",
+   "corpo": "Next: <b>thirty dollars</b> of gas",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il106": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il106 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il106 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il106 .corpo b{color:#a3260f;font-weight:800}#card-il106 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🎧 🔌 👋",
+   "corpo": "\"I've got <b>Walt</b> on the line\"",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  }
+ },
+ "fundo": "radial-gradient(110% 90% at 50% 25%,#2c2440,#05070c)"
+}
