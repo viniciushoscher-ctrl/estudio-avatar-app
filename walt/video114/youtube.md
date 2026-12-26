@@ -23,15 +23,15 @@ If you find a camera, don't touch it. Leave the room, call the police, and tell 
 ## Chapters
 
 0:00 Going up
-3:16 First floor: The front desk
-6:03 Second floor: The hallway
-8:01 Third floor: The door
-11:01 Fourth floor: The bathroom
-14:20 Fifth floor: The safe
-16:47 Sixth floor: The internet
-19:11 Seventh floor: The menu under the door
-20:46 Eighth floor: The stairs
-23:18 Ninth floor: Two in the morning
+3:29 First floor: The front desk
+6:21 Second floor: The hallway
+8:18 Third floor: The door
+11:17 Fourth floor: The bathroom
+14:37 Fifth floor: The safe
+16:55 Sixth floor: The internet
+19:10 Seventh floor: The menu under the door
+20:49 Eighth floor: The stairs
+23:27 Ninth floor: Two in the morning
 
 ## 📚 Sources
 
