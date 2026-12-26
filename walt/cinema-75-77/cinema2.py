@@ -49,6 +49,7 @@ def png(f):
     if f not in _p:
         if len(_p)>6: _p.pop(next(iter(_p)))
         im=cv2.imread(f,cv2.IMREAD_UNCHANGED)
+        if im.shape[2]==3: im=cv2.cvtColor(im,cv2.COLOR_BGR2BGRA)   # quadro todo coberto: o png sai sem transparência
         if '/f' not in f[len('fr'):][:2]: im=cv2.resize(im,(W,H),interpolation=cv2.INTER_AREA) if H!=2160 else im
         im[...,:3]=cv2.multiply(im[...,:3],im[...,3:].repeat(3,2),scale=1/255);_p[f]=im
     return _p[f]
