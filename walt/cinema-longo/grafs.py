@@ -80,7 +80,7 @@ for i, c in enumerate(C):
             cam.append([round(est[1][0], 5), round(est[1][1], 5), round(est[1][2] * (1 + .004 * tr), 5), round(ry * (.35 + .65 * gira), 3), round(rz * (.4 + .6 * gira), 3)])
         run += d; c["cam"] = cam; c["m"] = f["m"]; c["toque"] = f["toque"]
     else: est = None
-    if c["tipo"] == "carimbo": T.append(dict(png=graf(f"t{c['id']}_0", k="carimbo", v=c["arg"][0], tit=c["txt"][0][0]), at=.05, pos="p", bate=1))
+    if c["tipo"] == "carimbo": T.append(dict(png=graf(f"t{c['id']}_0", k="carimbo", v=c["arg"][0].replace("_", " "), tit=c["txt"][0][0]), at=.05, pos="p", bate=1))
     if c["tipo"] == "numero": T.append(dict(png=graf(f"t{c['id']}_0", k="numero", v=c["arg"][0], tit=c["txt"][0][0]), at=0, pos="p"))
     if c["tipo"] == "placar":
         a, b = map(int, c["arg"][0].split("/")); pq = min(.45, d * .2); ps = min(.11, (d - pq - .5) / max(1, a))   # cena curta: marca mais depressa

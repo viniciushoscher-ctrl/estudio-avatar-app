@@ -1,0 +1,1640 @@
+{
+ "telas": {
+  "wal105": {
+   "title": "Wallet & Apple Pay",
+   "de": [
+    "settings",
+    "Wallet & Apple Pay"
+   ],
+   "groups": [
+    {
+     "h": "Payment Cards",
+     "rows": [
+      {
+       "l": "Harbor Bank Credit"
+      },
+      {
+       "l": "Harbor Bank Debit"
+      },
+      {
+       "l": "Add Card",
+       "blue": 1
+      }
+     ]
+    },
+    {
+     "h": "Transit Cards",
+     "rows": [
+      {
+       "l": "Express Transit Card",
+       "v": "Harbor Bank"
+      }
+     ]
+    }
+   ]
+  },
+  "exp105": {
+   "title": "Express Transit Card",
+   "de": [
+    "wal105",
+    "Express Transit Card"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "None",
+       "ck": 0
+      },
+      {
+       "l": "Harbor Bank Credit",
+       "ck": 1
+      }
+     ]
+    }
+   ]
+  },
+  "settings": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular"
+      },
+      {
+       "l": "Personal Hotspot",
+       "ic": "hotspot",
+       "v": "Off"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility"
+      },
+      {
+       "l": "Action Button",
+       "ic": "actionbutton"
+      },
+      {
+       "l": "Apple Intelligence & Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera"
+      },
+      {
+       "l": "Control Center",
+       "ic": "controlcenter"
+      },
+      {
+       "l": "Display & Brightness",
+       "ic": "display"
+      },
+      {
+       "l": "Home Screen & App Library",
+       "ic": "homescreen"
+      },
+      {
+       "l": "Search",
+       "ic": "search"
+      },
+      {
+       "l": "StandBy",
+       "ic": "standby"
+      },
+      {
+       "l": "Wallpaper",
+       "ic": "wallpaper"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Notifications",
+       "ic": "notifications"
+      },
+      {
+       "l": "Sounds & Haptics",
+       "ic": "sounds"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus"
+      },
+      {
+       "l": "Screen Time",
+       "ic": "screentime"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Face ID & Passcode",
+       "ic": "faceid"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Game Center",
+       "ic": "gamecenter"
+      },
+      {
+       "l": "iCloud",
+       "ic": "icloud"
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "ic": "wallet"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Apps",
+       "ic": "apps"
+      }
+     ]
+    }
+   ],
+   "app": "Settings"
+  },
+  "home": {
+   "tipo": "home",
+   "apps": [
+    [
+     "mail",
+     "Mail"
+    ],
+    [
+     "calendar",
+     "Calendar"
+    ],
+    [
+     "photos",
+     "Photos"
+    ],
+    [
+     "camera",
+     "Camera"
+    ],
+    [
+     "clock",
+     "Clock"
+    ],
+    [
+     "weather",
+     "Weather"
+    ],
+    [
+     "notes",
+     "Notes"
+    ],
+    [
+     "maps",
+     "Maps"
+    ],
+    [
+     "settings",
+     "Settings"
+    ],
+    [
+     "appstore",
+     "App Store"
+    ],
+    [
+     "magnifier",
+     "Magnifier"
+    ],
+    [
+     "translate",
+     "Translate"
+    ],
+    [
+     "health",
+     "Health"
+    ],
+    [
+     "walletapp",
+     "Wallet"
+    ],
+    [
+     "findmy",
+     "Find My"
+    ],
+    [
+     "passwords",
+     "Passwords"
+    ]
+   ],
+   "dock": [
+    [
+     "phone",
+     "Phone"
+    ],
+    [
+     "safari",
+     "Safari"
+    ],
+    [
+     "messages",
+     "Messages"
+    ],
+    [
+     "music",
+     "Music"
+    ]
+   ]
+  },
+  "bank105": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Harbor Bank",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0;height:640px;background:linear-gradient(#0f6e73,#000)\"></div><div style=\"position:absolute;left:0;right:0;top:190px\"><div style=\"margin:20px 50px 50px\"><div style=\"font:700 88px Inter;letter-spacing:-1.5px\">Harbor Bank</div><div style=\"font:400 48px Inter;color:#c9e6e6;line-height:1.35;margin-top:14px;\">Credit card</div></div><div style=\"font:600 46px Inter;color:#8e8e93;margin:10px 90px 20px\">Today</div><div style=\"background:#1c1c1e;border-radius:56px;margin:0 40px 40px;padding:44px 50px;padding:0 50px\"><div data-l=\"Miller’s Honey\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#fff;border-bottom:2px solid #38383a\"><div>Miller’s Honey<div style=\"font:400 44px Inter;color:#8e8e93;margin-top:6px\">Pending · just now</div></div><div style=\"font:500 56px Inter;white-space:nowrap\">$5.00</div></div><div data-l=\"Corner Market\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#fff;\"><div>Corner Market<div style=\"font:400 44px Inter;color:#8e8e93;margin-top:6px\">Pending</div></div><div style=\"font:500 56px Inter;white-space:nowrap\">$41.18</div></div></div><div style=\"font:600 46px Inter;color:#8e8e93;margin:10px 90px 20px\">Yesterday</div><div style=\"background:#1c1c1e;border-radius:56px;margin:0 40px 40px;padding:44px 50px;padding:0 50px\"><div data-l=\"Coffee Corner\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#fff;border-bottom:2px solid #38383a\"><div>Coffee Corner</div><div style=\"font:500 56px Inter;white-space:nowrap\">$3.75</div></div><div data-l=\"Hardware Store\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#fff;border-bottom:2px solid #38383a\"><div>Hardware Store</div><div style=\"font:500 56px Inter;white-space:nowrap\">$18.20</div></div><div data-l=\"Gas\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#fff;\"><div>Gas</div><div style=\"font:500 56px Inter;white-space:nowrap\">$36.00</div></div></div></div>"
+  },
+  "small105": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Harbor Bank",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0;height:640px;background:linear-gradient(#0f6e73,#000)\"></div><div style=\"position:absolute;left:0;right:0;top:190px\"><div style=\"margin:20px 50px 50px\"><div style=\"font:700 88px Inter;letter-spacing:-1.5px\">Purchases</div></div><div style=\"font:600 46px Inter;color:#8e8e93;margin:10px 90px 20px\">This month</div><div style=\"background:#1c1c1e;border-radius:56px;margin:0 40px 40px;padding:44px 50px;padding:0 50px\"><div data-l=\"Electric company\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#fff;border-bottom:2px solid #38383a\"><div>Electric company</div><div style=\"font:500 56px Inter;white-space:nowrap\">$118.40</div></div><div data-l=\"Corner Market\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#fff;border-bottom:2px solid #38383a\"><div>Corner Market</div><div style=\"font:500 56px Inter;white-space:nowrap\">$86.12</div></div><div data-l=\"One dollar\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#fff;border-bottom:2px solid #38383a\"><div>SVC RDX 0417</div><div style=\"font:500 56px Inter;white-space:nowrap\">$1.00</div></div><div data-l=\"Hardware Store\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#fff;border-bottom:2px solid #38383a\"><div>Hardware Store</div><div style=\"font:500 56px Inter;white-space:nowrap\">$64.75</div></div><div data-l=\"Four dollars\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#fff;border-bottom:2px solid #38383a\"><div>SVC RDX 0417</div><div style=\"font:500 56px Inter;white-space:nowrap\">$4.00</div></div><div data-l=\"QK PAY 22\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#fff;border-bottom:2px solid #38383a\"><div>QK PAY 22</div><div style=\"font:500 56px Inter;white-space:nowrap\">$2.19</div></div><div data-l=\"Pharmacy\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#fff;\"><div>Pharmacy</div><div style=\"font:500 56px Inter;white-space:nowrap\">$45.00</div></div></div></div>"
+  },
+  "menu105": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Harbor Bank",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0;height:640px;background:linear-gradient(#0f6e73,#000)\"></div><div style=\"position:absolute;left:0;right:0;top:190px\"><div style=\"margin:20px 50px 50px\"><div style=\"font:700 88px Inter;letter-spacing:-1.5px\">Your card</div><div style=\"font:400 48px Inter;color:#c9e6e6;line-height:1.35;margin-top:14px;\">Harbor Bank Credit</div></div><div style=\"background:#1c1c1e;border-radius:56px;margin:0 40px 40px;padding:44px 50px;padding:0 50px\"><div data-l=\"Purchases\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#fff;border-bottom:2px solid #38383a\"><div>Purchases</div><div style=\"font:500 56px Inter;white-space:nowrap\">›</div></div><div data-l=\"Alerts\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#fff;border-bottom:2px solid #38383a\"><div>Alerts</div><div style=\"font:500 56px Inter;white-space:nowrap\">›</div></div><div data-l=\"Lock Card\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#fff;border-bottom:2px solid #38383a\"><div>Lock Card</div><div style=\"font:500 56px Inter;white-space:nowrap\">›</div></div><div data-l=\"Digital Wallets\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#fff;border-bottom:2px solid #38383a\"><div>Digital Wallets<div style=\"font:400 44px Inter;color:#8e8e93;margin-top:6px\">Where your card is saved</div></div><div style=\"font:500 56px Inter;white-space:nowrap\">›</div></div><div data-l=\"Statements\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#fff;\"><div>Statements</div><div style=\"font:500 56px Inter;white-space:nowrap\">›</div></div></div></div>"
+  },
+  "alerts105": {
+   "title": "Alerts",
+   "abre": "show",
+   "groups": [
+    {
+     "h": "Tell me about",
+     "rows": [
+      {
+       "l": "Every purchase",
+       "tog": 0,
+       "sub": "Any amount"
+      },
+      {
+       "l": "Money going out",
+       "tog": 1
+      },
+      {
+       "l": "A new phone or computer",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "h": "How",
+     "rows": [
+      {
+       "l": "On this phone",
+       "tog": 1
+      },
+      {
+       "l": "Text message",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  },
+  "freeze105": {
+   "title": "Your Card",
+   "abre": "show",
+   "groups": [
+    {
+     "h": "Harbor Bank Credit",
+     "f": "Nobody can use a locked card, and that includes you. Unlock it any time.",
+     "rows": [
+      {
+       "l": "Lock Card",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "h": "More",
+     "rows": [
+      {
+       "l": "Report Lost or Stolen",
+       "red": 1
+      },
+      {
+       "l": "Digital Wallets"
+      }
+     ]
+    }
+   ]
+  },
+  "wallets105": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Harbor Bank",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0;height:640px;background:linear-gradient(#0f6e73,#000)\"></div><div style=\"position:absolute;left:0;right:0;top:190px\"><div style=\"margin:20px 50px 50px\"><div style=\"font:700 88px Inter;letter-spacing:-1.5px\">Digital Wallets</div></div><div style=\"font:600 46px Inter;color:#8e8e93;margin:10px 90px 20px\">Your card is saved in</div><div style=\"background:#1c1c1e;border-radius:56px;margin:0 40px 40px;padding:44px 50px;padding:0 50px\"><div data-l=\"Walt’s iPhone\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#fff;border-bottom:2px solid #38383a\"><div>Walt’s iPhone<div style=\"font:400 44px Inter;color:#8e8e93;margin-top:6px\">Added two years ago</div></div><div style=\"font:500 56px Inter;white-space:nowrap\">✓</div></div><div data-l=\"The other phone\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#fff;\"><div>Phone<div style=\"font:400 44px Inter;color:#8e8e93;margin-top:6px\">Added in November</div></div><div style=\"font:500 56px Inter;white-space:nowrap\">?</div></div></div><div style=\"margin:0 40px\"><div data-l=\"Remove\" style=\"height:160px;border-radius:80px;background:#b3372f;font:600 60px/160px Inter;text-align:center;margin-top:36px;\">Remove</div></div></div>"
+  },
+  "ping105": {
+   "tipo": "lock",
+   "hora": "3:02",
+   "data": "Tuesday, November 17",
+   "notifs": [
+    {
+     "ic": "L:HB:#0f7c80",
+     "t": "Harbor Bank",
+     "m": "Purchase: $1.00. Was this you?",
+     "q": "now",
+     "l": "Alert"
+    }
+   ]
+  },
+  "cafe105": {
+   "tipo": "lock",
+   "hora": "9:14",
+   "data": "Wednesday, November 18",
+   "notifs": [
+    {
+     "ic": "L:HB:#0f7c80",
+     "t": "Harbor Bank",
+     "m": "Purchase: $3.75, Coffee Corner",
+     "q": "now",
+     "l": "Alert"
+    }
+   ]
+  },
+  "solto105": {
+   "tipo": "lock",
+   "hora": "7:20",
+   "data": "Thursday, November 19",
+   "notifs": [
+    {
+     "ic": "L:HB:#0f7c80",
+     "t": "Harbor Bank",
+     "m": "Your code is 719 304. Don’t share it with anyone.",
+     "q": "now",
+     "l": "Alert"
+    }
+   ]
+  },
+  "face105": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:260px\"><div style=\"height:640px;margin:0 60px;border-radius:52px;background:linear-gradient(135deg,#12959a,#0a4d58);position:relative;box-shadow:0 30px 70px rgba(0,0,0,.6)\"><div style=\"position:absolute;left:56px;top:48px;font:700 62px Inter\">Harbor Bank</div><div style=\"position:absolute;right:50px;top:40px\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M6 9.500a5 5 0 0 1 0 5M9.500 7.500a9 9 0 0 1 0 9M13 5.500a13 13 0 0 1 0 13M16.500 3.500a17 17 0 0 1 0 17\"/></svg></div><div style=\"position:absolute;left:56px;bottom:48px;font:500 48px Inter;opacity:.9\">Credit</div></div><div style=\"text-align:center;margin-top:330px\"><svg width=\"330\" height=\"330\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"1.5\" stroke-linecap=\"round\"><path d=\"M3 8V6a3 3 0 0 1 3-3h2M16 3h2a3 3 0 0 1 3 3v2M21 16v2a3 3 0 0 1-3 3h-2M8 21H6a3 3 0 0 1-3-3v-2M8.500 8.500v1.700M15.500 8.500v1.700M12 8.500v4.200h-1M8.800 15.500c1.900 1.700 4.500 1.700 6.400 0\"/></svg><div data-l=\"Face ID\" style=\"font:600 72px Inter;margin-top:44px\">Face ID</div><div style=\"font:400 48px Inter;color:#8e8e93;line-height:1.35;margin-top:14px;\">Or use your passcode</div></div></div>"
+  },
+  "segura105": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:260px\"><div style=\"height:640px;margin:0 60px;border-radius:52px;background:linear-gradient(135deg,#12959a,#0a4d58);position:relative;box-shadow:0 30px 70px rgba(0,0,0,.6)\"><div style=\"position:absolute;left:56px;top:48px;font:700 62px Inter\">Harbor Bank</div><div style=\"position:absolute;right:50px;top:40px\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M6 9.500a5 5 0 0 1 0 5M9.500 7.500a9 9 0 0 1 0 9M13 5.500a13 13 0 0 1 0 13M16.500 3.500a17 17 0 0 1 0 17\"/></svg></div><div style=\"position:absolute;left:56px;bottom:48px;font:500 48px Inter;opacity:.9\">Credit</div></div><div style=\"text-align:center;margin-top:330px\"><svg width=\"330\" height=\"330\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0A84FF\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M6 9.500a5 5 0 0 1 0 5M9.500 7.500a9 9 0 0 1 0 9M13 5.500a13 13 0 0 1 0 13M16.500 3.500a17 17 0 0 1 0 17\"/></svg><div data-l=\"Hold Near Reader\" style=\"font:600 72px Inter;margin-top:44px\">Hold Near Reader</div><div style=\"font:400 48px Inter;color:#8e8e93;line-height:1.35;margin-top:14px;\"></div></div></div>"
+  },
+  "done105": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:260px\"><div style=\"height:640px;margin:0 60px;border-radius:52px;background:linear-gradient(135deg,#12959a,#0a4d58);position:relative;box-shadow:0 30px 70px rgba(0,0,0,.6)\"><div style=\"position:absolute;left:56px;top:48px;font:700 62px Inter\">Harbor Bank</div><div style=\"position:absolute;right:50px;top:40px\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M6 9.500a5 5 0 0 1 0 5M9.500 7.500a9 9 0 0 1 0 9M13 5.500a13 13 0 0 1 0 13M16.500 3.500a17 17 0 0 1 0 17\"/></svg></div><div style=\"position:absolute;left:56px;bottom:48px;font:500 48px Inter;opacity:.9\">Credit</div></div><div style=\"text-align:center;margin-top:330px\"><svg width=\"340\" height=\"340\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#30a8ff\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\" stroke-width=\"1.5\"/><path d=\"M7.500 12.500l3 3 6-6.500\"/></svg><div data-l=\"Done\" style=\"font:600 72px Inter;margin-top:44px\">Done</div><div style=\"font:400 48px Inter;color:#8e8e93;line-height:1.35;margin-top:14px;\"></div></div></div>"
+  },
+  "pass105": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 20%,#1e5a60,#060a0c)\"></div><div style=\"position:absolute;left:0;right:0;top:460px\"><div data-l=\"Passcode\" style=\"font:500 66px Inter;text-align:center\">Enter Passcode</div><div style=\"display:flex;gap:60px;justify-content:center;margin:70px 0 150px\"><div style=\"width:40px;height:40px;border-radius:20px;border:4px solid #fff;background:#fff\"></div><div style=\"width:40px;height:40px;border-radius:20px;border:4px solid #fff;background:#fff\"></div><div style=\"width:40px;height:40px;border-radius:20px;border:4px solid #fff;background:#fff\"></div><div style=\"width:40px;height:40px;border-radius:20px;border:4px solid #fff;\"></div><div style=\"width:40px;height:40px;border-radius:20px;border:4px solid #fff;\"></div><div style=\"width:40px;height:40px;border-radius:20px;border:4px solid #fff;\"></div></div><div style=\"display:grid;grid-template-columns:repeat(3,250px);gap:52px 70px;justify-content:center\"><div style=\"height:250px;border-radius:125px;background:rgba(255,255,255,.17);font:400 116px/250px Inter;text-align:center\">1</div><div style=\"height:250px;border-radius:125px;background:rgba(255,255,255,.17);font:400 116px/250px Inter;text-align:center\">2</div><div style=\"height:250px;border-radius:125px;background:rgba(255,255,255,.17);font:400 116px/250px Inter;text-align:center\">3</div><div style=\"height:250px;border-radius:125px;background:rgba(255,255,255,.17);font:400 116px/250px Inter;text-align:center\">4</div><div style=\"height:250px;border-radius:125px;background:rgba(255,255,255,.17);font:400 116px/250px Inter;text-align:center\">5</div><div style=\"height:250px;border-radius:125px;background:rgba(255,255,255,.17);font:400 116px/250px Inter;text-align:center\">6</div><div style=\"height:250px;border-radius:125px;background:rgba(255,255,255,.17);font:400 116px/250px Inter;text-align:center\">7</div><div style=\"height:250px;border-radius:125px;background:rgba(255,255,255,.17);font:400 116px/250px Inter;text-align:center\">8</div><div style=\"height:250px;border-radius:125px;background:rgba(255,255,255,.17);font:400 116px/250px Inter;text-align:center\">9</div><div></div><div style=\"height:250px;border-radius:125px;background:rgba(255,255,255,.17);font:400 116px/250px Inter;text-align:center\">0</div></div></div>"
+  },
+  "wcard105": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Wallet",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:230px\"><div style=\"display:flex;justify-content:space-between;padding:0 60px 60px;font:600 58px Inter\"><span>Done</span><span data-l=\"More\" style=\"width:120px;height:120px;border-radius:60px;background:#2c2c2e;text-align:center;line-height:96px;font-size:70px;letter-spacing:2px;margin-top:-30px\">•••</span></div><div style=\"height:640px;margin:0 60px;border-radius:52px;background:linear-gradient(135deg,#12959a,#0a4d58);position:relative;box-shadow:0 30px 70px rgba(0,0,0,.6)\"><div style=\"position:absolute;left:56px;top:48px;font:700 62px Inter\">Harbor Bank</div><div style=\"position:absolute;right:50px;top:40px\"><svg width=\"96\" height=\"96\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M6 9.500a5 5 0 0 1 0 5M9.500 7.500a9 9 0 0 1 0 9M13 5.500a13 13 0 0 1 0 13M16.500 3.500a17 17 0 0 1 0 17\"/></svg></div><div style=\"position:absolute;left:56px;bottom:48px;font:500 48px Inter;opacity:.9\">Credit</div></div><div style=\"height:70px\"></div><div style=\"font:600 46px Inter;color:#8e8e93;margin:10px 90px 20px\">Latest</div><div style=\"background:#1c1c1e;border-radius:56px;margin:0 40px 40px;padding:44px 50px;padding:0 50px\"><div data-l=\"Coffee Corner\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#fff;border-bottom:2px solid #38383a\"><div>Coffee Corner</div><div style=\"font:500 56px Inter;white-space:nowrap\">$3.75</div></div><div data-l=\"Corner Market\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#fff;border-bottom:2px solid #38383a\"><div>Corner Market</div><div style=\"font:500 56px Inter;white-space:nowrap\">$41.18</div></div><div data-l=\"Hardware Store\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#fff;\"><div>Hardware Store</div><div style=\"font:500 56px Inter;white-space:nowrap\">$18.20</div></div></div></div>"
+  },
+  "det105": {
+   "title": "Card Details",
+   "abre": "show",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Card Number"
+      },
+      {
+       "l": "Notifications"
+      },
+      {
+       "l": "Express Transit Settings"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Remove Card",
+       "red": 1
+      }
+     ]
+    }
+   ]
+  },
+  "perdido105": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Find My",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:0;height:1150px;background:#24303a\"><svg width=\"1170\" height=\"1150\" viewBox=\"0 0 1170 1150\"><g stroke=\"#4a5a68\" stroke-width=\"46\" fill=\"none\"><path d=\"M-20 380H1200M-20 860H1200M300 -20V1170M820 -20V1170\"/></g><rect x=\"350\" y=\"430\" width=\"400\" height=\"380\" rx=\"26\" fill=\"#2f4a3c\"/><circle cx=\"820\" cy=\"620\" r=\"70\" fill=\"#0A84FF\" stroke=\"#fff\" stroke-width=\"16\"/></svg></div><div style=\"position:absolute;left:0;right:0;top:1040px;bottom:0;background:#1c1c1e;border-radius:70px 70px 0 0;padding:60px 20px\"><div style=\"font:700 84px Inter;padding:0 50px\">Walt’s iPhone</div><div style=\"font:400 48px Inter;color:#8e8e93;line-height:1.35;margin-top:14px;padding:0 50px 40px\">Main Street · 2 minutes ago</div><div style=\"background:#2c2c2e;border-radius:56px;margin:0 30px;padding:0 50px\"><div data-l=\"Play Sound\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#fff;border-bottom:2px solid #38383a\"><div>Play Sound</div><div style=\"font:500 56px Inter;white-space:nowrap\">›</div></div><div data-l=\"Mark As Lost\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#fff;border-bottom:2px solid #38383a\"><div>Mark As Lost<div style=\"font:400 44px Inter;color:#8e8e93;margin-top:6px\">Locks it, and shuts off the paying</div></div><div style=\"font:500 56px Inter;white-space:nowrap\">›</div></div><div data-l=\"Erase This Device\" style=\"min-height:176px;margin:0 -26px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:30px;font:500 58px Inter;color:#ff453a;\"><div>Erase This Device</div><div style=\"font:500 56px Inter;white-space:nowrap\">›</div></div></div></div>"
+  },
+  "add105": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Wallet",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:170px\"><div style=\"margin:20px 50px 50px\"><div style=\"font:700 88px Inter;letter-spacing:-1.5px\">Add Card</div><div style=\"font:400 48px Inter;color:#8e8e93;line-height:1.35;margin-top:14px;\">Type it in, or take a picture</div></div><div style=\"height:20px\"></div><div data-l=\"Name\" style=\"margin:0 60px 40px\"><div style=\"font:500 46px Inter;color:#8e8e93\">Name</div><div style=\"height:150px;border-radius:34px;background:#2c2c2e;font:500 60px/150px Inter;padding:0 46px;margin-top:20px\">Walt Harper</div></div><div data-l=\"Card number\" style=\"margin:0 60px 40px\"><div style=\"font:500 46px Inter;color:#8e8e93\">Card number</div><div style=\"height:150px;border-radius:34px;background:#2c2c2e;font:500 60px/150px Inter;padding:0 46px;margin-top:20px\">•••• •••• •••• ••••</div></div><div data-l=\"Expires\" style=\"margin:0 60px 40px\"><div style=\"font:500 46px Inter;color:#8e8e93\">Expires</div><div style=\"height:150px;border-radius:34px;background:#2c2c2e;font:500 60px/150px Inter;padding:0 46px;margin-top:20px\">•• / ••</div></div><div style=\"margin:0 60px\"><div data-l=\"Next\" style=\"height:160px;border-radius:80px;background:#0A84FF;font:600 60px/160px Inter;text-align:center;margin-top:36px;\">Next</div></div></div>"
+  },
+  "veri105": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Wallet",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:170px\"><div style=\"margin:20px 50px 50px\"><div style=\"font:700 88px Inter;letter-spacing:-1.5px\">Is this you?</div><div style=\"font:400 48px Inter;color:#8e8e93;line-height:1.35;margin-top:14px;\">Harbor Bank wants to be sure</div></div><div style=\"background:#1c1c1e;border-radius:56px;margin:0 40px 40px;padding:44px 50px;\"><div data-l=\"Text me a code\" style=\"font:600 64px Inter\">Text me a code</div><div style=\"font:400 48px Inter;color:#8e8e93;line-height:1.35;margin-top:14px;\">To the number the bank has for you</div></div><div style=\"margin:0 60px\"><div data-l=\"Next\" style=\"height:160px;border-radius:80px;background:#0A84FF;font:600 60px/160px Inter;text-align:center;margin-top:36px;\">Next</div></div></div>"
+  },
+  "nfc105": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Messages",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;top:150px;left:150px;right:150px;text-align:center\"><div style=\"width:170px;height:170px;border-radius:85px;background:#5b5b60;margin:0 auto;font:600 70px/170px Inter\">HB</div><div data-l=\"Sender\" style=\"font:600 52px Inter;margin-top:14px\">Harbor Bank</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Today 10:14 AM</div><div class=\"bub in\" data-l=\"Fake text\" style=\"font-size:64px;line-height:1.3;max-width:960px\">Harbor Bank: we found a problem on your account. Put on our security app today: <span data-l=\"Link\" style=\"color:#5aa9ff;text-decoration:underline\">harbor-safe-app</span></div></div>"
+  },
+  "fio105": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Messages",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;top:150px;left:150px;right:150px;text-align:center\"><div style=\"width:170px;height:170px;border-radius:85px;background:#0f7c80;margin:0 auto;font:600 70px/170px Inter\">HB</div><div data-l=\"Sender\" style=\"font:600 52px Inter;margin-top:14px\">Harbor Bank</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">October 12</div><div class=\"bub in\" data-l=\"Real one\" style=\"font-size:64px;line-height:1.3;max-width:960px\">Your statement is ready.</div><div class=\"when\">October 28</div><div class=\"bub in\" data-l=\"Real two\" style=\"font-size:64px;line-height:1.3;max-width:960px\">Purchase: $18.20, Hardware Store.</div><div class=\"when\">Today 10:14 AM</div><div class=\"bub in\" data-l=\"Fake text\" style=\"font-size:64px;line-height:1.3;max-width:960px\">We found a problem on your account. Put on our security app today: <span data-l=\"Link\" style=\"color:#5aa9ff;text-decoration:underline\">harbor-safe-app</span></div></div>"
+  },
+  "pedagio105": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Messages",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;top:150px;left:150px;right:150px;text-align:center\"><div style=\"width:170px;height:170px;border-radius:85px;background:#5b5b60;margin:0 auto;font:600 70px/170px Inter\">?</div><div data-l=\"Sender\" style=\"font:600 52px Inter;margin-top:14px\">Unknown</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">Today 4:36 PM</div><div class=\"bub in\" data-l=\"Toll text\" style=\"font-size:64px;line-height:1.3;max-width:960px\">Toll Services: you owe <b>$6.99</b>. Pay today to avoid a late fee. <span data-l=\"Link\" style=\"color:#5aa9ff;text-decoration:underline\">toll-pay-now</span></div></div>"
+  },
+  "cod105": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Messages",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;top:150px;left:150px;right:150px;text-align:center\"><div style=\"width:170px;height:170px;border-radius:85px;background:#0f7c80;margin:0 auto;font:600 70px/170px Inter\">HB</div><div data-l=\"Sender\" style=\"font:600 52px Inter;margin-top:14px\">Harbor Bank</div></div><div class=\"chat\" style=\"position:absolute;left:0;right:0;top:470px\"><div class=\"when\">October 28</div><div class=\"bub in\" data-l=\"Real two\" style=\"font-size:64px;line-height:1.3;max-width:960px\">Purchase: $18.20, Hardware Store.</div><div class=\"when\">Today 4:39 PM</div><div class=\"bub in\" data-l=\"Code text\" style=\"font-size:64px;line-height:1.3;max-width:960px\"><span data-l=\"The number\">482 916</span> is your code <span data-l=\"Add your card\" style=\"font-weight:700\">to add your card to a phone.</span> <span data-l=\"Do not share\">Don’t share this with anyone.</span></div></div>"
+  },
+  "liga105": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(#27464a,#0a1012)\"></div><div style=\"position:absolute;left:0;right:0;top:330px\"><div style=\"text-align:center\"><div style=\"font:500 56px Inter;color:#c9d6d6\">mobile</div><div data-l=\"Harbor Bank\" style=\"font:700 112px Inter;margin-top:20px\">Harbor Bank</div></div></div><div style=\"position:absolute;left:150px;right:150px;bottom:330px;display:flex;justify-content:space-between;text-align:center;font:500 48px Inter\"><div><div style=\"width:240px;height:240px;border-radius:120px;background:#ff453a;display:flex;align-items:center;justify-content:center\"><svg width=\"120\" height=\"120\" viewBox=\"0 0 24 24\" style=\"transform:rotate(135deg)\"><path d=\"M6.600 3.500l3 .4 1.300 4-2 1.700c1.200 2.400 3 4.200 5.400 5.400l1.700-2 4 1.300.4 3c0 1.700-1.300 2.900-2.900 2.800C10.300 19.500 4.300 13.500 3.800 6.400 3.700 4.800 5 3.500 6.600 3.500z\" fill=\"#fff\"/></svg></div><div style=\"margin-top:26px\">Decline</div></div><div><div style=\"width:240px;height:240px;border-radius:120px;background:#30d158;display:flex;align-items:center;justify-content:center\"><svg width=\"120\" height=\"120\" viewBox=\"0 0 24 24\" style=\"transform:rotate(0deg)\"><path d=\"M6.600 3.500l3 .4 1.300 4-2 1.700c1.200 2.400 3 4.200 5.400 5.400l1.700-2 4 1.300.4 3c0 1.700-1.300 2.900-2.900 2.800C10.300 19.500 4.300 13.500 3.800 6.400 3.700 4.800 5 3.500 6.600 3.500z\" fill=\"#fff\"/></svg></div><div style=\"margin-top:26px\">Accept</div></div></div>"
+  },
+  "pagp105": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Safari",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:170px\"><div data-l=\"Address bar\" style=\"margin:0 46px 44px;height:140px;border-radius:70px;background:#2c2c2e;display:flex;align-items:center;padding:0 46px;font:600 58px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>toll-pay-now</span></div><div style=\"background:#f4f7fa;color:#17324a;height:2178px;padding:60px 56px 0;box-sizing:border-box\"><div style=\"font:800 96px Inter;letter-spacing:-2px\">Toll Services</div><div style=\"height:14px;width:240px;background:#2467b3;margin:34px 0 50px\"></div><div style=\"font:500 60px Inter;margin-bottom:20px\">You owe</div><div data-l=\"Amount\" style=\"font:800 170px Inter;letter-spacing:-5px;margin-bottom:50px\">$6.99</div><div data-l=\"Card number\" style=\"margin-bottom:44px\"><div style=\"font:600 48px Inter;color:#5b7186\">Card number</div><div style=\"height:160px;border:5px solid #b9c7d4;border-radius:28px;background:#fff;font:600 64px/150px Inter;padding:0 40px;margin-top:16px;letter-spacing:0\">•••• •••• •••• ••••</div></div><div data-l=\"Expires\" style=\"margin-bottom:44px\"><div style=\"font:600 48px Inter;color:#5b7186\">Expires</div><div style=\"height:160px;border:5px solid #b9c7d4;border-radius:28px;background:#fff;font:600 64px/150px Inter;padding:0 40px;margin-top:16px;letter-spacing:0\">•• / ••</div></div><div data-l=\"Pay Now\" style=\"height:170px;border-radius:30px;background:#2467b3;color:#fff;font:700 64px/170px Inter;text-align:center;margin-top:50px\">Pay Now</div></div></div>"
+  },
+  "pagc105": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Safari",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:170px\"><div data-l=\"Address bar\" style=\"margin:0 46px 44px;height:140px;border-radius:70px;background:#2c2c2e;display:flex;align-items:center;padding:0 46px;font:600 58px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>toll-pay-now</span></div><div style=\"background:#f4f7fa;color:#17324a;height:2178px;padding:60px 56px 0;box-sizing:border-box\"><div style=\"font:800 96px Inter;letter-spacing:-2px\">One more step</div><div style=\"height:14px;width:240px;background:#2467b3;margin:34px 0 50px\"></div><div style=\"font:500 62px Inter;line-height:1.4;margin-bottom:60px\">We sent a code to your phone, to make sure that it’s you.</div><div data-l=\"Enter the code\" style=\"margin-bottom:44px\"><div style=\"font:600 48px Inter;color:#5b7186\">Enter the code</div><div style=\"height:160px;border:5px solid #2467b3;border-radius:28px;background:#fff;font:600 64px/150px Inter;padding:0 40px;margin-top:16px;letter-spacing:18px\">&nbsp;</div></div><div data-l=\"Continue\" style=\"height:170px;border-radius:30px;background:#2467b3;color:#fff;font:700 64px/170px Inter;text-align:center;margin-top:50px\">Continue</div></div></div>"
+  },
+  "pagd105": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Safari",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:170px\"><div data-l=\"Address bar\" style=\"margin:0 46px 44px;height:140px;border-radius:70px;background:#2c2c2e;display:flex;align-items:center;padding:0 46px;font:600 58px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>toll-pay-now</span></div><div style=\"background:#f4f7fa;color:#17324a;height:2178px;padding:60px 56px 0;box-sizing:border-box\"><div style=\"font:800 96px Inter;letter-spacing:-2px\">One more step</div><div style=\"height:14px;width:240px;background:#2467b3;margin:34px 0 50px\"></div><div style=\"font:500 62px Inter;line-height:1.4;margin-bottom:60px\">We sent a code to your phone, to make sure that it’s you.</div><div data-l=\"Enter the code\" style=\"margin-bottom:44px\"><div style=\"font:600 48px Inter;color:#5b7186\">Enter the code</div><div style=\"height:160px;border:5px solid #2467b3;border-radius:28px;background:#fff;font:600 64px/150px Inter;padding:0 40px;margin-top:16px;letter-spacing:18px\">482 916</div></div><div data-l=\"Continue\" style=\"height:170px;border-radius:30px;background:#2467b3;color:#fff;font:700 64px/170px Inter;text-align:center;margin-top:50px\">Continue</div></div></div>"
+  },
+  "ftc105": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Safari",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:170px\"><div data-l=\"Address bar\" style=\"margin:0 46px 44px;height:140px;border-radius:70px;background:#2c2c2e;display:flex;align-items:center;padding:0 46px;font:600 58px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>reportfraud.ftc.gov</span></div><div style=\"background:#f4f7fa;color:#17324a;height:2178px;padding:60px 56px 0;box-sizing:border-box\"><div style=\"font:800 96px Inter;letter-spacing:-2px\">Report Fraud</div><div style=\"height:14px;width:240px;background:#2467b3;margin:34px 0 50px\"></div><div style=\"font:500 62px Inter;line-height:1.4\">Tell the government what happened. It takes a few minutes.</div><div data-l=\"Report Now\" style=\"height:170px;border-radius:30px;background:#2467b3;color:#fff;font:700 64px/170px Inter;text-align:center;margin-top:50px\">Report Now</div></div></div>"
+  },
+  "bbb105": {
+   "nonav": true,
+   "abre": "show",
+   "app": "Safari",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;left:0;right:0;top:170px\"><div data-l=\"Address bar\" style=\"margin:0 46px 44px;height:140px;border-radius:70px;background:#2c2c2e;display:flex;align-items:center;padding:0 46px;font:600 58px Inter;gap:26px\"><svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" style=\"flex:none\"><circle cx=\"10\" cy=\"10\" r=\"6.6\" fill=\"none\" stroke=\"#8e8e93\" stroke-width=\"2.4\"/><path d=\"M15 15l6 6\" stroke=\"#8e8e93\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg><span>bbb.org</span></div><div style=\"background:#f4f7fa;color:#17324a;height:2178px;padding:60px 56px 0;box-sizing:border-box\"><div style=\"font:800 96px Inter;letter-spacing:-2px\">Scam Tracker</div><div style=\"height:14px;width:240px;background:#2467b3;margin:34px 0 50px\"></div><div style=\"font:500 62px Inter;line-height:1.4;margin-bottom:40px\">Read what happened to other people, or write up yours.</div><div style=\"font:600 58px Inter;border-top:3px solid #d2dce6;padding:46px 0\">Tap to pay, at the door</div><div style=\"font:600 58px Inter;border-top:3px solid #d2dce6;padding:46px 0\">Tap to pay, at a fair</div><div style=\"font:600 58px Inter;border-top:3px solid #d2dce6;padding:46px 0\">A text about a toll</div><div data-l=\"Report a Scam\" style=\"height:170px;border-radius:30px;background:#2467b3;color:#fff;font:700 64px/170px Inter;text-align:center;margin-top:50px\">Report a Scam</div></div></div>"
+  },
+  "pos105": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(#0f6e73 0 200px,#f3efe6 200px)\"></div><div style=\"position:absolute;left:0;right:0;top:300px;text-align:center;color:#2b2a26\"><div data-l=\"Name\" style=\"display:inline-block;font:700 92px Inter;padding:0 30px\">Miller’s Honey</div><div style=\"height:120px\"></div><div data-l=\"Amount\" style=\"display:inline-block;font:800 250px Inter;letter-spacing:-9px;padding:0 30px\">$5.00</div><div style=\"height:200px\"></div><svg width=\"380\" height=\"380\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0f7c80\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M6 9.500a5 5 0 0 1 0 5M9.500 7.500a9 9 0 0 1 0 9M13 5.500a13 13 0 0 1 0 13M16.500 3.500a17 17 0 0 1 0 17\"/></svg><div style=\"font:600 70px Inter;margin-top:70px\">Hold card here</div></div>",
+   "claro": 1
+  },
+  "doce105": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(#0f6e73 0 200px,#f3efe6 200px)\"></div><div style=\"position:absolute;left:0;right:0;top:300px;text-align:center;color:#2b2a26\"><div data-l=\"Name\" style=\"display:inline-block;font:700 92px Inter;padding:0 30px\">School Candy</div><div style=\"height:120px\"></div><div data-l=\"Amount\" style=\"display:inline-block;font:800 250px Inter;letter-spacing:-9px;padding:0 30px\">$537.00</div><div style=\"height:200px\"></div><svg width=\"380\" height=\"380\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0f7c80\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M6 9.500a5 5 0 0 1 0 5M9.500 7.500a9 9 0 0 1 0 9M13 5.500a13 13 0 0 1 0 13M16.500 3.500a17 17 0 0 1 0 17\"/></svg><div style=\"font:600 70px Inter;margin-top:70px\">Hold card here</div></div>",
+   "claro": 1
+  },
+  "gorj105": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(#0f6e73 0 200px,#f3efe6 200px)\"></div><div style=\"position:absolute;left:0;right:0;top:300px;text-align:center;color:#2b2a26\"><div style=\"font:700 80px Inter\">Coffee Corner</div><div style=\"font:500 60px Inter;color:#7a756a;margin:20px 0 60px\">$3.75 · Add a tip?</div><div data-l=\"20%\" style=\"height:230px;border-radius:40px;background:#fff;border:4px solid #d9d2c2;margin:0 60px 36px;display:flex;flex-direction:column;justify-content:center\"><div style=\"font:700 84px Inter\">20%</div><div style=\"font:500 50px Inter;color:#7a756a;margin-top:6px\">$0.75</div></div><div data-l=\"25%\" style=\"height:230px;border-radius:40px;background:#fff;border:4px solid #d9d2c2;margin:0 60px 36px;display:flex;flex-direction:column;justify-content:center\"><div style=\"font:700 84px Inter\">25%</div><div style=\"font:500 50px Inter;color:#7a756a;margin-top:6px\">$0.94</div></div><div data-l=\"30%\" style=\"height:230px;border-radius:40px;background:#fff;border:4px solid #d9d2c2;margin:0 60px 36px;display:flex;flex-direction:column;justify-content:center\"><div style=\"font:700 84px Inter\">30%</div><div style=\"font:500 50px Inter;color:#7a756a;margin-top:6px\">$1.13</div></div><div data-l=\"Custom\" style=\"height:130px;border-radius:40px;background:#fff;border:4px solid #d9d2c2;margin:0 60px 36px;display:flex;flex-direction:column;justify-content:center\"><div style=\"font:700 50px Inter\">Custom</div></div><div data-l=\"No Tip\" style=\"height:130px;border-radius:40px;background:#fff;border:4px solid #d9d2c2;margin:0 60px 36px;display:flex;flex-direction:column;justify-content:center\"><div style=\"font:700 50px Inter\">No Tip</div></div></div>",
+   "claro": 1
+  }
+ },
+ "cartoes": {
+  "bench": {
+   "titulo": "<style>#card-bench li{font-size:66px;padding:52px 40px 52px 150px;margin-bottom:27px;border-radius:34px;min-height:184px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-bench li em{font-size:53px;margin-top:6px}#card-bench li span{top:52px}#card-bench .rod{bottom:100px;font-size:50px}</style>On the workbench",
+   "rod": "True, half true, or a tall tale",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "From across the room",
+     ""
+    ],
+    [
+     "The bump in the crowd",
+     ""
+    ],
+    [
+     "Foil and special wallets",
+     ""
+    ],
+    [
+     "Swiping is safer",
+     ""
+    ],
+    [
+     "The phone is worse",
+     ""
+    ],
+    [
+     "The booth and the front door",
+     ""
+    ],
+    [
+     "Three more, and the last one",
+     ""
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "stamps": {
+   "titulo": "<style>#card-stamps li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-stamps li em{font-size:61px;margin-top:6px}#card-stamps li span{top:90px}#card-stamps .rod{bottom:100px;font-size:50px}</style>Three rubber stamps",
+   "rod": "Say it out loud",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "TRUE",
+     ""
+    ],
+    [
+     "HALF TRUE",
+     ""
+    ],
+    [
+     "TALL TALE",
+     ""
+    ]
+   ],
+   "sub": "You vote first",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "s1": {
+   "titulo": "<style>#card-s1 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s1 .corpo b{font-weight:800}#card-s1 .rod{bottom:100px;font-size:50px}</style>Story one",
+   "rod": "True, half true, or a tall tale?",
+   "tipo": "texto",
+   "emo": "📡",
+   "corpo": "They can charge you from <b>across the room</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "s2": {
+   "titulo": "<style>#card-s2 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s2 .corpo b{font-weight:800}#card-s2 .rod{bottom:100px;font-size:50px}</style>Story two",
+   "rod": "True, half true, or a tall tale?",
+   "tipo": "texto",
+   "emo": "🚶",
+   "corpo": "One <b>bump</b> in a crowd, and you’ve paid",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "s3": {
+   "titulo": "<style>#card-s3 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s3 .corpo b{font-weight:800}#card-s3 .rod{bottom:100px;font-size:50px}</style>Story three",
+   "rod": "True, half true, or a tall tale?",
+   "tipo": "texto",
+   "emo": "🧻",
+   "corpo": "Wrap your card in <b>foil</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "s4": {
+   "titulo": "<style>#card-s4 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s4 .corpo b{font-weight:800}#card-s4 .rod{bottom:100px;font-size:50px}</style>Story four",
+   "rod": "True, half true, or a tall tale?",
+   "tipo": "texto",
+   "emo": "💳",
+   "corpo": "<b>Swiping</b> is safer than tapping",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "s5": {
+   "titulo": "<style>#card-s5 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s5 .corpo b{font-weight:800}#card-s5 .rod{bottom:100px;font-size:50px}</style>Story five",
+   "rod": "True, half true, or a tall tale?",
+   "tipo": "texto",
+   "emo": "📱",
+   "corpo": "Paying with your <b>phone</b> is even worse",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "s6": {
+   "titulo": "<style>#card-s6 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s6 .corpo b{font-weight:800}#card-s6 .rod{bottom:100px;font-size:50px}</style>Story six",
+   "rod": "True, half true, or a tall tale?",
+   "tipo": "texto",
+   "emo": "🍫",
+   "corpo": "They can take <b>more</b> than they said",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "s7": {
+   "titulo": "<style>#card-s7 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s7 .corpo b{font-weight:800}#card-s7 .rod{bottom:100px;font-size:50px}</style>Story seven",
+   "rod": "True, half true, or a tall tale?",
+   "tipo": "texto",
+   "emo": "🚇",
+   "corpo": "Your phone can pay <b>without your face</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "s8": {
+   "titulo": "<style>#card-s8 .corpo{font-size:104px;line-height:1.28;left:110px;right:110px}#card-s8 .corpo b{font-weight:800}#card-s8 .rod{bottom:100px;font-size:50px}</style>Story eight",
+   "rod": "True, half true, or a tall tale?",
+   "tipo": "texto",
+   "emo": "🏦",
+   "corpo": "The bank may ask you to <b>tap your card on your phone</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "s9": {
+   "titulo": "<style>#card-s9 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s9 .corpo b{font-weight:800}#card-s9 .rod{bottom:100px;font-size:50px}</style>Story nine",
+   "rod": "True, half true, or a tall tale?",
+   "tipo": "texto",
+   "emo": "💵",
+   "corpo": "If they take it, you <b>always</b> get it back",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "s10": {
+   "titulo": "<style>#card-s10 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-s10 .corpo b{font-weight:800}#card-s10 .rod{bottom:100px;font-size:50px}</style>Story ten",
+   "rod": "True, half true, or a tall tale?",
+   "tipo": "texto",
+   "emo": "👻",
+   "corpo": "The thief has to be <b>near you</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "tale": {
+   "titulo": "<style>#card-tale .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-tale .corpo b{font-weight:800}#card-tale .rod{bottom:100px;font-size:50px}</style>The stamp",
+   "rod": "Put it with the fish stories",
+   "tipo": "texto",
+   "emo": "🎣",
+   "corpo": "<b>TALL TALE</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "half": {
+   "titulo": "<style>#card-half .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-half .corpo b{font-weight:800}#card-half .rod{bottom:100px;font-size:50px}</style>The stamp",
+   "rod": "There’s something to it",
+   "tipo": "texto",
+   "emo": "⚖️",
+   "corpo": "<b>HALF TRUE</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "true": {
+   "titulo": "<style>#card-true .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-true .corpo b{font-weight:800}#card-true .rod{bottom:100px;font-size:50px}</style>The stamp",
+   "rod": "This one’s real",
+   "tipo": "texto",
+   "emo": "✅",
+   "corpo": "<b>TRUE</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "inch": {
+   "titulo": "<style>#card-inch .col p{font-size:58px}#card-inch .col h5{font-size:66px}#card-inch .rod{bottom:100px;font-size:50px}</style>How close is close?",
+   "rod": "Two inches. Measure it",
+   "tipo": "compara",
+   "esq": {
+    "t": "WHAT PEOPLE SAY",
+    "itens": [
+     "Across the room",
+     "Through the wall"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "WHAT THE BANKS SAY",
+    "itens": [
+     "About two inches",
+     "The width of two fingers, or three"
+    ],
+    "cls": "good"
+   },
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "booth": {
+   "titulo": "<style>#card-booth .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-booth .corpo b{font-weight:800}#card-booth .rod{bottom:100px;font-size:50px}</style>A real report",
+   "rod": "And another person said $1,100. From the BBB",
+   "tipo": "texto",
+   "emo": "🍫",
+   "corpo": "A bar of chocolate: <b>$537</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "read": {
+   "titulo": "<style>#card-read li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-read li em{font-size:61px;margin-top:6px}#card-read li span{top:90px}#card-read .rod{bottom:100px;font-size:50px}</style>Before you tap",
+   "rod": "No screen to read? No tap",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Read the name",
+     ""
+    ],
+    [
+     "Read the amount",
+     ""
+    ],
+    [
+     "Then tap",
+     ""
+    ]
+   ],
+   "sub": "Three seconds",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "codes": {
+   "titulo": "<style>#card-codes .col p{font-size:58px}#card-codes .col h5{font-size:66px}#card-codes .rod{bottom:100px;font-size:50px}</style>What the store gets",
+   "rod": "That’s why the chip and the tap are better",
+   "tipo": "compara",
+   "esq": {
+    "t": "SWIPE",
+    "itens": [
+     "The same number, every time",
+     "Good for the next thief, too"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "TAP",
+    "itens": [
+     "A new code, every time",
+     "Used once, and it’s dead"
+    ],
+    "cls": "good"
+   },
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "phone": {
+   "titulo": "<style>#card-phone li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-phone li em{font-size:61px;margin-top:6px}#card-phone li span{top:90px}#card-phone .rod{bottom:100px;font-size:50px}</style>What your phone does",
+   "rod": "From Apple",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "It wants your face, or your passcode",
+     ""
+    ],
+    [
+     "It hides your real card number",
+     ""
+    ],
+    [
+     "Lose it, and you can shut it off",
+     ""
+    ]
+   ],
+   "sub": "That a card can’t",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "nfc": {
+   "titulo": "<style>#card-nfc .bx .m{font-size:66px}#card-nfc .bx .m small{font-size:46px}#card-nfc .bx .tag{font-size:48px}#card-nfc .rod{bottom:100px;font-size:50px}</style>How it starts",
+   "rod": "No bank will ever ask for that",
+   "tipo": "msgs",
+   "tag": "A text, then a phone call",
+   "msgs": [
+    {
+     "de": "Your bank",
+     "txt": "We found a problem on your account. Please install our security app."
+    },
+    {
+     "de": "Your bank",
+     "txt": "Now hold your card against the back of your phone, and type in your PIN."
+    }
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "days": {
+   "titulo": "<style>#card-days li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-days li em{font-size:61px;margin-top:6px}#card-days li span{top:90px}#card-days .rod{bottom:100px;font-size:50px}</style>The clock on a debit card",
+   "rod": "Lost or stolen card. From the FTC",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Two business days: up to $50",
+     ""
+    ],
+    [
+     "After that: up to $500",
+     ""
+    ],
+    [
+     "More than 60 days after the statement: maybe all of it",
+     ""
+    ]
+   ],
+   "sub": "From the day you find out",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "two": {
+   "titulo": "<style>#card-two .col p{font-size:58px}#card-two .col h5{font-size:66px}#card-two .rod{bottom:100px;font-size:50px}</style>Which card do you tap?",
+   "rod": "Same tap. Different morning after",
+   "tipo": "compara",
+   "esq": {
+    "t": "DEBIT",
+    "itens": [
+     "Your own money, gone today",
+     "You wait to get it back"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "CREDIT",
+    "itens": [
+     "The bank’s money",
+     "You argue, and you don’t pay"
+    ],
+    "cls": "good"
+   },
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "toll": {
+   "titulo": "<style>#card-toll .bx .m{font-size:66px}#card-toll .bx .m small{font-size:46px}#card-toll .bx .tag{font-size:48px}#card-toll .rod{bottom:100px;font-size:50px}</style>It starts like this",
+   "rod": "You typed in the code. And now?",
+   "tipo": "msgs",
+   "tag": "A text about a toll",
+   "msgs": [
+    {
+     "de": "Toll Services",
+     "txt": "You owe $6.99. Pay today to avoid a late fee."
+    },
+    {
+     "txt": "Your code is 482 916. Don’t share it with anyone.",
+     "lado": "ntf"
+    }
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "his": {
+   "titulo": "<style>#card-his .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-his .corpo b{font-weight:800}#card-his .rod{bottom:100px;font-size:50px}</style>Where your card is now",
+   "rod": "With his face on the lock",
+   "tipo": "texto",
+   "emo": "📱",
+   "corpo": "In <b>his</b> phone",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "list": {
+   "titulo": "<style>#card-list li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-list li em{font-size:61px;margin-top:6px}#card-list li span{top:90px}#card-list .rod{bottom:100px;font-size:50px}</style>Ask the bank this",
+   "rod": "Write down who you talked to",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Is my card in any phone’s wallet?",
+     ""
+    ],
+    [
+     "How many?",
+     ""
+    ],
+    [
+     "Take off all but mine",
+     ""
+    ],
+    [
+     "Send me a new number",
+     ""
+    ]
+   ],
+   "sub": "Call the number on the card",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "alert": {
+   "titulo": "<style>#card-alert li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-alert li em{font-size:61px;margin-top:6px}#card-alert li span{top:90px}#card-alert .rod{bottom:100px;font-size:50px}</style>Turn this on tonight",
+   "rod": "It costs nothing at most banks",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Look for Alerts",
+     ""
+    ],
+    [
+     "Every purchase, any amount",
+     ""
+    ],
+    [
+     "Text me, or ring me",
+     ""
+    ]
+   ],
+   "sub": "In your bank’s app",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "score": {
+   "titulo": "<style>#card-score li{font-size:66px;padding:52px 40px 52px 150px;margin-bottom:27px;border-radius:34px;min-height:184px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-score li em{font-size:53px;margin-top:6px}#card-score li span{top:52px}#card-score .rod{bottom:100px;font-size:50px}</style>Off the bench",
+   "rod": "And three more",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Across the room: tall tale",
+     ""
+    ],
+    [
+     "The bump: half true",
+     ""
+    ],
+    [
+     "Foil: half true",
+     ""
+    ],
+    [
+     "Swiping’s safer: tall tale",
+     ""
+    ],
+    [
+     "The phone’s worse: tall tale",
+     ""
+    ],
+    [
+     "The booth: true",
+     ""
+    ],
+    [
+     "Pays without your face: true",
+     ""
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "end": {
+   "titulo": "<style>#card-end li{font-size:76px;padding:61px 40px 61px 150px;margin-bottom:32px;border-radius:34px;min-height:215px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-end li em{font-size:61px;margin-top:6px}#card-end li span{top:67px}#card-end .rod{bottom:100px;font-size:50px}</style>Put this by the front door",
+   "rod": "Six lines. Take a picture",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Read the name and the amount, then tap",
+     ""
+    ],
+    [
+     "Use the phone, or a credit card",
+     ""
+    ],
+    [
+     "An alert for every purchase",
+     ""
+    ],
+    [
+     "Never tap your card on your phone for a caller",
+     ""
+    ],
+    [
+     "A code is a key. Never type it on a page from a text",
+     ""
+    ],
+    [
+     "Something wrong? Call today",
+     ""
+    ]
+   ],
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+  },
+  "il1": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il1 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il1 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il1 .corpo b{color:#FFD60A;font-weight:800}#card-il1 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🚶 📱 👻",
+   "corpo": "They call it <b>ghost tapping</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il2": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il2 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il2 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il2 .corpo b{color:#a3260f;font-weight:800}#card-il2 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "💳 🏠 🌍",
+   "corpo": "Your card's at home. <b>And it's shopping</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il3": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il3 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il3 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il3 .corpo b{color:#FFD60A;font-weight:800}#card-il3 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🧰 📇 🔍",
+   "corpo": "Ten <b>stories</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il4": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il4 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il4 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il4 .corpo b{color:#FFD60A;font-weight:800}#card-il4 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "💳 📶 👀",
+   "corpo": "Look for the <b>little waves</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il5": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il5 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il5 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il5 .corpo b{color:#FFD60A;font-weight:800}#card-il5 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🏦 📬 🤷",
+   "corpo": "<b>Nobody asked</b> you",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il6": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il6 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il6 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il6 .corpo b{color:#a3260f;font-weight:800}#card-il6 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "📏 ❓ 🙂",
+   "corpo": "<b>How far</b>, do you think?",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il7": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il7 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il7 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il7 .corpo b{color:#FFD60A;font-weight:800}#card-il7 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🧑‍🔬 🤖 📏",
+   "corpo": "They tested it with <b>a robot</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il8": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il8 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il8 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il8 .corpo b{color:#FFD60A;font-weight:800}#card-il8 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "💳 📍 🚫",
+   "corpo": "It can't <b>follow</b> you, either",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il9": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il9 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il9 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il9 .corpo b{color:#FFD60A;font-weight:800}#card-il9 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "👜 🛒 😳",
+   "corpo": "But <b>set your purse</b> down...",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il10": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il10 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il10 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il10 .corpo b{color:#a3260f;font-weight:800}#card-il10 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🏪 📄 👮",
+   "corpo": "He'd need <b>a store</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il11": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il11 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il11 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il11 .corpo b{color:#FFD60A;font-weight:800}#card-il11 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "💵 🔍 📉",
+   "corpo": "Small ones, <b>first</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il12": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il12 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il12 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il12 .corpo b{color:#FFD60A;font-weight:800}#card-il12 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🎡 🚌 🎶",
+   "corpo": "<b>Where</b> to be careful",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il13": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il13 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il13 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il13 .corpo b{color:#FFD60A;font-weight:800}#card-il13 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📱 👀 5️⃣",
+   "corpo": "Bumped? <b>Look</b> at the app",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il14": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il14 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il14 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il14 .corpo b{color:#a3260f;font-weight:800}#card-il14 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🔘 👇 👀",
+   "corpo": "Check <b>your button</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il15": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il15 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il15 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il15 .corpo b{color:#FFD60A;font-weight:800}#card-il15 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🧻 💳 🥪",
+   "corpo": "<b>One card</b> looks like a sandwich",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il16": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il16 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il16 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il16 .corpo b{color:#FFD60A;font-weight:800}#card-il16 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "💳 💳 🧲",
+   "corpo": "Two cards, <b>back to back</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il17": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il17 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il17 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il17 .corpo b{color:#FFD60A;font-weight:800}#card-il17 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📱 🧻 😄",
+   "corpo": "But <b>not the phone</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il18": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il18 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il18 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il18 .corpo b{color:#a3260f;font-weight:800}#card-il18 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "⛽ 🕵️ 📼",
+   "corpo": "The one at <b>the gas pump</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il19": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il19 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il19 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il19 .corpo b{color:#FFD60A;font-weight:800}#card-il19 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🤏 ⛽ ❌",
+   "corpo": "Give it <b>a wiggle</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il20": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il20 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il20 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il20 .corpo b{color:#FFD60A;font-weight:800}#card-il20 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🧓 🖐️ 🔢",
+   "corpo": "And <b>cover</b> your hand",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il21": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il21 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il21 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il21 .corpo b{color:#FFD60A;font-weight:800}#card-il21 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🍽️ 💳 🚶",
+   "corpo": "Keep it <b>in your hand</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il22": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il22 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il22 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il22 .corpo b{color:#a3260f;font-weight:800}#card-il22 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "💳 🏪 😩",
+   "corpo": "You can't <b>leave it behind</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il23": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il23 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il23 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il23 .corpo b{color:#FFD60A;font-weight:800}#card-il23 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🏪 💻 😌",
+   "corpo": "The store got robbed. <b>Not you</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il24": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il24 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il24 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il24 .corpo b{color:#FFD60A;font-weight:800}#card-il24 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📱 🪫 💳",
+   "corpo": "But carry <b>one card</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il25": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il25 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il25 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il25 .corpo b{color:#FFD60A;font-weight:800}#card-il25 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📱 ❌ 🔒",
+   "corpo": "Lost it? <b>Shut it off</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il26": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il26 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il26 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il26 .corpo b{color:#a3260f;font-weight:800}#card-il26 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🔢 🤫 📱",
+   "corpo": "Guard the <b>passcode</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il27": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il27 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il27 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il27 .corpo b{color:#FFD60A;font-weight:800}#card-il27 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🎁 📱 🧹",
+   "corpo": "<b>Giving</b> the old one away?",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il28": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il28 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il28 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il28 .corpo b{color:#FFD60A;font-weight:800}#card-il28 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "➕ 💳 📱",
+   "corpo": "Two <b>clicks</b>, and your face",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il29": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il29 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il29 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il29 .corpo b{color:#FFD60A;font-weight:800}#card-il29 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "👨‍👩‍👧 🏦 📱",
+   "corpo": "Put it in <b>yourself</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il30": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il30 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il30 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il30 .corpo b{color:#a3260f;font-weight:800}#card-il30 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🎪 🍯 🧵",
+   "corpo": "At <b>the fair</b>, too",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il31": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il31 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il31 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il31 .corpo b{color:#FFD60A;font-weight:800}#card-il31 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🔁 💳 😕",
+   "corpo": "\"It didn't <b>go through</b>\"",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il32": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il32 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il32 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il32 .corpo b{color:#FFD60A;font-weight:800}#card-il32 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "☕ 📲 💵",
+   "corpo": "The <b>tip</b> screen",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il33": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il33 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il33 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il33 .corpo b{color:#FFD60A;font-weight:800}#card-il33 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🏃 ⏱️ 🚫",
+   "corpo": "<b>Hurry</b> is the trick",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il34": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il34 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il34 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il34 .corpo b{color:#a3260f;font-weight:800}#card-il34 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🧾 📩 ✍️",
+   "corpo": "Ask for <b>the receipt</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il35": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il35 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il35 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il35 .corpo b{color:#FFD60A;font-weight:800}#card-il35 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "💸 🎗️ ✋",
+   "corpo": "For a <b>good cause</b>? Give it later",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il36": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il36 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il36 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il36 .corpo b{color:#FFD60A;font-weight:800}#card-il36 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "💵 🧺 👍",
+   "corpo": "<b>Cash</b> never went out of style",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il37": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il37 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il37 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il37 .corpo b{color:#FFD60A;font-weight:800}#card-il37 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🚇 ✅ 🏪",
+   "corpo": "Only at <b>the gate</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il38": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il38 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il38 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il38 .corpo b{color:#a3260f;font-weight:800}#card-il38 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🔁 📱 ⬅️",
+   "corpo": "Two apps, <b>one word</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il39": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il39 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il39 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il39 .corpo b{color:#FFD60A;font-weight:800}#card-il39 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "⌚ 💳 🖐️",
+   "corpo": "And the <b>watch</b>?",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il40": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il40 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il40 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il40 .corpo b{color:#FFD60A;font-weight:800}#card-il40 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🔔 ☕ 😊",
+   "corpo": "<b>Ding.</b> That was me",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il41": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il41 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il41 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il41 .corpo b{color:#FFD60A;font-weight:800}#card-il41 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📞 🏦 📝",
+   "corpo": "No app? <b>Call them</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il42": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il42 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il42 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il42 .corpo b{color:#a3260f;font-weight:800}#card-il42 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "💳 📱 🏧",
+   "corpo": "Your phone's <b>passing it along</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il43": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il43 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il43 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il43 .corpo b{color:#FFD60A;font-weight:800}#card-il43 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🤖 📱 🍏",
+   "corpo": "It was made for <b>Android</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il44": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il44 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il44 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il44 .corpo b{color:#FFD60A;font-weight:800}#card-il44 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "💬 🏦 🎭",
+   "corpo": "It's in with the <b>real</b> ones",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il45": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il45 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il45 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il45 .corpo b{color:#FFD60A;font-weight:800}#card-il45 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "💳 🏪 📱",
+   "corpo": "A card goes to <b>a store's</b> machine",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il46": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il46 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il46 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il46 .corpo b{color:#a3260f;font-weight:800}#card-il46 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🚪 🚗 💳",
+   "corpo": "Or they <b>come and get it</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il47": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il47 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il47 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il47 .corpo b{color:#FFD60A;font-weight:800}#card-il47 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "☎️ ✋ 💳",
+   "corpo": "Hang up. <b>Turn the card over</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il48": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il48 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il48 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il48 .corpo b{color:#FFD60A;font-weight:800}#card-il48 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "💵 ⏳ 🤔",
+   "corpo": "It <b>depends</b> on two things",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il49": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il49 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il49 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il49 .corpo b{color:#FFD60A;font-weight:800}#card-il49 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🏦 🛒 😟",
+   "corpo": "With debit, it's <b>your</b> money",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il50": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il50 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il50 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il50 .corpo b{color:#a3260f;font-weight:800}#card-il50 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "📬 👓 📅",
+   "corpo": "Sixty days from <b>the statement</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il51": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il51 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il51 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il51 .corpo b{color:#FFD60A;font-weight:800}#card-il51 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🖊️ 📄 1️⃣",
+   "corpo": "Look for the <b>little</b> ones",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il52": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il52 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il52 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il52 .corpo b{color:#FFD60A;font-weight:800}#card-il52 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📞 🧊 💳",
+   "corpo": "Say <b>these words</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il53": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il53 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il53 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il53 .corpo b{color:#FFD60A;font-weight:800}#card-il53 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "😳 🤐 ☎️",
+   "corpo": "Even if <b>you</b> tapped it",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il54": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il54 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il54 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il54 .corpo b{color:#a3260f;font-weight:800}#card-il54 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🧊 👆 📱",
+   "corpo": "Or <b>freeze</b> it yourself",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il55": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il55 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il55 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il55 .corpo b{color:#FFD60A;font-weight:800}#card-il55 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📝 🧲 🧊",
+   "corpo": "One paper, <b>at home</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il56": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il56 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il56 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il56 .corpo b{color:#FFD60A;font-weight:800}#card-il56 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "💡 📺 🔁",
+   "corpo": "What's <b>hooked up</b> to it?",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il57": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il57 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il57 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il57 .corpo b{color:#FFD60A;font-weight:800}#card-il57 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📋 🪪 🌐",
+   "corpo": "And <b>tell somebody</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il58": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il58 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il58 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il58 .corpo b{color:#a3260f;font-weight:800}#card-il58 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "1️⃣ 👻 🧰",
+   "corpo": "One story <b>left</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il59": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il59 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il59 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il59 .corpo b{color:#FFD60A;font-weight:800}#card-il59 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📏 👻 ❓",
+   "corpo": "<b>Two inches</b>. Right?",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il60": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il60 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il60 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il60 .corpo b{color:#FFD60A;font-weight:800}#card-il60 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📱 👤 🛍️",
+   "corpo": "<b>He's</b> the one who taps",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il61": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il61 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il61 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il61 .corpo b{color:#FFD60A;font-weight:800}#card-il61 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🛣️ 💳 🔢",
+   "corpo": "It asked for <b>the code</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il62": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il62 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il62 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il62 .corpo b{color:#a3260f;font-weight:800}#card-il62 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "☎️ 🗣️ 🔢",
+   "corpo": "Or he <b>asks you</b> for it",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il63": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il63 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il63 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il63 .corpo b{color:#FFD60A;font-weight:800}#card-il63 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🎁 🛍️ 📱",
+   "corpo": "And <b>that's</b> the ghost",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il64": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il64 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il64 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il64 .corpo b{color:#FFD60A;font-weight:800}#card-il64 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "💳 🏠 😶",
+   "corpo": "You've still got <b>the card</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il65": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il65 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il65 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il65 .corpo b{color:#FFD60A;font-weight:800}#card-il65 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🔑 🔢 👓",
+   "corpo": "Read <b>all</b> of the message",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il66": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il66 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il66 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il66 .corpo b{color:#a3260f;font-weight:800}#card-il66 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "⚡ 🔢 ❓",
+   "corpo": "Quick one. <b>Which</b> do you type in?",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il67": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il67 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il67 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il67 .corpo b{color:#FFD60A;font-weight:800}#card-il67 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🛑 🔢 💬",
+   "corpo": "Never on a page that came in <b>a text</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il68": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il68 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il68 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il68 .corpo b{color:#FFD60A;font-weight:800}#card-il68 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🔢 🔔 ☎️",
+   "corpo": "A code you <b>didn't ask for</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il69": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il69 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il69 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il69 .corpo b{color:#FFD60A;font-weight:800}#card-il69 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📱 ❌ 💳",
+   "corpo": "Take him <b>off</b>. New number",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il70": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il70 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il70 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il70 .corpo b{color:#a3260f;font-weight:800}#card-il70 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🧓 👻 😌",
+   "corpo": "He can't tap <b>what he can't load</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il71": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il71 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il71 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il71 .corpo b{color:#FFD60A;font-weight:800}#card-il71 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🏛️ 💵 📅",
+   "corpo": "The one that comes <b>every month</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il72": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il72 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il72 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il72 .corpo b{color:#FFD60A;font-weight:800}#card-il72 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📘 🖨️ ✅",
+   "corpo": "Print it. <b>Tick the boxes.</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  }
+ },
+ "fundo": "radial-gradient(110% 90% at 50% 25%,#3a2c1a,#05070c)"
+}
