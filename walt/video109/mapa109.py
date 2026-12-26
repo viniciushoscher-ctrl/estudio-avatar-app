@@ -61,7 +61,7 @@ x, y = LOJA[0], LOJA[1]
 caixa = linha([(x + 520, y + 205), (x + 840, y + 205), (x + 840, y + 265), (x + 520, y + 265), (x + 520, y + 205)], VERM, 11) + txt(x + 680, y + 190, "register 4", 66, VERM) + boneco(x + 330, y + 215, VERM, .92) + boneco(x + 225, y + 218, "#b07a00", .92)
 E["mapa_caixa4"] = todas() + arco + V(sobe + [(PORTA[0], 420)]) + caixa
 E["mapa_loja_perto"] = todas()
-VB = {"mapa_loja_perto": "1000 20 1580 903", "mapa_caixa4": "1000 20 1580 903"}
+VB = {"mapa_loja_perto": "1120 30 1470 840", "mapa_caixa4": "1120 30 1470 840"}
 def pagina(nome):
     return f'''<style>@font-face{{font-family:H;src:url("file://{AQ / 'hand.ttf'}")}}*{{margin:0}}body{{width:2688px;height:1536px;overflow:hidden;background:#3a2a1c}}text{{font-family:H}}</style>
 <svg width="2688" height="1536" viewBox="{VB.get(nome, "0 0 2688 1536")}" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -77,7 +77,7 @@ def pagina(nome):
 <rect width="2688" height="1536" fill="#c89f70"/><rect width="2688" height="1536" filter="url(#papel)"/><rect width="2688" height="1536" filter="url(#fibra)"/>
 <path d="M0 34H2688M0 1506H2688" stroke="#8d6238" stroke-width="9" opacity=".55"/><path d="M640 0V1536" stroke="#a57a4a" stroke-width="7" opacity=".5"/>
 <ellipse cx="350" cy="420" rx="250" ry="215" fill="url(#gordura)"/><ellipse cx="560" cy="760" rx="95" ry="80" fill="url(#gordura)"/><ellipse cx="2500" cy="260" rx="120" ry="100" fill="url(#gordura)"/>
-<g filter="url(#tinta)">{E[nome]}</g><rect width="2688" height="1536" fill="url(#luz)"/></svg>'''
+<g transform="translate(350 120) scale(.84)" filter="url(#tinta)">{E[nome]}</g><rect width="2688" height="1536" fill="url(#luz)"/></svg>'''
 if __name__ == "__main__":
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path="/opt/pw-browsers/chromium"); g = b.new_page(viewport=dict(width=2688, height=1536))
