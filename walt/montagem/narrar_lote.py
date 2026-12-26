@@ -30,10 +30,26 @@ pedidas = num("LINHAS")
 fila = pedidas or [n for n in falas if n not in num("PULA") and not (SAIDA / f"fala-{n:03d}.wav").exists()]
 
 p = snapshot_download("Qwen/Qwen3-TTS-12Hz-1.7B-Base")
-m = Qwen3TTSModel.from_pretrained(p, dtype=torch.bfloat16, device_map="cpu")
+LENTA = "bf16" not in open("/proc/cpuinfo").read()
+m = Qwen3TTSModel.from_pretrained(p, dtype=torch.float32 if LENTA else torch.bfloat16, device_map="cpu")
+if LENTA:
+    # máquina sem AMX/bf16: em bfloat16 as contas são emuladas (as convoluções do decodificador de áudio tomam quase todo o tempo). Tudo em
+    # float32 e lote maior (LOTE=20): um passo com 24 falas custa quase o mesmo que com 8. Em int8 dinâmico ele não sabe a hora de parar de falar.
+    m.model.speech_tokenizer.model.float(); m.model.speech_tokenizer.dtype = torch.float32
+    dec, PULO = m.model.speech_tokenizer.decode, []       # áudio decodificado uma fala por vez (menos memória) e sem refazer a referência
+    def um(x, *a, **k):
+        if not isinstance(x, list): return dec(x, *a, **k)
+        o, sr = [], 0
+        for y in x:
+            c = y["audio_codes"]; n = max(0, PULO[0] - 25) if PULO else 0          # 25 quadros (2 s, o contexto do próprio decodificador) de contexto antes da fala
+            w, sr = dec([{"audio_codes": c[n:]}], *a, **k); w = w[0]
+            o.append(np.concatenate([np.zeros(round(n * len(w) / (len(c) - n)), w.dtype), w]))
+        return o, sr
+    m.model.speech_tokenizer.decode = um
 def voz(n): return m.create_voice_clone_prompt(ref_audio=str(REPO / f"vozes/{n}.wav"), ref_text=(REPO / f"vozes/{n}.txt").read_text().strip())
 P, O = voz("walt-c"), voz("walt-b"); a, b = P[0].ref_spk_embedding, O[0].ref_spk_embedding
 e = 0.5 * a + 0.5 * b; P[0].ref_spk_embedding = e * (a.norm() / e.norm())
+if "PULO" in globals(): PULO.append(int(P[0].ref_code.shape[0])); print("referência:", PULO, "quadros", flush=True)
 asr = WhisperModel("small.en", device="cpu", compute_type="int8", cpu_threads=os.cpu_count())
 ec = EncoderClassifier.from_hparams(source="speechbrain/spkrec-ecapa-voxceleb", savedir="/tmp/ecapa", run_opts={"device": "cpu"})
 def emb(y):

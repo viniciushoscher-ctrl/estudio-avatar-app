@@ -1,0 +1,43 @@
+"""Imagens do 107 refeitas depois de olhar uma por uma (grava refaz.json)."""
+import json
+P=json.load(open('/home/user/v107/p.json'));I=P['papeis'].split('shallow depth of field.')[0]+'shallow depth of field. ';M='a petite white woman in her eighties with short wavy silver hair, thin round glasses and a sky blue cardigan';N=' Nobody in the picture.'
+B='Cinematic documentary photograph, golden late October afternoon, small New England town, maple trees with orange leaves, natural colors, 40mm lens, natural skin texture. ';FI='a man in his fifties with a gray mustache and a green sweater'
+R=dict(
+papeis="Cinematic documentary photograph, soft morning window light, 40mm lens. Directly overhead view of a dark wooden kitchen table with nine sheets of cream paper laid out in a neat grid, three rows of three sheets, small gaps between them, blurred lines of text on each sheet."+N,
+mao_assina=I+"Close-up of the wrinkled hand of an elderly woman in a sky blue knitted cardigan sleeve, holding a black pen and signing the bottom of a sheet of paper on a kitchen table.",
+mao_assina_2=I+"Close-up of the hand of an elderly woman with a thin gold ring and a sky blue knitted cardigan sleeve, resting flat on a sheet of paper, a black pen beside it.",
+marg_tel_2=I+M[0].upper()+M[1:]+" sitting in an armchair holding one beige telephone receiver to her ear, an open notebook on her lap, a table lamp beside her.",
+pia=I+"Close-up from above of a burning folded sheet of paper lying at the bottom of a white porcelain kitchen sink, small orange flames, black curled edges."+N,
+porta_cadeira=I+"A closed white wooden front door with a wooden chair tilted against it, the top of the chair wedged under the brass doorknob."+N,
+calendario=I+"A plain white wall calendar hanging on a nail, a simple grid of empty squares, no letters and no numbers, a red pencil hanging beside it on a string."+N,
+cartao_postal=I+"Close-up from above of one small white index card with four thin blue handwritten blurred lines, lying flat on a dark wooden table next to a pen."+N,
+aniversario=I+"Four folded paper greeting cards with painted balloons and flowers, standing open like little tents on a white mantel shelf, no text."+N,
+filho_2=B+FI[0].upper()+FI[1:]+" sitting bored behind the wheel of a parked car, seen through the open side window, checking his wristwatch.",
+caneta_bolso=I+"Close-up of the chest pocket of a navy blue work jacket with one silver pen clipped to it, the pen clearly visible."+N,
+cheque_2=I+"Close-up from above of one small narrow pale green bank check with blurred lines, long and thin, lying on a dark wooden table, a pen beside it."+N,
+muleta=I+"A pair of wooden crutches leaning against a beige armchair with a folded blanket."+N,
+lampada=I+"A kitchen table at night under one warm hanging lamp, a few sheets of paper with blurred lines and a pair of round reading glasses on it."+N,
+marg_casa=B+M[0].upper()+M[1:]+", deeply wrinkled face, eighty-one years old, standing proudly on the porch of her white wooden house, soft smile.",
+casa=B+"A pretty white wooden two story house with a front porch, one single green front door in the middle, orange maple leaves on the lawn, seen from the street."+N,
+senhora_ny="Cinematic documentary photograph indoors, soft late afternoon window light, small old city apartment kitchen with cream walls, 40mm lens, natural skin texture, shallow depth of field. A frail white woman in her nineties with thin white hair and a pink bathrobe sitting alone at a small table by a closed window, looking away, a cup of tea in front of her.",
+trator=B+"A big yellow bulldozer with a wide steel blade and tracks standing on bare brown dirt among trees, close view, filling half of the frame."+N,
+caixa_correio_2=B+M[0].upper()+M[1:]+", worried face, standing beside a classic American curbside mailbox with a rounded metal top on a wooden post, its little front door open, the mailbox empty.",
+granizo="Cinematic documentary photograph, dark gray storm clouds, 40mm lens. Many round white hailstones the size of golf balls scattered all over a green front lawn and on the porch steps of a white wooden house."+N,
+prancheta_2=B+"Close-up of the wrinkled hand of an elderly woman with a sky blue knitted cardigan sleeve signing with a black pen the bottom of a sheet of paper on a wooden clipboard, porch behind."+N.replace(' Nobody in the picture.',''),
+neve="Cinematic documentary photograph, soft gray winter daylight, 40mm lens. A white wooden house with closed curtains in deep fresh snow, bare black trees, no footprints on the path."+N,
+escola="Black and white photograph from the 1950s, entirely black and white, soft window light. A small girl with short dark hair writing in a notebook at a wooden school desk inside a classroom, plain blackboard behind, no text.",
+estranho_porta=B+"A thin man in his forties with slicked back dark hair and a gray suit jacket standing on the porch in front of a closed green front door, holding out a sheet of paper, stern face, only one person in the picture.",
+caixa_banco=B+"A smiling young man in a gray jacket standing very close behind an elderly man with a flat cap who is using a cash machine on a brick wall, blank screen, no text.",
+caixa_banco_2="Cinematic documentary photograph, soft evening light, shallow depth of field. Close-up of one finger pressing a button on the metal keypad of a cash machine, plain buttons without letters, blurred blue screen above.",
+juiz="Cinematic documentary photograph inside a small old wood paneled courtroom, warm light, 40mm lens, natural skin texture, no readable signs. An older judge with white hair and a black robe sitting behind a high wooden bench, facing the camera, listening with folded hands.",
+advogada_3="Cinematic documentary photograph inside a small old office, brass lamp, warm light, 40mm lens, natural skin texture, no readable signs. A Black woman lawyer in her fifties with short hair and a navy suit, warm kind smile, looking at the camera, holding a folder.",
+falsario_tel="Cinematic documentary photograph at dusk, deep blue shadows, one amber lamp, 40mm lens, shallow depth of field. A thin man in his forties with slicked back dark hair and a gray suit jacket sitting at a desk, holding one black phone to his ear with his right hand, sly smile, his left hand resting flat on the desk.",
+documento_falso="Cinematic documentary photograph at dusk, deep blue shadows, one amber lamp, 40mm lens, shallow depth of field. Close-up from above of one small plain plastic card with a blurred gray portrait silhouette and blurred lines, lying flat on a dark wooden desk next to a pair of scissors and glue."+N,
+casa_noite_2="Cinematic documentary photograph at early evening, soft blue sky, warm porch light, 40mm lens. The front porch of a white wooden house with a closed green front door, a bright lamp beside the door, clearly visible."+N,
+sino="Cinematic documentary photograph, bright morning light, 40mm lens, shallow depth of field. A shiny old brass hand bell with a wooden handle standing on a wooden counter by a window."+N,
+terno_tv="Cinematic documentary photograph indoors, cozy living room in the evening with warm lamps, 40mm lens. A large television set showing a smiling man in a navy suit and blue tie talking to the camera, close view of the screen, no text."+N.replace(' Nobody in the picture.',''),
+cadeado="Cinematic documentary photograph, bright morning window light, 40mm lens, shallow depth of field. Close-up of one closed brass padlock standing on a light wooden table."+N,
+caixas_postais="Cinematic documentary photograph, bright soft daylight, 40mm lens. A long wall of small brass mail boxes with little key holes in a clean lobby, no text, no numbers."+N,
+dentista="Cinematic documentary photograph, bright white daylight, 40mm lens, natural skin texture. A modern dentist's room, a dentist in a white coat and mask leaning over a petite white woman in her eighties with short wavy silver hair and a sky blue cardigan lying in a reclining dental chair, round lamp above.",
+)
+if __name__=='__main__': json.dump(R,open('/home/user/v107/refaz.json','w'),indent=1);print(len(R))

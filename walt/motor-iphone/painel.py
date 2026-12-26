@@ -163,12 +163,12 @@ class Linha:
         k = self.key(scr, l)
         if k not in self.on: self.aviso(n, f"'{l}' em '{scr}' não tem interruptor (tog)"); return
         if self.on[k] == v: self.aviso(n, f"'{l}' já está {'ligado' if v else 'desligado'}")
-        self.ev(t0, "scroll", l=l, d=1.0); self.ev(t0 + 0.4, "hl", l=l); self.ev(t0 + 0.6, "focus", l=l, d=0.8)
-        self.ev(t0 + 1.6, "tap", l=l, tg=1, d=0.6); self.ev(t0 + 1.75, "tog", k=k, v=v, d=0.45); self.on[k] = v
+        self.ev(t0, "scroll", l=l, d=0.8); self.ev(t0 + 0.3, "hl", l=l); self.ev(t0 + 0.4, "focus", l=l, d=0.7)
+        self.ev(t0 + 1.1, "tap", l=l, tg=1, d=0.6); self.ev(t0 + 1.25, "tog", k=k, v=v, d=0.45); self.on[k] = v
         r = self.row(scr, l) or {}
         for j, outro in enumerate(r.get("junto", [])):     # interruptores que mudam junto (ex.: Share With App Developers)
             k2 = self.key(scr, outro); self.ev(t0 + 2.3 + 0.2 * j, "tog", k=k2, v=v, d=0.45); self.on[k2] = v
-        for vk, val in (r.get("vk_on" if v else "vk_off") or {}).items(): self.ev(t0 + 1.8, "vk", k=vk, v=val)
+        for vk, val in (r.get("vk_on" if v else "vk_off") or {}).items(): self.ev(t0 + 1.3, "vk", k=vk, v=val)
         fim = max(t0 + 3.4, min(t1 - 0.6, t0 + 4.2))
         self.ev(fim, "focus", l=None, d=0.8); self.ev(max(t1, fim + 0.8), "hl", l=None)
     def a_check(self, n, l, t0, t1):
@@ -177,11 +177,11 @@ class Linha:
         k = self.key(scr, l)
         grp = next((ks for g, ks in self.grupo.items() if k in ks), None)
         if grp is None: self.aviso(n, f"'{l}' em '{scr}' não tem marca (ck)"); return
-        self.rola(t0, l, 0.8); self.ev(t0 + 0.6, "hl", l=l); self.ev(t0 + 0.9, "focus", l=l, d=0.7)
-        self.ev(t0 + 1.7, "tap", l=l, d=0.6); self.ev(t0 + 1.85, "ck", k=k, off=[x for x in grp if x != k])
+        self.rola(t0, l, 0.8); self.ev(t0 + 0.3, "hl", l=l); self.ev(t0 + 0.4, "focus", l=l, d=0.7)
+        self.ev(t0 + 1.1, "tap", l=l, d=0.6); self.ev(t0 + 1.25, "ck", k=k, off=[x for x in grp if x != k])
         for x in grp: self.ck[x] = 1 if x == k else 0
         r = self.row(scr, l) or {}
-        for vk, val in (r.get("vk_on") or {}).items(): self.ev(t0 + 1.9, "vk", k=vk, v=val)
+        for vk, val in (r.get("vk_on") or {}).items(): self.ev(t0 + 1.3, "vk", k=vk, v=val)
         if r.get("go"): self.push(t0 + 2.3, r["go"])
         fim = max(t0 + 3.2, min(t1 - 0.6, t0 + 4.0)); self.ev(fim, "focus", l=None, d=0.8); self.ev(max(t1, fim + 0.8), "hl", l=None)
     def a_tap(self, n, l, t0, t1):
@@ -254,7 +254,7 @@ class Linha:
                 m = re.search(r"\s*@([\w'-]+)(?:#(\d+))?$", arg); sinc = False
                 if m:
                     arg = arg[:m.start()]; q = [w for p0, w in self.PAL.get(n, []) if p0 == m.group(1).lower()][int(m.group(2) or 0):]
-                    if q: sinc = True; t = max(t, q[0] - {"tap": 1.1, "hl": 0.3, "on": 1.5, "off": 1.5, "check": 1.5, "hold": 0.4, "corta": 0.12}.get(verbo, 0.2))
+                    if q: sinc = True; t = max(t, q[0] - {"tap": 1.1, "hl": 0.3, "on": 1.0, "off": 1.0, "check": 1.0, "hold": 0.4, "corta": 0.12}.get(verbo, 0.2))
                     else: self.aviso(n, f"palavra '{m.group(1)}' não está na fala")
                 if verbo == "hl" and self.card and not self.acha(arg):
                     continue                             # destaque de algo do cartão aberto: o cartão fica
@@ -325,6 +325,11 @@ def main():
         for f in json.loads(Path(pecas).read_text(encoding="utf-8"))["frases"]:
             Linha.PAL[f["n"]] = [(re.sub(r"[^\w'-]", "", p).lower(), t) for p, t in f.get("pal", [])]
             if f.get("corte"): Linha.CORTE.add(f["n"])
+        arq_pal = Path(pecas).with_name("palavras.json")      # palavras em arquivo separado, com tempo relativo ao início da fala
+        if arq_pal.exists():
+            for n, d in json.loads(arq_pal.read_text(encoding="utf-8")).items():
+                if n.isdigit() and int(n) in F and not Linha.PAL.get(int(n)):
+                    Linha.PAL[int(n)] = [(re.sub(r"[^\w'-]", "", w).lower(), F[int(n)][0] + a) for w, a, _ in d["p"]]
     telas, extra = carregar_telas(v)
     G = Linha(v, linhas, F, telas, extra); ev = G.gerar()
     resumo_arq = W / f"video{v}" / "resumo.json"

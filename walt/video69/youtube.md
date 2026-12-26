@@ -6,13 +6,13 @@
 
 **Thumb:** Walt à direita, sério, apontando para uma parede de monitores escura com uma lista de nomes; um nome circulado em vermelho. Texto grande: "YOUR NAME IS ON THIS LIST".
 
-**Duração estimada:** 30:28 (ritmo medido da voz do Walt)
+**Duração:** 30:15
 
 ## Descrição
 
 Somewhere right now, a scam office is working through a list of names, ages and phone numbers. In this video I'll show you how that list is made, the three buttons every scam pushes, where they ask you to send the money, the six calls you're most likely to get this year, and exactly what to do in the first hour if it ever happens to you. Plus three iPhone settings that make you much harder to reach.
 
-📘 Every step of this video, plus the first-hour checklist, is in my printable workbook, The Phone Security Guide: https://phonesecurityguide.gumroad.com/l/phone-security-guide
+📘 My printable workbook, The Phone Security Guide, has 45 methods for your phone, with boxes to tick, plus a full plan for spam calls and texts: https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 Free help if it happens to you:
 • Report fraud to the FTC: https://reportfraud.ftc.gov
@@ -23,17 +23,17 @@ Free help if it happens to you:
 ## Chapters
 
 0:00 Why your name is on a list
-1:04 Part 1: Inside a scam office
-6:17 iPhone wall #1: Screen Unknown Callers
-7:43 Part 2: The three buttons
-13:43 iPhone wall #2: Report Junk
-14:36 Part 3: Follow the money
-17:42 iPhone wall #3: Stolen Device Protection
-18:39 Part 4: Give them less
-21:54 Part 5: Six calls you'll get this year
-25:41 Part 6: The first hour
-26:35 Who to call: Free help
-29:19 Recap: Off the list
+1:09 Part 1: Inside a scam office
+6:23 iPhone wall #1: Screen Unknown Callers
+7:46 Part 2: The three buttons
+13:47 iPhone wall #2: Report Junk
+15:15 Part 3: Follow the money
+17:54 iPhone wall #3: Stolen Device Protection
+18:54 Part 4: Give them less
+21:52 Part 5: Six calls you'll get this year
+25:13 Part 6: The first hour
+26:06 Who to call: Free help
+28:31 Recap: Off the list
 
 ## 📚 Sources
 
@@ -48,5 +48,7 @@ Free help if it happens to you:
 • Medicare, protecting yourself from fraud: https://www.medicare.gov/basics/reporting-medicare-fraud-and-abuse
 • Apple, Stolen Device Protection: https://support.apple.com/en-us/120340
 • Apple, screen unknown callers and Live Voicemail: https://support.apple.com/guide/iphone/iph3c99490c5/ios
+• FTC, younger adults report losing money more often, older adults lose more: https://consumer.ftc.gov/consumer-alerts/2026/11/new-report-ftcs-work-protect-older-adults
 
-Stock footage: Mixkit (free license).
+Music: "I Can Feel it Coming", "Lightless Dawn", "Ossuary 6 - Air", "Long Note Two", "Dark Times" and "Echoes of Time v2" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+Sound effects: FSD50K (CC0).
