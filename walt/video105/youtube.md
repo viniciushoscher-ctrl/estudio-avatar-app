@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, iPhone grande com um aviso de mensagem "Your code is 4 8 2..." com os números borrados, circulado em vermelho com seta; à direita, Walt com um cartão de banco sem marca embrulhado em papel alumínio, desconfiado. Texto vermelho gigante: "GHOST TAP!". Sem logotipo de banco ou bandeira.
 
-**Duração estimada:** 30:59 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 30:31 (medida na montagem)
 
 ## Descrição
 
@@ -24,17 +24,17 @@ Menus shown are for iOS 27.
 
 0:00 Ten stories on the workbench
 2:05 Story one: From across the room
-3:54 Story two: The bump
-5:47 Story three: Foil
-7:10 Story four: Swipe or tap
-9:25 Story five: The phone
-12:20 Story six: The front door
-15:24 Story seven: Without your face
-18:08 Story eight: A call from the bank
-20:46 Story nine: Getting it back
-24:54 Story ten: The ghost
-28:41 Ask your bank: One question
-29:33 One page: Take a picture
+3:49 Story two: The bump
+5:42 Story three: Foil
+7:06 Story four: Swipe or tap
+9:17 Story five: The phone
+11:57 Story six: The front door
+15:04 Story seven: Without your face
+17:50 Story eight: A call from the bank
+20:22 Story nine: Getting it back
+24:19 Story ten: The ghost
+28:11 Ask your bank: One question
+28:59 One page: Take a picture
 
 ## 📚 Sources
 
@@ -47,4 +47,7 @@ Menus shown are for iOS 27.
 • ESET, NGate and cards tapped on a phone: https://www.eset.com/us/about/newsroom/research/eset-research-discovers-ngate-android-malware-which-relays-nfc-traffic-to-steal-victims-cash-from-atms-1/
 • AARP, Credit card skimmers: https://www.aarp.org/money/scams-fraud/credit-card-skimmers/
 
+🎵 Music: "Laid Back Guitars", "Bass Walker", "Local Forecast - Elevator", "Smooth Lovin", "George Street Shuffle", "Sneaky Snitch", "Cool Vibes", "Backed Vibes Clean" and "Bossa Antigua" by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
