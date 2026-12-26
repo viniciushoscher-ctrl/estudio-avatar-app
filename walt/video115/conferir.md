@@ -12,7 +12,7 @@ Referência do tema: Cole Simpson, "Contractors Scammed This 90-Year-Old Man" (t
 
 Ruth, Frank, Earl, o homem da camisa limpa e a "Missus Alvarez" são inventados. O vídeo diz que Ruth e Earl são inventados.
 
-O mistério fecha em ~25:45 (85%): a foto do buraco mostra o canto de uma chaminé, e a casa da Ruth não tem chaminé.
+O mistério fecha em ~25:52 (85%): a foto do buraco mostra o canto de uma chaminé, e a casa da Ruth não tem chaminé.
 
 PISTAS QUE A IMAGEM PRECISA RESPEITAR
 - A casa da Ruth é branca, pequena, telhado cinza, varanda, cravos-de-defunto. NUNCA pode aparecer com chaminé, em nenhuma cena, nem as casas usadas como se fossem a dela. Conferir imagem por imagem: o gerador põe chaminé sozinho.
@@ -23,4 +23,4 @@ PISTAS QUE A IMAGEM PRECISA RESPEITAR
 - Pista falsa: as batidas no telhado (degrau três). Não mostrar o homem fazendo buraco na casa da Ruth.
 - Nenhum nome de empresa na camisa, na caminhonete ou no cartão. Walt e Ruth nunca sobem na escada de verdade: ela é só o desenho do vídeo.
 
-No final chama o 107 (a escritura no meio dos papéis do telhado). Clipe de inscrição: sub-4. A conta de duração dá 30:19: medir após narrar.
+No final chama o 107 (a escritura no meio dos papéis do telhado). Clipe de inscrição: sub-4. A conta de duração dá 30:29: medir após narrar.
