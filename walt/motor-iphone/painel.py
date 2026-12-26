@@ -61,7 +61,7 @@ def tempos(v, linhas, pecas):
     return F, t
 
 class Linha:
-    PAL, CORTE, livre = {}, set(), 0      # fala: [(palavra, segundo)]; falas em que o celular entra num corte (pecas.json do cinema-longo)
+    PAL, CORTE, CENA, livre = {}, set(), {}, 0      # fala: [(palavra, segundo)]; falas em que o celular entra num corte (pecas.json do cinema-longo)
     def __init__(self, v, linhas, F, telas, extra):
         self.v, self.L, self.F, self.T, self.X = v, linhas, F, telas, extra
         self.EV, self.avisos = [], []
@@ -156,13 +156,14 @@ class Linha:
         if not scr: self.aviso(n, f"hl '{l}' não está na tela '{self.scr}'"); return
         self.rola(t0, l, 0.8); self.ev(t0 + 0.5, "hl", l=l); self.ev(t1, "hl", l=None)
     def a_tog(self, n, l, v, t0, t1):
+        ja = l.startswith("!"); l = l.lstrip("!"); tq = t0 - 0.8 * ja      # "off !Nome": toque 0,8 s mais cedo, para cena curta
         scr = self.acha(l)
         if not scr: self.aviso(n, f"{'on' if v else 'off'} '{l}' não está na tela '{self.scr}'"); return
         k = self.key(scr, l)
         if k not in self.on: self.aviso(n, f"'{l}' em '{scr}' não tem interruptor (tog)"); return
         if self.on[k] == v: self.aviso(n, f"'{l}' já está {'ligado' if v else 'desligado'}")
         self.ev(t0, "scroll", l=l, d=1.0); self.ev(t0 + 0.4, "hl", l=l); self.ev(t0 + 0.6, "focus", l=l, d=0.8)
-        self.ev(t0 + 1.6, "tap", l=l, tg=1, d=0.6); self.ev(t0 + 1.75, "tog", k=k, v=v, d=0.45); self.on[k] = v
+        self.ev(tq + 1.6, "tap", l=l, tg=1, d=0.6); self.ev(tq + 1.75, "tog", k=k, v=v, d=0.45); self.on[k] = v
         r = self.row(scr, l) or {}
         for j, outro in enumerate(r.get("junto", [])):     # interruptores que mudam junto (ex.: Share With App Developers)
             k2 = self.key(scr, outro); self.ev(t0 + 2.3 + 0.2 * j, "tog", k=k2, v=v, d=0.45); self.on[k2] = v
@@ -261,6 +262,8 @@ class Linha:
                 if verbo == "go" and n in self.CORTE and (k, v) == next((x for x in acoes if not x[1].startswith("card ")), None) and arg in self.T and not self.T[arg].get("alias"):
                     self.mostra(ini - 0.4, arg)            # o celular entra num corte: já na tela certa, sem mostrar o caminho
                 elif verbo == "corta":                       # corte seco para a tela, sem mostrar o caminho
+                    cs = self.CENA.get(n)                    # cinema-longo: a troca cai no corte da cena, não depois dele
+                    if cs: x = min(cs, key=lambda c: abs(c - t)) if sinc else cs[0]; t = x - 0.02 if abs(x - t) < 1.6 else t
                     if arg in self.T: self.mostra(t, arg)
                     else: self.aviso(n, f"tela '{arg}' não existe")
                 elif verbo == "go": t = self.vai(t, arg, n)
@@ -327,6 +330,7 @@ def main():
         for f in json.loads(Path(pecas).read_text(encoding="utf-8"))["frases"]:
             Linha.PAL[f["n"]] = [(re.sub(r"[^\w'-]", "", p).lower(), t) for p, t in f.get("pal", [])]
             if f.get("corte"): Linha.CORTE.add(f["n"])
+            if f.get("cenas"): Linha.CENA[f["n"]] = f["cenas"]
     telas, extra = carregar_telas(v)
     G = Linha(v, linhas, F, telas, extra); ev = G.gerar()
     resumo_arq = W / f"video{v}" / "resumo.json"

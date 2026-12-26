@@ -68,6 +68,7 @@ for i, c in enumerate(C):
         cam = []
         for k in range(N):
             y = next((q for q in f["y"][k:k + 9] if q is not None), None)
+            if y is None and "topo" in c["arg"]: y = 90   # "fone topo": a câmera fica na barra do alto
             if y is None: y = conteudo(c["id"], f["m"][k])
             s = (z if c["lado"] != "meio" else z * 1.02) if y is None else min(1.52, z * 1.42) if c["lado"] != "meio" else z * 1.62
             meio, alt = 1080.0, 1292 * s; cy = meio + 40 if y is None else meio - (y - 1292) * s
