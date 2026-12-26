@@ -23,3 +23,6 @@
 *.tar.gz
 *.bundle
 .env
+__pycache__/
+walt/motor-iphone/eventos-v*.json
+walt/video*/pecas.json

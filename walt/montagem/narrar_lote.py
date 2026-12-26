@@ -57,8 +57,9 @@ def nota(wav, sr, alvo):
     r = librosa.feature.rms(y=y, frame_length=1024, hop_length=320)[0]; on = np.where(r > 0.06 * r.max())[0]
     buraco = float(np.diff(on).max() * 0.02) if len(on) > 1 else 9.0
     ritmo = len(y) / 16000 / max(len(alvo.split()), 1)
-    prob = max(0, 0.93 - texto) * 10 + max(0, 0.72 - sim) * 10 + max(0, buraco - 1.3) * 2
-    if len(alvo.split()) > 8: prob += max(0, ritmo - 0.50) * 10 + max(0, 0.26 - ritmo) * 20
+    piso = 0.72 if len(alvo.split()) >= 16 else 0.66 if len(alvo.split()) >= 8 else 0.58   # frase curta mede baixo mesmo com a voz certa
+    prob = max(0, (0.93 if len(alvo.split()) > 14 else 0.88) - texto) * 10 + max(0, piso - sim) * 10 + max(0, buraco - 1.3) * 2
+    if len(alvo.split()) > 8: prob += max(0, ritmo - 0.66) * 10 + max(0, 0.26 - ritmo) * 20
     return prob, dict(texto=round(texto, 3), voz=round(sim, 3), buraco=round(buraco, 2), seg_palavra=round(ritmo, 3), ouvido=ouvido)
 
 rel = SAIDA.parent / "confere.json"; res = json.loads(rel.read_text()) if rel.exists() else {}
@@ -67,9 +68,12 @@ for tent in range(TENT):
     ordem = sorted(fila, key=lambda n: len(falas[n]))
     refazer = []
     for k in range(0, len(ordem), LOTE):
-        g = ordem[k:k + LOTE]; torch.manual_seed(1 + 1000 * tent + (k if tent else 0) + (7 if pedidas else 0))
+        g = ordem[k:k + LOTE]
+        # teto de tamanho: se uma linha não acha o fim, o lote inteiro esperava até 170 s de áudio (12,5 tokens por segundo)
+        teto = int(max(len(falas[n].split()) for n in g) * 0.62 * 12.5) + 40
+        torch.manual_seed(1 + 1000 * tent + (k if tent else 0) + (7 if pedidas else 0))
         wavs, sr = m.generate_voice_clone(text=[falas[n] for n in g], language=["English"] * len(g), voice_clone_prompt=P * len(g),
-            max_new_tokens=int(12.5 * (4 + 0.55 * max(len(falas[n].split()) for n in g))))   # uma linha que não termina não prende o lote inteiro
+                                       max_new_tokens=teto)
         for n, w in zip(g, wavs):
             q = np.zeros(int(sr * 0.25), np.float32); w = np.concatenate([q, w.astype(np.float32), q])
             pr, d = nota(w, sr, falas[n])

@@ -1,0 +1,44 @@
+{
+ "_doc": "Gerado por walt/roteiros/fechar.py a partir das marcas [walt: ...] do roteiro. antes = toca antes da linha; no_lugar = substitui a narra\u00e7\u00e3o da linha.",
+ "antes": {
+  "140": [
+   "v08/fala-112"
+  ]
+ },
+ "no_lugar": {
+  "44": [
+   "v08/fala-104",
+   "v08/fala-097"
+  ]
+ },
+ "qr_em": [
+  "v08/fala-097"
+ ],
+ "fundo_painel": "#1d3a2a",
+ "cenas_busca": {},
+ "cenas_extra": {},
+ "filmes": {
+  "30": [
+   [
+    "YourPerm1951",
+    501
+   ],
+   [
+    "HowtoGoP1954",
+    527
+   ]
+  ],
+  "111": [
+   [
+    "Sleepfor1950",
+    384
+   ]
+  ],
+  "112": [
+   [
+    "YourPerm1951",
+    423
+   ]
+  ]
+ }
+}

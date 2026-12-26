@@ -244,7 +244,7 @@ class Linha:
                 self.ev(ini - 0.2, "card", c="qr"); self.ev(ini + 6.8, "card", c=None)
             if n < com_a[0]:
                 continue
-            if n == com_a[0] and not any(k in ("go", "home", "root", "lockdemo") or (k == "a" and v.split()[0] in ("go", "home", "root", "lockdemo")) for k, v in acoes):
+            if n == com_a[0] and not any(k in ("go", "home", "root", "lockdemo") or (k == "a" and v.split()[0] in ("cut", "go", "home", "root", "lockdemo")) for k, v in acoes):
                 self.mostra(ini - 0.4, "settings")
             if n > com_a[-1]: continue
             t = max(a0, self.livre)
@@ -265,6 +265,8 @@ class Linha:
                 elif verbo == "corta":                       # corte seco para a tela, sem mostrar o caminho
                     if arg in self.T: self.mostra(t, arg)
                     else: self.aviso(n, f"tela '{arg}' não existe")
+                elif verbo == "cut":                    # corte seco para a tela, sem navegar (cold open)
+                    self.mostra(ini - 0.3, arg); t += 0.1
                 elif verbo == "go": t = self.vai(t, arg, n)
                 elif verbo == "root" and n in self.CORTE: self.mostra(ini - 0.4, "settings")      # o celular entra num corte: já na lista de Ajustes
                 elif verbo == "root":
@@ -344,9 +346,14 @@ def main():
                  palco_ini=round(G.ini, 3), palco_fim=round(G.fim, 3), tempos="pecas.json" if pecas else "estimados")
     if os.environ.get("FUNDO_IMG"):     # fundo = miolo da oficina desfocada; cartões translúcidos que somem nas bordas
         dados["fundo"] = f"url('file://{os.environ['FUNDO_IMG']}') center/1920px 2160px"
-        vidro = "linear-gradient(90deg,rgba(8,14,28,0),rgba(8,14,28,.88) 9%,rgba(8,14,28,.88) 91%,rgba(8,14,28,0))"
+    if (dados["fundo"] or "").startswith("url"):
+        vidro = "linear-gradient(90deg,rgba(8,14,28,0) 0%,rgba(8,14,28,0.05) 2%,rgba(8,14,28,0.18) 4%,rgba(8,14,28,0.42) 7%,rgba(8,14,28,0.64) 10%,rgba(8,14,28,0.8) 14%,rgba(8,14,28,0.86) 18%,rgba(8,14,28,0.86) 82%,rgba(8,14,28,0.8) 86%,rgba(8,14,28,0.64) 90%,rgba(8,14,28,0.42) 93%,rgba(8,14,28,0.18) 96%,rgba(8,14,28,0.05) 98%,rgba(8,14,28,0) 100%)"
         dados["card"] = vidro
-        for c in cartoes.values(): c["fundo"] = vidro
+        borda = "linear-gradient(90deg,transparent 0%,#000 7%,#000 93%,transparent 100%)"
+        for c in cartoes.values():
+            f = c.get("fundo") or ""
+            if not f or f.startswith("radial-gradient(110%"): c["fundo"] = vidro      # cartão escuro comum
+            else: c["fundo"] = f"{f};-webkit-mask-image:{borda};mask-image:{borda}"     # ilustração com cor própria: some nas bordas
     arq = M / f"eventos-v{v}.json"; arq.write_text(json.dumps(dados, ensure_ascii=False), encoding="utf-8")
     print(f"v{v}: {len(ev)} eventos, palco {G.ini:.1f}–{G.fim:.1f} s ({(G.fim - G.ini) / 60:.1f} min), tempos {'do pecas.json' if pecas else 'ESTIMADOS'}")
     for a in G.avisos: print("  AVISO", a)
