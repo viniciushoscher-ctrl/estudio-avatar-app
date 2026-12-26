@@ -31,15 +31,18 @@ def trecho(k,i=0,j=None,maxs=.34):
     return np.concatenate(out),[(p[0],mp[min(len(mp)-1,max(0,int(p[1]*100)-a))]) for p in w[i:j+1]],t0,t1
 SEQ=[]
 def poe(nome,k,i=0,j=None,g=.3): SEQ.append((nome,k,i,j,g))
+def clp(c):   # v04/fala-022#If~love: do "If" até o "love" (os dois opcionais)
+    c,_,q=c.partition('#');q,_,z=q.partition('~');k='w'+c[-3:];i=acha(k,q) if q else 0
+    return k,i,next(p for p,x in enumerate(W[k]) if p>=i and x[0].strip('.,?!').lower()==z.lower()) if z else None
 def acha(k,t): return [p for p,x in enumerate(W[k]) if x[0].strip('.,?!').lower()==t.lower()][0]
 for z,c in enumerate(C.get('abre',[])): c,_,q=c.partition('#');k='w'+c[-3:];poe(f'W1{"abc"[z] if z else ""}',k,acha(k,q) if q else 0,g=0 if not z else .25)
 for n,l in enumerate(R,1):
     s=str(n);p=re.search(r'\[pausa: ([\d.]+)\]',l);pa=min(2.2,float(p[1])) if p else 0
     novo='[virada: nova parte' in l
-    for z,c in enumerate(C['antes'].get(s,[])):
-        c,_,q=c.partition('#');k='w'+c[-3:]
+    for z,c0 in enumerate(C['antes'].get(s,[])):
+        c,_,q=c0.partition('#');k='w'+c[-3:]
         if n==C.get('eu'): poe(f'W{n}',k,acha(k,"I'm"),acha(k,'Walt'),.45)
-        else: poe(f'W{n}{"abc"[z] if z else ""}',k,acha(k,q) if q else 0,g=.35)
+        else: poe(f'W{n}{"abc"[z] if z else ""}',*clp(c0),g=.35)
     if s in C['no_lugar']:
         for z,c in enumerate(C['no_lugar'][s]): poe(f'{n}{"abc"[z] if z else ""}','w'+c[-3:],g=.35)
         continue

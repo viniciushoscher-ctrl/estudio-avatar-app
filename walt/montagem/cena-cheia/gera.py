@@ -15,6 +15,8 @@ if falta:
         E[P[k]]=r[0].clone(); print('emb',k,round(time.time()-t,1),flush=True)
         if j%15==14 or k==falta[-1]: torch.save(E,emb+'.t');os.replace(emb+'.t',emb)   # retoma se a máquina reiniciar
     del p;gc.collect()
+E=torch.load(emb,mmap=True)   # lidos do disco só na hora de usar: com 300 textos na memória o modelo passava a ser relido e cada imagem triplicava de tempo
+gc.collect()
 p=Flux2KleinPipeline.from_pretrained(M,text_encoder=None,tokenizer=None,torch_dtype=torch.bfloat16)
 p.vae.to(memory_format=torch.channels_last);_d=p.vae.decode;p.vae.decode=lambda z,*a,**k:_d(z.contiguous(memory_format=torch.channels_last),*a,**k)
 for k,v in P.items():

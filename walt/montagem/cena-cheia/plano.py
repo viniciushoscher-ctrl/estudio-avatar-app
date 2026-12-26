@@ -46,6 +46,7 @@ for nome in T:
             s=dict(tipo='img',src=k[1],mov=k[2] if len(k)>2 else 'in',z0=1.0,txt=txt)
             us=sum(x.get('src')==k[1] for x in S);s['z0']=[1.0,1.16,1.3,1.1][us%4]
             if tit and not jap and '›' not in tit and not txt: x,_,b=tit.partition('  ');s['txt']=[dict(html=f'<i>{x}</i>{b}' if b else x,at=.1,pos='be',tam=.95 if len(b)<26 else .8)];jap=True
+        elif tipo=='s': s=dict(tipo='seq',src=os.path.abspath(f'seq/{k[1]}.mp4'),txt=[]);jap=True   # abertura de capítulo animada, com o título dentro
         elif tipo=='a': s=dict(tipo='film',src=k[1],s=k[2],txt=txt)
         elif tipo=='f':
             cam=k[1];nf+=1;bg=bgs[nf%len(bgs)]
@@ -91,14 +92,14 @@ for i,s in enumerate(O):
     m=re.match(r'(\d+)([a-z]?)$',str(s.get('nome',''))) if s['tipo']=='walt' else None
     if m and m[1] in _N:
         c=_N[m[1]][ord(m[2])-97 if m[2] else 0].rstrip('*')
-        if c in('v08/fala-097','v06/fala-053'): O[i]=dict(tipo='carta',ini=s['ini'],fim=s['fim'],id=s['id'],g=dict(k='q'),bg=next(x['src'] for x in reversed(O[:i]) if x['tipo']=='img'),txt=[])
+        if c in('v08/fala-097','v06/fala-053','v07/fala-075','v04/fala-007','v05/fala-029'): O[i]=dict(tipo='carta',ini=s['ini'],fim=s['fim'],id=s['id'],g=dict(k='q'),bg=next(x['src'] for x in reversed(O[:i]) if x['tipo']=='img'),txt=[])
 json.dump(O,open('shots.json','w'))
 sys.argv=['x'];sys.path.insert(0,RA+'/motor-iphone');import painel
 from pathlib import Path
 Lm=[re.sub(r'\[a: (card|reveal|stamp)[^\]]*\]|\[qr\]','',l) for l in R];F={};u=0
 for n in range(1,len(R)+1):
     d=T.get(str(n));F[n]=(d['ini'],d['fim']) if d else (u,u+.01);u=F[n][1]
-telas,extra=painel.carregar_telas(V);G=painel.Linha(V,Lm,F,telas,extra);ev=G.gerar()
+telas,extra=painel.carregar_telas(V);G=painel.Linha(V,Lm,F,telas,extra);ev=G.gerar() if any('[a:' in l for l in Lm) else []   # vídeo sem telas de iPhone navegadas
 def ajusta(ev,f='ajuste.json'):
     """ajuste.json: mapa [t0,t1,n0,n1,filtro?] leva os eventos desse trecho para outro; poe [t,op,tela]; tira [t,op]. Serve para a tela não chegar depois da fala."""
     if not os.path.exists(f): return ev
