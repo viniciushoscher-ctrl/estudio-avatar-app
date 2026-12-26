@@ -34,7 +34,7 @@
 9 . walt v07/fala-082 "Walt Harper<small>Walter Harper Tips</small>"
 9+ . qr v07/fala-075
 10 . img porao in "<small>THE BASEMENT</small>Before you<br><b>leave home</b>"
-10 :message fone "It’s got<br><b>your name</b> on it"
+10 :message fone "It’s got your<br><b>name</b> on it"
 10 :problem img m_celular_susto in "“A problem<br><b>with your card</b>”"
 10 :give img chave_mesa in "“We’ll give<br><b>your room away</b>”"
 11 . img homem_esperto in "It gets<br><b>smart people</b>"
@@ -69,7 +69,7 @@
 17 . img papel_balcao in "A good one<br><b>won’t say it</b>"
 17 :write img papel_balcao dir z1.15 "She’ll <b>write it</b><br>and slide it"
 18 . img w_balcao in "“Would you give me<br><b>a different one?</b>”"
-18 :write lista pedir 2
+18 :write lista pedir 1
 18 :sorry img w_calma in "Don’t be<br><b>sorry</b>"
 18 :two lista pedir 2
 19 . img janela_cortina in "Not the<br><b>ground floor</b>"
@@ -388,7 +388,7 @@
 117 :nine#1 numero 911 "<b>and that’s all</b>"
 118 . img w_pergunta dir z1.15 "“If I’m sick,<br><b>what do I push?</b>”"
 118 :paper img bloco_abajur in "Lean it<br><b>on the lamp</b>"
-119 . img ext_and9 esq z1.25 "<small>NINTH FLOOR</small><b>Two in the morning</b>"
+119 . img ext_and9 in "<small>NINTH FLOOR</small><b>Two in the morning</b>"
 119 :Cecil's img c_escuro in "Cecil’s light<br><b>is off</b>"
 119 :asleep img quarto_lua dir z1.15 "You’re<br><b>asleep</b>"
 119 :phone img fone_quarto esq z1.25 "The phone<br><b>rings</b>"
@@ -527,40 +527,40 @@ w_segredo = Tight portrait of the man leaning toward the camera with one hand be
 w_olha_cima = The man stands in a white tiled hotel bathroom and looks straight up at the ceiling with one finger pointing up, seen from a low angle.
 w_cofre = The man crouches in front of a small open gray metal safe inside a closet and presses its door with a doubtful face.
 w_sapato = The man proudly holds up one brown leather shoe in his hand like a trophy, hotel room behind him, big smile.
-w_telefone = The man sits on the edge of a hotel bed and talks into one cream corded telephone receiver, friendly smile, daylight.
+w_telefone = The man sits on the edge of a hotel bed and holds one single cream telephone receiver to his left ear, his right hand rests on his knee, friendly smile, daylight.
 w_serio = Tight portrait of the man looking straight into the camera with a serious caring face, warm dim light.
 w_dois = Waist-up portrait of the man holding up two fingers with a friendly smile, looking at the camera, plain teal wall behind him.
 w_armario = The man in a gray t-shirt stands in the dark inside a closet between hanging coats with a confused funny face, light from behind.
 w_da_sapato = The man half asleep on a bed holds out one brown shoe toward a cream telephone receiver, eyes almost closed, comic, dark room with one lamp.
 w_cama_fone = The man sits up in a bed at night with one cream telephone receiver at his ear, sleepy polite smile, messy hair, one small lamp.
 w_conta = The man sits at his own kitchen table at home and looks at a sheet of paper with a frustrated face, a telephone beside him, blurred print.
-c_retrato = Portrait of an 80-year-old elevator operator with white hair, a burgundy uniform with brass buttons and a round pillbox cap, proud gentle smile, inside an old wood-paneled elevator with brass trim, warm light.
-c_alavanca = An 80-year-old elevator operator with white hair, a burgundy uniform with brass buttons and a round pillbox cap holds the brass hand lever of an antique elevator and looks up, seen from the side, wood paneling, warm light.
-c_banquinho = An 80-year-old elevator operator with white hair, a burgundy uniform with brass buttons and a round pillbox cap sits on a small wooden stool in the corner of an old elevator with his hands on his knees, content smile.
-c_grade = An 80-year-old elevator operator with white hair, a burgundy uniform with brass buttons and a round pillbox cap pulls the folding brass gate of an antique elevator closed with one white-gloved hand, seen through the gate.
-c_desconfiado = An 80-year-old elevator operator with white hair, a burgundy uniform with brass buttons and a round pillbox cap squints sideways with a suspicious knowing look, close-up, dark wood behind him.
-c_dedo = An 80-year-old elevator operator with white hair, a burgundy uniform with brass buttons and a round pillbox cap raises one white-gloved finger like a teacher, serious wise look, old elevator behind him.
-c_abre = An 80-year-old elevator operator with white hair, a burgundy uniform with brass buttons and a round pillbox cap opens the brass gate of an antique elevator and gestures politely to step in, seen from the hallway.
-c_pizza = An 80-year-old elevator operator with white hair, a burgundy uniform with brass buttons and a round pillbox cap happily eats a slice of pepperoni pizza sitting on a small stool in an old elevator.
-c_relogio = An 80-year-old elevator operator with white hair, a burgundy uniform with brass buttons and a round pillbox cap looks at an old pocket watch in his hand, close-up, warm light.
-c_serio = An 80-year-old elevator operator with white hair, a burgundy uniform with brass buttons and a round pillbox cap holds up a flat open hand like a stop sign, very serious face, old elevator behind him.
-c_escuro = An 80-year-old elevator operator with white hair, a burgundy uniform with brass buttons and a round pillbox cap stands in a dark old elevator lit only by a faint blue light from the hallway, one finger on his lips.
-c_ri = An 80-year-old elevator operator with white hair, a burgundy uniform with brass buttons and a round pillbox cap laughs heartily with his eyes closed and one hand on his belly, old elevator, warm light.
+c_retrato = Portrait of an 80-year-old man with a wrinkled masculine face, short white hair and thick white eyebrows, who runs the elevator, in a burgundy uniform with brass buttons and a round pillbox cap, proud gentle smile, inside an old wood-paneled elevator with brass trim, warm light.
+c_alavanca = An 80-year-old man with a wrinkled masculine face, short white hair and thick white eyebrows, who runs the elevator, in a burgundy uniform with brass buttons and a round pillbox cap holds the brass hand lever of an antique elevator and looks up, seen from the side, wood paneling, warm light.
+c_banquinho = An 80-year-old man with a wrinkled masculine face, short white hair and thick white eyebrows, who runs the elevator, in a burgundy uniform with brass buttons and a round pillbox cap sits on a small wooden stool in the corner of an old elevator with dark wood walls and brass trim, hands on his knees, content smile.
+c_grade = An 80-year-old man with a wrinkled masculine face, short white hair and thick white eyebrows, who runs the elevator, in a burgundy uniform with brass buttons and a round pillbox cap pulls the folding brass gate of an antique elevator closed with one white-gloved hand, seen through the gate.
+c_desconfiado = An 80-year-old man with a wrinkled masculine face, short white hair and thick white eyebrows, who runs the elevator, in a burgundy uniform with brass buttons and a round pillbox cap squints sideways with a suspicious knowing look, close-up, dark wood behind him.
+c_dedo = An 80-year-old man with a wrinkled masculine face, short white hair and thick white eyebrows, who runs the elevator, in a burgundy uniform with brass buttons and a round pillbox cap raises one white-gloved finger like a teacher, serious wise look, dark wood walls and brass trim of an old elevator behind him.
+c_abre = An 80-year-old man with a wrinkled masculine face, short white hair and thick white eyebrows, who runs the elevator, in a burgundy uniform with brass buttons and a round pillbox cap opens the brass gate of an antique elevator and gestures politely to step in, seen from the hallway.
+c_pizza = An 80-year-old man with a wrinkled masculine face, short white hair and thick white eyebrows, who runs the elevator, in a burgundy uniform with brass buttons and a round pillbox cap happily eats a slice of pepperoni pizza on a small stool, dark wood walls and brass trim of an old elevator behind him.
+c_relogio = An 80-year-old man with a wrinkled masculine face, short white hair and thick white eyebrows, who runs the elevator, in a burgundy uniform with brass buttons and a round pillbox cap looks at an old pocket watch in his hand, close-up, warm light.
+c_serio = An 80-year-old man with a wrinkled masculine face, short white hair and thick white eyebrows, who runs the elevator, in a burgundy uniform with brass buttons and a round pillbox cap holds up a flat open hand like a stop sign, very serious face, old elevator behind him.
+c_escuro = An 80-year-old man with a wrinkled masculine face, short white hair and thick white eyebrows, who runs the elevator, in a burgundy uniform with brass buttons and a round pillbox cap stands in a dark old elevator lit only by a faint blue light from the hallway, one finger on his lips.
+c_ri = An 80-year-old man with a wrinkled masculine face, short white hair and thick white eyebrows, who runs the elevator, in a burgundy uniform with brass buttons and a round pillbox cap laughs heartily with his eyes closed and one hand on his belly, old elevator, warm light.
 c_jovem = A 1960s color photograph look: a smiling young elevator operator in his twenties with thick brown hair, burgundy uniform with brass buttons, inside a wood-paneled elevator.
-c_pensa = An 80-year-old elevator operator with white hair, a burgundy uniform with brass buttons and a round pillbox cap tilts his head and spreads his hands as if asking a simple question, friendly teasing smile, old elevator.
-c_despede = An 80-year-old elevator operator with white hair, a burgundy uniform with brass buttons and a round pillbox cap tips his round cap goodbye behind a half closed brass elevator gate, warm smile.
+c_pensa = An 80-year-old man with a wrinkled masculine face, short white hair and thick white eyebrows, who runs the elevator, in a burgundy uniform with brass buttons and a round pillbox cap tilts his head and spreads his hands as if asking a simple question, friendly teasing smile, old elevator.
+c_despede = An 80-year-old man with a wrinkled masculine face, short white hair and thick white eyebrows, who runs the elevator, in a burgundy uniform with brass buttons and a round pillbox cap tips his round cap goodbye behind a half closed brass elevator gate, warm smile.
 hd_retrato = A small cheerful woman in her seventies with a white bob haircut, pearl earrings and a yellow cardigan and a stout bald man in his seventies with a gray mustache and a brown plaid jacket stand side by side with old suitcases in a warm hotel lobby and smile at the camera, waist-up.
 d_lista = A small cheerful woman in her seventies with a white bob haircut, pearl earrings and a yellow cardigan writes in a small notebook with a pencil, very focused, hotel lobby behind her, blurred page.
-h_malas = A stout bald man in his seventies with a gray mustache and a brown plaid jacket carries four mismatched suitcases at once through a hotel entrance, red face, comic.
+h_malas = A stout bald man in his seventies with a gray mustache and a brown plaid jacket struggles to carry four mismatched suitcases at once through a hotel entrance, puffing out his cheeks, natural skin tone, comic.
 d_laptop = A small cheerful woman in her seventies with a white bob haircut, pearl earrings and a yellow cardigan sits at a kitchen table and looks closely at an open laptop seen from behind, chin up, reading through her glasses.
 d_lupa = A small cheerful woman in her seventies with a white bob haircut, pearl earrings and a yellow cardigan holds a big magnifying glass in front of an open laptop seen from behind, one eye looks huge through the lens, funny.
 d_telefona = A small cheerful woman in her seventies with a white bob haircut, pearl earrings and a yellow cardigan talks into a smartphone at her ear at a sunny kitchen window, pencil in the other hand, polite firm look.
 h_oculos = A stout bald man in his seventies with a gray mustache and a brown plaid jacket pats all his pockets at a hotel front desk looking for his eyeglasses, which sit on top of his bald head, comic.
 d_lanterna = A small cheerful woman in her seventies with a white bob haircut, pearl earrings and a yellow cardigan shines a small phone flashlight across a kitchen table in the evening with one eye squeezed shut like a detective.
-h_bolsos = A stout bald man in his seventies with a gray mustache and a brown plaid jacket sits at a kitchen table in the evening and pulls both empty trouser pockets inside out with an innocent face, comic.
+h_bolsos = A stout bald man in his seventies with a gray mustache and a brown plaid jacket stands in a kitchen in the evening, both empty white trouser pockets turned out at his hips, palms open, innocent face, comic.
 h_brilho = Close-up of a stout bald man in his seventies with a gray mustache and a brown plaid jacket wearing eyeglasses in a dark room, a bright small light reflecting as a white star in one lens.
-d_lago_foto = A small cheerful woman in her seventies with a white bob haircut, pearl earrings and a yellow cardigan takes a photo of a wide blue mountain lake with her smartphone, seen from behind, sunny afternoon.
-h_plugue = A stout bald man in his seventies with a gray mustache and a brown plaid jacket looks under a hotel desk for something, a small white phone charger in the wall behind him, puzzled face.
+d_lago_foto = One woman alone, a small cheerful woman in her seventies with a white bob haircut, pearl earrings and a yellow cardigan, holds up a smartphone to photograph a wide blue mountain lake, side view, sunny afternoon, nobody else.
+h_plugue = A stout bald man in his seventies with a gray mustache and a brown plaid jacket on his hands and knees looks under a small hotel desk for something, puzzled face, a plain wall outlet with a small white charger plugged in near the floor.
 h_espera = A stout bald man in his seventies with a gray mustache and a brown plaid jacket sits alone on the edge of a hotel bed at night staring at the closed door, hungry sad face, hands folded, comic.
 h_frigobar = A stout bald man in his seventies with a gray mustache and a brown plaid jacket kneels in front of a small open hotel refrigerator with candy bars and small bottles in his arms, looking caught.
 d_senta_cama = A small woman in her seventies with a white bob haircut in a pink nightgown sits bolt upright in a dark hotel bed with wide open eyes, messy white hair, dim blue light.
@@ -575,7 +575,7 @@ m_celular_susto = A woman in her seventies with short gray hair and a teal coat 
 m_bolsa = A woman in her seventies with short gray hair and a teal coat stands in a hotel hallway with red carpet and rummages in her open handbag, looking sideways.
 m_chapeu = A woman in her seventies with short gray hair and a teal coat in a hotel hallway slaps her forehead with an exaggerated oh-no face and turns around, comic.
 m_recua = A woman in her seventies with short gray hair and a teal coat steps backwards out of a hotel room into the bright hallway, one hand on the door frame, alert look.
-m_canta = An older woman with a towel turban and a white bathrobe sings into a hairbrush in front of a steamy bathroom mirror, joyful, comic.
+m_canta = One older woman alone with a towel turban and a white bathrobe sings into a hairbrush in a bathroom with plain white tiles, facing the camera, joyful, comic, no mirror, nobody else.
 m_fone_porta = A woman in her seventies with short gray hair and a teal coat stands in a hotel room by the closed door, one cream corded telephone receiver at her ear, watching the door.
 m_lanterna_olho = A woman in her seventies with a long gray braid and blue striped pajamas in a dark hotel room holds a glowing smartphone flashlight right beside her eye and looks around, focused.
 m_toalha = An older woman wrapped in a big white towel peeks around a bathroom door with wide eyes, comic.
@@ -586,7 +586,7 @@ m_aperta_olhos = A woman in her seventies with a long gray braid and blue stripe
 m_bocejo = A woman in her seventies with a long gray braid and blue striped pajamas yawns enormously in bed with one cream telephone receiver sliding off her ear, comic, dim lamp.
 m_olhos_fechados = A woman in her seventies with a long gray braid and blue striped pajamas sits in bed with closed eyes and a calm confident smile, one finger raised, warm lamp.
 m_dedo_boca = A woman in her seventies with a long gray braid and blue striped pajamas presses one finger on her closed lips, eyebrows raised, warm bedside lamp, close-up.
-m_vizinha = A woman in her eighties with large round glasses and a lilac nightgown sits alone in a hotel bed at night and reaches for a ringing cream telephone.
+m_vizinha = A woman in her eighties with large round glasses and a lilac nightgown sits up in a hotel bed at night and looks worried at the single cream telephone on the nightstand beside her, one lamp, nobody else.
 m_hospital_fone = A woman in her seventies in a pale blue hospital gown lies in a hospital bed with one beige telephone receiver at her ear, skeptical face, daylight.
 relogio_noite = An old round brass alarm clock on a nightstand at night with its hands at two o'clock, dim blue moonlight. Nobody in the picture.
 fone_quarto = A cream corded hotel telephone on a dark wood nightstand beside a lit small lamp at night, unmade bed behind it. Nobody in the picture.
@@ -597,15 +597,15 @@ mala_cama = An old brown leather suitcase stands closed beside a neatly made whi
 mala_corredor = A brown leather suitcase stands alone on a patterned red carpet in a hotel hallway outside a door. Nobody in the picture.
 exaustor = Looking straight up at a square white slotted ventilation grille on a white bathroom ceiling, close-up. Nobody in the picture.
 porta_ligacao = A closed plain white connecting door in the side wall of a hotel room beside a television on a dresser. Nobody in the picture.
-familia_abraco = A mother, a father and a teenage daughter hug each other in relief beside their car, evening light.
-saguao_antigo = A grand old hotel lobby full of people with suitcases, brass, marble and red carpet, several of them turn their heads and look, warm light.
+familia_abraco = A husband and wife in their forties hug each other in relief beside their car, both faces clearly visible, two people only, evening light.
+saguao_antigo = 1960s scene: a grand hotel lobby with ladies in dresses and hats and men in suits carrying old leather suitcases, brass, marble and red carpet, several of them turn their heads and look, warm light.
 hospede_abajur = A guilty looking man in a raincoat tiptoes out of a hotel lobby with a big table lamp badly hidden under his coat, comic.
 corredor_longo = A very long quiet hotel hallway with many closed doors, patterned red carpet and wall lamps. Nobody in the picture.
 cartao_mala = Close-up of an open brown suitcase with neatly folded clothes and one blank cream card tucked in the lid pocket. Nobody in the picture.
-dedo_botao = An older finger with a red polished nail reaches for round brass elevator buttons without numbers, close-up.
+dedo_botao = An older finger with a red polished nail presses one single plain smooth round brass push button on a blank brass elevator panel, no engraving, close-up.
 bolo_casamento = A tall white wedding cake with fresh flowers on a table under string lights. Nobody in the picture.
 porao = A dim hotel basement with brick walls, pipes, old trunks and one hanging lamp. Nobody in the picture.
-chave_mesa = A plain white plastic key card on a dark wooden bedside table beside a small lamp, close-up. Nobody in the picture.
+chave_mesa = A plain blank white rectangular plastic card, the size of a credit card, lies flat on a dark wooden bedside table beside a small lamp, seen from above, close-up. Nobody in the picture.
 homem_esperto = A distinguished older man with a bow tie and a tweed jacket in a library stares at his smartphone with his mouth open, alarmed.
 pesquisadores = Three young researchers in a dark office lean toward a computer monitor seen from behind, serious faces lit by the screen.
 computador_saguao = An old desktop computer with a dark screen on a small table in a quiet hotel lobby corner beside a plant. Nobody in the picture.
@@ -613,7 +613,7 @@ mao_cartao2 = Close-up of an older hand passing a plain blank dark green card ac
 piscina = A sparkling blue hotel swimming pool with white loungers and palm trees, bright noon. Nobody in the picture.
 hotel_dia = A tall cream colored old hotel building without any signs under a blue sky, trees in front. Nobody in the picture.
 recepcionista = A cheerful young woman clerk with a neat dark bun and a green blazer behind a hotel front desk speaks loudly with open arms.
-homem_jornal = A man in a gray suit and hat sits in a lobby armchair and peeks over the top of a wide open newspaper with narrowed eyes, blurred print.
+homem_jornal = A man in a gray suit and hat sits in a lobby armchair and peeks with narrowed eyes over the top edge of a wide open newspaper that hides his chest, the paper is far out of focus, only soft gray blur on it, no headlines.
 relogio_parede = A large round vintage wall clock on a wood-paneled wall in a hotel lobby, low angle, late afternoon light. Nobody in the picture.
 mao_anel = Close-up of an older woman's hand with a sparkling diamond ring resting on a wooden hotel desk.
 papel_balcao = A young woman clerk in a green blazer quietly slides a small folded white paper across a wooden hotel desk with one finger, close-up on hands and smile.
@@ -621,18 +621,18 @@ janela_cortina = A hotel room window with a heavy green curtain half pulled back
 corredor_fim = The dark far end of a hotel hallway around a corner with a humming ice machine and one flickering lamp. Nobody in the picture.
 dois_cartoes = Two plain blank cards on a dark wooden desk, a gold one in front and a gray one behind, side view, warm light. Nobody in the picture.
 cofrinho_corrente = A pink piggy bank wrapped in a thick steel chain with a padlock on a wooden table. Nobody in the picture.
-amendoins = A small glass jar of peanuts and a candy bar in plain silver foil on a hotel tray, close-up. Nobody in the picture.
-calendario = A plain wall calendar with an empty grid and several days crossed out in red pencil, no letters. Nobody in the picture.
+amendoins = A small glass jar of peanuts and a plain chocolate bar half out of blank silver foil without any wrapper on a hotel tray, close-up. Nobody in the picture.
+calendario = Extreme close-up of a blank paper grid of empty white squares on a wall, four squares in a row crossed out with a red pencil, nothing else. Nobody in the picture.
 geladeira_vazia = An open kitchen refrigerator almost empty, with one egg and one lemon, cold light. Nobody in the picture.
 martelo = A wooden judge gavel on a dark desk beside thick law books without titles, warm light. Nobody in the picture.
 conta_dedo = Close-up of an older finger moving down a long white paper bill on a hotel desk, print completely blurred.
 vaga_vazia = One empty parking space between parked cars in a plain hotel parking lot, gray morning. Nobody in the picture.
 pe_alca = Close-up of a foot in a brown leather shoe stepped through the strap of a travel bag on a marble lobby floor.
 cartoes_prato = A small silver dish full of blank cream business cards on a wooden hotel desk beside a brass bell. Nobody in the picture.
-casal_perdido = An older couple stands lost on a city street corner at night, looking in opposite directions, colorful blurred lights.
+casal_perdido = A tall bald older man with a gray beard in a brown jacket points down a dark city street at night, next to him a short older woman in a green coat holds a folded map, puzzled, colorful blurred lights.
 hoteis_iguais = Three nearly identical beige hotel buildings in a row along a road at dusk, no signs. Nobody in the picture.
 taxista = A friendly taxi driver with a flat cap turns around in his seat and takes a small blank card from an older hand.
-irmao_porta = A confused older man in a hat pushes a key card at a hotel room door again and again, scratching his head, comic.
+irmao_porta = Seen from behind: an older man in a hat and blue shirt stands in front of a closed wooden hotel room door and holds a small blank white card up to the door lock.
 vulto_corredor = The dark silhouette of a man stands still far behind in a long hotel hallway with red carpet, backlit, suspenseful.
 homem_passa = An ordinary man in a polo shirt walks past with a small suitcase in a hotel hallway and nods politely.
 porta_fechada = A solid dark wooden hotel room door, closed, brass handle, no number, warm wall lamp beside it. Nobody in the picture.
@@ -646,8 +646,8 @@ cofre_armario = An open hotel closet with wooden hangers, an ironing board and a
 embaixo_cama = View along the carpet into the dark space under a hotel bed, a line of light on the far side. Nobody in the picture.
 aeromoca = A confident flight attendant in her fifties with silver hair and a navy uniform with a red scarf pulls a small suitcase through an airport.
 garrafa_rola = A clear plastic water bottle without a label rolls across the carpet beside a hotel bed, low angle. Nobody in the picture.
-lencol_canto = Close-up of older hands pulling back the corner of a white sheet to show the seam of a mattress near a wooden headboard.
-pimenta = Ground black pepper spilled on a clean white cloth, close-up, a small pepper shaker beside it. Nobody in the picture.
+lencol_canto = Close-up of one single older hand pulling back the corner of a white sheet to show the seam of a mattress near a wooden headboard, only one hand in the picture.
+pimenta = Tiny specks of finely ground black pepper scattered on the seam of a clean white cloth, macro close-up. Nobody in the picture.
 fechadura_perto = Close-up of a brass hotel door handle and lock on a dark wooden door edge, a hand with a white plastic card near it.
 mao_macaneta = Close-up of an older hand gripping a brass door knob on a white door, warm light.
 trava_quebrada = Close-up of a broken metal door bar lock hanging loose from one screw on a hotel door. Nobody in the picture.
@@ -655,9 +655,9 @@ homem_caixa = A man in plain gray work clothes with a cap stands in a hotel hall
 toalhinha = A folded small white washcloth on the edge of a clean hotel sink, morning light. Nobody in the picture.
 toalha_trava = Close-up of a white washcloth wound tightly around the metal bar lock on the inside of a hotel door. Nobody in the picture.
 calco = A brown rubber wedge doorstop pushed under a dark wooden door on a carpet, close-up. Nobody in the picture.
-calco_sino = A gray wedge doorstop with a small shiny brass bell on it lies on a carpet, close-up. Nobody in the picture.
+calco_sino = A slim gray rubber doorstop wedge pushed under a white door on a carpet, a small shiny brass bell tied on top of it, close-up. Nobody in the picture.
 criancas_portas = Two laughing children in pajamas run through an open connecting door between two hotel rooms.
-vizinho_ouvido = A strange man with a mustache presses his ear to a white door and listens, seen from the side, dim room.
+vizinho_ouvido = One strange man with a mustache presses his ear flat against a matte painted wall and listens, one palm on the wall, seen from the side, dim room, no mirror, nobody else.
 porta_malas = A folding luggage rack with a heavy suitcase on it stands in front of a closed white connecting door. Nobody in the picture.
 malas_caem = Suitcases and a metal luggage rack tumble over in front of a white door, clothes flying, motion blur. Nobody in the picture.
 ladrao_pontas = A burglar in a striped shirt and a black eye mask tiptoes along a hotel hallway with his shoes in his hand, comic.
@@ -680,13 +680,13 @@ fosforo = Extreme close-up of one wooden match with a red head on a dark table. 
 relogio_banheiro = A small black square digital clock with a blank dark face on a white bathroom shelf next to a shower, out of place. Nobody in the picture.
 quarto_lua = A dark quiet hotel room at night, a made bed with a sleeping shape under the blanket, blue moonlight through the curtain.
 brilho_escuro = One tiny sharp white star of light glints in a completely dark hotel room, faint outlines of furniture and a mirror. Nobody in the picture.
-gato_varanda = Two glowing cat eyes shine in the dark under a wooden porch, a flashlight beam from the side. Nobody in the picture.
+gato_varanda = A black cat crouches in the dark under a wooden porch at night, only its two round eyes shine bright, wide shot. Nobody in the picture.
 tv_acesa = A television with a blurred green ball game glows in a dim empty hotel room with a made bed. Nobody in the picture.
-celular_brilho = A smartphone lies face down on a dark table and its small camera lens reflects a bright white point of light, close-up. Nobody in the picture.
+celular_brilho = Macro close-up of the round camera lens of a plain black smartphone on a dark table, the glass lens reflects one bright white point of light. Nobody in the picture.
 relogio_vira = Close-up of an older hand turning a small bedside clock around to face the wall.
 relogio_gaveta = An older hand puts a small bedside clock into an open nightstand drawer.
 chapeu_relogio = A brown felt hat hangs over a small clock on a hotel nightstand. Nobody in the picture.
-quarto_toalhas = A hotel room where every lamp, picture, clock and the television is covered with white towels, absurd and funny. Nobody in the picture.
+quarto_toalhas = A bedside table in a hotel room: a white bath towel is draped over the whole lamp and another white bath towel hangs over the whole television screen beside it, everything hidden under towels, absurd and funny. Nobody in the picture.
 casal_dorme = An older couple sleeps peacefully side by side in a big white bed, soft morning light.
 casa_lago = A cozy wooden lake house with a porch and rocking chairs beside a calm lake, summer morning. Nobody in the picture.
 camera_porta = Close-up of a small round doorbell camera beside a blue front door, daylight. Nobody in the picture.
@@ -703,11 +703,11 @@ farmaceutica = A friendly pharmacist woman in a white coat looks at a smartphone
 papel_bolso = Close-up of an older hand sliding a small folded white paper into the pocket of a coat.
 calcada_ajuda = A kind passerby kneels beside an older man sitting on a city sidewalk and supports his back, daylight.
 cartao_sapato = Close-up of an older hand slipping one plain blank gray card into a brown leather shoe.
-jantar = An older couple happily eats supper at a small restaurant table with candles.
+jantar = A bald older man with a gray beard and a blue shirt laughs across a small restaurant table with a candle, a woman with short blond hair sits opposite with her back to the camera, evening.
 placa_porta = A plain red door hanger without any text hangs on the brass handle of a dark hotel door, light under the door. Nobody in the picture.
 toalha_dura = A stiff white bath towel stands upright by itself like a statue on a bathroom floor, absurd, comic. Nobody in the picture.
-chaves_duas = Close-up of two identical plain white plastic key cards in an open older palm.
-cartao_chave = A small folded blank paper sleeve with a plain white plastic key card half inside on a wooden desk. Nobody in the picture.
+chaves_duas = An open older hand holds two plain blank white rectangular plastic cards, each the size of a credit card, fanned out, close-up.
+cartao_chave = A plain blank white rectangular plastic card, credit card size, sticks halfway out of a small blank paper sleeve on a wooden desk, close-up. Nobody in the picture.
 papel_rasga = Close-up of older hands tearing a small white paper in half.
 homem_carro_laptop = A man in a baseball cap sits in a parked car at night and types on a laptop, his face lit blue by the screen.
 casa_escura = A family house at night with all windows dark and rolled newspapers on the lawn. Nobody in the picture.
@@ -722,7 +722,7 @@ cardapio_chao = A colorful pizza flyer without letters, with a big picture of a 
 pizza = A huge steaming pepperoni pizza with melted cheese on a wooden board, close-up. Nobody in the picture.
 golpista_fone = A thin man in a sleeveless undershirt at a messy kitchen table at night talks into a smartphone at his ear and smiles warmly, notepad in front of him.
 caixa_vazia = An open completely empty pizza box on a hotel bed, sad light. Nobody in the picture.
-homem_corredor_papeis = A thin man in a hooded jacket walks down a hotel hallway and pushes colorful flyers under the doors, seen from behind.
+homem_corredor_papeis = A man in a black hoodie bends down in a hotel hallway and pushes a sheet of paper under a closed wooden door, bare walls, seen from behind.
 golpista_moto = A thin man in sunglasses rides a shiny red motorcycle with a huge grin, sunny road, comic.
 frigobar = A small open hotel refrigerator with small bottles and candy bars glowing in a dark room, a tiny red light inside. Nobody in the picture.
 geladeira_remedio = A small clean open white refrigerator with only two small medicine boxes without labels in it, on a hotel table. Nobody in the picture.
@@ -736,7 +736,7 @@ bombeiro = A firefighter in full gear gently helps an older woman in a wheelchai
 criado_quatro = A hotel nightstand at night with a pair of eyeglasses, a white key card and a smartphone, a pair of slippers on the floor beside it. Nobody in the picture.
 luz_banheiro = A dark hotel room at night with a bathroom door almost closed, a warm strip of light falls across the carpet. Nobody in the picture.
 luzinha = A small glowing warm night light plugged into a wall near the floor in a dark room, close-up. Nobody in the picture.
-biscoito = One round chocolate chip cookie on a small kitchen scale. Nobody in the picture.
+biscoito = A single chocolate chip cookie on a small plain steel kitchen scale without buttons, white background. Nobody in the picture.
 farol = A white lighthouse shines its beam over a dark sea at night. Nobody in the picture.
 banheira = A shiny white hotel bathtub with a high edge, wet tiles, a folded towel on the floor in front. Nobody in the picture.
 barra_parede = A sturdy steel grab bar on a white tiled bathroom wall beside a shower, close-up. Nobody in the picture.
@@ -750,7 +750,7 @@ telefonista = A young woman clerk in a green blazer with a headset sits at a hot
 peru = Ancient stone terraces and green misty mountains in Peru, morning light. Nobody in the picture.
 entregador_jornal = A cheerful boy on a bicycle throws a rolled newspaper toward a row of houses, early morning.
 golpista_anota = Close-up of a thin man's hand quickly writing on a notepad at a messy table at night, smartphone wedged at his ear, blurred writing.
-mao_desliga = Close-up of an older hand putting a cream telephone receiver down on its cradle, warm bedside lamp.
+mao_desliga = Older hand puts the receiver back on an old cream rotary telephone on a hotel nightstand, warm lamp light, close-up.
 recep_noite = A young woman clerk in a green blazer at a hotel front desk at night talks into a telephone with a surprised concerned face, green lamp.
 cartao_verso = Close-up of an older hand turning over a plain blank dark green card with a black stripe on its back.
 cartao_tesoura = Scissors cut a plain blank gray card in two, close-up, wooden table.
@@ -845,7 +845,7 @@ Bossa_Antigua -17
 Dewdrop_Fantasy -17
 
 [listas]
-pedir = What you <b>ask for</b> | A different room, on paper | Not the ground floor, not the top | Near the elevator | Second or third floor
+pedir = What you <b>ask for</b> | A different room, on paper | Not the ground floor, not the top | Second or third floor | Near the elevator
 porta = Every time you <b>come in</b> | The deadbolt | The bar
 olhe = Where you <b>look</b> | The vent, up high | The smoke alarm | The clock by the bed
 achou = If you <b>find one</b> | Don’t touch it | Get dressed, get your bag, get out | Call the police first | Then the desk
