@@ -1,0 +1,130 @@
+1: i m02 in "Somebody is~*reading your email*" / And@ i m52 lento "New password?" / they'd@ i m31 in "They *keep reading*" / I'll@ i m30 in "Here’s how to~*catch them*"
+2: i m21 in "*3:12 AM*" / She@ i m02 lento / In@ i m05 in "Everything looked~*normal*"
+3: i m04 in / One@ f alvo "One little *rule*" / It@ i m06 in / and#1@ i m38 in
+4: f alvo "*Not hers*"
+5: i m52 dir / And@ i m06 dir / because@ i m18 in "A rule needs~*no password*"
+6: i m07 in "Mailbox *checkup*" / Eight@ p exame 0 "*8 tests*" / And@ i m23 in "Number *4*:~nobody checks it"
+7: i m73 in "“The doctor will~*see you now*”"
+8: i m09 in / most@ i bi1 in "Most come out~*healthy*" / So@ i m54 lento / It's@ i m08 in "Just a *checkup*"
+9: i m10 lento "Why your *email*?" / Because@ i m30 lento "“*Forgot* your~password?”" / You@ f C "" / It@ i m01 in / Whoever's@ i m11 in "A new key~to *everything*"
+10: i m11 dir / He's@ i m10 in "*All* the keys" / So@ i f12 dir / And@ i m10 dir "And nobody~at the *desk*"
+11: i m12 in "Think what’s *in there*" / The#1@ i b16 dir "*Pharmacy*. Taxes." / The#2@ i m14 lento "The days you’ll~be *away*" / Nobody@ i m12 dir "Your *whole life*,~one drawer"
+12: i m13 in "Write *1 to 8*" / After@ t "*H* = healthy|*S* = sick" / We're@ i m08 dir "Fix *nothing* yet" / And@ i m54 dir "Next to~*Helen’s*"
+13: i m13 lento / If@ i m08 lento "Not sure? *?*" / I've@ i m73 lento "“Did you *look*?”" / Then@ i m09 dir "That’s a *hope*"
+14: i m14 in "You’d *notice*,~right?" / But@ i m18 lento "A good spy doesn’t~*move the furniture*" / So@ i m14 dir
+15: i m08 in "The *symptoms*" / A@ t "Friends get *odd emails*|A bill *stops coming*|Mail *already opened*|A *code* you didn’t ask for"
+16: i m15 in "A *code* you~didn’t ask for" / People@ i b11 lento / It's@ i m15 dir "A *knock*~on the door" / It@ i f03 in / That's@ i g09 lento "The *second lock*~held"
+17: i m16 in "“We wrote you~*3 times*”" / And@ i m16 dir "“No, you *didn’t*”" / And#1@ i m05 dir "*Both* were right" / We'll@ i m41 lento
+18: i m17 in / She@ i m16 lento "She blamed~*the bank*" / She#1@ i m17 dir / She#2@ i m17 lento "…and *herself*" / The@ i m04 dir "Nobody blames~*a burglar*"
+19: i m09 lento "<i>TEST 1</i>Who’s in the *room*?" / If@ f L "Tap *your picture*" / Then@ f alvo "Manage your~*Google Account*" / and@ f R "*Security*"
+20: i m28 lento "Same page~on a *computer*" / You@ f L "" / Sometimes@ f R "“Security &~*sign-in*”" / It's@ i m52 in
+21: f alvo "*Your devices*" / And@ f L / Read@ i m19 in "*Point* to each one" / That's#2@ i m20 in
+22: f alvo "Can’t *point* to it?~That’s an *S*" / Helen's@ i m19 dir "She pointed~to *3*" / The@ f L "" / She#1@ i m21 lento "“Not *up*~at that hour”"
+23: f alvo / So@ f L "Tap it.~Check *last used*" / If@ i m20 dir
+24: f L / Same@ f alvo / And@ i a31 dir "Your *grandson’s*~old phone?" / It@ i a31 lento "Not a *spy*…"
+25: i m22 in "Sold for *$15*" / For@ i m22 dir / If@ i m22 lento
+26: i m58 lento "Throw him *out*?" / But@ i a28 dir "*Wait.*" / If@ i m23 dir "The *window*~is still open" / Write@ i m13 dir
+27: i m24 in "<i>TEST 2</i>The *night notes*" / It@ f alvo "Recent security~*activity*" / It'll@ f L "" / And@ f R "“Was this *you*?”"
+28: f alvo / You@ i m19 lento "Yes, *it was me*" / What@ i m30 dir "What you~*can’t explain*" / Hold@ i m21 dir
+29: f L "*3:12* New sign-in" / And#1@ f alvo "*3:14* Recovery~email changed" / Two@ i m21 in "*2 minutes*" / He#1@ i m18 dir / He#2@ i m25 lento
+30: i m26 in / This@ i m18 lento "He plans to~*come back*" / So@ i m25 in "A spare *key*~on a nail" / And@ i m52 dir
+31: i m28 dir "Another *little place*" / Open@ i m20 lento / In@ t "Open *Gmail*|Scroll to the *bottom*|Last account activity|*Details*" / It@ i m30 lento
+32: i m27 in "Don’t worry about~the *town*" / Mine@ i m27 dir / What@ i f03 lento "A *different country*…" / or@ i m02 dir "…or while you~were *in bed*"
+33: f L "" / Before@ i m21 lento "Look at the *clock*" / Where@ i m27 lento / When@ i e13 lento
+34: i m23 in "Nobody checks~*these*" / And@ i m20 in "Use a *computer*" / Because@ i a25 lento / The@ i j08 lento "They left it~*off the menu*"
+35: i m28 in "Borrow your~*daughter’s*" / When@ i m28 lento "Then *sign out*" / I@ i m29 in "*Not* the hotel’s" / This#1@ i bg1 lento
+36: i m06 lento "<i>TEST 3</i>The *copy machine*" / Up@ f L "The *gear*~top right" / And@ f alvo / Most@ f R ""
+37: f L / General@ t "General|Labels|Inbox|Accounts|*Filters*|*Forwarding*" / You're@ i m30 dir "Looking *breaks nothing*"
+38: f alvo "It should say~*nothing*" / If@ i m06 in "*Every* letter,~copied" / Before@ i a11 lento
+39: i m31 dir / He#1@ i m21 lento / He's@ i m31 in "Delivered like~*a magazine*" / And@ f R ""
+40: f alvo / Helen's@ i m32 in "*hmarsh* + 4 numbers" / She@ i m17 lento "“That’s *me*…”" / He'd@ i m32 dir "It *looked* like her" / Read@ f L "*Every* letter"
+41: f alvo / You@ i m56 in "Your *own* address?" / That's@ i m57 lento "That’s *healthy*" / So@ i m13 in "Is it *mine*?~Do I *use* it?"
+42: f L "*iCloud.com*" / There's@ f alvo "Forward my~*email to*" / And@ f R "" / That's@ i m20 dir "*Hardly anybody*~knows"
+43: f alvo / If@ i m38 dir / and#1@ i m41 dir "Copied. Then *gone*." / That's@ i m33 lento "Not a *leak*…" / That's#1@ i m33 in "…a *hole*~in the boat"
+44: i m34 in "*Other* mailboxes" / look@ t "*Forwarding*|*Rules*|*Filters*" / If@ i m62 in "“Is my mail being~*forwarded*?”"
+45: i m62 lento "Use the number~on *your bill*" / Don't@ i m35 in "The crooks’~*fishing hole*" / They'd@ i f16 lento
+47: i m37 in "<i>TEST 4</i>The *little helper*" / Same@ f L / Now@ i m36 in "He *sorts*~your mail" / If@ i m42 in / I've@ i g07 lento
+48: f alvo / Some@ i m37 dir / If@ i m36 dir "Into a *drawer*?~Good" / It's@ i m39 lento "*Out of the house*?~Look."
+49: f alvo "From *the bank*:~delete it" / And@ i m05 lento / They@ i m37 lento / He@ i m39 in / and#1@ i m38 in "Into the *fire*"
+50: i m01 lento "No news is~*good news*?" / Not@ i m01 dir "*Not here*" / If@ i m05 in / that@ i m13 lento "*Silence*~is a symptom"
+51: i m40 in "To buy *time*" / If@ i m16 dir / He#1@ i m40 dir "Happy. *Busy*." / for@ i b03 lento "*3 more weeks*"
+52: f alvo / So@ i m31 lento / And@ i m39 dir / All@ f L "All that in~*one line*"
+53: i m41 in "Look in the *Trash*" / Rules@ f R "Kept for~*30 days*" / That's@ i m41 dir / It@ i m56 dir
+54: f L "Read them~*out loud*" / If@ t "*Forward*|*Delete*|*Mark as read*" / Watch@ f alvo "" / And@ i m42 dir "Garden club?~*Leave it*"
+55: f L / For@ i m57 in "Zero is *healthy*" / And@ f alvo / If@ i m30 lento "If *this*,~then *that*"
+56: i m28 lento "A nice little *test*" / Have@ i m56 in "Subject:~“*invoice*”" / And@ i m56 lento "Subject:~“*password*”" / Then@ i m05 dir / If@ i m39 dir
+57: p exame 4 "*Halfway*" / If@ i m64 lento / And@ i m43 in "Just a man…" / He's@ i m43 dir "…in his *socks*"
+58: i m44 in "The next 4:~*keys*" / If@ i m46 lento
+59: i m45 in "<i>TEST 5</i>The *secretary*" / Go@ f alvo "Grant *access*" / This@ i m45 dir / It@ f L ""
+60: f alvo "Should be~*nobody*" / And@ f L "*Reply-to*" / If@ i m39 lento / You'd@ i m50 dir "You’d think they~got *rude*"
+61: f alvo / It@ f L "*Your* name.~*Your* address." / If@ i m04 lento / Take@ f R "Tap *delete*"
+62: p exame 5 "Helen’s first *H*" / But@ i m47 in / Sometimes@ i j29 lento "Someone *you know*" / Or@ i m19 dir
+63: i m46 in "They *set it up*?" / When@ i m52 in "*Change* the password" / It@ i m46 dir "It’s *not*~an insult" / And@ i m47 dir
+64: i m47 lento "Don’t start~with a *fight*" / You@ f R "" / you#1@ i m52 lento / ready@ i m47 in "Then, a cup~of *tea*" / It's@ i m05 lento "It’s *your* mail"
+65: i m44 dir "<i>TEST 6</i>Apps with a *key*" / Back@ f L / It's@ f alvo "Third-party~*apps*" / And@ f R ""
+66: f alvo / It@ i m48 in / But@ i m12 lento "It reads~*all of them*" / She@ i m48 dir "For *$1* off soup"
+67: f alvo / Which@ i m49 in "Which *movie star*~are you?" / And@ f L "“Sign in to~*see*…”" / That@ i m12 dir "Paid with~her *mailbox*"
+68: f L "" / You've@ i m44 lento "The app’s gone.~The *key* isn’t" / So@ f alvo "Remove~*access*" / If@ i m57 dir
+69: i m13 dir / If@ f R "" / I@ i a19 lento "Opened since~*Easter*?" / And#1@ i bg6 in "*Subscribe*"
+70: i m25 dir "<i>TEST 7</i>The way *back in*" / Someday@ i m17 dir / And@ f L / So@ f alvo "*Whose*~are they?"
+71: i m50 in "It rang in~*their kitchen*" / There's@ i m50 lento / So@ i b14 in "A number you~*answer today*"
+72: f alvo "Can you~*open it*?" / A@ i m34 dir / closed@ i m70 lento "Closed for~*10 years*" / That@ i m51 in "A ladder that~*stops halfway*"
+73: f alvo "*Him* again" / That's@ i m21 dir / If@ i m52 dir / he'd#1@ i m18 dir "He’d walk~*right back in*" / Every@ i m17 lento
+74: i m17 in "Changed it~*9 times*!" / And@ i m54 in "“He’s a *genius*”" / He's@ i m25 in "He has the~*spare key*" / All@ i m25 dir
+75: i m52 in "<i>TEST 8</i>The *second lock*" / Is@ f alvo / If@ f L "" / The@ i m53 lento "Your phone~*says yes*" / If#1@ f R "Off? That’s an *S*"
+76: i f03 dir "He *may* have~your password" / He@ i m67 in "*Bought* it" / But@ i m53 in "Not your~*phone*" / That's@ i m53 dir
+77: i m54 lento "A *nuisance*?~No." / On@ f R "It *remembers* you" / I've@ i m53 lento "Twice *all year*"
+78: p exame 1 "Helen: *1 of 8*" / She@ i m54 in "“How long~have I *got*?”" / I@ i m73 dir "“Until *suppertime*”"
+79: i m13 in "Not *foolish*" / It's@ i m25 lento "*Hidden* pages" / You've@ i m64 dir
+80: i m08 dir "<i>THE MEDICINE</i>*Order* is everything" / If@ i m55 in "He *undoes*~each one" / So@ i m13 lento / First@ i m19 dir "1. A device~you *trust*"
+81: f alvo "2. A *new*~password" / Not@ i m56 lento / And@ f L "" / The@ i b12 lento / Long@ t "*Long*|Used in *one* place"
+82: i m09 in "*Good news*" / You@ i b03 dir "No more~*90 days*" / When@ i m18 in "Only if somebody’s~*been in*" / After@ i m77 in "Good for *years*"
+83: i m57 in "*4 or 5* words" / Not@ i m57 dir "*Not* those!" / Look@ i m77 lento "Pick *your own*" / And@ i b19 in / He's@ i m31 dir "He can’t open~*the drawer*"
+84: i m58 in "3. *Throw him out*" / Go@ f alvo "*Sign out*" / If@ f L "*All* of them" / The@ i m13 dir
+85: f alvo "“Don’t *recognize*~something?”" / It'll@ f L "" / He@ i m58 dir / Look@ i m77 dir "Look *twice*"
+86: i m59 in "4. Close the~*window*" / Turn@ f alvo "Disable~*forwarding*" / Delete@ f L "Delete *his* rules" / Take@ i m48 lento / That's@ i m23 lento "New lock,~*open window*"
+87: i m60 in "First, a~*picture*" / If@ i m16 lento "Your *evidence*" / Then@ f alvo ""
+88: f alvo "5. *Your* number" / Your@ i m28 in / And@ f L "6. The~*second lock*" / A@ i m53 dir "“Is this *you*?”"
+89: i m53 in "That code is~*for you*" / It#0@ i f16 in "*Not* for a man~on the phone" / If@ i b20 dir / Hang@ i b21 lento "*Hang up*"
+90: i a11 dir "*Backup* codes" / They're@ i e16 lento / Print@ i d15 in "*Print* them" / Don't@ i m61 in "The key is~*inside* the safe" 
+91: i m62 in "2 calls:~*the bank*" / A@ i m62 dir "Anything *new*?" / And@ i f12 lento / And#1@ i b16 lento "Then *one a day*"
+92: i j52 in "Money *missing*?" / Report@ i m62 lento "*ReportFraud*~.ftc.gov" / And@ i j52 dir "*IdentityTheft*~.gov" / That@ i j95 lento
+93: i m56 in "2. Your *friends*" / He@ i m06 dir "He *has* your~address book" / So@ i m56 dir "“That *wasn’t me*”" / But@ i m63 in
+94: i m63 lento "“Pick up some~*gift cards*?”" / And@ i m63 dir / What@ i m40 lento "Retired for~*9 years*" / But@ i m63 in
+95: p exame 8 "*8 out of 8*" / It'd@ i h01 in "*40 minutes*~and tea" / She@ i m64 in
+96: i m64 dir / It@ i m17 in / It's@ i m65 in "They turned on~*the light*"
+97: i m15 lento "Password *doesn’t*~work?" / Don't@ i m17 dir / And@ i b20 lento / For@ i m35 dir "Gmail has *no*~phone number" / If@ i f16 dir "One of *his friends*"
+98: i m20 in "*Forgot password*" / Do@ i bg3 lento "*At home*" / That@ i m77 in "It knows~*the house*" / Answer@ i m13 in / And@ i b03 lento "Told to *wait*?~Wait"
+99: f L "*iforgot*~.apple.com" / And@ f alvo "Recovery~*Contact*" / They@ i e23 lento / They#1@ i m28 dir "They just hold~*the ladder*"
+100: i m18 dir "How did he~*get in*?" / We@ i m30 in / But@ i m66 in "*3* doors" / And@ i m66 dir
+101: i m67 in "1. The *old*~password" / He@ i f09 lento "Same *key*" / That's@ i m52 lento / Not@ i m69 lento / Your@ i m52 in "It *doesn’t share*"
+102: i m05 dir "2. We *give* it" / You@ i m01 in "“Your mailbox~is *full*”" / And@ i m30 lento "Looks *just right*" / Hardly@ i m17 lento
+103: i m68 in "*Never* from~a link" / When@ i m68 lento / You're@ i bg1 dir "You’re *already*~in there!" / You@ i m68 dir
+104: i m29 dir "3. Somebody else’s~*computer*" / You@ i m69 in / And@ i m69 dir "*Still warm*"
+105: f L "Back to *test 1*" / It@ f alvo "Sign out~*from here*"
+106: i m70 in "An *old* mailbox?" / And#1@ i m70 dir / And#2@ i m34 lento / So@ i m08 in "Check it~or *close* it"
+107: i m62 dir "*Tell* everybody~first" / Give@ i b03 in "*One month*" / Whenever@ i m56 lento
+108: i m48 lento / then@ i m71 in "Turn out~the *light*"
+109: i m12 in / Think@ i m04 in "Only *an hour*?" / Did@ i j37 lento "Your *license*?"
+110: i j52 lento "Your *tax* papers?" / They're@ t "Open *Sent*|Search “*license*”|Search “*tax*”|Save, then *delete*"
+111: i m41 lento "Empty the *trash*" / I@ i m12 dir / Both@ i m30 dir / It'd@ i m72 in "A *wallet*~on a bench"
+112: i m20 in "*Update* it" / If@ i m30 lento "A *strange*~program?" / have@ i j29 dir
+113: i m14 lento / if@ i m15 in "The fellow in~*the closet*"
+114: i m73 in "*You’re* the doctor" / Say@ i m08 dir "Healthy or *sick*?" / Patient@ f alvo "h.marsh…"
+115: i m32 lento "*Sick.*" / Patient#0@ i m09 lento "Patient *2*" / There's@ i m36 lento / And@ i m37 in
+116: i m37 dir "*Healthy!*" / Patient@ i m42 lento "Patient *3*" / You@ i m53 lento / garden@ i m40 dir
+117: i m15 dir "That’s a *fever*" / It@ i g09 lento "Stuck at the~*second lock*" / But@ i m42 dir "*Change* it now" / And@ f alvo "Patient *4*"
+118: i m47 in "*Ask* first" / If@ i e06 lento / And@ i m30 in "Nobody’s? *Sick*" / You'd@ i m73 lento
+119: i m08 lento "The *follow-up*" / Look@ t "Who’s *signed in*|*Forwarding*|*Rules*" / That's@ i b03 dir "*3 minutes*,~4 times a year" / I@ i m74 in
+120: p exame 0 "The *whole* exam"
+121: p exame 1 "Your *devices*"
+122: p exame 2 "Was that *you*?"
+123: p exame 3 "It should be *empty*"
+124: p exame 4 "Read *out loud*"
+125: p exame 5 "*Nobody* but you"
+126: p exame 6 "Take back~the *keys*"
+127: p exame 7 "*Your* phone"
+128: p exame 8 "2-Step: *ON*"
+129: i m75 in "A *real* letter" / It@ i m75 dir / It#2@ i m76 lento "*Terribly* dull" / She@ i m76 in
+130: i m13 dir "Which one~had the *S*?" / Don't@ i bg6 in "Just the *number*"
+131: i m59 dir "Close the *window*" / and@ i m77 in "Doctor’s *orders*"

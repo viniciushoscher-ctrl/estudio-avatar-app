@@ -1,0 +1,123 @@
+{
+ "antes": {
+  "1": [
+   "v07/fala-069<Don't>link"
+  ],
+  "7": [
+   "v04/fala-022<I'm>Walt"
+  ],
+  "16": [
+   "v07/fala-080"
+  ],
+  "34": [
+   "v07/fala-085<First>it"
+  ],
+  "54": [
+   "v05/fala-043"
+  ],
+  "79": [
+   "v05/fala-044"
+  ],
+  "103": [
+   "v05/fala-030<No>wait"
+  ],
+  "121": [
+   "v07/fala-081"
+  ],
+  "140": [
+   "v08/fala-112<Let>below"
+  ]
+ },
+ "no_lugar": {
+  "44": [
+   "v05/fala-035",
+   "v05/fala-029"
+  ]
+ },
+ "desde": {
+  "7": "Get"
+ },
+ "qr_em": [
+  "v05/fala-029"
+ ],
+ "nome_em": "v04/fala-022",
+ "partes": {
+  "1": [
+   "bh2",
+   "bh1"
+  ],
+  "30": [
+   "bh2",
+   "bh3"
+  ],
+  "61": [
+   "bh3",
+   "bh1"
+  ],
+  "80": [
+   "bg3",
+   "bh2"
+  ],
+  "107": [
+   "bh2",
+   "bg1"
+  ]
+ },
+ "placares": {
+  "tres": [
+   "Met in person?",
+   "Tell the bank?",
+   "All back today?"
+  ],
+  "sete": [
+   "Don't reply",
+   "No money",
+   "No app",
+   "Bait",
+   "No lies",
+   "No fees",
+   "Report it"
+  ]
+ },
+ "paginas": [
+  1,
+  20,
+  38,
+  24
+ ],
+ "qr_corte": [
+  312,
+  200,
+  1760,
+  1760
+ ],
+ "fim_abertura": 8,
+ "golpes": {
+  "5": "longo",
+  "11": "curto",
+  "51": "curto",
+  "71": "longo"
+ },
+ "musicas": [
+  [
+   "Sincerely.mp3",
+   "Long_Note_Two.mp3"
+  ],
+  [
+   "Deliberate_Thought.mp3",
+   "Long_Note_Two.mp3"
+  ],
+  [
+   "I_Can_Feel_it_Coming.mp3",
+   "Sincerely.mp3"
+  ],
+  [
+   "Almost_New.mp3",
+   "Inspired.mp3"
+  ],
+  [
+   "Long_Note_Two.mp3",
+   "Heartwarming.mp3"
+  ]
+ ]
+}

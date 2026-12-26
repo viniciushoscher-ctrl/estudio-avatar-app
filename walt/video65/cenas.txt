@@ -1,0 +1,247 @@
+1: i e01 in "The first *13 things*" / most@ i e34 lento "Most skip the *last one*"
+2: i e02 lento / probably@ f alvo "Already *out of date*"
+3: f R "One *switch*" / thief@ i e03 in
+4: i g01 dir "*2 seconds*" / unless@ f C ""
+5: i e05 in "The *old* phone" / codes@ i e34 dir
+6: i e01 dir / The@ i e06 in / They@ i e07 in "Nobody checked~if it was *locked*"
+7: i e34 lento / It's@ i e05 dir / may@ f R "" / That's@ i e13 in "*Number 13*"
+8: p treze 0 "*13* together" / A@ i e10 in "Keep *thieves* out" / A#1@ i e15 in "Make life *easier*" / Big@ i bg6 dir
+9: i e02 dir "<i>NUMBER 1</i>Update it" / Open@ f L
+10: i e02 in / This@ f alvo / and@ i e30 dir
+11: f alvo / Now@ i e09 in "Fixes itself~*at night*"
+12: f L "Security *Responses*" / It@ i f05 in / without@ i e13 lento
+13: t "Settings|General|*Software Update*"
+14: p treze 1 "*1* of 13" / Now@ i e08 in "Keep *score*" / At@ i a32 in "Take a *picture*~at the end"
+15: i e03 in "<i>NUMBER 2</i>The *most important* one" / In@ f L
+16: f alvo
+17: i e03 dir / he@ i e10 in "He *can’t* change it" / The@ i s19_rosto in "It wants your *face*"
+18: f alvo / You'll@ i e15 dir
+19: i e07 lento / It's@ i f17 in "The *other* way around" / When@ f R
+20: i e10 dir / If@ i e11 in "Your *birthday*?" / change@ f alvo
+21: i e08 dir "*6 numbers*~only you know" / An@ i e12 in / A#1@ i e11 lento
+22: f R ""
+23: f alvo / A@ i e13 in "He doesn’t have~an *hour*" / At@ i e15 lento
+24: t "Settings|Face ID & Passcode|*Stolen Device Protection*"
+25: i bg5 in "Take your *time*"
+26: i e10 lento "Only one? *This one*."
+27: b 0 "*45 methods*~to print at home"
+28: i e14 in "<i>NUMBER 3</i>Bigger letters" / In@ f L / Turn@ f alvo
+29: f alvo / Your@ i e15 in "Your phone,~*your eyes*"
+30: t "Settings|Display & Brightness|*Bold Text*|*Text Size*" / If@ f R "Even bigger:~*Accessibility*"
+31: i e16 in "<i>NUMBER 4</i>A safe copy" / Tap@ f L / Then@ f alvo
+32: f alvo / Now@ i e09 dir / your@ i d01 in "Photos & contacts~*copied*"
+33: i e16 dir "*Nothing* is lost"
+34: f alvo / Apple@ i b07 in "*5 GB* free" / the@ i d01 dir "About *$1* a month"
+35: t "Settings|Your name|iCloud|*iCloud Backup*"
+36: p treze 4 "*4* down" / Those@ i e17 in "The *foundation*"
+37: i e18 in "<i>NUMBER 5</i>Find it" / Tap@ f L
+38: f alvo / And@ f L / If@ i e18 dir "Battery dying?~It *sends its location*"
+39: f alvo / from#1@ i e19 in
+40: f R / That@ i k12 in "Nearby iPhones~*help find it*" / It's@ i e18 lento / And#1@ i e34 dir "*13* is waiting…"
+41: i e20 in "<i>NUMBER 6</i>It can *speak* for you" / In@ f L
+42: i e21 in "Medicines.~*Allergies*." / and@ f L / Then@ f alvo / so@ i e20 dir
+43: f R "" / on@ i e20 lento
+44: f alvo / If@ i e22 in "It calls *911*~for you" 
+45: i a24 dir "<i>NUMBER 7</i>A way back in" / Tap@ f L
+46: i e23 in "Someone you *trust*" / If@ f alvo
+47: i e24 in "A *spare key*"
+48: i e23 dir / It@ i d01 lento "*2 minutes*"
+49: i e25 in "<i>NUMBER 8</i>Strangers must *say who*" / In@ f L / Find@ f alvo
+50: f alvo / Now@ i e25 dir
+51: i e26 in "Family *still rings*"
+52: f L / When@ f alvo
+53: i e29 in "<i>NUMBER 9</i>The secret button" / In@ f R
+54: f alvo / Now@ i e27 in "*Long press* = light" / In@ i e27 dir
+55: i e28 in "Or a *Magnifier*" / Your@ f R
+56: t "Settings|*Action Button*" / If@ i e08 lento
+57: i e30 in "<i>NUMBER 10</i>A healthy battery" / In@ f L
+58: f alvo / The@ i e30 lento "*More years*"
+59: f alvo / so@ i e15 dir
+60: i e31 in "<i>NUMBER 11</i>Stop the followers" / Settings@ f L
+61: f alvo / New@ i f06 in "Automatic *no*"
+62: f alvo "*Done*."
+63: i e32 in "<i>NUMBER 12</i>Private messages" / Settings@ f L
+64: f R / for@ i e32 dir
+65: f alvo / after@ i s19_rosto dir
+66: i e33 in "Cheap chargers~*damage* batteries" / Use@ i e30 dir / Cheap@ i e33 dir
+67: i e34 in "<i>NUMBER 13</i>The one~everybody *forgets*"
+68: f L
+69: f alvo / If@ i e05 dir / tap#0@ f L / Erase@ i e35 in "*Erase* it first"
+70: f alvo / or@ i e05 lento "No more *codes*"
+71: i a02 lento / It@ i d01 in "Your *pictures*…" / sometimes@ i f12 in "…even your *bank*"
+72: t "Settings|Your name|Your old iPhone|*Remove from Account*"
+73: i e35 dir
+74: i e36 in "*All 13*. Done!"
+75: p treze 13 "Take a *picture*"
+76: p treze 4 "*1–4*"
+77: p treze 7 "*5–7*"
+78: p treze 10 "*8–10*"
+79: p treze 13 "*11–13*"
+80: i f02 in "<i>PART 2</i>The leaked list" / Your@ f R ""
+81: i f01 in / says@ i f02 dir "*Hacked*" / Maybe@ i f04 in
+82: i bg4 in / Your@ f C "" / and@ i f04 dir "It’s *waiting*"
+83: i f07 in "The same *5 questions*"
+84: i f07 dir "<i>QUESTION 1</i>How would I *know*?" / Let's@ i bg2 in
+85: f L / Tap@ f alvo
+86: f L / Slide@ f alvo
+87: t "Settings|Apps|*Passwords*"
+88: i a11 in "Write it *down*"
+89: f alvo / If@ f L
+90: i f05 in "Your *night watchman*" / Your@ i f02 lento / When@ f R ""
+91: i f06 in "They stay on~*your side*" 
+92: i e12 dir "*Older* iPhones" / Go@ t "Settings|Passwords|*Security Recommendations*"
+93: f L / It's@ f alvo "The *key* icon" / It@ f C "" / Good@ i g09 in
+94: f L / Tap@ f alvo / On#1@ f R ""
+95: t "Passwords app|*Security*" / This@ f alvo "The *answer*" / Each@ f L ""
+96: i f06 dir "Empty? *Wonderful*" / Stick@ i f07 lento / because@ i f15 lento "*Question 4*…"
+97: i f04 in "<i>QUESTION 2</i>Was my iPhone *hacked*?"
+98: i f08 in "*No.*" / A@ i f02 in "The *website* was" / Your@ f R ""
+99: f alvo / Those@ i f03 in "The *urgent* ones" / That@ i f03 dir
+100: f alvo / You@ i f09 in "Same key,~*many doors*" / So@ i f09 dir
+101: f alvo / A@ i c17 in "A *name*. A *birthday*." / or@ i e11 dir
+102: t "*Leaked* first|Then *reused*|Then *easy*" / We'll@ i f07 lento / And@ i f16 in "*Question 4*~is their favorite"
+103: i f10 in / Almost@ i f10 dir "It’s *normal*"
+104: i f10 lento / That's@ b 0 "The Phone~*Security Guide*"
+105: b 1 "Print it~*at home*"
+106: b 2 "Link in the~*first comment*" / Alright@ i f07 dir "<i>QUESTION 3</i>Change them *all*?"
+107: i bg4 lento "Not *tonight*" / Start@ i f11 in "Just *two* kinds" / Your@ f alvo "*Email*" / Your#1@ i f12 in "*Money*"
+108: i f11 dir "Why *email* first?" / Because@ i f11 lento / It's@ i f09 lento "It opens~*all the others*"
+109: f alvo / Then@ f L / Your@ f R ""
+110: f L / When@ f alvo
+111: i f14 in "A long *jumble*" / You@ i e15 lento "Nothing to~*remember*" / Your@ f R ""
+112: f L "Need the *old* one?" / tap@ f alvo "Tap the account.~*Copy Password*" / Then@ i f13 in
+113: i f18 lento / It@ f R "" / and@ i g09 dir
+114: t "Passwords app|Security|The account|*Change Password*"
+115: i f13 dir "Offered a *passkey*?~Say *yes*" / A@ i s19_rosto lento / and#1@ f R ""
+116: i f08 lento / A@ i f14 dir
+117: f L "Can’t fix it?~Tap *Hide*" / But@ i f12 lento "*Never* hide~your bank"
+118: i b03 in "*One* a day" / By@ i f13 lento
+119: i f15 in "<i>QUESTION 4</i>“Can you *read me*~the code?”"
+120: i f15 lento "*Never.*" / Those@ i f04 lento "*6 numbers*" / You@ i f15 dir "Only for *you*"
+121: f alvo / Some@ f L "" / Same@ i g09 in "Same *rule*"
+122: i f13 in / a@ i a11 dir "You *type* it" / It@ i f16 dir "You *never* say it"
+123: i g09 in "The *last lock*" / The@ i f17 in
+124: i f16 in / They@ i b20 lento "“Your account~is *frozen*”" / The@ i f22 in "The *hurry*~is the trick"
+125: i f12 dir "Your bank~*won’t ask*" / Not@ i f16 lento "*Nobody* will" / If@ i b21 in "*Hang up*"
+126: f L "“Not me?”~*Don’t Allow*" / When@ i f03 lento / If@ f alvo "*Don’t Allow*"
+127: i f18 in "<i>QUESTION 5</i>My little *notebook*?"
+128: i f18 dir "It *can’t*~be hacked" / The@ i f19 in "The trouble:~*where it lives*"
+129: i f18 in / On@ i f19 dir / With@ i f18 lento "Passcode on~*page one*?"
+130: i f19 lento / A@ i f19 in / A#3@ i c01 lento / If@ i f17 dir
+131: i f20 in "A *safe* place" / Not@ i k05 in "*Not* your wallet" / And@ i f18 dir "*Never* the~passcode"
+132: i e23 lento "One *trusted* copy" / as@ i f20 dir
+133: i f21 in "Write a *hint*" / The@ i f21 dir "First *dog*…" / plus@ i d03 in "…+ *wedding* year"
+134: i e15 dir / Open@ f L / then@ f alvo
+135: f alvo / Now@ f L "" / And@ i f13 in
+136: f L "Older iPhones:~*Password Options*" / And@ i f22 dir "*Fake* site?" / so@ i f08 dir "It *won’t* fill"
+137: i f22 lento "No password?~*Stop*" / Look@ i f04 in
+138: i f23 in "A little *quiz*" / Where@ i f07 lento "Where’s the *list*?"
+139: t "Passwords › *Security*|*Email* and money|Codes: *nobody*|Notebook: *far away*|Switch stays *on*" / And#1@ i bg6 in "*Subscribe*"
+140: i g01 in "<i>PART 3</i>The thief’s setting" / Let's@ i g09 lento
+141: i g01 dir / It's@ i e04 in / But@ f C "" / Now@ i g02 in "You *can’t*~track it"
+142: f L "*Control Center*" / It's@ i g03 in "A little *remote*" / And@ i e10 in "Works even *locked*"
+143: i g08 in / so@ i g07 in "Only what~*you use*" / And@ i g09 in
+144: i g03 dir "*52* buttons" / and@ i g04 in "I use *5*" / By@ f R ""
+145: i bg2 in "<i>STEP 1</i>Open it" / Put@ f L "Top *right*~corner" / and@ f C ""
+146: f R / Wi-Fi@ f C "" / Swipe@ f L "*Swipe up*~to close"
+147: f alvo / Others@ i g04 dir / Let's@ i g08 dir
+148: i g08 in "<i>STEP 2</i>Take *out*"
+149: f alvo / Everything@ f L "" / That@ f R "*Edit* mode"
+150: f alvo "The little~*minus*" / Don't@ i g03 lento "Nothing is~*deleted*" / You're@ f L ""
+151: f R "" / Things@ i g07 dir
+152: i g05 lento "<i>STEP 3</i>*Add* yours"
+153: f alvo / A@ i g05 in "Like a *menu*"
+154: f L "" / Magnifier@ f alvo / Text@ i e14 dir "*Text Size*"
+155: i g06 in "*Alarm*" / Calculator@ i k05 dir "*Calculator*" / And@ i e30 lento "*Low Power* Mode"
+156: f alvo / If@ f L "*Search* box~at the top" / And@ i e10 lento "*Step 5*…"
+157: i g07 lento / My@ i g04 lento
+158: i g07 in "<i>STEP 4</i>*Arrange*"
+159: f L "Press~and *drag*" / Some@ f R "Pull the *corner*" / Drag@ f C ""
+160: f alvo / When@ f L "" 
+161: i g09 in "<i>STEP 5</i>*Lock* it"
+162: i e04 dir / they@ f C "" / Now@ i g02 dir "You *can’t* find it"
+163: i g09 dir / Open@ f L
+164: f alvo
+165: f alvo / Now@ i e10 in "He’s *locked out*" / You@ i s19_rosto in
+166: t "Settings|Face ID & Passcode|Allow Access When Locked|*Control Center OFF*"
+167: i g07 dir "A remote~that’s *yours*" / and#1@ i e10 dir
+168: p remoto 0 "The whole *build*"
+169: p remoto 1 "*Open* it" / Pull@ f R ""
+170: p remoto 2 "*Take out*"
+171: p remoto 3 "*Add*" / Magnifier@ f C ""
+172: p remoto 4 "*Arrange*"
+173: p remoto 5 "*Lock* it"
+174: i h01 in "<i>PART 4</i>My *Sunday* routine" / Ten@ i h03 in "*10 minutes*"
+175: i h01 dir / I@ i h03 dir / Ten@ i h11 in
+176: i h02 in / My#1@ i a18 lento / And@ i d01 in "Every *picture*"
+177: i h03 lento / Six@ p domingo 0 "*6* steps" / Grab@ i h01 lento
+178: i h08 in "Step 4: *scam texts*" / before@ i f22 in
+179: i e16 lento "<i>STEP 1</i>Saved this *week*?" / Because@ i e16 in / that@ i d01 dir
+180: f L / then@ f alvo
+181: f alvo
+182: f alvo / It@ f L "*Today* or~yesterday" / That@ i e09 in
+183: i b03 in "*2 weeks* ago?" / plug@ i e30 in "*Plug it in*" / and#0@ f alvo / Then@ i e09 dir
+184: t "Settings|Your name|iCloud|*iCloud Backup*"
+185: i h04 in "<i>STEP 2</i>*Clean* the desk" / Recipes@ i d07 in / that@ i h04 dir
+186: f L / There's@ f alvo
+187: f alvo "Press and~*hold*"
+188: f alvo / A@ i h05 in "A *clean* desk"
+189: i h03 in "<i>STEP 3</i>The report card" / How@ i e13 dir
+190: f L
+191: f alvo / Tap@ f L "Which *apps*?"
+192: i h06 in / One@ i h06 dir "*4 hours*~on a card game" / That@ f R "" / And@ i h10 lento "*Step 6*…"
+193: p domingo 3 "*Halfway*" / and@ i h01 in
+194: i h07 in "<i>STEP 4</i>*Sweep* the scams" / Open@ f L
+195: i h08 in "“Your *package*…”" / Your#1@ i h09 in "“Your *toll*…”" / Your#2@ i f16 in "“Your *account*…”" / Every@ i f22 dir "*All scams*"
+196: f L "Don’t tap~the *links*" / swipe@ f alvo "*Swipe left*"
+197: f alvo / That@ i h07 dir / so@ i f06 dir
+198: i f22 lento "Real companies~*don’t do this*" / If@ i b14 in "Call the number~on *your bill*"
+199: i h11 in "<i>STEP 5</i>A *fresh* start" / Once@ i h01 dir / It@ i h05 dir
+200: f L / and@ f alvo
+201: f alvo
+202: i h01 lento "Wait *30 seconds*" / Then@ i e29 dir "Hold the~*side button*" / You'll@ f R ""
+203: i h10 in "<i>STEP 6</i>*Wipe* it"
+204: i h10 dir "A *soft* cloth" / If@ i h10 lento / Don't@ i h05 in "*Never* spray"
+205: p domingo 0 "The whole *routine*"
+206: p domingo 1 "*iCloud Backup*"
+207: p domingo 2 "*Close All Tabs*"
+208: p domingo 3 "*Screen Time*"
+209: p domingo 4 "*Report Junk*"
+210: p domingo 5 "*Restart*"
+211: p domingo 6 "A *soft* cloth"
+212: i k12 in "<i>PART 5</i>Paying with your *phone*" / Is@ i k05 in "*Safer*~than a card?"
+213: i k02 in / and#0@ i k01 in / And@ i k05 dir
+214: i k01 dir / Now@ i k04 in "*3 seconds*" / and@ i k10 in
+215: i k12 dir "*3* checkouts" / the@ i k02 dir / the#1@ i k06 in / and#0@ i k08 in / I'll@ f R ""
+216: i k03 lento / Is@ i k04 lento "Is it *safe*?" / The@ i f12 dir
+217: i k05 lento "<i>AT HOME</i>Add your *card*" / It@ f L "The *Wallet* app" / The@ f alvo ""
+218: f alvo
+219: f alvo / Now@ i k11 lento "Card in front~of the *camera*" / The@ f L ""
+220: f L "Your bank~*confirms*" / That's@ i f13 dir / Then@ f R "" / And@ i f12 lento "Is it *safe*? Soon…"
+221: i k02 in "<i>CHECKOUT 1</i>The *grocery*" / Forty-two@ i k03 in "*$42.18*"
+222: i e29 in "Side button~*twice*" / My@ f R ""
+223: f C "" / If@ i e29 dir "Home button?~*Rest your finger*"
+224: i k04 in "*Close*. Not touching."
+225: f alvo "*Done*" / The@ i k03 dir / and#1@ i k10 dir
+226: i k03 lento / The#1@ i k04 dir "Look for~the *wave* symbol"
+227: i k06 in "<i>CHECKOUT 2</i>The *pharmacy*" / I@ f R "*2* cards"
+228: f L "Side button~*twice*"
+229: f alvo / Then@ i k06 dir
+230: f R "*Done*" / without@ i k05 lento
+231: i k08 in "<i>CHECKOUT 3</i>*Online*" / because@ i k07 in
+232: i k08 dir / I@ f alvo
+233: f alvo / I@ i e29 lento "Side button~*twice*" / it’s@ f R ""
+234: i k08 lento "*No* card number" / That's@ f R ""
+235: i k04 lento "The store *never*~sees your card" / Apple@ i f14 in "A *one-time* code"
+236: i s19_rosto in "Your face.~Your *finger*." / If@ i k09 in "A stolen *card*?~Yes." / My@ i e10 in "Your phone? *No.*"
+237: i e18 in "*Lost* it?" / you@ i e19 in "Mark it *lost*" / Your@ i k11 in "Card *safe*~at home"
+238: i k03 in / I#1@ i k11 dir
+239: p compra 0 "The *shopping* list"
+240: p compra 1 "Once, *at home*"
+241: p compra 2 "*Double-click*"
+242: p compra 3 "*Hold* it near"
+243: p compra 4 "Choose *another*"
+244: p compra 5 "*Online*"
+245: i e36 dir "Your new iPhone,~*ready*" / Thirteen@ p treze 13 "All *13*" / the@ i e10 lento / a@ i h01 lento / and#0@ i k03 in
+246: b 1 "*45 methods*~to print at home"
+247: i e06 lento "Which one did they~*forget*?" / I@ i bg6 in "Tell me *below*"

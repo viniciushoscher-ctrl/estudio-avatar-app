@@ -1,0 +1,32 @@
+{
+ "inscricao": {"antes": 22, "clipe": 2},
+ "antes": {
+  "5": ["v08/fala-113<I'm>Walt"],
+  "7": ["v04/fala-005"],
+  "9": ["v05/fala-030>go"],
+  "37": ["v06/fala-059"],
+  "43": ["v06/fala-057>me"],
+  "51": ["v05/fala-033"],
+  "70": ["v08/fala-101>you"],
+  "77": ["v04/fala-012>great"],
+  "106": ["v08/fala-103>here"],
+  "116": ["v08/fala-112"],
+  "118": ["v08/fala-113>today"]
+ },
+ "no_lugar": {"8": ["v07/fala-082", "v07/fala-075"]},
+ "qr_em": ["v07/fala-075"],
+ "nome_em": "v08/fala-113",
+ "partes": {
+  "1": ["bgr1", "bgr2"], "9": ["bgr2", "bgr1"], "15": ["bgr1", "bgr2"], "25": ["bgr1", "bgr2"], "37": ["bgr2", "bgr1"],
+  "49": ["bgr1", "bgr2"], "61": ["bgr1", "bgr2"], "72": ["bgr2", "bgr1"], "85": ["bgr3"], "96": ["bgr3"], "104": ["bgr2", "bgr3"], "112": ["bgr3", "bgr1"]
+ },
+ "placares": {"pratos": ["The parking", "The purse", "The menu", "The check", "The screen", "The pen", "The card", "The coffee"]},
+ "paginas": [1],
+ "qr_corte": [312, 200, 1760, 1760],
+ "fim_abertura": 7,
+ "golpes": {"15": "curto", "25": "curto", "37": "curto", "49": "curto", "61": "curto", "72": "curto", "85": "curto", "100": "longo"},
+ "musicas": [
+  ["Marty_Gots_a_Plan.mp3"], ["Easy_Lemon.mp3"], ["Investigations.mp3"], ["Backbay_Lounge.mp3"], ["Crinoline_Dreams.mp3"],
+  ["Marty_Gots_a_Plan.mp3", "Perspectives.mp3"], ["Easy_Lemon.mp3", "Backbay_Lounge.mp3"], ["Investigations.mp3"], ["Morning.mp3", "Private_Reflection.mp3"], ["Thinking_Music.mp3", "Perspectives.mp3"], ["Clean_Soul.mp3"], ["Wholesome.mp3"]
+ ]
+}
