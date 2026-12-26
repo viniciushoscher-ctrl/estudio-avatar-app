@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, uma conta de restaurante em papel, enorme, com uma linha miudinha circulada em vermelho e seta; à direita, Walt de guardanapo no colarinho, segurando a caneta no ar, boquiaberto. Texto vermelho gigante: "DON'T SIGN!". Sem nome de restaurante, banco ou bandeira de cartão.
 
-**Duração:** 30:47
+**Duração:** 30:49
 
 ## Descrição
 
@@ -47,5 +47,7 @@ Norm, Bea, Tammy and the other people at supper are made up. The news stories ar
 • CFPB, Lost or stolen credit card: https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-if-my-credit-card-is-lost-or-stolen-or-if-i-see-unauthorized-charges-en-29/
 • CFPB, Money missing from my bank account: https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discovered-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/
 • IRS, Tips versus service charges: https://www.irs.gov/pub/irs-news/FS-15-08.pdf
+
+🎵 Music: "Marty Gots a Plan", "Easy Lemon", "Investigations", "Backbay Lounge", "Crinoline Dreams", "Perspectives", "Morning", "Private Reflection", "Thinking Music", "Clean Soul", "Wholesome" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
 
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
