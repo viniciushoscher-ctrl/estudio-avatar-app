@@ -12,7 +12,7 @@ for(const s of L){if(so&&!so.includes(s.id))continue;if(s.id%pt!==pa)continue;
  if(s.tipo==='fone'){const N=Math.round((s.fim-s.ini)*25);let h0='',m=[],ys=[],k=-1;for(let i=0;i<N;i++){let h,y=null;
   if(s.palco){[h,y]=await q.evaluate(t=>{window.render(t);const e=document.querySelector('#hl'),a=document.querySelector('#tap');let y=null;for(const x of [e,a])if(y===null&&x.style.display!=='none'){const r=x.getBoundingClientRect();y=r.top+r.height/2}const o=e.style.opacity;if(o)e.style.opacity=1;return [document.querySelector('#phone').innerHTML,y]},s.ini+i/25)}
   else h=await p.evaluate(([o,t])=>{R(o,t);return document.body.innerHTML},[s.tela,i/25+(s.toff||0)]);
-  if(h!==h0&&s.tela.tela==='cam')await p.evaluate(()=>Promise.all([...document.querySelectorAll('#cam img')].map(i=>i.decode().catch(()=>0))));
+  if(h!==h0&&!s.palco&&(s.tela.tela==='cam'||/<img/.test(s.tela.html||'')))await p.evaluate(()=>Promise.all([...document.images].map(i=>i.decode().catch(()=>0))));
   if(h!==h0){k++;await (s.palco?q:p).screenshot({path:`${D}f${s.id}_${k}.png`,omitBackground:true});h0=h}m.push(k);ys.push(y)}
   fs.writeFileSync(`${D}f${s.id}.json`,JSON.stringify(m));fs.writeFileSync(`${D}y${s.id}.json`,JSON.stringify(ys))}}
 await b.close();console.log('quadros ok',pa)})()
