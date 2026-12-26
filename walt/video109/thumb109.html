@@ -1,0 +1,17 @@
+<!doctype html><!-- thumb do 109: abrir com ?fundo=…&walt=… (caminhos das imagens) num quadro de 1920x1080 -->
+<style>
+body{margin:0;width:1920px;height:1080px;overflow:hidden;position:relative;background:#f6f4ee;font-family:Inter}
+#f{position:absolute;inset:0;background-size:cover;opacity:.62}
+#w{position:absolute;right:-150px;bottom:-2px;height:1010px;filter:drop-shadow(0 0 22px #fff) drop-shadow(0 0 8px #fff)}
+.t{position:absolute;left:56px;font-weight:900;font-size:296px;line-height:.9;letter-spacing:-16px;color:#e4141b;-webkit-text-stroke:26px #fff;paint-order:stroke fill}
+#c{left:56px;color:#fff;background:#e4141b;-webkit-text-stroke:0;padding:8px 44px 22px 34px}
+#p{position:absolute;left:90px;top:606px;width:860px;height:900px;border-radius:120px;background:#0d1330;border:22px solid #111;box-shadow:0 20px 60px #0007}
+#i{position:absolute;left:300px;top:26px;width:260px;height:70px;border-radius:40px;background:#000}
+#h{position:absolute;left:60px;top:34px;color:#fff;font:700 50px Inter}
+#n{position:absolute;left:30px;right:30px;top:114px;height:312px;border-radius:52px;background:#fff;box-sizing:border-box;padding:22px 48px;color:#111}
+#n b{display:block;font:700 58px Inter;color:#333}#n span{font:900 158px/1 Inter;letter-spacing:-7px;position:relative;top:24px;left:44px;white-space:nowrap}#n i{font-style:normal;color:#e4141b}
+svg{position:absolute;inset:0}
+</style><div id=f></div><img id=w><div class=t style="top:36px">GET</div><div class=t id=c style="top:296px">IN!</div>
+<div id=p><div id=h>11:42</div><div id=i></div><div id=n><b>Harbor Bank: card used</b><span><i>$1,900</i></span></div></div>
+<svg viewBox="0 0 1920 1080"><path d="M170 940C160 842 400 838 540 842C720 848 852 872 842 950C832 1032 640 1050 500 1048C330 1046 186 1020 172 926" fill="none" stroke="#fff" stroke-width="30" stroke-linecap="round"/><path d="M170 940C160 842 400 838 540 842C720 848 852 872 842 950C832 1032 640 1050 500 1048C330 1046 186 1020 172 926" fill="none" stroke="#e4141b" stroke-width="17" stroke-linecap="round"/></svg>
+<script>const q=new URLSearchParams(location.search);f.style.backgroundImage=`url("${q.get('fundo')}")`;w.src=q.get('walt')</script>

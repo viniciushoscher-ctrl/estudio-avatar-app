@@ -7,7 +7,7 @@ import torch, time, os, gc
 from pathlib import Path
 from PIL import Image
 from diffusers import Flux2KleinPipeline
-M = "black-forest-labs/FLUX.2-klein-4B"; W, H = 1344, 768
+M = "black-forest-labs/FLUX.2-klein-4B"; W, H = map(int, os.environ.get("TAM", "1344x768").split("x")); RH = int(os.environ.get("REFH", 512))   # TAM=1152x656 e REFH=384: ~40% mais rápido
 nn, out = sys.argv[1], Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True); torch.set_num_threads(4)
 so = sys.argv[3].split(",") if len(sys.argv) > 3 else None; S = int(os.environ.get("SEMENTE", 0))
 TUDO = (Path(__file__).resolve().parent.parent / f"video{nn}" / "cenas.txt").read_text(encoding="utf-8"); txt = TUDO.split("[imagens]")[1].split("\n[")[0]
@@ -32,9 +32,9 @@ if falta:
 p = Flux2KleinPipeline.from_pretrained(M, text_encoder=None, tokenizer=None, torch_dtype=torch.bfloat16)
 p.vae.to(memory_format=torch.channels_last); _d = p.vae.decode; p.vae.decode = lambda z, *a, **k: _d(z.contiguous(memory_format=torch.channels_last), *a, **k)   # 3x mais rápido
 ref = Image.open(os.environ.get("REF", "/mnt/project-files/canal-walt/walt-avatar/fotos-originais/walt-07.jpg")).convert("RGB")
-w, h = ref.size; ref = ref.resize((int(w * 512 / h) // 16 * 16, 512))
+w, h = ref.size; ref = ref.resize((int(w * RH / h) // 16 * 16, RH))
 def refh():
-    im = Image.open(out / "helen_ref.png").convert("RGB"); return im.resize((int(im.width * 512 / im.height) // 16 * 16, 512))
+    im = Image.open(out / "helen_ref.png").convert("RGB"); return im.resize((int(im.width * RH / im.height) // 16 * 16, RH))
 for k in fazer:
     t = time.time(); a = dict(image=ref) if k.startswith("w_") else dict(image=refh()) if k.startswith("h_") else {}
     im = p(prompt_embeds=E[prompt(k)], height=W if "vert_" in k else H, width=H if "vert_" in k else W, num_inference_steps=int(os.environ.get("PASSOS", 4 if k[:2] in ("w_", "h_") else 3)), guidance_scale=1.0,
