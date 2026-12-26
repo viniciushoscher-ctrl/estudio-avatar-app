@@ -133,7 +133,7 @@
 86 . fone busca_cfg "The little<br><b>search box</b>"
 86 :And fone busca_vpn {hl VPN @three} "Type<br><b>V P N</b>"
 86 :And fone vpn110 {hl Free Game Booster @name} "It’s got<br><b>a name</b>"
-87 . fone vpn110 {off Status @off} "Don’t know it?<br><b>Turn it off</b>"
+87 . fone vpn110 {off Status @turn} "Don’t know it?<br><b>Turn it off</b>"
 87 :And img lixo dir z1.15 "Throw<br><b>it out</b>"
 87 :And img filho_telefone in "Your boy did it?<br><b>Call him first</b>"
 87 :It'll img relogio_longo in "It’ll be<br><b>a long one</b>"

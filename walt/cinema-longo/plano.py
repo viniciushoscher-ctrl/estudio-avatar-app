@@ -3,7 +3,7 @@
   O atraso pode ser uma palavra da fala: "letreiro"@:palavra#k (entra quando ela é dita).
   LINHA: número da fala; "20+" = depois da fala 20 (clipe do Walt que entra a mais).
   GATILHO: "." começo | ":palavra" | ":palavra#2" (3ª vez que aparece)
-  TIPO: img nome [in|lento|dir|esq] [z1.2] | fone | walt vXX/fala-NNN [só estas palavras] | qr clipe | numero 11 |
+  TIPO: img nome [in|lento|dir|esq] [z1.2] | fone [topo] | walt vXX/fala-NNN [só estas palavras] | qr clipe | numero 11 |
         placar feitos/total | duelo a b | carimbo KEEP | mapa k | lista [nome k] | guia | pausa img |
         sub nome (pedido de inscrição pronto: "+" entra depois da fala, "." entra no lugar dela; arquivos em pasta/ins)
   Um walt no meio da fala toma o lugar das palavras até a próxima cena da mesma fala."""

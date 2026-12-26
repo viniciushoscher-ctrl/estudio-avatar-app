@@ -25,7 +25,8 @@ for f in "abc":
         n = int(a.rstrip("+")); pal = limpa(L[n - 1]).split(); i = 0
         if a.endswith("+"): out.append(l); continue
         if g != ".":
-            w, _, k = g[1:].partition("#"); i, k = acha(n, w, ult.get(n, -1) + 1 - (tp != "walt" and ult.get(n) == 0 and out and out[-1].split()[2] == "walt"), pal)
+            w, _, k = g[1:].partition("#"); pula = w.endswith("++"); w = w.rstrip("+"); i, k = acha(n, w, ult.get(n, -1) + 1 - (tp != "walt" and ult.get(n) == 0 and out and out[-1].split()[2] == "walt"), pal)
+            if i is not None and pula: i, k = acha(n, w, i + 1, pal)   # "++": salta uma repetição da palavra
             if i is None: continue
             g = f":{w}" + (f"#{k}" if k else "")
         ult[n] = i; b = f"{n} {g} {tp} "

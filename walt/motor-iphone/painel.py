@@ -156,13 +156,14 @@ class Linha:
         if not scr: self.aviso(n, f"hl '{l}' não está na tela '{self.scr}'"); return
         self.rola(t0, l, 0.8); self.ev(t0 + 0.5, "hl", l=l); self.ev(t1, "hl", l=None)
     def a_tog(self, n, l, v, t0, t1):
+        ja = l.startswith("!"); l = l.lstrip("!"); tq = t0 - 0.8 * ja      # "off !Nome": toque 0,8 s mais cedo, para cena curta
         scr = self.acha(l)
         if not scr: self.aviso(n, f"{'on' if v else 'off'} '{l}' não está na tela '{self.scr}'"); return
         k = self.key(scr, l)
         if k not in self.on: self.aviso(n, f"'{l}' em '{scr}' não tem interruptor (tog)"); return
         if self.on[k] == v: self.aviso(n, f"'{l}' já está {'ligado' if v else 'desligado'}")
         self.ev(t0, "scroll", l=l, d=1.0); self.ev(t0 + 0.4, "hl", l=l); self.ev(t0 + 0.6, "focus", l=l, d=0.8)
-        self.ev(t0 + 1.6, "tap", l=l, tg=1, d=0.6); self.ev(t0 + 1.75, "tog", k=k, v=v, d=0.45); self.on[k] = v
+        self.ev(tq + 1.6, "tap", l=l, tg=1, d=0.6); self.ev(tq + 1.75, "tog", k=k, v=v, d=0.45); self.on[k] = v
         r = self.row(scr, l) or {}
         for j, outro in enumerate(r.get("junto", [])):     # interruptores que mudam junto (ex.: Share With App Developers)
             k2 = self.key(scr, outro); self.ev(t0 + 2.3 + 0.2 * j, "tog", k=k2, v=v, d=0.45); self.on[k2] = v
