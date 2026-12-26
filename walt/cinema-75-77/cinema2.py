@@ -5,6 +5,7 @@ L=json.load(open('shots.json'));T=json.load(open('tempos.json'))
 a,b=(int(sys.argv[3]),int(sys.argv[4])) if len(sys.argv)>4 else (0,len(L)-1)
 SO=os.environ.get('QUADROS')            # "0.5": só um quadro a cada x s, em jpg (conferência)
 CL='/mnt/project-files/canal-walt/walt-clipes-videos-4-a-8/'
+KIT='/mnt/project-files/canal-walt/producao/ferramentas/pedido-inscricao/'
 cv2.setNumThreads(1)
 ez=lambda x:1-(1-min(1,max(0,x)))**3
 rng=np.random.default_rng(1)
@@ -64,7 +65,7 @@ def cola(f,im,op=1.0,dy=0,z=1.0):
     r=f[y:y+s.shape[0],x:x+s.shape[1]]
     f[y:y+s.shape[0],x:x+s.shape[1]]=cv2.add(cv2.multiply(r,cv2.bitwise_not(cv2.cvtColor(s[...,3],cv2.COLOR_GRAY2BGR)),scale=1/255),s[...,:3]);return f
 # câmera do celular: centro x,y (fração da tela), escala (1 = altura 2660 px em 4K), giro em y e z (graus): início -> fim
-CAM={'base':((.31,.22,1.12,-9,-1.5),(.31,.17,1.2,-4,-.5)),'base2':((.31,.30,1.1,-9,-1.5),(.31,.27,1.18,-4,-.5)),'topo2':((.31,.72,1.15,-9,-1.5),(.31,.74,1.23,-4,-.5)),'perto2':((.31,.66,1.2,-8,-1),(.31,.67,1.3,-3,-.3)),'msg':((.31,.87,1.40,-8,-1.5),(.31,.90,1.5,-4,-.6)),'frente':((.29,.59,.95,-13,-2),(.29,.57,1.02,-6,-1)),'perto':((.33,.40,1.12,11,3),(.33,.43,1.18,5,1.5)),
+CAM={'base':((.31,.22,1.12,-9,-1.5),(.31,.17,1.2,-4,-.5)),'base2':((.31,.30,1.1,-9,-1.5),(.31,.27,1.18,-4,-.5)),'topo2':((.31,.72,1.15,-9,-1.5),(.31,.74,1.23,-4,-.5)),'perto2':((.31,.66,1.2,-8,-1),(.31,.67,1.3,-3,-.3)),'msg':((.262,.87,1.40,-8,-1.5),(.262,.90,1.5,-4,-.6)),'frente':((.29,.59,.95,-13,-2),(.29,.57,1.02,-6,-1)),'perto':((.33,.40,1.12,11,3),(.33,.43,1.18,5,1.5)),
 'soco':((.32,.44,1.05,-9,-2),(.33,.45,1.30,-4,-1)),'texto':((.5,.86,1.42,9,1.5),(.5,.90,1.54,3,.5)),'meio':((.5,.56,.92,-12,-1.5),(.5,.55,1.02,-5,-.5)),'texto2':((.31,.80,1.18,-10,-2),(.32,.84,1.27,-5,-1)),
 'notif':((.33,.55,1.12,10,2),(.33,.52,1.2,5,1)),'topo':((.5,.98,1.35,-10,-2),(.5,1.0,1.46,-4,-1))}
 def fone(f,q,cam,p,t,yy0=None):
@@ -129,6 +130,7 @@ def quadro(s,i,cap=None):
         t-=s.get('foto_ate',0)
         f=fundo(s['bg'],p,t,.55,5);n=sum(t>=x for x in s['passo']);u=max([x for x in s['passo'] if t>=x],default=-9)
         f=cola(f,png(f"fr/p{s['id']}_{n}.png"),ez(t/.3),(1-ez(t/.35))*60*K,1+.02*max(0,1-(t-u)/.2)+.02*p)
+    elif s['tipo']=='sub': return cap(i)
     else:
         f=cap(i);z=s['z']*(1+.035*p)
         if z>1: h,w=f.shape[:2];ch,cw=h/z,w/z;x0=(w-cw)/2+w*.0;y0=(h-ch)*.22;f=cv2.warpAffine(f,np.float32([[z,0,-x0*z],[0,z,-y0*z]]),(W,H),flags=cv2.INTER_LINEAR)
@@ -141,8 +143,7 @@ def quadro(s,i,cap=None):
     return f
 def walt(s):
     d=T[s['nome']];src=d['src'][0]+(s['ini']-d['ini'])
-    N=round((s['fim']-s['ini'])*FPS);r=subprocess.run(['ffmpeg','-v','error','-ss',f'{max(0,src):.3f}','-i',CL+d['chave']+'-4k.mp4','-frames:v',str(N+2),'-vf',f'scale={W}:{H}:flags=area','-f','rawvideo','-pix_fmt','bgr24','-'],stdout=subprocess.PIPE) if False else None
-    p=subprocess.Popen(['ffmpeg','-v','error','-ss',f'{max(0,src):.3f}','-i',CL+d['chave']+'-4k.mp4','-vf',f'scale={W}:{H}:flags=area','-f','rawvideo','-pix_fmt','bgr24','-'],stdout=subprocess.PIPE)
+    p=subprocess.Popen(['ffmpeg','-v','error','-ss',f'{max(0,src):.3f}','-i',(CL+d['chave']+'-4k.mp4' if d['chave'][:4]!='sub/' else KIT+'sub-'+d['chave'][4:]+'.mp4'),'-vf',f'scale={W}:{H}:flags=area','-f','rawvideo','-pix_fmt','bgr24','-'],stdout=subprocess.PIPE)
     st={'f':None}
     def cap(i):
         x=p.stdout.read(W*H*3)
@@ -155,7 +156,7 @@ if SO:
         t=np.ceil(s['ini']/passo)*passo;N=round((s['fim']-s['ini'])*FPS);tt=[]
         while t<s['fim']-.02: tt.append(t);t+=passo
         if not tt and os.environ.get('TODOS'): tt=[(s['ini']+s['fim'])/2+.2]
-        cap,pr=walt(s) if s['tipo']=='walt' else (None,None);cur=-1
+        cap,pr=walt(s) if s['tipo'] in('walt','sub') else (None,None);cur=-1
         for t in tt:
             i=min(N-1,round((t-s['ini'])*FPS))
             if cap: 
@@ -167,7 +168,7 @@ if SO:
 else:
     e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset',os.environ.get('PRE','veryfast'),'-crf',os.environ.get('CRF','19'),'-maxrate','9M','-bufsize','18M','-pix_fmt','yuv420p','-threads','3',SAI],stdin=subprocess.PIPE)
     for s in L[a:b+1]:
-        cap,pr=walt(s) if s['tipo']=='walt' else (None,None)
+        cap,pr=walt(s) if s['tipo'] in('walt','sub') else (None,None)
         for i in range(round((s['fim']-s['ini'])*FPS)): e.stdin.write(quadro(s,i,cap).tobytes())
         if pr: pr.kill()
         print(s['id'],flush=True)

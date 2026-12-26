@@ -1,9 +1,9 @@
 """mix2.py (na pasta do vídeo): voz + efeitos reais (FSD50K, CC0) + música (Kevin MacLeod, CC BY 4.0), tudo tirado do shots.json e das marcas [sfx:] do roteiro.
 Uso: mix2.py NN musica1,musica2,...   -> mix.wav e creditos-musica.txt"""
-import json,subprocess,re,sys,numpy as np,soundfile as sf
+import json,os,subprocess,re,sys,numpy as np,soundfile as sf
 from scipy.signal import butter,sosfilt,fftconvolve
 C='/home/user/cine/';NN=sys.argv[1];MUS=sys.argv[2].split(',')
-SR=48000;L=json.load(open('shots.json'));T=json.load(open('tempos.json'))
+SUB=os.environ.get('KIT_SOM','/mnt/project-files/canal-walt/producao/ferramentas/pedido-inscricao/som');SR=48000;L=json.load(open('shots.json'));T=json.load(open('tempos.json'))
 v,_=sf.read('voz.wav',dtype='float32');N=int((L[-1]['fim']+.05)*SR);v=np.pad(v,(0,max(0,N-len(v))))[:N]
 def ler(p,ini=0,d=None):
     c=['ffmpeg','-v','quiet','-ss',str(ini)]+(['-t',str(d)] if d else [])+['-i',p,'-ac','2','-ar','48000','-f','f32le','-'];return np.frombuffer(subprocess.run(c,capture_output=True).stdout,np.float32).reshape(-1,2).copy()
@@ -74,6 +74,8 @@ for n,l in enumerate(R,1):
     elif s=='ding': sino(t,-22)
     elif s=='whoosh': whoosh(t,-20)
     else: toque(t,-23)
+for k,d in T.items():     # pedido de inscrição: o som do clique já vem na hora certa dentro do arquivo do kit
+    if k.startswith('sub/'): poe(ler(f'{SUB}/{k.replace("/","-")}-clique.wav'),d['ini'],-12,'clique')
 ant=-9
 for s in L:
     t=s['ini'];q=s.get('sub',0)
