@@ -1,0 +1,36 @@
+{
+ "_doc": "Montagem do 65 com clipes genéricos do Walt (vídeos 4-8). antes = toca antes da linha; no_lugar = substitui a narração.",
+ "antes": {
+  "9": [
+   "v05/fala-030"
+  ],
+  "49": [
+   "v04/fala-012"
+  ],
+  "28": [
+   "v07/fala-075"
+  ]
+ },
+ "no_lugar": {
+  "105": [
+   "v07/fala-082"
+  ],
+  "125": [
+   "v05/fala-043",
+   "v05/fala-044"
+  ],
+  "198": [
+   "v07/fala-088"
+  ],
+  "248": [
+   "v04/fala-022"
+  ]
+ },
+ "qr_em": [
+  "v07/fala-075"
+ ],
+ "cenas_busca": {},
+ "cenas_extra": {},
+ "fundo_tom": "colorlevels=romax=0.32:gomax=0.38:bomax=0.48,eq=brightness=-0.05:saturation=0.95",
+ "laterais": {}
+}

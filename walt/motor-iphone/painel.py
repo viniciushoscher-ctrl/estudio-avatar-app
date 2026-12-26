@@ -193,10 +193,10 @@ class Linha:
         if not r:
             m = re.search(r'data-l="' + re.escape(l) + r'"[^>]*data-go="([^"]+)"', self.T[scr].get("html", "") + self.T[scr].get("over", ""))
             if m: r = {"go": m.group(1)}
-        if not r.get("go"):                    # linha sem "go": a tela que diz ser filha dela
+        acao = r.get("tapa") or (self.T[scr].get("tapa") or {}).get(l)
+        if not r.get("go") and not acao:       # linha sem "go" nem efeito próprio: a tela que diz ser filha dela
             f = next((k for k, ps in self.pais.items() if (scr, l) in [tuple(p) for p in ps] and k in self.T), None)
             if f: r = dict(r, go=f)
-        acao = r.get("tapa") or (self.T[scr].get("tapa") or {}).get(l)
         if r.get("go"):
             if r["go"] in self.T and not self.T[r["go"]].get("alias") and r["go"] not in self.pilha: self.push(t0 + 1.6, r["go"])
             else: self.vai(t0 + 1.6, r["go"], n)
@@ -244,14 +244,14 @@ class Linha:
                 self.ev(ini - 0.2, "card", c="qr"); self.ev(ini + 6.8, "card", c=None)
             if n < com_a[0]:
                 continue
-            if n == com_a[0] and not any(k in ("go", "home", "root", "lockdemo") or (k == "a" and v.split()[0] in ("go", "home", "root", "lockdemo")) for k, v in acoes):
+            if n == com_a[0] and not any(k in ("go", "home", "root", "lockdemo") or (k == "a" and v.split()[0] in ("go", "abrir", "home", "root", "lockdemo")) for k, v in acoes):
                 self.mostra(ini - 0.4, "settings")
             if n > com_a[-1]: continue
             t = max(a0, self.livre)
             for k, v in acoes:
                 verbo, _, arg = v.partition(" "); arg = arg.strip()
-                # "tap General @General#1 (a 2ª vez, como nos gatilhos)": o toque cai na palavra dita (precisa das palavras no pecas.json); as ações ficam em fila
-                m = re.search(r"\s*@([\w'-]+)(?:#(\d+))?$", arg); sinc = False
+                # "tap General @General#1 (a 2ª vez, como nos gatilhos)": o toque cai na palavra dita (precisa das palavras no pecas.json); "summary@30", sem espaço, é nome de cartão ou tela; as ações ficam em fila
+                m = re.search(r"(?:^|\s+)@([\w'-]+)(?:#(\d+))?$", arg); sinc = False
                 if m:
                     arg = arg[:m.start()]; q = [w for p0, w in self.PAL.get(n, []) if p0 == m.group(1).lower()][int(m.group(2) or 0):]
                     if q: sinc = True; t = max(t, q[0] - {"tap": 1.1, "hl": 0.3, "on": 1.5, "off": 1.5, "check": 1.5, "hold": 0.4, "corta": 0.12}.get(verbo, 0.2))
@@ -265,6 +265,7 @@ class Linha:
                 elif verbo == "corta":                       # corte seco para a tela, sem mostrar o caminho
                     if arg in self.T: self.mostra(t, arg)
                     else: self.aviso(n, f"tela '{arg}' não existe")
+                elif verbo == "abrir": self.mostra(ini - 0.1, arg); t = ini + 0.2   # corte seco (cold open): abre a tela já pronta
                 elif verbo == "go": t = self.vai(t, arg, n)
                 elif verbo == "root" and n in self.CORTE: self.mostra(ini - 0.4, "settings")      # o celular entra num corte: já na lista de Ajustes
                 elif verbo == "root":
@@ -330,6 +331,10 @@ def main():
     resumo_arq = W / f"video{v}" / "resumo.json"
     resumo = json.loads(resumo_arq.read_text(encoding="utf-8")) if resumo_arq.exists() else []
     cartoes = dict(extra.get("cartoes", {}))
+    # vídeos longos: o cartão 'summary@29' trouxe CSS de '#card-summary'; sem isto ele fica sem estilo e estraga o 'summary'
+    for cid, c in cartoes.items():
+        if "@" in cid and c.get("html"):
+            c["html"] = re.sub(rf"#card-{re.escape(cid.split('@')[0])}(?![\w@-])", f'[id="card-{cid}"]', c["html"])
     if "summary" not in cartoes:
         cartoes["summary"] = dict(tipo="lista", titulo="Let's go over it", revelar=1, itens=[[a, b] for a, b in resumo])
     # ícones que não existem
@@ -339,12 +344,12 @@ def main():
                 ic = r.get("ic")
                 if ic and not ic.startswith("L:") and not (M / "icones" / f"{ic}.png").exists() and not (M / "apps" / f"{ic}.png").exists() \
                         and ic not in DESENHADOS: G.avisos.append(f"tela {k}: ícone '{ic}' não existe")
-    dados = dict(eventos=ev, telas=telas, cartoes=cartoes, resumo=resumo, fundo=extra.get("fundo"), card=extra.get("card"),
+    dados = dict(eventos=ev, telas=telas, cartoes=cartoes, resumo=resumo, fundo=extra.get("fundo"), liso=extra.get("liso") or bool(os.environ.get("LISO")), card=extra.get("card"),
                  icones=sorted(p.stem for p in (M / "icones").glob("*.png")), apps=sorted(p.stem for p in (M / "apps").glob("*.png")),
                  palco_ini=round(G.ini, 3), palco_fim=round(G.fim, 3), tempos="pecas.json" if pecas else "estimados")
     if os.environ.get("FUNDO_IMG"):     # fundo = miolo da oficina desfocada; cartões translúcidos que somem nas bordas
         dados["fundo"] = f"url('file://{os.environ['FUNDO_IMG']}') center/1920px 2160px"
-        vidro = "linear-gradient(90deg,rgba(8,14,28,0),rgba(8,14,28,.88) 9%,rgba(8,14,28,.88) 91%,rgba(8,14,28,0))"
+        vidro = "linear-gradient(90deg,rgba(8,14,28,0) 0%,rgba(8,14,28,0.05) 2%,rgba(8,14,28,0.18) 4%,rgba(8,14,28,0.42) 7%,rgba(8,14,28,0.64) 10%,rgba(8,14,28,0.8) 14%,rgba(8,14,28,0.86) 18%,rgba(8,14,28,0.86) 82%,rgba(8,14,28,0.8) 86%,rgba(8,14,28,0.64) 90%,rgba(8,14,28,0.42) 93%,rgba(8,14,28,0.18) 96%,rgba(8,14,28,0.05) 98%,rgba(8,14,28,0) 100%)"
         dados["card"] = vidro
         for c in cartoes.values(): c["fundo"] = vidro
     arq = M / f"eventos-v{v}.json"; arq.write_text(json.dumps(dados, ensure_ascii=False), encoding="utf-8")

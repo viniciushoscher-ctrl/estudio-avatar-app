@@ -1,0 +1,12 @@
+118: l "x|0>The *magic show*,~on one page" / Take@ i botao_cel "*Take a picture*~of it"
+119: i olhos_fechados "Your eyes *can’t*~always tell"
+120: l "The *four* questions|Who's>Who’s showing me this?"
+121: l "The *four* questions|0>Who’s showing me this?|What>What do they want me to do?"
+122: l "The *four* questions|0>Who’s showing me this?|0>What do they want me to do?|Is>Is it in a hurry?"
+123: l "The *four* questions|0>Who’s showing me this?|0>What do they want me to do?|0>Is it in a hurry?|Who>Who else is saying it?"
+124: i farmaceutico "A doctor? Ask~your *own pharmacist*"
+125: i telefone_mesa "A face on a call?~*Hang up. Call back.*"
+126: i etiqueta "*No label?*~It proves nothing."
+7: i cortina / I#1@ i w_plateia "I only want to know~*I'm at the theater*" >theater
+79: i filhote / Share@ f L "“*Share this*…”" / But@ i computador "He was~*never there*" >never / And#3@ i mao_pede "*“Donate”*" >donate
+84: i casa_praia / They're@ i limoes "Always~*so clean*" >clean / And#2@ i casa_praia "“*Another family*~is asking”" >another / That's@ i relogio "It's in~*a hurry*" >hurry

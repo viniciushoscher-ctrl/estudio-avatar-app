@@ -1,0 +1,205 @@
+{
+ "inscricao": {"antes": 25, "clipe": 2},
+ "antes": {
+  "7": [
+   "v08/fala-113<I'm>Walt"
+  ],
+  "12": [
+   "v04/fala-014",
+   "v06/fala-053"
+  ],
+  "20": [
+   "v07/fala-080"
+  ],
+  "29": [
+   "v06/fala-059"
+  ],
+  "36": [
+   "v07/fala-070"
+  ],
+  "47": [
+   "v04/fala-012"
+  ],
+  "54": [
+   "v07/fala-081"
+  ],
+  "62": [
+   "v05/fala-034"
+  ],
+  "68": [
+   "v05/fala-044"
+  ],
+  "78": [
+   "v06/fala-057>me"
+  ],
+  "89": [
+   "v05/fala-030>wait"
+  ],
+  "94": [
+   "v05/fala-033"
+  ],
+  "100": [
+   "v05/fala-043"
+  ],
+  "112": [
+   "v08/fala-103>here"
+  ],
+  "128": [
+   "v07/fala-089"
+  ],
+  "129": [
+   "v08/fala-113>today"
+  ],
+  "13": [
+   "v08/fala-101>you"
+  ]
+ },
+ "no_lugar": {
+  "39": [
+   "v04/fala-007"
+  ]
+ },
+ "desde": {
+  "7": "I"
+ },
+ "qr_em": [
+  "v04/fala-007",
+  "v06/fala-053"
+ ],
+ "nome_em": "v08/fala-113",
+ "partes": {
+  "1": [
+   "b_palco",
+   "b_poltronas",
+   "b_coxia"
+  ],
+  "9": [
+   "b_palco",
+   "b_poltronas",
+   "b_coxia"
+  ],
+  "14": [
+   "b_palco",
+   "b_poltronas",
+   "b_coxia"
+  ],
+  "29": [
+   "b_palco",
+   "b_poltronas",
+   "b_coxia"
+  ],
+  "40": [
+   "b_palco",
+   "b_poltronas",
+   "b_coxia"
+  ],
+  "51": [
+   "b_palco",
+   "b_poltronas",
+   "b_coxia"
+  ],
+  "62": [
+   "b_coz",
+   "b_sala"
+  ],
+  "71": [
+   "b_palco",
+   "b_poltronas"
+  ],
+  "78": [
+   "b_coxia",
+   "b_palco"
+  ],
+  "88": [
+   "b_sala",
+   "b_coxia"
+  ],
+  "98": [
+   "b_coz",
+   "b_sala"
+  ],
+  "108": [
+   "b_coz",
+   "b_palco"
+  ],
+  "118": [
+   "b_palco",
+   "b_poltronas"
+  ]
+ },
+ "placares": {
+  "truques": [
+   "The doctor",
+   "The movie star",
+   "The bear",
+   "The news",
+   "The grandson",
+   "The whale"
+  ]
+ },
+ "paginas": [
+  1
+ ],
+ "qr_corte": [
+  312,
+  200,
+  1760,
+  1760
+ ],
+ "fim_abertura": 9,
+ "golpes": {
+  "17": "curto",
+  "30": "curto",
+  "42": "curto",
+  "52": "curto",
+  "64": "curto",
+  "72": "longo"
+ },
+ "musicas": [
+  [
+   "Marty_Gots_a_Plan.mp3"
+  ],
+  [
+   "Crinoline_Dreams.mp3"
+  ],
+  [
+   "Investigations.mp3",
+   "Perspectives.mp3"
+  ],
+  [
+   "Backbay_Lounge.mp3"
+  ],
+  [
+   "Easy_Lemon.mp3",
+   "Backbay_Lounge.mp3"
+  ],
+  [
+   "Investigations.mp3",
+   "Marty_Gots_a_Plan.mp3"
+  ],
+  [
+   "Private_Reflection.mp3",
+   "Perspectives.mp3"
+  ],
+  [
+   "Inspired.mp3"
+  ],
+  [
+   "Crinoline_Dreams.mp3",
+   "Backbay_Lounge.mp3"
+  ],
+  [
+   "Thinking_Music.mp3"
+  ],
+  [
+   "Long_Road_Ahead.mp3"
+  ],
+  [
+   "Wholesome.mp3"
+  ],
+  [
+   "Clean_Soul.mp3",
+   "Morning.mp3"
+  ]
+ ]
+}
