@@ -16,10 +16,10 @@ Tudo roda na CPU, sem custo. Rodar de dentro da pasta do vídeo, com a pasta `nu
 | som | `python ../nucleo/mix.py NN` | mix.wav (-14 LUFS) |
 | vídeo | `python ../nucleo/cinema.py 2160 saida.mp4 ID0 ID1` | trecho em 4K |
 
-- `plano.txt`: uma linha por fala; `palavra: ` prende o plano ao instante em que a palavra é dita.
+- `plano.txt`: uma linha por fala; `palavra: ` prende o plano ao instante em que a palavra é dita. `s nome` abre capítulo com a animação seq/nome.mp4.
 - Mudou o plano: rodar de novo quadros.js (os cartões são numerados pelo plano).
 - Não rodar a narração junto com a geração de imagens: falta memória.
-- `config.json`: clipes do Walt (`antes`, `no_lugar`, `abre`; `#palavra` começa o clipe nessa palavra).
+- `config.json`: clipes do Walt (`antes`, `no_lugar`, `abre`; `#palavra` começa o clipe nessa palavra, `#a~b` vai de uma palavra até antes da outra).
 
 Imagens: FLUX.2-klein-4B (Apache 2.0). Efeitos: FSD50K (CC0). Música: "I Can Feel it Coming",
 Kevin MacLeod (incompetech.com), CC BY 4.0, com crédito obrigatório na descrição.
