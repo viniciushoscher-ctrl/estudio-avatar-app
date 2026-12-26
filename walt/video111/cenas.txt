@@ -7,7 +7,7 @@
 1 :people img compras_passa esq "They walked<br><b>right by it</b>"
 2 . img w_dedo in "I’ll tell you<br><b>what it is</b>"
 2 :walk img calcada_dois lento "But first,<br>we <b>walk</b>"
-2 :before#1 img ladrao_calcada dir "He takes<br><b>a look</b> at it"
+2 :before img ladrao_calcada dir "He takes<br><b>a look</b> at it"
 2 :gives img casa_frente in "And he gives it<br><b>a score</b>"
 3 . img giz_x in "It isn’t what<br><b>they told you</b>"
 3 :An lista codigo 2
@@ -41,8 +41,8 @@
 9 . walt v05/fala-030 Alright, here we go.
 9 :We're img calcada_dois dir z1.14 "<i>STOP ONE</i>The <b>sidewalk</b>"
 9 :look img pes_calcada in "Look <b>down</b>"
-9 :Is#1 img setas_calcada in "An arrow?<br><b>A number?</b>"
-9 :It's#1 carimbo ZERO "I don’t care <b>what it says</b>"
+9 :Is img setas_calcada in "An arrow?<br><b>A number?</b>"
+9 :It's carimbo ZERO "I don’t care <b>what it says</b>"
 10 . img inglaterra_rua lento "It came from<br><b>England</b>"
 10 :papers img jornal_senhor in "It was in<br><b>all the papers</b>"
 10 :And#2 img bobby_agacha in "The police<br><b>went and looked</b>"
@@ -51,14 +51,14 @@
 11 . img w_pensa in "It doesn’t make<br><b>any sense</b>"
 11 :Dutch img dutch_hidrante in "He had to<br><b>sit down</b>"
 11 :why img ladrao_giz in "“Why would I<br><b>write it</b>?”"
-11 :had img caderno_mao in "“I had<br><b>a notebook</b>”"
+11 :had#1 img caderno_mao in "“I had<br><b>a notebook</b>”"
 11 :put img bolso_casaco in "“In my <b>pocket</b>”"
 12 . img bandeirinhas in "But there <b>is</b><br>a code"
 12 :Red's lista tintas 6
 12 :It's#1 img spray_rua dir "Same colors,<br><b>all over the country</b>"
 13 . img cerca_nova in "Your neighbor’s<br><b>new fence</b>"
 13 :number numero 811 "call <b>before you dig</b>"
-13 :And#1 img ela_fone_sala in "They can tell you<br><b>who asked for it</b>"
+13 :And#2 img ela_fone_sala in "They can tell you<br><b>who asked for it</b>"
 13 :So carimbo ZERO "And <b>a nice phone call</b>"
 14 . img adesivo_caixa in "A sticker on<br><b>your mailbox</b>?"
 14 :Peel img mao_descola in "<b>Peel it off</b>"
@@ -76,7 +76,7 @@
 17 . img ladrao_passa_casa dir "Monday,<br><b>he sees it</b>"
 17 :Thursday img ladrao_passa_chuva dir "Thursday,<br><b>it’s still there</b>"
 17 :rained img papel_molhado dir z1.14 "And it’s been<br><b>rained on</b>"
-17 :He#1 img ladrao_caderno in "He didn’t have to<br><b>knock</b>"
+17 :He#2 img ladrao_caderno in "He didn’t have to<br><b>knock</b>"
 17 :A img tigela_macarrao dir z1.14 "The noodle shop<br><b>told him</b>"
 18 . img ela_cozinha in "And you’re<br><b>in the kitchen!</b>"
 18 :You#1 img porta_fundos_uso in "You use<br><b>the back door</b>"
@@ -85,15 +85,15 @@
 18 :Once img ela_abre_porta in "Once a day,<br><b>open it and look</b>"
 19 . img malas_porta in "Going <b>away</b>?"
 19 :neighbor img vizinhas_trocam in "Find a neighbor,<br>and <b>trade</b>"
-19 :It img biscoitos in "It costs you<br><b>a plate of cookies</b>"
+19 :It#2 img biscoitos in "It costs you<br><b>a plate of cookies</b>"
 19 :So img papel_macaneta esq z1.22 "Paper on it?<br><b>Two</b>"
-19 :If img macaneta_limpa in "Clean?<br><b>Zero</b>"
+19 :If#2 img macaneta_limpa in "Clean?<br><b>Zero</b>"
 20 . sub sub-6
 21 . img punho_porta in "Now, about<br><b>the knock</b>"
 21 :hundred numero 100 "men in prison <b>for burglary</b>"
 21 :Tennessee img presos_mesa dir "Down in<br><b>Tennessee</b>"
 21 :And#2 img ladrao_sorri_porta in "The first thing<br><b>they did</b>"
-21 :and#4 img punho_porta dir z1.14 "Go up,<br><b>and knock</b>"
+21 :and#3 img punho_porta dir z1.14 "Go up,<br><b>and knock</b>"
 22 . img ladrao_sorri_porta dir z1.14 "They had something<br><b>ready</b>"
 22 :Is img kevin in "“Is <b>Kevin</b><br>home?”"
 22 :do img cortador_grama in "“Want your<br><b>yard done</b>?”"
@@ -102,25 +102,25 @@
 23 . img w_lembra in "What my <b>wife</b><br>used to do"
 23 :She'd img esconde_sofa in "Behind the<br><b>davenport</b>"
 23 :shh img esconde_sofa in z1.36 "“<b>Shh</b>,<br>he’ll go away”"
-23 :And#1 img w_nao in "The <b>worst</b> thing<br>you can do"
+23 :And#3 img w_nao in "The <b>worst</b> thing<br>you can do"
 23 :Because img ladrao_janela in "He thinks<br>it’s <b>empty</b>"
 23 :next img ladrao_lado_casa dir "Next, he goes<br><b>around the back</b>"
 24 . img panela_barulho in "<b>Make</b><br>some noise"
 24 :You#1 img ela_fala_porta in "Talk <b>right through</b><br>the door"
 24 :no lista porta 3
-24 :You#3 img seis_irmaos in "You could have<br><b>six brothers</b>"
-24 :And#1 img risca_caderno in "He puts <b>a line</b><br>through your house"
+24 :You#6 img seis_irmaos in "You could have<br><b>six brothers</b>"
+24 :And#2 img risca_caderno in "He puts <b>a line</b><br>through your house"
 24+ . placar 2/10 "How’s your <b>score</b>?"
 25 . walt v05/fala-038 Okay. Number three.
 25 :It's img garagem_vazia lento "<i>STOP THREE</i>The <b>driveway</b>"
 25 :And img dutch_olha dir z1.14 "The <b>first thing</b><br>he looked at"
-25 :Is img carro_garagem in "Is there<br><b>a car</b>?"
+25 :Is#1 img carro_garagem in "Is there<br><b>a car</b>?"
 25 :then img janela_vulto in "Then there’s<br><b>a person</b>"
 25 :never img relogio_rua in "Never one?<br>He looks at <b>the clock</b>"
 26 . img ladrao_desenho in "You think it’s<br><b>midnight</b>"
 26 :mask img lanterna_noite in "A mask, and<br><b>a flashlight</b>"
 26 :But img ladrao_calcada dir z1.14 "It was mostly<br><b>in the daytime</b>"
-26 :middle#2 img rua_bonita lento "The middle of<br><b>the afternoon</b>"
+26 :middle#1 img rua_bonita lento "The middle of<br><b>the afternoon</b>"
 27 . img medico_espera in "At the<br><b>doctor’s</b>"
 27 :That's#1 img igreja_gente dir "At <b>church</b>"
 27 :He's img casa_vazia_dentro in "He wants you<br><b>to be out</b>"
@@ -128,23 +128,23 @@
 28 :When img ela_abre_porta dir z1.14 "When does<br><b>she leave</b>?"
 28 :hair img cabeleireira in "Every <b>Wednesday</b>,<br>at ten"
 28 :thirty numero 30 "years <b>isn’t a secret</b>"
-28 :You img cabeleireira in z1.36 "<b>Go</b> and get<br>your hair done"
+28 :You#2 img cabeleireira in z1.36 "<b>Go</b> and get<br>your hair done"
 28 :I'm#1 img radio_mesa in "Leave <b>the radio</b> on"
 29 . img w_dedo dir z1.14 "Here’s a good one.<br><b>It’s free</b>"
 29 :If img chaves_gancho in "You don’t<br><b>drive anymore</b>?"
 29 :then img garagem_vazia dir z1.14 "An <b>empty</b><br>driveway"
 30 . img vizinho_tres_carros dir "He’s got<br><b>three cars</b>"
 30 :why img w_vizinho in "“Put <b>one</b><br>at my house”"
-30 :And#0 img vizinho_estaciona in "And he’ll<br><b>love it</b>"
+30 :And#1 img vizinho_estaciona in "And he’ll<br><b>love it</b>"
 30 :comes img carro_garagem dir z1.14 "It <b>comes and goes</b>"
-30 :And#2 img bomba_gas in "You never had to<br><b>buy the gas</b>"
+30 :And#5 img bomba_gas in "You never had to<br><b>buy the gas</b>"
 31 . img neve_garagem lento "After<br><b>a storm</b>"
 31 :footprint img neve_garagem in z1.36 "<b>Not one</b><br>footprint"
 31 :So img menino_neve dir "Have the boy<br><b>drive in and out</b>"
 31 :It's img folhas_porta in "Same with<br><b>the leaves</b>"
-31 :It img casa_frente dir z1.14 "Like <b>somebody<br>lives there</b>"
+31 :It#2 img casa_frente dir z1.14 "Like <b>somebody<br>lives there</b>"
 32 . img prancheta in "Put down<br><b>your number</b>"
-32 :If#0 lista garagem 2
+32 :If lista garagem 2
 32 :porch img varanda_longe in "And we haven’t got<br>to <b>the porch</b>"
 32 :Dutch img dutch_senta_meio in "“Can I<br><b>sit down</b>?”"
 32 :I img w_nao dir z1.14 "“You did this<br><b>for a living</b>”"
@@ -178,12 +178,12 @@
 37 :And#1 img ferramentas_chao in "A shovel,<br>and <b>a hammer</b>"
 38 . img dutch_ri in "He never had to<br><b>bring any tools</b>"
 38 :people img ferramentas_chao dir z1.14 "“People were<br>so <b>generous</b>”"
-38 :So img escada_parede dir z1.14 "Put them in,<br><b>shut the door</b>"
+38 :So#1 img escada_parede dir z1.14 "Put them in,<br><b>shut the door</b>"
 39 . img caixa_cheia in "The <b>mail</b>,<br>too"
-39 :And img atendente_correio in "For <b>nothing</b>"
+39 :And#1 img atendente_correio in "For <b>nothing</b>"
 40 . img ela_balcao_correio in "Ask them<br><b>to hold it</b>"
 40 :thirty numero 30 "<b>days</b>, at the post office"
-40 :You#1 img ela_balcao_correio in z1.36 "At <b>the counter</b>"
+40 :You#2 img ela_balcao_correio in z1.36 "At <b>the counter</b>"
 40 :or img ela_notebook in "Or on <b>the computer</b>"
 41 . img vaso_flor in "Now look at<br><b>the flowerpot</b>"
 41 :Lift img vaso_chave in "Is there<br><b>a key</b> under there?"
@@ -192,11 +192,11 @@
 41 :Dutch img dutch_pedra in "It doesn’t look like<br><b>a rock</b>"
 41 :So carimbo TWO "Bring that <b>key</b> inside"
 42 . img w_trancado in "Afraid you’ll<br><b>lock yourself out</b>?"
-42 :You img chave_dolores in "Give it to<br><b>a person</b>"
+42 :You#1 img chave_dolores in "Give it to<br><b>a person</b>"
 42 :flowerpot img vaso_flor dir z1.14 "A flowerpot will<br>let <b>anybody</b> have it"
 42 :But img dolores_porta in "But <b>Dolores</b>…"
 42 :he's img dolores_fala in "He’ll be there<br><b>for an hour</b>"
-42 :And img dolores_fala in z1.36 "She’ll have his<br><b>family history</b>"
+42 :And#2 img dolores_fala in z1.36 "She’ll have his<br><b>family history</b>"
 42+ . placar 4/10 "The <b>porch</b>, done"
 43 . img lixo_calcada lento "<i>STOP FIVE</i>The <b>trash</b>"
 43 :I img w_pensa dir z1.14 "I never thought<br><b>about this one</b>"
@@ -209,7 +209,7 @@
 44 :I img ladrao_vitrine in "No <b>shopping</b><br>at my house"
 45 . img tesoura_papel in "Now do<br><b>the papers</b>"
 45 :label img frasco_remedio in "The label on<br><b>your medicine</b>"
-45 :And#3 img carta_banco in "And <b>the bank</b>"
+45 :And#1 img carta_banco in "And <b>the bank</b>"
 45 :He img ladrao_tv_pesada in "A television’s<br><b>heavy</b>"
 45 :But img ladrao_papel_camisa in "A piece of paper<br><b>isn’t</b>"
 46 . img lixo_calcada dir z1.14 "It’s <b>Tuesday</b>"
@@ -226,12 +226,12 @@
 48+ . walt v04/fala-012 Let me catch my breath for a second. You're doing great.
 49 . img arbusto_alto lento "<i>STOP SIX</i>The <b>bushes</b>"
 49 :My img esposa_planta in "My wife<br><b>planted ours</b>"
-49 :Can#0 img arbusto_porta dir z1.14 "Can you see<br><b>your front door</b>?"
+49 :Can img arbusto_porta dir z1.14 "Can you see<br><b>your front door</b>?"
 49 :window img arbusto_alto dir z1.14 "Can you see<br><b>the window</b>?"
 49 :nobody img ladrao_arbusto in "Then nobody<br>can see <b>him</b>"
 50 . lista medidas 2
-50 :So img casa_aberta lento "You can look<br><b>right through</b>"
-50 :And img janela_vulto dir z1.15 "Under<br><b>a window</b>?"
+50 :So#1 img casa_aberta lento "You can look<br><b>right through</b>"
+50 :And#3 img janela_vulto dir z1.15 "Under<br><b>a window</b>?"
 50 :rosebush img roseira in "Make it<br>a <b>rosebush</b>"
 50 :Let img ladrao_espinho in "Let him<br><b>sit in that</b>"
 51 . img quintal_mato in "It’s all<br><b>grown over</b>"
@@ -241,18 +241,18 @@
 51 :So img cortador_menino dir "Get a boy<br><b>to mow it</b>"
 52 . img casa_noite_janela lento "Look at your window<br><b>from out here</b>"
 52 :drive-in img cinema_carros in "It’s like<br><b>a drive-in movie</b>"
-52 :I#1 img casa_noite_janela dir z1.14 "What I had<br><b>on the table</b>"
+52 :I img casa_noite_janela dir z1.14 "What I had<br><b>on the table</b>"
 53 . img tabua_passar in "My <b>ironing board</b>"
 53 :So img mao_cortina in "Lamp on?<br><b>Curtain closed</b>"
 54 . img menino_tesoura in "Have him look<br><b>in the bushes</b>"
 54 :find img brilho_folhas dir z1.14 "Something that<br><b>isn’t a leaf</b>?"
-54 :And#0 img w_segredo dir z1.14 "That’s all<br><b>for now</b>"
+54 :And#2 img w_segredo dir z1.14 "That’s all<br><b>for now</b>"
 54 :Dutch img dutch_encara dir z1.14 "Dutch gave me<br><b>a look</b>"
 54+ . placar 6/10 "Four <b>to go</b>"
 55 . img fechadura_porta in "<i>STOP SEVEN</i>The <b>locks</b>"
 55 :try img mao_macaneta in "Let’s <b>try</b><br>your door"
 55 :FBI img arquivos_mesa dir "The FBI<br><b>counted them</b>"
-55 :one#2 numero 1_in_3 "nobody <b>broke anything</b>"
+55 :one#1 numero 1_in_3 "nobody <b>broke anything</b>"
 55 :didn't img pe_cabra in "No <b>crowbar</b>"
 55 :turned img porta_abre in "He <b>turned<br>the knob</b>"
 56 . img porta_entreaberta in "It was <b>open!</b>"
@@ -261,11 +261,11 @@
 56 :front img ladrao_entra dir "In the front,<br>while you’re <b>out back</b>"
 57 . img ela_tomates dir z1.14 "As long as it takes<br>to <b>find the hose</b>"
 57 :So img mao_chave_porta in "<b>Lock</b><br>the front"
-57 :And#2 img chave_avental in "The key’s in<br><b>your apron</b>"
+57 :And#1 img chave_avental in "The key’s in<br><b>your apron</b>"
 58 . img dutch_fundos dir "Nobody looks at<br><b>the back</b>"
 58 :oak img fechadura_porta dir z1.14 "It’s <b>oak</b>.<br>Three locks"
 58 :then img porta_cozinha in "And then there’s<br><b>this one</b>"
-58 :and#4 img cartao_fresta in "You could open it with<br><b>a library card</b>"
+58 :and#2 img cartao_fresta in "You could open it with<br><b>a library card</b>"
 58 :So img mao_macaneta dir z1.14 "<b>Rattle</b><br>every one"
 58+ . walt v05/fala-030 No rush. I'll wait.
 59 . img porta_vidro lento "One that <b>slides</b>?"
@@ -280,15 +280,15 @@
 61 . img batente_porta in "Look at<br><b>the plate</b>"
 61 :look img chave_fenda dir z1.2 "On the<br><b>door frame</b>"
 61 :two img parafusos_dois in "Two <b>little</b><br>screws"
-61 :long#1 img parafusos_dois in z1.36 "Put in <b>long</b> ones.<br>Three inches"
+61 :long img parafusos_dois in z1.36 "Put in <b>long</b> ones.<br>Three inches"
 61 :They'll img chave_fenda in "Right into<br><b>the wall</b>"
-61 :It's numero $1 "<b>that’s all</b>"
+61 :It's#1 numero $1 "<b>that’s all</b>"
 62 . fone "Set an<br><b>alarm</b>"
-62 :And#3 fone "It’ll <b>ding</b><br>at you"
+62 :And#1 fone "It’ll <b>ding</b><br>at you"
 62 :rattle img w_pijama in "In my<br><b>pajamas</b>"
 62 :exercise img w_pijama in z1.36 "The most <b>exercise</b><br>I get"
 63 . lista portas 3
-63 :I#2 img rua_bonita dir z1.14 "Even in<br><b>a nice neighborhood</b>"
+63 :I img rua_bonita dir z1.14 "Even in<br><b>a nice neighborhood</b>"
 63 :They've img prataria in "They’ve got<br><b>better silver</b>"
 64 . img janela_noite_aberta in "The window you<br><b>leave open</b>"
 64 :pin img pino_janela in "There’s<br><b>a little pin</b>"
@@ -307,11 +307,11 @@
 67 :four img teclado_gasto esq z1.3 "Only <b>four</b><br>buttons"
 67 :guess img ladrao_teclado in "He only has to<br><b>guess the order</b>"
 67 :You img teclado_garagem dir z1.14 "Pick a new one<br><b>tonight</b>"
-67+ . placar 7/10 "That was<br><b>the big one</b>"
+67+ . placar 7/10 "That was <b>the big one</b>"
 68 . img lampada_janela lento "<i>STOP EIGHT</i>The <b>lights</b>"
 68 :leave img lampada_mao in "We leave<br><b>one lamp on</b>"
 68 :suppertime lista lampada 3
-68 :And#5 img dutch_ri dir z1.14 "“That isn’t a person.<br><b>That’s a lamp</b>”"
+68 :And#4 img dutch_ri dir z1.14 "“That isn’t a person.<br><b>That’s a lamp</b>”"
 69 . img temporizador in "Get<br><b>a timer</b>"
 69 :six img lampada_janela dir z1.14 "On at <b>six</b>,<br>off at <b>ten</b>"
 69 :another img janela_quarto_luz in "One in<br><b>the bedroom</b>"
@@ -325,7 +325,7 @@
 71 :You're img ela_degrau_lixo in "And you<br><b>won’t fall</b>"
 72 . img cachorro_grande in "And <b>dogs</b>?"
 72 :stop img ladrao_cachorro in "Some said they’d<br><b>stop and think</b>"
-72 :Get img cachorro_sofa in "Get one for<br><b>the company</b>"
+72 :Get#1 img cachorro_sofa in "Get one for<br><b>the company</b>"
 72 :bowl img tigela_cachorro in "Or just<br><b>the bowl</b>"
 72 :ought img cachorrinho in "“<b>Tiny</b>”"
 73 . img placa_jardim in "The little sign<br><b>in the yard</b>"
@@ -336,7 +336,7 @@
 74 . img painel_alarme in "What about<br><b>a real one</b>?"
 74 :four numero 400 "<b>burglars</b> answered"
 74 :find img painel_alarme esq z1.12 "“Is there<br><b>an alarm</b>?”"
-74 :And#2 img ladrao_vai_embora dir "More than half would<br><b>go someplace else</b>"
+74 :And#3 img ladrao_vai_embora dir "More than half would<br><b>go someplace else</b>"
 75 . img painel_alarme dir z1.14 "But <b>turn it on</b>"
 75 :hangs img casaco_alarme in "She hangs<br><b>her coat</b> on it"
 76 . img campainha_camera in "A doorbell with<br><b>a camera</b>"
@@ -366,11 +366,11 @@
 81 :funeral img funeral_cafe in "And they talk about it<br><b>at the funeral</b>"
 82 . img macaneta_limpa dir z1.12 "<i>STOP NINE</i>The man<br>who <b>knocks</b>"
 82 :somebody img colete_porta in "And there’s<br><b>somebody on it</b>"
-82 :hard img colete_porta in z1.36 "A <b>hard hat</b>,<br>and a <b>vest</b>"
-82 :clipboard img colete_porta in z1.36 "It’s nicer<br><b>than mine</b>"
-82 :I'm img colete_porta esq z1.4 "“I’m from the<br><b>water department</b>”"
+82 :hard img colete_porta in z1.1 "A <b>hard hat</b>,<br>and a <b>vest</b>"
+82 :clipboard img colete_porta dir z1.1 "It’s nicer<br><b>than mine</b>"
+82 :I'm img colete_porta esq z1.14 "“I’m from the<br><b>water department</b>”"
 82 :there's#1 img torneira_pinga in "“There’s<br><b>a leak</b>”"
-82 :and#7 img ela_porta_duvida in "“I’ve got to check<br><b>your pipes</b>”"
+82 :and#6 img ela_porta_duvida in "“I’ve got to check<br><b>your pipes</b>”"
 83 . img escada_porao in "Down to<br><b>the basement</b>"
 83 :faucet img colete_torneira in "“<b>Listen</b>.<br>Do you hear that?”"
 83 :friend's img ladrao_entra dir z1.14 "And <b>his friend’s</b><br>upstairs"
@@ -392,8 +392,8 @@
 87 . img ela_porta_firme in "You don’t have to<br><b>be rude</b>"
 87 :fine img ela_fala_porta dir z1.14 "“I’m going to<br><b>call them</b>”"
 87 :shut lista ligue 4
-87 :You#5 img cartao_porta dir z1.14 "<b>Not</b> the number<br>on his card"
-87 :That's img primo_fone in "That’s<br><b>his cousin</b>"
+87 :You#7 img cartao_porta dir z1.14 "<b>Not</b> the number<br>on his card"
+87 :That's#3 img primo_fone in "That’s<br><b>his cousin</b>"
 88 . img operario_espera in "If he’s real,<br><b>he’ll wait</b>"
 88 :They img operario_espera in z1.36 "They get that<br><b>all the time</b>"
 88 :blow img colete_pressa in "“The whole street’s<br><b>going to blow!</b>”"
@@ -412,11 +412,11 @@
 92 :baby img moca_porta dir z1.14 "“I’m going to<br><b>have a baby</b>”"
 92 :stone img estatua in "You’d have to be<br><b>made of stone</b>"
 93 . img mao_chave_porta dir z1.14 "Shut it,<br>and <b>lock it</b>"
-93 :She#0 img jarra_varanda in "She can have<br><b>the pitcher</b>"
+93 :She img jarra_varanda in "She can have<br><b>the pitcher</b>"
 93 :She#1 img casa_vazia_dentro esq z1.22 "Just not<br><b>the hallway</b>"
 94 . img gaveta_joias in "Where’s<br><b>your jewelry</b>?"
-94 :It's#1 img gaveta_joias in z1.36 "The <b>top<br>drawer</b>"
-94 :They#0 img ladrao_gaveta dir z1.14 "They go<br><b>right for it</b>"
+94 :It's img gaveta_joias in z1.36 "The <b>top<br>drawer</b>"
+94 :They img ladrao_gaveta dir z1.14 "They go<br><b>right for it</b>"
 95 . img armario_vassouras in "Someplace<br><b>dull</b>"
 95 :I'm img w_boca in "I’m <b>not telling</b><br>where"
 95 :But img ladrao_gaveta esq z1.15 "He never<br><b>looked there</b>"
@@ -424,7 +424,7 @@
 96 . img porta_entreaberta esq z1.22 "You come home,<br><b>and it’s open</b>"
 96 :don't img gato_porta in "I don’t care if<br><b>the cat’s in there</b>"
 96 :turn img ela_volta_calcada dir "Turn around.<br>Call <b>911</b>"
-96 :You#1 img natal_tv dir z1.14 "You can buy another<br><b>television</b>"
+96 :You#7 img natal_tv dir z1.14 "You can buy another<br><b>television</b>"
 96 :We img w_mao_peito in "We can’t get<br><b>another you</b>"
 97 . img homem_taco in "<b>Not</b> with<br>a golf club"
 97 :phone img criado_mudo in "Your phone,<br><b>by the bed</b>"
@@ -434,9 +434,9 @@
 98 :nightstand img criado_mudo dir z1.14 "Keep them on<br><b>the nightstand</b>"
 98+ . placar 9/10 "Nine <b>stops</b>"
 99 . lista nove 9
-99 :So#0 img prancheta dir z1.14 "Add it <b>up</b>"
+99 :So#1 img prancheta dir z1.14 "Add it <b>up</b>"
 99 :five numero 5 "<b>my</b> first score"
-99 :And#5 img w_medalha in "I thought<br>I’d get <b>a medal</b>"
+99 :And#8 img w_medalha in "I thought<br>I’d get <b>a medal</b>"
 100 . img dutch_senta_meio dir z1.14 "Did you ever<br><b>feel bad</b>?"
 100 :half img dutch_walk lento "Half <b>a block</b>"
 100 :pie img torta_balcao in "She’d left<br><b>a pie</b>"
@@ -446,7 +446,7 @@
 101 . img casa_vazia_dentro in z1.1 "It was only<br><b>a house</b>"
 101 :And#1 img ceia_mesa in "Then it was<br><b>somebody’s supper</b>"
 101 :So img calcada_dois esq z1.22 "All the way<br><b>around the block</b>"
-101 :We've img janela_vulto esq z1.2 "There’s <b>a somebody</b><br>in there"
+101 :We've#1 img janela_vulto esq z1.2 "There’s <b>a somebody</b><br>in there"
 101 :fences img cerca_alta in "It’s <b>not</b><br>about fences"
 101 :He#1 img ela_janela_sorri in "Show him<br><b>a person</b>"
 102 . img casa_halloran lento "The<br><b>Hallorans</b>"
@@ -458,10 +458,10 @@
 103 :sitting img rua_sem_saida esq z1.22 "<b>Nobody</b><br>in the street"
 103 :curtain img dolores_cortina esq z1.22 "She <b>never saw</b><br>a soul"
 103 :So img w_confuso dir z1.14 "So <b>how’d<br>he know</b>?"
-103 :How#1 pausa rua_cerca "<b>Eight minutes</b>?"
+103 :How pausa rua_cerca "<b>Eight minutes</b>?"
 104 . img dutch_atravessa lento "He turned<br><b>around</b>"
 104 :across img dutch_atravessa in z1.36 "And walked<br><b>across the street</b>"
-104 :And#3 img dutch_cerca in "By the<br><b>neighbor’s hedge</b>"
+104 :And#2 img dutch_cerca in "By the<br><b>neighbor’s hedge</b>"
 105 . img dutch_aponta_casa in "“Look at<br><b>their house</b>”"
 105 :front img vista_cerca lento "You could<br><b>see it all</b>"
 105 :ball img estadio_beisebol in "Like a seat at<br><b>the ball game</b>"
@@ -470,7 +470,7 @@
 106 :bushes img camera_longe in "It’s in<br><b>the bushes</b>"
 106 :camera img camera_perto in "It’s<br><b>a camera</b>"
 106 :green img camera_fita dir "Green tape, and<br><b>plastic leaves</b>"
-106 :And#2 img ladrao_calcada in z1.1 "He doesn’t have to<br><b>walk by twice</b>"
+106 :And#5 img ladrao_calcada in z1.1 "He doesn’t have to<br><b>walk by twice</b>"
 107 . img ladrao_sofa in "He’s got<br><b>his feet up</b>"
 107 :watching img ladrao_cel_casa in "Watching<br><b>your front door</b>"
 107 :coat img casal_carro dir z1.14 "You’ve got your<br><b>good coat</b> on"
@@ -487,7 +487,7 @@
 109 :battery img celular_fita in z1.36 "Tied to<br><b>a battery</b>"
 109 :old img gaveta_celular in "Like the one in<br><b>your kitchen drawer</b>"
 110 . lista meses 3
-110 :And#2 img camera_fita dir z1.14 "With <b>plastic<br>leaves</b> on it"
+110 :And#1 img camera_fita dir z1.14 "With <b>plastic<br>leaves</b> on it"
 110 :November img policial_folheto in "November:<br><b>a flyer</b>"
 110 :And#5 img arbusto_alto dir z1.15 "“Go and<br><b>look</b>”"
 110 :hedges img cercas_rua dir "“Look in<br><b>your hedges</b>”"
@@ -502,7 +502,7 @@
 112 :fewer img criancas_bicicleta dir "<b>Fewer</b> burglaries<br>than there used to be"
 112 :two numero 2 "<b>minutes</b> to look"
 112 :dog img senhor_cachorro dir "And you’re walking<br><b>the dog</b> anyway"
-113 . img senhor_cachorro in z1.36 "That’s how one fellow<br><b>found his</b>"
+113 . img senhor_cachorro in z1.08 "That’s how one fellow<br><b>found his</b>"
 113 :dog img cachorro_para in "The dog<br><b>stopped</b>"
 113 :nose img cachorro_arbusto in "His nose<br><b>in a bush</b>"
 113 :tape img camera_fita esq z1.22 "<b>There it was</b>"
@@ -523,7 +523,7 @@
 118 :want img w_mao_peito dir z1.14 "I’d want them<br><b>to tell me</b>"
 118 :grass img cortador_menino dir z1.14 "And tell<br><b>the yard boy</b>"
 119 . img cerca_aparada in "That’s why<br><b>I wanted them cut</b>"
-119 :And#0 img ladrao_arbusto dir z1.14 "Not only<br>for <b>him</b>"
+119 :And#1 img ladrao_arbusto dir z1.14 "Not only<br>for <b>him</b>"
 119 :hedge img cerca_aparada dir z1.2 "Nothing<br><b>to hide in</b>"
 119 :sandwich img sanduiche_cerca in "No place for<br><b>a sandwich</b>"
 119 :Dutch img dutch_ri esq z1.22 "<b>That</b> was<br>the look"
@@ -535,7 +535,7 @@
 120+ . placar 10/10 "<b>All</b> the way around"
 120+ . walt v06/fala-056 There. Now we know where to start.
 121 . lista placarfinal 3
-121 :You#0 img fechadura_porta esq z1.22 "Start with<br><b>the locks</b>"
+121 :You#3 img fechadura_porta esq z1.22 "Start with<br><b>the locks</b>"
 121 :month img calendario in "Do it over,<br><b>in a month</b>"
 122 . lista geladeira 6
 123 . img dolores_porta dir z1.14 "Do it<br><b>with somebody</b>"
@@ -546,7 +546,7 @@
 124 . img prancheta esq z1.22 "What’d<br><b>you get</b>?"
 124 :Only img placa_rua in "<b>Don’t</b> say<br>what street"
 124 :Dolores img dolores_fala esq z1.22 "Better than<br><b>Dolores</b>?"
-124 :where#0 img w_boca dir z1.14 "Don’t tell me<br><b>where</b>"
+124 :where img w_boca dir z1.14 "Don’t tell me<br><b>where</b>"
 124+ . walt v08/fala-112 I read every comment.
 125 . img porta_fechada_dentro in "Next time,<br><b>we go inside</b>"
 125 :something img sala_tv_escura lento "Something’s been<br><b>watching you</b>"
@@ -638,7 +638,7 @@ ladrao_janela = a man in his thirties with a plain gray hooded sweatshirt and a 
 ladrao_lado_casa = a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo walks along the side of a cream house toward the back yard past garden hoses and bushes, seen from behind.
 panela_barulho = a woman in her seventies with short silver hair and a mustard yellow sweater cheerfully bangs a wooden spoon on a big metal pot in her hallway, humorous.
 ela_fala_porta = a woman in her seventies with short silver hair and a mustard yellow sweater stands inside her hallway close to a closed dark green front door and speaks firmly toward it, side view.
-seis_irmaos = A family photo of exactly six big burly bearded brothers in plaid shirts, three brothers sitting on a sofa in the front row and three brothers standing in the back row, six faces, humorous.
+seis_irmaos = Six big burly bearded brothers in plaid shirts stand shoulder to shoulder in one straight row, six men side by side, wide shot, arms crossed, plain living room wall behind them, humorous.
 risca_caderno = Close-up of a hand with a short pencil drawing one thick line across a page of a small notebook, blurred scribbles.
 garagem_vazia = An empty concrete driveway beside a cream one-story American house with a dark green front door and brick steps, one oil stain, quiet morning. Nobody in the picture.
 carro_garagem = A blue sedan parked in the driveway of a cream one-story American house with a dark green front door and brick steps, sunny. Nobody in the picture.
@@ -813,7 +813,7 @@ cidade_casas = A row of old brick row houses with stone steps in a big American 
 falso_terno = A smooth man in a cheap gray suit stands at a brick house door and offers one plain blank white card.
 martelo_juiz = A wooden judge's gavel on a dark wooden bench in an empty courtroom, soft light. Nobody in the picture.
 ela_porta_firme = a woman in her seventies with short silver hair and a mustard yellow sweater stands in her front doorway and holds up one open palm, polite but firm smile.
-primo_fone = A cheerful man in his forties in a flowery shirt leans back in an office chair with one beige telephone receiver at one ear, his other hand rests flat on the desk, humorous.
+primo_fone = A sly man in his forties in a loud flowery shirt sits at a messy desk and holds one beige telephone receiver to his ear with his right hand, grinning.
 operario_espera = A relaxed utility worker woman in a plain hard hat sits on brick porch steps and drinks coffee from a thermos cup.
 colete_pressa = a man in his forties with a plain white hard hat and a plain orange safety vest waves his arms wildly at a dark green front door with an exaggerated panicked face, humorous.
 rua_gas = Neighbors in coats stand together outside on the far sidewalk of a suburban street at evening and wait calmly.
@@ -853,8 +853,8 @@ vista_cerca = View through a small gap in dense green leaves toward a light blue
 estadio_beisebol = View from the stands of a sunny small-town baseball field, a hot dog in the foreground.
 dutch_olha_baixo = a lean man in his seventies with a deeply lined face, gray stubble, a flat brown cap and a tan corduroy jacket bends forward and looks down into a thick green hedge, serious face.
 camera_longe = A thick green hedge at a sidewalk with one small dark round lens barely visible between the leaves. Nobody in the picture.
-camera_perto = Close-up of a small black camera with one round glass lens hidden deep between green leaves, wrapped in green tape. Nobody in the picture.
-camera_fita = Extreme close-up of a small camera wrapped in dull green tape with a few fake green plastic leaves stuck on it, lying on a branch. Nobody in the picture.
+camera_perto = Inside a dense dark green hedge: a tiny plain black plastic camera cube with one small round glass lens peeks out between many leaves, green tape around it, leaves cover its edges and fill the whole picture, macro photo. Nobody in the picture.
+camera_fita = Macro photo of a tiny plain black plastic security camera cube with one small round lens, wrapped in dull green tape with a few green plastic leaves stuck on it, tied to a hedge branch among leaves. Nobody in the picture.
 ladrao_sofa = a man in his thirties with a plain gray hooded sweatshirt and a baseball cap without logo lies back on a shabby sofa with his feet up on a table and looks at a smartphone, bored smile.
 ladrao_cel_casa = Over the shoulder of a man in a gray hood, a smartphone in his hand shows a picture of a light blue house with a white front door.
 relogio_parede = A plain round wall clock without numbers on a cream kitchen wall, late light. Nobody in the picture.
@@ -874,15 +874,15 @@ cachorro_para = A brown and white beagle on a leash stops stiffly on a sidewalk 
 cachorro_arbusto = A brown and white beagle pushes its nose deep into a thick green hedge, seen from the side. Nobody in the picture.
 ela_costas_porta = a woman in her seventies with short silver hair and a mustard yellow sweater stands on her porch with her back to a dark green front door and looks out thoughtfully toward the street.
 vista_porta_rua = View from inside an open front door over a porch and a lawn to a thick green hedge and a tree across the street. Nobody in the picture.
-w_disfarca = The man strolls along a sidewalk past a green hedge, whistling and looking up innocently, humorous.
+w_disfarca = The man strolls along a sidewalk past a green hedge with his hands in his jacket pockets and looks up at the sky with an innocent smile, mouth closed and empty, humorous.
 cerca_aparada = A freshly trimmed very low thin green hedge with cut branches on the lawn beside garden shears. Nobody in the picture.
 sanduiche_cerca = A wrapped sandwich balanced on top of a very low neatly trimmed green hedge, humorous. Nobody in the picture.
 w_dois = Waist-up portrait of the man holding up one index finger with an excited smile, sunny front porch behind him.
 carro_volta = A blue sedan turns around a corner of a leafy suburban street and comes back toward the camera, sunny.
-w_oculos = The man sits in the driver's seat of a car and pats his jacket pockets, a pair of eyeglasses missing, funny forgetful face.
+w_oculos = The man sits in the driver's seat of a parked car and slaps his own forehead with one hand, funny forgetful face.
 w_heroi = The man stands on a front lawn with a red bath towel tied like a hero cape around his neck, hands on his hips, proud.
 calendario = A plain wall calendar page that is only an empty grid of squares without letters or numbers, one square circled in thick red marker. Nobody in the picture.
-vizinhas_prancheta = a lively woman in her late seventies with curly white hair and a lavender cardigan walks across a lawn with a wooden clipboard and inspects a front door with a strict funny face.
+vizinhas_prancheta = a lively woman in her late seventies with curly white hair and a lavender cardigan stands on a porch with a wooden clipboard and looks up and down at a plain closed dark green front door with a strict face.
 vizinha_sozinha = A lonely woman in her eighties in a gray shawl looks out of a window and smiles softly.
 placa_rua = A blank green street sign on a pole at a leafy suburban corner, plain empty surface. Nobody in the picture.
 porta_fechada_dentro = The inside of a dark green front door, closed and locked, in a cozy hallway with drawn curtains at evening. Nobody in the picture.

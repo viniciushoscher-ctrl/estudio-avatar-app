@@ -307,7 +307,7 @@
 67 :four img teclado_gasto esq z1.3 "Only <b>four</b><br>buttons"
 67 :guess img ladrao_teclado in "He only has to<br><b>guess the order</b>"
 67 :You img teclado_garagem dir z1.14 "Pick a new one<br><b>tonight</b>"
-67+ . placar 7/10 "That was<br><b>the big one</b>"
+67+ . placar 7/10 "That was <b>the big one</b>"
 68 . img lampada_janela lento "<i>STOP EIGHT</i>The <b>lights</b>"
 68 :leave img lampada_mao in "We leave<br><b>one lamp on</b>"
 68 :suppertime lista lampada 3
@@ -366,9 +366,9 @@
 81 :funeral img funeral_cafe in "And they talk about it<br><b>at the funeral</b>"
 82 . img macaneta_limpa dir z1.12 "<i>STOP NINE</i>The man<br>who <b>knocks</b>"
 82 :somebody img colete_porta in "And there’s<br><b>somebody on it</b>"
-82 :hard img colete_porta in z1.36 "A <b>hard hat</b>,<br>and a <b>vest</b>"
-82 :clipboard img colete_porta in z1.36 "It’s nicer<br><b>than mine</b>"
-82 :I'm img colete_porta esq z1.4 "“I’m from the<br><b>water department</b>”"
+82 :hard img colete_porta in z1.1 "A <b>hard hat</b>,<br>and a <b>vest</b>"
+82 :clipboard img colete_porta dir z1.1 "It’s nicer<br><b>than mine</b>"
+82 :I'm img colete_porta esq z1.14 "“I’m from the<br><b>water department</b>”"
 82 :there's#1 img torneira_pinga in "“There’s<br><b>a leak</b>”"
 82 :and#7 img ela_porta_duvida in "“I’ve got to check<br><b>your pipes</b>”"
 83 . img escada_porao in "Down to<br><b>the basement</b>"
@@ -502,7 +502,7 @@
 112 :fewer img criancas_bicicleta dir "<b>Fewer</b> burglaries<br>than there used to be"
 112 :two numero 2 "<b>minutes</b> to look"
 112 :dog img senhor_cachorro dir "And you’re walking<br><b>the dog</b> anyway"
-113 . img senhor_cachorro in z1.36 "That’s how one fellow<br><b>found his</b>"
+113 . img senhor_cachorro in z1.08 "That’s how one fellow<br><b>found his</b>"
 113 :dog img cachorro_para in "The dog<br><b>stopped</b>"
 113 :nose img cachorro_arbusto in "His nose<br><b>in a bush</b>"
 113 :tape img camera_fita esq z1.22 "<b>There it was</b>"
@@ -638,7 +638,7 @@ ladrao_janela = {LADRAO} cups one hand to a window pane and peers into a dark li
 ladrao_lado_casa = {LADRAO} walks along the side of a cream house toward the back yard past garden hoses and bushes, seen from behind.
 panela_barulho = {ELA} cheerfully bangs a wooden spoon on a big metal pot in her hallway, humorous.
 ela_fala_porta = {ELA} stands inside her hallway close to a closed dark green front door and speaks firmly toward it, side view.
-seis_irmaos = A family photo of exactly six big burly bearded brothers in plaid shirts, three brothers sitting on a sofa in the front row and three brothers standing in the back row, six faces, humorous.
+seis_irmaos = Six big burly bearded brothers in plaid shirts stand shoulder to shoulder in one straight row, six men side by side, wide shot, arms crossed, plain living room wall behind them, humorous.
 risca_caderno = Close-up of a hand with a short pencil drawing one thick line across a page of a small notebook, blurred scribbles.
 garagem_vazia = An empty concrete driveway beside {CASA}, one oil stain, quiet morning. {NING}
 carro_garagem = A blue sedan parked in the driveway of {CASA}, sunny. {NING}
@@ -813,7 +813,7 @@ cidade_casas = A row of old brick row houses with stone steps in a big American 
 falso_terno = A smooth man in a cheap gray suit stands at a brick house door and offers one plain blank white card.
 martelo_juiz = A wooden judge's gavel on a dark wooden bench in an empty courtroom, soft light. {NING}
 ela_porta_firme = {ELA} stands in her front doorway and holds up one open palm, polite but firm smile.
-primo_fone = A cheerful man in his forties in a flowery shirt leans back in an office chair with one beige telephone receiver at one ear, his other hand rests flat on the desk, humorous.
+primo_fone = A sly man in his forties in a loud flowery shirt sits at a messy desk and holds one beige telephone receiver to his ear with his right hand, grinning.
 operario_espera = A relaxed utility worker woman in a plain hard hat sits on brick porch steps and drinks coffee from a thermos cup.
 colete_pressa = {COLETE} waves his arms wildly at a dark green front door with an exaggerated panicked face, humorous.
 rua_gas = Neighbors in coats stand together outside on the far sidewalk of a suburban street at evening and wait calmly.
@@ -853,8 +853,8 @@ vista_cerca = View through a small gap in dense green leaves toward a light blue
 estadio_beisebol = View from the stands of a sunny small-town baseball field, a hot dog in the foreground.
 dutch_olha_baixo = {DUTCH} bends forward and looks down into a thick green hedge, serious face.
 camera_longe = A thick green hedge at a sidewalk with one small dark round lens barely visible between the leaves. {NING}
-camera_perto = Close-up of a small black camera with one round glass lens hidden deep between green leaves, wrapped in green tape. {NING}
-camera_fita = Extreme close-up of a small camera wrapped in dull green tape with a few fake green plastic leaves stuck on it, lying on a branch. {NING}
+camera_perto = Inside a dense dark green hedge: a tiny plain black plastic camera cube with one small round glass lens peeks out between many leaves, green tape around it, leaves cover its edges and fill the whole picture, macro photo. {NING}
+camera_fita = Macro photo of a tiny plain black plastic security camera cube with one small round lens, wrapped in dull green tape with a few green plastic leaves stuck on it, tied to a hedge branch among leaves. {NING}
 ladrao_sofa = {LADRAO} lies back on a shabby sofa with his feet up on a table and looks at a smartphone, bored smile.
 ladrao_cel_casa = Over the shoulder of a man in a gray hood, a smartphone in his hand shows a picture of a light blue house with a white front door.
 relogio_parede = A plain round wall clock without numbers on a cream kitchen wall, late light. {NING}
@@ -874,15 +874,15 @@ cachorro_para = A brown and white beagle on a leash stops stiffly on a sidewalk 
 cachorro_arbusto = A brown and white beagle pushes its nose deep into a thick green hedge, seen from the side. {NING}
 ela_costas_porta = {ELA} stands on her porch with her back to a dark green front door and looks out thoughtfully toward the street.
 vista_porta_rua = View from inside an open front door over a porch and a lawn to a thick green hedge and a tree across the street. {NING}
-w_disfarca = The man strolls along a sidewalk past a green hedge, whistling and looking up innocently, humorous.
+w_disfarca = The man strolls along a sidewalk past a green hedge with his hands in his jacket pockets and looks up at the sky with an innocent smile, mouth closed and empty, humorous.
 cerca_aparada = A freshly trimmed very low thin green hedge with cut branches on the lawn beside garden shears. {NING}
 sanduiche_cerca = A wrapped sandwich balanced on top of a very low neatly trimmed green hedge, humorous. {NING}
 w_dois = Waist-up portrait of the man holding up one index finger with an excited smile, sunny front porch behind him.
 carro_volta = A blue sedan turns around a corner of a leafy suburban street and comes back toward the camera, sunny.
-w_oculos = The man sits in the driver's seat of a car and pats his jacket pockets, a pair of eyeglasses missing, funny forgetful face.
+w_oculos = The man sits in the driver's seat of a parked car and slaps his own forehead with one hand, funny forgetful face.
 w_heroi = The man stands on a front lawn with a red bath towel tied like a hero cape around his neck, hands on his hips, proud.
 calendario = A plain wall calendar page that is only an empty grid of squares without letters or numbers, one square circled in thick red marker. {NING}
-vizinhas_prancheta = {DOLORES} walks across a lawn with a wooden clipboard and inspects a front door with a strict funny face.
+vizinhas_prancheta = {DOLORES} stands on a porch with a wooden clipboard and looks up and down at a plain closed dark green front door with a strict face.
 vizinha_sozinha = A lonely woman in her eighties in a gray shawl looks out of a window and smiles softly.
 placa_rua = A blank green street sign on a pole at a leafy suburban corner, plain empty surface. {NING}
 porta_fechada_dentro = The inside of a dark green front door, closed and locked, in a cozy hallway with drawn curtains at evening. {NING}
