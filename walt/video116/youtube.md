@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, uma conta de restaurante em papel, enorme, com uma linha miudinha circulada em vermelho e seta; à direita, Walt de guardanapo no colarinho, segurando a caneta no ar, boquiaberto. Texto vermelho gigante: "DON'T SIGN!". Sem nome de restaurante, banco ou bandeira de cartão.
 
-**Duração estimada:** 30:12 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 30:47
 
 ## Descrição
 
@@ -23,14 +23,14 @@ Norm, Bea, Tammy and the other people at supper are made up. The news stories ar
 ## Chapters
 
 0:00 The first bite
-1:55 First course: The parking spot
-3:25 Second course: The purse
-6:03 Third course: The menu
-9:15 Fourth course: The check
-12:21 Fifth course: The little screen
-15:39 Sixth course: The pen
-18:20 Seventh course: The card goes for a walk
-21:31 Eighth course: Coffee, two days later
+2:04 First course: The parking spot
+3:32 Second course: The purse
+6:15 Third course: The menu
+9:34 Fourth course: The check
+12:37 Fifth course: The little screen
+16:01 Sixth course: The pen
+18:47 Seventh course: The card goes for a walk
+22:00 Eighth course: Coffee, two days later
 
 ## 📚 Sources
 

@@ -3,7 +3,7 @@ cenas.txt:  N: [palavra[#k]@] tipo ... ["letreiro"] / ...
   i IMAGEM [in|lento|dir|esq]   foto em tela cheia com a câmera andando
   f [L|R|C|alvo]                iPhone grande (telas do roteiro); alvo = perto do que está marcado na tela
   p PLACAR n                    placar com n itens marcados          t "A|B|*C*"   caminho em letras enormes
-  c CAM NOME "<recebida|>enviada|!aviso"   conversa no iPhone         x CAM "$valor|+variação|alerta"   aplicativo falso de investimento
+  c CAM NOME "<recebida|>enviada|!aviso"   conversa no iPhone ("<=TEXTO" = letra enorme)         x CAM "$valor|+variação|alerta"   aplicativo falso de investimento
   b PÁGINA                      página da apostila                   v [FILME INÍCIO]  filme de domínio público (sem nada: o próximo de montagem.json)
   l "TÍTULO|palavra>item|0>item"   lista com título; cada item entra na palavra dele (0 = já aparece)
   >palavra[#k] depois do letreiro de uma imagem: o letreiro entra nessa palavra
