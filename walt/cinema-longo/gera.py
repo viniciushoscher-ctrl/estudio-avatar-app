@@ -37,6 +37,6 @@ def refh():
     im = Image.open(out / "helen_ref.png").convert("RGB"); return im.resize((int(im.width * RH / im.height) // 16 * 16, RH))
 for k in fazer:
     t = time.time(); a = dict(image=ref) if k.startswith("w_") else dict(image=refh()) if k.startswith("h_") else {}
-    im = p(prompt_embeds=E[prompt(k)], height=W if "vert_" in k else H, width=H if "vert_" in k else W, num_inference_steps=int(os.environ.get("PASSOS", 4 if k[:2] in ("w_", "h_") else 3)), guidance_scale=1.0,
+    im = p(prompt_embeds=E[prompt(k)], height=W if "vert_" in k else H, width=H if "vert_" in k else W, num_inference_steps=int(os.environ.get("PASSOS", 4 if k[:2] == "w_" else 3)), guidance_scale=1.0,
            generator=torch.Generator().manual_seed(sum(map(ord, k)) + S), **a).images[0]
     im.save(out / f"{k}.png"); print(k, round(time.time() - t, 1), flush=True)

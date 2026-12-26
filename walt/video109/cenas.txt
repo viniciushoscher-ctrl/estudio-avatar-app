@@ -195,7 +195,7 @@
 45 :grandmother img avo_carro in "Or <b>a grandmother</b>"
 45 :see img h_ve_bebe in "Your <b>whole face</b><br>changes"
 45 :I'd img bebe_ri in "Say <b>stop</b><br>to that?"
-46 . img espelho_colar in "You go to<br><b>take it off</b>"
+46 . img h_colar_tira in "You go to<br><b>take it off</b>"
 46 :yours img h_pescoco in "And <b>yours</b><br>isn’t there"
 46 :gave img foto_antiga in "The one from when<br><b>the baby came</b>"
 46 :undid img mao_fecho in "She <b>undid it</b>,<br>hugging you"
@@ -413,7 +413,7 @@
 98 :doors img mapa_linha3 in "Back <b>through<br>the doors</b>"
 98 :gumball img maquina_chiclete in "Past <b>the gumball<br>machine</b>"
 98 :register img mapa_caixa4 in "Register <b>four</b>"
-99 . img fila_caixa in "That same<br><b>young woman</b>"
+99 . img h_fila_caixa in "That same<br><b>young woman</b>"
 99 :gum img chiclete_mao in "Just <b>a pack<br>of gum</b>"
 99 :looking img moca_olha in "Looking at<br><b>Helen’s fingers</b>"
 99 :Four numero 4 "numbers. <b>Eleven minutes before.</b>"
@@ -553,10 +553,10 @@ w_gentil = Tight portrait of the man with a very gentle understanding look at th
 w_ouve = Waist-up portrait of the man leaning forward with one hand cupped behind his ear, curious smile.
 w_limpa_tela = The man rubs the screen of a smartphone with the corner of a cloth, squinting at it, funny concentrated look, workshop.
 w_acena = Waist-up portrait of the man sitting behind the wheel of an old pickup truck, window closed, waving at the camera through the glass, big smile.
-h_saida = The woman pushes a full shopping cart out through the glass doors of a grocery store. Right behind her walks a young woman with a long brown braid and a mustard yellow jacket.
-h_carrinho = The woman pushes a full shopping cart across a sunny parking lot toward the camera, calm smile.
+h_saida = The woman pushes a full shopping cart out through the glass doors of a grocery store. Right behind her walks a young woman with two long brown braids and a mustard yellow jacket, no groceries, holding up one small silver pack of chewing gum in her hand at chest height.
+h_carrinho = The woman pushes a shopping cart piled high with full brown paper grocery bags across a sunny parking lot toward the camera, calm smile.
 h_porta_mala = The woman puts a paper grocery bag into the open trunk of a small light blue car.
-h_tranca = The woman sits in the driver's seat of a small light blue car with the door closed and presses the lock button, seen through the side window.
+h_tranca = Inside a small car, all windows closed: the woman sits in the driver's seat with the seat belt on, one finger pressing the lock button on the inside door panel, looking calmly at the closed side window.
 h_acena = The woman sits in a small light blue car with the window up and waves politely through the glass.
 h_volante = The woman sits behind the steering wheel of a car with both hands on it, friendly smile, seen from the passenger seat.
 h_ajuda = The woman stands beside her shopping cart in a parking lot, leaning forward kindly with one hand open, as if offering help.
@@ -573,10 +573,10 @@ h_aperta_olhos = Tight portrait of the woman without glasses, squinting at somet
 h_pergunta_nome = The woman stands in front of a folding table outside a store and asks a question, kind but careful look.
 h_segura_maquina = The woman holds a small black card reader in her own hand and reads it through her glasses.
 h_telefona_policia = The woman sits in a small light blue car with the door closed and talks on a smartphone, serious look.
-h_bencao = A smiling red-haired woman in a flowered dress takes both hands of the woman in a grocery store parking lot.
+h_bencao = A smiling red-haired woman in a flowered dress takes both hands of the woman beside a parked light blue car, open sunny parking lot with trees behind them.
 h_abraco = A red-haired woman in a flowered dress hugs the woman tightly in a parking lot, her hands behind the woman's neck.
 h_lagrima = Tight portrait of the woman with tears in her eyes and a moved smile, a big shiny gold necklace around her neck.
-h_ve_bebe = Tight portrait of the woman melting with a delighted smile, looking down at something sweet.
+h_ve_bebe = Tight portrait of the woman melting with a delighted smile, one hand on her heart, looking down at something sweet below the frame, sunny parking lot blurred behind her.
 h_pescoco = The woman stands at a bathroom mirror and touches her bare neck with one hand, shocked look.
 h_pare = The woman steps back in a parking lot and holds one flat hand up in front of her like a crossing guard, firm look.
 h_abotoa = The woman buttons up her red cardigan to the neck in front of a hallway mirror.
@@ -607,12 +607,12 @@ h_celular_loja = The woman stands just inside a grocery store and taps on a smar
 h_filha = The woman and her grown daughter sit side by side on a sofa and smile, a smartphone between them.
 h_telefone_mesa = The woman sits at a kitchen table and talks on a corded telephone, a pencil in her other hand.
 h_feliz = The woman laughs happily in a sunny kitchen, arms open.
-moca_sorri = Portrait of a friendly young woman with a long brown braid and a mustard yellow jacket, sweet smile, sunny grocery store parking lot behind her.
-moca_atras = A young woman with a long brown braid and a mustard yellow jacket walks across a parking lot with empty hands, watching someone ahead of her.
-moca_vidro = A young woman with a long brown braid and a mustard yellow jacket knocks on a closed car window, seen from inside the car.
-moca_olha = Tight portrait of a young woman with a long brown braid and a mustard yellow jacket in a checkout line, her eyes looking down sideways with great attention.
-moca_sem_carrinho = A young woman with a long brown braid and a mustard yellow jacket stands in a checkout line without any cart or groceries, one small pack of gum in her hand.
-fila_caixa = A grocery checkout: an older woman in a red cardigan pays at the counter, and right behind her stands a young woman with a long brown braid and a mustard yellow jacket.
+moca_sorri = Portrait of a friendly young woman with two long brown braids and a mustard yellow jacket, sweet smile, sunny grocery store parking lot behind her.
+moca_atras = A young woman with two long brown braids and a mustard yellow jacket walks across a parking lot with empty hands, watching someone ahead of her.
+moca_vidro = View from the driver's seat through the closed side window of a car: outside in the parking lot, a young woman with two long brown braids and a mustard yellow jacket leans down and taps on the glass with one knuckle, smiling in at us.
+moca_olha = Tight portrait of a young woman with two long brown braids and a mustard yellow jacket in a checkout line, her eyes looking down sideways with great attention.
+moca_sem_carrinho = A young woman with two long brown braids and a mustard yellow jacket stands in a checkout line without any cart or groceries, one small pack of gum in her hand.
+h_fila_caixa = The woman stands at a grocery checkout counter typing on the small card machine. Close behind her stands a young woman with two long brown braids and a mustard yellow jacket, leaning in to look. The cashier is a young man in a plain blue apron.
 chiclete_mao = Close-up of a young hand in a mustard yellow sleeve holding one small plain silver pack of chewing gum.
 relogio_loja = A plain round wall clock high on the wall inside a grocery store, blurred aisles below. Nobody in the picture.
 lote_cheio = A big sunny grocery store parking lot full of parked cars, seen from slightly above. Nobody in the picture.
@@ -621,33 +621,33 @@ tampinhas = Ten colorful plain metal bottle caps scattered on a flat piece of br
 tampinha_unica = One single red metal bottle cap standing alone on brown cardboard, long shadow, close-up. Nobody in the picture.
 carrinho_azul = A tiny light blue toy car on a flat piece of brown cardboard with a few black marker lines, close-up. Nobody in the picture.
 homem_chega = A smiling stranger in a gray polo shirt walks straight toward the camera across a sunny parking lot, one hand raised.
-vidro_mao = An older hand resting on the inside of a closed car window, a blurred stranger standing outside.
+vidro_mao = Seen from inside a car, an older hand rests flat with open palm on the closed side window, a blurred stranger standing outside.
 relogio_mostra = An older hand held up inside a closed car, a plain wristwatch on the wrist turned toward the window.
 vizinhos_aceno = Two older neighbors wave to each other from a distance across a sunny parking lot, both smiling.
 porta_aberta = A small light blue car in a parking lot with the driver's door standing wide open. Nobody in the picture.
-policial_papel = A friendly policewoman in a plain dark blue uniform hands out a sheet of paper outside a store.
+policial_papel = A friendly policewoman in a plain dark blue uniform hands a sheet of paper to an elderly bald man in a beige jacket outside a store.
 ruas_ny = A busy brick apartment street in a big east coast city with parked cars and fire escapes, warm light.
 montanhas_lote = A grocery store parking lot with snowy mountains in the background, clear blue sky. Nobody in the picture.
 palmeiras_lote = A sunny store parking lot with tall palm trees. Nobody in the picture.
 neve_lote = A suburban parking lot with small piles of snow and bare trees, soft winter light. Nobody in the picture.
-idosos_banco = Three cheerful people in their seventies sit on a bench outside a grocery store with their bags.
+idosos_banco = Three cheerful friends in their seventies sit on a bench outside a grocery store with their bags: a tall Black man with a gray beard, a white woman with short blond hair, and a small Asian woman with glasses.
 irma_computador = A funny older woman with big curly hair sits very close to a computer monitor and types with one finger, alarmed face.
 nota_parabrisa = One folded hundred dollar bill under the windshield wiper of a parked car, close-up. Nobody in the picture.
 papel_vidro = A blank sheet of paper stuck on the rear window of a car, seen from inside the car. Nobody in the picture.
 escritorio_2014 = An ordinary small office with beige desks and people in a meeting around a table, natural light.
-fofoca = One woman whispers into the ear of another woman in an office kitchen, both wide-eyed.
-mulher_email = A worried office worker types on a keyboard at a beige desk.
-policial_ombros = A police officer in a plain dark blue uniform shrugs behind a station desk with a kind puzzled smile.
+fofoca = Two coworkers in an office kitchen: a gray-haired woman in a blue blouse cups her hand and whispers into the ear of a younger red-haired woman, who looks amazed, their faces not touching.
+mulher_email = A worried woman office worker in her fifties with short dark hair types on a keyboard at a beige desk.
+policial_ombros = A police officer in a plain dark blue uniform stands behind a station desk with both palms turned up in front of him and raised eyebrows, kind puzzled smile.
 telefone_corrente = Several older hands around a table each hold a smartphone, cups of coffee between them.
 casal_mapa_longe = Across a parking lot, small in the distance, a young couple stands with a big unfolded paper map.
 carro_anda = A small light blue car drives slowly through a parking lot toward a store entrance.
 vaga_perto = One empty parking space right next to a store entrance, white lines on asphalt. Nobody in the picture.
 vaga_longe = A row of parked cars in front of a store and one empty space far away, seen from above. Nobody in the picture.
 carrinhos_luz = A long row of shopping carts in a metal cart return under a bright lamp post in a parking lot at dusk. Nobody in the picture.
-menino_colete = A cheerful teenage boy in an orange safety vest pushes a long row of shopping carts across a parking lot.
+menino_colete = A cheerful tall eighteen-year-old man in long dark pants and an orange safety vest pushes a long row of shopping carts across a parking lot.
 carro_frente = A small light blue car parked facing outward in a parking space, front view. Nobody in the picture.
 vaga_atravessa = Two empty parking spaces nose to nose between rows of cars, white lines, seen from above. Nobody in the picture.
-senhor_pescoco = An older man at the steering wheel twists around to look behind him, one hand on his stiff neck.
+senhor_pescoco = An older man in the driver's seat grimaces and rubs the back of his stiff neck with one hand, the other hand on the steering wheel.
 homem_sentado_carro = A man in sunglasses sits waiting in an old brown car, both hands on the wheel, watching.
 mecanico = A bearded man in blue coveralls with a rag in his back pocket stands beside a parked car and points under it.
 poca_oleo = A small dark oil puddle on the asphalt under a parked car, low angle. Nobody in the picture.
@@ -655,7 +655,7 @@ roda = Close-up of a car wheel in a parking lot, low angle. Nobody in the pictur
 maos_graxa = Close-up of two greasy black-stained hands wiping on a rag.
 carro_velho = An old tan sedan with small dents parked on a sunny street, a wisp of steam from the exhaust. Nobody in the picture.
 mecanico_abaixa = A man in blue coveralls crouches beside the wheel of a parked car and looks around to see if anybody is watching.
-pneu_murcho = Close-up of a flat car tire on asphalt. Nobody in the picture.
+pneu_murcho = Low angle close-up of a parked car's front wheel with a completely flat tire, the rubber squashed against the asphalt under the plain steel rim. Nobody in the picture.
 oleo_derrama = Close-up of a gloved hand pouring dark oil from a small can onto asphalt under a car.
 caminhonete_pecas = The open back of an old pickup truck full of loose car parts and tools. Nobody in the picture.
 lincoln_lote = A small sunny Californian town parking lot with dry golden hills behind it. Nobody in the picture.
@@ -673,8 +673,8 @@ lapis_papel = Close-up of an older hand writing with a pencil in a small noteboo
 telefone_cozinha = A corded yellow telephone on a kitchen wall, morning light. Nobody in the picture.
 porta_casa = A closed green front door of a cozy house seen from inside the hallway. Nobody in the picture.
 ladrao_espera = A bored man in a gray hooded jacket sits on a curb in an empty parking lot, chin in his hands.
-roda_gente = Four strangers crowd around a car with a flat tire, seen from the driver's side.
-telefone_guincho = A yellow tow truck arrives in a parking lot, the driver waves.
+roda_gente = Outdoor parking lot: four different adults stand in a tight half circle around the open driver's door of a small light blue car with a flat front tire, all leaning toward the elderly man in the driver's seat, pointing and talking at once.
+telefone_guincho = A yellow flatbed tow truck with a sloping steel ramp stands in a parking lot, a small gray car on the ramp.
 lote_luzes = A store entrance at dusk with bright warm lights over the sidewalk and a bench. Nobody in the picture.
 prego_pneu = Extreme close-up of one nail stuck in the tread of a car tire. Nobody in the picture.
 homem_macaco = A man in a brown jacket walks toward the camera in a parking lot, already carrying a red car jack in his hand.
@@ -692,7 +692,7 @@ bolsa_pao = A shopping cart in an aisle with an open tan purse next to a loaf of
 alca_bebe = Close-up of the child safety strap in the seat of a shopping cart. Nobody in the picture.
 alca_fivela = Close-up of older hands buckling a shopping cart strap through the handles of a tan purse.
 mao_puxa_bolsa = Close-up of a gloved hand pulling at a tan purse that is strapped to a shopping cart and does not come off.
-turistas = A friendly older tourist couple in sun hats look around in a parking lot, confused, holding a small guidebook.
+turistas = An elderly couple of tourists in a parking lot, a tall man with a white beard and a baseball cap and a short woman with a wide sun hat, look at a small guidebook together.
 turistas_entram = An older tourist couple in sun hats walk into the glass doors of a store, seen from behind.
 casal_insiste = A young blond man leans in with a pushy smile and holds out a paper map, a young woman in a green jacket beside him.
 mesa_coleta = Three people stand behind a folding table outside a store, a framed photo of a little boy and a jar on the table.
@@ -727,29 +727,29 @@ caixa_bifes = An open plain cardboard box full of grayish frozen steaks. Nobody 
 cachorro_carro = A brown dog sits in the front seat of an old car and looks away, offended.
 familia_carro = An older minivan stops in a parking lot, a smiling red-haired woman in a flowered dress leans out of the window, children in the back.
 mulher_bencao = A smiling red-haired woman in a flowered dress reaches out both open hands toward the camera, teary eyes, parking lot behind her.
-maos_dadas = Close-up of two younger hands holding two older hands, red cardigan sleeves.
+maos_dadas = Close-up of two young smooth hands with a flowered cotton sleeve gently holding one older wrinkled hand with a red cardigan sleeve.
 colar_oferece = Close-up of two hands holding out a big shiny gold necklace.
 colar_cabeca = Two hands put a big gold necklace over the head of an older woman in a red cardigan, seen from behind.
-bebe_carro = A happy baby in a car seat in the back of a minivan.
+bebe_carro = A laughing baby in a plain white shirt sits in a car seat in the back of a car.
 avo_carro = A sweet old grandmother in a shawl sits in the back seat of a minivan and smiles.
 bebe_ri = Close portrait of a laughing baby with two little teeth.
-espelho_colar = Close-up of an older hand lifting a big cheap gold necklace from a red cardigan in front of a mirror.
-foto_antiga = An old faded color snapshot of a young mother with a newborn baby and a thin necklace, on a wooden table.
+h_colar_tira = Tight portrait of the woman at home, both hands lifting a big cheap gold necklace off over her chin, looking down at it with a puzzled frown.
+foto_antiga = Faded 1960s color snapshot of a smiling young mother sitting in an armchair, a newborn wrapped in a white blanket in her arms, a thin gold necklace on her neck.
 mao_fecho = Extreme close-up of fingers opening the tiny clasp of a thin gold necklace at the back of an older woman's neck.
 colar_falso = Close-up of a heavy fake gold necklace lying on a bathroom counter. Nobody in the picture.
 jornal_mesa = A folded newspaper with blurred unreadable print, reading glasses and coffee on a kitchen table. Nobody in the picture.
 estrada_carro = An older minivan drives along a long straight country road at sunset.
 riverbank = A small California valley town parking lot with almond trees in autumn. Nobody in the picture.
 homem_mercado_ajuda = A smiling woman in a green blouse offers to carry the grocery bags of a very old man in a cap beside his car.
-dedo_sem_anel = Close-up of a very old man's hand with a pale ring mark on one bare finger.
+dedo_sem_anel = Close-up of a very old man's bare hand resting on a wooden table, no jewelry at all, only a thin band of paler skin at the base of one finger.
 tribunal = The front steps and columns of a small county courthouse. Nobody in the picture.
 caixinha_vazia = An open small velvet ring box, empty, on a wooden dresser. Nobody in the picture.
-maos_pescoco = Two hands with a gold necklace reach toward the camera, a blurred smiling face behind them.
-menino_vira = A teenage boy in an orange safety vest among shopping carts turns his head quickly, alert.
+maos_pescoco = Seen from the wearer's eyes: a smiling stranger with a blond beard leans in close, both hands stretched toward the camera holding open a thin gold chain between them, hands in sharp focus.
+menino_vira = A tall eighteen-year-old man in an orange safety vest standing among shopping carts turns his head quickly to look over his shoulder, alert.
 mulher_chora = A red-haired woman in a flowered dress cries with big theatrical tears in a parking lot.
 mulher_reza_longe = Far away across a parking lot a red-haired woman in a flowered dress stands with folded hands.
-espelho_treino = An older woman in a robe practices a stern look with one hand up in front of a bathroom mirror.
-senhora_ri_espelho = An older woman in a robe laughs at herself in a bathroom mirror.
+espelho_treino = Waist-up portrait of a woman in her seventies with a gray bob in a white bathrobe, stern look straight at the camera, one open palm raised toward the camera, plain white bathroom tiles behind her.
+senhora_ri_espelho = Tight portrait of a woman in her seventies with a gray bob in a white bathrobe, laughing at herself with one hand over her mouth, plain white bathroom tiles behind her.
 irma_loja = A funny older woman with big curly hair holds her hand up like a stop sign in a hardware store aisle.
 homem_folheto = A startled man in a tan work vest in a hardware store holds one blank flyer, eyes wide.
 caixa_joias = An open wooden jewelry box with a few rings and a necklace on a bedroom dresser. Nobody in the picture.
@@ -946,7 +946,7 @@ desfile = aplauso -32 amb
 h_compras_cozinha = papel -28
 marcador = lapis -29
 maquina_chiclete = moeda -28
-fila_caixa = conversa -37 amb
+h_fila_caixa = conversa -37 amb
 agente_escreve = teclado -30
 ziper = rasga -32
 gaveta_tesoura = gaveta -28
