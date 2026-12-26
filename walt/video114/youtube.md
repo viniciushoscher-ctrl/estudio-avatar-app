@@ -45,4 +45,7 @@ If you find a camera, don't touch it. Leave the room, call the police, and tell 
 • Loyalty Lobby, Hotel booking confirmation scam, December 2026: https://loyaltylobby.com/2026/12/13/warning-hotel-booking-confirmation-phishing-scam-via-whatsapp-messages/
 • NCOA, How to travel safely as an older adult: https://www.ncoa.org/article/safe-travel-tips-for-older-adults/
 
+🎵 Music: "Lobby Time", "Local Forecast - Elevator", "George Street Shuffle", "Sweeter Vermouth", "Bossa Antigua" and "Dewdrop Fantasy" by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.

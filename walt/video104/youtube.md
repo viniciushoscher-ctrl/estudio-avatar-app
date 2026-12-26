@@ -51,4 +51,7 @@ Menus shown are for iOS 27.
 • FTC, Spot health insurance scams: https://consumer.ftc.gov/articles/spot-health-insurance-scams
 • CMS, form to let someone call Medicare for you: https://www.cms.gov/medicare/cms-forms/cms-forms/downloads/cms10106.pdf
 
+🎵 Music: "Porch Swing Days - slower", "Fretless", "Bossa Antigua", "Wholesome", "Dewdrop Fantasy" and "Carefree" by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
