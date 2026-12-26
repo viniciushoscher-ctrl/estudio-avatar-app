@@ -1,4 +1,4 @@
-# Vídeo 66 (longo, 35:16) — YouTube
+# Vídeo 66 (longo, 33:17) — YouTube
 
 Partes: 54, 24, 44, 38, 43. Montado por walt/longos/montar_longo.py (L07.json).
 
@@ -9,54 +9,58 @@ Partes: 54, 24, 44, 38, 43. Montado por walt/longos/montar_longo.py (L07.json).
 06-video66-15-signs.jpg (pasta do projeto canal-walt/videos/thumbs-walt-22-12/; refeitas em 22/12, substituem as p01–p10)
 
 ## Descrição
-15 signs someone is tracking your iPhone and how to stop each one, then a full iPhone checkup: hearing help built into your iPhone, the Health app report card, 5 fixes for a slow or frozen iPhone, and maps that work with no signal. For iPhone users over 60.
+15 signs someone is tracking your iPhone and how to stop each one, then a full iPhone checkup: hearing help built into your iPhone, the Health app report card, 5 fixes for a slow or frozen iPhone, and maps that work with no signal. For iPhone users 65 and over.
 
-📘 The Phone Security Guide, my printable workbook (big letters, a box to check for every step):
+📘 The Phone Security Guide, my printable workbook (45 methods for your phone, big letters, boxes to tick):
 https://phonesecurityguide.gumroad.com/l/phone-security-guide
 
 ⏱️ Chapters
 0:00 15 signs someone is tracking you
-1:15 PART 1: 15 signs someone is tracking you
-1:35 Sign 2 Apps that always see you
-2:10 Sign 3 Share My Location
-2:58 Sign 4 Item Found Moving With You
-3:45 Sign 5 A device you don't own
-4:11 Sign 6 A phone number that isn't yours
-4:52 Sign 7 A profile you didn't install
-5:16 Sign 8 Messages going somewhere else
-5:35 Sign 9 A Bluetooth device you don't know
-6:03 Sign 10 An app you didn't install
-6:22 Sign 11 Battery draining fast
-6:45 Sign 12 Codes you didn't ask for
-7:11 Sign 13 Data you didn't use
-7:40 Sign 14 Sharing you didn't set up
-8:02 Sign 15 Safety Check
-9:28 Recap 15 signs
-9:50 PART 2: Your iPhone as a hearing helper
-14:16 Round 3 Tuned to your ears
-18:59 Bonus So they can hear you
-19:48 PART 3: My iPhone health report card
-20:35 Subject 1 Walking
-21:08 Subject 2 Walking steadiness
-22:06 Subject 3 Medications
-23:04 Subject 4 Keeping the family posted
-23:39 Subject 5 The emergency card
-24:10 Recap My report card
-24:28 PART 4: Slow, frozen iPhone? 5 fixes
-25:13 Patient 1 One app is stuck
-25:59 Patient 2 The whole phone is frozen
-26:56 Patient 3 Storage almost full
-27:59 Patient 4 It's been a while
-28:37 Patient 5 Is it just too old?
-29:26 Recap The phone doctor
-29:52 PART 5: A road trip with no signal
-30:41 Before we leave The kitchen table
-31:23 Stop 1 Download the map
-32:00 Stop 2 Pulling out of the driveway
-32:39 Stop 3 Gas, and a restroom
-33:12 Stop 4 The hills
-33:39 Stop 5 Where did I park?
-34:20 Recap The road trip
+1:19 Sign 1: A dot you didn't turn on
+1:38 Sign 2: Apps that always see you
+2:27 Sign 3: Share My Location
+3:20 Sign 4: Item Found Moving With You
+4:06 Sign 5: A device you don't own
+4:30 Sign 6: A phone number that isn't yours
+5:12 Sign 7: A profile you didn't install
+5:32 Sign 8: Messages going somewhere else
+5:56 Sign 9: A Bluetooth device you don't know
+6:27 Sign 10: An app you didn't install
+6:44 Sign 11: Battery draining fast
+7:07 Sign 12: Codes you didn't ask for
+7:40 Sign 13: Data you didn't use
+8:05 Sign 14: Sharing you didn't set up
+8:26 Sign 15: Safety Check
+9:49 Recap: 15 signs
+10:12 Part 2: Your iPhone as a hearing helper
+10:46 Round 1: Phone calls › Live Captions
+12:31 Round 2: Noisy restaurant › Live Listen
+14:03 Round 3: Tuned to your ears
+15:25 Round 4: One weaker ear › Mono Audio
+16:42 Round 5: AirPods Pro › Hearing Assistance
+18:17 Bonus: So they can hear you
+18:58 Part 3: My iPhone health report card
+19:37 Subject 1: Walking
+20:05 Subject 2: Walking steadiness
+20:54 Subject 3: Medications
+21:46 Subject 4: Keeping the family posted
+22:23 Subject 5: The emergency card
+22:50 Recap: My report card
+23:21 Part 4: Slow, frozen iPhone? 5 fixes
+23:55 Patient 1: One app is stuck
+24:34 Patient 2: The whole phone is frozen
+25:22 Patient 3: Storage almost full
+26:24 Patient 4: It's been a while
+27:09 Patient 5: Is it just too old?
+27:56 Recap: The phone doctor
+28:23 Part 5: A road trip with no signal
+29:08 Before we leave: The kitchen table
+29:49 Stop 1: Download the map
+30:21 Stop 2: Pulling out of the driveway
+30:55 Stop 3: Gas, and a restroom
+31:23 Stop 4: The hills
+31:47 Stop 5: Where did I park?
+32:20 Recap: The road trip
 
 📚 Sources
 - National Domestic Violence Hotline (US): https://www.thehotline.org
@@ -87,3 +91,10 @@ https://phonesecurityguide.gumroad.com/l/phone-security-guide
 - Download offline maps: https://support.apple.com/guide/iphone/download-offline-maps-iphcfb5f5bc6/ios
 - Share your estimated time of arrival: https://support.apple.com/guide/iphone/share-your-estimated-time-of-arrival-iph65c86df8c/ios
 - Get directions to your parked car: https://support.apple.com/guide/iphone/get-directions-to-your-parked-car-ipha13ef1c2e/ios
+
+Music: "I Can Feel it Coming" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
+
+Archival footage: Prelinger Archives, archive.org (public domain).
+Walt's stories are told by the channel's presenter character.

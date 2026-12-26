@@ -1,0 +1,243 @@
+# linha | trecho ; trecho ...   trecho = [ancora:] tipo args "texto"@s>pos
+W1 | w "Is someone <b>tracking</b><br>your iPhone?"@.6
+1 | i dot_hand "<b>15 signs</b><br>and how to stop them"@.5 ; stop: i magnifier dir
+2 | t dot dot_hand ilha ; never: i list_man lento
+3 | i mapper in ; dave: i dave in "Who is <b>Dave</b>?"@.1
+4 | i tag_bag in ; traveling: t lock_tag car_seat notif ; isn't: i quarter dir "It isn’t <b>yours</b>"@.1
+5 | f perto "Signed in<br>as <b>you</b>"@1.8>dir ; signed: i stranger_pc in
+6 | i hacker in "Looking for<br>a <b>hacker</b>"@.5 ; checked: i list_man esq ; reading: i coffee_cold lento ; what: i eye_hole in
+7 | i door_open in "I let <b>them</b> in"@7 ; name: i dave_far lento ; broke: i welcome_in in
+8 | i clock5 in "<b>One screen</b><br>checks almost all"@1 ; saving: g 15 0 "Saved for <b>sign 15</b>" ; makes: i magnifier esq
+W9 | w "Walt Harper<small>Walter Harper Tips</small>"@.05
+9 | i bench in ; where: f meio ; full: i hearing_aid dir "+ Hearing"@.2 ; health: i pill_confused in "+ Health"@.1 ; maps: i hills in "+ Maps, no signal"@.1 ; half: i score_pen lento "Chapters in the<br><b>description</b>"@.6
+11 | t dot dot_hand ilha ; when: i dot_hand esq
+12 | f frente "Swipe down<br>from the <b>corner</b>"@.3>dir ; control: i mic_phone in "Which app is<br><b>listening?</b>"@.3 ; if: i appgrid in "Don’t know it?<br><b>Delete it</b>"@.4
+13 | i mapper esq ; open: f frente ; location: f perto
+14 | f zoom ; tap: f frente "<b>While Using</b><br>the App"@1.2>dir
+15 | f zoom ; coupon: i coupon in "A coupon app?<br><b>No.</b>"@.6
+16 | f zoom ; made: f frente
+17 | i score_pen in "Keep <b>score</b>"@.2 ; one: g 15 1 "<b>1 point</b> for every sign" ; after: i friend_talk lento
+18 | f frente ; tap: f zoom
+19 | f frente ; everyone: i couch_pair in "They all see<br><b>where you are</b>"@.4
+20 | i daughter in "Mary, my daughter.<br><b>Fine.</b>"@.1 ; and: f zoom ; you'd: i dave_far in ; often: i dave in "Often, somebody<br><b>you know</b>"@.2 
+21 | f zoom ; they#1: i dave lento "They <b>may notice</b>"@.6 ; so: i quick_exit in
+22 | f zoom ; grandchild: i ballgame in ; stranger: i dave_far esq "A stranger <b>can’t</b>"@.2
+23 | g 15 3 "<b>3</b> of 15" ; they: i clock5 dir
+24 | t lock_tag tag_bag notif "“Found moving<br><b>with you</b>”"@1>dir ; like: i tag_bag esq
+25 | t lock_tag coat_lining notif ; bag: i coat_lining in ; car: i car_seat in ; unsafe: i police in "Feel unsafe?<br><b>Call the police</b>"@.2
+26 | i quarter in ; small: i quarter esq "As small as<br><b>a quarter</b>"@.2 ; coat: i coat_lining esq ; under: i car_seat lento ; purse: i tag_bag dir
+27 | i river in "Don’t throw<br>it <b>away</b>"@1 ; bring: i police esq "It’s <b>evidence</b>"@1.2
+28 | i stranger_pc esq ; settings: f frente
+29 | f frente ; what's: f zoom "“I don’t<br><b>own that</b>”"@3>dir
+30 | f zoom ; then: i password in "Then change<br>your <b>password</b>"@.3
+31 | f frente ; tap: f zoom
+32 | f zoom ; codes: i code_thief in ; if: f perto
+33 | f zoom ; lock: i padlock in ; without: i code_thief esq "Password <b>stolen</b>"@.5 ; sign: g 15 6 "<b>Sign 15</b> is coming"
+34 | q ; forty: k "<b>45 methods</b><br>in big letters"@.2>dir ; point: q
+35 | q ; it's: i score_pen dir
+36 | f frente ; vpn: f zoom
+37 | f frente ; if: i office_boss in "A <b>red flag</b>"@2.5
+38 | f zoom ; profile#1: i eye_hole lento
+39 | i two_phones in ; settings: f frente
+40 | f zoom ; if: i stranger_pc lento
+41 | f zoom
+42 | f frente ; my: f zoom
+43 | i hearing_aid in ; car: i truck in ; headphones: i earbuds in ; if: f zoom ; forget: f perto
+44 | f zoom
+45 | i truck esq ; kitchen: i speaker in ; hearing: i hearing_aid dir ; those: i neighbor in
+46 | g 15 9 "<b>Past halfway</b>" ; last: i magnifier in
+47 | i appgrid in ; swipe: t home dot_hand meio ; app#1: i appgrid esq
+48 | t home bench frente "“System Service”<br>“Phone Helper”"@1.2>dir ; if: i eye_hole esq "Press and hold,<br><b>delete</b>"@1.5
+49 | i battery_lunch in ; settings: f frente
+50 | f frente ; if: f zoom ; delete: i friend_talk in
+51 | f zoom ; four: g 15 11 "<b>4</b> to go"
+52 | i night_codes in ; codes: t lock_code night_codes notif ; someone: i code_thief in "Someone is<br><b>trying to get in</b>"@.3
+53 | i bank_call esq "<b>Never</b> share<br>that code"@.2 ; anyone: i giftcards in ; from: i hacker lento ; change: i password esq
+55 | i coffee_cold in ; settings: f frente
+56 | f frente ; something: f zoom
+57 | f zoom ; if: i bill in "Look here <b>first</b>"@2.5
+58 | i album in ; shared: i family_table in ; apps: f frente
+59 | g 15 15 "The <b>promised</b> screen" ; it: i magnifier lento ; settings: f frente ; down: f zoom
+60 | f zoom ; your: f frente
+61 | f zoom ; then: f frente ; just: f perto
+62 | i quick_exit esq ; emergency: f zoom ; quick: f frente ; someone: i quick_exit lento
+63 | f path
+64 | i rescue in
+65 | f zoom ; when: i dave lento ; scares: i friend_talk esq "Have a <b>plan</b> first"@.4
+66 | g 15 15 "What’s your <b>score</b>?" ; zero: i rescue esq "0<br><b>Wonderful</b>"@.1 ; one: i list_man in "1 or 2<br><b>Fix them</b>"@.1 ; three: i family_table in "3 or more<br><b>Sit down together</b>"@.1 ; go: f frente
+67 | i friend_talk in "You’re <b>not alone</b>"@2 ; there: i hotline_op in
+68 | i hotline_op esq "Domestic Violence Hotline<br><b>1-800-799-7233</b>"@.8
+69 | i hotline_op lento ; day: a OfficeEt1950 670
+70 | l 0 
+71 | l 5
+72 | l 10
+73 | l 15
+74 | i hearing_aid in "<i>PART 2</i>Your iPhone as<br>a <b>hearing helper</b>"@.1 ; before: i price in ; iphone: i earbuds esq
+75 | i dinner in ; grandson: i grandson in ; everybody: a DinnerPa1945 150 ; didn't: i nod in "Not a <b>single word</b>"@.4
+76 | i price esq ; cost: i bill lento "What do<br>they <b>cost?</b>"@.1
+77 | i versus in ; something: i versus lento "Hearing aid<br>vs. <b>your iPhone</b>"@.2
+78 | i boxing in "<b>5 rounds</b>"@.1 ; honestly: i versus esq ; last: i earbuds in
+79 | i phonecall in ; hearing: i hearing_aid esq ; iphone: i phonecall lento ; type: f frente
+80 | f frente ; accessibility: f zoom
+81 | f zoom ; settings: f frente
+82 | f path
+83 | f zoom ; iphones: f frente
+84 | f frente ; phone#1: i video_call in ; gets: f perto
+85 | f zoom ; drag: f frente ; face: i video_call esq
+86 | f zoom
+87 | f zoom ; big: i coffee_cold dir "<b>No glasses</b><br>needed"@1
+88 | i clock5 lento ; then: i boxing esq
+89 | f frente "iPhone <b>11</b><br>and newer"@.3>dir ; perfect: f zoom ; noisy: i restaurant in "Next:<br>the <b>noisy restaurant</b>"@.2 ; nodded: i nod esq
+90 | i hearing_aid lento ; screen+0.6: r "Round 1: <b>the iPhone</b>" 10000
+91 | i pills in "Ask them<br>to <b>repeat it</b>"@1.5 ; captions: i phonecall esq ; ear: i audiologist in
+92 | i restaurant in ; one: i earbuds in "You’ll need<br><b>AirPods or Beats</b>"@.4
+93 | f frente ; touch: f meio ; add: f zoom
+94 | f zoom ; now: f frente
+95 | f path
+96 | i earbud_in in ; tap: f zoom ; meter: f perto
+97 | i mic_phone esq "Your iPhone is<br>a <b>microphone</b>"@1.5 ; table: i phone_on_table in ; their: i earbud_in esq ; clatter: i restaurant lento
+98 | f zoom ; tap: f frente ; handy: i backseat in
+99 | f perto ; keep: i phone_on_table esq ; coffee: i coffee_machine in
+100 | i hearing_aid in ; settings: f frente ; many: i audiologist esq
+101 | r "Round 2: <b>a tie</b>" 1T000 ; phone: i phone_on_table lento
+102 | i clever_friend in ; most: a DateWith1950 241
+103 | i audiologist in ; earbuds: i earbuds lento ; settings: f frente ; tap: f zoom
+104 | f zoom
+105 | f path
+106 | f zoom ; short: i quiet_room in ; just: f frente
+107 | f frente ; sounds: i aid_conversation in ; phone: i phonecall in
+108 | f zoom ; fine: i earbuds dir
+109 | r "Round 3: <b>the hearing aid</b>" 1TH00 ; professional: i audiologist lento
+110 | i bench esq ; lot: f meio
+112 | k "Link in the<br><b>description</b>"@.2>dir ; round: i boxing lento "Round <b>4</b>"@.1
+113 | i one_ear in ; stay: f frente ; mono: f zoom
+114 | f path
+115 | i one_ear esq ; music: i one_ear lento 
+116 | f zoom ; anything: f frente ; missing: i one_ear lento
+117 | i doorbell in ; share: i plane in
+118 | f zoom ; small: f perto
+119 | i neighbor in "“I thought it was <b>broken</b><br>for two years”"@2
+120 | r "Round 4: <b>the iPhone</b>" 1TH10 ; find: i drawer in
+121 | i boxing in "Round <b>5</b>"@.1 ; airpods: i earbuds in "AirPods <b>Pro 2</b><br>or <b>Pro 3</b>"@.3 ; listen: i earbud_in lento
+122 | i earbud_in in ; settings: f frente ; see: f zoom
+123 | f zoom ; don't: f frente ; menu: f perto
+124 | f path
+125 | f frente ; quiet: i quiet_room in ; beeps: f zoom ; only: i clock5 in "A <b>few minutes</b>"@.1
+126 | f zoom ; follow: f perto
+127 | i aid_conversation in ; tuned: f frente ; grown: i couch_pair esq "<b>18</b> and over"@.8
+128 | f zoom ; room: i aid_conversation esq ; louder: f frente
+129 | f frente ; hearing#1: i audiologist esq ; instead: f zoom ; helping: i neighbor lento "Tap <b>Subscribe</b><small>It’s free</small>"@.2
+130 | i doctor_office in "Not a <b>diagnosis</b>"@.8 ; hearing: i audiologist lento
+131 | i drawer in ; round: i earbuds lento
+132 | i dishwasher in ; during: f frente ; tap: f zoom
+133 | f zoom ; keeps: i dishwasher esq ; sister: i phonecall in
+134 | f zoom
+135 | r "The <b>final score</b>" 1TH1P ; custom: i audiologist dir
+136 | i phone_on_table in ; airpods: i earbud_in esq ; mild: r "Phone 3, hearing aid 1" 1TH1P
+137 | i report in "<i>PART 3</i>My <b>health</b><br>report card"@.1 ; got: i report esq "I got a <b>D</b>"@.1 ; here's: i steth in
+138 | i envelope in ; some: i classroom in
+139 | i classroom esq ; health: i steth lento "The <b>Health</b> app"@.3 ; year: i envelope lento
+140 | i report lento ; subject: i classroom lento ; fix: i bench lento
+141 | i report dir "One <b>D</b>"@1.2 ; fixing: i pills in
+142 | i walking in ; open: i phone_on_table lento ; white: i phone_on_table esq
+143 | f zoom ; pocket: i pocket in
+144 | f zoom ; doctor: i steth esq ; b: i report in "Walking: <b>B−</b>"@.1 ; tap: f frente ; hardware: i hardware in ; student: i walking esq
+145 | i steady in ; matters: i balance_ex in
+146 | i walking lento ; pocket: i pocket esq ; warn: i fall in ; tap: f frente ; then: f zoom
+147 | f zoom
+148 | f frente ; suggests: i balance_ex esq ; works: i pocket lento
+149 | f zoom ; now: i report esq "Steadiness: <b>Pass</b>"@.1
+150 | i friend_talk lento ; fall: i fall esq ; heads: i steady esq "A <b>heads up</b>"@.2
+151 | i pills in ; here's: i report in "Medications: <b>D</b>"@.3 ; three: i pill_confused in ; memory: i pill_confused lento ; box: i pills esq
+152 | f frente ; tap: f zoom
+153 | f zoom ; type: f frente ; morning: i evening_pill in
+154 | f frente ; tap: f zoom ; did: i evening_pill esq ; open: f perto ; guessing: i rescue lento
+155 | f zoom ; forget: i pill_confused esq ; d: i report lento "Now: <b>A−</b>"@.1
+156 | i mary_far in ; lives: i mary_far esq "<b>3 states</b> away"@.4
+157 | f frente ; scroll: f zoom ; share: f perto
+158 | f zoom ; maybe: f frente ; nothing: i family_table esq "<b>You</b> decide"@.8
+159 | i mary_far in ; pills: i evening_pill lento ; still: i chat_call in
+160 | i paramedic in "The <b>emergency card</b>"@.4 ; stranger: i paramedic esq ; phone#0: i wallet_card in
+161 | f frente ; medical: f zoom
+162 | f frente ; turn: f zoom ; paramedics: i paramedic lento ; made: i wallet_card esq ; grade: i report esq "Emergency card: <b>A</b>"@.1
+163 | l 0
+164 | l 1
+165 | l 2
+166 | l 3
+167 | l 4
+168 | l 5 ; next: i doctor_office in ; full: i closet in ; dies: i battery_lunch esq
+169 | i frozen in "<i>PART 4</i>Slow, <b>frozen</b> phone"@.1 ; buy: i store in "Don’t buy <b>a new one</b>"@.2 ; five: i prescription in
+170 | i frozen lento ; app: i tapping in ; screen: a OfficeEt1950 423
+171 | i store esq ; thousand: i store lento "<b>$1,000</b>?"@.1 ; play: i doctor_office esq
+172 | i waiting in ; what's: i steth in ; five: i waiting esq "<b>5</b> patients"@.1 ; most: i relief_porch in
+173 | i old_phone in "Is it really<br><b>too old?</b>"@1.8 ; one: i store in
+174 | i tapping esq ; weather: i weather in ; news: i coffee_cold esq
+175 | i steth lento "It’s <b>not broken</b>"@4 ; happens: f frente
+176 | i prescription lento ; swipe: f frente ; your: f meio
+177 | f zoom ; push: f perto ; crumb: i crumb in
+178 | f frente ; nine: i rescue in ; you: i relief_porch esq
+179 | i frozen in ; nothing: i tapping lento ; button: i side_buttons in
+180 | i steth esq ; here's: i prescription esq ; follow: i side_buttons lento
+181 | h 1 0
+182 | h 2 0
+183 | h 3 0 ; ignore: h 3 1 ; logo: h 3 2 ; ten: i clock5 esq "About <b>10 seconds</b>"@.2
+184 | h 0 3 ; doesn't: i album esq "<b>Nothing</b><br>is erased"@.3
+185 | i sticky in ; it's: i neighbor esq
+186 | i closet in ; storage: i boxes in ; pictures: i boxes esq
+187 | i closet esq ; settings: f frente ; storage: f zoom
+188 | f zoom ; photos: i album lento
+189 | f frente ; offload: f zoom ; keeps: i boxes lento
+190 | f path
+191 | f zoom ; videos: i ballgame esq ; review: f frente
+192 | i updated in ; last: i updated esq "“<b>Updated?</b>”"@.4
+193 | f frente ; apple: i repair esq ; tap: f zoom
+194 | f zoom ; plug: i night_charge in ; go: i night_charge esq
+195 | f zoom ; phone: i night_charge lento
+196 | i battery_lunch in ; slow: i heart_mon in
+197 | i heart_mon esq "Check the <b>heart</b>"@.5 ; open: f frente
+198 | f zoom
+199 | f zoom ; if: f perto ; tired: i old_phone in "Below <b>80%</b>"@.2
+200 | i prescription dir ; new#1: i repair in "A <b>battery</b>,<br>not a new phone"@.3 ; authorized: i repair lento ; feel: i old_phone esq
+201 | i old_phone lento ; updates: f meio ; until: i doctor_office lento
+202 | l 0
+203 | l 1
+204 | l 2
+205 | l 3
+206 | l 4
+207 | l 5
+208 | i hills in "<i>PART 5</i>A road trip<br>with <b>no signal</b>"@.1 ; town: i county_road in ; iphone: i drive_old in
+209 | i piano in ; two: i hills dir ; town: i county_road esq ; paper: i paper_map in "<b>1998</b>"@1.6
+210 | i drive_old esq ; six: i paper_map esq "<b>6</b> things"@.2 ; somebody: i cupholder in
+211 | i driveway in ; show: i farmstand in
+212 | i hills esq "Stop <b>5</b>:<br>no signal"@.4 ; lost: i pulled_over in ; didn't: i drive_old lento
+213 | i night_table in ; open: i paper_map in "Open <b>Maps</b>"@.2 ; little: i paper_map esq
+214 | f zoom ; tapped: f frente ; two: f perto
+215 | i highway in ; trucks: i highway esq ; tapped: f zoom ; avoid#1: f perto
+216 | i farmstand in ; tractor: i tractor in "<b>+20 minutes</b><br>Worth it"@.1
+217 | i night_table esq ; road: i hills lento ; no: i pulled_over esq "<b>No signal</b><br>out there"@.3
+218 | f frente ; tap: f zoom ; move: f perto
+219 | f zoom ; signal: i hills in ; takes: f frente
+220 | i cupholder in ; tapped: f frente
+#: i cupholder in ; tapped: f frente
+221 | f frente ; without: i drive_old in
+222 | f zoom ; her: i mary_far esq ; hit: i highway lento ; no: i chat_call esq "“Where are you,<br><b>Dad?</b>”"@.2
+223 | i chat_call in ; my: i mary_far lento ; interruptions: i chat_call lento
+224 | i gas_light in ; honestly: i gas_station in
+225 | f frente ; tapped: f zoom ; along: f perto
+226 | f zoom ; filled: i gas_station esq ; recital: i cupholder esq
+227 | i hills in ; no: f frente "<b>No Service</b>"@.2>dir ; panic: i pulled_over in
+228 | f frente ; left: i county_road in ; nothing: i drive_old esq
+229 | i hills lento ; download: f zoom
+230 | i parking in ; big: i parking esq "Where’s <b>my car?</b>"@.6
+231 | i hall_applause in ; pin: f zoom ; phone: f frente
+232 | f zoom ; if: i truck lento ; picture: i lamp_post in
+233 | i piano esq ; smiled: i piano_smile in ; worth: i check_family in
+234 | l 0
+235 | l 1
+236 | l 2
+237 | l 3
+238 | l 4
+239 | l 5
+240 | l 6
+241 | g 15 15 "The <b>whole checkup</b>" ; better: i aid_conversation lento ; faster: i rescue esq ; maps: i farmstand esq
+242 | k "<b>45 methods</b><br>to tick"@.2>dir ; link: q

@@ -1,65 +1,70 @@
-[w: fala-1455] If someone were tracking your iPhone right now, would you know? Most people say no. They picture a hacker in a dark room, typing fast, breaking into their phone.
-[w: fala-1456] I pictured the same thing. So I went looking for the hacker on my own phone. I checked every screen, one by one, for a whole afternoon, with my reading glasses and a cup of coffee going cold next to me.
-[sfx: hit @0:27] [virada: o vilão não é quem você pensa | não é hacker: é app e pessoa que você autorizou] [w: fala-1457] And what I found wasn't a hacker. It was an app I said yes to years ago, and a name on a list I didn't remember adding. That's usually how it works. Nobody broke in. We let them in.
-[w: fala-1458] Today I'll show you fifteen signs, from the easy ones on your screen to the hidden ones deep in Settings. For each one, where to check, and how to stop it.
-[sfx: whoosh @0:55] [virada: atalho no fim | uma tela confere quase todos os 15 sinais] [w: fala-1815] And stay for the end. There's one screen that checks almost all fifteen for you, in about five minutes. After that, a full checkup. Hearing, health, speed, and getting around without signal.
-[w: fala-1816] About half an hour, chapters in the description. And sign one is probably on your screen right now.
-[sfx: ding @1:15] [virada: pista na tela | o pontinho laranja ou verde no topo] [a: root] [a: card dot] [p: Sign 1  A dot you didn't turn on] Sign one. A little orange or green dot at the top of your screen, when you're not on a call or using the camera.
+[sfx: hit @0:00] [virada: promessa do título | 15 sinais e como parar cada um] Here are fifteen signs that someone is tracking your iPhone, and how to stop every one of them.
+[sfx: whoosh @0:07] [virada: cold open 1 | ponto verde sem câmera aberta] [a: card dotg] A little green dot on your screen. And you never opened the camera.
+[sfx: whoosh @0:12] [virada: cold open 2 | quem é o Dave na lista] [a: cut findmyperson] A name on the list of people who can see where you are. And you don't know a Dave.
+[sfx: whoosh @0:20] [virada: cold open 3 | rastreador viajando com você] [a: card airtag] A message that says something is traveling with you. And it isn't yours.
+[sfx: whoosh @0:25] [virada: cold open 4 | computador estranho na sua conta] [a: cut acct] [a: hl DESKTOP-7K2] A computer you never owned, signed in as you.
+[sfx: riser @0:29] [virada: o vilão não é quem você pensa | não é hacker: é app e pessoa que você autorizou] I went looking for a hacker on my own phone. I checked every screen, for a whole afternoon, with my reading glasses on and a cup of coffee going cold. And what I found wasn't a hacker.
+[pausa: 0.5] It was an app I said yes to years ago, and a name on a list I didn't remember adding. Nobody broke in. I let them in.
+[sfx: tick @0:55] [virada: loop aberto | uma tela confere quase todos; só no sinal 15] And there's one screen that checks almost all fifteen for you, in about five minutes. I'm saving it for sign fifteen, because it makes a lot more sense once you've seen the others.
+[sfx: swell @1:08] [virada: quem fala e o que você ganha | 15 sinais, um por vez, e check-up] I'm Walt. We'll go one sign at a time, big and clear on the screen. Where to look, what's normal, and what isn't. Then a full checkup. Hearing, health, speed, and maps with no signal. About half an hour, and the chapters are in the description.
+Now, I don't want to scare you. These features have a purpose. You just get to choose.
+[sfx: ding @1:34] [virada: pista na tela | o pontinho laranja ou verde no topo] [a: root] [a: card dot] [p: Sign 1  A dot you didn't turn on] Sign one. A little orange or green dot at the top of your screen, when you're not on a call or using the camera.
 [a: card ccdot] Swipe down from the top right corner. Control Center tells you which app is using the microphone or camera. If you don't know it, delete it.
 [a: root] [p: Sign 2  Apps that always see you] Sign two. Apps that can always see your location. Open Settings, Privacy and Security, Location Services.
-[sfx: tick @1:42] [virada: Always | app com Always vê você até fechado] [a: go locservices] Look down the right side. Always means the app sees you even when it's closed. Tap anything with Always you don't trust, and pick While Using the App, or Never.
+[sfx: tick @2:00] [virada: Always | app com Always vê você até fechado] [a: go locservices] Look down the right side. Always means the app sees you even when it's closed. Tap anything with Always you don't trust, and pick While Using the App, or Never.
 [a: hl Weather] Weather on Always is common, and usually fine. A coupon app on Always is not.
 [a: hl System Services] And at the very bottom, System Services. That's your phone's own location settings. I made a whole video about that list. Today, just remember it's there.
+[sfx: tick @2:29] [virada: placar | um ponto por sinal; o resultado sai no 15] Keep score with me. One point for every sign you find on your own phone. After number fifteen, I'll tell you what your score means.
 [a: hl Share My Location] [p: Sign 3  Share My Location] Sign three, on the same screen. Share My Location. Tap it.
 [a: home] [p: Sign 3  Share My Location] Then open the Find My app, and tap People at the bottom. Everyone in this list can see where you are.
-[sfx: scratch @2:24] [virada: quem é o Dave? | um nome estranho na lista de quem vê sua localização] [a: go findmypeople] Mary, my daughter. Fine. But who's Dave? If you see a name you don't recognize, or someone you don't want anymore, tap their name.
-[a: go findmyperson] Then tap Stop Sharing My Location. They won't get a message. They just stop seeing you.
+[sfx: scratch @2:52] [virada: contraintuitivo | quem rastreia muitas vezes não é estranho] [a: go findmypeople] Mary, my daughter. Fine. And there he is. Dave. You'd think a person who tracks you is a stranger. Often, it's somebody you know, or used to know. If a name surprises you, tap it.
+[a: go findmyperson] Then tap Stop Sharing My Location. They stop seeing you. They may notice it, so if that person scares you, don't tap anything yet. Wait until we get to sign fifteen.
 [a: hl Remove Dave Miller] And if you never want them back on the list, tap Remove, right below. A grandchild who shared once for a ballgame years ago can stay. A stranger can't.
 [w: fala-1459] That's the first three. They take two minutes, and they're the ones people find most often.
-[sfx: buzz @2:58] [virada: alerta real | um rastreador viajando com você] [a: card airtag] [p: Sign 4  Item Found Moving With You] Sign four. A message that says an item was found moving with you. That's a tracker, like an AirTag, traveling with you that isn't yours.
+[sfx: buzz @3:37] [virada: alerta real | um rastreador viajando com você] [a: card airtag] [p: Sign 4  Item Found Moving With You] Sign four. A message that says an item was found moving with you. That's a tracker, like an AirTag, traveling with you that isn't yours.
 [a: card airtag] Don't ignore it. Tap the message, tap Play Sound to find it, and look in your bag, your coat, or your car. If you feel unsafe, call the police. Bring the phone.
 Newer iPhones also warn you about some trackers made by other companies, not just Apple's. They can be as small as a quarter, and they like to hide in a coat lining, under a car seat, or in a purse pocket.
 [w: fala-1460] If you find one and you feel scared, don't throw it in a river. Bring it to the police. It's evidence.
-[a: root] [p: Sign 5  A device you don't own] Sign five. A phone or computer signed in as you. In Settings, tap your name at the very top.
+[sfx: whoosh @4:20] [virada: nova parte | Sign 5 A device you don't own] [a: root] [p: Sign 5  A device you don't own] Sign five. A phone or computer signed in as you. In Settings, tap your name at the very top.
 [a: go acct] Scroll down to your list of devices. Your iPhone, your iPad. But what's this one? DESKTOP seven K two. I don't own that.
 [a: hl DESKTOP-7K2] If you don't recognize a device, tap it, and tap Remove from Account. Then change your Apple Account password right away.
-[a: go signin@54] [p: Sign 6  A phone number that isn't yours] Sign six. In the same place, tap Sign-In and Security.
+[sfx: ding @4:46] [virada: nova parte | Sign 6 A phone number that isn't yours] [a: go signin@54] [p: Sign 6  A phone number that isn't yours] Sign six. In the same place, tap Sign-In and Security.
 [a: hl Email & Phone Numbers] Tap Email and Phone Numbers. These numbers get your security codes. If one isn't yours, or your family's, remove it.
-[a: hl Two-Factor Authentication] And while you're here, check that Two-Factor Authentication says On. That's the lock that sends you a code when someone signs in somewhere new. Without it, a stolen password is all a thief needs.
-[w: fala-1461] [qr] All fifteen signs, with a box to check for each one, are in a workbook you print at home. Point your camera at this square.
+[a: hl Two-Factor Authentication] And while you're here, check that Two-Factor Authentication says On. That's the lock that sends you a code when someone signs in somewhere new. Without it, a stolen password is all a thief needs. And sign fifteen is still coming. That's the one that checks almost everything.
+[w: fala-1461] [qr] It's a workbook you print at home. Forty-five methods for your phone, in big letters, with boxes to tick. Point your camera at this square.
 [w: fala-1462] Take your time with the camera. It's in the description too. Sign seven.
-[a: root] [p: Sign 7  A profile you didn't install] Sign seven. In Settings, tap General, then scroll down to VPN and Device Management.
+[sfx: tick @5:32] [virada: nova parte | Sign 7 A profile you didn't install] [a: root] [p: Sign 7  A profile you didn't install] Sign seven. In Settings, tap General, then scroll down to VPN and Device Management.
 [a: go vpndm] Most people's phones have nothing here at all. If you see a profile you didn't install, and your job didn't give you this phone, that's a red flag.
 [a: hl Profile] Tap it, and tap Remove Profile. A profile like that can watch what your phone does.
 [a: root] [p: Sign 8  Messages going somewhere else] Sign eight. Your texts quietly copied to another device. In Settings, tap Apps, then Messages, then Text Message Forwarding.
 [a: go msgfwd] These devices get a copy of your text messages. If you see one that isn't yours, turn it off.
 [a: off DESKTOP-7K2] There. My texts stay on my devices.
-[a: root] [p: Sign 9  A Bluetooth device you don't know] Sign nine. Settings, Bluetooth. Look at My Devices.
+[sfx: whoosh @6:16] [virada: nova parte | Sign 9 A Bluetooth device you don't know] [a: root] [p: Sign 9  A Bluetooth device you don't know] Sign nine. Settings, Bluetooth. Look at My Devices.
 [a: go bluetooth] Your hearing aids, your car, your headphones. If there's one you've never heard of, tap the little i, and tap Forget This Device.
 [a: hl Unknown Accessory] That one, I'd forget.
 [a: hl Ford Truck] Your truck, your kitchen speaker, your hearing aids. Those are fine. You know where those came from.
 [w: fala-1463] We're past halfway. Six more, and the last one is the screen I promised you.
-[a: card apps] [p: Sign 10  An app you didn't install] Sign ten. An app you don't remember installing. Swipe left past your last Home Screen, to the App Library, and look through it.
+[sfx: ding @6:47] [virada: nova parte | Sign 10 An app you didn't install] [a: card apps] [p: Sign 10  An app you didn't install] Sign ten. An app you don't remember installing. Swipe left past your last Home Screen, to the App Library, and look through it.
 [a: card apps] Tracking apps often have boring names, like System Service or Phone Helper. If you didn't put it there, press and hold it, and delete it.
 [a: root] [p: Sign 11  Battery draining fast] Sign eleven. A battery that suddenly dies by lunch. In Settings, tap Battery.
 [a: go battery] Scroll down to the list of apps. If an app you never open is near the top, it's busy behind your back. Delete it, or ask someone you trust to look.
-[a: hl Daily Deals] Daily Deals. Six percent of my battery, and I never open it.
-[a: card msgs] [p: Sign 12  Codes you didn't ask for] Sign twelve. Security codes or password reset emails you didn't ask for. Someone may be trying to get into your account.
+[a: hl Daily Deals] Daily Deals. Six percent of my battery, and I never open it. Four signs left, and the last one does most of the work for you.
+[sfx: tick @7:34] [virada: nova parte | Sign 12 Codes you didn't ask for] [a: card msgs] [p: Sign 12  Codes you didn't ask for] Sign twelve. Security codes or password reset emails you didn't ask for. Someone may be trying to get into your account.
 [a: card msgs] Never share that code with anyone, not even someone who says they're from Apple or the bank. And change your password.
-[w: fala-1464] Apple will never call you and ask for a code. Neither will your bank. If someone asks, it's a thief. Hang up.
-[a: root] [p: Sign 13  Data you didn't use] Sign thirteen. Your phone uses a lot of cellular data while it sits on the table. In Settings, tap Cellular.
+[w: fala-1464] And remember. Your bank won't call you asking for a code, or for a gift card. Not ever. If a call feels urgent, hang up and dial the number on the back of your card.
+[sfx: whoosh @8:05] [virada: nova parte | Sign 13 Data you didn't use] [a: root] [p: Sign 13  Data you didn't use] Sign thirteen. Your phone uses a lot of cellular data while it sits on the table. In Settings, tap Cellular.
 [a: go cellular] Scroll down. Each app shows how much data it used. Something big you never use? Turn its switch off, or delete it.
 [a: hl Current Period] At the top, Current Period shows how much data you used since you last reset it. If the bill jumped this month and you didn't stream any movies, look here first.
-[a: root] [p: Sign 14  Sharing you didn't set up] Sign fourteen. Albums, notes, or calendars shared with someone you don't know. And sign fifteen. Apps with access to your camera, photos, or location that you never meant to allow.
+[sfx: ding @8:33] [virada: nova parte | Sign 14 Sharing you didn't set up] [a: root] [p: Sign 14  Sharing you didn't set up] Sign fourteen. Albums, notes, or calendars shared with someone you don't know. And sign fifteen. Apps with access to your camera, photos, or location that you never meant to allow.
 [a: go privacy] Here's the screen I promised. It checks most of these at once. In Settings, tap Privacy and Security, and scroll down to Safety Check.
 [a: go safetycheck] [p: Sign 15  Safety Check] Tap Manage Sharing and Access. Your phone walks you through every person and every app that can see your things, one at a time.
 [a: go sharingpeople] Pick a person, and stop sharing with them. Then it shows apps, then devices, then your password. Just follow the blue buttons.
 [a: go safetycheck] And if you ever feel in danger, Emergency Reset stops all sharing at once. There's also a Quick Exit button at the top, if someone walks in.
 [p: Settings › Privacy & Security › Safety Check] Settings. Privacy and Security. Safety Check. Pause here, and write it down.
 [pausa: 5] It's worth knowing it's there.
-[a: go sharingpeople] [a: hl Dave Miller] One more thing about Safety Check. When you stop sharing with someone, they don't get a message. But they may notice later that they can't see you anymore. So if that person scares you, have a plan first.
-[w: fala-1467] That's all fifteen. Most phones will have one or two. Now you know how to fix them.
-[w: fala-1468] And if you find something that frightens you, you're not alone. There are people whose whole job is helping with this.
+[a: go sharingpeople] [a: hl Dave Miller] One more thing about Safety Check. When you stop sharing with someone, they may notice that they can't see you anymore. So if that person scares you, have a plan first, and talk to someone you trust.
+[w: fala-1467] That's all fifteen. So, what's your score? Zero? Wonderful. One or two? Now you know how to fix them. Three or more, sit down with someone you trust, and go through Safety Check together tonight.
+[sfx: tick @10:04] [virada: micro-virada | passo novo na tela] [w: fala-1468] And if you find something that frightens you, you're not alone. There are people whose whole job is helping with this.
 [w: fala-1469] In the US, call the National Domestic Violence Hotline. One eight hundred, seven nine nine, seven two three three.
 [w: fala-1470] They help people of every age, day and night. And they know a lot about phones.
 [a: card summary] [p: Recap  15 signs] Here's the whole list. Take a picture of your screen.
@@ -71,7 +76,7 @@ Newer iPhones also warn you about some trackers made by other companies, not jus
 [w: fala-556] So you start wondering about hearing aids. And you've heard what they can cost.
 [w: fala-557] Before you spend a dime, let's put a hearing aid side by side with something you already own. Your iPhone.
 [w: fala-558] Five rounds. In each one, I'll tell you honestly who wins. The last round may surprise you, if you own AirPods Pro.
-[a: go settings] [p: Round 1  Phone calls › Live Captions] Round one. Phone calls. A hearing aid makes the voice louder. Your iPhone can do something different. It can type the call out for you.
+[sfx: whoosh @11:33] [virada: nova parte | Round 1 Phone calls › Live Captions] [a: go settings] [p: Round 1  Phone calls › Live Captions] Round one. Phone calls. A hearing aid makes the voice louder. Your iPhone can do something different. It can type the call out for you.
 [a: go accessibility] Open Settings, scroll down a bit, and tap Accessibility. It's the blue icon with a little person in a circle.
 [a: go livecaptions] Now look for the section called Hearing, and tap Live Captions. Settings. Accessibility. Live Captions.
 [p: Settings › Accessibility › Live Captions] Pause here, if you want to write it down.
@@ -80,14 +85,14 @@ Newer iPhones also warn you about some trackers made by other companies, not jus
 [a: hl Live Captions] Miss a date, or a phone number? It's right there in writing. And you can drag the box anywhere with your finger, so it doesn't cover a face.
 [a: go livecaptions] To turn the captions off, come back to this screen and turn the switch off.
 [a: hl Appearance] Tap Appearance, on that same screen, to make the words bigger or bolder. Big enough to read without hunting for your glasses.
-[w: fala-560] I'll wait a moment. Then comes the honest part of round one.
-[a: go captionsbox] It works on the iPhone 11 and newer, and it works best in English. It isn't perfect. Now and then it writes a wrong word, and the words show up a second or two late.
+[sfx: ding @12:56] [virada: micro-virada | passo novo na tela] [w: fala-560] I'll wait a moment. Then comes the honest part of round one.
+[a: go captionsbox] It works on the iPhone 11 and newer, and it works best in English. It isn't perfect. Now and then it writes a wrong word, and the words show up a second or two late. The noisy restaurant is next. If you've ever nodded and smiled and not heard a word, stay for it.
 [w: fala-561] Still, a hearing aid can't put words on a screen. Round one goes to the phone.
 [w: fala-562] Just for medicine and appointments, ask them to repeat the important part anyway. Captions help. They don't replace a good ear.
 [a: home] [p: Round 2  Noisy restaurant › Live Listen] Round two. The noisy restaurant. For this one, you'll need AirPods, or Beats earbuds, connected to your phone.
 [a: go controlcenter] Swipe down from the top right corner to open Control Center. Touch and hold an empty spot until the edit screen opens. Then tap Add a Control, at the bottom.
 [a: hl Hearing] Type the word Hearing in the search box at the top, and tap the Hearing button with the little ear. Now it lives in your Control Center for good.
-[p: Control Center › Add a Control › Hearing] Control Center. Touch and hold. Add a Control. Hearing. That one's on the screen for you.
+[sfx: tick @14:06] [virada: nova parte | Control Center › Add a Control › Hearing] [p: Control Center › Add a Control › Hearing] Control Center. Touch and hold. Add a Control. Hearing. That one's on the screen for you.
 [pausa: 5] [a: go hearingcontrol] With your AirPods in, tap the ear button, then tap Live Listen. You'll see a little meter that bounces with sound.
 [a: on Live Listen] Here's the clever part. Your iPhone becomes a microphone. Set it on the table in front of your friend, and their voice goes straight into your ears, right over the clatter of dishes.
 [a: hl Live Listen] Start with the volume low, and raise it slowly. Tap Live Listen again to turn it off. It's handy in the car too, when the back seat is hard to hear.
@@ -95,16 +100,16 @@ Newer iPhones also warn you about some trackers made by other companies, not jus
 [a: hl Live Listen] Already wear hearing aids made for iPhone? Look in Settings, Accessibility, Hearing Devices. Many of them can use Live Listen too.
 [w: fala-563] Round two is a tie. A hearing aid stays in your ear. But the phone can sit right by the voice.
 [w: fala-564] And tell people you're using it. Nobody minds. Most of them think it's pretty clever.
-[a: root] [p: Round 3  Tuned to your ears] Round three. A hearing aid is tuned to your ears. Your earbuds can be tuned too. Go to Settings, then Accessibility, and in the Hearing section, tap Audio and Visual.
+[sfx: whoosh @15:25] [virada: nova parte | Round 3 Tuned to your ears] [a: root] [p: Round 3  Tuned to your ears] Round three. A hearing aid is tuned to your ears. Your earbuds can be tuned too. Go to Settings, then Accessibility, and in the Hearing section, tap Audio and Visual.
 [a: go audiovisual] Tap Headphone Accommodations, and turn on the switch at the top.
 [p: Settings › Accessibility › Audio & Visual › Headphone Accommodations] Settings. Accessibility. Audio and Visual. Headphone Accommodations. Take a second to copy that.
 [pausa: 5] [a: tap Custom Audio Setup] Now tap Custom Audio Setup, and put your earbuds in. You'll hear a few short sounds, and your phone asks which one sounds better to you. Just answer honestly. There are no wrong answers.
 [a: hl Custom Audio Setup] When you finish, soft voices get a little boost, and the sounds you struggle with come through clearer. On phone calls, music, and videos.
 [a: hl Headphone Accommodations] It works with AirPods, and with some Beats and Apple earphones. Hear no difference? That's fine. Leave it on, or turn it off. Nothing breaks.
 [w: fala-565] Round three goes to the hearing aid, fair and square. A professional fitting does much more than two minutes on a phone.
-[w: fala-566] [a: card guide] A quick break between rounds. Every path from today is in The Phone Security Guide.
-[w: fala-567] [quadro] It's a workbook you print at home, for iPhone and for Android, with a box to tick at each step.
-[w: fala-568] [quadro] The link is pinned in the comments, and in the description. Alright. Round four.
+[w: fala-566] [a: card guide] A quick break between rounds. I know. That's a lot of menus to remember.
+[w: fala-567] [quadro] That's why I made The Phone Security Guide. It's a workbook you print at home, for iPhone and for Android.
+[sfx: ding @16:48] [virada: micro-virada | passo novo na tela] [w: fala-568] [quadro] The link is at the top of the description. Alright. Round four.
 [a: go audiovisual] [p: Round 4  One weaker ear › Mono Audio] Round four. One ear weaker than the other. Stay on that same Audio and Visual screen, and find Mono Audio.
 [p: Settings › Accessibility › Audio & Visual › Mono Audio] Accessibility. Audio and Visual. Mono Audio. The path is right there, under my words.
 [a: hl Mono Audio] Here's the problem it fixes. Normally, some sounds go only to your left ear, and some only to your right. If one ear is weaker, you miss half the music, or half the voices in a movie.
@@ -113,7 +118,7 @@ It's also perfect if you like to wear one earbud, so you can still hear the door
 [a: hl Balance] Right below, there's a slider with an L and an R. If your right ear is the weaker one, slide it a little toward the R. Small moves. You can always slide it back.
 [w: fala-569] My neighbor turned this on and said, I thought my left earbud had been broken for two years.
 [w: fala-570] Round four goes to the phone. Most people never even find that switch.
-[w: fala-571] Round five. This is where it gets serious. If you own AirPods Pro 2 or AirPods Pro 3, listen closely.
+[sfx: tick @18:10] [virada: micro-virada | passo novo na tela] [w: fala-571] Round five. This is where it gets serious. If you own AirPods Pro 2 or AirPods Pro 3, listen closely.
 [a: go airpods] [p: Round 5  AirPods Pro › Hearing Assistance] Put them in your ears, and open Settings. Right near the top, under your name, you'll see the name of your AirPods. Tap it.
 [a: hl Hearing Assistance] Scroll down to the section called Hearing Health, and tap Hearing Assistance. Don't see it? Your AirPods may need an update, or they may be an older model. On some iPhones, this menu looks a little different.
 [p: Settings › (your AirPods) › Hearing Assistance] Settings. Your AirPods. Hearing Assistance. Write this one down. It's the big one.
@@ -121,10 +126,10 @@ It's also perfect if you like to wear one earbud, so you can still hear the door
 [a: hl Turn On Hearing Aid] If the test shows mild to moderate hearing loss, your iPhone offers to turn your AirPods Pro into a hearing aid. Follow the steps, and tap Turn On Hearing Aid.
 [a: hl Hearing Aid] From then on, while you wear them, they make the voices around you louder and clearer, tuned to your own test. Apple made it for grown-ups, eighteen and over.
 [a: hl Hearing Aid] It works in Transparency mode, the mode where you hear the room around you. You can make it louder or softer later, on that same Hearing Assistance screen.
-[a: hl Take a Hearing Test] Hearing fine? Wonderful. The results are kept in your Health app. And if you already have a hearing test on paper from your hearing doctor, your phone can use that instead.
+[sfx: whoosh @19:37] [virada: micro-virada | passo novo na tela] [a: hl Take a Hearing Test] Hearing fine? Wonderful. The results are kept in your Health app. And if you already have a hearing test on paper from your hearing doctor, your phone can use that instead. And if this is helping you, tap subscribe. It's free, and it helps other folks our age find me.
 [w: fala-572] I'm not a doctor, and this isn't a diagnosis. If your hearing has changed, please go see a hearing professional.
 [w: fala-573] But if those earbuds are already sitting in a drawer, round five costs you nothing to try.
-[a: go controlcenter] [p: Bonus  So they can hear you] And one bonus, for the other end of the call. During a phone call, open Control Center from the top right corner, and tap the phone controls button at the top.
+[sfx: ding @20:10] [virada: nova parte | Bonus So they can hear you] [a: go controlcenter] [p: Bonus  So they can hear you] And one bonus, for the other end of the call. During a phone call, open Control Center from the top right corner, and tap the phone controls button at the top.
 [a: hl Mic Mode] Under Mic Mode, choose Voice Isolation. Your phone keeps your voice, and pushes away the TV, the dishwasher, and the wind. Your sister hears you, not your kitchen.
 [a: hl Automatic] On newer iPhones, there's also a choice called Automatic, that does this on its own. Voice Isolation just makes sure.
 [a: card summary@24] [w: fala-574] So here's the final score. Captions and Mono Audio go to the phone. The custom tuning goes to the hearing aid.
@@ -133,68 +138,68 @@ It's also perfect if you like to wear one earbud, so you can still hear the door
 [w: fala-1155] When I was a boy, report cards came home in a brown envelope, and I'd walk very slowly up the driveway. Some quarters, very slowly.
 [w: fala-1156] Well, my iPhone keeps a report card on me now. It's called the Health app. And this year, I finally opened the envelope.
 [w: fala-1157] So today, I'm grading myself, out loud, subject by subject. And I'll show you how to fix every bad grade, right on the phone.
-[w: fala-1158] Fair warning. One of my grades was a D. And fixing it might be the most useful thing in this whole video.
+[sfx: tick @21:36] [virada: micro-virada | passo novo na tela] [w: fala-1158] Fair warning. One of my grades was a D. And fixing it might be the most useful thing in this whole video.
 [a: root] [a: card grade1] [p: Subject 1  Walking] Subject one. Walking. Open the Health app, the white one with the red heart.
 [a: go healthsum] Tap Summary at the bottom. If you carry your phone in your pocket, it's been counting your steps all along, without you doing anything.
 [a: hl Steps] Mine says about four thousand a day. My doctor wants six. So, a B minus. But here's the nice part. Tap Steps, and you see the whole week, the whole month. On the days I walk to the hardware store, I'm an A student.
-[a: card grade2] [p: Subject 2  Walking steadiness] Subject two. Steadiness. This one matters more than steps, as we get older.
+[sfx: whoosh @22:17] [virada: nova parte | Subject 2 Walking steadiness] [a: card grade2] [p: Subject 2  Walking steadiness] Subject two. Steadiness. This one matters more than steps, as we get older.
 [a: go healthme] Your iPhone can notice changes in how you walk, from the way it moves in your pocket. And it can warn you if your risk of falling goes up. Tap your picture or initials at the top of Summary, then tap Health Checklist.
 [a: tap Health Checklist] Look for Walking Steadiness Notifications, and tap Set Up.
 [a: go healthcheck] Follow the steps. It asks a few questions, and that's it. If your steadiness gets low, your phone tells you, and suggests exercises that help. It works best when the phone rides in a pocket near your waist.
 [a: hl Walking Steadiness Notifications] My grade here? Incomplete, until last month. Now it's set up. Pass.
 [w: fala-1159] Nobody talks about this one, and everybody should. A fall is the thing my friends worry about most. This doesn't stop a fall, but it gives you a heads up.
-[a: card grade3] [p: Subject 3  Medications] Subject three. Medications. And here's my D. I take three pills a day, and I was using a plastic box and my memory. The box was fine. My memory wasn't.
+[sfx: ding @23:14] [virada: nova parte | Subject 3 Medications] [a: card grade3] [p: Subject 3  Medications] Subject three. Medications. And here's my D. I take three pills a day, and I was using a plastic box and my memory. The box was fine. My memory wasn't.
 [a: go healthbrowse] In the Health app, tap Browse at the bottom, then tap Medications.
 [a: tap Medications] Tap Add a Medication. Type the name of your pill, and tap Add. Then choose the type, the strength, and when you take it. Morning, evening, whatever your doctor said.
 [a: go medslist] Now, at that time every day, your phone reminds you. You tap Taken, and it remembers for you. Did I take my evening pill? Open Medications, and look. No more guessing.
 [a: hl Taken] And in Options, at the bottom, you can turn on Follow Up Reminders. If you forget to log a dose, it reminds you again thirty minutes later. My D is an A now. Well, an A minus. I still forget to tap.
-[a: card grade4] [p: Subject 4  Keeping the family posted] Subject four. Sharing. My daughter Mary worries. She lives three states away.
+[sfx: tick @24:09] [virada: nova parte | Subject 4 Keeping the family posted] [a: card grade4] [p: Subject 4  Keeping the family posted] Subject four. Sharing. My daughter Mary worries. She lives three states away.
 [a: go healthshare] In Health, tap Browse, scroll down to Sharing, and tap Show All Health Sharing. Then Share with Someone.
 [a: tap Share with Someone] Pick her from your contacts, choose what to share, maybe steps, walking steadiness and medications, and tap Share. Nothing else. You decide what she sees.
 [a: hl Share with Someone] Now she can glance at her phone and see that Dad walked today, and took his pills, without calling me twice a day. She still calls. But now it's to chat.
-[a: card grade5] [p: Subject 5  The emergency card] Subject five. The emergency card. If something ever happens, can a stranger see who to call, and what you're allergic to, even with your phone locked?
+[sfx: whoosh @24:44] [virada: nova parte | Subject 5 The emergency card] [a: card grade5] [p: Subject 5  The emergency card] Subject five. The emergency card. If something ever happens, can a stranger see who to call, and what you're allergic to, even with your phone locked?
 [a: go healthme] Tap your picture at the top of Summary again, then tap Medical ID.
 [a: hl Medical ID] Fill in your medications, your allergies, and an emergency contact. Turn on Show When Locked. Paramedics know to look for it. I made a whole video about this one. Grade? A. I did my homework on that one.
-[a: card summary@44] [p: Recap  My report card] Here's my report card. Take a picture of your screen, and grade yourself.
+[sfx: ding @25:15] [virada: nova parte | Recap My report card] [a: card summary@44] [p: Recap  My report card] Here's my report card. Take a picture of your screen, and grade yourself.
 [a: reveal 1] Walking. Health, Summary, Steps.
 [a: reveal 2] Steadiness. Health Checklist, Walking Steadiness Notifications.
 [a: reveal 3] Medications. Browse, Medications, Add a Medication.
 [a: reveal 4] Sharing. Browse, Sharing, Share with Someone.
-[a: reveal 5] Emergency card. Medical ID, Show When Locked.
+[a: reveal 5] Emergency card. Medical ID, Show When Locked. Next, I play doctor. A stuck app, a full phone, and one that dies by lunch.
 [w: fala-1819] Part four is for a slow, frozen phone. Don't buy a new one until you try these five fixes.
 [w: fala-975] Your iPhone is slow. It freezes. An app won't open, or the screen just sits there while you tap and tap.
 [w: fala-976] Before you drive to the store and spend a thousand dollars on a new one, let's play doctor. Come on into my office.
 [w: fala-977] I'll read the symptom, we'll find out what's wrong, and I'll write the prescription. Five patients today. Most of them go home cured, for free.
 [w: fala-978] And patient number five tells you whether your phone really is too old. That's the one most stores won't tell you.
-[a: root] [a: card patient1] [p: Patient 1  One app is stuck] Patient number one. One app is acting up. The weather won't load, or the news app shows the same page all morning.
+[sfx: tick @26:29] [virada: nova parte | Patient 1 One app is stuck] [a: root] [a: card patient1] [p: Patient 1  One app is stuck] Patient number one. One app is acting up. The weather won't load, or the news app shows the same page all morning.
 [a: home] Diagnosis. That app got stuck in the background. It happens. It's not broken, it just needs a fresh start.
 [a: go appswitch] Prescription. Swipe up from the very bottom edge of the screen, and stop in the middle. Your open apps appear, like a deck of cards.
 [a: hl Weather card] Find the card of the app that's misbehaving. Push it up, off the top of the screen, like flicking a crumb off the table.
 [a: home] Now open the app again. Nine times out of ten, it's working. You don't need to do this every day. Only when one app is stuck.
-[a: card patient2] [p: Patient 2  The whole phone is frozen] Patient number two. Worse. The whole phone is frozen. Nothing works. Not even the button to turn it off.
+[sfx: whoosh @27:16] [virada: nova parte | Patient 2 The whole phone is frozen] [a: card patient2] [p: Patient 2  The whole phone is frozen] Patient number two. Worse. The whole phone is frozen. Nothing works. Not even the button to turn it off.
 [a: card restart] Diagnosis. The phone needs a deep restart. Here's the prescription, and you'll want to follow along with the phone in your hand.
 [a: reveal 1] Press the volume up button, and let go.
 [a: reveal 2] Press the volume down button, and let go.
 [a: reveal 3] Then press and hold the button on the side. Keep holding. Ignore the slider that says power off. Keep holding, until you see the Apple logo. Then let go. It takes about ten seconds, and it feels longer.
 [a: card safe] Up, down, hold. That's all. It doesn't erase anything. Your pictures and messages are all there when it comes back.
 [w: fala-979] Up, down, hold. I wrote it on a sticky note on the back of my phone case for a while. No shame in that.
-[a: card patient3] [p: Patient 3  Storage almost full] Patient number three. The phone is slow, and it keeps saying storage almost full. It won't take pictures, or update.
+[sfx: ding @28:13] [virada: nova parte | Patient 3 Storage almost full] [a: card patient3] [p: Patient 3  Storage almost full] Patient number three. The phone is slow, and it keeps saying storage almost full. It won't take pictures, or update.
 [a: go storage] Diagnosis. The closet is stuffed. Open Settings, tap General, and tap iPhone Storage. Give it a moment to count.
 [a: hl Storage bar] The colored bar shows what's filling your phone. Usually it's photos, messages, and apps you haven't opened in years.
 [a: hl Offload Unused Apps] Prescription. If you see a suggestion called Offload Unused Apps, tap Enable. The phone puts away apps you don't use, but keeps your documents and data. If you need one again, tap its icon, and it comes back.
 [p: Settings › General › iPhone Storage] Settings. General. iPhone Storage. Pause here.
 [pausa: 4] [a: hl Messages] Look down the list too. If Messages is big, it's often old videos people sent you. You can review those and delete the ones you don't need. Leave at least a little room free. A phone with a full closet is always a slow phone.
-[a: card patient4] [p: Patient 4  It's been a while] Patient number four. The phone is slow, and when I ask when it was last updated, the patient says, updated?
+[sfx: tick @29:16] [virada: nova parte | Patient 4 It's been a while] [a: card patient4] [p: Patient 4  It's been a while] Patient number four. The phone is slow, and when I ask when it was last updated, the patient says, updated?
 [a: go swupdate] Diagnosis. Old software. Apple fixes bugs and speed problems in every update. Open Settings, tap General, and tap Software Update.
 [a: hl Update Now] Prescription. If there's an update waiting, plug the phone in, connect to your home Wi-Fi, and tap Update Now. Then go have lunch. It can take a while.
-[a: hl Automatic Updates] And so you never have to remember again, tap Automatic Updates, and turn them on. The phone will update itself at night, while it's charging.
-[a: card patient5] [p: Patient 5  Is it just too old?] And patient number five. The phone dies by lunchtime, and it's slow even after everything we just did.
+[a: hl Automatic Updates] And so you never have to remember again, tap Automatic Updates, and turn them on. The phone will update itself at night, while it's charging. And the last patient is the one people replace too soon.
+[sfx: whoosh @29:56] [virada: nova parte | Patient 5 Is it just too old?] [a: card patient5] [p: Patient 5  Is it just too old?] And patient number five. The phone dies by lunchtime, and it's slow even after everything we just did.
 [a: go battery@38] Diagnosis. Let's check the heart. The battery. Open Settings, and tap Battery.
 [a: tap Battery Health & Charging] Tap Battery Health and Charging.
 [a: hl Maximum Capacity] Look at Maximum Capacity. A new battery says one hundred percent. If yours is below eighty, the battery is tired, and a tired battery can make the whole phone slower.
 [a: hl Maximum Capacity] Prescription. That doesn't mean a new phone. A new battery is much cheaper, and Apple or an authorized repair shop can replace it. Many phones feel brand new after that.
 [w: fala-983] So when is it really too old? When it can't get the latest updates anymore. Until then, it's usually the battery, the closet, or one stuck app.
-[a: card summary@38] [p: Recap  The phone doctor] Here are your prescriptions. Take a picture of your screen.
+[sfx: ding @30:47] [virada: nova parte | Recap The phone doctor] [a: card summary@38] [p: Recap  The phone doctor] Here are your prescriptions. Take a picture of your screen.
 [a: reveal 1] One app stuck. Swipe up, push its card off the top.
 [a: reveal 2] Whole phone frozen. Volume up, volume down, hold the side button.
 [a: reveal 3] Storage full. General, iPhone Storage, offload unused apps.
@@ -205,28 +210,28 @@ It's also perfect if you like to wear one earbud, so you can still hear the door
 [w: fala-1126] So I let my iPhone drive. Well, not drive. Navigate. And I learned six things on that trip that I wish somebody had told me years ago.
 [w: fala-1127] Come along for the ride. I'll show you each one, right where it happened on the road.
 [w: fala-1128] And stop number five, out in the hills with no signal, is where most people get lost. I didn't. Here's why.
-[a: root] [a: card leg1] [p: Before we leave  The kitchen table] We start at my kitchen table, the night before. I opened the Maps app, the one with the little map and the blue arrow.
+[sfx: tick @32:06] [virada: nova parte | Before we leave The kitchen table] [a: root] [a: card leg1] [p: Before we leave  The kitchen table] We start at my kitchen table, the night before. I opened the Maps app, the one with the little map and the blue arrow.
 [a: go mapsroute] I tapped the search bar at the bottom, typed the name of the school, and tapped Directions. Two routes came up, with the time for each one.
 [a: hl Avoid] Here's the first thing I learned. I don't like highways anymore. Too fast, too many trucks. So I tapped the little options button, and turned on Avoid Highways. And Avoid Tolls, while I was at it.
 [a: hl Avoid] The trip got twenty minutes longer, and a whole lot nicer. Back roads, farm stands, one very slow tractor.
-[a: card leg2] [p: Stop 1  Download the map] Second thing. The night before, still at the table. The road to that town goes through the hills, and my daughter warned me, there's no phone signal out there.
+[sfx: whoosh @32:47] [virada: nova parte | Stop 1 Download the map] [a: card leg2] [p: Stop 1  Download the map] Second thing. The night before, still at the table. The road to that town goes through the hills, and my daughter warned me, there's no phone signal out there.
 [a: go mapsoffline] So I downloaded the map. Tap your picture or initials next to the search bar, then Offline Maps, then Download New Map. Move the box over the area of your trip, and tap Download.
 [a: hl Download] Now the map lives on my phone, and the directions keep working, even with no signal at all. It takes up some space, so I deleted it after the trip.
-[a: card leg3] [p: Stop 2  Pulling out of the driveway] Morning. Coffee in the cup holder. I tapped Go, and a calm voice said, in four hundred feet, turn right.
+[sfx: ding @33:22] [virada: nova parte | Stop 2 Pulling out of the driveway] [a: card leg3] [p: Stop 2  Pulling out of the driveway] Morning. Coffee in the cup holder. I tapped Go, and a calm voice said, in four hundred feet, turn right.
 [a: go mapsnav] Third thing. Before I even reached the corner, I let my daughter know I was on my way, without typing a single word.
 [a: tap Share ETA] I tapped the card at the bottom of the screen, then Share ETA, and chose her name. Now her phone shows when I'll arrive. If I hit traffic, it updates by itself. No more, where are you, Dad?
 [w: fala-1129] That one saved me four phone calls. My daughter calls them check-ins. I call them interruptions.
-[a: card leg4] [p: Stop 3  Gas, and a restroom] An hour in. The gas light comes on. And honestly, I needed a restroom too.
+[sfx: tick @34:00] [virada: nova parte | Stop 3 Gas, and a restroom] [a: card leg4] [p: Stop 3  Gas, and a restroom] An hour in. The gas light comes on. And honestly, I needed a restroom too.
 [a: go mapsstop] Fourth thing. Without stopping the directions, I tapped the card at the bottom, then Add Stop, then Gas Stations. Maps showed me the ones along my route, and how many minutes each one adds.
 [a: tap Add] I picked one, two minutes off the road, and tapped Add. Maps took me there, and after I filled up, it picked right up and took me on to the recital. No starting over.
-[a: card leg5] [p: Stop 4  The hills] Then the hills. My phone said No Service in the corner. This is where people panic and pull over.
+[sfx: whoosh @34:32] [virada: nova parte | Stop 4 The hills] [a: card leg5] [p: Stop 4  The hills] Then the hills. My phone said No Service in the corner. This is where people panic and pull over.
 [a: go mapsnav] But I had downloaded the map, remember? The blue arrow kept moving, and the voice kept talking. Turn left on County Road twelve. Like nothing happened.
 [a: hl ETA] If you only remember one thing from this video, it's this one. Download the map before you go somewhere with no signal.
-[a: card leg6] [p: Stop 5  Where did I park?] We made it. Ten minutes early. Big parking lot, every car looked like mine.
+[sfx: ding @34:59] [virada: nova parte | Stop 5 Where did I park?] [a: card leg6] [p: Stop 5  Where did I park?] We made it. Ten minutes early. Big parking lot, every car looked like mine.
 [a: go mapsparked] Sixth thing. After the recital, I opened Maps, and there was a little pin that said Parked Car, right where I'd left it. The phone noticed when I turned off the car.
 [a: hl Parked Car] It works when your phone connects to your car's Bluetooth, or CarPlay. If your car doesn't have those, here's my old trick. Take a picture of the row sign, or the nearest lamp post. Works every time.
 [w: fala-1133] She played beautifully, by the way. Two wrong notes, and she smiled right through them. Worth every mile.
-[a: card summary@43] [p: Recap  The road trip] Here's the map of the trip. Take a picture of your screen.
+[sfx: tick @35:39] [virada: nova parte | Recap The road trip] [a: card summary@43] [p: Recap  The road trip] Here's the map of the trip. Take a picture of your screen.
 [a: reveal 1] One. Directions, then options. Avoid highways and tolls.
 [a: reveal 2] Two. Offline Maps. Download the map before the hills.
 [a: reveal 3] Three. Share ETA, so nobody has to call you.
@@ -234,6 +239,6 @@ It's also perfect if you like to wear one earbud, so you can still hear the door
 [a: reveal 5] Five. No signal? The downloaded map keeps going.
 [a: reveal 6] Six. Parked Car, or a picture of the row sign.
 [w: fala-1821] That's the whole checkup. No trackers, better hearing, your health, a faster phone, and maps that work anywhere.
-[w: fala-1822] Every step from today is in my printable workbook, with a box to tick. The link is at the top of the description.
+[w: fala-1822] [a: card guide] My printable workbook has forty-five methods for your phone, in big letters, with boxes to tick. The link is at the top of the description.
 [w: fala-1823] Tell me below. Did you find anything on your phone? I read every comment.
-[w: fala-1824] [end] Talk soon. I'm Walt. Take good care of yourself.
+[w: fala-1824] [end] That's it for today. Your phone can breathe again. I'm Walt. See you soon.
