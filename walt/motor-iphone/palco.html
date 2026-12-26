@@ -416,6 +416,7 @@ window.render=function(t){
   if(st.pass){ document.getElementById('pprompt').textContent=st.pass.prompt||'Enter Passcode'; document.getElementById('pdots').innerHTML=Array.from({length:st.pass.n||6},(_,i)=>`<i class="${i<(st.pass.f||0)?'f':''}"></i>`).join(''); }
   const cc=document.getElementById('cc'); cc.style.display=st.cc>0?'block':'none'; cc.style.opacity=st.cc; cc.style.transform=`translateY(${-(1-st.cc)*400}px)`;
   document.getElementById('ccplane').className=st.ccPlane?'on':'';
+  const tl=T[st.scr]||{}, sb=document.getElementById('status'); sb.querySelector('.time').textContent=tl.horab!=null?tl.horab:'9:41'; sb.style.filter=tl.claro?'invert(1)':'none';   // "horab": relógio do alto ("" some); "claro": barra escura em tela clara
   document.getElementById('plane').style.display=st.ccPlane?'block':'none'; document.getElementById('sig').style.display=st.ccPlane?'none':'block';
   const mn=document.getElementById('menu'), mb=document.getElementById('menubg');
   mn.style.display=mb.style.display=st.menu?'block':'none';

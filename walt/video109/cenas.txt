@@ -1,0 +1,986 @@
+# formato "o mapa na caixa de pizza": dez vagas, dez tampinhas, a linha vermelha volta para a loja; linguagem em walt/cinema-longo/plano.py
+# mapa_* são desenhos (walt/video109/mapa109.py); h_* usam o rosto da Helen como referência
+1 . walt v06/fala-057 Slow down here with me.
+1 :This img h_saida in "This is <b>Helen</b>"
+1 :walking img h_carrinho in "A <b>full cart</b>"
+1 :nice img moca_sorri in "A very <b>nice</b><br>young woman"
+1 :already img relogio_loja in "It’s already<br><b>half over</b>"
+1 :They numero 11 "minutes <b>ago</b>"
+2 . img h_porta_mala in "<b>What</b> did<br>they get?"
+2 :And img lote_cheio in "And <b>where</b>?"
+2 :bet img porta_loja in "You walk <b>right past it</b>"
+3 . img w_caixa in "On the back of<br><b>a pizza box</b>"
+3 :There's img mapa_vazio in "The <b>store</b>.<br>The <b>lot</b>."
+3 :ten img mapa_tampas in "<b>Ten</b> spaces"
+3 :bottle img tampinhas in "Somebody’s under<br><b>every cap</b>"
+3 :little img mapa_carro in "That’s <b>Helen</b>"
+4 . img w_dedo in "Here’s <b>the main thing</b>"
+4 :If img homem_chega in "Somebody<br><b>walks up to you</b>"
+4 :get lista regra 3
+4 :You#6 img vidro_mao in "Talk <b>through<br>the glass</b>"
+4 :time img relogio_mostra in "“It’s <b>ten to three</b>”"
+5 . img h_tranca in "<b>Get in.</b><br>Lock it. Then talk."
+5 :when img mapa_carro dir z1.15 "It would’ve stopped<br><b>nearly every one</b>"
+5 :There's img tampinha_unica in "All but <b>one</b>"
+5 :before img porta_loja esq z1.15 "Before you ever<br><b>get outside</b>"
+5 :little img carrinho_azul in "Keep an eye<br>on <b>that car</b>"
+5 :polite img h_acena in "She’s awfully <b>polite</b>"
+6 . img vizinhos_aceno in "You don’t have to<br><b>stop being nice</b>"
+6 :good img w_bone in "“Good <b>morning</b>”"
+6 :nothing img porta_aberta in "Not with<br><b>the door open</b>"
+6 :You#1 img h_volante in "Nice as pie, from<br><b>the driver’s seat</b>"
+7 . img w_mercado in "I <b>like</b> the<br>grocery store"
+7 :police img policial_papel in "Police warnings,<br><b>all through 2026</b>"
+7 :New img ruas_ny in "New York"
+7 :Colorado img montanhas_lote in "New York. <b>Colorado</b>"
+7 :California img palmeiras_lote in "New York. Colorado.<br><b>California</b>"
+7 :mostly img idosos_banco in "Mostly <b>our age</b>"
+7 :because img h_ajuda in "“Can I <b>help you</b>?”"
+8 . walt v07/fala-082
+8+ . qr v07/fala-075
+9 . img mapa_1 in "<i>SPACE ONE</i>The <b>windshield</b>"
+9 :sister img irma_computador in "Your <b>sister</b><br>sent it to you"
+9 :hundred img nota_parabrisa in "“Don’t <b>get out</b>!”"
+9 :another img papel_vidro in "Or a paper on<br><b>the back window</b>"
+9 :So#1 img w_pensa in "True, or<br><b>a tall tale</b>?"
+10 . carimbo TALL_TALE "Well, <b>mostly</b>"
+10 :Somebody img escritorio_2014 in "An office in Maryland,<br><b>2014</b>"
+10 :heard img fofoca in "She heard it<br><b>from somebody</b>"
+10 :warning img mulher_email in "She put out<br><b>a warning</b>"
+10 :police img policial_ombros in "“We <b>haven’t got</b><br>one of those”"
+10 :But img telefone_corrente in "Still <b>going around</b>"
+11 . img mapa_1 dir z1.15 "I started here<br><b>for a reason</b>"
+11 :hundred img h_parabrisa in "You’re looking<br><b>at the glass</b>"
+11 :girl img casal_mapa_longe in "Not at <b>the girl<br>with the map</b>"
+11 :uses img w_testa in "It uses up<br><b>your worrying</b>"
+11 :So img carro_anda in "Get in. Lock it.<br><b>Drive to the door</b>"
+12 . img vaga_perto in "Where do <b>you</b> park?"
+12 :closest img vaga_longe in "Not the <b>closest</b> one"
+12 :carts img carrinhos_luz in "By <b>the carts</b>"
+12 :kid img menino_colete in "A kid in<br><b>an orange vest</b>"
+12 :steps img w_anda in "I <b>need</b> the steps"
+13 . img carro_frente in "Park <b>pointing out</b>"
+13 :pull img vaga_atravessa in "Pull through to<br><b>the one in front</b>"
+13 :look img senhor_pescoco in "Better for<br><b>your neck</b>"
+13 :And#2 img homem_sentado_carro in "<b>Somebody</b> likes it<br>when you back up"
+14 . img mapa_2 in "<i>SPACE TWO</i>The <b>mechanic</b>"
+14 :fellow img mecanico in "A rag in his<br><b>back pocket</b>"
+14 :leaking img poca_oleo in "“Something’s<br><b>leaking</b>”"
+14 :wheel's img roda in "“Your wheel’s about<br>to <b>come off</b>”"
+14 :grease img maos_graxa in "So he <b>must be</b> one"
+15 . img h_escuta in "You <b>did</b> hear<br>something"
+15 :Everybody's img carro_velho in "<b>Every</b> car<br>makes a noise"
+16 . img mecanico_abaixa in "He’s <b>not even</b><br>guessing"
+16 :let img pneu_murcho in "He let some<br><b>air</b> out"
+16 :poured img oleo_derrama in "Or poured<br><b>a little oil</b>"
+16 :part img caminhonete_pecas in "And he’s got<br><b>the part</b>"
+17 . img lincoln_lote in "Lincoln, California<br><b>February 2026</b>"
+17 :police img policia_casal in "A couple,<br>and <b>a stranger</b>"
+17 :He'd numero $600 "is what <b>he told them</b>"
+17 :so img motor_estragado in "It was <b>so bad</b>"
+17 :forty-two numero $4,200 "to <b>get it fixed right</b>"
+17 :found img dinheiro_carro in "About <b>$23,000</b><br>in his car"
+18 . img caixa_rua in "How do they<br><b>pay him</b>?"
+18 :He'll img carro_estranho in "He’ll even<br><b>drive them</b>"
+19 . img amassado in "In Virginia:<br><b>a dent</b>"
+19 :smear img massa_porta in "They <b>smear</b><br>something on it"
+19 :fourteen numero 14 "hours. <b>“Don’t touch it”</b>"
+19 :nothing img amassado dir z1.2 "There’s <b>nothing</b><br>under it"
+19+ . walt v07/fala-081
+20 . img mapa_2 esq z1.15 "<b>Nobody</b> fixes my car<br>in a parking lot"
+20 :You img h_firme in "“I’ll have <b>my own<br>man</b> look at it”"
+20 :go img balcao_loja in "Go <b>back in</b>.<br>Call somebody"
+20 :leak img poca_oleo dir z1.15 "A real leak<br><b>will wait</b>"
+21 . img bateria in "“A <b>nice man</b><br>helped me”"
+21 :But img w_pergunta in "Who went up<br><b>to who</b>?"
+21 :pick img mae_filhos in "<b>You</b> pick<br>the person"
+21 :It's img homem_chega dir z1.15 "Not the one who<br><b>comes looking for you</b>"
+22 . img lapis_papel in "Write <b>that one</b> down"
+22 :If lista escolhe 2
+22 :telephone img telefone_cozinha in "Good on<br><b>the telephone</b>"
+22 :door img porta_casa in "Good at<br><b>the front door</b>"
+22 :crook img ladrao_espera in "He’d <b>starve</b>"
+23 . sub sub-2
+24 . img pneu_murcho dir z1.15 "It <b>really is</b> flat?"
+24 :crowd img roda_gente in "Don’t let a crowd<br><b>help you</b>"
+24 :back img h_entra_loja in "Go <b>back inside</b>"
+24 :auto img telefone_guincho in "Your auto club,<br>or <b>your son</b>"
+25 . img lote_luzes in "Wait where<br><b>the lights</b> are"
+25 :nail img prego_pneu in "Nearly always<br><b>a nail</b>"
+25 :But img homem_macaco in "Got a jack<br>in his hand <b>already</b>?"
+26 . img mapa_3 in "<i>SPACE THREE</i>The <b>map</b>"
+26 :young img casal_mapa in "A young couple<br>with <b>a map</b>"
+26 :hospital img h_casal_mapa in "“Where’s<br>the <b>hospital</b>?”"
+27 . img h_aponta in "And you’re<br><b>good at that</b>"
+27 :So img bolsa_carrinho in "Purse <b>in the cart</b>"
+27 :glasses img h_oculos in "Glasses <b>on</b>"
+28 . img mapa_cortina in "It’s not a map.<br>It’s <b>a curtain</b>"
+28 :top img mao_bolsa_mapa in "Right over<br><b>your purse</b>"
+28 :ten numero 10 "people, on <b>Long Island</b>"
+28 :never img carteira_sumiu in "They <b>never felt</b><br>a thing"
+29 . img w_pergunta dir z1.15 "Think about it<br><b>a minute</b>"
+29 :They've img jovem_celular in "It’s <b>in their pocket</b>"
+29 :talks img jovem_fala in "It <b>talks</b> to them!"
+29 :museum img homem_museu in "Either from<br><b>a museum</b>…"
+29 :pocketbook img casal_mapa esq z1.2 "…or after your<br><b>pocketbook</b>"
+30 . img corredor_sopa in "They do it<br><b>inside</b>, too"
+30 :She img mulher_lata in "“Is there any<br><b>salt</b> in it?”"
+30 :And#1 img h_lata in "You’d read her<br><b>the whole label</b>"
+30 :back img bolsa_pao in "And <b>your purse</b>?"
+31 . img alca_bebe in "Use <b>the baby strap</b>"
+31 :buckle img alca_fivela in "Through the handle,<br><b>and buckle it</b>"
+31 :only img mao_puxa_bolsa in "It stops the one<br>who <b>lifts it</b>"
+31 :across img h_bolsa_cruzada in "The kind that<br><b>goes across</b>"
+32 . img turistas in "You might meet<br><b>a real one</b>"
+32 :they'll img h_aponta dir z1.15 "“They’ll know that,<br><b>inside</b>”"
+32 :If img turistas_entram in "Really lost?<br><b>They’ll go in</b>"
+32 :second img casal_insiste in "“It’ll only take<br><b>a second</b>”"
+32 :And#3 img h_tranca dir z1.15 "<b>Get in your car</b>"
+32+ . walt v06/fala-059
+33 . img mapa_4 in "<i>SPACE FOUR</i>The <b>collection</b>"
+33 :card img mesa_coleta in "A picture of<br><b>a little boy</b>"
+33 :operation img w_triste in "I <b>can’t</b><br>walk by that"
+33 :five#1 img nota_cinco in "So you get out<br><b>five dollars</b>"
+33 :can't#2 img coletor_maquina in "“Just <b>tap</b><br>your card”"
+34 . img charleston in "Charleston<br><b>Winter, 2026</b>"
+34 :crowd img roda_coleta in "They’d <b>crowd in</b>"
+34 :wouldn't img recusa_nota in "They <b>wouldn’t</b><br>take cash"
+34 :holding img maquina_mao in "<b>He’s</b> holding<br>the machine"
+34 :glasses img h_aperta_olhos in "And no <b>glasses</b> on"
+35 . img h_pergunta_nome in "“What’s <b>the<br>name</b> of it?”"
+35 :home img cheque in "Look it up at home.<br><b>Send a check</b>"
+35 :There's img voluntaria in "A real one<br><b>won’t be mad</b>"
+35 :mad img coletor_bravo in "Mad? There wasn’t<br><b>any little boy</b>"
+36 . img bandeirantes in "Somebody<br><b>you know</b>? Fine"
+36 :hold img h_segura_maquina in "<b>You</b> hold it"
+36 :read img maquina_cinco in "Say it out loud:<br><b>“Five dollars”</b>"
+36 :honest img voluntaria dir z1.15 "An honest person’s<br><b>glad you did</b>"
+36 :over img recusa_mao in "<b>Not</b> twice"
+37 . img mapa_5 in "<i>SPACE FIVE</i>The <b>gold chain</b>"
+37 :big img homem_terno in "Good suit.<br><b>Nice car.</b>"
+37 :run img homem_choro in "No gas.<br><b>No wallet.</b>"
+37 :sell img anel_mao in "“I’ll sell you<br><b>my ring</b>”"
+38 . img anel_latao in "It’s <b>brass</b>"
+38 :stamp img anel_lupa in "With a <b>little<br>stamp</b> on it"
+38 :bag img saco_aneis in "He’s got<br><b>a whole bag</b>"
+38 :July img canada_lote in "Canada<br><b>July 2026</b>"
+38 :ninety-four numero 94 "years <b>old</b>"
+38 :handful img punhado_ouro in "A great deal of money<br>for <b>a handful of that</b>"
+39 . img w_conta in "You think <b>you’re</b><br>the clever one"
+39 :And#1 img homem_vergonha in "So nobody<br><b>reports it</b>"
+40 . img w_nao in "Never buy a thing<br><b>in a parking lot</b>"
+40 :speaker img van_som in "Not <b>a speaker</b>"
+40 :beef img carne in "Not <b>a side of beef</b>"
+40 :gas img h_telefona_policia in "Call him<br><b>a policeman</b>"
+41 . img h_telefona_policia dir z1.15 "The best answer<br><b>there is</b>"
+41 :stay img h_firme dir z1.15 "“Stay <b>right there</b>”"
+41 :glad img homem_alivio in "He’ll be <b>glad</b>…"
+41 :never img carro_foge in "…or he’ll <b>find his gas</b>"
+42 . img caminhao_freezer in "He’s got<br><b>a cousin</b>"
+42 :restaurant's img homem_carne in "“It’ll all<br><b>go bad</b>”"
+42 :four img caixa_bifes in "$400 of steak<br>for <b>$150</b>"
+42 :bought img w_bife in "I <b>bought</b> that,<br>once"
+42 :dog img cachorro_carro in "The dog went and<br><b>got in the car</b>"
+43 . img mapa_6 in "<i>SPACE SIX</i>The <b>blessing</b>"
+43 :hate img w_serio in "The one I <b>hate</b><br>the most"
+43 :car img familia_carro in "A car pulls up.<br><b>A family</b>"
+43 :hands img mulher_bencao in "“You look just like<br><b>my mother</b>”"
+43 :pray img h_bencao in "“Can I <b>pray</b><br>with you?”"
+44 . img maos_dadas in "Who’d say <b>no</b>?"
+44 :have img colar_oferece in "“I want you<br>to <b>have this</b>”"
+44 :puts img colar_cabeca in "Over <b>your head</b>"
+44 :hug img h_abraco in "It’s a <b>long</b> one"
+44 :tears img h_lagrima in "And you feel<br><b>so good</b>"
+45 . img bebe_carro in "In the back seat:<br><b>a baby</b>"
+45 :grandmother img avo_carro in "Or <b>a grandmother</b>"
+45 :see img h_ve_bebe in "Your <b>whole face</b><br>changes"
+45 :I'd img bebe_ri in "Say <b>stop</b><br>to that?"
+46 . img h_colar_tira in "You go to<br><b>take it off</b>"
+46 :yours img h_pescoco in "And <b>yours</b><br>isn’t there"
+46 :gave img foto_antiga in "The one from when<br><b>the baby came</b>"
+46 :undid img mao_fecho in "She <b>undid it</b>,<br>hugging you"
+46 :feel img colar_falso in "So you’d feel<br><b>something there</b>"
+47 . img jornal_mesa in "“The <b>blessing</b><br>scam”"
+47 :eleven numero 11 "in <b>Brooklyn and Queens</b>, 2026"
+47 :hundred numero $900,000 "in <b>jewelry</b>, and more"
+47 :Aurora img montanhas_lote esq z1.15 "<b>Aurora</b>, Colorado"
+47 :Naperville img neve_lote in "<b>Naperville</b>, Illinois"
+47 :They#1 img estrada_carro in "They drive from<br><b>town to town</b>"
+48 . img riverbank in "Riverbank, California<br><b>November 2026</b>"
+48 :ninety-one numero 91 "years <b>old</b>"
+48 :help img homem_mercado_ajuda in "“Let me <b>help</b><br>with that”"
+48 :ring img dedo_sem_anel in "And his <b>ring</b><br>was gone"
+48 :They img tribunal in "Four arrested.<br><b>Not convicted yet</b>"
+48 :last img caixinha_vazia in "The ring?<br><b>Not found</b>"
+48+ . walt v07/fala-080 Here's a rule I want you to keep.
+49 . lista maos 3
+49 :He img vizinhos_aceno dir z1.15 "Nice doesn’t<br><b>need to touch</b>"
+49 :But img maos_pescoco in "Hands coming<br><b>at your neck</b>?"
+49 :step img h_pare in "Step <b>back</b>.<br>Hand <b>up</b>."
+50 . img h_pare dir z1.15 "“<b>Don’t touch me</b>,<br>please”"
+50 :carts img menino_vira in "So they hear it<br><b>by the carts</b>"
+50 :You'd img mulher_chora in "That’s what they’re<br><b>counting on</b>"
+50 :But img mulher_reza_longe in "She can pray<br>from <b>over there</b>"
+51 . img espelho_treino in "Practice in<br><b>the mirror</b>"
+51 :laugh img senhora_ri_espelho in "You’ll <b>laugh</b>,<br>the first time"
+51 :sister img irma_loja in "My <b>sister</b><br>did it"
+51 :flyer img homem_folheto in "He only had<br><b>a flyer</b>"
+51 :And#4 img w_ri in "I told her: <b>good</b>"
+52 . img caixa_joias in "Leave the good ones<br><b>at home</b>"
+52 :wife img alianca_domingo in "She only wore it<br><b>on Sundays</b>"
+52 :bananas img bananas in "“The bananas<br><b>don’t care</b>”"
+52 :turn img anel_vira in "Turn <b>the stone</b><br>inside"
+52 :plain img anel_liso in "Just <b>a plain band</b>"
+53 . img h_abotoa in "Tuck it in.<br><b>Button up</b>"
+54 . img aperto_mao in "He wants to<br><b>shake your hand</b>"
+54 :puts img mao_braco in "The other hand’s<br><b>on your arm</b>"
+54 :coach img homem_simpatico in "“You look like<br><b>my old coach</b>”"
+54 :watch#1 img relogio_sai in "And there goes<br><b>your watch</b>"
+54 :They img relogio_mao in "Faster than you can<br><b>wind it</b>"
+55 . img foto_joias in "Take <b>a picture</b>"
+55 :ruler img regua_anel in "With <b>a ruler</b><br>next to it"
+55 :police img policial_caderno in "“What did it<br><b>look like</b>?”"
+55 :You've img w_dedos_conta in "How many<br><b>stones</b>?"
+55+ . walt v04/fala-012 Let me catch my breath for a second. You're doing great.
+56 . img mapa_7 in "<i>SPACE SEVEN</i>The <b>twenty</b>"
+56 :bags img h_porta_mala dir z1.1 "You’re loading<br><b>the trunk</b>"
+56 :ma'am img homem_vinte in "“Ma’am, did you<br><b>drop this</b>?”"
+56 :twenty img vinte_chao in "Right <b>behind you</b>"
+56 :And#2 img h_abre_carteira in "Now you’ve<br><b>done it</b>"
+57 . img carteira_aberta in "You showed them<br><b>where it is</b>"
+57 :pointing img homem_ajuda in "So <b>helpful</b>"
+57 :one img segundo_homem in "And <b>one more</b>,<br>on the other side"
+58 . img cartao_manga in "Up <b>his sleeve</b>"
+58 :news img los_angeles in "Los Angeles"
+58 :six numero $6,000 "nearly, <b>in minutes</b>"
+59 . img vinte_chao dir z1.2 "There’s a twenty<br><b>on the ground</b>"
+59 :not img h_firme esq z1.15 "“It’s <b>not mine</b>”"
+59 :Even img vinte_vento in "Let it <b>go</b>"
+59 :close img h_fecha_mala in "Close it.<br><b>Get in</b>"
+59 :seven img mapa_7 dir z1.35 "We’ll come <b>back</b><br>to this one"
+60 . img ketchup in "Sometimes it’s<br><b>ketchup</b>"
+60 :milkshake img milkshake in "Or <b>a milkshake</b>"
+60 :napkins img guardanapos in "She’s <b>wiping</b><br>you off"
+60 :husband img marido_bolsa in "And he’s got<br><b>your purse</b>"
+60 :So#1 img h_suja in "So you <b>stay dirty</b>"
+60 :wash img maquina_lavar in "Wash it <b>at home</b>"
+61 . img mapa_8 in "<i>SPACE EIGHT</i>The <b>pump</b>"
+61 :Helen img h_bomba in "She’s watching<br><b>the numbers</b>"
+61 :purse img bolsa_banco in "Her purse?<br><b>Front seat</b>"
+61 :low img homem_agachado in "Where she<br><b>can’t see him</b>"
+62 . img carro_encosta in "They call them<br><b>sliders</b>"
+62 :slides img homem_agachado dir z1.2 "He stays<br><b>down low</b>"
+62 :gone img mao_leva_bolsa in "And it’s <b>gone</b>"
+62 :hear img mangueira in "The pump’s <b>running</b>"
+63 . img h_para in "<b>Don’t run</b><br>after him"
+63 :worth img bolsa_quadril in "Not worth<br><b>a hip</b>"
+63 :back img traseira_carro in "Look at <b>the back</b><br>of the car"
+63 :first numero 3 "letters. <b>Say them out loud</b>"
+63 :pencil img lapis_recibo in "Till you get to<br><b>a pencil</b>"
+64 . img netos_carro in "Got <b>the little ones</b><br>along?"
+64 :first lista netos 2
+64 :leave img netos_janela in "Don’t leave them<br><b>in there</b>"
+64 :station img perua_antiga in "Half of <b>my childhood</b>"
+65 . img leitor_bomba in "Look where the<br><b>card goes in</b>"
+65 :loose img leitor_solto in "Is it <b>loose</b>?"
+65 :inside img moca_posto in "Go in and<br><b>pay the girl</b>"
+65 :doughnuts img w_rosquinha in "Good <b>doughnuts</b>,<br>anyhow"
+66 . img georgia_posto in "Georgia had<br><b>a whole string</b>"
+66 :until img leite_caixa in "Till you went<br><b>to pay</b>"
+67 . img chave_botao in "Take the keys.<br><b>Lock it</b>"
+67 :press img farol_pisca in "<b>Listen</b> for it"
+67 :windows img vidro_sobe in "Windows <b>up</b>"
+68 . img bolsa_chao in "On the floor,<br><b>before you get there</b>"
+68 :Because img ladrao_olha in "Or you’ve<br><b>told him</b>"
+69 . img h_costas_bolsa in "Same with<br><b>the groceries</b>"
+69 :baby img bolsa_carrinho dir z1.15 "In <b>the baby seat</b>"
+69 :So img bolsa_primeiro in "The purse goes in<br><b>first</b>"
+69 :lock lista carregar 3
+70 . img sacolas_mala in "<b>Then</b> the bags"
+70 :long img carrinho_sozinho in "Too far?<br><b>Leave it</b>"
+70 :I'll img w_carrinho in "I’ll take it<br><b>back for you</b>"
+71 . img mapa_9 in "<i>SPACE NINE</i>The <b>bump</b>"
+71 :little img batidinha in "A little <b>bump</b>"
+71 :holding img homem_pescoco in "He’s holding<br><b>his neck</b>"
+71 :call img homem_bate_papo in "“We don’t have<br>to <b>call anybody</b>”"
+71 :three numero $300 "“and we’ll <b>forget about it</b>”"
+72 . img h_medo in "Because<br><b>you’re afraid</b>"
+72 :license img carteira_motorista in "“They’ll take<br><b>my license</b>”"
+72 :kids img filho_braco in "The kids are<br><b>after you</b>"
+72 :foot img pe_acelerador in "Maybe he was<br><b>waiting for you</b>"
+72 :shoulder img h_ombro in "You were looking<br><b>the other way</b>"
+73 . img vidro_fresta in "Down <b>an inch</b>"
+73 :calling img h_celular_carro in "“I’m calling<br><b>the police</b>”"
+73 :Right img homem_pescoco dir z1.15 "Where <b>he</b><br>can see"
+74 . img frente_loja in "Drive up to<br><b>the front</b>"
+74 :tell img h_celular_carro dir z1.15 "Tell them<br><b>where you are</b>"
+74 :cash img notas_nao in "<b>Never</b> cash"
+75 . img foto_traseira in "Take <b>a picture</b>"
+75 :through img foto_parabrisa in "Right through<br><b>the windshield</b>"
+76 . img risco in "<b>A scratch</b>?<br>Take that"
+76 :isn't img para_choque_liso in "<b>No</b> scratch?<br>Take that, too"
+76 :fellows img homem_vai_embora in "He’s got to be<br><b>somewhere</b>"
+77 . img papel_vidro_seguro in "Let him take<br><b>a picture</b>"
+77 :license img carteira_motorista dir z1.15 "<b>Don’t</b> hand him<br>your license"
+77 :read img h_le_vidro in "<b>Read it</b> to him"
+77 :officer img policial_prancheta in "He’s got<br><b>a clipboard</b>"
+78 . img w_carro in "Look in it<br><b>like you were him</b>"
+78 :letter img carta_banco in "A letter,<br>with <b>your name</b>"
+78 :garage img controle_garagem in "The <b>garage</b><br>button"
+78 :So img casa_garagem in "Now he’s got<br><b>the key to it</b>"
+78 :glove img porta_luvas in "In the <b>glove box</b>.<br>Locked"
+79 . img mapa_10 in "<i>SPACE TEN</i><b>Nobody</b> in it"
+79 :soul img h_lote_vazio in "Not a soul<br><b>around</b>"
+79 :drives img h_dirige in "She’s done <b>fine</b>"
+79 :noise fone "Something’s<br><b>moving with her</b>"
+80 . img rastreador in "A little<br><b>tracker</b>"
+80 :keys img rastreador_chaves in "People put them<br><b>on their keys</b>"
+80 :bumper img mao_parachoque in "Up under<br><b>your bumper</b>"
+80 :thirty numero $30 "about, <b>to follow you home</b>"
+80 :But#1 img h_celular_mesa in "But <b>your phone</b><br>will tell you"
+81 . fone "It comes up<br><b>all by itself</b>"
+81 :And fone "Missed it?<br><b>There’s a place to look</b>"
+82 . fone "If it’s there,<br><b>it’s right here</b>"
+82 :nothing img w_polegar in "Nothing there?<br><b>That’s good</b>"
+83 . fone "Press<br><b>Play Sound</b>"
+83 :And#2 img h_lado_carro in "Go outside<br>and <b>listen</b>"
+83 :smoke img alarme_fumaca in "Like <b>a smoke alarm</b>"
+83 :feel img mao_roda in "Under the bumpers,<br><b>inside the wheels</b>"
+83 :Android fone "Android, too:<br><b>Unknown tracker alerts</b>"
+84 . img arbusto in "Not in <b>the bushes</b>"
+84 :drive img casa_tarde in "And <b>don’t</b><br>drive home"
+84 :police img delegacia in "Drive to<br><b>the police</b>"
+84 :number img rastreador_verso in "They can find out<br><b>who bought it</b>"
+85 . img neto_porta in "Before you<br><b>get upset</b>"
+85 :keys img chaves_banco in "It might be<br><b>your grandson’s</b>"
+86 . img mulher_janela in "And sometimes<br>it’s <b>somebody you know</b>"
+86 :Because img telefone_mapa_escuro in "When it stops,<br><b>he’ll know</b>"
+86 :people img amigas_ajuda in "Go where there<br><b>are people</b>"
+86 :somebody#2 img telefone_emprestado in "Use somebody<br>else’s <b>phone</b>"
+87 . img h_perdida in "Can’t find<br><b>your car</b>?"
+87 :lost img ladrao_olha dir z1.15 "That’s who<br>they’re <b>looking for</b>"
+87 :But fone "It might say<br><b>Parked Car</b>"
+88 . img placa_fileira in "Then take<br><b>a picture</b>"
+88 :row img w_foto_poste in "“<b>Row G</b>”"
+88 :four numero 400 "pictures of <b>that parking lot</b>"
+88 :granddaughter img neta_ri in "She thinks it’s<br><b>a book</b>"
+89 . img h_medo dir z1.15 "Really <b>scared</b>?"
+89 :hold fone "Side button <b>and</b><br>a volume button"
+89 :So img w_cozinha in "Don’t try it<br><b>in the kitchen</b>"
+90 . img chave_vermelha in "The <b>red button</b>"
+90 :horn img farol_pisca dir z1.15 "Horn.<br><b>Lights.</b>"
+90 :everybody img todos_viram in "Everybody<br><b>turns around</b>"
+90 :parade img desfile in "No crook wants<br><b>a parade</b>"
+90 :sat img w_ombros in "“I <b>sat</b> on it”"
+90+ . walt v08/fala-103 Let me pause here.
+91 . img mapa_todas in "<b>Ten</b> bottle caps"
+91 :mechanic lista vagas 10
+91 :And#5 img h_porta_carro in "She did <b>fine</b>"
+91 :locked img h_tranca esq z1.15 "She <b>locked</b><br>the door"
+92 . img moca_vidro in "“I think you<br><b>dropped something</b>”"
+92 :shook img h_nao_vidro in "Helen shook<br><b>her head</b>"
+92 :started img carro_anda dir z1.15 "And <b>started</b><br>the car"
+92 :proud img w_orgulho in "I’d have been<br><b>so proud</b>"
+93 . img h_menino in "She’d asked<br><b>the boy at the door</b>"
+93 :desk img balcao_loja dir z1.15 "“Would somebody<br><b>walk me</b>?”"
+93 :vest img menino_ovos in "And he had<br><b>her eggs</b>"
+94 . img w_caixa_pensa in "I <b>went back</b><br>over it"
+94 :moved img mapa_volta in "About <b>six times</b>"
+94 :parked img carrinhos_luz dir z1.15 "By <b>the carts</b>"
+94 :ring img caixa_joias dir z1.15 "Ring <b>at home</b>"
+94 :mailman img h_bolsa_cruzada dir z1.15 "Like <b>a mailman</b>"
+94 :There img w_ombros dir z1.15 "She did it<br><b>all right</b>"
+95 . img h_compras_cozinha in "An hour <b>later</b>"
+95 :ding fone "<b>Ding.</b>"
+95 :right img h_celular_mesa dir z1.15 "“That <b>can’t</b><br>be right”"
+95 :wallet img carteira_cartao_dentro in "There’s <b>a card</b><br>in there"
+95 :isn't img cartao_errado in "And it <b>isn’t hers</b>"
+96 . img mapa_todas dir z1.1 "<b>Which one</b> was it?"
+96 :guess img w_pergunta esq z1.15 "Go on.<br><b>Guess</b>"
+96 :blessing img mapa_6 esq z1.3 "Not <b>the blessing</b>"
+96 :pump img mapa_8 dir z1.3 "Not <b>the pump</b>"
+96 :never img h_bolsa_cruzada esq z1.2 "She never <b>opened</b><br>her wallet"
+96 :So#1 img mapa_todas esq z1.2 "It’s got to be<br><b>one of these</b>"
+96+ . walt v05/fala-039 Take your time with this one.
+97 . img w_caixa_pensa dir z1.15 "The <b>longest</b> time"
+97 :Look img mapa_loja_perto in "Look up <b>here</b>"
+97 :never img mapa_loja_perto dir z1.2 "I never put<br><b>anything inside</b>"
+97 :looking img mapa_todas dir z1.25 "We were all looking<br><b>down there</b>"
+97 :marker img marcador in "My <b>red marker</b>"
+98 . img mapa_linha1 in "We go <b>backwards</b>"
+98 :walking img mapa_linha2 in "Across <b>the lot</b>"
+98 :young img moca_atras in "She’s got<br><b>no bags</b>"
+98 :doors img mapa_linha3 in "Back <b>through<br>the doors</b>"
+98 :gumball img maquina_chiclete in "Past <b>the gumball<br>machine</b>"
+98 :register img mapa_caixa4 in "Register <b>four</b>"
+99 . img h_fila_caixa in "That same<br><b>young woman</b>"
+99 :gum img chiclete_mao in "Just <b>a pack<br>of gum</b>"
+99 :looking img moca_olha in "Looking at<br><b>Helen’s fingers</b>"
+99 :Four numero 4 "numbers. <b>Eleven minutes before.</b>"
+100 . img dedos_teclado in "It was<br><b>the number</b>"
+100 :And#1 img mapa_todas in "All this is just how<br><b>they get the card</b>"
+101 . img tribunal_oregon in "A federal case,<br><b>in Oregon</b>"
+101 :agent img agente_escreve in "The FBI agent<br><b>wrote it down</b>"
+101 :watching img moca_olha dir z1.2 "First: somebody<br><b>watches</b>"
+101 :trick img homem_vinte dir z1.15 "Then: <b>the trick</b>,<br>at the car"
+101 :Washington lista estados 5
+102 . img carteira_prateleira in "On that <b>little shelf</b>"
+102 :eggs img h_ovos in "While she got<br><b>the eggs</b>"
+102 :leaned img homem_sacola in "“Can I get one<br><b>of those bags</b>?”"
+102 :two numero 2 "<b>seconds</b>"
+102 :another img troca_cartao in "He put<br><b>another one</b> in"
+103 . img moca_atras dir z1.15 "Then <b>why</b><br>follow her?"
+103 :Well img casal_mapa dir z1.1 "Sometimes they<br><b>still need the card</b>"
+103 :sure img carro_anda esq z1.15 "Or to be sure<br><b>she’s leaving</b>"
+103 :hour img relogio_loja dir z1.15 "They need<br><b>about an hour</b>"
+104 . img mapa_7 esq z1.3 "Back to<br><b>number seven</b>"
+104 :A img caixa_rua dir z1.15 "A card’s no good<br><b>without the number</b>"
+104 :twenty img vinte_chao esq z1.2 "With <b>a twenty</b>?"
+104 :They#1 img fila_homem in "They had it<br><b>already</b>"
+105 . img mao_cobre in "Here’s <b>your part</b>"
+105 :hand img mao_cobre dir z1.2 "Like you’re keeping<br><b>the rain off</b>"
+105 :behind img h_olha_tras in "Look <b>behind you</b>"
+105 :cart img moca_sem_carrinho in "Have they <b>got<br>anything</b>?"
+106 . img h_carteira_mao in "<b>Don’t</b> set it down"
+106 :card lista fecha 3
+107 . img homem_suspira in "Let him <b>sigh</b>"
+107 :nine numero 9 "<b>seconds</b>"
+107 :coupon img cupom in "We’ve all<br><b>waited longer</b>"
+107 :end img h_fim_caixa in "Back to <b>the wall</b>"
+107 :zipped img ziper in "Till it’s <b>zipped</b>"
+108 . img cartao_aproxima in "No number<br><b>at all</b>"
+108 :debit img tela_credito in "“Debit, or<br><b>credit</b>?”"
+108 :same img notas_banco in "Same <b>account</b>"
+108 :breathing img fila_homem dir z1.2 "Somebody <b>breathing</b><br>on your neck?"
+109 . img cartao_um in "Take <b>one card</b>"
+109 :pouch img w_bolsinha in "License. Card.<br><b>A twenty.</b>"
+109 :disappointing img ladrao_triste in "A <b>disappointing</b><br>afternoon"
+109 :rest img gaveta_tesoura in "With <b>the good<br>scissors</b>"
+110 . img relogio_parede in "If it happens,<br>the <b>clock’s going</b>"
+110 :cry img h_volante dir z1.15 "<b>Don’t</b> go<br>home first"
+110 :shut img h_celular_loja in "<b>1.</b> Shut off<br>the card"
+110 :manager img gerente in "<b>2.</b> Tell<br>the manager"
+110 :camera img camera_teto in "A camera over<br><b>every register</b>"
+111 . fone "<b>Lock</b> the card"
+111 :he img ladrao_caixa_noite in "He can stand there<br><b>all day long</b>"
+112 . img cartao_verso in "Call <b>the number<br>on the back</b>"
+112 :written img lapis_papel dir z1.15 "Written <b>down</b>?"
+113 . fone "Find <b>Alerts</b>"
+114 . img h_filha in "She had<br><b>a good daughter</b>"
+114 :end img extrato_mesa in "Some don’t know till<br><b>the end of the month</b>"
+114 :daughter img filha_celular in "<b>She</b> set it up"
+115 . img h_telefone_mesa in "Tell the bank<br><b>that same day</b>"
+115 :two numero $50 "the <b>most</b>, inside of 2 business days"
+115 :After img calendario in "After that,<br>it can be <b>more</b>"
+115+ . walt v05/fala-043
+116 . img w_pisca in "I <b>made her up</b>"
+116 :So img h_feliz in "So <b>yes</b>.<br>Every cent"
+116 :camera img monitor_loja in "On the camera,<br>with <b>the gum</b>"
+117 . img w_gentil in "You <b>weren’t</b><br>foolish"
+117 :forty numero 40 "times a day, <b>for a living</b>"
+117 :only img h_carrinho dir z1.15 "You only go<br><b>on Thursdays</b>"
+118 . img h_ajuda dir z1.15 "You <b>stopped</b>"
+118 :Don't img vizinhos_aceno esq z1.15 "Don’t let them<br><b>take that, too</b>"
+118 :window img h_acena dir z1.15 "Just do it with<br><b>the window up</b>"
+119 . img geladeira in "On <b>the refrigerator</b>"
+119 :Cover lista geladeira 6
+120 . img duas_amigas in "Why don’t you<br><b>go together</b>?"
+120 :One img amigas_mala in "One loads.<br><b>One looks</b>"
+120 :They img ladrao_triste dir z1.15 "They <b>don’t</b><br>like that"
+120 :register img mapa_caixa4 dir z1.2 "Tell her about<br><b>register four</b>"
+120 :chicken img frango in "And split<br><b>a chicken</b>"
+120+ . walt v08/fala-112
+121 . img w_ouve in "What did<br><b>they say</b>?"
+121 :Was img mulher_bencao dir z1.15 "The map? The noise?<br><b>The mother</b>?"
+121 :Because img senhora_le_celular in "Somebody’s going<br><b>to read that</b>"
+121 :know img h_firme dir z1.2 "And <b>she’ll know</b>"
+122 . img telefone_ponto in "A little<br><b>colored dot</b>"
+122 :green lista pontos 3
+122 :wipe img w_limpa_tela in "I tried to<br><b>wipe it off</b>"
+122 :telling img telefone_ponto dir z1.25 "It’s <b>telling</b><br>on somebody"
+123 . guia
+123 :I'm walt v08/fala-113 I'm Walt.
+123 :So img w_acena in "<b>Get in.</b> Lock it.<br>Then you can wave"
+[imagens]
+thumb_fundo = A bright sunny grocery parking lot with a very pale sky, a plain blue sedan on the left with its driver door open, a 78-year-old woman with short silver curly hair and a red cardigan standing at the open door holding a plain paper grocery bag, a pale middle-aged man with light brown hair in a tan jacket walking up very close behind her, reaching one hand toward her shoulder, wide empty pale asphalt and distant trees behind them, no signs, no logos
+mapa_vazio = (desenho: mapa109.py)
+mapa_tampas = (desenho: mapa109.py)
+mapa_carro = (desenho: mapa109.py)
+mapa_1 = (desenho: mapa109.py)
+mapa_2 = (desenho: mapa109.py)
+mapa_3 = (desenho: mapa109.py)
+mapa_4 = (desenho: mapa109.py)
+mapa_5 = (desenho: mapa109.py)
+mapa_6 = (desenho: mapa109.py)
+mapa_7 = (desenho: mapa109.py)
+mapa_8 = (desenho: mapa109.py)
+mapa_9 = (desenho: mapa109.py)
+mapa_10 = (desenho: mapa109.py)
+mapa_todas = (desenho: mapa109.py)
+mapa_volta = (desenho: mapa109.py)
+mapa_loja_perto = (desenho: mapa109.py)
+mapa_linha1 = (desenho: mapa109.py)
+mapa_linha2 = (desenho: mapa109.py)
+mapa_linha3 = (desenho: mapa109.py)
+mapa_caixa4 = (desenho: mapa109.py)
+w_caixa = The man leans over a wooden workbench with a large blank flat piece of brown cardboard on it, holding a black marker, smiling at the camera.
+w_dedo = Waist-up portrait of the man raising one index finger with a serious kind look, looking at the camera, plain olive green wall behind him.
+w_bone = Waist-up portrait of the man touching the brim of a plain gray cap in greeting, warm smile, sunny parking lot blurred behind him.
+w_mercado = The man pushes a shopping cart with apples and bread through a bright grocery store aisle and smiles at the camera.
+w_pensa = Waist-up portrait of the man with one hand on his chin and one eyebrow raised, doubtful smile, kitchen table and a window with yellow curtains blurred behind him.
+w_testa = Tight portrait of the man rubbing his forehead with two fingers, tired amused look, workshop behind him.
+w_anda = The man walks across a sunny parking lot carrying one paper grocery bag, cheerful, full body.
+w_pergunta = Waist-up portrait of the man with both palms up and raised eyebrows, asking a question, looking at the camera, sunny front porch with a white railing behind him.
+w_triste = Tight portrait of the man with a sad tender look, one hand on his chest, soft daylight.
+w_conta = Tight portrait of the man with a sly crooked smile, one finger tapping his temple, plain brick red wall behind him.
+w_nao = Waist-up portrait of the man shaking his head with one hand held up flat in refusal, firm friendly look, parking lot blurred behind him.
+w_bife = The man holds one frozen gray steak at arm's length in a kitchen and looks at it with disgust, funny expression.
+w_serio = Tight portrait of the man with a grave serious look straight at the camera, dark olive background.
+w_ri = Tight portrait of the man laughing with his eyes closed, workshop window behind him.
+w_dedos_conta = Waist-up portrait of the man counting on the fingers of one hand, eyes looking up, trying to remember.
+w_rosquinha = The man holds one glazed doughnut on a napkin inside a small gas station shop and grins at the camera.
+w_carrinho = The man pushes one empty shopping cart across a sunny parking lot, helpful smile, full body.
+w_carro = The man peers into the side window of a parked car with his hand shading his eyes, curious look, seen from outside.
+w_polegar = Waist-up portrait of the man giving one thumb up with a relieved smile, open garage with a blue pickup truck blurred behind him.
+w_foto_poste = The man stands in a parking lot and holds up a smartphone to photograph something above him, seen from the side.
+w_cozinha = Waist-up portrait of the man in a kitchen, holding one hand up in warning with a funny alarmed face.
+w_ombros = Waist-up portrait of the man shrugging with both palms up and an innocent smile, parking lot blurred behind him.
+w_orgulho = Waist-up portrait of the man with one hand on his heart and a proud moved smile, workshop behind him.
+w_caixa_pensa = The man stands at a workbench at night under a warm lamp and stares down at a large blank flat piece of brown cardboard, puzzled, hand on his chin.
+w_bolsinha = Close view of the man holding up one small plain brown leather pouch with a proud smile, workshop behind him.
+w_pisca = Tight portrait of the man winking with a warm smile, workshop shelves blurred behind him.
+w_gentil = Tight portrait of the man with a very gentle understanding look at the camera, soft window light.
+w_ouve = Waist-up portrait of the man leaning forward with one hand cupped behind his ear, curious smile.
+w_limpa_tela = The man rubs the screen of a smartphone with the corner of a cloth, squinting at it, funny concentrated look, workshop.
+w_acena = Waist-up portrait of the man sitting behind the wheel of an old pickup truck, window closed, waving at the camera through the glass, big smile.
+h_saida = The woman pushes a full shopping cart out through the glass doors of a grocery store. Right behind her walks a fair-skinned young white woman with straight brown hair in two simple long pigtail braids and a mustard yellow denim jacket, no groceries, holding up one small silver pack of chewing gum in her hand at chest height.
+h_carrinho = The woman pushes a shopping cart piled high with full brown paper grocery bags across a sunny parking lot toward the camera, calm smile.
+h_porta_mala = The woman puts a paper grocery bag into the open trunk of a small light blue car.
+h_tranca = Inside a small car, all windows closed: the woman sits in the driver's seat with the seat belt on, one finger pressing the lock button on the inside door panel, looking calmly at the closed side window.
+h_acena = The woman sits in a small light blue car with the window up and waves politely through the glass.
+h_volante = The woman sits behind the steering wheel of a car with both hands on it, friendly smile, seen from the passenger seat.
+h_ajuda = The woman stands beside her shopping cart in a parking lot, leaning forward kindly with one hand open, as if offering help.
+h_parabrisa = The woman stands by a small light blue car and looks closely at the windshield, her back to the parking lot.
+h_escuta = The woman sits at the steering wheel of a car, head tilted, listening to a strange noise, worried look.
+h_firme = Waist-up portrait of the woman in a parking lot, calm firm look, chin up, one hand resting on her purse.
+h_entra_loja = The woman walks back toward the bright glass doors of a grocery store, seen from behind.
+h_casal_mapa = A young blond man and a young woman in a green jacket hold a big unfolded paper map in front of the woman in a parking lot.
+h_aponta = The woman stands beside a shopping cart in a parking lot and points toward the store with a helpful smile.
+h_oculos = Close view of the woman putting on her round glasses with both hands, focused look, parking lot behind her.
+h_lata = The woman stands in a grocery aisle and reads the back of a plain soup can very closely.
+h_bolsa_cruzada = The woman stands proudly in a parking lot with a tan purse strapped across her chest, one hand on it.
+h_aperta_olhos = Tight portrait of the woman without glasses, squinting at something small in front of her.
+h_pergunta_nome = The woman stands in front of a folding table outside a store and asks a question, kind but careful look.
+h_segura_maquina = The woman holds a small black card reader in her own hand and reads it through her glasses.
+h_telefona_policia = The woman sits in a small light blue car with the door closed and talks on a smartphone, serious look.
+h_bencao = The woman in the red cardigan stands on the left. On the right, a much younger woman with long red hair, wearing only a light white dress with small flowers and bare arms, holds both of her hands. Open sunny parking lot, trees behind them.
+h_abraco = A red-haired woman in a flowered dress hugs the woman tightly in a parking lot, her hands behind the woman's neck.
+h_lagrima = Tight portrait of the woman with tears in her eyes and a moved smile, a big shiny gold necklace around her neck.
+h_ve_bebe = Tight portrait of the woman melting with a delighted smile, one hand on her heart, looking down at something sweet below the frame, sunny parking lot blurred behind her.
+h_pescoco = The woman stands at a bathroom mirror and touches her bare neck with one hand, shocked look.
+h_pare = The woman steps back in a parking lot and holds one flat hand up in front of her like a crossing guard, firm look.
+h_abotoa = The woman buttons up her red cardigan to the neck in front of a hallway mirror.
+h_abre_carteira = The woman stands behind an open car trunk and looks down into her open wallet.
+h_fecha_mala = The woman closes the trunk of a small light blue car with one hand, purse across her chest.
+h_suja = The woman stands beside her car with a big red ketchup stain on the shoulder of her cardigan and calmly opens the driver's door.
+h_bomba = The woman stands at a gas station holding the fuel hose in the side of a small light blue car, looking away at the pump.
+h_para = The woman stands beside her car at a gas station with one hand on the roof, staying still, looking into the distance.
+h_costas_bolsa = The woman loads bags into an open car trunk with her back turned to a shopping cart that has a tan purse in it.
+h_medo = Tight portrait of the woman behind the steering wheel, frightened look in her eyes.
+h_ombro = The woman sits at the steering wheel and looks back over her shoulder while backing up the car.
+h_celular_carro = The woman sits in the car with the window almost closed and speaks on a smartphone, determined look.
+h_le_vidro = The woman sits in the car and reads a small blank card aloud through the nearly closed window.
+h_lote_vazio = The woman walks alone to a small light blue car in a big empty parking lot in golden afternoon light.
+h_dirige = The woman drives calmly along a leafy street, seen from the passenger seat, content smile.
+h_celular_mesa = The woman stands in a sunny kitchen and looks down at a smartphone in her hand, surprised.
+h_lado_carro = The woman stands in a driveway beside a small light blue car and leans down, listening.
+h_perdida = The woman stands lost in the middle of a huge parking lot full of cars, looking around.
+h_porta_carro = The woman opens the driver's door of a small light blue car, relaxed smile.
+h_nao_vidro = The woman sits in the car with the window closed, shakes her head and holds one hand up, polite but firm.
+h_menino = The woman walks across a parking lot beside a teenage boy in an orange safety vest who carries a grocery bag.
+h_compras_cozinha = The woman puts groceries away in a sunny kitchen, paper bags on the counter.
+h_ovos = The woman at a grocery checkout puts a carton of eggs carefully into her cart, turned away from the counter.
+h_olha_tras = The woman at a grocery checkout looks back over her shoulder at the line behind her.
+h_carteira_mao = The woman at a grocery checkout holds her closed wallet tightly against her chest.
+h_fim_caixa = The woman stands at the end of a checkout counter with her back to a wall and zips up her purse.
+h_celular_loja = The woman stands just inside a grocery store and taps on a smartphone, focused.
+h_filha = The woman and her grown daughter sit side by side on a sofa and smile, a smartphone between them.
+h_telefone_mesa = The woman sits at a kitchen table and talks on a corded telephone, a pencil in her other hand.
+h_feliz = The woman laughs happily in a sunny kitchen, arms open.
+moca_sorri = Portrait of a friendly young woman with two long brown braids and a mustard yellow jacket, sweet smile, sunny grocery store parking lot behind her.
+moca_atras = A young woman with two long brown braids and a mustard yellow jacket walks across a parking lot with empty hands, watching someone ahead of her.
+moca_vidro = View from the driver's seat through the closed side window of a car: outside in the parking lot, a young woman with two long brown braids and a mustard yellow jacket leans down and taps on the glass with one knuckle, smiling in at us.
+moca_olha = Tight portrait of a young woman with two long brown braids and a mustard yellow jacket in a checkout line, her eyes looking down sideways with great attention.
+moca_sem_carrinho = A young woman with two long brown braids and a mustard yellow jacket stands in a checkout line without any cart or groceries, one small pack of gum in her hand.
+h_fila_caixa = The woman stands at a grocery checkout counter typing on the small card machine. Behind her in the line, one step back, stands a fair-skinned young white woman with straight brown hair in two simple long pigtail braids and a mustard yellow denim jacket, looking down over her shoulder. The cashier is a young man in a plain blue apron.
+chiclete_mao = Close-up of a young hand in a mustard yellow sleeve holding one small plain silver pack of chewing gum.
+relogio_loja = A plain round wall clock high on the wall inside a grocery store, blurred aisles below. Nobody in the picture.
+lote_cheio = A big sunny grocery store parking lot full of parked cars, seen from slightly above. Nobody in the picture.
+porta_loja = The wide glass sliding doors of a plain grocery store seen from inside, sunny parking lot outside. Nobody in the picture.
+tampinhas = Ten colorful plain metal bottle caps scattered on a flat piece of brown cardboard, close-up. Nobody in the picture.
+tampinha_unica = One single red metal bottle cap standing alone on brown cardboard, long shadow, close-up. Nobody in the picture.
+carrinho_azul = A tiny light blue toy car on a flat piece of brown cardboard with a few black marker lines, close-up. Nobody in the picture.
+homem_chega = A smiling stranger in a gray polo shirt walks straight toward the camera across a sunny parking lot, one hand raised.
+vidro_mao = Seen from inside a car, an older hand rests flat with open palm on the closed side window, a blurred stranger standing outside.
+relogio_mostra = An older hand held up inside a closed car, a plain wristwatch on the wrist turned toward the window.
+vizinhos_aceno = Two older neighbors wave to each other from a distance across a sunny parking lot, both smiling.
+porta_aberta = A small light blue car in a parking lot with the driver's door standing wide open. Nobody in the picture.
+policial_papel = A friendly policewoman in a plain dark blue uniform hands a sheet of paper to an elderly bald man in a beige jacket outside a store.
+ruas_ny = A busy brick apartment street in a big east coast city with parked cars and fire escapes, warm light.
+montanhas_lote = A grocery store parking lot with snowy mountains in the background, clear blue sky. Nobody in the picture.
+palmeiras_lote = A sunny store parking lot with tall palm trees. Nobody in the picture.
+neve_lote = A suburban parking lot with small piles of snow and bare trees, soft winter light. Nobody in the picture.
+idosos_banco = Three cheerful friends in their seventies sit on a bench outside a grocery store with their bags: a tall Black man with a gray beard, a white woman with short blond hair, and a small Asian woman with glasses.
+irma_computador = A funny older woman with big curly hair sits very close to a computer monitor and types with one finger, alarmed face.
+nota_parabrisa = One folded hundred dollar bill under the windshield wiper of a parked car, close-up. Nobody in the picture.
+papel_vidro = A blank sheet of paper stuck on the rear window of a car, seen from inside the car. Nobody in the picture.
+escritorio_2014 = An ordinary small office with beige desks and people in a meeting around a table, natural light.
+fofoca = Office coffee corner: a gray-haired woman in a blue blouse talks with one hand held beside her mouth, telling a secret; across a small round table a younger man with glasses and a green sweater listens with raised eyebrows, a wide gap between them.
+mulher_email = A worried woman office worker in her fifties with short dark hair types on a keyboard at a beige desk.
+policial_ombros = A police officer in a plain dark blue uniform stands behind a station desk with both palms turned up in front of him and raised eyebrows, kind puzzled smile.
+telefone_corrente = Several older hands around a table each hold a smartphone, cups of coffee between them.
+casal_mapa_longe = Across a parking lot, small in the distance, a young couple stands with a big unfolded paper map.
+carro_anda = A small light blue car drives slowly through a parking lot toward a store entrance.
+vaga_perto = One empty parking space right next to a store entrance, white lines on asphalt. Nobody in the picture.
+vaga_longe = A row of parked cars in front of a store and one empty space far away, seen from above. Nobody in the picture.
+carrinhos_luz = A long row of shopping carts in a metal cart return under a bright lamp post in a parking lot at dusk. Nobody in the picture.
+menino_colete = A cheerful tall eighteen-year-old man in long dark pants and an orange safety vest pushes a long row of shopping carts across a parking lot.
+carro_frente = A small light blue car parked facing outward in a parking space, front view. Nobody in the picture.
+vaga_atravessa = Two empty parking spaces nose to nose between rows of cars, white lines, seen from above. Nobody in the picture.
+senhor_pescoco = An older man in the driver's seat grimaces and rubs the back of his stiff neck with one hand, the other hand on the steering wheel.
+homem_sentado_carro = A man in sunglasses sits waiting in an old brown car, both hands on the wheel, watching.
+mecanico = A bearded man in blue coveralls with a rag in his back pocket stands beside a parked car and points under it.
+poca_oleo = A small dark oil puddle on the asphalt under a parked car, low angle. Nobody in the picture.
+roda = Close-up of a car wheel in a parking lot, low angle, old plain gray steel wheel without any hubcap or emblem. Nobody in the picture.
+maos_graxa = Close-up of two greasy black-stained hands wiping on a rag.
+carro_velho = An old tan sedan with small dents parked on a sunny street, a wisp of steam from the exhaust. Nobody in the picture.
+mecanico_abaixa = A man in blue coveralls crouches beside the wheel of a parked car and looks around to see if anybody is watching.
+pneu_murcho = Low close-up of a car tire with no air: the black rubber is collapsed and folded flat under the steel rim, bulging out at the sides on the asphalt. Nobody in the picture.
+oleo_derrama = Close-up of a gloved hand pouring dark oil from a small can onto asphalt under a car.
+caminhonete_pecas = The open back of an old pickup truck full of loose car parts and tools. Nobody in the picture.
+lincoln_lote = A small sunny Californian town parking lot with dry golden hills behind it. Nobody in the picture.
+policia_casal = Two police officers in plain dark blue uniforms walk up to an older couple whose pickup truck hood is open, a man in coveralls beside them.
+motor_estragado = An open car hood with a messy badly taped engine, close-up. Nobody in the picture.
+dinheiro_carro = Thick rolls of cash with rubber bands in an open car glove compartment. Nobody in the picture.
+caixa_rua = An older man takes cash out of an outdoor cash machine while a man in blue coveralls waits right beside him.
+carro_estranho = An older man sits nervously in the passenger seat of a messy car, a man in coveralls drives.
+amassado = Close-up of a dent in a silver car door covered with rough gray paste. Nobody in the picture.
+massa_porta = Close-up of a hand smearing thick gray paste over a dent in a car door with a rag.
+balcao_loja = A friendly clerk in a plain green apron stands behind a store service counter and smiles.
+bateria = One man helps another with jumper cables between two cars with open hoods, sunny parking lot.
+mae_filhos = A friendly mother with two small children and a shopping cart in a parking lot.
+lapis_papel = Close-up of an older hand writing with a pencil in a small notebook on a kitchen table.
+telefone_cozinha = A corded yellow telephone on a kitchen wall, morning light. Nobody in the picture.
+porta_casa = A closed green front door of a cozy house seen from inside the hallway. Nobody in the picture.
+ladrao_espera = A bored man in a gray hooded jacket sits on a curb in an empty parking lot, chin in his hands.
+roda_gente = Outdoor parking lot: four different adults stand in a tight half circle around the open driver's door of a small light blue car with a flat front tire, all leaning toward the elderly man in the driver's seat, pointing and talking at once.
+telefone_guincho = A yellow flatbed tow truck with a sloping steel ramp stands in a parking lot, a small gray car on the ramp.
+lote_luzes = A store entrance at dusk with bright warm lights over the sidewalk and a bench. Nobody in the picture.
+prego_pneu = Extreme close-up of one nail stuck in the tread of a car tire. Nobody in the picture.
+homem_macaco = A man in a brown jacket walks toward the camera in a parking lot, already carrying a red car jack in his hand.
+casal_mapa = A young blond man and a young woman in a green jacket hold a big unfolded paper map in a parking lot and smile at the camera.
+bolsa_carrinho = A tan leather purse sits open in the child seat of a shopping cart in a parking lot. Nobody in the picture.
+mapa_cortina = A huge unfolded paper map held up by two hands, covering almost the whole picture like a curtain.
+mao_bolsa_mapa = A hand reaches from under a big unfolded paper map into an open tan purse in a shopping cart, close-up.
+carteira_sumiu = An empty open tan purse with only tissues and keys inside, close-up. Nobody in the picture.
+jovem_celular = A young woman walks along a sidewalk looking at a smartphone in her hand.
+jovem_fala = A young man holds a smartphone near his mouth and talks to it, amused.
+homem_museu = A young man in an old-fashioned tweed explorer outfit with a paper map stands between museum columns, comic look.
+corredor_sopa = A grocery store aisle with shelves full of plain unlabeled soup cans, bright light. Nobody in the picture.
+mulher_lata = A woman in a gray coat holds out one plain can toward the camera in a grocery aisle, pleading helpless smile.
+bolsa_pao = A shopping cart in an aisle with an open tan purse next to a loaf of bread, a hand reaching in from the side.
+alca_bebe = Close-up of the child safety strap in the seat of a shopping cart. Nobody in the picture.
+alca_fivela = Close-up of older hands buckling a shopping cart strap through the handles of a tan purse.
+mao_puxa_bolsa = Close-up of a gloved hand pulling at a tan purse that is strapped to a shopping cart and does not come off.
+turistas = An elderly couple of tourists in a parking lot, a tall man with a white beard and a baseball cap and a short woman with a wide sun hat, look at a small guidebook together.
+turistas_entram = An older tourist couple in sun hats walk into the glass doors of a store, seen from behind.
+casal_insiste = A young blond man leans in with a pushy smile and holds out a paper map, a young woman in a green jacket beside him.
+mesa_coleta = Three people stand behind a folding table outside a store, a framed photo of a little boy and a jar on the table.
+nota_cinco = Close-up of an older hand holding out one five dollar bill.
+coletor_maquina = A man in a white shirt holds out a small black card reader toward the camera with a sad smile.
+charleston = Pastel colored old southern houses with palm trees along a quiet street, winter light. Nobody in the picture.
+roda_coleta = Four people crowd tightly around one older man outside a store, one holds a card reader.
+recusa_nota = A hand held up flat refusing a five dollar bill offered by another hand, close-up.
+maquina_mao = Close-up of a man's hand covering the small screen of a black card reader with his thumb.
+cheque = Close-up of an older hand writing a check at a kitchen table, an envelope beside it.
+voluntaria = A kind older volunteer woman in a plain blue vest behind a small table outside a store, genuine warm smile.
+coletor_bravo = A man in a white shirt behind a folding table looks angry and waves his hand.
+bandeirantes = Two little girls in plain green vests sell cookies at a small table outside a store, a mother behind them.
+maquina_cinco = A small black card reader on an open older palm, a small glowing blank green screen, close-up.
+recusa_mao = Close-up of an older woman's hand pulling a plain blank bank card back from a card reader.
+homem_terno = A man with slick silver hair in a good gray suit stands beside a big shiny black car, worried look.
+homem_choro = A man in a gray suit wipes his eyes beside a black car, turning his empty pockets inside out.
+anel_mao = Close-up of a man's hand in a gray suit sleeve holding out one thick gold ring on his palm.
+anel_latao = Extreme close-up of one thick cheap gold colored ring with greenish worn spots on a wooden table. Nobody in the picture.
+anel_lupa = One gold colored ring seen through a magnifying glass, close-up. Nobody in the picture.
+saco_aneis = A small cloth bag spilling dozens of identical gold colored rings in an open car glove compartment. Nobody in the picture.
+canada_lote = A small mountain town parking lot surrounded by dark pine forest and high green mountains, summer. Nobody in the picture.
+punhado_ouro = An older man's trembling cupped hands full of cheap shiny gold colored chains and rings.
+homem_vergonha = An older man sits alone in his parked car with his head bowed and one hand over his eyes.
+van_som = The open back of a white van in a parking lot with stacked plain cardboard boxes and big black speakers, a grinning man beside it.
+carne = One huge raw side of beef hanging from a hook in a cold room. Nobody in the picture.
+homem_alivio = A man in a gray suit beside a car smiles with relief, one hand on his chest.
+carro_foge = A big black car speeds out of a parking lot, dust behind it.
+caminhao_freezer = A small white truck with an open freezer door in a parking lot, cold mist coming out. Nobody in the picture.
+homem_carne = A man in a white apron leans out of the back of a white truck and offers a plain cardboard box.
+caixa_bifes = An open plain cardboard box full of grayish frozen steaks. Nobody in the picture.
+cachorro_carro = A brown dog sits in the front seat of an old car and looks away, offended.
+familia_carro = An older minivan stops in a parking lot, a smiling red-haired woman in a flowered dress leans out of the window, children in the back.
+mulher_bencao = A smiling red-haired woman in a flowered dress reaches out both open hands toward the camera, teary eyes, parking lot behind her.
+maos_dadas = Close-up of two young smooth hands with a flowered cotton sleeve gently holding one older wrinkled hand with a red cardigan sleeve.
+colar_oferece = Close-up of two hands holding out a big shiny gold necklace.
+colar_cabeca = Two hands put a big gold necklace over the head of an older woman in a red cardigan, seen from behind.
+bebe_carro = A laughing baby in a plain white shirt sits in a car seat in the back of a car.
+avo_carro = A sweet old grandmother in a shawl sits in the back seat of a minivan and smiles.
+bebe_ri = Close portrait of a laughing baby with two little teeth.
+h_colar_tira = Tight portrait of the woman at home, both hands lifting a big cheap gold necklace off over her chin, looking down at it with a puzzled frown.
+foto_antiga = Faded 1960s color snapshot of a smiling young mother sitting in an armchair, a newborn wrapped in a white blanket in her arms, a thin gold necklace on her neck.
+mao_fecho = Extreme close-up of fingers opening the tiny clasp of a thin gold necklace at the back of an older woman's neck.
+colar_falso = Close-up of a heavy fake gold necklace lying on a bathroom counter. Nobody in the picture.
+jornal_mesa = A folded newspaper with blurred unreadable print, reading glasses and coffee on a kitchen table. Nobody in the picture.
+estrada_carro = An older minivan drives along a long straight country road at sunset.
+riverbank = A small California valley town parking lot with almond trees in autumn. Nobody in the picture.
+homem_mercado_ajuda = A smiling woman in a green blouse offers to carry the grocery bags of a very old man in a cap beside his car.
+dedo_sem_anel = Close-up of a very old man's bare hand resting on a wooden table, no jewelry at all, only a thin band of paler skin at the base of one finger.
+tribunal = The front steps and columns of a small county courthouse. Nobody in the picture.
+caixinha_vazia = An open small velvet ring box, empty, on a wooden dresser. Nobody in the picture.
+maos_pescoco = Seen from the wearer's eyes: a smiling stranger with a blond beard leans in close, both hands stretched toward the camera holding open a thin gold chain between them, hands in sharp focus.
+menino_vira = A tall eighteen-year-old man in an orange safety vest standing among shopping carts turns his head quickly to look over his shoulder, alert.
+mulher_chora = A red-haired woman in a flowered dress cries with big theatrical tears in a parking lot.
+mulher_reza_longe = Far away across a parking lot a red-haired woman in a flowered dress stands with folded hands.
+espelho_treino = Waist-up portrait of a woman in her seventies with a gray bob in a white bathrobe, stern look straight at the camera, one open palm raised toward the camera, plain white bathroom tiles behind her.
+senhora_ri_espelho = Tight portrait of a woman in her seventies with a gray bob in a white bathrobe, laughing at herself with one hand over her mouth, plain white bathroom tiles behind her.
+irma_loja = A funny older woman with big curly hair holds her hand up like a stop sign in a hardware store aisle.
+homem_folheto = A startled man in a tan work vest in a hardware store holds one blank flyer, eyes wide.
+caixa_joias = An open wooden jewelry box with a few rings and a necklace on a bedroom dresser. Nobody in the picture.
+alianca_domingo = Close-up of an older woman's bare folded hands resting on the skirt of her dark blue Sunday dress, one sparkling diamond ring on her finger, soft church window light.
+bananas = A big bunch of yellow bananas in a grocery store display. Nobody in the picture.
+anel_vira = Close-up of older fingers turning a ring with a blue stone on one finger.
+anel_liso = Close-up of an older hand with one plain thin gold band.
+aperto_mao = A cheerful man in a blue blazer shakes the hand of an older man in a parking lot, too close.
+mao_braco = Close-up of a handshake while a second hand grips the older man's forearm near his wristwatch.
+homem_simpatico = Portrait of a cheerful man in a blue blazer with a very big smile, parking lot behind him.
+relogio_sai = Extreme close-up of two fingers slipping a wristwatch strap open on an older wrist.
+relogio_mao = Close-up of a man's hand in a blue blazer sleeve dropping a gold wristwatch into his blazer pocket.
+foto_joias = Close-up of older hands holding a smartphone above rings and a necklace on a kitchen table.
+regua_anel = Seen from above, one silver ring with a small blue stone lying on a white cloth beside a plain wooden ruler with thin evenly spaced tick marks along its edge and no numbers. Nobody in the picture.
+policial_caderno = A policewoman in a plain dark blue uniform writes in a small notebook at a front door, kind look.
+homem_vinte = A clean-cut man in a green polo shirt points at the ground behind a car with a helpful smile.
+vinte_chao = One crumpled twenty dollar bill on the asphalt next to a car tire, close-up. Nobody in the picture.
+carteira_aberta = Close-up of an open wallet in older hands, plain blank cards and bills showing.
+homem_ajuda = A man in a green polo shirt leans over an older woman's open wallet and points at it, helpful smile.
+segundo_homem = A second man in a dark cap stands close on the other side of a car trunk, looking down.
+cartao_manga = Close-up of a plain blank bank card sliding into a green shirt cuff.
+los_angeles = Los Angeles skyline with palm trees in hazy afternoon light. Nobody in the picture.
+vinte_vento = A twenty dollar bill blows away across an empty parking lot. Nobody in the picture.
+ketchup = Close-up of a big ketchup splash on the back of a beige jacket.
+milkshake = A pink milkshake spills through the air from a paper cup, frozen motion, parking lot.
+guardanapos = A woman in a striped shirt wipes the shoulder of an older man's jacket with many napkins, very apologetic.
+marido_bolsa = A man in a cap holds a tan purse in his arms and smiles too kindly, parking lot.
+maquina_lavar = A stained jacket goes into a washing machine at home, close-up.
+bolsa_banco = A tan purse on the front passenger seat of a car, gas pumps outside the window. Nobody in the picture.
+homem_agachado = A man in a gray hooded jacket crouches low beside the passenger door of a small light blue car at a gas station.
+carro_encosta = A dark car pulls up very close next to a small light blue car at a gas station.
+mao_leva_bolsa = A hand in a gray sleeve pulls a tan purse out through an open car door, close-up.
+mangueira = Close-up of a fuel hose nozzle in the side of a light blue car. Nobody in the picture.
+bolsa_quadril = An old tan purse lies on the asphalt of a gas station. Nobody in the picture.
+traseira_carro = Back of an old boxy black car driving away from a gas station, plain smooth trunk without emblem, blank white license plate. Nobody in the picture.
+lapis_recibo = Close-up of an older hand pressing the tip of a yellow pencil on a blank narrow strip of white receipt paper on a car dashboard, about to write.
+netos_carro = Two happy small children sit in the back seat of a car.
+netos_janela = Two small children look out of the closed window of a parked car.
+perua_antiga = A 1960s station wagon with wood panels and three children waving from the back window.
+leitor_bomba = Close-up of the card slot on a plain gas pump. Nobody in the picture.
+leitor_solto = Close-up of fingers wiggling a loose plastic cover on a gas pump card slot.
+moca_posto = A friendly young woman behind the counter of a small gas station shop, doughnuts in a glass case.
+georgia_posto = A gas station with tall pine trees and red clay earth, warm southern light. Nobody in the picture.
+leite_caixa = One bottle of milk on a store counter and an older hand patting an empty jacket pocket.
+chave_botao = Close-up of a thumb pressing a button on a black car key.
+farol_pisca = Front view of a parked small light blue car at dusk, both round headlights and yellow turn signals glowing brightly, plain empty roof, parking lot. Nobody in the picture.
+vidro_sobe = Close-up of a car side window closing. Nobody in the picture.
+bolsa_chao = A tan purse on the floor in front of a car's passenger seat. Nobody in the picture.
+ladrao_olha = A man in sunglasses and a gray hooded jacket watches from between parked cars.
+bolsa_primeiro = Close-up of older hands putting a tan purse on the floor of a car.
+sacolas_mala = Paper grocery bags neatly lined up in an open car trunk. Nobody in the picture.
+carrinho_sozinho = One empty shopping cart alone on a small grass strip in a parking lot. Nobody in the picture.
+batidinha = Two car bumpers just touching in a parking lot, close-up. Nobody in the picture.
+homem_pescoco = A man in a leather jacket stands beside his car holding his neck with a fake painful face.
+homem_bate_papo = A man in a leather jacket leans toward a car window and rubs his thumb and fingers together, sly smile.
+carteira_motorista = Close-up of an older hand holding a small blank white and blue identity card with a gray silhouette.
+filho_braco = A worried forty-five-year-old man with a beard and a plaid shirt holds out his open hand for the car keys to his eighty-year-old father, who keeps the keys in his fist, in a kitchen.
+pe_acelerador = Close-up of a boot on a car gas pedal. Nobody else in the picture.
+vidro_fresta = Close-up of a car side window open just one inch at the top. Nobody in the picture.
+frente_loja = Side view of a small light blue car stopped right in front of the bright glass entrance of a grocery store in the evening, a few shoppers walking by.
+notas_nao = Close-up of a hand pushing a few folded dollar bills away.
+foto_traseira = Close-up of a smartphone taking a picture of the back of a brown car, blurred plate.
+foto_parabrisa = View from the driver's seat: older hands hold up a smartphone toward the windshield, a brown car ahead.
+risco = Close-up of a thin scratch on a car bumper. Nobody in the picture.
+para_choque_liso = Close-up of a clean shiny car bumper without a mark. Nobody in the picture.
+homem_vai_embora = A man in a leather jacket hurries back into his brown car, looking over his shoulder.
+papel_vidro_seguro = An older hand presses a blank white card against the inside of a closed car window.
+policial_prancheta = A police officer in a plain dark blue uniform with a clipboard stands between two cars.
+carta_banco = One white envelope lying on a car passenger seat. Nobody in the picture.
+controle_garagem = Close-up of a small gray garage door remote clipped to a car sun visor. Nobody in the picture.
+casa_garagem = A suburban house at dusk with the garage door halfway open. Nobody in the picture.
+porta_luvas = Inside a car, passenger side dashboard: an older hand turns a small key in the round lock of the closed glove compartment door.
+rastreador = Close-up of one small round plain white and silver tracker disc on an open palm.
+rastreador_chaves = House keys on a ring with one small round plain white tracker, on a table. Nobody in the picture.
+mao_parachoque = Close-up of a gloved hand sticking a small round white disc under a car bumper.
+alarme_fumaca = A round white smoke alarm on a ceiling. Nobody in the picture.
+mao_roda = Close-up of an older hand feeling inside the wheel arch of a light blue car.
+arbusto = A hand about to throw something small into a green bush.
+casa_tarde = A cozy small house with a driveway at sunset. Nobody in the picture.
+delegacia = A small town police station with a blue lamp by the door, no lettering. Nobody in the picture.
+rastreador_verso = The shiny silver back of a small round tracker between two fingers, extreme close-up.
+neto_porta = A cheerful teenage grandson stands at a front door patting his pockets, looking for his keys.
+chaves_banco = A bunch of keys lying on the back seat of a car. Nobody in the picture.
+mulher_janela = A worried woman looks out through a gap in the curtains.
+telefone_mapa_escuro = A dark figure holds a glowing smartphone in a dark room, blue light on the hands.
+amigas_ajuda = Two friends in their seventies hold hands across a kitchen table, one Black woman with short gray hair and a yellow blouse, one white woman with a long white braid and a purple sweater, warm serious look.
+telefone_emprestado = In a small cafe, a woman in her sixties with short gray hair and a denim shirt hands her cell phone to a younger woman with curly black hair and an orange sweater.
+placa_fileira = A tall lamp post in a parking lot with one big blank green square sign, blue sky. Nobody in the picture.
+neta_ri = A laughing teenage granddaughter looks at a smartphone on a sofa.
+chave_vermelha = Extreme close-up of a black car key with one red button. Nobody in the picture.
+todos_viram = Many shoppers in a parking lot all turn their heads toward the camera, surprised.
+desfile = A small town marching band parade with brass instruments on a main street.
+menino_ovos = A cheerful tall eighteen-year-old man with short dark hair in an orange safety vest holds a carton of eggs and waves, grocery store entrance behind him.
+carteira_cartao_dentro = Close-up of older hands pulling one plain blank teal bank card out of a wallet.
+cartao_errado = One plain blank teal bank card lying alone on a kitchen table, hard light. Nobody in the picture.
+marcador = Close-up of an older hand taking the cap off a thick red marker.
+maquina_chiclete = An old gumball machine by the glass doors of a grocery store: a round glass globe full of colorful gumballs on a red metal stand. Nobody in the picture.
+dedos_teclado = Close-up of older fingers pressing keys on a plain card terminal at a checkout.
+tribunal_oregon = A modern brick courthouse with tall fir trees and rainy sky. Nobody in the picture.
+agente_escreve = A serious man in a dark suit types a report at a desk at night, a lamp beside him.
+carteira_prateleira = An open wallet lying on the small shelf of a grocery checkout counter. Nobody in the picture.
+homem_sacola = A man in a green polo shirt leans across a checkout counter and reaches for a paper bag, polite smile.
+troca_cartao = Extreme close-up of quick fingers sliding a plain blank teal bank card into an open wallet.
+fila_homem = A man in a green polo shirt stands very close behind an older man at a grocery checkout and looks over his shoulder.
+mao_cobre = Close-up of two older hands at a store card terminal: the left hand is cupped like a roof over the keypad, shielding it, while the right index finger types under it.
+homem_suspira = An impatient man in a checkout line looks up and sighs, holding a basket.
+cupom = A long paper coupon strip held by an older woman's hand at a checkout, close-up.
+ziper = Extreme close-up of fingers closing the zipper of a tan leather purse.
+cartao_aproxima = Close-up of an older hand holding a plain blank teal bank card above a card terminal.
+tela_credito = A plain card terminal with a glowing blank blue screen on a checkout counter, an older finger pointing at it.
+notas_banco = Neat stacks of dollar bills in a bank drawer. Nobody in the picture.
+cartao_um = One single plain blank teal bank card on a wooden table. Nobody in the picture.
+ladrao_triste = A man in a gray hooded jacket stands in a parking lot with a very disappointed face and empty hands.
+gaveta_tesoura = An open kitchen drawer with a pair of scissors, string and a few plain blank bank cards. Nobody in the picture.
+relogio_parede = A plain round kitchen wall clock, close-up, dramatic light. Nobody in the picture.
+gerente = A store manager in a white shirt and plain tie listens with concern at a service counter.
+camera_teto = Close-up of a black dome security camera on a store ceiling. Nobody in the picture.
+ladrao_caixa_noite = A man in a gray hooded jacket bangs with frustration on an outdoor cash machine at night.
+cartao_verso = Close-up of the back of a plain teal bank card with a black stripe, held by an older hand next to a telephone.
+extrato_mesa = An unopened stack of white envelopes on a kitchen table. Nobody in the picture.
+filha_celular = A grown daughter in a denim shirt taps on a smartphone at a kitchen table, caring smile.
+calendario = A plain wall calendar with empty squares and one red circle, close-up. Nobody in the picture.
+monitor_loja = A store security monitor in a dark office showing a blurry black and white checkout line.
+geladeira = A kitchen refrigerator door with one blank sheet of paper held by a red magnet. Nobody in the picture.
+duas_amigas = Two cheerful older women walk arm in arm into a grocery store.
+amigas_mala = One older woman loads bags into a car trunk, her friend stands beside her and looks around watchfully.
+frango = A golden roasted chicken on a platter between two plates on a kitchen table. Nobody in the picture.
+senhora_le_celular = An older woman reads something on a smartphone in an armchair, thoughtful.
+telefone_ponto = The top edge of a dark smartphone screen in a dark room with one tiny glowing green dot near the corner, extreme close-up. Nobody in the picture.
+helen_ref = Portrait of a 78-year-old woman with short silver curly hair, round glasses, a bright red cardigan over a white blouse and a tan leather purse strap across her chest, kind face, plain light background.
+
+[estilo]
+Candid color photograph, bright natural light that fits the scene, realistic varied colors, clean simple composition, plain unmarked surfaces without lettering, sharp main subject, fine film grain, natural skin texture.
+
+[sons]
+h_saida = porta -29
+lote_cheio = estrada -37 amb
+tampinhas = moeda -29
+vizinhos_aceno = passaros -37 amb
+h_tranca = porta -28
+idosos_banco = passaros -37 amb
+fofoca = conversa -36 amb
+carrinhos_luz = grilos -37 amb
+carro_velho = motor -31
+carro_anda = carro -30
+oleo_derrama = lago -36
+bateria = motor -35 amb
+lapis_papel = lapis -28
+telefone_cozinha = telefone_velho -31
+roda_gente = conversa -37 amb
+telefone_guincho = carro -30
+lote_luzes = grilos -37 amb
+casal_mapa = papel -29
+mapa_cortina = papel -27
+corredor_sopa = conversa -40 amb
+mesa_coleta = conversa -39 amb
+maquina_mao = teclado -34
+cheque = cursiva -29
+anel_latao = moeda -28
+saco_aneis = moeda -26
+canada_lote = vento -36 amb
+carro_foge = carro -26
+cachorro_carro = latido -31
+familia_carro = carro -30
+bebe_ri = riso -34
+neve_lote = vento -36 amb
+estrada_carro = estrada -35 amb
+senhora_ri_espelho = riso -30
+irma_loja = conversa -40 amb
+caixa_joias = gaveta -29
+foto_joias = camera -28
+los_angeles = estrada -36 amb
+vinte_vento = vento -33 amb
+milkshake = torneira -34
+maquina_lavar = motor -38 amb
+h_bomba = estrada -37 amb
+carro_encosta = carro -29
+mangueira = torneira -36 amb
+lapis_recibo = lapis -28
+netos_carro = riso -32
+leite_caixa = xicara -31
+chave_botao = chaves -28
+farol_pisca = buzina_carro -31
+sacolas_mala = papel -28
+batidinha = porta -23
+porta_luvas = chaves -28
+casa_garagem = grilos -37 amb
+rastreador_chaves = chaves -29
+alarme_fumaca = bird -33
+foto_traseira = camera -28
+placa_fileira = passaros -37 amb
+neta_ri = riso -30
+desfile = aplauso -32 amb
+h_compras_cozinha = papel -28
+marcador = lapis -29
+maquina_chiclete = moeda -28
+h_fila_caixa = conversa -37 amb
+agente_escreve = teclado -30
+ziper = rasga -32
+gaveta_tesoura = gaveta -28
+relogio_parede = relogio -30 amb
+h_telefone_mesa = xicara -33
+calendario = papel -30
+duas_amigas = riso -31
+frango = fritar -35 amb
+vidro_sobe = porta -34
+
+[musicas]
+Carefree -19
+Sneaky_Snitch -20
+Bossa_Antigua -17
+Life_of_Riley -19
+Sunday_Dub -19
+Heartwarming -18
+Daily_Beetle -19
+Porch_Swing_Days_-_slower -17
+Local_Forecast_-_Elevator -18
+Comfortable_Mystery_4 -18
+Americana -18
+
+[listas]
+regra = Somebody walks <b>up to you</b>? | Get in | Lock it | Then talk
+escolhe = Who went up <b>to who</b>? | I went to him;probably fine | He came to me;I’m in my car
+maos = A nice <b>stranger</b> | Waves | Says good morning | Stays over there
+netos = With <b>the little ones</b> | Kids first | Then the bags
+carregar = Same way, <b>every time</b> | Purse first, on the floor | Lock that door | Then the bags
+vagas = The <b>ten spaces</b> | Windshield | Mechanic | Map | Collection | Gold chain | Blessing | Twenty | Pump | Bump | Bumper
+estados = Same trick, <b>five more states</b> | Washington | California | Nevada | Texas | Virginia
+fecha = Before you <b>take a step</b> | Card in the wallet | Wallet zipped | Purse closed
+geladeira = By <b>the grocery list</b> | Cover your hand, at the register | Zip the wallet, before you walk | Purse in first, and lock it | Get in, lock it, then talk | Nobody puts anything on me | Nobody fixes my car in a parking lot
+pontos = Your phone’s <b>telling on somebody</b> | Green | Orange | And now, blue
+
+[cor]
+#C9EE55
