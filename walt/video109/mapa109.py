@@ -36,7 +36,7 @@ def vagas(abertas, atual=None):
     s = ""
     for k in range(1, 11):
         x, y = vaga(k); cx = x + LV / 2
-        if k in abertas: s += txt(cx + 4, y + (296 if k != atual else 296), NOMES[k - 1], 57, VERM if k == atual else PRETO, rot=-3)
+        if k in abertas: s += txt(cx + 4, y + (296 if k != atual else 296), NOMES[k - 1], 51, VERM if k == atual else PRETO, rot=-3)
         if k not in abertas: s += tampa(cx + 6, y + 180, CORES[k - 1])
     return s
 PORTA = (LOJA[0] + 460, LOJA[1] + LOJA[3]); RUA = 1010                       # RUA: corredor entre as fileiras
