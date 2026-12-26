@@ -9,6 +9,7 @@ arq = (W / f"video{nn}/cenas.txt").read_text(encoding="utf-8"); LI = {}
 if "[listas]" in arq:
     for l in arq.split("[listas]")[1].split("\n[")[0].splitlines():
         if " = " in l: a, b = l.split(" = ", 1); it = [z.strip() for z in b.split("|")]; LI[int(a) if a.isdigit() else a] = dict(titulo=it[0], itens=[z.split(";") + [""] for z in it[1:]])
+DES = set(arq.split("[desenhos]")[1].split("\n[")[0].split()) if "[desenhos]" in arq else set()
 G = []; esc = lambda s: s.replace("&", "&amp;")
 def graf(nome, **k): G.append(dict(arq=nome, **k)); return nome
 def auto(n):
@@ -40,6 +41,7 @@ for i, c in enumerate(C):
     if "pisca" in c["arg"]: c["pisca"] = 1; c["arg"].remove("pisca")   # luz azul da imagem pisca
     if c["tipo"] == "neve": fundo = c["arg"][0]
     if c["tipo"] == "img": fundo = c["arg"][0]; c["mov"] = c["arg"][1]; c["z0"] = float(c["arg"][2][1:]) if len(c["arg"]) > 2 else 1.0
+    if c["tipo"] == "img" and d > 6.2 and c["arg"][0] not in DES and not c.get("pisca"): c["corta"] = 1   # foto por muito tempo: no meio, corta para mais perto
     c["bg"] = c["arg"][0] if c["tipo"] in ("img", "pausa", "neve") else fundo or next(z["arg"][0] for z in C if z["tipo"] == "img")
     m = re.match(r"<i>CHANNEL (\w+)", c["txt"][0][0]) if c["txt"] else None
     if m:   # troca de canal: rajada de chuvisco no começo da cena e o número do canal no alto, em verde

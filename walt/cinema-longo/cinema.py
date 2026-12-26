@@ -102,7 +102,7 @@ def quadro(c, i, cap=None):
     global QRI
     N = max(1, round((c["fim"] - c["ini"]) * FPS)); p = i / max(1, N - 1); t = i / FPS; tp = c["tipo"]; id = c["id"]
     if tp == "neve" or c.get("canal") and i < 9: f = neve(id * 1000 + i)
-    elif tp == "img": f = camera(c["bg"] + ("!" if c.get("pisca") and t % 1.2 > .6 else ""), c["mov"], p, t + id, c["z0"])
+    elif tp == "img": f = camera(c["bg"] + ("!" if c.get("pisca") and t % 1.2 > .6 else ""), *(("dir" if c["mov"] != "dir" else "esq", (p - .5) * 2, t + id, c["z0"] * 1.24) if c.get("corta") and i >= N // 2 else (c["mov"], p, t + id, c["z0"])))
     elif tp == "fone": f = fone(fundo(c["bg"], (c["ini"] + t) % 30 / 30), tela(id, c["m"][min(i, len(c["m"]) - 1)]), c["cam"][min(i, len(c["cam"]) - 1)], c["ini"] + t)
     elif tp == "pausa":
         f = camera(c["bg"], "lento", p, t + id, 1.05); f = cv2.convertScaleAbs(f, alpha=.72); d = max(.5, c["fim"] - c["ini"] - 1.0); u = min(1, max(0, (t - .8) / d)); R = int(230 * K); ce = (int(W * .86), int(H * .76))

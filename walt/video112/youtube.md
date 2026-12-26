@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, TV grande sem marca com um olho aberto na tela e uma chave de liga e desliga circulada em vermelho com seta enorme; à direita, Walt de controle remoto na mão, apontando para a TV, bravo. Texto vermelho gigante: "TURN IT OFF!".
 
-**Duração estimada:** 30:11 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 33:00 (medida no vídeo pronto; QR em 1:41, pedido de inscrição em 5:44)
 
 ## Descrição
 
@@ -23,14 +23,14 @@ Menus move around from one year to the next, so yours may look a little differen
 ## Chapters
 
 0:00 Something in the living room
-1:43 Channel one: The news
-5:43 Channel two: The cooking show
-10:21 Channel three: The talk show
-12:43 Channel four: The shopping channel
-15:03 Channel five: The neighbors
-17:30 Channel six: The game show
-19:40 Channel seven: The late movie
-23:10 Channel eight: Nothing but snow
+1:48 Channel one: The news
+5:56 Channel two: The cooking show
+11:06 Channel three: The talk show
+13:24 Channel four: The shopping channel
+16:05 Channel five: The neighbors
+18:52 Channel six: The game show
+21:05 Channel seven: The late movie
+25:22 Channel eight: Nothing but snow
 
 ## 📚 Sources
 
@@ -42,4 +42,7 @@ Menus move around from one year to the next, so yours may look a little differen
 • BBB, Scammers may be targeting your smart TV: https://www.bbb.org/article/scams/28221-bbb-scam-alert-scammers-may-be-target-your-smart-tv
 • Proton, How to turn off automatic content recognition: https://protonvpn.com/blog/automatic-content-recognition
 
+🎵 Music: "Spy Glass", "Lobby Time", "Cool Vibes", "Bossa Antigua", "George Street Shuffle", "Laid Back Guitars", "Fluffing a Duck", "Comfortable Mystery", "Investigations", "Hidden Agenda", "Bass Walker" and "Carefree" by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.

@@ -47,5 +47,7 @@ iOS 27: Text Size, Bold Text, Display Zoom e Liquid Glass ficam em Settings > Ap
 - `neve img`: tela cheia de chuvisco de TV, com o som (a imagem só serve de fundo para o que vem depois).
 - Letreiro que começa com `<i>CHANNEL ONE</i>` (até TEN): a cena entra com 9 quadros de chuvisco, clique, e o número do canal em verde no alto.
 - `img nome in pisca`: a luz azul da imagem acende e apaga.
+- Cena de foto com mais de 6,2 s corta sozinha para mais perto no meio (menos as de `[desenhos]`).
+- `gera.py`: `TAM=1168x656 REFALT=384` faz a imagem em ~77 s em vez de ~200 s; `retocaNN.py` do vídeo conserta o que saiu com defeito.
 - `[estilos]`: `nw = ...` troca o estilo das imagens `nw_*` e `w_nw_*`. `[desenhos]`: nomes das imagens feitas por script (telas de TV, em `video112/tvs112.py`), que o `gera.py` não faz.
 - `[sons]`: `imagem = programa -22` toca uma campainha de programa de auditório, feita por conta.
