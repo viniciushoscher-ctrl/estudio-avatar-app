@@ -445,8 +445,7 @@
 120 . fone "Settings"
 120 :Apps. fone "Apps, then<br><b>Phone</b>"
 120 :Show fone "<b>Show My<br>Caller ID</b>"
-120 :green fone "You want that<br><b>green</b>"
-120 :there img n_luz in "She’s got<br><b>a face</b> again"
+120 :green fone "She’s got<br><b>a face</b> again"@:face
 121 . img n_confusa in "Gray? Or<br><b>not there</b>?"
 121 :call img n_firme in "“Is my number<br><b>blocked?</b>”"
 121 :star, fone "Star,<br><b>eight, two</b>"
