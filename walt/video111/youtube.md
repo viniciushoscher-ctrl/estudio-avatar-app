@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, porta de entrada de casa americana com um arbusto ao lado e um círculo vermelho com seta enorme apontando para algo escondido nas folhas (só um brilho, sem mostrar o que é); à direita, Walt com prancheta, dedo nos lábios, preocupado. Texto vermelho gigante: "WHO LEFT THIS?".
 
-**Duração estimada:** 30:10 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 30:28 (QR 1:57, pedido de inscrição 4:50, câmera revelada 25:04)
 
 ## Descrição
 
