@@ -1,0 +1,68 @@
+{
+ "_doc": "Gerado por walt/roteiros/fechar.py a partir das marcas [walt: ...] do roteiro. antes = toca antes da linha; no_lugar = substitui a narração da linha.",
+ "antes": {
+  "154": [
+   "v07/fala-089"
+  ]
+ },
+ "no_lugar": {
+  "41": [
+   "v06/fala-060",
+   "v06/fala-053"
+  ]
+ },
+ "qr_em": [
+  "v06/fala-053"
+ ],
+ "fundo_painel": "#33151c",
+ "cenas_busca": {},
+ "cenas_extra": {},
+ "filmes": {
+  "9": [
+   [
+    "Townandt1950",
+    255.4,
+    4
+   ],
+   [
+    "Townandt1950",
+    263.3,
+    6
+   ]
+  ],
+  "20": [
+   [
+    "Usingthe1947",
+    130.4
+   ],
+   [
+    "BanksAndCred",
+    70.5
+   ]
+  ],
+  "40": [
+   [
+    "LifeInsu1948",
+    79.3
+   ],
+   [
+    "LifeInsu1948",
+    85.2
+   ]
+  ],
+  "99": [
+   [
+    "HowtoUse1927",
+    91.4
+   ],
+   [
+    "Usingthe1947",
+    372.5
+   ],
+   [
+    "HowtoUse1927",
+    282.5
+   ]
+  ]
+ }
+}

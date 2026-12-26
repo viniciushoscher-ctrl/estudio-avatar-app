@@ -1,0 +1,2347 @@
+{
+ "telas": {
+  "snr": {
+   "title": "Sound & Name Recognition",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Sound Recognition",
+       "v": "Off"
+      },
+      {
+       "l": "Name Recognition",
+       "v": "Off"
+      }
+     ]
+    }
+   ]
+  },
+  "sndrec": {
+   "title": "Sound Recognition",
+   "groups": [
+    {
+     "f": "Your iPhone will continuously listen for certain sounds, and notify you when sounds may be recognized.",
+     "rows": [
+      {
+       "l": "Sound Recognition",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Sounds",
+       "v": "3"
+      }
+     ]
+    }
+   ]
+  },
+  "namerec": {
+   "title": "Name Recognition",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Name Recognition",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "h": "Names",
+     "rows": [
+      {
+       "l": "Walter"
+      },
+      {
+       "l": "Add Name",
+       "blue": 1
+      }
+     ]
+    }
+   ]
+  },
+  "vocal": {
+   "title": "Vocal Shortcuts",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Vocal Shortcuts",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Add Action",
+       "blue": 1
+      }
+     ]
+    }
+   ]
+  },
+  "voicectl": {
+   "title": "Voice Control",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Voice Control",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Language",
+       "v": "English"
+      },
+      {
+       "l": "Commands"
+      },
+      {
+       "l": "Vocabulary"
+      }
+     ]
+    }
+   ]
+  },
+  "callrec": {
+   "title": "Audio Call Recording",
+   "groups": [
+    {
+     "f": "When a call is recorded, both people hear a notice.",
+     "rows": [
+      {
+       "l": "Audio Call Recording",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  },
+  "phoneapp": {
+   "title": "Phone",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Audio Call Recording",
+       "v": "On"
+      },
+      {
+       "l": "Live Voicemail",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  },
+  "msgaudio": {
+   "title": "Messages",
+   "groups": [
+    {
+     "h": "Audio Messages",
+     "rows": [
+      {
+       "l": "Expire",
+       "v": "After 2 Minutes"
+      },
+      {
+       "l": "Raise to Listen",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  },
+  "safmic": {
+   "title": "Safari",
+   "groups": [
+    {
+     "h": "Settings for Websites",
+     "rows": [
+      {
+       "l": "Camera",
+       "v": "Ask"
+      },
+      {
+       "l": "Microphone",
+       "v": "Allow"
+      },
+      {
+       "l": "Location",
+       "v": "Ask"
+      }
+     ]
+    }
+   ]
+  },
+  "safmic2": {
+   "title": "Microphone",
+   "groups": [
+    {
+     "h": "Microphone access on all websites",
+     "rows": [
+      {
+       "l": "Ask",
+       "ck": 0
+      },
+      {
+       "l": "Deny",
+       "ck": 0
+      },
+      {
+       "l": "Allow",
+       "ck": 1
+      }
+     ]
+    }
+   ]
+  },
+  "icvoice": {
+   "title": "iCloud",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Voice Memos",
+       "tog": 1
+      },
+      {
+       "l": "Notes",
+       "tog": 1
+      },
+      {
+       "l": "Reminders",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  },
+  "lockacc": {
+   "title": "Face ID & Passcode",
+   "groups": [
+    {
+     "h": "Allow Access When Locked",
+     "rows": [
+      {
+       "l": "Siri",
+       "tog": 1
+      },
+      {
+       "l": "Control Center",
+       "tog": 1
+      },
+      {
+       "l": "Reply with Message",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  },
+  "camlive": {
+   "title": "Camera",
+   "groups": [
+    {
+     "h": "Live",
+     "rows": [
+      {
+       "l": "Auto",
+       "ck": 0
+      },
+      {
+       "l": "On",
+       "ck": 1
+      },
+      {
+       "l": "Off",
+       "ck": 0
+      }
+     ]
+    }
+   ]
+  },
+  "camkeep": {
+   "title": "Preserve Settings",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Live Photo",
+       "tog": 0
+      }
+     ]
+    }
+   ]
+  },
+  "autoans": {
+   "title": "Auto-Answer Calls",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Auto-Answer Calls",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  },
+  "settings": {
+   "title": "Settings",
+   "root": true,
+   "search": true,
+   "prof": true,
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Airplane Mode",
+       "ic": "airplane",
+       "tog": 0
+      },
+      {
+       "l": "Wi-Fi",
+       "ic": "wifi",
+       "v": "Harper Home"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "On"
+      },
+      {
+       "l": "Cellular",
+       "ic": "cellular"
+      },
+      {
+       "l": "Personal Hotspot",
+       "ic": "hotspot",
+       "v": "Off"
+      },
+      {
+       "l": "Battery",
+       "ic": "battery"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "General",
+       "ic": "general"
+      },
+      {
+       "l": "Accessibility",
+       "ic": "accessibility"
+      },
+      {
+       "l": "Action Button",
+       "ic": "actionbutton"
+      },
+      {
+       "l": "Apple Intelligence & Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera"
+      },
+      {
+       "l": "Control Center",
+       "ic": "controlcenter"
+      },
+      {
+       "l": "Display & Brightness",
+       "ic": "display"
+      },
+      {
+       "l": "Home Screen & App Library",
+       "ic": "homescreen"
+      },
+      {
+       "l": "Search",
+       "ic": "search"
+      },
+      {
+       "l": "StandBy",
+       "ic": "standby"
+      },
+      {
+       "l": "Wallpaper",
+       "ic": "wallpaper"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Notifications",
+       "ic": "notifications"
+      },
+      {
+       "l": "Sounds & Haptics",
+       "ic": "sounds"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus"
+      },
+      {
+       "l": "Screen Time",
+       "ic": "screentime"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Face ID & Passcode",
+       "ic": "faceid"
+      },
+      {
+       "l": "Emergency SOS",
+       "ic": "sos"
+      },
+      {
+       "l": "Privacy & Security",
+       "ic": "privacy"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Game Center",
+       "ic": "gamecenter"
+      },
+      {
+       "l": "iCloud",
+       "ic": "icloud"
+      },
+      {
+       "l": "Wallet & Apple Pay",
+       "ic": "wallet"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Apps",
+       "ic": "apps"
+      }
+     ]
+    }
+   ],
+   "app": "Settings"
+  },
+  "tracking": {
+   "title": "Tracking",
+   "de": [
+    "privacy",
+    "Tracking"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Allow Apps to Request to Track",
+       "tog": 1
+      }
+     ],
+     "f": "Allow apps to ask to track your activity across other companies’ apps and websites. When this is off, all new app tracking requests are automatically denied. <a>Learn more…</a>"
+    },
+    {
+     "l": "Apps that have asked",
+     "rows": [
+      {
+       "l": "Coupon Hub",
+       "ic": "L:CH:#E5484D",
+       "tog": 1
+      },
+      {
+       "l": "Word Garden",
+       "ic": "L:WG:#2E9E5B",
+       "tog": 0
+      },
+      {
+       "l": "Daily Puzzles",
+       "ic": "L:DP:#5B6CFF",
+       "tog": 1
+      }
+     ],
+     "f": "Apps that have asked for permission to track your activity will appear here."
+    }
+   ]
+  },
+  "sirireq": {
+   "title": "Requests",
+   "de": [
+    "siri",
+    "Requests"
+   ],
+   "groups": [
+    {
+     "h": "Listen for",
+     "rows": [
+      {
+       "l": "“Siri” or “Hey Siri”",
+       "ck": 1
+      },
+      {
+       "l": "“Hey Siri”",
+       "ck": 0
+      },
+      {
+       "l": "Off",
+       "ck": 0,
+       "vk_on": {
+        "siri|Requests": "Off"
+       }
+      }
+     ],
+     "f": "Siri can be activated when you say “Siri” or “Hey Siri.”"
+    },
+    {
+     "rows": [
+      {
+       "l": "Press Side Button for Siri",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  },
+  "keyboard": {
+   "title": "Keyboards",
+   "de": [
+    "general",
+    "Keyboard"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Keyboards",
+       "v": "2"
+      },
+      {
+       "l": "Text Replacement"
+      },
+      {
+       "l": "One-Handed Keyboard",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "h": "All Keyboards",
+     "rows": [
+      {
+       "l": "Auto-Capitalization",
+       "tog": 1
+      },
+      {
+       "l": "Auto-Correction",
+       "tog": 1
+      },
+      {
+       "l": "Check Spelling",
+       "tog": 1
+      },
+      {
+       "l": "Enable Caps Lock",
+       "tog": 1
+      },
+      {
+       "l": "Predictive Text",
+       "tog": 1
+      },
+      {
+       "l": "Slide to Type",
+       "tog": 1
+      },
+      {
+       "l": "Character Preview",
+       "tog": 1
+      },
+      {
+       "l": "“.” Shortcut",
+       "tog": 1
+      }
+     ],
+     "f": "Double tapping the space bar will insert a period followed by a space."
+    },
+    {
+     "h": "Dictation",
+     "rows": [
+      {
+       "l": "Enable Dictation",
+       "tog": 1
+      },
+      {
+       "l": "Auto-Punctuation",
+       "tog": 0
+      }
+     ],
+     "f": "Dictation processes many voice inputs on iPhone. <a>About Dictation & Privacy…</a>"
+    }
+   ]
+  },
+  "cc": {
+   "nonav": true,
+   "abre": "show",
+   "cstyle": "padding:0;height:2532px;position:relative;background:#000",
+   "html": "<div style=\"position:absolute;inset:0;background:linear-gradient(160deg,#2b3a55,#0d1220);filter:blur(2px)\"></div><div style=\"position:absolute;inset:0;background:rgba(0,0,0,.35)\"></div><div data-l=\"Add\" style=\"position:absolute;left:60px;top:200px;width:110px;height:110px;border-radius:55px;background:rgba(90,90,96,.55);font:300 80px Inter;display:flex;align-items:center;justify-content:center\">+</div><div style=\"position:absolute;right:60px;top:200px;width:110px;height:110px;border-radius:55px;background:rgba(90,90,96,.55);font:400 60px Inter;display:flex;align-items:center;justify-content:center\">⏻</div><div data-l=\"Airplane Mode\" style=\"position:absolute;left:82px;top:400px;width:235px;height:235px;border-radius:117px;background:rgba(90,90,96,.55);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:400 80px Inter\">✈</div><div data-l=\"Wi-Fi\" style=\"position:absolute;left:347px;top:400px;width:235px;height:235px;border-radius:117px;background:#fff;color:#111;display:flex;flex-direction:column;align-items:center;justify-content:center;font:400 80px Inter\">📶</div><div data-l=\"Cellular\" style=\"position:absolute;left:82px;top:665px;width:235px;height:235px;border-radius:117px;background:#fff;color:#111;display:flex;flex-direction:column;align-items:center;justify-content:center;font:400 80px Inter\">📡</div><div data-l=\"Bluetooth\" style=\"position:absolute;left:347px;top:665px;width:235px;height:235px;border-radius:117px;background:#fff;color:#111;display:flex;flex-direction:column;align-items:center;justify-content:center;font:400 80px Inter\">ᛒ</div><div data-l=\"Music\" style=\"position:absolute;left:612px;top:400px;width:500px;height:500px;border-radius:70px;background:rgba(90,90,96,.55);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:400 100px Inter\">♪<div style=\"font:600 40px Inter;margin-top:10px\">Music</div></div><div data-l=\"Focus\" style=\"position:absolute;left:82px;top:930px;width:235px;height:235px;border-radius:117px;background:rgba(90,90,96,.55);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:400 80px Inter\">☾</div><div data-l=\"Screen Mirroring\" style=\"position:absolute;left:347px;top:930px;width:235px;height:235px;border-radius:117px;background:rgba(90,90,96,.55);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:400 80px Inter\">⧉</div><div data-l=\"Brightness\" style=\"position:absolute;left:612px;top:930px;width:235px;height:500px;border-radius:70px;background:rgba(90,90,96,.55);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:400 100px Inter\">☀<div style=\"font:600 40px Inter;margin-top:10px\">Brightness</div></div><div data-l=\"Volume\" style=\"position:absolute;left:877px;top:930px;width:235px;height:500px;border-radius:70px;background:rgba(90,90,96,.55);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:400 100px Inter\">🔊<div style=\"font:600 40px Inter;margin-top:10px\">Volume</div></div><div data-l=\"Flashlight\" style=\"position:absolute;left:82px;top:1195px;width:235px;height:235px;border-radius:117px;background:rgba(90,90,96,.55);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:400 80px Inter\">🔦</div><div data-l=\"Timer\" style=\"position:absolute;left:347px;top:1195px;width:235px;height:235px;border-radius:117px;background:rgba(90,90,96,.55);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:400 80px Inter\">⏱</div><div data-l=\"Camera\" style=\"position:absolute;left:82px;top:1460px;width:235px;height:235px;border-radius:117px;background:rgba(90,90,96,.55);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:400 80px Inter\">📷</div><div data-l=\"Shazam\" style=\"position:absolute;left:347px;top:1460px;width:235px;height:235px;border-radius:117px;background:rgba(90,90,96,.55);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:400 80px Inter\">◎</div>",
+   "tapa": {
+    "Add": {
+     "go": "ccedit"
+    }
+   }
+  },
+  "privacy": {
+   "title": "Privacy & Security",
+   "de": [
+    "settings",
+    "Privacy & Security"
+   ],
+   "hero": {
+    "ic": "privacy",
+    "t": "Privacy & Security",
+    "d": "Control which apps can access your data, location, camera, and microphone, and manage safety protections. <a>Learn more…</a>"
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Location Services",
+       "ic": "location",
+       "sub": "3 always, 12 while using, & more"
+      },
+      {
+       "l": "Tracking",
+       "ic": "tracking",
+       "v": "4"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Calendars",
+       "ic": "calendars",
+       "sub": "2 full access"
+      },
+      {
+       "l": "Contacts",
+       "ic": "contacts",
+       "sub": "3 full access"
+      },
+      {
+       "l": "Files & Folders",
+       "ic": "files",
+       "sub": "6 apps"
+      },
+      {
+       "l": "Focus",
+       "ic": "focus",
+       "sub": "None"
+      },
+      {
+       "l": "Health",
+       "ic": "health",
+       "sub": "1 app"
+      },
+      {
+       "l": "Home",
+       "ic": "homeapp",
+       "sub": "None"
+      },
+      {
+       "l": "Media & Apple Music",
+       "ic": "media",
+       "sub": "1 app"
+      },
+      {
+       "l": "Passkeys Access for Web Browsers",
+       "ic": "passkeys",
+       "sub": "None"
+      },
+      {
+       "l": "Photos",
+       "ic": "photos",
+       "sub": "4 full access"
+      },
+      {
+       "l": "Reminders",
+       "ic": "reminders",
+       "sub": "None"
+      },
+      {
+       "l": "Wallet",
+       "ic": "walletpriv",
+       "sub": "None"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Accessories",
+       "ic": "accessories",
+       "v": "0"
+      },
+      {
+       "l": "Bluetooth",
+       "ic": "bluetooth",
+       "v": "5"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera",
+       "v": "9"
+      },
+      {
+       "l": "Critical Messages",
+       "ic": "criticalmsg",
+       "v": "0"
+      },
+      {
+       "l": "Local Network",
+       "ic": "localnet",
+       "v": "5"
+      },
+      {
+       "l": "Microphone",
+       "ic": "microphone",
+       "v": "6"
+      },
+      {
+       "l": "Motion & Fitness",
+       "ic": "motion",
+       "v": "2"
+      },
+      {
+       "l": "Nearby Interactions",
+       "ic": "nearby",
+       "v": "0"
+      },
+      {
+       "l": "Paired Devices",
+       "ic": "paired",
+       "v": "0"
+      },
+      {
+       "l": "Research Sensor & Usage Data",
+       "ic": "research",
+       "v": "0"
+      },
+      {
+       "l": "Speech Recognition",
+       "ic": "speech",
+       "v": "2"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Journaling Suggestions",
+       "ic": "journaling"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Blocked Contacts",
+       "ic": "blocked"
+      },
+      {
+       "l": "Safety Check",
+       "ic": "safetycheck",
+       "go": "safetycheck"
+      }
+     ],
+     "f": "Protect your personal safety by staying aware of which people, apps, and devices have access to your information."
+    },
+    {
+     "rows": [
+      {
+       "l": "Sensitive Content Warning",
+       "ic": "sensitive",
+       "v": "Off"
+      }
+     ],
+     "f": "Detect nude photos and videos before they are viewed on your iPhone, and receive guidance to help make a safe choice. Apple does not have access to the photos or videos. <a>Learn more…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Analytics & Improvements",
+       "ic": "analytics",
+       "go": "analytics"
+      },
+      {
+       "l": "Apple Advertising",
+       "ic": "advertising"
+      }
+     ]
+    },
+    {
+     "h": "Transparency Logs",
+     "rows": [
+      {
+       "l": "App Privacy Report",
+       "ic": "appprivacy",
+       "v": "Off"
+      }
+     ]
+    },
+    {
+     "h": "Security",
+     "rows": [
+      {
+       "l": "Wired Accessories",
+       "ic": "wired",
+       "sub": "Automatically Allow When Unlocked"
+      },
+      {
+       "l": "Background Security Improvements",
+       "ic": "bgsecurity"
+      },
+      {
+       "l": "Stolen Device Protection",
+       "ic": "sdp",
+       "v": "On"
+      },
+      {
+       "l": "Lockdown Mode",
+       "ic": "lockdown",
+       "v": "Off"
+      }
+     ]
+    }
+   ]
+  },
+  "livecaptions": {
+   "title": "Live Captions",
+   "de": [
+    "accessibility",
+    "Live Captions"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Live Captions",
+       "tog": 0
+      }
+     ],
+     "f": "Live Captions are generated on iPhone and may not be accurate. Don't rely on them in high-risk or emergency situations."
+    },
+    {
+     "rows": [
+      {
+       "l": "Appearance"
+      }
+     ]
+    },
+    {
+     "h": "In-App Live Captions",
+     "rows": [
+      {
+       "l": "FaceTime",
+       "ic": "facetime",
+       "tog": 1
+      },
+      {
+       "l": "RTT",
+       "ic": "phone",
+       "tog": 1
+      }
+     ],
+     "f": "Show Live Captions automatically during FaceTime and RTT calls."
+    }
+   ]
+  },
+  "notes": {
+   "title": "",
+   "nonav": true,
+   "app": "Notes",
+   "cstyle": "padding:0;height:2532px",
+   "html": "<div style=\"position:absolute;left:44px;top:150px;width:132px;height:132px;border-radius:66.0px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;\"><svg width=\"44\" height=\"56\" viewBox=\"0 0 11 18\"><path d=\"M9 2L2 9l7 7\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:760px;top:150px;width:132px;height:132px;border-radius:66.0px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;\"><svg width=\"46\" height=\"56\" viewBox=\"0 0 20 24\" style=\"\"><path d=\"M10 15V2M5 6l5-5 5 5\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M6 9H3v13h14V9h-3\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\"/></svg></div><div style=\"position:absolute;left:900px;top:150px;width:132px;height:132px;border-radius:66.0px;background:rgba(120,120,128,.32);box-shadow:inset 0 2px 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;\"><svg width=\"60\" height=\"14\" viewBox=\"0 0 60 14\"><circle cx=\"7\" cy=\"7\" r=\"6\" fill=\"#fff\"/><circle cx=\"30\" cy=\"7\" r=\"6\" fill=\"#fff\"/><circle cx=\"53\" cy=\"7\" r=\"6\" fill=\"#fff\"/></svg></div><div style=\"position:absolute;left:1040px;top:150px;width:110px;height:132px\"></div><div style=\"position:absolute;left:0;right:0;top:340px;text-align:center;font:400 38px Inter;color:#8E8E93\">December 2, 2026 at 9:41 AM</div><div style=\"position:absolute;left:70px;top:420px;width:5px;height:70px;background:#FFD60A\"></div><div style=\"position:absolute;left:0;right:0;top:1580px;height:130px;display:flex;justify-content:space-around;align-items:center;padding:0 30px\"><div style=\"font:600 50px Inter\">Aa</div><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\" style=\"\"><circle cx=\"5\" cy=\"6\" r=\"2.5\" stroke=\"#fff\" stroke-width=\"1.8\" fill=\"none\"/><circle cx=\"5\" cy=\"13\" r=\"2.5\" stroke=\"#fff\" stroke-width=\"1.8\" fill=\"none\"/><path d=\"M10 6h11M10 13h11M10 20h11\" stroke=\"#fff\" stroke-width=\"1.8\"/></svg><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\" style=\"\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\" stroke=\"#fff\" stroke-width=\"1.8\" fill=\"none\"/><path d=\"M3 10h18M3 15h18M9 4v16M15 4v16\" stroke=\"#fff\" stroke-width=\"1.6\"/></svg><div data-l=\"Attachments\" style=\"width:110px;height:110px;border-radius:55px;display:flex;align-items:center;justify-content:center\" class=\"clipb\"><svg width=\"60\" height=\"66\" viewBox=\"0 0 22 24\" style=\"\"><path d=\"M19 11l-8 8a5 5 0 0 1-7-7l9-9a3.3 3.3 0 0 1 5 5l-9 9a1.6 1.6 0 0 1-2.3-2.3L14 7\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/></svg></div><svg width=\"60\" height=\"60\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M4 20l1-5L16 4l4 4L9 19z\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-linejoin=\"round\"/></svg><svg width=\"50\" height=\"50\" viewBox=\"0 0 24 24\" style=\"\"><path d=\"M5 5l14 14M19 5L5 19\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg></div><div style=\"position:absolute;left:0;right:0;top:1710px;height:822px;background:#1E1E20\"><div style=\"position:absolute;left:22.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">q</div><div style=\"position:absolute;left:136.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">w</div><div style=\"position:absolute;left:250.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">e</div><div style=\"position:absolute;left:364.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">r</div><div style=\"position:absolute;left:478.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">t</div><div style=\"position:absolute;left:592.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">y</div><div style=\"position:absolute;left:706.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">u</div><div style=\"position:absolute;left:820.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">i</div><div style=\"position:absolute;left:934.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">o</div><div style=\"position:absolute;left:1048.5px;top:24px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">p</div><div style=\"position:absolute;left:79.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">a</div><div style=\"position:absolute;left:193.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">s</div><div style=\"position:absolute;left:307.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">d</div><div style=\"position:absolute;left:421.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">f</div><div style=\"position:absolute;left:535.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">g</div><div style=\"position:absolute;left:649.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">h</div><div style=\"position:absolute;left:763.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">j</div><div style=\"position:absolute;left:877.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">k</div><div style=\"position:absolute;left:991.5px;top:182px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">l</div><div style=\"position:absolute;left:193.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">z</div><div style=\"position:absolute;left:307.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">x</div><div style=\"position:absolute;left:421.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">c</div><div style=\"position:absolute;left:535.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">v</div><div style=\"position:absolute;left:649.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">b</div><div style=\"position:absolute;left:763.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">n</div><div style=\"position:absolute;left:877.5px;top:340px;width:99px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 66px Inter;line-height:126px;text-align:center\">m</div><div style=\"position:absolute;left:12px;top:340px;width:135px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 54px Inter;line-height:126px;text-align:center\">⇧</div><div style=\"position:absolute;left:1023px;top:340px;width:135px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 54px Inter;line-height:126px;text-align:center\">⌫</div><div style=\"position:absolute;left:12px;top:498px;width:250px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 50px Inter;line-height:126px;text-align:center\">123</div><div style=\"position:absolute;left:280px;top:498px;width:610px;height:126px;border-radius:22px;background:#6B6B6E;color:#fff;font:400 50px Inter;line-height:126px;text-align:center\">space</div><div style=\"position:absolute;left:908px;top:498px;width:250px;height:126px;border-radius:22px;background:#3A3A3C;color:#fff;font:400 50px Inter;line-height:126px;text-align:center\">return</div><svg style=\"position:absolute;left:80px;top:674px\" width=\"70\" height=\"70\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/></svg><svg style=\"position:absolute;right:80px;top:670px\" width=\"56\" height=\"80\" viewBox=\"0 0 14 20\"><rect x=\"4\" y=\"1\" width=\"6\" height=\"11\" rx=\"3\" fill=\"#fff\"/><path d=\"M1.5 9a5.5 5.5 0 0 0 11 0M7 14.5V19\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\"/></svg></div><div class=\"attm\" style=\"position:absolute;left:300px;top:690px;width:780px;background:rgba(44,44,46,.97);border-radius:50px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)\"><div  style=\"height:140px;display:flex;justify-content:space-between;align-items:center;padding:0 50px;font:400 48px Inter;\">Choose Photo or Video<svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><circle cx=\"9\" cy=\"10\" r=\"2\"/><path d=\"M3 17l6-5 5 4 3-2 4 3\"/></svg></div><div  style=\"height:140px;display:flex;justify-content:space-between;align-items:center;padding:0 50px;font:400 48px Inter;border-top:2px solid #48484A\">Take Photo or Video<svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 8h4l2-3h6l2 3h4v12H3z\"/><circle cx=\"12\" cy=\"13\" r=\"4\"/></svg></div><div data-l=\"Scan Documents\" style=\"height:140px;display:flex;justify-content:space-between;align-items:center;padding:0 50px;font:400 48px Inter;border-top:2px solid #48484A\">Scan Documents<svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5\"/><rect x=\"8\" y=\"7\" width=\"8\" height=\"10\" rx=\"1\"/></svg></div><div  style=\"height:140px;display:flex;justify-content:space-between;align-items:center;padding:0 50px;font:400 48px Inter;border-top:2px solid #48484A\">Scan Text<svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5M8 9h8M8 12h8M8 15h5\"/></svg></div><div  style=\"height:140px;display:flex;justify-content:space-between;align-items:center;padding:0 50px;font:400 48px Inter;border-top:2px solid #48484A\">Attach File<svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 2h8l5 5v15H6z M14 2v5h5\"/></svg></div><div  style=\"height:140px;display:flex;justify-content:space-between;align-items:center;padding:0 50px;font:400 48px Inter;border-top:2px solid #48484A\">Record Audio<svg width=\"56\" height=\"56\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 12h1M7 8v8M10 5v14M13 9v6M16 7v10M19 11v2\"/></svg></div></div><style>#s-notes .attm{visibility:hidden}#views:has([data-vk=\"v22att\"]:not(:empty)) #s-notes .attm{visibility:visible}#views:has([data-vk=\"v22att\"]:not(:empty)) #s-notes .clipb{background:rgba(255,255,255,.18)}</style>",
+   "tapa": {
+    "Attachments": {
+     "vk": {
+      "v22att": "1"
+     }
+    }
+   }
+  },
+  "notifications": {
+   "title": "Notifications",
+   "de": [
+    "settings",
+    "Notifications"
+   ],
+   "hero": {
+    "ic": "notifications",
+    "t": "Notifications",
+    "d": "Choose how notifications appear on iPhone, and turn them on or off for each app."
+   },
+   "html": "<div class=\"hd\">Display As</div><div class=\"grp\" style=\"padding:44px 20px 40px;display:flex;justify-content:space-around\"><div data-l=\"Count\" style=\"text-align:center;padding:10px 20px\"><svg width=\"160\" height=\"300\" viewBox=\"0 0 160 300\"><rect x=\"4\" y=\"4\" width=\"152\" height=\"292\" rx=\"26\" fill=\"#2C2C2E\" stroke=\"#8E8E93\" stroke-width=\"5\"/><rect x=\"60\" y=\"16\" width=\"40\" height=\"10\" rx=\"5\" fill=\"#8E8E93\"/><text x=\"80\" y=\"80\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#C7C7CC\" text-anchor=\"middle\">9:41</text><text x=\"80\" y=\"262\" font-family=\"Inter\" font-size=\"17\" fill=\"#C7C7CC\" text-anchor=\"middle\">3 Notifications</text></svg><div style=\"font:400 44px Inter;margin:16px 0 18px\">Count</div><div style=\"position:relative;width:64px;height:64px;margin:0 auto\"><div style=\"position:absolute;inset:0;border-radius:32px;border:4px solid #636366\"></div><div class=\"chk\" data-c=\"notifications|Count\" style=\"position:absolute;left:0;top:0;right:auto;margin:0;width:64px;height:64px;border-radius:32px;background:#0A84FF;display:flex;align-items:center;justify-content:center\"><svg width=\"34\" height=\"28\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div></div><div data-l=\"Stack\" style=\"text-align:center;padding:10px 20px\"><svg width=\"160\" height=\"300\" viewBox=\"0 0 160 300\"><rect x=\"4\" y=\"4\" width=\"152\" height=\"292\" rx=\"26\" fill=\"#2C2C2E\" stroke=\"#8E8E93\" stroke-width=\"5\"/><rect x=\"60\" y=\"16\" width=\"40\" height=\"10\" rx=\"5\" fill=\"#8E8E93\"/><text x=\"80\" y=\"80\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#C7C7CC\" text-anchor=\"middle\">9:41</text><rect x=\"30\" y=\"236\" width=\"100\" height=\"10\" rx=\"5\" fill=\"#5A5A5E\"/><rect x=\"22\" y=\"196\" width=\"116\" height=\"36\" rx=\"10\" fill=\"#8E8E93\"/></svg><div style=\"font:400 44px Inter;margin:16px 0 18px\">Stack</div><div style=\"position:relative;width:64px;height:64px;margin:0 auto\"><div style=\"position:absolute;inset:0;border-radius:32px;border:4px solid #636366\"></div><div class=\"chk\" data-c=\"notifications|Stack\" style=\"position:absolute;left:0;top:0;right:auto;margin:0;width:64px;height:64px;border-radius:32px;background:#0A84FF;display:flex;align-items:center;justify-content:center\"><svg width=\"34\" height=\"28\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div></div><div data-l=\"List\" style=\"text-align:center;padding:10px 20px\"><svg width=\"160\" height=\"300\" viewBox=\"0 0 160 300\"><rect x=\"4\" y=\"4\" width=\"152\" height=\"292\" rx=\"26\" fill=\"#2C2C2E\" stroke=\"#8E8E93\" stroke-width=\"5\"/><rect x=\"60\" y=\"16\" width=\"40\" height=\"10\" rx=\"5\" fill=\"#8E8E93\"/><text x=\"80\" y=\"80\" font-family=\"Inter\" font-weight=\"700\" font-size=\"34\" fill=\"#C7C7CC\" text-anchor=\"middle\">9:41</text><rect x=\"18\" y=\"140\" width=\"124\" height=\"30\" rx=\"9\" fill=\"#8E8E93\"/><rect x=\"18\" y=\"178\" width=\"124\" height=\"30\" rx=\"9\" fill=\"#8E8E93\"/><rect x=\"18\" y=\"216\" width=\"124\" height=\"30\" rx=\"9\" fill=\"#8E8E93\"/><rect x=\"18\" y=\"254\" width=\"124\" height=\"30\" rx=\"9\" fill=\"#8E8E93\"/></svg><div style=\"font:400 44px Inter;margin:16px 0 18px\">List</div><div style=\"position:relative;width:64px;height:64px;margin:0 auto\"><div style=\"position:absolute;inset:0;border-radius:32px;border:4px solid #636366\"></div><div class=\"chk\" data-c=\"notifications|List\" style=\"position:absolute;left:0;top:0;right:auto;margin:0;width:64px;height:64px;border-radius:32px;background:#0A84FF;display:flex;align-items:center;justify-content:center\"><svg width=\"34\" height=\"28\" viewBox=\"0 0 16 13\"><path d=\"M2 7l4 4 8-9\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div></div></div><div class=\"ft\">Choose how notifications appear on the Lock Screen.</div><div class=\"gap\"></div>",
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Scheduled Summary",
+       "v": "Off"
+      },
+      {
+       "l": "Summarize Notifications",
+       "v": "On"
+      },
+      {
+       "l": "Show Previews",
+       "v": "Always"
+      },
+      {
+       "l": "Screen Sharing",
+       "v": "Notifications Off"
+      }
+     ]
+    },
+    {
+     "h": "Siri",
+     "rows": [
+      {
+       "l": "Announce Notifications",
+       "v": "On"
+      },
+      {
+       "l": "Siri Suggestions"
+      }
+     ]
+    },
+    {
+     "h": "Notification Style",
+     "rows": [
+      {
+       "l": "App Store",
+       "ic": "appstore",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Calendar",
+       "ic": "calendar",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Hometown Bank",
+       "ic": "L:HB:#1F5FC2",
+       "sub": "Banners, Sounds"
+      },
+      {
+       "l": "Mail",
+       "ic": "mail",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Main Street Pharmacy",
+       "ic": "L:Rx:#E5484E",
+       "sub": "Banners, Sounds"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Phone",
+       "ic": "phone",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Photos",
+       "ic": "photos",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Reminders",
+       "ic": "reminders",
+       "sub": "Banners, Sounds, Badges"
+      },
+      {
+       "l": "Valley Family Practice",
+       "ic": "L:VF:#0F9D8B",
+       "sub": "Banners, Sounds"
+      },
+      {
+       "l": "Wallet",
+       "ic": "walletapp",
+       "sub": "Banners, Sounds"
+      },
+      {
+       "l": "Weather",
+       "ic": "weather",
+       "sub": "Banners"
+      }
+     ]
+    }
+   ]
+  },
+  "siri": {
+   "title": "Siri",
+   "de": [
+    "settings",
+    "Siri"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Requests",
+       "v": "“Siri” or “Hey Siri”",
+       "go": "sirireq"
+      },
+      {
+       "l": "Language",
+       "v": "English (United States)"
+      },
+      {
+       "l": "Voice",
+       "v": "American (Voice 4)"
+      },
+      {
+       "l": "Responses"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "My Information",
+       "v": "Walt Harper"
+      }
+     ]
+    },
+    {
+     "h": "Visual Intelligence",
+     "rows": [
+      {
+       "l": "Automatic Visual Look Up",
+       "tog": 1
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Excluded Apps",
+       "v": "None"
+      }
+     ],
+     "f": "Siri, Search, and suggestions won’t use the apps you add here."
+    },
+    {
+     "h": "Suggestions",
+     "rows": [
+      {
+       "l": "Allow Notifications",
+       "tog": 1
+      },
+      {
+       "l": "Show in App Library",
+       "tog": 1
+      },
+      {
+       "l": "Show When Sharing",
+       "tog": 1
+      },
+      {
+       "l": "Show Listening Suggestions",
+       "tog": 1
+      }
+     ]
+    }
+   ]
+  },
+  "analytics": {
+   "title": "Analytics & Improvements",
+   "de": [
+    "privacy",
+    "Analytics & Improvements"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Share iPhone Analytics",
+       "tog": 1,
+       "junto": [
+        "Share With App Developers"
+       ]
+      },
+      {
+       "l": "Share With App Developers",
+       "tog": 1
+      }
+     ],
+     "f": "Help Apple improve its products and services by automatically sending daily diagnostic and usage data. Data may include location information. <a>About Analytics &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Improve Safety Features",
+       "tog": 0
+      },
+      {
+       "l": "Improve Siri & Dictation",
+       "tog": 1
+      },
+      {
+       "l": "Improve Siri & Apple Intelligence",
+       "tog": 1
+      },
+      {
+       "l": "Improve AssistiveTouch",
+       "tog": 0
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Share iCloud Analytics",
+       "tog": 1
+      }
+     ],
+     "f": "Help Apple improve its products and services, including Siri and other intelligent features, by allowing analytics of usage and data from your iCloud account."
+    },
+    {
+     "rows": [
+      {
+       "l": "Analytics Data"
+      }
+     ]
+    }
+   ]
+  },
+  "mic": {
+   "title": "Microphone",
+   "de": [
+    "privacy",
+    "Microphone"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Coupon Hub",
+       "ic": "L:CH:#E5484D",
+       "tog": 1
+      },
+      {
+       "l": "Daily Puzzles",
+       "ic": "L:DP:#5B6CFF",
+       "tog": 1
+      },
+      {
+       "l": "FaceTime",
+       "ic": "facetime",
+       "tog": 1
+      },
+      {
+       "l": "Hearing Helper",
+       "ic": "L:HH:#2E9E5B",
+       "tog": 1
+      },
+      {
+       "l": "Shopping Pal",
+       "ic": "L:SP:#F59E0B",
+       "tog": 1
+      },
+      {
+       "l": "Voice Memos",
+       "ic": "L:VM:#3A3A3C",
+       "tog": 1
+      },
+      {
+       "l": "Weather Radar Pro",
+       "ic": "L:WR:#0A84FF",
+       "tog": 1
+      }
+     ],
+     "f": "Applications that have requested access to the microphone will appear here."
+    }
+   ]
+  },
+  "safetycheck": {
+   "title": "",
+   "de": [
+    "privacy",
+    "Safety Check"
+   ],
+   "navR": "Quick Exit",
+   "html": "<div style=\"text-align:center;padding:0 90px\"><img src=\"icones/safetycheck.png\" style=\"width:180px;height:180px;border-radius:40px\"><div style=\"font:700 80px Inter;color:#fff;margin-top:36px\">Safety Check</div><div style=\"font:400 46px Inter;color:#8E8E93;line-height:1.35;margin-top:20px\">If your personal safety is at risk, you can use Safety Check to quickly stop sharing your information, or to review and update sharing with individual people and apps.</div></div><div class=\"gap\"></div><div class=\"grp\" data-l=\"Emergency Reset\" style=\"padding:50px 150px 54px 56px;position:relative\"><div style=\"font:600 54px Inter;color:#fff\">Emergency Reset</div><div style=\"font:400 42px Inter;color:#8E8E93;line-height:1.32;margin-top:14px\">Immediately reset access for all people and apps, and review your account security.</div><svg style=\"position:absolute;right:58px;top:50%;margin-top:-17px\" width=\"22\" height=\"36\" viewBox=\"0 0 11 18\"><path d=\"M2 2l7 7-7 7\" stroke=\"#5B5B5F\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"height:40px\"></div><div class=\"grp\" data-l=\"Manage Sharing & Access\" style=\"padding:50px 150px 54px 56px;position:relative\"><div style=\"font:600 54px Inter;color:#fff\">Manage Sharing & Access</div><div style=\"font:400 42px Inter;color:#8E8E93;line-height:1.32;margin-top:14px\">Customize which people and apps can access your information, and review your account security.</div><svg style=\"position:absolute;right:58px;top:50%;margin-top:-17px\" width=\"22\" height=\"36\" viewBox=\"0 0 11 18\"><path d=\"M2 2l7 7-7 7\" stroke=\"#5B5B5F\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div><div style=\"height:40px\"></div>",
+   "groups": [
+    {
+     "f": "<a>About Safety Check…</a>",
+     "rows": []
+    }
+   ]
+  },
+  "loc-weather": {
+   "title": "Weather",
+   "de": [
+    "locservices",
+    "Weather"
+   ],
+   "groups": [
+    {
+     "h": "Allow Location Access",
+     "rows": [
+      {
+       "l": "Never",
+       "ck": 0
+      },
+      {
+       "l": "Ask Next Time Or When I Share",
+       "ck": 0
+      },
+      {
+       "l": "While Using the App",
+       "ck": 0,
+       "vk_on": {
+        "locservices|Weather": "While Using"
+       }
+      },
+      {
+       "l": "While Using the App or Widgets",
+       "ck": 0
+      },
+      {
+       "l": "Always",
+       "ck": 1
+      }
+     ],
+     "f": "App explanation: “Your location is used to show local weather and send you alerts about severe weather where you are.”"
+    },
+    {
+     "rows": [
+      {
+       "l": "Precise Location",
+       "tog": 1
+      }
+     ],
+     "f": "Allows apps to use your specific location. With this setting off, apps can only determine your approximate location."
+    }
+   ]
+  },
+  "advertising": {
+   "title": "Apple Advertising",
+   "de": [
+    "privacy",
+    "Apple Advertising"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Personalized Ads",
+       "tog": 1
+      }
+     ],
+     "f": "Turning off Personalized Ads will limit Apple’s ability to deliver relevant ads to you. It may not decrease the number of ads you receive. <a>About Apple Advertising &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "View Ad Targeting Information"
+      }
+     ]
+    }
+   ]
+  },
+  "home": {
+   "tipo": "home",
+   "apps": [
+    [
+     "mail",
+     "Mail"
+    ],
+    [
+     "calendar",
+     "Calendar"
+    ],
+    [
+     "photos",
+     "Photos"
+    ],
+    [
+     "camera",
+     "Camera"
+    ],
+    [
+     "clock",
+     "Clock"
+    ],
+    [
+     "weather",
+     "Weather"
+    ],
+    [
+     "notes",
+     "Notes"
+    ],
+    [
+     "maps",
+     "Maps"
+    ],
+    [
+     "settings",
+     "Settings"
+    ],
+    [
+     "appstore",
+     "App Store"
+    ],
+    [
+     "magnifier",
+     "Magnifier"
+    ],
+    [
+     "translate",
+     "Translate"
+    ],
+    [
+     "health",
+     "Health"
+    ],
+    [
+     "walletapp",
+     "Wallet"
+    ],
+    [
+     "findmy",
+     "Find My"
+    ],
+    [
+     "passwords",
+     "Passwords"
+    ]
+   ],
+   "dock": [
+    [
+     "phone",
+     "Phone"
+    ],
+    [
+     "safari",
+     "Safari"
+    ],
+    [
+     "messages",
+     "Messages"
+    ],
+    [
+     "music",
+     "Music"
+    ]
+   ]
+  },
+  "general": {
+   "title": "General",
+   "de": [
+    "settings",
+    "General"
+   ],
+   "hero": {
+    "ic": "general",
+    "t": "General",
+    "d": "Manage your overall setup and preferences for iPhone, such as software updates, device language, CarPlay, AirDrop, and more."
+   },
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "About",
+       "ic": "about"
+      },
+      {
+       "l": "Software Update",
+       "ic": "softwareupdate"
+      },
+      {
+       "l": "iPhone Storage",
+       "ic": "storage"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "AppleCare & Warranty",
+       "ic": "applecare"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "AirDrop",
+       "ic": "airdrop"
+      },
+      {
+       "l": "AirPlay & Continuity",
+       "ic": "airplay"
+      },
+      {
+       "l": "Picture in Picture",
+       "ic": "pip"
+      },
+      {
+       "l": "Screen Capture",
+       "ic": "screencapture"
+      },
+      {
+       "l": "CarPlay",
+       "ic": "carplay"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "AutoFill & Passwords",
+       "ic": "autofill"
+      },
+      {
+       "l": "Background App Refresh",
+       "ic": "bgrefresh"
+      },
+      {
+       "l": "Date & Time",
+       "ic": "datetime"
+      },
+      {
+       "l": "Dictionary",
+       "ic": "dictionary"
+      },
+      {
+       "l": "Fonts",
+       "ic": "fonts"
+      },
+      {
+       "l": "Keyboard",
+       "ic": "keyboard"
+      },
+      {
+       "l": "Language & Region",
+       "ic": "language"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "TV Provider",
+       "ic": "tv"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "VPN & Device Management",
+       "ic": "vpn"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Legal & Regulatory",
+       "ic": "legal"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Transfer or Reset iPhone",
+       "ic": "transfer"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Shut Down",
+       "blue": 1,
+       "noic": 1
+      }
+     ]
+    }
+   ]
+  },
+  "accessibility": {
+   "title": "Accessibility",
+   "de": [
+    "settings",
+    "Accessibility"
+   ],
+   "hero": {
+    "ic": "accessibility",
+    "t": "Accessibility",
+    "d": "Personalize iPhone in ways that work best for you, with features for vision, hearing, mobility, speech, and cognition."
+   },
+   "groups": [
+    {
+     "h": "Vision",
+     "rows": [
+      {
+       "l": "VoiceOver",
+       "v": "Off",
+       "ic": "voiceover"
+      },
+      {
+       "l": "Zoom",
+       "v": "Off",
+       "ic": "zoom"
+      },
+      {
+       "l": "Display & Text Size",
+       "ic": "textsize"
+      },
+      {
+       "l": "Motion",
+       "ic": "motion_a"
+      },
+      {
+       "l": "Read & Speak",
+       "ic": "readspeak"
+      },
+      {
+       "l": "Audio Descriptions",
+       "v": "Off",
+       "ic": "audiodesc"
+      }
+     ]
+    },
+    {
+     "h": "Physical and Motor",
+     "rows": [
+      {
+       "l": "Touch",
+       "ic": "touch"
+      },
+      {
+       "l": "Face ID & Attention",
+       "ic": "faceid"
+      },
+      {
+       "l": "Switch Control",
+       "v": "Off",
+       "ic": "switchctl"
+      },
+      {
+       "l": "Voice Control",
+       "v": "Off",
+       "ic": "voicectl"
+      },
+      {
+       "l": "Eye Tracking",
+       "v": "Off",
+       "ic": "L:◎:#0A84FF"
+      },
+      {
+       "l": "Side Button",
+       "ic": "sidebutton"
+      },
+      {
+       "l": "Apple Watch Mirroring",
+       "ic": "watchmirror"
+      },
+      {
+       "l": "Control Nearby Devices",
+       "ic": "nearbydev"
+      },
+      {
+       "l": "Apple TV Remote",
+       "ic": "L:▮:#8E8E93"
+      },
+      {
+       "l": "Keyboards & Typing",
+       "ic": "keyboards_a"
+      }
+     ]
+    },
+    {
+     "h": "Hearing",
+     "rows": [
+      {
+       "l": "Hearing Devices",
+       "ic": "hearing"
+      },
+      {
+       "l": "Hearing Control Center",
+       "ic": "hearingcc"
+      },
+      {
+       "l": "Sound Recognition",
+       "v": "Off",
+       "ic": "soundrec"
+      },
+      {
+       "l": "Audio & Visual",
+       "ic": "audiovisual"
+      },
+      {
+       "l": "Subtitles & Captioning",
+       "ic": "subtitles"
+      },
+      {
+       "l": "Live Captions",
+       "ic": "captions"
+      },
+      {
+       "l": "Music Haptics",
+       "v": "Off",
+       "ic": "L:♫:#FF2D55"
+      }
+     ]
+    },
+    {
+     "h": "Speech",
+     "rows": [
+      {
+       "l": "Live Speech",
+       "v": "Off",
+       "ic": "L:💬:#0A84FF"
+      },
+      {
+       "l": "Vocal Shortcuts",
+       "v": "Off",
+       "ic": "L:⌁:#0A84FF"
+      },
+      {
+       "l": "Personal Voice",
+       "ic": "L:◉:#0A84FF"
+      }
+     ]
+    },
+    {
+     "h": "General",
+     "rows": [
+      {
+       "l": "Guided Access",
+       "v": "Off",
+       "ic": "guidedaccess"
+      },
+      {
+       "l": "Assistive Access",
+       "ic": "L:☺:#0A84FF"
+      },
+      {
+       "l": "Siri",
+       "ic": "siri"
+      },
+      {
+       "l": "Accessibility Shortcut",
+       "v": "Off",
+       "ic": "a11yshortcut"
+      },
+      {
+       "l": "Per-App Settings",
+       "ic": "L:⚙:#0A84FF"
+      }
+     ]
+    }
+   ]
+  },
+  "locservices": {
+   "title": "Location Services",
+   "de": [
+    "privacy",
+    "Location Services"
+   ],
+   "groups": [
+    {
+     "rows": [
+      {
+       "l": "Location Services",
+       "tog": 1
+      }
+     ],
+     "f": "Location Services uses GPS, Bluetooth, and crowd-sourced Wi-Fi hotspot and cell tower locations to determine your approximate location. <a>About Location Services &amp; Privacy…</a>"
+    },
+    {
+     "rows": [
+      {
+       "l": "Location Alerts"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "l": "Share My Location"
+      }
+     ],
+     "f": "This iPhone is being used for location sharing."
+    },
+    {
+     "rows": [
+      {
+       "l": "App Store",
+       "ic": "appstore",
+       "v": "While Using"
+      },
+      {
+       "l": "Calendar",
+       "ic": "calendar",
+       "v": "While Using"
+      },
+      {
+       "l": "Camera",
+       "ic": "camera",
+       "v": "While Using"
+      },
+      {
+       "l": "Find My",
+       "ic": "findmy",
+       "v": "While Using"
+      },
+      {
+       "l": "Maps",
+       "ic": "maps",
+       "v": "While Using"
+      },
+      {
+       "l": "Messages",
+       "ic": "messages",
+       "v": "While Using"
+      },
+      {
+       "l": "Photos",
+       "ic": "photos",
+       "v": "While Using"
+      },
+      {
+       "l": "Safari Websites",
+       "ic": "safari",
+       "v": "Ask"
+      },
+      {
+       "l": "Siri",
+       "ic": "siri",
+       "v": "While Using"
+      },
+      {
+       "l": "Weather",
+       "ic": "weather",
+       "v": "Always"
+      },
+      {
+       "l": "System Services",
+       "ic": "settings"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "cartoes": {
+  "money": {
+   "titulo": "<style>#card-money .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-money .corpo b{font-weight:800}#card-money .rod{bottom:100px;font-size:50px}</style>Paid out in 2026",
+   "rod": "Source: NBC",
+   "tipo": "texto",
+   "emo": "💵",
+   "corpo": "<b>$95 million</b> over Siri",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14283f,#05070c)"
+  },
+  "yards": {
+   "titulo": "<style>#card-yards li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-yards li em{font-size:61px;margin-top:6px}#card-yards li span{top:90px}#card-yards .rod{bottom:100px;font-size:50px}</style>Four places to look",
+   "rod": "Then the switch with no microphone",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "The ones that never sleep",
+     ""
+    ],
+    [
+     "The ones you wake by accident",
+     ""
+    ],
+    [
+     "The ones that keep a recording",
+     ""
+    ],
+    [
+     "The ones you let in",
+     ""
+    ]
+   ],
+   "sub": "22 ears, one at a time",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14283f,#05070c)"
+  },
+  "score1": {
+   "titulo": "<style>#card-score1 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-score1 .corpo b{font-weight:800}#card-score1 .rod{bottom:100px;font-size:50px}</style>First yard",
+   "rod": "How many were on?",
+   "tipo": "texto",
+   "emo": "👂",
+   "corpo": "<b>7</b> ears that wait all day",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14283f,#05070c)"
+  },
+  "score2": {
+   "titulo": "<style>#card-score2 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-score2 .corpo b{font-weight:800}#card-score2 .rod{bottom:100px;font-size:50px}</style>Second yard",
+   "rod": "13 so far",
+   "tipo": "texto",
+   "emo": "👂",
+   "corpo": "<b>6</b> you wake by accident",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14283f,#05070c)"
+  },
+  "score3": {
+   "titulo": "<style>#card-score3 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-score3 .corpo b{font-weight:800}#card-score3 .rod{bottom:100px;font-size:50px}</style>Third yard",
+   "rod": "18 so far",
+   "tipo": "texto",
+   "emo": "👂",
+   "corpo": "<b>5</b> that keep a recording",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14283f,#05070c)"
+  },
+  "score4": {
+   "titulo": "<style>#card-score4 .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-score4 .corpo b{font-weight:800}#card-score4 .rod{bottom:100px;font-size:50px}</style>Fourth yard",
+   "rod": "22. That’s all of them",
+   "tipo": "texto",
+   "emo": "👂",
+   "corpo": "<b>4</b> you let in",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14283f,#05070c)"
+  },
+  "dot": {
+   "titulo": "<style>#card-dot .col p{font-size:58px}#card-dot .col h5{font-size:66px}#card-dot .rod{bottom:100px;font-size:50px}</style>The two little dots",
+   "rod": "Top of your screen",
+   "tipo": "compara",
+   "esq": {
+    "t": "ORANGE",
+    "itens": [
+     "Microphone is on",
+     "No camera",
+     "Swipe down to see who"
+    ],
+    "cls": "bad"
+   },
+   "dir": {
+    "t": "GREEN",
+    "itens": [
+     "Camera is on",
+     "Maybe the microphone too",
+     "Swipe down to see who"
+    ],
+    "cls": "good"
+   },
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14283f,#05070c)"
+  },
+  "study": {
+   "titulo": "<style>#card-study .corpo{font-size:104px;line-height:1.28;left:110px;right:110px}#card-study .corpo b{font-weight:800}#card-study .rod{bottom:100px;font-size:50px}</style>Northeastern University",
+   "rod": "Android apps, 2018",
+   "tipo": "texto",
+   "emo": "🔬",
+   "corpo": "<b>17,260 apps</b> tested. No secret recordings found",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14283f,#05070c)"
+  },
+  "twist": {
+   "titulo": "<style>#card-twist .corpo{font-size:124px;line-height:1.28;left:110px;right:110px}#card-twist .corpo b{font-weight:800}#card-twist .rod{bottom:100px;font-size:50px}</style>But they did find this",
+   "rod": "Northeastern University",
+   "tipo": "texto",
+   "emo": "📱",
+   "corpo": "A few apps were recording <b>the screen</b>",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14283f,#05070c)"
+  },
+  "test": {
+   "titulo": "<style>#card-test li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-test li em{font-size:61px;margin-top:6px}#card-test li span{top:90px}#card-test .rod{bottom:100px;font-size:50px}</style>The kitchen test",
+   "rod": "One test isn’t proof, but it’s fun",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Pick something you’d never buy",
+     ""
+    ],
+    [
+     "Talk about it near the phone",
+     ""
+    ],
+    [
+     "Don’t type it anywhere",
+     ""
+    ],
+    [
+     "Write down the ads you see",
+     ""
+    ]
+   ],
+   "sub": "Try it for three days",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14283f,#05070c)"
+  },
+  "how": {
+   "titulo": "<style>#card-how li{font-size:76px;padding:84px 40px 84px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-how li em{font-size:61px;margin-top:6px}#card-how li span{top:90px}#card-how .rod{bottom:100px;font-size:50px}</style>How the ad really found you",
+   "rod": "That’s called tracking",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "You looked at it in one app",
+     ""
+    ],
+    [
+     "That app told an ad company",
+     ""
+    ],
+    [
+     "The ad company knew your phone",
+     ""
+    ],
+    [
+     "The ad showed up in another app",
+     ""
+    ]
+   ],
+   "sub": "Nobody had to listen",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14283f,#05070c)"
+  },
+  "leave": {
+   "titulo": "<style>#card-leave li{font-size:76px;padding:44px 40px 44px 150px;margin-bottom:39px;border-radius:34px;min-height:261px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-leave li em{font-size:61px;margin-top:6px}#card-leave li span{top:90px}#card-leave .rod{bottom:100px;font-size:50px}</style>Leave these ON",
+   "rod": "They’re helpers, not spies",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Sound Recognition",
+     "if you don’t hear the smoke alarm"
+    ],
+    [
+     "Voice Control",
+     "if your hands need help"
+    ],
+    [
+     "Live Listen",
+     "with hearing aids or AirPods"
+    ],
+    [
+     "Dictation",
+     "if typing hurts"
+    ]
+   ],
+   "sub": "If you use them",
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14283f,#05070c)"
+  },
+  "summary": {
+   "titulo": "<style>#card-summary li{font-size:64px;padding:34px 40px 34px 150px;margin-bottom:32px;border-radius:34px;min-height:215px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}#card-summary li em{font-size:52px;margin-top:6px}#card-summary li span{top:67px}#card-summary .rod{bottom:100px;font-size:50px}</style>One page to keep",
+   "rod": "Walter Harper Tips",
+   "tipo": "lista",
+   "num": true,
+   "itens": [
+    [
+     "Siri",
+     "Requests, Off"
+    ],
+    [
+     "Accessibility",
+     "close the ones you don’t use"
+    ],
+    [
+     "Camera",
+     "Live, Off"
+    ],
+    [
+     "Phone",
+     "Audio Call Recording"
+    ],
+    [
+     "Safari",
+     "Microphone, Ask"
+    ],
+    [
+     "Tracking",
+     "Allow Apps to Request, off"
+    ]
+   ],
+   "revelar": 0,
+   "fundo": "radial-gradient(110% 90% at 50% 25%,#14283f,#05070c)"
+  },
+  "il1": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il1 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:290px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il1 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il1 .corpo b{color:#FFD60A;font-weight:800}#card-il1 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📱 👂 👂 👂",
+   "corpo": "It has more than <b>one ear</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il2": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il2 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il2 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il2 .corpo b{color:#a3260f;font-weight:800}#card-il2 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "📺 🗣️ 📱",
+   "corpo": "The TV said <b>something like Siri</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il3": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il3 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il3 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il3 .corpo b{color:#FFD60A;font-weight:800}#card-il3 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "👷 🚪 📱",
+   "corpo": "He asked <b>your phone</b> a question",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il4": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il4 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il4 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il4 .corpo b{color:#FFD60A;font-weight:800}#card-il4 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "✏️ 👂 👂",
+   "corpo": "That’s <b>two</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il5": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il5 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il5 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il5 .corpo b{color:#FFD60A;font-weight:800}#card-il5 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "👵 🚨 👂",
+   "corpo": "If you miss the alarm, <b>keep it on</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il6": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il6 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il6 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il6 .corpo b{color:#a3260f;font-weight:800}#card-il6 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "👤 📺 👇",
+   "corpo": "Look under <b>this video</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il7": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il7 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il7 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il7 .corpo b{color:#FFD60A;font-weight:800}#card-il7 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🔝 📱 🎙️",
+   "corpo": "Look at the <b>top of the screen</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il8": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il8 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il8 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il8 .corpo b{color:#FFD60A;font-weight:800}#card-il8 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📺 🗣️ 📱",
+   "corpo": "“Open. Go home. <b>Scroll down.</b>”",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il9": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il9 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il9 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il9 .corpo b{color:#FFD60A;font-weight:800}#card-il9 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🛏️ 📞 👩",
+   "corpo": "After surgery, it’s <b>a good friend</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il10": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il10 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il10 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il10 .corpo b{color:#a3260f;font-weight:800}#card-il10 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "📱 📷 🧂",
+   "corpo": "Take a picture of <b>the salt shaker</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il11": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il11 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il11 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il11 .corpo b{color:#FFD60A;font-weight:800}#card-il11 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📸 🗣️ 🧂",
+   "corpo": "The photo <b>recorded your voice</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il12": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il12 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il12 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il12 .corpo b{color:#FFD60A;font-weight:800}#card-il12 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📤 🎂 👂",
+   "corpo": "You sent the picture. <b>And the talking.</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il13": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il13 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il13 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il13 .corpo b{color:#FFD60A;font-weight:800}#card-il13 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "👵 📱 😳",
+   "corpo": "“She paid <b>how much</b> for that dress?”",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il14": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il14 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il14 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il14 .corpo b{color:#a3260f;font-weight:800}#card-il14 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🖼️ 🔇 👍",
+   "corpo": "Old photos can be <b>muted, too</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il15": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il15 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il15 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il15 .corpo b{color:#FFD60A;font-weight:800}#card-il15 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🎥 🗣️ 🏦",
+   "corpo": "Your screen, <b>and your voice</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il16": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il16 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il16 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il16 .corpo b{color:#FFD60A;font-weight:800}#card-il16 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📖 ✍️ 🕐",
+   "corpo": "Every app that <b>signed in</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il17": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il17 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il17 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il17 .corpo b{color:#FFD60A;font-weight:800}#card-il17 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📱 🛋️ 🎧",
+   "corpo": "Leave the room, and you <b>still hear it</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il18": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il18 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il18 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il18 .corpo b{color:#a3260f;font-weight:800}#card-il18 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "👨‍👩‍👧 📸 🤐",
+   "corpo": "Quiet, <b>then click</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il19": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il19 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il19 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il19 .corpo b{color:#FFD60A;font-weight:800}#card-il19 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "☎️ 🔴 📢",
+   "corpo": "Both people hear <b>the notice</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il20": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il20 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il20 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il20 .corpo b{color:#FFD60A;font-weight:800}#card-il20 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "👩‍⚕️ 📞 📝",
+   "corpo": "Good for <b>doctor’s instructions</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il21": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il21 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il21 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il21 .corpo b{color:#FFD60A;font-weight:800}#card-il21 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📝 🔒 👀",
+   "corpo": "A note is <b>easy to read</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il22": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il22 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il22 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il22 .corpo b{color:#a3260f;font-weight:800}#card-il22 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "💊 📱 👀",
+   "corpo": "Read aloud, <b>in the waiting room</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il23": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il23 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il23 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il23 .corpo b{color:#FFD60A;font-weight:800}#card-il23 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🎙️ 🗂️ 🕰️",
+   "corpo": "Recordings from <b>years ago</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il24": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il24 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il24 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il24 .corpo b{color:#FFD60A;font-weight:800}#card-il24 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🎙️ ❤️ 👵",
+   "corpo": "Some recordings you <b>keep forever</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il25": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il25 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:290px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il25 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il25 .corpo b{color:#FFD60A;font-weight:800}#card-il25 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🚪 👂 👂 👂",
+   "corpo": "Four more, and <b>you let them in</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il26": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il26 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il26 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il26 .corpo b{color:#a3260f;font-weight:800}#card-il26 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "📱 🧹 🗑️",
+   "corpo": "Never use it? <b>Out it goes.</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il27": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il27 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il27 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il27 .corpo b{color:#FFD60A;font-weight:800}#card-il27 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "☎️ 📱 👀",
+   "corpo": "They asked to <b>see your screen</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il28": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il28 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il28 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il28 .corpo b{color:#FFD60A;font-weight:800}#card-il28 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🏦 🙅 📱",
+   "corpo": "The bank never needs <b>your screen</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il29": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il29 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il29 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il29 .corpo b{color:#FFD60A;font-weight:800}#card-il29 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "💻 🚨 ☎️",
+   "corpo": "“Your phone <b>has a virus</b>”",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il30": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il30 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il30 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il30 .corpo b{color:#a3260f;font-weight:800}#card-il30 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🔊 🏠 🔴",
+   "corpo": "The speaker <b>on the shelf</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il31": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il31 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il31 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il31 .corpo b{color:#FFD60A;font-weight:800}#card-il31 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "😟 📱 🕵️",
+   "corpo": "“What if somebody <b>put something on it?</b>”",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il32": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il32 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il32 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il32 .corpo b{color:#FFD60A;font-weight:800}#card-il32 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🧍‍♀️ ☎️ 🤝",
+   "corpo": "If you’re in danger, <b>get help first</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il33": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il33 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il33 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il33 .corpo b{color:#FFD60A;font-weight:800}#card-il33 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "❓ ❓ ❓",
+   "corpo": "Three questions <b>I always get</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il34": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il34 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il34 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il34 .corpo b{color:#a3260f;font-weight:800}#card-il34 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "📱 📱 👫",
+   "corpo": "Do it on <b>both phones</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il35": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il35 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il35 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il35 .corpo b{color:#FFD60A;font-weight:800}#card-il35 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🔄 📱 🔍",
+   "corpo": "After an update, <b>look again</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il36": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il36 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il36 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il36 .corpo b{color:#FFD60A;font-weight:800}#card-il36 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🤫 🚪 📱",
+   "corpo": "For a private talk, <b>leave it in the other room</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5a3a12,#1c1006)",
+   "rod": "Walter Harper Tips"
+  },
+  "il37": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il37 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il37 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il37 .corpo b{color:#FFD60A;font-weight:800}#card-il37 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🛏️ 📱 🤨",
+   "corpo": "You closed the ears. <b>The ads came back.</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il38": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il38 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:290px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il38 .corpo{top:1330px;left:130px;right:130px;font:600 150px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il38 .corpo b{color:#a3260f;font-weight:800}#card-il38 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "👂 ❌ 👀 ✅",
+   "corpo": "Not the ears. <b>The eyes.</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il39": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il39 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il39 .corpo{top:330px;left:130px;right:130px;font:700 126px Inter;line-height:1.24;color:#fff}#card-il39 .corpo b{color:#FFD60A;font-weight:800}#card-il39 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🧠 📅 🛒",
+   "corpo": "You remember <b>the spooky ones</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  },
+  "il40": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il40 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il40 .corpo{top:1290px;left:130px;right:130px;font:600 150px Inter;line-height:1.24;color:#fff}#card-il40 .corpo b{color:#FFD60A;font-weight:800}#card-il40 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "🎂 🏥 🪪",
+   "corpo": "They also know <b>your age</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#33285e,#0f0b20)",
+   "rod": "Walter Harper Tips"
+  },
+  "il41": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il41 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il41 .corpo{top:300px;left:130px;right:130px;font:700 126px Georgia,serif;line-height:1.24;color:#fff}#card-il41 .corpo b{color:#FFD60A;font-weight:800}#card-il41 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "👨‍🦳 👵 🧾",
+   "corpo": "Your neighbor’s phone <b>counts too</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#5b4a1a,#1b1607)",
+   "rod": "Walter Harper Tips"
+  },
+  "il42": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il42 .emo{left:0;width:100%;margin:0;top:430px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il42 .corpo{top:1330px;left:130px;right:130px;font:600 126px Georgia,serif;line-height:1.24;color:#3a2a12}#card-il42 .corpo b{color:#a3260f;font-weight:800}#card-il42 .rod{bottom:100px;font-size:46px;opacity:.7;color:#5a4420}</style>",
+   "emo": "🏢 📢 👂",
+   "corpo": "One company <b>bragged about it</b>",
+   "fundo": "linear-gradient(180deg,#f6ecd6,#dcc9a3)",
+   "rod": "Walter Harper Tips"
+  },
+  "il43": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il43 .emo{left:0;width:100%;margin:0;top:960px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il43 .corpo{top:330px;left:130px;right:130px;font:700 150px Inter;line-height:1.24;color:#fff}#card-il43 .corpo b{color:#FFD60A;font-weight:800}#card-il43 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "✅ 📧 📞",
+   "corpo": "Nothing <b>stops working</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#123f4a,#06161c)",
+   "rod": "Walter Harper Tips"
+  },
+  "il44": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il44 .emo{left:0;width:100%;margin:0;top:380px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il44 .corpo{top:1290px;left:130px;right:130px;font:600 126px Inter;line-height:1.24;color:#fff}#card-il44 .corpo b{color:#FFD60A;font-weight:800}#card-il44 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📱 🏷️ ✂️",
+   "corpo": "You just cut off <b>the name tag</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#4a1f2e,#190a10)",
+   "rod": "Walter Harper Tips"
+  },
+  "il45": {
+   "tipo": "texto",
+   "titulo": "<style>#card-il45 .emo{left:0;width:100%;margin:0;top:1010px;height:760px;line-height:760px;font-size:370px;word-spacing:-50px;white-space:nowrap;filter:drop-shadow(0 50px 40px rgba(0,0,0,.45))}#card-il45 .corpo{top:300px;left:130px;right:130px;font:700 150px Georgia,serif;line-height:1.24;color:#fff}#card-il45 .corpo b{color:#FFD60A;font-weight:800}#card-il45 .rod{bottom:100px;font-size:46px;opacity:.7;}</style>",
+   "emo": "📘 🖨️ ✅",
+   "corpo": "Print it. <b>Tick the boxes.</b>",
+   "fundo": "radial-gradient(90% 60% at 50% 62%,#2c4718,#0d1707)",
+   "rod": "Walter Harper Tips"
+  }
+ },
+ "fundo": "radial-gradient(110% 90% at 50% 25%,#14283f,#05070c)"
+}
