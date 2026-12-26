@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, um estacionamento visto de cima, com um carro azul e uma figura chegando perto por trás, circulada em vermelho com seta; na frente, um iPhone com um aviso inventado "Card used: $1,900"; à direita, Walt de camisa xadrez, mão aberta em sinal de pare. Texto vermelho gigante: "GET IN!". Sem nome nem cor de loja conhecida.
 
-**Duração estimada:** 30:35 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 30:58 (medida no vídeo pronto)
 
 ## Descrição
 
