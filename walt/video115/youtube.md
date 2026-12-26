@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, um homem de costas na varanda, de camisa limpa, apontando para cima, e no telhado um círculo vermelho com seta enorme; à direita, Walt ao pé de uma escada de madeira, com a palma da mão aberta para a câmera, bravo. Texto vermelho gigante: "NOT TODAY!". Sem nome de empresa na camisa nem na caminhonete.
 
-**Duração estimada:** 30:29 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 30:57
 
 ## Descrição
 
@@ -23,16 +23,18 @@ Rules about deposits and cancelling are different from state to state. Call your
 ## Chapters
 
 0:00 Ten rungs
-1:56 Rung one: Right down the street
-4:10 Rung two: I saw it from the road
-6:31 Rung three: I'll run up and look
-10:25 Rung four: Look at this picture
-11:59 Rung five: Only today
-14:07 Rung six: It's just a little job
-16:06 Rung seven: Just sign right here
-18:37 Rung eight: I just need some money
-20:24 Rung nine: The other fellow
-24:59 Rung ten: The roof
+2:04 Rung one: Right down the street
+4:20 Rung two: I saw it from the road
+6:44 Rung three: I'll run up and look
+10:45 Rung four: Look at this picture
+12:19 Rung five: Only today
+14:36 Rung six: It's just a little job
+16:40 Rung seven: Just sign right here
+19:08 Rung eight: I just need some money
+20:57 Rung nine: The other fellow
+25:28 Rung ten: The roof
+
+🎵 Music: "Quirky Dog", "Inspired", "Dreamlike", "Monkeys Spinning Monkeys", "Local Forecast - Elevator", "Hidden Agenda", "Daily Beetle", "Bossa Antigua", "Sneaky Snitch", "Life of Riley" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
 
 ## 📚 Sources
 

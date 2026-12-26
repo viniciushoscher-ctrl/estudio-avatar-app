@@ -10,3 +10,4 @@ Ordem (nunca narração, imagens e render ao mesmo tempo, são só 4 núcleos):
 7. render.sh NN: 4K em 16 partes (retoma), junta com o som e faz a cópia 720p.
 Telas novas em fone/fone.html: ligação chegando (liga), em ligação (emc), mensagem (sms), página falsa (web), câmera (cam: foco, sol, zoom, modos, grade, timer). Gráficos em fone/graf.html: t, ficha, lista, marcas, gt, fita, voz.
 Cada vídeo precisa da SUA marca visual e de outra abertura. Música: Kevin MacLeod (CC BY 4.0), crédito obrigatório na descrição. Efeitos: FSD50K CC0.
+Vídeo 97 (jogo dos QR codes): gráficos `sq` (placa com QR falso), `voto` (dois botões e contagem 3-2-1 no silêncio), `env` (placar no envelope), `url` (mostra o dono do endereço) e `selo`. QR de cena sai de planos/v97/fq.py: parece QR, mas nenhum leitor abre. Pedido de inscrição: cena `sub`, chave `sub/N`, com planos/v97/sub.py pondo as palavras no palavras.json. Falas a mais entram como x01, x02... pelo DEPOIS do plano.

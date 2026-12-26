@@ -6,7 +6,7 @@
 
 **Thumb:** (padrão thumbs-walt-22-12) fundo claro; à esquerda, caixa de sapato aberta com moedas douradas e uma moeda com o papel dourado rasgado, circulada em vermelho com seta enorme (só o papel rasgado, sem mostrar o chocolate); à direita, Walt com uma moeda entre os dentes, desconfiado. Texto vermelho gigante: "NOT GOLD?!".
 
-**Duração estimada:** 30:26 (ritmo medido na voz do vídeo 74; capítulos se acertam pelo pecas.json na montagem)
+**Duração:** 31:21
 
 ## Descrição
 
@@ -23,15 +23,17 @@ If this is happening to you, or it already did: call your local police, call you
 ## Chapters
 
 0:00 The box on the front seat
-2:13 Exit one: The phone rings
-4:44 Exit two: The transfer
-6:32 Exit three: The badge
-8:36 Exit four: The computer
-10:25 Exit five: The secret
-14:01 Exit six: The bank
-17:05 Exit seven: The coin shop
-21:07 Exit eight: The password
-22:59 Exit nine: The parking lot
+2:21 Exit one: The phone rings
+5:01 Exit two: The transfer
+6:51 Exit three: The badge
+9:07 Exit four: The computer
+11:06 Exit five: The secret
+14:41 Exit six: The bank
+17:50 Exit seven: The coin shop
+22:03 Exit eight: The password
+23:54 Exit nine: The parking lot
+
+🎵 Music: "I Can Feel it Coming", "Bossa Antigua", "Scheming Weasel slower", "Local Forecast - Elevator", "Quirky Dog", "Daily Beetle", "Dreamlike", "Sneaky Snitch", "Laid Back Guitars", "Hidden Agenda", "Investigations" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
 
 ## 📚 Sources
 

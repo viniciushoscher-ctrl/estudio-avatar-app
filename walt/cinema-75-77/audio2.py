@@ -29,7 +29,8 @@ def monta(SEQ,fimextra=1.6):
     """SEQ: (nome, chave, palavra ini, palavra fim, silêncio antes, silêncio depois)"""
     t=0;P=[];T={}
     for nome,k,i,j,g,d in SEQ:
-        y,tw,a,b=trecho(k,i,j,9 if '/' in k else .36)
+        if k.startswith('sub/'): y,_=sf.read(arq(k),dtype='float32');tw=[(w,x) for w,x,_ in W[k]['p']];a,b=0.,len(y)/SR     # pedido de inscrição: som inteiro, preso à imagem
+        else: y,tw,a,b=trecho(k,i,j,9 if '/' in k else .36)
         t+=g;P.append((t,y));T[nome]={'ini':round(t,3),'fim':round(t+len(y)/SR,3),'pal':[(w,round(t+x,3)) for w,x in tw],'chave':k,'src':[a,b]};t+=len(y)/SR+d
     v=np.zeros(int((t+fimextra)*SR),np.float32)
     for a,y in P: v[int(a*SR):int(a*SR)+len(y)]+=y

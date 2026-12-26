@@ -30,8 +30,8 @@ Menus shown are for iOS 27.
 15:39 Square 7: The one on your own phone
 17:18 Square 8: The power company
 19:30 Square 9: A friend's photo
-21:34 Quick round: Five more, no points
-23:13 Already scanned one?: What to do
+21:34 Quick round: A pile of squares, no points
+23:13 Already scanned one? What to do
 25:38 Square 10: The one that opens nothing
 28:58 Recap: Scan it, or skip it
 
@@ -49,5 +49,6 @@ Menus shown are for iOS 27.
 • Crypto Economy, CFTC warning with the FBI's 2025 kiosk figures: https://crypto-economy.com/cftc-warns-crypto-atm-payments-are-probably-a-scam-after-388m-in-losses/
 • Apple, Scan a QR code with your iPhone camera: https://support.apple.com/guide/iphone/scan-a-qr-code-iphe8bda8762/ios
 • Apple, Install or remove configuration profiles: https://support.apple.com/guide/iphone/install-or-remove-configuration-profiles-iph6c493b19/ios
+• USDA APHIS, unsolicited seeds, what to do: https://www.aphis.usda.gov/plant-imports/buy-plants-seeds-online/non-compliant-seeds-what-you-need-know
 
 Walt's stories are told by the channel's presenter character. Not affiliated with Apple or any company or agency named here.
